@@ -57,9 +57,12 @@ async function out(path, content) {
 
 // ---------------- 联系方式 / 统计 ----------------
 const C = S.contact || {};
+// 邮箱不直接写进 HTML（减少被爬虫收集发垃圾邮件），由页面脚本在浏览器里拼出来
+const rev = (s) => [...s].reverse().join('');
+const [mailUser, mailDomain] = (C.email || '').split('@');
 const contactLinks = [
   C.github && `<a href="${esc(C.github)}" target="_blank" rel="noopener">GitHub 反馈</a>`,
-  C.email && `<a href="mailto:${esc(C.email)}">${esc(C.email)}</a>`,
+  C.email && `<a class="mail-link" href="#" data-u="${esc(rev(mailUser || ''))}" data-d="${esc(rev(mailDomain || ''))}">邮箱</a>`,
   C.x && `<a href="${esc(C.x)}" target="_blank" rel="noopener">X</a>`,
   C.telegram && `<a href="${esc(C.telegram)}" target="_blank" rel="noopener">Telegram</a>`,
 ].filter(Boolean);

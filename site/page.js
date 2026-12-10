@@ -9,6 +9,12 @@
       try { localStorage.setItem('theme', next); } catch (e) {}
     });
   }
+  // 邮箱链接：HTML 里存的是倒序片段，这里拼回来
+  for (const a of document.querySelectorAll('.mail-link')) {
+    const m = `${[...a.dataset.u].reverse().join('')}@${[...a.dataset.d].reverse().join('')}`;
+    a.href = `mailto:${m}`;
+    a.textContent = m;
+  }
   const pad = (n) => String(n).padStart(2, '0');
   const els = [...document.querySelectorAll('[data-since]')];
   if (!els.length) return;

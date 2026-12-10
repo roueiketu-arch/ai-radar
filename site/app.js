@@ -597,6 +597,13 @@
   }
   $('#toast').addEventListener('click', () => { $('#toast').hidden = true; $('#feed').scrollIntoView({ behavior: 'smooth' }); });
 
+  // 页脚邮箱链接：HTML 里存的是倒序片段，这里拼回来（减少被爬虫收集）
+  $$('.mail-link').forEach((a) => {
+    const m = `${[...a.dataset.u].reverse().join('')}@${[...a.dataset.d].reverse().join('')}`;
+    a.href = `mailto:${m}`;
+    a.textContent = m;
+  });
+
   if (location.hash) history.scrollRestoration = 'manual';
   bind();
   load();
