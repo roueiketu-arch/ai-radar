@@ -1031,7 +1031,7 @@
       "detectedAt": "2026-12-10T14:50:46.206Z",
       "confidence": 1,
       "evidence": "Fixed a usage limit being reported as reached to Remote Control, IDE and SDK clients after it had already reset",
-      "status": "pending"
+      "status": "rejected"
     },
     {
       "id": "4d6830682fa3",
@@ -1043,7 +1043,7 @@
       "detectedAt": "2026-12-10T16:10:56.604Z",
       "confidence": 0.85,
       "evidence": "We’ve raised rate limits across the Claude API... usage tiers have been consolidated into three: Start, Build, and Scale.",
-      "status": "pending"
+      "status": "rejected"
     },
     {
       "id": "8abab010c929",
@@ -1055,7 +1055,7 @@
       "detectedAt": "2026-12-10T16:10:56.604Z",
       "confidence": 0.85,
       "evidence": "we're doubling the rate limits on Plus, Pro, Business, Enterprise, and Edu plans",
-      "status": "pending"
+      "status": "rejected"
     }
   ],
   "source": {
