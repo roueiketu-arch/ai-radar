@@ -162,7 +162,11 @@ let newResetEvents = [];
     newResetEvents.push(e);
   }
   resets.events.sort((a, b) => b.at.localeCompare(a.at));
-  if (newResetEvents.length) console.log(`✓ 新增额度重置记录 ${newResetEvents.length} 条`);
+  if (newResetEvents.length) {
+    console.log(`✓ 新增额度重置记录 ${newResetEvents.length} 条`);
+    // 工作流看到这个文件会立即触发发布，让新的重置尽快上线
+    await writeFile(p('out/new-resets.md'), newResetEvents.map((e) => `- ${e.product} ${e.at} ${e.url}`).join('\n'));
+  }
 }
 
 // ---------- 2. AI 整理 ----------

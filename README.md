@@ -98,6 +98,17 @@ npm run reset -- list
 
 **收到"数据源异常"的 issue**：通常是对方网站改版或限流。不处理也不影响其他信息源；想修就改 `config/sources.json` 里对应的配置，或者加 `"disabled": true` 停用它。
 
+## Cloudflare 定时器（让更新按时跑）
+
+GitHub 自带的定时任务经常延迟、甚至一直不触发，所以由 Cloudflare Worker 每 30 分钟调用一次 GitHub 接口来启动 `update` 工作流；`update` 有新数据时会自己触发 `deploy`。代码在 `cron-worker/worker.js`。
+
+1. GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token：只选 `ai-radar` 仓库，权限 **Actions: Read and write**
+2. Cloudflare → Workers 和 Pages → 创建 → Worker，名字 `ai-radar-cron`，部署后"编辑代码"，粘贴 `cron-worker/worker.js` 全部内容并部署
+3. 该 Worker → 设置 → 变量和机密 → 添加**机密** `GH_TOKEN`，值为第 1 步的 token
+4. 该 Worker → 设置 → 触发事件 → 添加 Cron 触发器：`17,47 * * * *`
+
+token 到期前 GitHub 会发邮件提醒，届时重新生成并更新第 3 步的机密即可。
+
 ## 发布时自动生成的内容（scripts/build.mjs）
 
 发布前会把 `site/` 复制到 `dist/`，再用最新数据生成：

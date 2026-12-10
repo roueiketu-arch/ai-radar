@@ -1,7 +1,8 @@
 name: update
 
-# 每 30 分钟抓取一次信息源，有新内容就提交到仓库（网站由 deploy 工作流发布）
-# 故意避开整点和半点：GitHub 在这些时刻定时任务最拥堵，可能被延迟甚至丢弃
+# 每 30 分钟抓取一次信息源，有新内容就提交到仓库，并按需触发 deploy 发布网站
+# 主要靠 Cloudflare 定时器（cron-worker/worker.js）调用 workflow_dispatch 启动；
+# 下面的 schedule 只是备用——GitHub 自带的定时任务经常延迟或不触发
 on:
   schedule:
     - cron: "17,47 * * * *"
@@ -17,6 +18,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write # 用来触发 deploy 工作流
 
 concurrency:
   group: update
@@ -42,6 +44,7 @@ jobs:
           MODEL_OVERRIDE: ${{ inputs.model }}
 
       - name: 提交数据
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -55,6 +58,25 @@ jobs:
             git pull --rebase --autostash && git push && break
             sleep 5
           done
+          echo "changed=1" >> "$GITHUB_OUTPUT"
+
+      # 用机器人身份提交的代码不会触发 deploy 的 push 事件，所以在这里主动触发：
+      # 有还没发布的新数据时——有新的额度重置就立即发布，否则距上次发布满 110 分钟才发布
+      - name: 触发发布
+        run: |
+          LAST=$(gh run list --workflow=deploy.yml --limit 1 --json createdAt --jq '.[0].createdAt // "1970-01-01T00:00:00Z"')
+          LAST_TS=$(date -u -d "$LAST" +%s)
+          DATA_TS=$(git log -1 --format=%ct -- site/data)
+          NOW=$(date -u +%s)
+          if [ "$DATA_TS" -le "$LAST_TS" ]; then
+            echo "没有未发布的新数据"
+          elif [ -f out/new-resets.md ] || [ $((NOW - LAST_TS)) -ge 6600 ]; then
+            gh workflow run deploy.yml --ref main && echo "已触发 deploy"
+          else
+            echo "距上次发布 $(( (NOW - LAST_TS) / 60 )) 分钟，攒到 110 分钟再发布"
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       - name: 疑似额度重置 → 开 issue 提醒
         if: hashFiles('out/new-candidates.md') != ''
