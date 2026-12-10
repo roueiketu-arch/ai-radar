@@ -10,13 +10,14 @@ export async function generateJson({ apiKey, model, system, input, schema, think
     model,
     input,
     system_instruction: system,
-    generation_config: thinkingLevel ? { thinking_level: thinkingLevel } : {},
+    // "off" 表示不传思考参数（例如 gemini-2.5-flash-lite 默认不思考，也不支持 minimal）
+    generation_config: thinkingLevel && thinkingLevel !== 'off' ? { thinking_level: thinkingLevel } : {},
     response_format: { type: 'text', mime_type: 'application/json', schema },
     store: false, // 不在服务端保存对话
   };
 
   let lastErr;
-  const MAX_ATTEMPTS = 4;
+  const MAX_ATTEMPTS = 3;
   for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
     let res, json;
     const t0 = Date.now();
@@ -35,7 +36,7 @@ export async function generateJson({ apiKey, model, system, input, schema, think
         const retryAfter = Number(res.headers.get('retry-after'));
         const wait = Number.isFinite(retryAfter) && retryAfter > 0 ? Math.min(retryAfter * 1000, 60_000) : 2 ** attempt * 5000;
         lastErr = new Error(`Gemini HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`);
-        console.warn(`  ↻ ${lastErr.message.slice(0, 160)}；${wait / 1000}s 后重试（${attempt + 1}/${MAX_ATTEMPTS}）`);
+        console.warn(`  ↻ [${model}] ${lastErr.message.slice(0, 140)}（${attempt + 1}/${MAX_ATTEMPTS}）`);
         if (attempt < MAX_ATTEMPTS - 1) await sleep(wait);
         continue;
       }
@@ -44,7 +45,7 @@ export async function generateJson({ apiKey, model, system, input, schema, think
     } catch (e) {
       if (e.fatal) throw e;
       lastErr = e;
-      console.warn(`  ↻ 请求异常（${Math.round((Date.now() - t0) / 1000)}s）：${String(e.message || e).slice(0, 160)}（${attempt + 1}/${MAX_ATTEMPTS}）`);
+      console.warn(`  ↻ [${model}] 请求异常（${Math.round((Date.now() - t0) / 1000)}s）：${String(e.message || e).slice(0, 140)}（${attempt + 1}/${MAX_ATTEMPTS}）`);
       if (attempt < MAX_ATTEMPTS - 1) await sleep(2 ** attempt * 3000);
       continue;
     }
@@ -66,5 +67,7 @@ export async function generateJson({ apiKey, model, system, input, schema, think
       },
     };
   }
+  // 重试用尽仍是 429 / 5xx / 网络错误：属于服务端临时问题，调用方可以换模型或下次再试
+  lastErr.transient = true;
   throw lastErr;
 }

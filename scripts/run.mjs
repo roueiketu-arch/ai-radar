@@ -29,7 +29,10 @@ const resets = await readJson(p('site/data/resets.json'));
 
 const backfillDays = Number(args['backfill-days'] ?? process.env.BACKFILL_DAYS ?? 0) || 0;
 const model = (args.model && args.model !== true ? args.model : process.env.MODEL_OVERRIDE) || settings.model;
-const thinkingLevel = settings.thinkingLevel[model] ?? settings.thinkingLevel.default;
+const levelFor = (m) => settings.thinkingLevel[m] ?? settings.thinkingLevel.default;
+const thinkingLevel = levelFor(model);
+// 主模型拥堵（503/429）时依次换用备用模型
+const modelChain = [model, ...(settings.fallbackModels || []).filter((m) => m !== model)];
 const apiKey = process.env.GEMINI_API_KEY;
 const dry = !!args.dry;
 const only = typeof args.only === 'string' ? new Set(args.only.split(',')) : null;
@@ -165,6 +168,7 @@ for (let i = 0; i < work.length; i += settings.batchSize) batches.push(work.slic
 const processed = new Set();
 let budgetHit = false;
 let timeHit = false;
+let modelIdx = 0;
 const aiStart = Date.now();
 const aiTimeLimit = (backfillDays ? settings.aiMinutesPerRunBackfill : settings.aiMinutesPerRun) * 60_000;
 if (batches.length) console.log(`… AI 整理 ${work.length} 条，共 ${batches.length} 批`);
@@ -179,11 +183,28 @@ await mapLimit(batches, settings.concurrency, async (batch, k) => {
     return;
   }
   const t0 = Date.now();
+  let res, usedModel;
   try {
-    const { results, usage } = dry
-      ? mockEnrich(batch)
-      : await enrichBatch(batch, { apiKey, model, thinkingLevel, products });
-    if (!dry) console.log(`  · 批次 ${k + 1}/${batches.length}：${((Date.now() - t0) / 1000).toFixed(1)}s，输入 ${usage.input} / 输出 ${usage.output} / 思考 ${usage.thought}`);
+    if (dry) res = mockEnrich(batch);
+    while (!res) {
+      usedModel = modelChain[modelIdx];
+      if (!usedModel) return; // 所有模型都不可用：这批留在队列里，下次再试（不计失败次数）
+      try {
+        res = await enrichBatch(batch, { apiKey, model: usedModel, thinkingLevel: levelFor(usedModel), products });
+      } catch (e) {
+        if (!e.transient) throw e;
+        if (modelChain[modelIdx] === usedModel) {
+          modelIdx++;
+          console.warn(`⚠ ${usedModel} 暂时不可用${modelChain[modelIdx] ? `，改用 ${modelChain[modelIdx]}` : '，备用模型也已用完，本次停止整理'}`);
+        }
+      }
+    }
+    const { results, usage } = res;
+    if (!dry) {
+      const [pin, pout] = settings.pricesPerMillionUsd[usedModel] || [0, 0];
+      usageToday.costUsd = (usageToday.costUsd || 0) + (usage.input * pin + (usage.output + usage.thought) * pout) / 1e6;
+      console.log(`  · 批次 ${k + 1}/${batches.length} [${usedModel}]：${((Date.now() - t0) / 1000).toFixed(1)}s，输入 ${usage.input} / 输出 ${usage.output} / 思考 ${usage.thought}`);
+    }
     usageToday.input += usage.input;
     usageToday.output += usage.output;
     usageToday.thought += usage.thought;
@@ -195,10 +216,12 @@ await mapLimit(batches, settings.concurrency, async (batch, k) => {
       else it.attempts++;
     });
   } catch (e) {
+    // 只有请求本身的问题（4xx、返回内容解析失败）才计失败次数
     console.warn(`✗ AI 整理失败（${batch.length} 条）：${String(e.message || e).slice(0, 300)}`);
     batch.forEach((it) => it.attempts++);
   }
 });
+if (modelIdx >= modelChain.length) console.warn('⚠ 所有模型都暂时不可用，剩余条目留在队列，下次运行再处理');
 if (budgetHit) console.warn(`⚠ 今日 token 预算（${budget}）已用完，剩余条目下次处理`);
 if (timeHit) console.warn(`⚠ 本次 AI 整理已达时长上限（${aiTimeLimit / 60000} 分钟），剩余条目下次处理`);
 
@@ -266,18 +289,21 @@ for (const k of Object.keys(state.usage)) if (now - Date.parse(k) > 62 * DAY) de
 const month = today.slice(0, 7);
 const monthUsage = Object.entries(state.usage)
   .filter(([k]) => k.startsWith(month))
-  .reduce((a, [, u]) => ({ input: a.input + u.input, output: a.output + u.output + u.thought, calls: a.calls + u.calls }), {
-    input: 0,
-    output: 0,
-    calls: 0,
-  });
-const [pin, pout] = settings.pricesPerMillionUsd[model] || [0, 0];
+  .reduce(
+    (a, [, u]) => ({
+      input: a.input + u.input,
+      output: a.output + u.output + u.thought,
+      calls: a.calls + u.calls,
+      cost: a.cost + (u.costUsd || 0), // 每次调用按实际使用的模型单价累计
+    }),
+    { input: 0, output: 0, calls: 0, cost: 0 },
+  );
 await writeJson(p('site/data/meta.json'), {
   siteName: settings.siteName,
   updatedAt: nowIso,
   model,
   pending: state.pending.length,
-  usageMonth: { ...monthUsage, estCostUsd: Math.round(((monthUsage.input * pin + monthUsage.output * pout) / 1e6) * 100) / 100 },
+  usageMonth: { input: monthUsage.input, output: monthUsage.output, calls: monthUsage.calls, estCostUsd: Math.round(monthUsage.cost * 100) / 100 },
   sources: allSources
     .filter((s) => !s.disabled)
     .map((s) => ({
