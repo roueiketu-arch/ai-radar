@@ -1032,6 +1032,30 @@
       "confidence": 1,
       "evidence": "Fixed a usage limit being reported as reached to Remote Control, IDE and SDK clients after it had already reset",
       "status": "pending"
+    },
+    {
+      "id": "4d6830682fa3",
+      "product": "claude",
+      "title": "Claude API 上调速率限制并合并套餐",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Claude 平台更新日志",
+      "publishedAt": "2026-06-26T12:00:00.000Z",
+      "detectedAt": "2026-12-10T16:10:56.604Z",
+      "confidence": 0.85,
+      "evidence": "We’ve raised rate limits across the Claude API... usage tiers have been consolidated into three: Start, Build, and Scale.",
+      "status": "pending"
+    },
+    {
+      "id": "8abab010c929",
+      "product": "codex",
+      "title": "OpenAI 发布 macOS 版 Codex 应用",
+      "url": "https://openai.com/index/introducing-the-codex-app",
+      "source": "OpenAI News",
+      "publishedAt": "2026-02-02T00:00:00.000Z",
+      "detectedAt": "2026-12-10T16:10:56.604Z",
+      "confidence": 0.85,
+      "evidence": "we're doubling the rate limits on Plus, Pro, Business, Enterprise, and Edu plans",
+      "status": "pending"
     }
   ],
   "source": {
