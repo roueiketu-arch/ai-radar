@@ -16,8 +16,10 @@ export async function generateJson({ apiKey, model, system, input, schema, think
   };
 
   let lastErr;
-  for (let attempt = 0; attempt < 5; attempt++) {
-    let res;
+  const MAX_ATTEMPTS = 4;
+  for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
+    let res, json;
+    const t0 = Date.now();
     try {
       res = await fetch(ENDPOINT, {
         method: 'POST',
@@ -27,22 +29,25 @@ export async function generateJson({ apiKey, model, system, input, schema, think
           'content-type': 'application/json',
         },
         body: JSON.stringify(body),
-        signal: AbortSignal.timeout(120_000),
+        signal: AbortSignal.timeout(90_000),
       });
+      if (res.status === 429 || res.status >= 500) {
+        const retryAfter = Number(res.headers.get('retry-after'));
+        const wait = Number.isFinite(retryAfter) && retryAfter > 0 ? Math.min(retryAfter * 1000, 60_000) : 2 ** attempt * 5000;
+        lastErr = new Error(`Gemini HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`);
+        console.warn(`  ↻ ${lastErr.message.slice(0, 160)}；${wait / 1000}s 后重试（${attempt + 1}/${MAX_ATTEMPTS}）`);
+        if (attempt < MAX_ATTEMPTS - 1) await sleep(wait);
+        continue;
+      }
+      if (!res.ok) throw Object.assign(new Error(`Gemini HTTP ${res.status}: ${(await res.text()).slice(0, 500)}`), { fatal: true });
+      json = await res.json();
     } catch (e) {
+      if (e.fatal) throw e;
       lastErr = e;
-      await sleep(2 ** attempt * 3000);
+      console.warn(`  ↻ 请求异常（${Math.round((Date.now() - t0) / 1000)}s）：${String(e.message || e).slice(0, 160)}（${attempt + 1}/${MAX_ATTEMPTS}）`);
+      if (attempt < MAX_ATTEMPTS - 1) await sleep(2 ** attempt * 3000);
       continue;
     }
-    if (res.status === 429 || res.status >= 500) {
-      const retryAfter = Number(res.headers.get('retry-after'));
-      lastErr = new Error(`Gemini HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`);
-      await sleep(Number.isFinite(retryAfter) && retryAfter > 0 ? retryAfter * 1000 : 2 ** attempt * 5000);
-      continue;
-    }
-    if (!res.ok) throw new Error(`Gemini HTTP ${res.status}: ${(await res.text()).slice(0, 500)}`);
-
-    const json = await res.json();
     const text = (json.steps || [])
       .filter((s) => s.type === 'model_output')
       .flatMap((s) => s.content || [])

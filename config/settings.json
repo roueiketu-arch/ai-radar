@@ -17,6 +17,8 @@
   },
   "batchSize": 8,
   "concurrency": 2,
+  "aiMinutesPerRun": 10,
+  "aiMinutesPerRunBackfill": 35,
   "maxLlmItemsPerRun": 80,
   "pendingCap": 600,
   "pendingCapBackfill": 3000,

@@ -164,16 +164,26 @@ for (let i = 0; i < work.length; i += settings.batchSize) batches.push(work.slic
 
 const processed = new Set();
 let budgetHit = false;
-await mapLimit(batches, settings.concurrency, async (batch) => {
+let timeHit = false;
+const aiStart = Date.now();
+const aiTimeLimit = (backfillDays ? settings.aiMinutesPerRunBackfill : settings.aiMinutesPerRun) * 60_000;
+if (batches.length) console.log(`… AI 整理 ${work.length} 条，共 ${batches.length} 批`);
+await mapLimit(batches, settings.concurrency, async (batch, k) => {
   const spent = usageToday.input + usageToday.output + usageToday.thought;
   if (!dry && spent >= budget) {
     budgetHit = true;
     return;
   }
+  if (Date.now() - aiStart > aiTimeLimit) {
+    timeHit = true;
+    return;
+  }
+  const t0 = Date.now();
   try {
     const { results, usage } = dry
       ? mockEnrich(batch)
       : await enrichBatch(batch, { apiKey, model, thinkingLevel, products });
+    if (!dry) console.log(`  · 批次 ${k + 1}/${batches.length}：${((Date.now() - t0) / 1000).toFixed(1)}s，输入 ${usage.input} / 输出 ${usage.output} / 思考 ${usage.thought}`);
     usageToday.input += usage.input;
     usageToday.output += usage.output;
     usageToday.thought += usage.thought;
@@ -190,6 +200,7 @@ await mapLimit(batches, settings.concurrency, async (batch) => {
   }
 });
 if (budgetHit) console.warn(`⚠ 今日 token 预算（${budget}）已用完，剩余条目下次处理`);
+if (timeHit) console.warn(`⚠ 本次 AI 整理已达时长上限（${aiTimeLimit / 60000} 分钟），剩余条目下次处理`);
 
 // 连续失败 3 次的条目：官方来源保留原标题收录，社区来源直接丢弃
 for (const it of state.pending) {
