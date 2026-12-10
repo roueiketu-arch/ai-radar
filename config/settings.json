@@ -1,5 +1,16 @@
 {
   "siteName": "AI 雷达",
+  "siteUrl": "https://ai-radar-4cd.pages.dev",
+  "siteDescription": "聚合 OpenAI、Anthropic、Google、DeepSeek、Qwen 等厂商的新模型发布、新功能和官方动态，附 Claude / Codex / Gemini 额度重置计时。",
+  "contact": {
+    "github": "https://github.com/roueiketu-arch/ai-radar/issues",
+    "email": "",
+    "x": "",
+    "telegram": ""
+  },
+  "analytics": {
+    "cloudflareToken": ""
+  },
   "model": "gemini-3.1-flash-lite",
   "fallbackModels": ["gemini-3.5-flash-lite", "gemini-3.6-flash"],
   "thinkingLevel": {
@@ -19,9 +30,9 @@
   "batchSize": 8,
   "concurrency": 2,
   "aiMinutesPerRun": 10,
-  "aiMinutesPerRunBackfill": 35,
+  "aiMinutesPerRunBackfill": 30,
   "maxLlmItemsPerRun": 120,
-  "pendingCap": 600,
+  "pendingCap": 3000,
   "pendingCapBackfill": 3000,
   "dailyTokenBudget": 2000000,
   "dailyTokenBudgetBackfill": 20000000,

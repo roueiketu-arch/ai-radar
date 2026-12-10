@@ -223,6 +223,8 @@ let timeHit = false;
 let modelIdx = 0;
 const aiStart = Date.now();
 const aiTimeLimit = (backfillDays ? settings.aiMinutesPerRunBackfill : settings.aiMinutesPerRun) * 60_000;
+// 硬性截止：时长上限之后最多再给在途请求 2 分钟，之后无论如何都停下来保存
+const hardDeadline = aiStart + aiTimeLimit + 2 * 60_000;
 if (batches.length) console.log(`… AI 整理 ${work.length} 条，共 ${batches.length} 批`);
 await mapLimit(batches, settings.concurrency, async (batch, k) => {
   const spent = usageToday.input + usageToday.output + usageToday.thought;
@@ -251,8 +253,12 @@ await mapLimit(batches, settings.concurrency, async (batch, k) => {
         continue;
       }
       try {
-        res = await enrichBatch(batch, { apiKey, model: usedModel, thinkingLevel: levelFor(usedModel), products });
+        res = await enrichBatch(batch, { apiKey, model: usedModel, thinkingLevel: levelFor(usedModel), products, deadline: hardDeadline });
       } catch (e) {
+        if (e.deadline) {
+          timeHit = true;
+          return; // 到截止时间：这批留在队列，下次再处理
+        }
         // 拥堵（503/429）或模型已下线（404）：换下一个模型，不算条目失败
         if (!e.transient && !e.modelUnavailable) throw e;
         if (modelChain[modelIdx] === usedModel) {

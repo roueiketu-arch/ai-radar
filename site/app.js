@@ -232,7 +232,7 @@
         ? `<div class="pending"><b>${pending.length} 条疑似重置待确认</b>：${pending.slice(0, 2).map((x) => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join('；')}</div>`
         : '';
       const top = (tag) => `<div class="rc-top"><span><i class="vdot"></i>${esc(vendorName(p.vendor))}</span>${tag}</div>
-        <h3>${esc(p.name)}</h3><p class="scope">${esc(p.scope || '')}</p>`;
+        <h3><a href="reset/${esc(p.id)}/">${esc(p.name)}</a></h3><p class="scope">${esc(p.scope || '')}</p>`;
 
       if (p.kind === 'scheduled') {
         const next = nextScheduled(p.schedule, now);
@@ -276,7 +276,7 @@
         <div class="strip-axis"><span>半年前</span><span>今天</span></div>
         ${last.note ? `<blockquote class="quote">${esc(last.note)}</blockquote>` : ''}
         <div class="rc-foot"><span>上次 ${esc(fmtDate(new Date(lastT)))}${scope(last)} ${link(last)}</span><span>累计 ${events.length} 次 · 最长 ${durText(longest)}</span></div>
-        <details class="history"><summary>历史记录</summary><ol>${events
+        <details class="history"><summary>历史记录 · <a href="reset/${esc(p.id)}/">完整页面 →</a></summary><ol>${events
           .slice(0, 40)
           .map((e) => `<li><b>${esc(fmtDate(new Date(e.at)))}</b>${scope(e)} ${link(e)}${e.note ? `<span>${esc(e.note)}</span>` : ''}</li>`)
           .join('')}</ol></details>

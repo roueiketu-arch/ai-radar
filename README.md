@@ -98,6 +98,24 @@ npm run reset -- list
 
 **收到"数据源异常"的 issue**：通常是对方网站改版或限流。不处理也不影响其他信息源；想修就改 `config/sources.json` 里对应的配置，或者加 `"disabled": true` 停用它。
 
+## 发布时自动生成的内容（scripts/build.mjs）
+
+发布前会把 `site/` 复制到 `dist/`，再用最新数据生成：
+
+- 预渲染的首页（搜索引擎不执行 JS 也能看到内容）
+- 额度重置专题页：`/reset/claude/`、`/reset/codex/`、`/reset/gemini/`
+- 每日归档：`/news/` 和 `/news/2026-12-10/` 这样的日期页
+- 关于页 `/about/`（含联系方式）、404 页
+- `rss.xml`（动态）、`resets.xml`（全员重置）、`sitemap.xml`、`robots.txt`、`llms.txt`
+- 分享卡片图 `site/og.png` 是静态图片，想改设计就替换这个文件
+
+本地看效果：`npm run preview`，然后打开 http://localhost:8787
+
+## 联系方式与访问统计
+
+- **联系方式**：`config/settings.json` 的 `contact`，填了的才会显示在页脚和关于页（GitHub、邮箱、X、Telegram）。邮箱建议用专门的别名，不要用私人邮箱
+- **访问统计**：Cloudflare 后台 → Workers 和 Pages → ai-radar → 指标（Metrics）→ 启用 Web Analytics，不用改代码。如果那里启用不了，就在 Cloudflare 的 Web Analytics 页面添加站点，把拿到的 token 填进 `config/settings.json` 的 `analytics.cloudflareToken`
+
 ## 常改的配置
 
 | 想改什么 | 改哪里 |

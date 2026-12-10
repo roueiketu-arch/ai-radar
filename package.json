@@ -12,6 +12,8 @@
     "update:dry": "node scripts/run.mjs --dry",
     "backfill": "node scripts/run.mjs --backfill-days=365 --model=gemini-3.8-flash",
     "reset": "node scripts/reset.mjs",
-    "dev": "node scripts/dev-server.mjs"
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev-server.mjs",
+    "preview": "node scripts/build.mjs && node scripts/dev-server.mjs dist"
   }
 }

@@ -75,7 +75,7 @@ function schema(productIds) {
   };
 }
 
-export async function enrichBatch(items, { apiKey, model, thinkingLevel, products }) {
+export async function enrichBatch(items, { apiKey, model, thinkingLevel, products, deadline }) {
   const input = JSON.stringify(
     items.map((it, i) => ({
       i,
@@ -94,6 +94,7 @@ export async function enrichBatch(items, { apiKey, model, thinkingLevel, product
     apiKey,
     model,
     thinkingLevel,
+    deadline,
     system: `${SYSTEM}\n\n可选产品 ID：${productText}\n可选 vendor：${VENDORS.join(', ')}`,
     input,
     schema: schema(products.map((p) => p.id)),

@@ -9,6 +9,7 @@
   <meta property="og:description" content="AI 厂商新模型、新功能、官方动态，以及额度重置计时，一页扫完。">
   <meta name="theme-color" content="#07090d">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <!--BUILD:HEAD-->
   <script>
     // 读取上次选择的深浅色（放在 head 里，避免页面闪一下）
     try {
@@ -74,7 +75,7 @@
         <h2><span class="idx">01</span>额度重置</h2>
         <p class="sub">记录自动同步自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>（汇总官方人员在 X 上的公告），每条都能点开原帖核对。</p>
       </div>
-      <div class="reset-grid" id="reset-grid"></div>
+      <div class="reset-grid" id="reset-grid"><!--BUILD:RESETS--></div>
     </section>
 
     <section id="status" class="block wrap">
@@ -104,13 +105,16 @@
           </div>
         </div>
       </div>
-      <div id="feed-list" class="feed-list" aria-live="polite"></div>
+      <div id="feed-list" class="feed-list" aria-live="polite"><!--BUILD:FEED--></div>
       <div id="sentinel" class="sentinel" aria-hidden="true"></div>
     </section>
   </main>
 
   <footer class="foot">
-    <div class="wrap" id="foot"></div>
+    <div class="wrap">
+      <!--BUILD:LINKS-->
+      <div id="foot"></div>
+    </div>
   </footer>
 
   <div class="tip" id="tip" role="tooltip" hidden></div>

@@ -358,7 +358,52 @@ kbd { padding: 1px 6px; border-radius: 5px; border: 1px solid var(--line-2); fon
 .empty-state { padding: 50px 0; text-align: center; color: var(--faint); }
 .sentinel { height: 40px; }
 
+/* ============ 子页面（重置专题、每日归档、关于） ============ */
+.page { padding-top: 34px; }
+.crumb { margin: 0; font-size: 12.5px; color: var(--faint); }
+.crumb a { color: var(--muted); text-decoration: none; }
+.crumb a:hover { color: var(--text); }
+.page h1 { margin: 10px 0 0; font-size: clamp(30px, 5vw, 44px); line-height: 1.15; letter-spacing: -0.02em; }
+.page h2 { margin: 36px 0 12px; font-size: 20px; }
+.page p a, .faq a { color: var(--text); text-underline-offset: 3px; }
+.page-rc { margin-top: 24px; }
+.page-rc:hover { transform: none; }
+.kv { display: flex; flex-wrap: wrap; gap: 12px 30px; margin-top: 14px; }
+.kv span { display: block; font-size: 12px; color: var(--muted); }
+.kv b { font-size: 18px; }
+.table-wrap { overflow-x: auto; border-radius: 14px; box-shadow: var(--glow); }
+.table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 13.5px; }
+.table th, .table td { padding: 10px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.table th { color: var(--muted); font-weight: 600; background: var(--panel); white-space: nowrap; }
+.table td:first-child { white-space: nowrap; }
+.table td:nth-child(3) { color: var(--muted); }
+.table a { color: var(--text); }
+.faq h3 { margin: 18px 0 4px; font-size: 15.5px; }
+.faq p { margin: 0; color: var(--muted); }
+.archive { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.archive a {
+  display: grid; grid-template-columns: 48px 56px minmax(0, 1fr); gap: 12px; align-items: baseline;
+  padding: 10px 14px; border-radius: 12px; background: var(--panel); box-shadow: var(--glow); text-decoration: none; transition: transform 0.2s;
+}
+.archive a:hover { transform: translateX(4px); }
+.archive span { font-size: 12px; color: var(--faint); }
+.archive em { font-style: normal; font-size: 13.5px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pager { display: flex; justify-content: space-between; gap: 10px; margin-top: 26px; }
+.pager a { padding: 8px 14px; border-radius: 10px; background: var(--panel); box-shadow: var(--glow); text-decoration: none; }
+.more-link { margin: 18px 0 0; font-size: 14px; }
+.more-link a { color: var(--accent); text-decoration: none; }
+.page .it { cursor: default; }
+.page .it:hover { transform: none; }
+.it h4 a, .rc h3 a { text-decoration: none; }
+.it h4 a:hover, .rc h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.it-sum.static { display: block; -webkit-line-clamp: unset; }
+.it-src { margin-top: 6px; font-size: 12px; color: var(--faint); overflow-wrap: anywhere; }
+.page .items { margin-top: 18px; }
+
 /* ============ 页脚 / 提示 ============ */
+.foot-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 16px; }
+.foot-links a { color: var(--muted); text-decoration: none; font-size: 13px; }
+.foot-links a:hover { color: var(--text); }
 .foot { margin-top: 56px; border-top: 1px solid var(--line); padding: 26px 0 50px; color: var(--faint); font-size: 12.5px; }
 .foot p { margin: 0 0 8px; }
 .foot details summary { cursor: pointer; color: var(--muted); }
