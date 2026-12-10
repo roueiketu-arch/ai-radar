@@ -1,0 +1,128 @@
+{
+  "updatedAt": "2026-12-10T14:50:46.206Z",
+  "vendors": {
+    "Anthropic": {
+      "name": "Claude 状态页",
+      "page": "https://status.claude.com",
+      "items": [
+        {
+          "title": "Some users unable to make purchases in the Claude iOS app",
+          "url": "https://status.claude.com/incidents/9hy5kp9hjyd2",
+          "publishedAt": "2026-12-09T02:12:08.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors for multiple models",
+          "url": "https://status.claude.com/incidents/ghh37vs48662",
+          "publishedAt": "2026-12-07T08:21:35.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Delays in the arrival of purchased Claude credits",
+          "url": "https://status.claude.com/incidents/fm226sc92blq",
+          "publishedAt": "2026-12-02T05:10:19.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Claude for Microsoft 365 add-in missing for some users",
+          "url": "https://status.claude.com/incidents/3vbyqgnswwxq",
+          "publishedAt": "2026-11-30T20:45:25.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Degraded performance for Claude Fable 5.2",
+          "url": "https://status.claude.com/incidents/0x1yvzkfmmxj",
+          "publishedAt": "2026-11-27T10:49:33.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors for Claude Haiku 5.5",
+          "url": "https://status.claude.com/incidents/fbvlx4wx4zx5",
+          "publishedAt": "2026-11-24T17:50:42.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+          "url": "https://status.claude.com/incidents/c1kmrkmv5f3d",
+          "publishedAt": "2026-11-19T09:33:18.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Claude Meetings auto-join limited on the Team plan",
+          "url": "https://status.claude.com/incidents/b5cq662qf2wm",
+          "publishedAt": "2026-11-19T02:15:05.000Z",
+          "resolved": true
+        }
+      ],
+      "filtered": false
+    },
+    "Google": {
+      "name": "Google（Gemini）",
+      "page": "https://aistudio.google.com/status",
+      "items": [
+        {
+          "title": "Multiple services were experiencing issues in the europe-west2 region.",
+          "url": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj",
+          "publishedAt": "2026-11-05T06:17:42.000Z",
+          "resolved": true
+        }
+      ],
+      "filtered": true
+    },
+    "OpenAI": {
+      "name": "OpenAI 状态页",
+      "page": "https://status.openai.com",
+      "items": [
+        {
+          "title": "Elevated errors with ChatGPT web and Codex Web",
+          "url": "https://status.openai.com/incidents/01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
+          "publishedAt": "2026-12-10T10:40:41.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors with ChatGPT conversations",
+          "url": "https://status.openai.com/incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F",
+          "publishedAt": "2026-12-08T07:04:31.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Intermittent errors starting and resuming Codex Cloud tasks",
+          "url": "https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1",
+          "publishedAt": "2026-12-07T17:38:05.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Delayed sign-in verification in ChatGPT",
+          "url": "https://status.openai.com/incidents/01M94FTRJS73YW2AP7XEB4WSES",
+          "publishedAt": "2026-12-06T03:50:40.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors in ChatGPT conversations",
+          "url": "https://status.openai.com/incidents/01M944191D1M1Z7RX5S060K8Y5",
+          "publishedAt": "2026-12-06T01:29:11.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated error rates in the Agents API",
+          "url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
+          "publishedAt": "2026-12-05T19:20:24.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Degraded performance with Dots and Chat",
+          "url": "https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q",
+          "publishedAt": "2026-12-01T19:03:57.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+          "url": "https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z",
+          "publishedAt": "2026-12-01T15:18:04.000Z",
+          "resolved": true
+        }
+      ],
+      "filtered": false
+    }
+  }
+}
