@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "google-dev-blog:ee18bbf92c7c",
+      "source": "google-dev-blog",
+      "sourceName": "Google Developers Blog",
+      "vendor": "Google",
+      "category": "tip",
+      "title": "使用 AX 在 Kubernetes 上运行 AI Agent",
+      "summary": "Google 介绍了如何使用 AX 声明 AI 编码 Agent 工作负载，并通过一组 Workspace、Gateway 和 Task 清单，实现从本地笔记本电脑到 Kubernetes 集群的无缝部署。开发者只需编写一次配置文件，即可在本地和 GKE 集群中运行带有沙箱、网络规则和密钥的 AI Agent。这帮助开发者解决了解构复杂 Agent 运行环境与迁移的实际问题。",
+      "originalTitle": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "publishedAt": "2026-12-10T17:17:47.864Z",
+      "importance": 3,
+      "community": false
+    },
+    {
+      "id": "deepmind-blog:1bfd07aab824",
+      "source": "deepmind-blog",
+      "sourceName": "Google DeepMind Blog",
+      "vendor": "Google",
+      "category": "model",
+      "title": "Google发布Gemini Transcribe两款语音转写模型",
+      "summary": "Google推出Gemini Transcribe Live 1和Gemini Transcribe 1两款语音转文字模型。Live 1面向实时流式场景，支持88种语言和8kHz电话音频；Transcribe 1处理最长8小时录音，提供词级时间戳和最多8人说话人分离。两者均支持最多1000个自定义术语，开发者现可在Google AI Studio和Gemini API使用。",
+      "originalTitle": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "publishedAt": "2026-12-10T17:06:40.000Z",
+      "importance": 4,
+      "community": false
+    },
+    {
+      "id": "google-ai-blog:d6611e3edd57",
+      "source": "google-ai-blog",
+      "sourceName": "Google AI Blog",
+      "vendor": "Google",
+      "category": "feature",
+      "title": "SynthID Detector新增C2PA凭证检测并推出Verify AI API",
+      "summary": "Google更新SynthID Detector，在上传的图像、视频和音频中除检测SynthID隐形水印外，还会检查C2PA Content Credentials，合作方包括OpenAI、NVIDIA、Apple及新加入的HeyGen。同时Google Cloud将面向图像的Verify AI API转为正式可用，把C2PA凭证与AI图像检测整合到单个API中。",
+      "originalTitle": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "importance": 3,
+      "community": false
+    },
+    {
+      "id": "google-ai-blog:6f49eb95de11",
+      "source": "google-ai-blog",
+      "sourceName": "Google AI Blog",
+      "vendor": "Google",
+      "category": "feature",
+      "title": "Google Playground扩展至30多国并支持40多种语言",
+      "summary": "Google的无代码游戏创作工具Playground自今年10月在美国上线后，现扩展至印度、加拿大、阿根廷、智利、瑞士、南非等30多个国家，并支持40多种语言。用户用自然语言描述即可生成浏览器游戏，可通过链接分享、参与排行榜或发布到社区，手机和桌面端均可使用。",
+      "originalTitle": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "importance": 3,
+      "community": false
+    },
+    {
       "id": "google-dev-blog:24de2de7da99",
       "source": "google-dev-blog",
       "sourceName": "Google Developers Blog",
@@ -267,6 +323,48 @@
       "community": false
     },
     {
+      "id": "gemini-changelog:December 10, 2026:3601eea32576",
+      "source": "gemini-changelog",
+      "sourceName": "Gemini API 更新日志",
+      "vendor": "Google",
+      "category": "model",
+      "title": "Gemini Transcribe 1上线，价格降37%",
+      "summary": "Google在Interactions API和generateContent API发布Gemini Transcribe 1，可作为gemini-3.5-transcribe的直接替代。支持最长8小时音频、词级时间戳、15分钟内8人说话人分离、1000词自定义词表和最多93种语言，付费层价格为每百万token音频输入1.25美元、文本输出7.5美元，较前代低37%。",
+      "originalTitle": "Gemini Transcribe 1 (gemini-transcribe-1)",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "importance": 4,
+      "community": false
+    },
+    {
+      "id": "gemini-changelog:December 10, 2026:87ee8390061a",
+      "source": "gemini-changelog",
+      "sourceName": "Gemini API 更新日志",
+      "vendor": "Google",
+      "category": "model",
+      "title": "Gemini Transcribe Live 1登陆Live API",
+      "summary": "Google在Gemini Live API发布Gemini Transcribe Live 1，可直接替换gemini-3.5-transcribe-live。新模型降低轮次切换延迟，提升8kHz与16kHz电话及嘈杂环境下的识别准确率，支持1000词自定义词表和88种语言，并可在最长10分钟的多轮会话中进行语音编辑式转写。",
+      "originalTitle": "Gemini Transcribe Live 1 (gemini-transcribe-live-1)",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "importance": 4,
+      "community": false
+    },
+    {
+      "id": "gemini-changelog:December 10, 2026:5526f20a414f",
+      "source": "gemini-changelog",
+      "sourceName": "Gemini API 更新日志",
+      "vendor": "Google",
+      "category": "feature",
+      "title": "Gemini Omni 1.1 Flash弃用，请求转至1.2",
+      "summary": "Google宣布gemini-omni-1.1-flash已弃用，不再能在Google AI Studio中选择。自2026年12月10日起，对该模型的API请求将按Gemini Omni 1.2 Flash的费率路由到gemini-omni-1.2-flash，开发者需将model字符串改为新版本。",
+      "originalTitle": "Gemini Omni 1.1 Flash deprecation",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "importance": 2,
+      "community": false
+    },
+    {
       "id": "google-ai-blog:ede7fc8631d5",
       "source": "google-ai-blog",
       "sourceName": "Google AI Blog",
@@ -305,6 +403,20 @@
       "originalTitle": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
       "publishedAt": "2026-12-09T18:00:00.000Z",
+      "importance": 4,
+      "community": false
+    },
+    {
+      "id": "google-ai-blog:e3583bb0345f",
+      "source": "google-ai-blog",
+      "sourceName": "Google AI Blog",
+      "vendor": "Google",
+      "category": "feature",
+      "title": "Google搜索Live新增可视化回答",
+      "summary": "Google Search Live借助新的Gemini 4 Live模型，在语音对话的同时于屏幕上显示可视化的要点回答和网页链接，内容可包含分步说明、对比信息或本地商店列表。该功能已在全球所有支持AI Mode的地区和语言中上线，可在Android和iOS的Google应用点击Live图标并开启视频使用。",
+      "originalTitle": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
       "importance": 4,
       "community": false
     },
@@ -14505,5 +14617,5 @@
       "community": false
     }
   ],
-  "updatedAt": "2026-12-10T16:22:01.589Z"
+  "updatedAt": "2026-12-10T17:17:47.864Z"
 }
