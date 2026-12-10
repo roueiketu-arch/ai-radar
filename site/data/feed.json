@@ -379,6 +379,34 @@
       "community": false
     },
     {
+      "id": "claude-release-notes:December 10, 2026:ce78707877c7",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude API增加Message Batch的OpenTelemetry跟踪支持",
+      "summary": "Claude API现已支持为Message Batch请求生成OpenTelemetry spans。这一更新允许开发者追踪批处理过程，包括完整的提示词和回复内容。用户可通过traceparent头信息选择关闭此追踪功能。",
+      "originalTitle": "OpenTelemetry spans for Message Batch requests",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "importance": 3,
+      "community": false
+    },
+    {
+      "id": "openai-news:f21ee4ef23ad",
+      "source": "openai-news",
+      "sourceName": "OpenAI News",
+      "vendor": "OpenAI",
+      "category": "statement",
+      "title": "OpenAI发布研究：GPT-6.2 Astra在分子结构重构领域表现卓越",
+      "summary": "OpenAI与Ligo Biosciences合作推出CryoAnalysisBench基准测试。研究显示，GPT-6.2 Astra模型能够独立分析冷冻电镜（cryo-EM）数据并重构分子结构，在部分任务中达到了人类专家的水平，展现了AI在生命科学领域的科研潜力。",
+      "originalTitle": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "importance": 4,
+      "community": false
+    },
+    {
       "id": "google-ai-blog:ede7fc8631d5",
       "source": "google-ai-blog",
       "sourceName": "Google AI Blog",
@@ -14631,5 +14659,5 @@
       "community": false
     }
   ],
-  "updatedAt": "2026-12-10T19:17:39.708Z"
+  "updatedAt": "2026-12-10T21:17:48.580Z"
 }
