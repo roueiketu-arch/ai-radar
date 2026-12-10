@@ -36,9 +36,21 @@
     "name": "额度重置追踪（claude-resets.com）",
     "url": "https://claude-resets.com/data/resets.json",
     "via": "claude-resets.com",
-    "providers": { "claude": "claude", "codex": "codex", "gemini": "gemini" }
+    "providers": {
+      "claude": "claude",
+      "codex": "codex",
+      "gemini": "gemini"
+    }
   },
-  { "id": "openai-news", "type": "rss", "name": "OpenAI News", "url": "https://openai.com/news/rss.xml", "vendor": "OpenAI", "fetchArticle": true },
+  {
+    "id": "openai-news",
+    "type": "rss",
+    "name": "OpenAI News",
+    "url": "https://openai.com/news/rss.xml",
+    "vendor": "OpenAI",
+    "fetchArticle": true,
+    "detectResets": true
+  },
   {
     "id": "anthropic-news",
     "type": "html-links",
@@ -46,9 +58,19 @@
     "url": "https://www.anthropic.com/news",
     "base": "https://www.anthropic.com",
     "linkPattern": "^/news/[a-z0-9-]+$",
-    "excludePaths": ["/news/announcements", "/news/features", "/news/security", "/news/policy", "/news/product", "/news/research", "/news/societal-impacts", "/news/economic-futures"],
+    "excludePaths": [
+      "/news/announcements",
+      "/news/features",
+      "/news/security",
+      "/news/policy",
+      "/news/product",
+      "/news/research",
+      "/news/societal-impacts",
+      "/news/economic-futures"
+    ],
     "vendor": "Anthropic",
-    "maxNew": 10
+    "maxNew": 10,
+    "detectResets": true
   },
   {
     "id": "claude-release-notes",
@@ -72,11 +94,49 @@
     "split": "markdown-bullets",
     "maxSections": 4
   },
-  { "id": "deepmind-blog", "type": "rss", "name": "Google DeepMind Blog", "url": "https://deepmind.google/blog/rss.xml", "vendor": "Google", "fetchArticle": true },
-  { "id": "google-ai-blog", "type": "rss", "name": "Google AI Blog", "url": "https://blog.google/innovation-and-ai/technology/ai/rss/", "vendor": "Google", "fetchArticle": true },
-  { "id": "google-dev-blog", "type": "rss", "name": "Google Developers Blog", "url": "https://developers.googleblog.com/feeds/posts/default/", "vendor": "Google", "fetchArticle": true },
-  { "id": "mistral-news", "type": "rss", "name": "Mistral News", "url": "https://mistral.ai/news/rss", "vendor": "Mistral", "fetchArticle": true },
-  { "id": "qwen-blog", "type": "rss", "name": "Qwen Blog", "url": "https://qwenlm.github.io/blog/index.xml", "vendor": "Qwen", "fetchArticle": true },
+  {
+    "id": "deepmind-blog",
+    "type": "rss",
+    "name": "Google DeepMind Blog",
+    "url": "https://deepmind.google/blog/rss.xml",
+    "vendor": "Google",
+    "fetchArticle": true,
+    "detectResets": true
+  },
+  {
+    "id": "google-ai-blog",
+    "type": "rss",
+    "name": "Google AI Blog",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+    "vendor": "Google",
+    "fetchArticle": true,
+    "detectResets": true
+  },
+  {
+    "id": "google-dev-blog",
+    "type": "rss",
+    "name": "Google Developers Blog",
+    "url": "https://developers.googleblog.com/feeds/posts/default/",
+    "vendor": "Google",
+    "fetchArticle": true,
+    "detectResets": true
+  },
+  {
+    "id": "mistral-news",
+    "type": "rss",
+    "name": "Mistral News",
+    "url": "https://mistral.ai/news/rss",
+    "vendor": "Mistral",
+    "fetchArticle": true
+  },
+  {
+    "id": "qwen-blog",
+    "type": "rss",
+    "name": "Qwen Blog",
+    "url": "https://qwenlm.github.io/blog/index.xml",
+    "vendor": "Qwen",
+    "fetchArticle": true
+  },
   {
     "id": "claude-code-releases",
     "type": "rss",
@@ -111,13 +171,38 @@
     "id": "hn",
     "type": "hn",
     "name": "Hacker News 热门讨论",
-    "queries": ["Claude", "Codex", "Gemini", "ChatGPT", "OpenAI", "Anthropic", "DeepSeek", "Qwen", "rate limit"],
+    "queries": [
+      "Claude",
+      "Codex",
+      "Gemini",
+      "ChatGPT",
+      "OpenAI",
+      "Anthropic",
+      "DeepSeek",
+      "Qwen",
+      "rate limit"
+    ],
     "minPoints": 150,
     "days": 3,
-    "community": true
+    "community": true,
+    "detectResets": true
   },
-  { "id": "status-claude", "type": "status", "name": "Claude 状态页", "url": "https://status.claude.com/history.rss", "page": "https://status.claude.com", "vendor": "Anthropic" },
-  { "id": "status-openai", "type": "status", "name": "OpenAI 状态页", "url": "https://status.openai.com/history.rss", "page": "https://status.openai.com", "vendor": "OpenAI" },
+  {
+    "id": "status-claude",
+    "type": "status",
+    "name": "Claude 状态页",
+    "url": "https://status.claude.com/history.rss",
+    "page": "https://status.claude.com",
+    "vendor": "Anthropic"
+  },
+  {
+    "id": "status-openai",
+    "type": "status",
+    "name": "OpenAI 状态页",
+    "url": "https://status.openai.com/history.rss",
+    "page": "https://status.openai.com",
+    "vendor": "OpenAI"
+  },
   {
     "id": "status-google-cloud",
     "type": "status",

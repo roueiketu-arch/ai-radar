@@ -42,6 +42,7 @@ vendor：从给定列表中选；不确定时用 vendorHint，仍不确定用 Ot
 quotaReset（额度重置识别）：
 - 只有当内容明确说厂商"重置了用户的使用额度 / 速率限制 / usage limits / rate limits"时 isReset=true
 - 故障报告、额度政策调整、涨价降价、新的套餐 都不算重置
+- 软件更新日志里"修复额度显示/计时的 bug"（例如 "limit reported as reached after it had already reset"）、新增查看额度的功能、/reset 之类的命令，都不算重置
 - product 从给定的产品 ID 中选，无法对应时填 none；confidence 为 0–1；evidence 引用原文中的关键句（不超过 120 字），不是重置时填空字符串。`;
 
 function schema(productIds) {

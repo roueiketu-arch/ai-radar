@@ -53,6 +53,7 @@ const healthAlerts = [];
 const queuedNow = [];
 const resetEventsIn = [];
 const articleSources = new Set(allSources.filter((s) => s.fetchArticle).map((s) => s.id));
+const resetSources = new Set(allSources.filter((s) => s.detectResets).map((s) => s.id));
 
 const ageOk = (item, days) => !item.publishedAt || now - Date.parse(item.publishedAt) <= days * DAY;
 
@@ -197,7 +198,8 @@ function applyResult(it, r) {
     community: !!it.community,
   });
   const q = r.quotaReset;
-  if (q?.isReset && q.confidence >= settings.resetCandidateMinConfidence) {
+  // 只在可能发布重置公告的来源里识别（sources.json 里标了 detectResets 的）；更新日志里的 "reset" 多半是功能或 bug
+  if (q?.isReset && resetSources.has(it.sourceId) && q.confidence >= settings.resetCandidateMinConfidence) {
     newCandidates.push({
       id: sha(`${it.url}|${q.product}`),
       product: productIds.has(q.product) ? q.product : null,
