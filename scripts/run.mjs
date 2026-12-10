@@ -8,9 +8,9 @@
 //   node scripts/run.mjs --model=gemini-3.8-flash   临时换模型
 //   node scripts/run.mjs --only=openai-news,hn      只跑指定信息源
 import { rm, mkdir, writeFile } from 'node:fs/promises';
-import { FETCHERS } from './lib/sources.mjs';
+import { FETCHERS, fetchArticleText } from './lib/sources.mjs';
 import { enrichBatch, mockEnrich, VENDORS } from './lib/enrich.mjs';
-import { p, readJson, writeJson, loadDotEnv, parseArgs, mapLimit, sha, dayKey, DAY } from './lib/util.mjs';
+import { p, readJson, writeJson, loadDotEnv, parseArgs, mapLimit, sha, dayKey, sleep, DAY } from './lib/util.mjs';
 
 loadDotEnv();
 const args = parseArgs(process.argv.slice(2));
@@ -48,6 +48,8 @@ if (!apiKey && !dry) console.warn('⚠ 未设置 GEMINI_API_KEY：只抓取、�
 const statusOut = {};
 const healthAlerts = [];
 const queuedNow = [];
+const resetEventsIn = [];
+const articleSources = new Set(allSources.filter((s) => s.fetchArticle).map((s) => s.id));
 
 const ageOk = (item, days) => !item.publishedAt || now - Date.parse(item.publishedAt) <= days * DAY;
 
@@ -71,8 +73,18 @@ await mapLimit(sources, 4, async (src) => {
   }
 
   if (src.type === 'status') {
-    statusOut[src.vendor] = { name: src.name, page: src.page, items: items.slice(0, 8) };
+    // 同一厂商可以有多个状态源（例如 Google 的 Cloud + Workspace），合并成一张卡片
+    const v = (statusOut[src.vendor] ??= { name: src.vendorLabel || src.name, page: src.page, items: [], filtered: false });
+    if (src.page && !v.page) v.page = src.page;
+    if (src.filter) v.filtered = true;
+    v.items.push(...items);
     console.log(`✓ ${src.id}: ${items.length} 条状态`);
+    return;
+  }
+
+  if (src.type === 'reset-tracker') {
+    resetEventsIn.push(...items);
+    console.log(`✓ ${src.id}: ${items.length} 条重置记录`);
     return;
   }
 
@@ -107,6 +119,46 @@ await mapLimit(sources, 4, async (src) => {
   state.pending = [...byId.values()].sort((a, b) => (b.publishedAt || '').localeCompare(a.publishedAt || ''));
   const cap = backfillDays ? settings.pendingCapBackfill : settings.pendingCap;
   for (const dropped of state.pending.splice(cap)) state.seen[dropped.id] = { s: 'skip', t: now };
+}
+
+// 官方博客的 RSS 往往只有一句简介：对新入队的条目抓一次正文，AI 才能写出具体内容
+{
+  const queuedSet = new Set(queuedNow);
+  const need = state.pending.filter((it) => queuedSet.has(it.id) && articleSources.has(it.sourceId) && !it.articleFetched && it.url);
+  if (need.length) {
+    let ok = 0;
+    await mapLimit(need, 6, async (it) => {
+      const body = await fetchArticleText(it.url);
+      it.articleFetched = true;
+      if (body.length > (it.text || '').length) {
+        it.text = it.text && !body.includes(it.text.slice(0, 40)) ? `${it.text}\n${body}` : body;
+        ok++;
+      }
+    });
+    console.log(`… 抓取正文 ${ok}/${need.length} 篇`);
+  }
+}
+
+// ---------- 额度重置：同步追踪站的记录 ----------
+let newResetEvents = [];
+{
+  const productIds = new Set(resets.products.map((x) => x.id));
+  const known = new Set(resets.events.flatMap((e) => [e.trackerId, e.url, ...(e.alsoIds || [])]).filter(Boolean));
+  const GAP = 12 * 3600 * 1000; // 同一产品 12 小时内的多条公告视为同一次重置
+  for (const e of resetEventsIn.sort((a, b) => a.at.localeCompare(b.at))) {
+    if (!productIds.has(e.product) || known.has(e.trackerId) || (e.url && known.has(e.url))) continue;
+    const t = Date.parse(e.at);
+    const near = resets.events.find((x) => x.product === e.product && Math.abs(Date.parse(x.at) - t) < GAP);
+    known.add(e.trackerId);
+    if (near) {
+      (near.alsoIds ??= []).push(e.trackerId); // 记下来，避免下次重复判断
+      continue;
+    }
+    resets.events.push(e);
+    newResetEvents.push(e);
+  }
+  resets.events.sort((a, b) => b.at.localeCompare(a.at));
+  if (newResetEvents.length) console.log(`✓ 新增额度重置记录 ${newResetEvents.length} 条`);
 }
 
 // ---------- 2. AI 整理 ----------
@@ -188,14 +240,24 @@ await mapLimit(batches, settings.concurrency, async (batch, k) => {
     if (dry) res = mockEnrich(batch);
     while (!res) {
       usedModel = modelChain[modelIdx];
-      if (!usedModel) return; // 所有模型都不可用：这批留在队列里，下次再试（不计失败次数）
+      if (!usedModel) {
+        // 所有模型都拥堵：时间够就冷却 1 分钟后从主模型重新试；不够就留在队列等下次（不计失败次数）
+        if (Date.now() - aiStart + 90_000 > aiTimeLimit) return;
+        await sleep(60_000);
+        if (!modelChain[modelIdx]) {
+          modelIdx = 0;
+          console.warn(`… 冷却结束，重新尝试 ${modelChain[0]}`);
+        }
+        continue;
+      }
       try {
         res = await enrichBatch(batch, { apiKey, model: usedModel, thinkingLevel: levelFor(usedModel), products });
       } catch (e) {
-        if (!e.transient) throw e;
+        // 拥堵（503/429）或模型已下线（404）：换下一个模型，不算条目失败
+        if (!e.transient && !e.modelUnavailable) throw e;
         if (modelChain[modelIdx] === usedModel) {
           modelIdx++;
-          console.warn(`⚠ ${usedModel} 暂时不可用${modelChain[modelIdx] ? `，改用 ${modelChain[modelIdx]}` : '，备用模型也已用完，本次停止整理'}`);
+          console.warn(`⚠ ${usedModel} ${e.modelUnavailable ? '不可用（已下线或无权限）' : '暂时拥堵'}${modelChain[modelIdx] ? `，改用 ${modelChain[modelIdx]}` : '，备用模型也已用完'}`);
         }
       }
     }
@@ -256,11 +318,17 @@ state.pending = state.pending.filter((x) => !processed.has(x.id));
 }
 
 if (Object.keys(statusOut).length) {
+  for (const v of Object.values(statusOut)) {
+    v.items = v.items.sort((a, b) => (b.publishedAt || '').localeCompare(a.publishedAt || '')).slice(0, 8);
+  }
   const prev = await readJson(p('site/data/status.json'), { vendors: {} });
   await writeJson(p('site/data/status.json'), { updatedAt: nowIso, vendors: { ...prev.vendors, ...statusOut } });
 }
 
-const freshCandidates = newCandidates.filter((c) => !resets.candidates.some((x) => x.id === c.id));
+// AI 识别出的疑似重置：如果追踪站已有同产品 ±24 小时内的记录，就不再重复提醒
+const coveredByTracker = (c) =>
+  c.product && resets.events.some((e) => e.product === c.product && Math.abs(Date.parse(e.at) - Date.parse(c.publishedAt)) < DAY);
+const freshCandidates = newCandidates.filter((c) => !resets.candidates.some((x) => x.id === c.id) && !coveredByTracker(c));
 if (freshCandidates.length) {
   if (settings.autoConfirmResets) {
     for (const c of freshCandidates.filter((c) => c.product && c.confidence >= settings.autoConfirmMinConfidence)) {
@@ -269,7 +337,6 @@ if (freshCandidates.length) {
     }
   }
   resets.candidates.push(...freshCandidates);
-  await writeJson(p('site/data/resets.json'), resets);
   const md = [
     '检测到疑似"额度重置"的消息，请核对原文后确认或驳回：',
     '',
@@ -280,6 +347,7 @@ if (freshCandidates.length) {
   ].join('\n');
   await writeFile(p('out/new-candidates.md'), md);
 }
+await writeJson(p('site/data/resets.json'), resets);
 if (healthAlerts.length) {
   await writeFile(p('out/health-alerts.md'), ['以下信息源持续抓取失败，可能是网站改版或被限流：', '', ...healthAlerts].join('\n'));
 }

@@ -2,7 +2,19 @@
 // { id, sourceId, vendorHint, categoryHint, title, url, publishedAt, text, community }
 import { fetchText, fetchJson, htmlToText, decodeEntities, truncate, toIso, sha, mapLimit, DAY } from './util.mjs';
 
-const TEXT_LIMIT = 1800;
+const TEXT_LIMIT = 3000;
+const ARTICLE_LIMIT = 4000;
+
+/** 抓文章页正文（优先 <main>，其次 <article>），用于让 AI 写更具体的摘要；失败返回空字符串 */
+export async function fetchArticleText(url) {
+  try {
+    const html = await fetchText(url, { timeout: 20000 });
+    const block = (html.match(/<main[\s\S]*?<\/main>/i) || html.match(/<article[\s\S]*?<\/article>/i) || [''])[0];
+    return truncate(htmlToText(block), ARTICLE_LIMIT);
+  } catch {
+    return '';
+  }
+}
 
 // ---------- RSS / Atom ----------
 function tag(block, name) {
@@ -57,15 +69,45 @@ async function rss(src) {
 // ---------- 状态页（只展示，不走 AI） ----------
 async function status(src) {
   const xml = await fetchText(src.url);
-  return parseFeed(xml).map((x) => {
+  const filter = src.filter ? new RegExp(src.filter, 'i') : null;
+  const byTitle = new Map();
+  for (const x of parseFeed(xml)) {
     const body = htmlToText(x.html);
-    return {
-      title: x.title,
-      url: x.url.replace(/([^:/])\/{2,}/g, '$1/'),
+    if (filter && !filter.test(`${x.title}\n${body}`)) continue;
+    // Google 的订阅标题形如 "RESOLVED: **Title**\n实际标题\n**Description** …"
+    const prefix = (x.title.match(/^(RESOLVED|UPDATE|MITIGATED|INVESTIGATING)\s*:/i) || [])[1] || '';
+    const title = x.title.replace(/^\w+\s*:\s*/, '').replace(/\*\*Title\*\*\s*/i, '').trim().split('\n')[0];
+    const item = {
+      title,
+      url: (x.url || src.page || '').replace(/([^:/])\/{2,}/g, '$1/'),
       publishedAt: toIso(x.date),
-      resolved: /\bresolved\b/i.test(body) || /\bcompleted\b/i.test(body),
+      resolved: /resolved|mitigated/i.test(prefix) || /\bresolved\b/i.test(body) || /\bcompleted\b/i.test(body),
     };
-  });
+    const prev = byTitle.get(title); // 同一事件的多次更新只保留最新一条
+    if (!prev || (item.publishedAt || '') > (prev.publishedAt || '')) byTitle.set(title, item);
+  }
+  return [...byTitle.values()].sort((a, b) => (b.publishedAt || '').localeCompare(a.publishedAt || ''));
+}
+
+// ---------- 额度重置追踪（claude-resets.com 汇总了各家官方人员在 X 上的重置公告） ----------
+async function resetTracker(src) {
+  const data = await fetchJson(src.url);
+  const out = [];
+  for (const [provider, product] of Object.entries(src.providers)) {
+    for (const e of data.providers?.[provider]?.events || []) {
+      if (e.kind !== 'reset' || !e.date) continue;
+      out.push({
+        product,
+        at: toIso(e.date),
+        url: e.url || '',
+        note: truncate((e.note || '').replace(/\s+/g, ' ').trim(), 200),
+        scope: e.scope || '',
+        via: src.via,
+        trackerId: `${provider}:${e.id}`,
+      });
+    }
+  }
+  return out;
 }
 
 // ---------- OpenRouter 模型列表：新出现的模型 ID = 新模型上架 ----------
@@ -259,6 +301,7 @@ async function hn(src, ctx) {
 export const FETCHERS = {
   rss,
   status,
+  'reset-tracker': resetTracker,
   openrouter,
   huggingface,
   'html-links': htmlLinks,

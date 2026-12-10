@@ -153,16 +153,19 @@
         const gaps = events.slice(0, -1).map((e, i) => Date.parse(e.at) - Date.parse(events[i + 1].at));
         const avg = gaps.length ? gaps.reduce((a, b) => a + b, 0) / gaps.length : 0;
         const longest = gaps.length ? Math.max(...gaps, now - lastT) : 0;
+        const src = (e) => (e.url ? ` · <a href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">${/x\.com|twitter\.com/.test(e.url) ? '原帖' : '来源'}</a>` : '');
+        const scope = (e) => (e.scope && !/^(all|everyone)$/i.test(e.scope) ? `（${esc(e.scope)}）` : '');
         body = `<div class="clock-label">距上次全员重置</div>
           <div class="clock" data-since="${lastT}">${clockHtml(now - lastT)}</div>
           <dl class="facts">
-            <div><dt>上次</dt><dd>${esc(fmtDate(new Date(lastT)))}${last.url ? ` · <a href="${esc(safeUrl(last.url))}" target="_blank" rel="noopener">来源</a>` : ''}</dd></div>
+            <div><dt>上次</dt><dd>${esc(fmtDate(new Date(lastT)))}${scope(last)}${src(last)}</dd></div>
             <div><dt>累计</dt><dd>${events.length} 次${avg ? ` · 平均间隔 ${durText(avg)}` : ''}</dd></div>
             ${longest ? `<div><dt>最长</dt><dd>${durText(longest)}未重置</dd></div>` : ''}
           </dl>
-          ${events.length > 1 ? `<details class="history"><summary>历史记录</summary><ol>${events
-            .slice(0, 12)
-            .map((e) => `<li>${esc(fmtDate(new Date(e.at)))}${e.url ? ` · <a href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">来源</a>` : ''}${e.note ? ` · ${esc(e.note)}` : ''}</li>`)
+          ${last.note ? `<blockquote class="quote">${esc(last.note)}</blockquote>` : ''}
+          ${events.length > 1 ? `<details class="history"><summary>历史记录（${events.length}）</summary><ol>${events
+            .slice(0, 30)
+            .map((e) => `<li><b>${esc(fmtDate(new Date(e.at)))}</b>${scope(e)}${src(e)}${e.note ? `<br><span>${esc(e.note)}</span>` : ''}</li>`)
             .join('')}</ol></details>` : ''}`;
       }
       return `<article class="reset-card">${head}${body}
@@ -276,15 +279,22 @@
     const s = data.status;
     const grid = $('#status-grid');
     if (!s || !s.vendors || !Object.keys(s.vendors).length) { grid.innerHTML = '<p class="empty-state">暂无状态数据</p>'; return; }
+    const order = ['Anthropic', 'OpenAI', 'Google'];
     grid.innerHTML = Object.entries(s.vendors)
-      .map(([vendor, v]) => `<div class="status-card">
-        <h3>${esc(vendorName(vendor))}${v.page ? `<a href="${esc(safeUrl(v.page))}" target="_blank" rel="noopener">状态页 ↗</a>` : ''}</h3>
-        <ul>${(v.items || [])
-          .slice(0, 6)
-          .map((x) => `<li><span class="dot${x.resolved ? ' ok' : ''}" title="${x.resolved ? '已恢复' : '处理中'}"></span>
-            <div><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a>
-            <time>${x.publishedAt ? esc(fmtDate(new Date(x.publishedAt))) : ''}${x.resolved ? ' · 已恢复' : ' · 处理中'}</time></div></li>`)
-          .join('')}</ul></div>`)
+      .sort(([a], [b]) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99))
+      .map(([vendor, v]) => {
+        const items = (v.items || []).slice(0, 6);
+        const list = items.length
+          ? `<ul>${items
+              .map((x) => `<li><span class="dot${x.resolved ? ' ok' : ''}" title="${x.resolved ? '已恢复' : '处理中'}"></span>
+                <div><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a>
+                <time>${x.publishedAt ? esc(fmtDate(new Date(x.publishedAt))) : ''}${x.resolved ? ' · 已恢复' : ' · 处理中'}</time></div></li>`)
+              .join('')}</ul>`
+          : `<p class="status-empty"><span class="dot ok"></span>近期没有相关故障记录${v.page ? `，详情见<a href="${esc(safeUrl(v.page))}" target="_blank" rel="noopener">官方状态页</a>` : ''}</p>`;
+        return `<div class="status-card">
+          <h3>${esc(v.filtered ? v.name : vendorName(vendor))}${v.page ? `<a href="${esc(safeUrl(v.page))}" target="_blank" rel="noopener">状态页 ↗</a>` : ''}</h3>
+          ${list}</div>`;
+      })
       .join('');
   }
 

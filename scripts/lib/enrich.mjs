@@ -25,8 +25,13 @@ category：
 - tip：使用技巧、教程、最佳实践
 - other：其他
 
-titleZh：不超过 30 个汉字的中文标题。模型名、产品名、版本号保留英文原文。
-summaryZh：1–2 句、不超过 100 个汉字，讲清"是什么、对用户有什么影响"。只能依据输入内容，不得编造输入里没有的数字、日期或功能。信息不足时就写得简短。
+titleZh：不超过 30 个汉字的中文标题，直接点明发生了什么。模型名、产品名、版本号保留英文原文。
+summaryZh：2–4 句、80–200 个汉字，让读者不点原文也能明白具体内容。尽量写清：
+  1）具体发布/更新了什么：功能点、模型名、关键数字（价格、上下文长度、基准成绩、额度、版本号）；
+  2）谁能用、从什么时候、在哪里用（哪些套餐/地区/平台、是否测试版）；
+  3）对用户的实际影响或用法。
+  不要写"提升体验""更加强大"这类空话；软件版本更新要列出 2–3 个最重要的变化。
+  只能依据输入内容，不得编造输入里没有的数字、日期或功能；输入信息确实很少时可以写短一些。
 importance（1–5）：5 = 主流厂商旗舰模型发布、或影响大量用户的额度/价格变化；4 = 重要新功能或重要模型；3 = 一般更新；2 = 小更新；1 = 琐碎。
 vendor：从给定列表中选；不确定时用 vendorHint，仍不确定用 Other。
 
@@ -107,7 +112,7 @@ export function mockEnrich(items) {
         category: it.categoryHint || 'statement',
         vendor: VENDORS.includes(it.vendorHint) ? it.vendorHint : 'Other',
         titleZh: truncate(it.title, 60),
-        summaryZh: truncate((it.text || '').replace(/\s+/g, ' '), 90),
+        summaryZh: truncate((it.text || '').replace(/\s+/g, ' '), 180),
         importance: it.categoryHint === 'model' ? 4 : 3,
         quotaReset: resetLike
           ? { isReset: true, product: 'none', confidence: 0.6, evidence: truncate(it.title, 100) }

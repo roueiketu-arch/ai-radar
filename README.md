@@ -1,8 +1,8 @@
 # AI 雷达
 
-聚合各大 AI 厂商的**新模型发布、新功能、官方动态、使用技巧**，并给**额度重置**做计时：
-- 不定期的全员重置（Claude、Codex）显示"距上次重置多久"和历史记录
-- 固定周期的重置（Gemini API 免费层、Copilot）显示倒计时
+网站：https://ai-radar-4cd.pages.dev
+
+聚合各大 AI 厂商的**新模型发布、新功能、官方动态、使用技巧**，并给 **Claude / Codex / Gemini 的全员额度重置**计时：显示"距上次重置多久"、平均间隔和历史记录。重置记录自动同步自 [claude-resets.com](https://claude-resets.com)（它汇总了官方人员在 X 上的公告），每条都链接原帖。
 
 全部跑在免费服务上，唯一的花费是 Gemini API（用 Google AI Pro 每月送的 $10 赠金就够）。
 
@@ -56,7 +56,7 @@ git push -u origin main
 | Secret | `GEMINI_API_KEY` | 第 1 步的 key |
 | Secret | `CLOUDFLARE_API_TOKEN` | 第 3 步的 token |
 | Secret | `CLOUDFLARE_ACCOUNT_ID` | 第 3 步的 Account ID |
-| Variable | `CF_PAGES_PROJECT` | 你想要的项目名，决定网址 `<项目名>.pages.dev`（全局唯一，被占用就换一个） |
+| Variable | `CF_PAGES_PROJECT` | 项目名，决定网址 `<项目名>.pages.dev`。如果这个子域名已被别人占用，Cloudflare 会自动加后缀（本站就是 `ai-radar-4cd.pages.dev`），实际网址以 deploy 日志里的 "Successfully created" 那一行为准 |
 
 ### 5. 第一次运行
 1. 仓库 → Actions → **update** → Run workflow
@@ -84,7 +84,7 @@ npm run reset -- confirm <候选ID>
 npm run reset -- reject <候选ID>
 ```
 
-**自己看到了重置消息（比如员工在 X 上宣布的）**：
+**重置记录一般不用管**：每 30 分钟会从 claude-resets.com 同步一次。只有它漏掉、而你自己看到了重置消息时，才需要手动补记：
 
 ```bash
 npm run reset -- add codex 2026-12-01T10:00:00+08:00 https://x.com/... 备注
@@ -130,7 +130,8 @@ npm run update -- --only=openai-news --max-llm=8
 
 ## 已知限制
 
-- **官方人员在 X 上的发言没有接入**。X 的接口收费且不稳定，所以"员工宣布全员重置"这类消息主要靠你看到后手动记录，AI 只能从官方博客、更新日志、HN 里捕捉。
+- **官方人员在 X 上的发言没有直接接入**（X 的接口收费且不稳定）。额度重置靠 claude-resets.com 的汇总数据；如果这个第三方站点停更或改版，会收到"数据源异常"提醒，届时需要手动补记或换数据源。
+- Google 没有专门的 Gemini 故障订阅，服务状态里的 Google 卡片是从 Google Cloud / Workspace 状态订阅中筛出的 Gemini 相关故障，可能不全，卡片上附了 AI Studio 官方状态页链接。
 - Reddit 屏蔽了自动抓取，没有接入。
 - Anthropic 新闻页没有 RSS，是解析网页抓的；对方改版后可能失效，届时会收到异常提醒。
 - 中文摘要由 AI 生成，可能有误，页面上已注明以原文为准。

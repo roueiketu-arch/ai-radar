@@ -40,7 +40,12 @@ export async function generateJson({ apiKey, model, system, input, schema, think
         if (attempt < MAX_ATTEMPTS - 1) await sleep(wait);
         continue;
       }
-      if (!res.ok) throw Object.assign(new Error(`Gemini HTTP ${res.status}: ${(await res.text()).slice(0, 500)}`), { fatal: true });
+      if (!res.ok) {
+        const msg = (await res.text()).slice(0, 500);
+        // 404 / "model not found / no longer available"：这个模型用不了，调用方应换模型而不是重试
+        const modelUnavailable = res.status === 404 || /model[\s\S]{0,80}(not found|no longer available|not supported)/i.test(msg);
+        throw Object.assign(new Error(`Gemini HTTP ${res.status}: ${msg}`), { fatal: true, modelUnavailable });
+      }
       json = await res.json();
     } catch (e) {
       if (e.fatal) throw e;

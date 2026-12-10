@@ -1,10 +1,9 @@
 {
   "siteName": "AI 雷达",
   "model": "gemini-3.1-flash-lite",
-  "fallbackModels": ["gemini-3.5-flash-lite", "gemini-2.5-flash-lite"],
+  "fallbackModels": ["gemini-3.5-flash-lite", "gemini-3.6-flash"],
   "thinkingLevel": {
     "default": "minimal",
-    "gemini-2.5-flash-lite": "off",
     "gemini-3.8-flash": "low",
     "gemini-4-hydrogen": "low",
     "gemini-3.6-flash": "minimal",
@@ -13,7 +12,6 @@
   "pricesPerMillionUsd": {
     "gemini-3.1-flash-lite": [0.25, 1.5],
     "gemini-3.5-flash-lite": [0.3, 2.5],
-    "gemini-2.5-flash-lite": [0.1, 0.4],
     "gemini-3.8-flash": [1.5, 7.5],
     "gemini-4-hydrogen": [1.5, 7.5],
     "gemini-3.6-flash": [1.5, 7.5]
@@ -22,7 +20,7 @@
   "concurrency": 2,
   "aiMinutesPerRun": 10,
   "aiMinutesPerRunBackfill": 35,
-  "maxLlmItemsPerRun": 80,
+  "maxLlmItemsPerRun": 120,
   "pendingCap": 600,
   "pendingCapBackfill": 3000,
   "dailyTokenBudget": 2000000,

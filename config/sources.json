@@ -30,7 +30,15 @@
     },
     "exclude": "gguf|awq|gptq|fp8|fp4|int4|int8|mlx|bnb|4bit|8bit|quant|eagle|draft|-base$"
   },
-  { "id": "openai-news", "type": "rss", "name": "OpenAI News", "url": "https://openai.com/news/rss.xml", "vendor": "OpenAI" },
+  {
+    "id": "reset-tracker",
+    "type": "reset-tracker",
+    "name": "额度重置追踪（claude-resets.com）",
+    "url": "https://claude-resets.com/data/resets.json",
+    "via": "claude-resets.com",
+    "providers": { "claude": "claude", "codex": "codex", "gemini": "gemini" }
+  },
+  { "id": "openai-news", "type": "rss", "name": "OpenAI News", "url": "https://openai.com/news/rss.xml", "vendor": "OpenAI", "fetchArticle": true },
   {
     "id": "anthropic-news",
     "type": "html-links",
@@ -64,11 +72,11 @@
     "split": "markdown-bullets",
     "maxSections": 4
   },
-  { "id": "deepmind-blog", "type": "rss", "name": "Google DeepMind Blog", "url": "https://deepmind.google/blog/rss.xml", "vendor": "Google" },
-  { "id": "google-ai-blog", "type": "rss", "name": "Google AI Blog", "url": "https://blog.google/innovation-and-ai/technology/ai/rss/", "vendor": "Google" },
-  { "id": "google-dev-blog", "type": "rss", "name": "Google Developers Blog", "url": "https://developers.googleblog.com/feeds/posts/default/", "vendor": "Google" },
-  { "id": "mistral-news", "type": "rss", "name": "Mistral News", "url": "https://mistral.ai/news/rss", "vendor": "Mistral" },
-  { "id": "qwen-blog", "type": "rss", "name": "Qwen Blog", "url": "https://qwenlm.github.io/blog/index.xml", "vendor": "Qwen" },
+  { "id": "deepmind-blog", "type": "rss", "name": "Google DeepMind Blog", "url": "https://deepmind.google/blog/rss.xml", "vendor": "Google", "fetchArticle": true },
+  { "id": "google-ai-blog", "type": "rss", "name": "Google AI Blog", "url": "https://blog.google/innovation-and-ai/technology/ai/rss/", "vendor": "Google", "fetchArticle": true },
+  { "id": "google-dev-blog", "type": "rss", "name": "Google Developers Blog", "url": "https://developers.googleblog.com/feeds/posts/default/", "vendor": "Google", "fetchArticle": true },
+  { "id": "mistral-news", "type": "rss", "name": "Mistral News", "url": "https://mistral.ai/news/rss", "vendor": "Mistral", "fetchArticle": true },
+  { "id": "qwen-blog", "type": "rss", "name": "Qwen Blog", "url": "https://qwenlm.github.io/blog/index.xml", "vendor": "Qwen", "fetchArticle": true },
   {
     "id": "claude-code-releases",
     "type": "rss",
@@ -109,5 +117,25 @@
     "community": true
   },
   { "id": "status-claude", "type": "status", "name": "Claude 状态页", "url": "https://status.claude.com/history.rss", "page": "https://status.claude.com", "vendor": "Anthropic" },
-  { "id": "status-openai", "type": "status", "name": "OpenAI 状态页", "url": "https://status.openai.com/history.rss", "page": "https://status.openai.com", "vendor": "OpenAI" }
+  { "id": "status-openai", "type": "status", "name": "OpenAI 状态页", "url": "https://status.openai.com/history.rss", "page": "https://status.openai.com", "vendor": "OpenAI" },
+  {
+    "id": "status-google-cloud",
+    "type": "status",
+    "name": "Google Cloud 状态页（只看 Gemini 相关）",
+    "vendorLabel": "Google（Gemini）",
+    "url": "https://status.cloud.google.com/en/feed.atom",
+    "page": "https://aistudio.google.com/status",
+    "filter": "Gemini|Vertex AI|Generative AI|AI Studio",
+    "vendor": "Google"
+  },
+  {
+    "id": "status-google-workspace",
+    "type": "status",
+    "name": "Google Workspace 状态页（只看 Gemini 相关）",
+    "vendorLabel": "Google（Gemini）",
+    "url": "https://www.google.com/appsstatus/dashboard/en/feed.atom",
+    "page": "https://aistudio.google.com/status",
+    "filter": "Gemini|NotebookLM",
+    "vendor": "Google"
+  }
 ]
