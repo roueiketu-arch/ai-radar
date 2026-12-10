@@ -63,9 +63,15 @@ const contactLinks = [
   C.x && `<a href="${esc(C.x)}" target="_blank" rel="noopener">X</a>`,
   C.telegram && `<a href="${esc(C.telegram)}" target="_blank" rel="noopener">Telegram</a>`,
 ].filter(Boolean);
-const analytics = S.analytics?.cloudflareToken
-  ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='${JSON.stringify({ token: S.analytics.cloudflareToken })}'></script>`
-  : '';
+const analytics = [
+  S.analytics?.cloudflareToken &&
+    `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='${JSON.stringify({ token: S.analytics.cloudflareToken })}'></script>`,
+  // 搜索引擎站长平台的所有权验证码（Google Search Console / Bing Webmaster Tools 的"HTML 标记"验证方式）
+  S.verification?.google && `<meta name="google-site-verification" content="${esc(S.verification.google)}">`,
+  S.verification?.bing && `<meta name="msvalidate.01" content="${esc(S.verification.bing)}">`,
+]
+  .filter(Boolean)
+  .join('\n  ');
 
 function headTags({ title, desc, path, type = 'website' }) {
   const url = `${SITE}${path}`;
