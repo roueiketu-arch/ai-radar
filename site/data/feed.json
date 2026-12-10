@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "claude-code-releases:e66b1a06064a",
+      "source": "claude-code-releases",
+      "sourceName": "Claude Code Releases",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude Code v2.1.345发布",
+      "summary": "Claude Code v2.1.345带来多项重磅更新。新增工作流恢复功能，支持全屏模式Shift键选中文本，并优化了模型自动切换机制（如遇到加密分析内容时自动降级模型）。此外，针对企业用户增加了Workforce Identity与Entra ID登录支持，并增强了MCP工具的稳定性和插件管理体验。",
+      "originalTitle": "Claude Code v2.1.345",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "publishedAt": "2026-12-10T22:04:55.000Z",
+      "importance": 4,
+      "community": false
+    },
+    {
       "id": "google-dev-blog:ee18bbf92c7c",
       "source": "google-dev-blog",
       "sourceName": "Google Developers Blog",
@@ -597,6 +611,20 @@
       "title": "自托管 Claude Managed Agents 支持暂停代理",
       "summary": "自托管的 Claude Managed Agents 现已支持暂停代理功能。通过单个请求即可中断代理正在运行的会话并拒绝新工作，直到取消暂停为止，不过暂停期间部分工作仍可继续。",
       "originalTitle": "Pausing agents in self-hosted Claude Managed Agents",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "importance": 3,
+      "community": false
+    },
+    {
+      "id": "claude-release-notes:December 9, 2026:30b0e227d4d6",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude Enterprise安全中心正式结束测试",
+      "summary": "Claude Enterprise的安全中心功能现已正式结束Beta测试阶段。企业用户现在可以通过Compliance API访问更完善的安全态势监控功能，为组织管理提供更强的合规性保障。",
+      "originalTitle": "Security center out of beta",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
       "publishedAt": "2026-12-09T12:00:00.000Z",
       "importance": 3,
@@ -14659,5 +14687,5 @@
       "community": false
     }
   ],
-  "updatedAt": "2026-12-10T21:17:48.580Z"
+  "updatedAt": "2026-12-10T22:17:38.866Z"
 }
