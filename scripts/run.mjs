@@ -9,7 +9,7 @@
 //   node scripts/run.mjs --only=openai-news,hn      只跑指定信息源
 import { rm, mkdir, writeFile } from 'node:fs/promises';
 import { FETCHERS, fetchArticleText } from './lib/sources.mjs';
-import { enrichBatch, mockEnrich, VENDORS } from './lib/enrich.mjs';
+import { enrichBatch, mockEnrich, VENDORS, CATEGORIES, providerOf } from './lib/enrich.mjs';
 import { p, readJson, writeJson, loadDotEnv, parseArgs, mapLimit, sha, dayKey, sleep, DAY } from './lib/util.mjs';
 
 loadDotEnv();
@@ -32,8 +32,10 @@ const model = (args.model && args.model !== true ? args.model : process.env.MODE
 const levelFor = (m) => settings.thinkingLevel[m] ?? settings.thinkingLevel.default;
 const thinkingLevel = levelFor(model);
 // 主模型拥堵（503/429）时依次换用备用模型
-const modelChain = [model, ...(settings.fallbackModels || []).filter((m) => m !== model)];
-const apiKey = process.env.GEMINI_API_KEY;
+const keys = { gemini: process.env.GEMINI_API_KEY, deepseek: process.env.DEEPSEEK_API_KEY };
+// 只保留配了 key 的服务商的模型（例如没设 DEEPSEEK_API_KEY 时，DeepSeek 备用自动跳过）
+const modelChain = [model, ...(settings.fallbackModels || []).filter((m) => m !== model)].filter((m) => keys[providerOf(m)]);
+const apiKey = keys.gemini || keys.deepseek;
 const dry = !!args.dry;
 const only = typeof args.only === 'string' ? new Set(args.only.split(',')) : null;
 const sources = allSources.filter((s) => !s.disabled && (!only || only.has(s.id)));
@@ -42,7 +44,8 @@ await rm(p('out'), { recursive: true, force: true });
 await mkdir(p('out'), { recursive: true });
 
 console.log(`▶ ${nowIso} 模型=${model}（思考=${thinkingLevel}） 回填=${backfillDays}天 ${dry ? '[dry 模拟]' : ''}`);
-if (!apiKey && !dry) console.warn('⚠ 未设置 GEMINI_API_KEY：只抓取、不整理，新条目会留在队列里等下次处理');
+if (!apiKey && !dry) console.warn('⚠ 未设置 GEMINI_API_KEY / DEEPSEEK_API_KEY：只抓取、不整理，新条目会留在队列里等下次处理');
+else if (!dry) console.log(`  可用模型顺序：${modelChain.join(' → ')}`);
 
 // ---------- 1. 抓取 ----------
 const statusOut = {};
@@ -184,7 +187,7 @@ function applyResult(it, r) {
     source: it.sourceId,
     sourceName: sourceName[it.sourceId],
     vendor: VENDORS.includes(r.vendor) ? r.vendor : it.vendorHint || 'Other',
-    category: r.category,
+    category: CATEGORIES.includes(r.category) ? r.category : it.categoryHint || 'other', // DeepSeek 不强制 schema，这里兜底
     title: r.titleZh || it.title,
     summary: r.summaryZh || '',
     originalTitle: it.title,
@@ -212,7 +215,7 @@ function applyResult(it, r) {
   return true;
 }
 
-const canCallAi = dry || !!apiKey;
+const canCallAi = dry || modelChain.length > 0;
 const work = canCallAi ? state.pending.slice(0, maxItems) : [];
 const batches = [];
 for (let i = 0; i < work.length; i += settings.batchSize) batches.push(work.slice(i, i + settings.batchSize));
@@ -253,7 +256,7 @@ await mapLimit(batches, settings.concurrency, async (batch, k) => {
         continue;
       }
       try {
-        res = await enrichBatch(batch, { apiKey, model: usedModel, thinkingLevel: levelFor(usedModel), products, deadline: hardDeadline });
+        res = await enrichBatch(batch, { apiKey: keys[providerOf(usedModel)], model: usedModel, thinkingLevel: levelFor(usedModel), products, deadline: hardDeadline });
       } catch (e) {
         if (e.deadline) {
           timeHit = true;

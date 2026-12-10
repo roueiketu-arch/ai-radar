@@ -122,7 +122,7 @@ npm run reset -- list
 |---|---|
 | 加 / 删信息源 | `config/sources.json` |
 | 加一个要计时的额度产品 | `site/data/resets.json` 的 `products`（`kind` 填 `adhoc` 或 `scheduled`） |
-| 换模型、每日 token 上限、每次最多处理几条 | `config/settings.json` |
+| 换模型、备用模型顺序、每日 token 上限、每次最多处理几条 | `config/settings.json`（`model`、`fallbackModels`） |
 | 网站名 | `config/settings.json` 的 `siteName`，以及 `site/index.html` 的标题 |
 | AI 的筛选和写作规则 | `scripts/lib/enrich.mjs` 里的提示词 |
 

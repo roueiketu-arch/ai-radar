@@ -37,6 +37,7 @@ jobs:
         run: node scripts/run.mjs
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           BACKFILL_DAYS: ${{ inputs.backfill_days || '0' }}
           MODEL_OVERRIDE: ${{ inputs.model }}
 

@@ -1,6 +1,10 @@
 // 用 AI 把抓到的原始条目整理成中文资讯：筛选、分类、写标题摘要、识别"额度重置"
-import { generateJson } from './gemini.mjs';
+import { generateJson as geminiJson } from './gemini.mjs';
+import { generateJson as deepseekJson } from './deepseek.mjs';
 import { truncate } from './util.mjs';
+
+/** 按模型名选择服务商：deepseek-* 走 DeepSeek，其余走 Gemini */
+export const providerOf = (model) => (model.startsWith('deepseek') ? 'deepseek' : 'gemini');
 
 export const CATEGORIES = ['model', 'feature', 'statement', 'tip', 'other'];
 export const VENDORS = [
@@ -90,6 +94,7 @@ export async function enrichBatch(items, { apiKey, model, thinkingLevel, product
     })),
   );
   const productText = products.map((p) => `${p.id}（${p.vendor} ${p.name}）`).join('；');
+  const generateJson = providerOf(model) === 'deepseek' ? deepseekJson : geminiJson;
   const { data, usage } = await generateJson({
     apiKey,
     model,

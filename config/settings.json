@@ -16,7 +16,7 @@
     "bing": ""
   },
   "model": "gemini-3.1-flash-lite",
-  "fallbackModels": ["gemini-3.5-flash-lite", "gemini-3.6-flash"],
+  "fallbackModels": ["gemini-3.5-flash-lite", "deepseek-flash", "gemini-3.6-flash"],
   "thinkingLevel": {
     "default": "minimal",
     "gemini-3.8-flash": "low",
@@ -29,6 +29,7 @@
     "gemini-3.5-flash-lite": [0.3, 2.5],
     "gemini-3.8-flash": [1.5, 7.5],
     "gemini-4-hydrogen": [1.5, 7.5],
+    "deepseek-flash": [0.28, 1.11],
     "gemini-3.6-flash": [1.5, 7.5]
   },
   "batchSize": 8,
