@@ -7729,6 +7729,20 @@
       "community": false
     },
     {
+      "id": "claude-release-notes:June 29, 2026:e1abf71fae88",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude 平台更新：取消 Claude Opus 4.6 极速模式",
+      "summary": "Anthropic 宣布从 2026 年 6 月 29 日起，正式取消 Claude Opus 4.6 的极速模式。发往该模型的 fast 速度请求将不再以极速运行或享受溢价定价，而是自动以标准速度和标准费率计费，且响应中会包含 usage.speed 字段报告实际速度。如需继续使用极速模式，用户可迁移至 Claude Opus 4.8。",
+      "originalTitle": "Claude 平台更新日志 June 29, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-06-29T12:00:00.000Z",
+      "importance": 3,
+      "community": false
+    },
+    {
       "id": "hf:deepseek-ai/DeepSeek-V4-Pro-DSpark",
       "source": "hf",
       "sourceName": "Hugging Face 开源权重",
@@ -9812,6 +9826,48 @@
       "url": "https://openai.com/index/introducing-b2b-signals",
       "publishedAt": "2026-05-06T00:00:00.000Z",
       "importance": 3,
+      "community": false
+    },
+    {
+      "id": "openrouter:openai/gpt-chat-latest",
+      "source": "openrouter",
+      "sourceName": "OpenRouter 模型列表",
+      "vendor": "OpenAI",
+      "category": "model",
+      "title": "OpenRouter 上架 GPT Chat Latest 模型",
+      "summary": "OpenRouter 上架 OpenAI 的 GPT Chat Latest 模型，该模型对应 chat-latest 稳定 API 别名，上下文长度达 400,000 tokens，输入价格为每百万 tokens 5.00 美元，输出价格为 30.00 美元。",
+      "originalTitle": "OpenAI: GPT Chat Latest（OpenRouter 上架）",
+      "url": "https://openrouter.ai/openai/gpt-chat-latest",
+      "publishedAt": "2026-05-05T16:56:52.000Z",
+      "importance": 3,
+      "community": false
+    },
+    {
+      "id": "gemini-changelog:May 5, 2026:5e36b4ed2938",
+      "source": "gemini-changelog",
+      "sourceName": "Gemini API 更新日志",
+      "vendor": "Google",
+      "category": "feature",
+      "title": "Google 升级 File Search 支持多模态检索",
+      "summary": "Google 更新 File Search 功能以支持多模态搜索，开发者现在可以使用 gemini-embedding-2 模型对图像进行原生嵌入和检索。基础元数据现已包含用于视觉引用的 media_id 和指示信息位置的 page_numbers。",
+      "originalTitle": "File Search",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "publishedAt": "2026-05-05T12:00:00.000Z",
+      "importance": 3,
+      "community": false
+    },
+    {
+      "id": "openai-news:e9800213f3cd",
+      "source": "openai-news",
+      "sourceName": "OpenAI News",
+      "vendor": "OpenAI",
+      "category": "model",
+      "title": "OpenAI 发布 GPT-5.5 Instant 模型",
+      "summary": "OpenAI 发布 GPT-5.5 Instant，作为 ChatGPT 的默认日常模型进行更新。该模型在医疗、法律和金融等高风险提示词上的幻觉率较 GPT-5.3 Instant 降低了 52.5%，并提升了图像上传分析、STEM 问题解答及网络搜索的能力。",
+      "originalTitle": "GPT-5.5 Instant: smarter, clearer, and more personalized",
+      "url": "https://openai.com/index/gpt-5-5-instant",
+      "publishedAt": "2026-05-05T10:00:00.000Z",
+      "importance": 5,
       "community": false
     },
     {
@@ -14449,5 +14505,5 @@
       "community": false
     }
   ],
-  "updatedAt": "2026-12-10T16:10:56.604Z"
+  "updatedAt": "2026-12-10T16:22:01.589Z"
 }

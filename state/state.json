@@ -337,8 +337,8 @@
       "t": 1796919056604
     },
     "openrouter:openai/gpt-chat-latest": {
-      "s": "q",
-      "t": 1796914246206
+      "s": "done",
+      "t": 1796919721589
     },
     "openrouter:x-ai/grok-4.3": {
       "s": "done",
@@ -2333,12 +2333,12 @@
       "t": 1796919056604
     },
     "openai-news:5b79476b1142": {
-      "s": "q",
-      "t": 1796914246206
+      "s": "drop",
+      "t": 1796919721589
     },
     "openai-news:1ae317c00ced": {
-      "s": "q",
-      "t": 1796914246206
+      "s": "drop",
+      "t": 1796919721589
     },
     "openai-news:adbd50c1b1db": {
       "s": "done",
@@ -2729,28 +2729,28 @@
       "t": 1796919056604
     },
     "openai-news:94a93b54a777": {
-      "s": "q",
-      "t": 1796914246206
+      "s": "drop",
+      "t": 1796919721589
     },
     "openai-news:a654fb66813e": {
-      "s": "q",
-      "t": 1796914246206
+      "s": "drop",
+      "t": 1796919721589
     },
     "openai-news:e9800213f3cd": {
-      "s": "q",
-      "t": 1796914246206
+      "s": "done",
+      "t": 1796919721589
     },
     "openai-news:76cbe027f6a8": {
-      "s": "q",
-      "t": 1796914246206
+      "s": "drop",
+      "t": 1796919721589
     },
     "openai-news:cc69235e023b": {
-      "s": "q",
-      "t": 1796914246206
+      "s": "drop",
+      "t": 1796919721589
     },
     "openai-news:c885d324429e": {
-      "s": "q",
-      "t": 1796914246206
+      "s": "drop",
+      "t": 1796919721589
     },
     "openai-news:9807ae0752f7": {
       "s": "drop",
@@ -6713,24 +6713,24 @@
       "t": 1796919056604
     },
     "hf:deepseek-ai/dflash_gemma4_12b_block7": {
-      "s": "q",
-      "t": 1796914246206
+      "s": "drop",
+      "t": 1796919721589
     },
     "hf:deepseek-ai/dflash_qwen3_14b_block7": {
-      "s": "q",
-      "t": 1796914246206
+      "s": "drop",
+      "t": 1796919721589
     },
     "hf:deepseek-ai/dflash_qwen3_8b_block7": {
-      "s": "q",
-      "t": 1796914246206
+      "s": "drop",
+      "t": 1796919721589
     },
     "hf:deepseek-ai/dflash_qwen3_4b_block7": {
-      "s": "q",
-      "t": 1796914246206
+      "s": "drop",
+      "t": 1796919721589
     },
     "hf:deepseek-ai/dspark_gemma4_12b_block7": {
-      "s": "q",
-      "t": 1796914246206
+      "s": "drop",
+      "t": 1796919721589
     },
     "hf:deepseek-ai/dspark_qwen3_14b_block7": {
       "s": "drop",
@@ -8101,8 +8101,8 @@
       "t": 1796919056604
     },
     "claude-release-notes:June 29, 2026:e1abf71fae88": {
-      "s": "q",
-      "t": 1796914246206
+      "s": "done",
+      "t": 1796919721589
     },
     "claude-release-notes:June 26, 2026:38e5e4bc84b6": {
       "s": "done",
@@ -8825,8 +8825,8 @@
       "t": 1796919056604
     },
     "gemini-changelog:May 5, 2026:5e36b4ed2938": {
-      "s": "q",
-      "t": 1796914246206
+      "s": "done",
+      "t": 1796919721589
     },
     "gemini-changelog:May 4, 2026:9f3dc3caac10": {
       "s": "done",
@@ -10905,353 +10905,152 @@
       "t": 1796918810876
     }
   },
-  "pending": [
-    {
-      "id": "claude-release-notes:June 29, 2026:e1abf71fae88",
-      "sourceId": "claude-release-notes",
-      "vendorHint": "Anthropic",
-      "categoryHint": "feature",
-      "title": "Claude 平台更新日志 June 29, 2026",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "publishedAt": "2026-06-29T12:00:00.000Z",
-      "text": "We’ve removed fast mode for Claude Opus 4.6. Requests to claude-opus-4-6 with speed: \"fast\" no longer run at fast speed or premium pricing: they run at standard speed, are billed at standard rates, and do not return an error. The response’s usage.speed field reports the speed used. To continue using fast mode, migrate to Claude Opus 4.8 . Read more in Fast mode model availability .",
-      "community": false,
-      "attempts": 1
-    },
-    {
-      "id": "openai-news:5b79476b1142",
-      "sourceId": "openai-news",
-      "vendorHint": "OpenAI",
-      "categoryHint": null,
-      "title": "Mapping Europe’s AI Workforce Opportunity",
-      "url": "https://openai.com/index/mapping-ai-jobs-transition-eu",
-      "publishedAt": "2026-06-29T07:00:00.000Z",
-      "text": "A new OpenAI report maps how AI could reshape jobs across the EU, highlighting which occupations may face automation, growth, or workflow changes.\nOpenAI June 29, 2026\nGlobal Affairs\nMapping Europe’s AI Workforce Opportunity\nHow the EU’s mix of occupations and institutions can shape where AI supports growth, redesigns work, and encourages adaptation\nRead the full report (opens in a new window)\nShare\nAI capabilities can cross borders quickly. Jobs do not change in such a frictionless way. Work is shaped by licensing systems, local institutions, and the practical realities of delivering care, education, justice, public services, and other forms of human support. These systems matter because they help determine if and how AI changes the labor market. What will AI’s labor market impact be? Where will the impacts be felt most and when? And how can we ensure that the AI transition works for everyone?\nThese are the questions at the center of OpenAI Economic Research's new report, The AI Jobs Transition Framework for the EU. The report extends the AI Jobs Transition Framework ⁠ (opens in a new window) , first developed for the United States in April 2026, to the European labor market. It uses the official European Skills, Competences, Qualifications and Occupations (“ESCO”) taxonomy, along with Eurostat employment data, to examine how AI capabilities may translate into different kinds of near-term occupational change across EU member states. Compared with the U.S., the EU has a smaller share of employment in occupations with higher near-term automation potential.\nThe framework identifies four transition archetypes: occupations that may grow with AI, occupations at higher automation potential, occupations likely to reorganize, and occupations with less immediate change. These categories are not employment forecasts. They are a planning map for where different kinds of adjustment pressure and opportunity may emerge.\nApplied to the EU, the framework suggests that AI may increase demand in some occupations, reduce labor needs in others, and reorganize many more:\nAbout 12% of employment is in occupations that may grow with AI as lower costs expand access or make more projects viable.\nAbout 14% is in occupations with relatively higher near-term automation potential .\nAnother 27% is in occupations likely to reorganize, where AI may change workflows and skill needs even when people remain central to delivery.\nThe remaining 47% is in occupations with less immediate change .\nThe report shows that country-level patterns vary across the EU. Luxembourg, Sweden, and the Netherlands have larger shares in occupations that may grow with AI. Germany, Greece, and Italy have larger employment shares in occupations classified as higher automation potential. These differences reflect differences in the occupational structure across countries.\nFor policymakers, employers, educators, and researchers, the practical implication is to anticipate change and plan for it at a more detailed level. Aggregate employment statistics will reveal major changes only after firms, workers, and institutions have already begun to adapt. Europe has strong occupation, training, vacancy, wage, and official statistical systems. Connecting those systems to measures of AI capability and workplace adoption could help identify where transition pressure and opportunity are emerging before the effects show up in headline labor-market data.\nThe European extension of the AI Jobs Transition Framework is best understood as a map for preparation – a way to ask more useful questions about how AI capability becomes economic change in specific occupations and specific institutional settings. Better evidence gives workers, firms, and policymakers more time to prepare.\nThe report also offers preliminary ideas for public and private institutions working on AI and jobs, including strengthening monitoring capabilities to track labor market change, or establishing national readiness plans to tailor interventions.\nOver the coming months, we will expand and build out these ideas through engagement with stakeholders at both national and EU levels…",
-      "community": false,
-      "attempts": 1,
-      "articleFetched": true
-    },
-    {
-      "id": "openai-news:1ae317c00ced",
-      "sourceId": "openai-news",
-      "vendorHint": "OpenAI",
-      "categoryHint": null,
-      "title": "HP Inc. launches Frontier strategic partnership with OpenAI",
-      "url": "https://openai.com/index/hp-frontier-partnership",
-      "publishedAt": "2026-06-28T17:00:00.000Z",
-      "text": "HP Inc. scales its OpenAI Frontier partnership to deploy AI across customer experiences, software development, and enterprise operations.\nOpenAI June 28, 2026\nCompany\nHP Inc. launches Frontier strategic partnership with OpenAI\nShare\nFrom pilot wins to enterprise deployment From pilot wins to enterprise deployment\nFrontier as a connective layer\nBuilding an AI-driven operating model\nFrom pilot wins to enterprise deployment\nFrontier as a connective layer\nBuilding an AI-driven operating model\nEnterprise transformation rarely starts all at once. More often, it begins when small teams prove a new way of working is possible. That was the case with HP Inc., which just announced it will scale activation of its OpenAI Frontier strategic partnership, following a series of successful pilots across different areas.\nThe strategic partnership extends how HP is deploying frontier capabilities to help its global efforts to enhance customer-facing experiences and accelerate transformation across its operations. Once scaled, the strategic partnership will focus on deploying AI across the organization in areas ranging from customer and partner-facing solutions and experiences, customer telemetry insights and reporting, employee productivity, and software development.\nAs soon as HP began testing OpenAI Frontier in February 2026, the company started exploring different ways it can use the platform. Early signs of success arrived quickly.\nOne engineer used OpenAI models to move through 122 pull requests across 43 projects in a matter of weeks. A security team used these models to remediate several software bugs in a day, work they estimated could otherwise have taken up to a month.\nAs pilot usage deepened, it also became clearer how the tools powered by OpenAI could move from experiment to daily workflows. For enterprise teams, time often disappears as code moves through tests, reviews, security checks, and handoffs across tools and sprint plans. At HP, OpenAI tools helped compress that time into a faster, more collaborative rhythm. “It has been an amazing tool, and I am using it daily,” said one HP engineer.\nFrom pilot wins to enterprise deployment\nThat growing utility across its test cases started to show how these individual wins could become part of a repeatable system HP could scale across the enterprise. Early successes also included HP teams finding immediate value in OpenAI APIs and tools like ChatGPT and Codex inside real everyday work, proving where AI could compress time, reduce friction, and improve execution.\nFrontier will play a critical role in the next phase. As HP expands from pilots to a broader portfolio of agents and AI workflows built across OpenAI tools, the company is using Frontier as a unified platform to understand what is running, what context each system can use, how actions are governed, and how outcomes are evaluated. Frontier gives HP the operating model for that motion: connecting access, context, deployment, and evaluation as the work moves from pilots toward production.\nFrontier as a connective layer\nFor a company as complex and distributed as HP, agents need to know which context to trust, which tools they can access, what actions they are allowed to take, and how their outputs will be evaluated over time.\nThat connective layer under Frontier is already taking shape across several HP workstreams:\nPricing, partner, store, and customer support workflows: HP’s channel ecosystem is a major platform opportunity with more than 80% of its business flowing through partners, and 100,000+ partners using the Partner Portal globally. Frontier will help HP create a more consistent self-service layer across store, partner, chat, and voice experiences, giving customers and partners faster ways to get answers, complete routine workflows, and move toward resolution or conversion. For partners, AI agents can provide always-on guidance across program navigation, business information, and various aspects of partner operations management, shortening information-to-action times, improving satisfaction, and reducing manual load.\nWorkforce Experience Platform (WXP) and devi…",
-      "community": false,
-      "attempts": 1,
-      "articleFetched": true
-    },
-    {
-      "id": "hf:deepseek-ai/dflash_gemma4_12b_block7",
-      "sourceId": "hf",
-      "vendorHint": "DeepSeek",
-      "categoryHint": "model",
-      "title": "deepseek-ai/dflash_gemma4_12b_block7（Hugging Face 开源权重）",
-      "url": "https://huggingface.co/deepseek-ai/dflash_gemma4_12b_block7",
-      "publishedAt": "2026-06-28T12:33:24.000Z",
-      "text": "类型：未知\n标签：safetensors, gemma4_text, region:us",
-      "community": false,
-      "attempts": 1
-    },
-    {
-      "id": "hf:deepseek-ai/dflash_qwen3_14b_block7",
-      "sourceId": "hf",
-      "vendorHint": "DeepSeek",
-      "categoryHint": "model",
-      "title": "deepseek-ai/dflash_qwen3_14b_block7（Hugging Face 开源权重）",
-      "url": "https://huggingface.co/deepseek-ai/dflash_qwen3_14b_block7",
-      "publishedAt": "2026-06-28T12:31:30.000Z",
-      "text": "类型：未知\n标签：safetensors, qwen3, region:us",
-      "community": false,
-      "attempts": 1
-    },
-    {
-      "id": "hf:deepseek-ai/dflash_qwen3_8b_block7",
-      "sourceId": "hf",
-      "vendorHint": "DeepSeek",
-      "categoryHint": "model",
-      "title": "deepseek-ai/dflash_qwen3_8b_block7（Hugging Face 开源权重）",
-      "url": "https://huggingface.co/deepseek-ai/dflash_qwen3_8b_block7",
-      "publishedAt": "2026-06-28T12:30:07.000Z",
-      "text": "类型：未知\n标签：safetensors, qwen3, region:us",
-      "community": false,
-      "attempts": 1
-    },
-    {
-      "id": "hf:deepseek-ai/dflash_qwen3_4b_block7",
-      "sourceId": "hf",
-      "vendorHint": "DeepSeek",
-      "categoryHint": "model",
-      "title": "deepseek-ai/dflash_qwen3_4b_block7（Hugging Face 开源权重）",
-      "url": "https://huggingface.co/deepseek-ai/dflash_qwen3_4b_block7",
-      "publishedAt": "2026-06-28T12:29:12.000Z",
-      "text": "类型：未知\n标签：safetensors, qwen3, region:us",
-      "community": false,
-      "attempts": 1
-    },
-    {
-      "id": "hf:deepseek-ai/dspark_gemma4_12b_block7",
-      "sourceId": "hf",
-      "vendorHint": "DeepSeek",
-      "categoryHint": "model",
-      "title": "deepseek-ai/dspark_gemma4_12b_block7（Hugging Face 开源权重）",
-      "url": "https://huggingface.co/deepseek-ai/dspark_gemma4_12b_block7",
-      "publishedAt": "2026-06-28T12:27:36.000Z",
-      "text": "类型：未知\n标签：safetensors, gemma4_text, region:us",
-      "community": false,
-      "attempts": 1
-    },
-    {
-      "id": "openai-news:94a93b54a777",
-      "sourceId": "openai-news",
-      "vendorHint": "OpenAI",
-      "categoryHint": null,
-      "title": "Singular Bank helps bankers move fast with ChatGPT and Codex",
-      "url": "https://openai.com/index/singular-bank",
-      "publishedAt": "2026-05-06T00:00:00.000Z",
-      "text": "Singular Bank built Singularity, an internal assistant using ChatGPT and Codex to help bankers save 60–90 minutes daily on meeting prep, portfolio analysis, and follow-up.\nOpenAI May 6, 2026\nSingular Bank helps bankers move fast with ChatGPT and Codex\nSingular Bank built an internal assistant that analyzes portfolios, recommends next actions in real time, and saves bankers 60–90 minutes per day.\nExplore ChatGPT Business (opens in a new window)\nCompany size: SMB\nRegion: Europe & UK\nIndustry: Finance\nProducts: ChatGPT, Codex\nResults\n60–90 min\nTime saved per banker per day\nResults\n<1 min\nPrep needed for client meeting\nShare\nFrom fragmented data to instant decisions From fragmented data to instant decisions\nSaving 90 minutes a day\nGreater impact in every interaction\nFrom fragmented data to instant decisions\nSaving 90 minutes a day\nGreater impact in every interaction\nSingular Bank, a private bank based in Madrid, built Singularity—an internal assistant powered by ChatGPT and Codex—that helps bankers analyze portfolios in real time, prepare for meetings, and generate compliant follow-up communications. Across the team, bankers save 60–90 minutes per day and spend more time advising clients instead of preparing materials.\nWith less time spent searching for information and preparing materials, bankers can focus on what matters most: understanding the client, building relationships, and delivering value.\n“I used to prepare every meeting well in advance. Now I can analyze the portfolio in real time and focus on the client conversation.” —Juan José Guerrero, Singular Private Banker\nFrom fragmented data to instant decisions\nBefore Singularity, analyzing a client portfolio meant working across systems: pulling positions, reconciling data manually, and assembling a coherent view ahead of a meeting. That process could take significant preparation time and had to be repeated for every client.\nWith Singularity, bankers can immediately see what matters in a portfolio. The system flags things like concentration risk, elevated exposure, or portfolio imbalance.\nSingularity also recommends actions like reducing concentration, locking in gains, or rebalancing toward a more stable portfolio.\nInstead of spending meetings reviewing data, bankers can focus on advising clients and discussing next steps.\n“Instead of reviewing data, the banker is leading the conversation,” explains Javier Marín, CEO of Singular Bank. “They can say: you’re up 38% overall, but with a high concentration in a few positions—the next step is to protect what you’ve gained. The conversation becomes less operational and more focused on what to do next and how to add value.”\nAfter each meeting, Singularity helps bankers draft personalized follow-up communications and identify next actions. Because it’s integrated into the bank’s core systems, every output is captured and structured, improving traceability and making reporting more reliable.\nMeeting Prep\nTechnical Overviews\nDocument Retrieval\nMeeting Notes\nScheduling\n“The future of private banking is not built on products alone, but on applied intelligence. Our goal is for every banker to deliver the best possible advice in real time, with complete, traceable, and actionable information. Singularity does not replace the banker—it enhances their judgment, proximity, and impact on the client.” —Javier Marín, CEO of Singular Bank\nSaving 90 minutes a day\nAcross the team, bankers are saving 60 to 90 minutes per day with Singularity. The impact comes from speeding up a number of repeated, everyday tasks:\nMeeting preparation: ~20 minutes → under 1 minute\nCall reports: 15–20 minutes → under 30 seconds\nInvestment arguments: 10–15 minutes → ~20 seconds\nClient communications: 5–10 minutes → under 30 seconds\nThe system is also used heavily in practice. In a 30-day period, bankers executed more than 3,500 operations, averaging around 120 per day across 19 different workflows.\nBecause outputs are generated from approved data sources and structured workflows, the bank reports more consistent communications and improved traceability for regulatory reporting. This allows bankers to move faster without compromising regu…",
-      "community": false,
-      "attempts": 1,
-      "articleFetched": true
-    },
-    {
-      "id": "openrouter:openai/gpt-chat-latest",
-      "sourceId": "openrouter",
-      "vendorHint": "OpenAI",
-      "categoryHint": "model",
-      "title": "OpenAI: GPT Chat Latest（OpenRouter 上架）",
-      "url": "https://openrouter.ai/openai/gpt-chat-latest",
-      "publishedAt": "2026-05-05T16:56:52.000Z",
-      "text": "GPT Chat Latest points to OpenAI's stable API alias `chat-latest` that always resolves to the latest Instant chat model used in ChatGPT. As OpenAI rolls out new Instant model updates...\n上下文 400000 tokens\n输入 $5.00/M，输出 $30.00/M",
-      "community": false,
-      "attempts": 1
-    },
-    {
-      "id": "gemini-changelog:May 5, 2026:5e36b4ed2938",
-      "sourceId": "gemini-changelog",
-      "vendorHint": "Google",
-      "categoryHint": "feature",
-      "title": "File Search",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog",
-      "publishedAt": "2026-05-05T12:00:00.000Z",
-      "text": "Updated File Search to support multimodal search. You can now natively embed and search through images using the gemini-embedding-2 model. Grounding metadata now includes media_id for visual citations and page_numbers that indicate where information is found. To learn more, see the File Search guide.",
-      "community": false,
-      "attempts": 1
-    },
-    {
-      "id": "openai-news:a654fb66813e",
-      "sourceId": "openai-news",
-      "vendorHint": "OpenAI",
-      "categoryHint": null,
-      "title": "Unlocking large scale AI training networks with MRC (Multipath Reliable Connection)",
-      "url": "https://openai.com/index/mrc-supercomputer-networking",
-      "publishedAt": "2026-05-05T10:00:00.000Z",
-      "text": "OpenAI introduces MRC (Multipath Reliable Connection), a new supercomputer networking protocol released via OCP to improve resilience and performance in large-scale AI training clusters.\nOpenAI May 5, 2026\nEngineering\nSupercomputer networking to accelerate large scale AI training\nShare\nWhy networks needed a new design Why networks needed a new design\nOur answer: MRC\nThe foundation: Multi-plane networks\nMRC’s shift: Spraying packets across hundreds of paths\nReplacing dynamic routing with source routing\nStargate supercomputer built by Oracle Cloud Infrastructure (OCI) in Abilene, Texas\nWhat this looks like in production\nKey improvements\nOpening the protocol\nWhy networks needed a new design\nOur answer: MRC\nThe foundation: Multi-plane networks\nMRC’s shift: Spraying packets across hundreds of paths\nReplacing dynamic routing with source routing\nStargate supercomputer built by Oracle Cloud Infrastructure (OCI) in Abilene, Texas\nWhat this looks like in production\nKey improvements\nOpening the protocol\nFrontier model training depends on reliable supercomputer networks that can quickly move data between GPUs. To make this faster and more efficient, OpenAI has partnered with AMD, Broadcom, Intel, Microsoft, and NVIDIA to develop MRC (Multipath Reliable Connection): a novel protocol that improves GPU networking performance and resilience in large training clusters. We released MRC today ⁠ (opens in a new window) through the Open Compute Project (OCP) to enable the broader industry to use it.\nWith more than 900M people using ChatGPT every week, our systems are becoming core infrastructure for AI, helping people and businesses around the world build with increasingly capable models. Prior to the inception of Stargate ⁠ , we co-developed, brought up, and maintained our first three generations of supercomputers with great care and close collaboration with our partners over the span of a few years. This invaluable experience informed our strong belief that, to efficiently use compute at the scale of Stargate and succeed in our mission, we need to rethink and drastically reduce complexity in every layer of the stack – including network design.\nPublishing the MRC specification is part of OpenAI’s overall compute strategy: shared standards in key infrastructure layers can help scale AI systems more efficiently, reliably, and across a broader partner ecosystem. In this post, we’ll cover the design of MRC, including: i) how it enables us to build multi-plane high-speed networks to create redundancy to ride out network failures, while using fewer components and less power ii) how MRC’s adaptive packet spraying virtually eliminates core congestion and iii) how our deployments use static source routing to bypass failures and eliminate whole classes of routing failure. In concert, these benefits allow us to deliver better models to everyone faster.\nWhy networks needed a new design\nWhen training large AI models, a single step can involve many millions of data transfers. One transfer arriving late can ripple through the entire job, potentially causing GPUs to sit idle. Network congestion, link, and device failures are the most common sources of delay and jitter in transfers.\nThese problems get more frequent, and harder to solve, as the size of the cluster increases. This makes networking technology a key part of the design of Stargate.\nTo enable the current scale of Stargate supercomputers, we faced two key networking challenges. First, whenever possible, we should minimize the possibility of network congestion. There are unavoidable bottlenecks, such as two GPUs sending to the same destination at the same time. But outside of these cases, we should avoid congestion through design.\nSecond, we need to minimize the effect of network failures on the training job itself. At large enough scale, even the best network will have a constant background level of link and switch failures. Previously, a single failure would often cause a training job to crash, forcing a restart from a saved checkpoint, or stall progress for many seconds while the network recomputed routes. Such interruptions are costly in both GPU cycles and time. With synchronous pre…",
-      "community": false,
-      "attempts": 1,
-      "articleFetched": true
-    },
-    {
-      "id": "openai-news:e9800213f3cd",
-      "sourceId": "openai-news",
-      "vendorHint": "OpenAI",
-      "categoryHint": null,
-      "title": "GPT-5.5 Instant: smarter, clearer, and more personalized",
-      "url": "https://openai.com/index/gpt-5-5-instant",
-      "publishedAt": "2026-05-05T10:00:00.000Z",
-      "text": "GPT-5.5 Instant updates ChatGPT’s default model with smarter, more accurate answers, reduced hallucinations, and improved personalization controls.\nOpenAI May 5, 2026\nProduct Release\nGPT‑5.5 Instant: smarter, clearer, and more personalized\nTry on ChatGPT (opens in a new window)\nShare\nSmarter, more accurate answers with less to sort through Smarter, more accurate answers with less to sort through\nMore personalized responses and controls\nAvailability\nSmarter, more accurate answers with less to sort through\nMore personalized responses and controls\nAvailability\nUpdate on June 9, 2026: Personalization improvements are now rolling out to ChatGPT Go & Free. Responses on the Free tier will draw from a reduced set of past chats.\nWe’re updating ChatGPT’s default model, available to everyone, to be smarter and more accurate , with clearer, more concise answers that feel better tailored to you.\nBecause Instant is the daily driver for hundreds of millions of people, small improvements make a big difference. This update makes everyday interactions more useful and more enjoyable: stronger and tighter answers across subject areas, a more natural conversational tone, and better use of the context you’ve already shared when personalization can help.\nSmarter, more accurate answers with less to sort through\nInstant is now more dependable, with significant improvements in factuality across the board and the largest gains in domains where accuracy matters most. In internal evaluations, GPT‑5.5 Instant produced 52.5% fewer hallucinated claims than GPT‑5.3 Instant on high-stakes prompts covering areas like medicine, law, and finance. It also reduced inaccurate claims by 37.3% on especially challenging conversations users had flagged for factual errors.\nGPT‑5.5 Instant is a generally smarter model that’s more capable across everyday tasks , including improvements in analyzing photo and image uploads, answering STEM-related questions, and deciding when to use web search to provide a more useful answer.\nGPT-5.3 Instant\nlook okay?\nYes - this is clean and correct.\nYou handled the key steps properly:\n- Squared both sides\n- Expanded and rearranged correctly\n- Factored to get: x = 3 or x = − 2\nx = 3 \\quad \\text{or} \\quad x = -2\nx = 3 or x = − 2\nAnd most importantly, you checked the domain condition :\n- Since x + 7 ≥ 0\n\\sqrt{x+7} \\ge 0\nx + 7 ​ ≥ 0 the right side, x − 1\nx - 1\nx − 1 must also satisfy x − 1 ≥ 0 ⇒ x ≥ 1\nx - 1 \\ge 0 \\quad \\Rightarrow \\quad x \\ge 1\nx − 1 ≥ 0 ⇒ x ≥ 1\nSo:\n- x = − 2 x = -2 x = − 2 gets rejected because it makes x − 1 x - 1 x − 1 negative.\n- x = 3 x = 3 x = 3 is the only candidate left.\nIf you plug back in:\n3 + 7 = 10 , 3 − 1 = 2\n\\sqrt{3+7} = \\sqrt{10}, \\qquad 3 - 1 = 2\n3 + 7 ​ = 10 ​ , 3 − 1 = 2\nOops - this is actually worth catching: that does not match.\nLet’s check carefully:\n3 + 7 = 10 ≠ 2\n\\sqrt{3+7} = \\sqrt{10} \\ne 2\n3 + 7 ​ = 10 ​  = 2\nSo something is off. The algebra step is fine, but the original equation is not satisfied by x = 3 x=3 x = 3 .\nLet’s test both candidates explicitly:\n- x = 3 : 10 ≠ 2\nx=3:\\quad \\sqrt{10} \\ne 2\nx = 3 : 10 ​  = 2\n- x = − 2 : 5 ≠ − 3\nx=-2:\\quad \\sqrt{5} \\ne -3\nx = − 2 : 5 ​  = − 3\nSo x = − 2 x=-2 x = − 2 is also invalid anyway.\nConclusion: no real solution.\nWhat happened is that squaring introduced extraneous solutions , and both got eliminated when checked.\nSo your process is strong, but the final step needs one more thing:\n👉 always plug back into the original equation, not just rely on domain logic.\nFinal answer:\nNo real solution\n\\text{No real solution}\nNo real solution\nGPT-5.5 Instant\nlook okay?\nYes - this is correct.\nYou:\n- squared both sides correctly,\n- expanded properly,\n- factored correctly,\n- and checked the domain restriction at the end.\nThe only tiny improvement: instead of saying \" x − 1 x-1 x − 1 must be positive,\" you could say:\nSince x + 7 ≥ 0 ,\n\\sqrt{x+7} \\ge 0,\nx + 7 ​ ≥ 0 , the right side x − 1\nx - 1\nx − 1 must also be nonnegative.\nSo x − 1 ≥ 0 ,\nx - 1 \\ge 0,\nx − 1 ≥ 0 , which eliminates x = − 2.\nx = -2.\nx = − 2.\nAnd checking:\n- x = 3 x=3 x = 3 : 10 = 2 \\sqrt{10} = 2 10 ​ = 2 - wait, actually this reveals a mistake.\nYour ori…",
-      "community": false,
-      "attempts": 1,
-      "articleFetched": true
-    },
-    {
-      "id": "openai-news:76cbe027f6a8",
-      "sourceId": "openai-news",
-      "vendorHint": "OpenAI",
-      "categoryHint": null,
-      "title": "GPT-5.5 Instant System Card",
-      "url": "https://openai.com/index/gpt-5-5-instant-system-card",
-      "publishedAt": "2026-05-05T10:00:00.000Z",
-      "text": "OpenAI May 5, 2026\nSafety and Alignment Publication\nGPT‑5.5 Instant System Card\nRead the System Card (opens in a new window)\nShare\nIntroduction\nGPT‑5.5 Instant is our latest Instant model, and explained in our blog ⁠ . The comprehensive safety mitigation approach for this model is similar to previous models in this series, but this is the first Instant model that we are treating as High capability in our Cybersecurity and Biological & Chemical Preparedness categories, and implementing appropriate safeguards.\nIn this card we also refer to GPT‑5.5 Instant as gpt-5.5-instant. Note that there is not a model named GPT‑5.4 Instant, and the main model to baseline against is GPT‑5.3 Instant. Additionally, we refer to GPT‑5.5 ⁠ (opens in a new window) as GPT‑5.5 Thinking to avoid confusion with the instant model.\nKeep reading\nView all\nPreventing violence-related harm in ChatGPT\nSafety and Alignment Dec 9, 2026\nHow we measure alignment\nSafety and Alignment Dec 3, 2026\nGPT-6 models demonstrate intrinsic protein-design capabilities\nScience Nov 24, 2026",
-      "community": false,
-      "attempts": 1,
-      "articleFetched": true
-    },
-    {
-      "id": "openai-news:cc69235e023b",
-      "sourceId": "openai-news",
-      "vendorHint": "OpenAI",
-      "categoryHint": null,
-      "title": "Advancing youth safety and wellbeing in EMEA",
-      "url": "https://openai.com/index/advancing-youth-safety-in-emea",
-      "publishedAt": "2026-05-05T00:00:00.000Z",
-      "text": "Explore OpenAI’s European Youth Safety Blueprint and EMEA Youth & Wellbeing Grants, advancing safe, responsible AI for teens, families, and educators.\nOpenAI May 5, 2026\nSafety and Alignment Global Affairs\nAdvancing youth safety and wellbeing in EMEA\nAnnouncing our European Youth Safety Blueprint and EMEA Youth & Wellbeing Grant recipients\nDownload the European Youth Safety Blueprint (opens in a new window)\nShare\nOur European Blueprint for Youth Safety Our European Blueprint for Youth Safety\nIntroducing our EMEA Youth & Wellbeing Grant recipients\nSupporting our broader youth safety work\nOur European Blueprint for Youth Safety\nIntroducing our EMEA Youth & Wellbeing Grant recipients\nSupporting our broader youth safety work\nToday, we are introducing our European Youth Safety Blueprint and the first recipients of our EMEA Youth & Wellbeing Grant. Both are part of our ongoing effort to help ensure young people can benefit from AI in ways that are age-appropriate and support their development and wellbeing.\nOur European Blueprint for Youth Safety\nTo ensure young people can fully benefit from AI, Europe needs an approach that is practical, evidence-led, and focused on how young people actually use AI. We are publishing our European Youth Safety Blueprint, which sets out five pillars for policymakers who want to strengthen protections for young people in the age of AI while preserving access to tools that support learning, creativity, and opportunity.\nThe Blueprint focuses on practical measures including responsible AI adoption in education, age-appropriate experiences supported by safeguards and privacy-preserving age assurance, under-18 safety policies to identify and mitigate risks, protections against manipulative or deceptive AI outputs, and common standards for accessible parental controls.\nThese are not the only answers, but we hope they are a useful contribution to ongoing efforts of getting this right.\n“Today’s young people will be the first generation to grow up with AI as part of everyday life, shaping how they learn, create, and prepare for the future. Getting this right matters and we look forward to working with European policymakers and civil society towards that goal.” Ann O’Leary, VP Global Policy, OpenAI\nIntroducing our EMEA Youth & Wellbeing Grant recipients\nAdvancing youth safety will take more than just policy recommendations. We will also support organisations working directly with young people, families, educators, and communities to better understand what safe and beneficial AI use looks like in practice.\nWe are excited to announce 12 recipients of our EMEA Youth & Wellbeing Grant . Launched in January , the program totalling €500,000 is intended to support NGOs and research organizations across Europe, the Middle East and Africa working on youth safety, wellbeing, and AI.\nThe chosen recipients are conducting practical work and independent research that will help define what safe, responsible AI looks like in the real world. This grant funding will support a range of projects, including critical youth wellbeing services, mental health support, improved AI literacy, age assurance research, and frontline resources for parents, educators, youth workers, and young people, including those in vulnerable communities.\nCentre for Information Policy Leadership: supporting research on AI-driven age estimation within broader age-assurance systems.\nEast Europe Foundation (UA): researching how teens in conflict-affected countries use AI for learning and mental health support.\ne-Enfance (FR): delivering youth wellbeing and digital literacy projects and training.\nFSM (DE): developing AI literacy tools for parents, teachers, and educators.\nLuma (KE): developing AI-powered e-tutor for young people in remote communities.\nMental Health Innovations (UK): evaluating chatbot-based signposting into crisis support services.\nOPEN (FR): extending ongoing NUAJE research into the impact of AI on youth people.\nOpen Source Association (JO): researching AI-assisted reporting systems for survivors of trafficking and gender-based violence.\nParent Zone (UK): delivering AI literacy support for…",
-      "community": false,
-      "attempts": 1,
-      "articleFetched": true
-    },
-    {
-      "id": "openai-news:c885d324429e",
-      "sourceId": "openai-news",
-      "vendorHint": "OpenAI",
-      "categoryHint": null,
-      "title": "New ways to buy ChatGPT ads",
-      "url": "https://openai.com/index/new-ways-to-buy-chatgpt-ads",
-      "publishedAt": "2026-05-05T00:00:00.000Z",
-      "text": "OpenAI expands ChatGPT ads with a beta self-serve Ads Manager, CPC bidding, and enhanced measurement tools—built to protect privacy and keep conversations separate from ads.\nOpenAI May 5, 2026\nProduct ChatGPT\nNew ways to buy ChatGPT ads\nWe’re expanding ChatGPT ads with new ways for advertisers to buy and manage campaigns—built around our ads principles.\nLearn more (opens in a new window)\nShare\nExpanding how businesses can buy ChatGPT ads Expanding how businesses can buy ChatGPT ads\nLaunching CPC bidding\nDeveloping more ways to measure results\nBuilding the ChatGPT ad platform\nExpanding how businesses can buy ChatGPT ads\nLaunching CPC bidding\nDeveloping more ways to measure results\nBuilding the ChatGPT ad platform\nWe’re taking the next step in our ChatGPT ads pilot by making it easier for businesses to participate while keeping the experience useful, private, and clearly separate from ChatGPT’s answers. Advertisers can now create ChatGPT ads through partners or a new beta self-serve Ads Manager. We’re also introducing cost-per-click (CPC) bidding and expanded measurement tools, giving businesses more flexible ways to buy, manage, and understand campaign performance without sharing conversations or personal details with advertisers. These updates make it easier for more businesses to participate and lay the groundwork for a broader ads platform built around how people use ChatGPT.\nExpanding how businesses can buy ChatGPT ads\nWe initially worked directly with a small group of advertisers to launch campaigns in ChatGPT. As we’ve expanded the pilot, we’ve broadened access through partners and are now introducing beta self-serve tools for advertisers.\nWe have been collaborating with leading agency partners including Dentsu, Omnicom, Publicis, and WPP to support businesses purchasing ChatGPT ads. We’ve also added technology partners such as Adobe, Criteo, Kargo, Pacvue, and StackAdapt, and will continue to invest in and expand our partner ecosystem.\nThrough these partners, advertisers can access ChatGPT ads through tools and processes they already use to grow their businesses. These partners help support campaign budgeting, bidding and advertising creative, while OpenAI’s ads system controls all delivery decisions.\nToday, we’re beginning to roll out a beta self-serve Ads Manager that allows advertisers to sign up and purchase ads directly to appear in ChatGPT.\nAds Manager makes it easier for companies of all sizes, from SMBs and startups to global brands, to grow their businesses via ChatGPT. Businesses can register as advertisers, add payment information, set budgets, bids and pacing, upload ads, launch and manage campaigns, and view performance in the portal.\nWe’re gradually opening Ads Manager to more businesses as we continue to test and refine the experience. Businesses interested in learning more can sign up for an account here ⁠ (opens in a new window) .\nLaunching CPC bidding\nIn the first phase of the pilot, advertisers could buy ChatGPT ads on a CPM (cost-per-mille impressions) basis, as a preliminary means to understand demand, delivery, and early performance in a new environment. Now, we’re adding cost-per-click (CPC) bidding so advertisers can align their spend more directly with the actions people take after seeing an ad.\nThat matters because many ChatGPT conversations are active and decision-oriented. People are often learning about a category, comparing options, or deciding what to do next. In those moments, a click can be a meaningful signal that an ad was relevant and helped someone move forward. Advertisers are only charged based on a click outcome.\nWe’ll continue to support CPM and CPC buying, and over time expect to support more ways for advertisers to bid and optimize for the outcomes they care about most.\nDeveloping more ways to measure results\nOne of the most requested capabilities during the ads pilot has been more robust measurement to help advertisers understand performance and what drives results.\nWe recently launched Conversions API and pixel-based measurement so advertisers can better understand what happens after someone engages with an ad, such as a purchase, lead, sign-up, o…",
-      "community": false,
-      "attempts": 1,
-      "articleFetched": true
-    }
-  ],
+  "pending": [],
   "sources": {
     "openrouter": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
       "lastCount": 221,
       "initialized": true
     },
     "hf": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
-      "lastCount": 263,
+      "lastCount": 115,
       "initialized": true
     },
     "reset-tracker": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
       "lastCount": 111
     },
     "openai-news": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
       "lastCount": 1455,
       "initialized": true
     },
     "anthropic-news": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
       "lastCount": 0,
       "initialized": true
     },
     "claude-release-notes": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
-      "lastCount": 203,
+      "lastCount": 16,
       "initialized": true
     },
     "gemini-changelog": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
-      "lastCount": 252,
+      "lastCount": 7,
       "initialized": true
     },
     "deepmind-blog": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
       "lastCount": 100,
       "initialized": true
     },
     "google-ai-blog": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
       "lastCount": 20,
       "initialized": true
     },
     "google-dev-blog": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
       "lastCount": 20,
       "initialized": true
     },
     "mistral-news": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
       "lastCount": 99,
       "initialized": true
     },
     "qwen-blog": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
       "lastCount": 44,
       "initialized": true
     },
     "claude-code-releases": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
       "lastCount": 10,
       "initialized": true
     },
     "codex-releases": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
       "lastCount": 1,
       "initialized": true
     },
     "gemini-cli-releases": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
       "lastCount": 2,
       "initialized": true
     },
     "hn": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
       "lastCount": 15,
       "initialized": true
     },
     "status-claude": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
       "lastCount": 22
     },
     "status-openai": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
       "lastCount": 99
     },
     "status-google-cloud": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
       "lastCount": 1
     },
     "status-google-workspace": {
       "failures": 0,
-      "lastSuccess": "2026-12-10T16:10:56.604Z",
+      "lastSuccess": "2026-12-10T16:22:01.589Z",
       "lastError": null,
       "lastCount": 0
     }
   },
   "usage": {
     "2026-12-10": {
-      "input": 967900,
-      "output": 175678,
+      "input": 977872,
+      "output": 178363,
       "thought": 0,
       "cached": 98939,
-      "calls": 173,
-      "costUsd": 0.5064755400000005
+      "calls": 175,
+      "costUsd": 0.5161796400000005
     }
   }
 }
