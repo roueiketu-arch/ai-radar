@@ -8,7 +8,7 @@ on:
     branches: [main]
     paths: ["site/**", "scripts/build.mjs", "config/settings.json"]
   schedule:
-    - cron: "7 */2 * * *"
+    - cron: "33 */2 * * *"
   workflow_dispatch:
 
 permissions:
@@ -35,7 +35,7 @@ jobs:
             echo "::warning::还没配置 Cloudflare（CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID / CF_PAGES_PROJECT），跳过发布"
             exit 0
           fi
-          if [ "$EVENT" = "schedule" ] && [ -z "$(git log --since='130 minutes ago' --format=%H -- site)" ]; then
+          if [ "$EVENT" = "schedule" ] && [ -z "$(git log --since='150 minutes ago' --format=%H -- site)" ]; then
             echo "skip=1" >> "$GITHUB_OUTPUT"
             echo "site/ 最近没有变化，跳过发布"
           fi

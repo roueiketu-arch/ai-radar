@@ -1,9 +1,10 @@
 name: update
 
 # 每 30 分钟抓取一次信息源，有新内容就提交到仓库（网站由 deploy 工作流发布）
+# 故意避开整点和半点：GitHub 在这些时刻定时任务最拥堵，可能被延迟甚至丢弃
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "17,47 * * * *"
   workflow_dispatch:
     inputs:
       backfill_days:
