@@ -1,0 +1,136 @@
+# AI 雷达
+
+聚合各大 AI 厂商的**新模型发布、新功能、官方动态、使用技巧**，并给**额度重置**做计时：
+- 不定期的全员重置（Claude、Codex）显示"距上次重置多久"和历史记录
+- 固定周期的重置（Gemini API 免费层、Copilot）显示倒计时
+
+全部跑在免费服务上，唯一的花费是 Gemini API（用 Google AI Pro 每月送的 $10 赠金就够）。
+
+## 怎么运转
+
+```
+GitHub Actions（每 30 分钟）
+  └─ scripts/run.mjs
+       1. 抓取 config/sources.json 里的信息源（RSS、GitHub Releases、OpenRouter、Hugging Face、更新日志页、HN、状态页）
+       2. 用"链接 + 内容"去重，只有新条目进入队列
+       3. 新条目按 8 条一批交给 Gemini：筛选、分类、写中文标题和摘要、识别"额度重置"
+       4. 写入 site/data/*.json 并提交到仓库
+       5. 发现疑似额度重置 / 信息源连续失败 → 自动开 GitHub issue 提醒你
+
+GitHub Actions（每 2 小时，有变化才发布）
+  └─ 把 site/ 发布到 Cloudflare Pages → https://<项目名>.pages.dev
+```
+
+网页是纯静态的（HTML + 原生 JS），倒计时和"距上次多久"都在浏览器里实时计算。
+
+## 你需要做的（一次性，约 15 分钟）
+
+### 1. Gemini API key
+1. 打开 [Google AI Studio → API 密钥](https://aistudio.google.com/apikey)
+2. 在**已绑定结算账号的那个项目**下创建 key（这样才会用到赠金，并且数据不会被拿去训练）
+3. 先复制下来，第 4 步要用。**不要发给任何人，也不要写进代码**
+
+### 2. GitHub 仓库
+新建一个**公开**仓库（公开仓库的 Actions 免费且不限时长），把本文件夹推上去：
+
+```bash
+git init -b main
+git add .
+git commit -m "init"
+git remote add origin https://github.com/<你的用户名>/ai-radar.git
+git push -u origin main
+```
+
+### 3. Cloudflare
+1. 注册 / 登录 [Cloudflare](https://dash.cloudflare.com)
+2. 首页右侧（或任意域名页右下角）找到 **Account ID**，复制
+3. 右上角头像 → My Profile → API Tokens → Create Token → Create Custom Token
+   - 权限：**Account → Cloudflare Pages → Edit**
+   - 创建后复制 token（只显示一次）
+
+### 4. 把密钥填进 GitHub
+仓库页面 → Settings → Secrets and variables → Actions：
+
+| 类型 | 名称 | 值 |
+|---|---|---|
+| Secret | `GEMINI_API_KEY` | 第 1 步的 key |
+| Secret | `CLOUDFLARE_API_TOKEN` | 第 3 步的 token |
+| Secret | `CLOUDFLARE_ACCOUNT_ID` | 第 3 步的 Account ID |
+| Variable | `CF_PAGES_PROJECT` | 你想要的项目名，决定网址 `<项目名>.pages.dev`（全局唯一，被占用就换一个） |
+
+### 5. 第一次运行
+1. 仓库 → Actions → **update** → Run workflow
+   - 想先补历史（推荐 12 月 31 日前做，3.8 Flash 年底前是半价）：回填天数填 `365`，模型填 `gemini-3.8-flash`，大约几美元
+   - 不回填就直接运行，会收录最近 10 天的内容
+2. 跑完后：Actions → **deploy** → Run workflow
+3. 打开 `https://<项目名>.pages.dev`
+
+之后全自动：每 30 分钟抓取，每 2 小时发布。
+
+### 6. 建议：设个预算提醒
+Google Cloud 控制台 → 结算 → 预算和提醒 → 每月 $10 时发邮件。程序如果出 bug（比如去重失效），会先悄悄消耗赠金，有提醒才能及时发现。
+
+## 日常维护
+
+**收到"疑似额度重置待确认"的 issue 时**：点开原文核对，然后二选一——
+- 在 GitHub 网页上直接编辑 `site/data/resets.json`：把那条候选的 `status` 改成 `confirmed`，并在 `events` 里加一条记录
+- 或者在本地运行命令后推送：
+
+```bash
+npm run reset -- confirm <候选ID>
+```
+
+```bash
+npm run reset -- reject <候选ID>
+```
+
+**自己看到了重置消息（比如员工在 X 上宣布的）**：
+
+```bash
+npm run reset -- add codex 2026-12-01T10:00:00+08:00 https://x.com/... 备注
+```
+
+```bash
+npm run reset -- list
+```
+
+推送后网站会立即重新发布。
+
+**收到"数据源异常"的 issue**：通常是对方网站改版或限流。不处理也不影响其他信息源；想修就改 `config/sources.json` 里对应的配置，或者加 `"disabled": true` 停用它。
+
+## 常改的配置
+
+| 想改什么 | 改哪里 |
+|---|---|
+| 加 / 删信息源 | `config/sources.json` |
+| 加一个要计时的额度产品 | `site/data/resets.json` 的 `products`（`kind` 填 `adhoc` 或 `scheduled`） |
+| 换模型、每日 token 上限、每次最多处理几条 | `config/settings.json` |
+| 网站名 | `config/settings.json` 的 `siteName`，以及 `site/index.html` 的标题 |
+| AI 的筛选和写作规则 | `scripts/lib/enrich.mjs` 里的提示词 |
+
+费用保护：`dailyTokenBudget`（默认每天 200 万 token）用完就停，剩下的条目下次再处理；队列最多积压 600 条。页面底部会显示本月估算费用。
+
+## 本地调试
+
+```bash
+npm run update:dry
+```
+
+```bash
+npm run dev
+```
+
+`update:dry` 不调用 AI，用原文代替摘要，方便看页面效果；它不会保存去重状态，但会改写 `site/data/`，**调试完别提交**（`git checkout site/data` 可还原）。
+
+想在本地用真实 AI 跑一次：把 `.env.example` 复制成 `.env`，填入你的 key，然后：
+
+```bash
+npm run update -- --only=openai-news --max-llm=8
+```
+
+## 已知限制
+
+- **官方人员在 X 上的发言没有接入**。X 的接口收费且不稳定，所以"员工宣布全员重置"这类消息主要靠你看到后手动记录，AI 只能从官方博客、更新日志、HN 里捕捉。
+- Reddit 屏蔽了自动抓取，没有接入。
+- Anthropic 新闻页没有 RSS，是解析网页抓的；对方改版后可能失效，届时会收到异常提醒。
+- 中文摘要由 AI 生成，可能有误，页面上已注明以原文为准。

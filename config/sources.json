@@ -1,0 +1,113 @@
+[
+  {
+    "id": "openrouter",
+    "type": "openrouter",
+    "name": "OpenRouter 模型列表",
+    "vendors": {
+      "openai": "OpenAI",
+      "anthropic": "Anthropic",
+      "google": "Google",
+      "deepseek": "DeepSeek",
+      "qwen": "Qwen",
+      "mistralai": "Mistral",
+      "moonshotai": "Moonshot",
+      "z-ai": "Zhipu",
+      "minimax": "MiniMax",
+      "x-ai": "xAI",
+      "meta-llama": "Meta"
+    }
+  },
+  {
+    "id": "hf",
+    "type": "huggingface",
+    "name": "Hugging Face 开源权重",
+    "orgs": {
+      "deepseek-ai": "DeepSeek",
+      "Qwen": "Qwen",
+      "moonshotai": "Moonshot",
+      "zai-org": "Zhipu",
+      "MiniMaxAI": "MiniMax"
+    },
+    "exclude": "gguf|awq|gptq|fp8|fp4|int4|int8|mlx|bnb|4bit|8bit|quant|eagle|draft|-base$"
+  },
+  { "id": "openai-news", "type": "rss", "name": "OpenAI News", "url": "https://openai.com/news/rss.xml", "vendor": "OpenAI" },
+  {
+    "id": "anthropic-news",
+    "type": "html-links",
+    "name": "Anthropic News",
+    "url": "https://www.anthropic.com/news",
+    "base": "https://www.anthropic.com",
+    "linkPattern": "^/news/[a-z0-9-]+$",
+    "excludePaths": ["/news/announcements", "/news/features", "/news/security", "/news/policy", "/news/product", "/news/research", "/news/societal-impacts", "/news/economic-futures"],
+    "vendor": "Anthropic",
+    "maxNew": 10
+  },
+  {
+    "id": "claude-release-notes",
+    "type": "dated-sections",
+    "name": "Claude 平台更新日志",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "vendor": "Anthropic",
+    "category": "feature",
+    "heading": "<h3[^>]*>\\s*((?:January|February|March|April|May|June|July|August|September|October|November|December) \\d{1,2}, \\d{4})\\s*</h3>",
+    "note": "<li[^>]*data-note-title=\"([^\"]+)\"[^>]*>([\\s\\S]*?)</li>",
+    "maxSections": 4
+  },
+  {
+    "id": "gemini-changelog",
+    "type": "dated-sections",
+    "name": "Gemini API 更新日志",
+    "url": "https://ai.google.dev/gemini-api/docs/changelog",
+    "vendor": "Google",
+    "category": "feature",
+    "heading": "## ((?:January|February|March|April|May|June|July|August|September|October|November|December) \\d{1,2}, \\d{4})\\s+\\{%",
+    "split": "markdown-bullets",
+    "maxSections": 4
+  },
+  { "id": "deepmind-blog", "type": "rss", "name": "Google DeepMind Blog", "url": "https://deepmind.google/blog/rss.xml", "vendor": "Google" },
+  { "id": "google-ai-blog", "type": "rss", "name": "Google AI Blog", "url": "https://blog.google/innovation-and-ai/technology/ai/rss/", "vendor": "Google" },
+  { "id": "google-dev-blog", "type": "rss", "name": "Google Developers Blog", "url": "https://developers.googleblog.com/feeds/posts/default/", "vendor": "Google" },
+  { "id": "mistral-news", "type": "rss", "name": "Mistral News", "url": "https://mistral.ai/news/rss", "vendor": "Mistral" },
+  { "id": "qwen-blog", "type": "rss", "name": "Qwen Blog", "url": "https://qwenlm.github.io/blog/index.xml", "vendor": "Qwen" },
+  {
+    "id": "claude-code-releases",
+    "type": "rss",
+    "name": "Claude Code Releases",
+    "url": "https://github.com/anthropics/claude-code/releases.atom",
+    "vendor": "Anthropic",
+    "category": "feature",
+    "label": "Claude Code",
+    "exclude": "alpha|beta|rc|nightly|preview"
+  },
+  {
+    "id": "codex-releases",
+    "type": "rss",
+    "name": "Codex CLI Releases",
+    "url": "https://github.com/openai/codex/releases.atom",
+    "vendor": "OpenAI",
+    "category": "feature",
+    "label": "Codex CLI",
+    "exclude": "alpha|beta|rc|nightly|preview"
+  },
+  {
+    "id": "gemini-cli-releases",
+    "type": "rss",
+    "name": "Gemini CLI Releases",
+    "url": "https://github.com/google-gemini/gemini-cli/releases.atom",
+    "vendor": "Google",
+    "category": "feature",
+    "label": "Gemini CLI",
+    "exclude": "alpha|beta|rc|nightly|preview"
+  },
+  {
+    "id": "hn",
+    "type": "hn",
+    "name": "Hacker News 热门讨论",
+    "queries": ["Claude", "Codex", "Gemini", "ChatGPT", "OpenAI", "Anthropic", "DeepSeek", "Qwen", "rate limit"],
+    "minPoints": 150,
+    "days": 3,
+    "community": true
+  },
+  { "id": "status-claude", "type": "status", "name": "Claude 状态页", "url": "https://status.claude.com/history.rss", "page": "https://status.claude.com", "vendor": "Anthropic" },
+  { "id": "status-openai", "type": "status", "name": "OpenAI 状态页", "url": "https://status.openai.com/history.rss", "page": "https://status.openai.com", "vendor": "OpenAI" }
+]

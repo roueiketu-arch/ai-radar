@@ -1,0 +1,17 @@
+{
+  "name": "ai-radar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI 厂商动态聚合站：新模型、新功能、官方动态、额度重置倒计时",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "update": "node scripts/run.mjs",
+    "update:dry": "node scripts/run.mjs --dry",
+    "backfill": "node scripts/run.mjs --backfill-days=365 --model=gemini-3.8-flash",
+    "reset": "node scripts/reset.mjs",
+    "dev": "node scripts/dev-server.mjs"
+  }
+}

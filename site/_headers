@@ -1,0 +1,9 @@
+/data/*
+  Cache-Control: public, max-age=60
+  Access-Control-Allow-Origin: *
+
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/
+  Cache-Control: public, max-age=0, must-revalidate

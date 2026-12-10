@@ -1,0 +1,63 @@
+name: deploy
+
+# 发布 site/ 到 Cloudflare Pages。
+# - 你手动推送代码或改了 resets.json：立即发布
+# - 定时数据更新：每 2 小时检查一次，有变化才发布（每月约 360 次以内）
+on:
+  push:
+    branches: [main]
+    paths: ["site/**"]
+  schedule:
+    - cron: "7 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 100
+
+      - name: 检查是否需要发布
+        id: check
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ] || [ -z "$PROJECT" ]; then
+            echo "skip=1" >> "$GITHUB_OUTPUT"
+            echo "::warning::还没配置 Cloudflare（CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID / CF_PAGES_PROJECT），跳过发布"
+            exit 0
+          fi
+          if [ "$EVENT" = "schedule" ] && [ -z "$(git log --since='130 minutes ago' --format=%H -- site)" ]; then
+            echo "skip=1" >> "$GITHUB_OUTPUT"
+            echo "site/ 最近没有变化，跳过发布"
+          fi
+        env:
+          EVENT: ${{ github.event_name }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PROJECT: ${{ vars.CF_PAGES_PROJECT }}
+
+      - uses: actions/setup-node@v5
+        if: steps.check.outputs.skip != '1'
+        with:
+          node-version: 24
+
+      - name: 发布到 Cloudflare Pages
+        if: steps.check.outputs.skip != '1'
+        run: |
+          if ! npx --yes wrangler@4 pages project list | grep -qw "$PROJECT"; then
+            npx --yes wrangler@4 pages project create "$PROJECT" --production-branch=main
+          fi
+          npx --yes wrangler@4 pages deploy site --project-name="$PROJECT" --branch=main --commit-dirty=true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PROJECT: ${{ vars.CF_PAGES_PROJECT }}

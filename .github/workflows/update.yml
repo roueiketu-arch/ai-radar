@@ -1,0 +1,67 @@
+name: update
+
+# 每 30 分钟抓取一次信息源，有新内容就提交到仓库（网站由 deploy 工作流发布）
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      backfill_days:
+        description: "回填过去多少天的历史内容（0 = 不回填）"
+        default: "0"
+      model:
+        description: "临时换模型（留空 = 用 config/settings.json 里的默认模型）"
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+
+      - name: 抓取并整理
+        run: node scripts/run.mjs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BACKFILL_DAYS: ${{ inputs.backfill_days || '0' }}
+          MODEL_OVERRIDE: ${{ inputs.model }}
+
+      - name: 提交数据
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data state
+          if git diff --cached --quiet; then
+            echo "没有变化"
+            exit 0
+          fi
+          git commit -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull --rebase --autostash && git push && break
+            sleep 5
+          done
+
+      - name: 疑似额度重置 → 开 issue 提醒
+        if: hashFiles('out/new-candidates.md') != ''
+        run: gh issue create --title "疑似额度重置待确认（$(date -u +%m-%d)）" --body-file out/new-candidates.md
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: 信息源持续失败 → 开 issue 提醒
+        if: hashFiles('out/health-alerts.md') != ''
+        run: gh issue create --title "数据源异常（$(date -u +%m-%d)）" --body-file out/health-alerts.md
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -1,0 +1,119 @@
+// 用 AI 把抓到的原始条目整理成中文资讯：筛选、分类、写标题摘要、识别"额度重置"
+import { generateJson } from './gemini.mjs';
+import { truncate } from './util.mjs';
+
+export const CATEGORIES = ['model', 'feature', 'statement', 'tip', 'other'];
+export const VENDORS = [
+  'OpenAI', 'Anthropic', 'Google', 'DeepSeek', 'Qwen', 'Mistral',
+  'Moonshot', 'Zhipu', 'MiniMax', 'xAI', 'Meta', 'Other',
+];
+
+const SYSTEM = `你是一个面向中文读者的 AI 行业资讯编辑，负责整理各大 AI 厂商的官方动态。
+你会收到一个 JSON 数组，每个元素是一条抓取到的原始信息（i 是编号）。对每一条输出一个结果，规则如下：
+
+keep（是否收录）：
+- 与 AI / 大模型 / AI 产品无关的内容 → false
+- 招聘、活动报名、纯营销软文、客户案例 → false
+- 软件版本更新里只有 bug 修复或很小改动 → false；有用户能感知的新功能 → true
+- community=true 的社区来源：只有实用技巧/教程，或明确提到厂商重置了用户额度时才收录，其余一律 false
+- 模型上架类（OpenRouter / Hugging Face）：主流厂商的新模型 → true；量化版、微调小变体、非文本主线的小工具 → false
+
+category：
+- model：新模型发布、新版本、开源权重、模型上架
+- feature：产品或 API 的新功能、更新、价格调整、额度/限制政策变化
+- statement：公司公告、官方观点、研究成果、政策、合作、人事
+- tip：使用技巧、教程、最佳实践
+- other：其他
+
+titleZh：不超过 30 个汉字的中文标题。模型名、产品名、版本号保留英文原文。
+summaryZh：1–2 句、不超过 100 个汉字，讲清"是什么、对用户有什么影响"。只能依据输入内容，不得编造输入里没有的数字、日期或功能。信息不足时就写得简短。
+importance（1–5）：5 = 主流厂商旗舰模型发布、或影响大量用户的额度/价格变化；4 = 重要新功能或重要模型；3 = 一般更新；2 = 小更新；1 = 琐碎。
+vendor：从给定列表中选；不确定时用 vendorHint，仍不确定用 Other。
+
+quotaReset（额度重置识别）：
+- 只有当内容明确说厂商"重置了用户的使用额度 / 速率限制 / usage limits / rate limits"时 isReset=true
+- 故障报告、额度政策调整、涨价降价、新的套餐 都不算重置
+- product 从给定的产品 ID 中选，无法对应时填 none；confidence 为 0–1；evidence 引用原文中的关键句（不超过 120 字），不是重置时填空字符串。`;
+
+function schema(productIds) {
+  return {
+    type: 'object',
+    properties: {
+      results: {
+        type: 'array',
+        items: {
+          type: 'object',
+          properties: {
+            i: { type: 'integer' },
+            keep: { type: 'boolean' },
+            category: { type: 'string', enum: CATEGORIES },
+            vendor: { type: 'string', enum: VENDORS },
+            titleZh: { type: 'string' },
+            summaryZh: { type: 'string' },
+            importance: { type: 'integer', minimum: 1, maximum: 5 },
+            quotaReset: {
+              type: 'object',
+              properties: {
+                isReset: { type: 'boolean' },
+                product: { type: 'string', enum: [...productIds, 'none'] },
+                confidence: { type: 'number' },
+                evidence: { type: 'string' },
+              },
+              required: ['isReset', 'product', 'confidence', 'evidence'],
+            },
+          },
+          required: ['i', 'keep', 'category', 'vendor', 'titleZh', 'summaryZh', 'importance', 'quotaReset'],
+        },
+      },
+    },
+    required: ['results'],
+  };
+}
+
+export async function enrichBatch(items, { apiKey, model, thinkingLevel, products }) {
+  const input = JSON.stringify(
+    items.map((it, i) => ({
+      i,
+      source: it.sourceId,
+      community: it.community,
+      vendorHint: it.vendorHint,
+      categoryHint: it.categoryHint,
+      title: it.title,
+      url: it.url,
+      date: it.publishedAt,
+      text: it.text,
+    })),
+  );
+  const productText = products.map((p) => `${p.id}（${p.vendor} ${p.name}）`).join('；');
+  const { data, usage } = await generateJson({
+    apiKey,
+    model,
+    thinkingLevel,
+    system: `${SYSTEM}\n\n可选产品 ID：${productText}\n可选 vendor：${VENDORS.join(', ')}`,
+    input,
+    schema: schema(products.map((p) => p.id)),
+  });
+  return { results: data.results || [], usage };
+}
+
+/** 不调用 AI 的模拟结果，用于本地调试页面和流程 */
+export function mockEnrich(items) {
+  return {
+    results: items.map((it, i) => {
+      const resetLike = /\breset\b/i.test(it.title + it.text) && /\b(limit|usage|quota)/i.test(it.title + it.text);
+      return {
+        i,
+        keep: !it.community || resetLike,
+        category: it.categoryHint || 'statement',
+        vendor: VENDORS.includes(it.vendorHint) ? it.vendorHint : 'Other',
+        titleZh: truncate(it.title, 60),
+        summaryZh: truncate((it.text || '').replace(/\s+/g, ' '), 90),
+        importance: it.categoryHint === 'model' ? 4 : 3,
+        quotaReset: resetLike
+          ? { isReset: true, product: 'none', confidence: 0.6, evidence: truncate(it.title, 100) }
+          : { isReset: false, product: 'none', confidence: 0, evidence: '' },
+      };
+    }),
+    usage: { input: 0, output: 0, thought: 0, cached: 0 },
+  };
+}

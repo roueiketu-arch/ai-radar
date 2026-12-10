@@ -1,0 +1,53 @@
+{
+  "products": [
+    {
+      "id": "claude",
+      "vendor": "Anthropic",
+      "name": "Claude 订阅额度",
+      "scope": "Pro / Max · 含 Claude Code",
+      "kind": "adhoc",
+      "note": "5 小时窗口和每周额度按账号各自起算，没有全站统一的重置时间；这里记录的是官方宣布的全员临时重置。"
+    },
+    {
+      "id": "codex",
+      "vendor": "OpenAI",
+      "name": "Codex 使用额度",
+      "scope": "ChatGPT 订阅 · Codex",
+      "kind": "adhoc",
+      "note": "同上，记录官方宣布的全员临时重置。"
+    },
+    {
+      "id": "gemini-api-free",
+      "vendor": "Google",
+      "name": "Gemini API 免费层",
+      "scope": "每日请求数（RPD）",
+      "kind": "scheduled",
+      "schedule": {
+        "type": "daily",
+        "time": "00:00",
+        "tz": "America/Los_Angeles"
+      },
+      "rule": "每天太平洋时间 0 点",
+      "note": "官方文档：RPD 配额在太平洋时间午夜重置。",
+      "source": "https://ai.google.dev/gemini-api/docs/rate-limits"
+    },
+    {
+      "id": "copilot-premium",
+      "vendor": "GitHub",
+      "name": "Copilot 高级请求",
+      "scope": "Premium requests 月度额度",
+      "kind": "scheduled",
+      "schedule": {
+        "type": "monthly",
+        "day": 1,
+        "time": "00:00",
+        "tz": "UTC"
+      },
+      "rule": "每月 1 日 00:00 UTC",
+      "note": "官方文档：每月 1 日 00:00:00 UTC 重置。",
+      "source": "https://docs.github.com/en/copilot/concepts/billing/copilot-requests"
+    }
+  ],
+  "events": [],
+  "candidates": []
+}
