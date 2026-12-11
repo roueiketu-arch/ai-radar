@@ -64,7 +64,12 @@ const VCOLOR = {
 };
 const INITIAL = { Anthropic: 'A', OpenAI: 'O', Google: 'G', DeepSeek: 'D', Qwen: 'Q', Mistral: 'M', Moonshot: 'K', Zhipu: 'Z', MiniMax: 'Mx', xAI: 'x', Meta: 'M', GitHub: 'GH', Other: '·' };
 const vcolor = (v) => VCOLOR[v] || VCOLOR.Other;
-const vlogo = (v) => `<span class="vlogo" style="--vc:${vcolor(v)}" aria-hidden="true">${esc(INITIAL[v] || String(v).slice(0, 1))}</span>`;
+// 图标来自 Simple Icons（CC0）；OpenAI、xAI、智谱不在图标库里，用首字母徽章
+const ICONS = { Anthropic: '/icons/anthropic.svg', Google: '/icons/google.svg', DeepSeek: '/icons/deepseek.svg', Qwen: '/icons/qwen.svg', Mistral: '/icons/mistral.svg', Moonshot: '/icons/moonshot.svg', MiniMax: '/icons/minimax.svg', Meta: '/icons/meta.svg', GitHub: '/icons/github.svg' };
+const vlogo = (v) =>
+  ICONS[v]
+    ? `<span class="vlogo img" style="--vc:${vcolor(v)};--icon:url(${ICONS[v]})" aria-hidden="true"><i></i></span>`
+    : `<span class="vlogo" style="--vc:${vcolor(v)}" aria-hidden="true">${esc(INITIAL[v] || String(v).slice(0, 1))}</span>`;
 const pname = (prod) => prod.name.replace(/\s*额度$/, '');
 const now = Date.now();
 const items = feed.items.map((x) => ({ ...x, category: catOf(x.category) }));
@@ -460,7 +465,7 @@ for (let i = 0; i < days.length; i++) {
     <h2>订阅</h2>
     <p><a href="/rss.xml">动态 RSS</a> · <a href="/resets.xml">额度重置 RSS</a> · <a href="/weekly.xml">周刊 RSS</a></p>
     <h2>免责声明</h2>
-    <p>本站为非官方聚合站，与各 AI 厂商无关联，厂商名称和标识仅用于标明信息来源。内容以官方原文为准，AI 生成的摘要可能有误。如有错误或需要删改的内容，请通过下方方式联系。</p>
+    <p>本站为非官方聚合站，与各 AI 厂商无关联，厂商名称和标识仅用于标明信息来源。厂商图标来自 <a href="https://simpleicons.org" target="_blank" rel="noopener">Simple Icons</a>（CC0），商标归各自公司所有。内容以官方原文为准，AI 生成的摘要可能有误。如有错误或需要删改的内容，请通过下方方式联系。</p>
     <h2>联系</h2>
     <p>${contactLinks.length ? contactLinks.join(' · ') : '暂未设置'}</p>`;
   await out('about/index.html', layout({ title: `关于 | ${NAME}`, desc: `${NAME}是什么、数据从哪来、如何联系。`, path: '/about/', body }));

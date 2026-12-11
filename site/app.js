@@ -29,7 +29,8 @@
   };
   const INITIAL = { Anthropic: 'A', OpenAI: 'O', Google: 'G', DeepSeek: 'D', Qwen: 'Q', Mistral: 'M', Moonshot: 'K', Zhipu: 'Z', MiniMax: 'Mx', xAI: 'x', Meta: 'M', GitHub: 'GH', Other: '·' };
   // 厂商图标：放在 /icons/<名字>.svg，配好后在这里登记；没登记的显示首字母徽章
-  const ICONS = {};
+  // 图标来自 Simple Icons（CC0）；OpenAI、xAI、智谱不在图标库里，用首字母徽章
+  const ICONS = { Anthropic: '/icons/anthropic.svg', Google: '/icons/google.svg', DeepSeek: '/icons/deepseek.svg', Qwen: '/icons/qwen.svg', Mistral: '/icons/mistral.svg', Moonshot: '/icons/moonshot.svg', MiniMax: '/icons/minimax.svg', Meta: '/icons/meta.svg', GitHub: '/icons/github.svg' };
   const vendorName = (v) => VENDOR[v] || v;
   const vcolor = (v) => VCOLOR[v] || VCOLOR.Other;
   const vlogo = (v, cls = '') =>

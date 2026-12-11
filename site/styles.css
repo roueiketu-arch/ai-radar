@@ -261,10 +261,10 @@ a.icon-btn { text-decoration: none; }
   flex: none; display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 6px;
   font: 800 10.5px/1 -apple-system, "Segoe UI", sans-serif; color: #fff; background: var(--vc, #8792a2);
 }
-.vlogo.img { background: none; }
-.vlogo.img i { width: 16px; height: 16px; background: var(--vc, var(--text)); -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
+.vlogo.img { background: color-mix(in srgb, var(--vc, #8792a2) 16%, transparent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--vc, #8792a2) 30%, transparent); }
+.vlogo.img i { width: 13px; height: 13px; background: var(--vc, var(--text)); -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
 .vlogo.lg { width: 26px; height: 26px; border-radius: 8px; font-size: 13px; }
-.vlogo.lg.img i { width: 22px; height: 22px; }
+.vlogo.lg.img i { width: 17px; height: 17px; }
 
 /* 右栏面板 */
 .side-col { display: grid; gap: 16px; position: sticky; top: 76px; }
