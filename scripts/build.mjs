@@ -202,7 +202,7 @@ const rowHtml = (x, { full = false } = {}) => {
   <time class="r-time" datetime="${esc(x.publishedAt)}" data-vendor="${esc(vname(x.vendor))}"><b>${p0.month}.${p0.day}</b><span>${p0.hour}:${p0.minute}</span></time>
   <span class="r-vendor">${vlogo(x.vendor)}<span>${esc(vname(x.vendor))}</span></span>
   <div class="r-main">
-    <h3 class="r-title"><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a>${x.importance >= 4 ? '<span class="badge hot">重要</span>' : ''}</h3>
+    <h3 class="r-title"><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a>${x.importance >= 5 || (x.importance >= 4 && (x.category === 'model' || x.category === 'quota')) ? '<span class="badge hot">重要</span>' : ''}</h3>
     ${x.summary ? `<p class="r-sum">${esc(x.summary)}</p>` : ''}
     ${full ? `<div class="it-src">${x.originalTitle && x.originalTitle !== x.title ? `${esc(x.originalTitle)} · ` : ''}${esc(x.sourceName || '')} · ${esc(domain(x.url))}</div>` : ''}
   </div>

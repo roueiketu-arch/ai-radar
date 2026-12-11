@@ -42,6 +42,7 @@
   const ui = { cat: 'all', vendor: 'all', important: false };
   let data = { feed: { items: [] }, resets: null, status: null, meta: null, digest: null };
   let items = []; // 动态 + 额度重置事件
+  let headlineId = null; // 今日头条，雷达上用橙色光圈标出
   let list = []; // 当前筛选结果
   let rendered = 0;
   const lastVisit = Number(store.get('lastVisit')) || 0;
@@ -177,6 +178,7 @@
     const pool = items.filter((x) => x.category !== 'status' && !x.synthetic);
     const recent = pool.filter((x) => within(x, 36 * 3600 * 1000));
     const pick = [...(recent.length ? recent : pool)].sort((a, b) => b.importance - a.importance || b.publishedAt.localeCompare(a.publishedAt))[0];
+    headlineId = pick?.id || null;
     const now = new Date();
     const wk = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'][now.getDay()];
     const launch = Date.parse(document.body.dataset.launch || '');
@@ -243,6 +245,7 @@
         <span class="g-name">${vlogo(p.vendor)}${esc(p.name.replace(/\s*额度$/, ''))}${avg && waited > avg ? '<small style="color:var(--accent)">· 超平均</small>' : ''}</span>
         <span class="g-num"${last ? ` data-since-days="${Date.parse(last.at)}"` : ''}>${last ? Math.floor(waited / DAY) : '—'}<small>天</small></span>
         <span class="g-bars" aria-hidden="true">${weeks.map((c) => `<i class="${c ? 'on' : ''}" style="height:${c ? 8 + Math.min(c, 3) * 7 : 3}px"></i>`).join('')}</span>
+        <span class="g-meta">${last ? `上次 ${new Date(last.at).getMonth() + 1}/${new Date(last.at).getDate()}${avg ? ` · 平均 ${Math.round(avg / DAY)} 天一次` : ''} · 共 ${ev.length} 次` : '暂无记录'}</span>
       </a>`;
     });
     const sv = data.status?.vendors || {};
@@ -254,6 +257,7 @@
       return `<li class="${cls}"><span class="dot ${down ? 'bad' : warn ? 'warn' : ''}"></span><span>${esc(STATUS_LABEL[v] || v)}</span><span>${down ? '故障中' : warn ? '24 小时内有波动' : '运行正常'}</span></li>`;
     });
     const n7 = items.filter((x) => within(x, 7 * DAY)).length;
+    const inc7 = Object.values(sv).reduce((n, v) => n + (v.items || []).filter((x) => x.publishedAt && now - Date.parse(x.publishedAt) < 7 * DAY).length, 0);
     el.innerHTML = `
       <div class="g-block g-resets-wrap">
         <div class="g-label"><b>额度重置</b><small>距上次全员重置</small><a href="/reset/">全部记录 →</a></div>
@@ -262,11 +266,12 @@
       <div class="g-block g-status">
         <div class="g-label"><b>服务状态</b><small>近 24 小时</small><a href="/status/">详情 →</a></div>
         <ul>${rows.join('') || '<li><span></span><span class="sub">暂无数据</span><span></span></li>'}</ul>
+        <p class="g-foot">近 7 天三家共 ${inc7} 起故障记录</p>
       </div>
       <a class="g-block g-signal" href="/radar/">
         <div class="g-label"><b>七天动态</b><small>近 14 天走势</small></div>
         <div class="g-num">${n7}<small>条</small></div>
-        ${spark14()}
+        <div class="spark-wrap">${spark14()}</div>
       </a>`;
   }
 
@@ -312,30 +317,111 @@
     if (ui.vendor !== 'all') tools.insertAdjacentHTML('afterbegin', `<button class="vchip" type="button" data-clear-vendor title="取消厂商筛选">${vlogo(ui.vendor)}${esc(vendorName(ui.vendor))}<b>×</b></button>`);
   }
 
-  function rowHtml(x) {
+  /** 用 Google 网页翻译打开原文的中文版（X 帖子、站内页面不适用） */
+  function translateUrl(u) {
+    try {
+      const x = new URL(u);
+      if (!/^https?:$/.test(x.protocol) || /(^|\.)(x|twitter)\.com$/.test(x.hostname) || x.hostname === location.hostname) return null;
+      const host = x.hostname.replace(/-/g, '--').replace(/\./g, '-');
+      const sp = new URLSearchParams(x.search);
+      sp.set('_x_tr_sl', 'auto'); sp.set('_x_tr_tl', 'zh-CN'); sp.set('_x_tr_hl', 'zh-CN');
+      return `https://${host}.translate.goog${x.pathname}?${sp}${x.hash}`;
+    } catch { return null; }
+  }
+
+  const CHEVRON = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  // 分级排版：重要 → 大标题 + 两行摘要；一般 → 标题 + 一行摘要；琐碎 → 只有一行标题
+  // 重要 = 5 分，或 4 分且是模型发布 / 额度与价格（读者最关心的两类）；AI 给 4 分偏多，全标重要就没有层次了
+const isMajor = (x) => !x.synthetic && (x.importance >= 5 || (x.importance >= 4 && (x.category === 'model' || x.category === 'quota')));
+  const tierOf = (x) => (isMajor(x) ? 't-major' : x.importance <= 2 ? 't-minor' : '');
+
+  function actionsHtml(x) {
+    const tr = translateUrl(x.url);
+    return `${tr ? `<a class="ghost-btn" href="${esc(tr)}" target="_blank" rel="noopener" title="用 Google 翻译打开原文的中文版">机翻阅读 ↗</a>` : ''}<a class="btn" href="${esc(linkOf(x.url))}" target="_blank" rel="noopener">阅读原文 ↗</a>`;
+  }
+
+  function rowHtml(x, i = 0) {
     const d = new Date(x.publishedAt);
     const isNew = lastVisit && Date.parse(x.publishedAt) > lastVisit;
     const showOrig = x.originalTitle && x.originalTitle !== x.title;
-    return `<article class="row cat-${esc(x.category)}" tabindex="0" data-id="${esc(x.id)}">
+    return `<article class="row cat-${esc(x.category)} ${tierOf(x)}" tabindex="0" data-id="${esc(x.id)}" style="--i:${i}">
       <time class="r-time" datetime="${esc(x.publishedAt)}" title="${esc(d.toLocaleString('zh-CN'))}" data-vendor="${esc(vendorName(x.vendor))}"><b>${pad(d.getMonth() + 1)}.${pad(d.getDate())}</b><span>${pad(d.getHours())}:${pad(d.getMinutes())}</span></time>
       <span class="r-vendor">${vlogo(x.vendor)}<span>${esc(vendorName(x.vendor))}</span></span>
       <div class="r-main">
-        <h3 class="r-title">${esc(x.title)}${isNew ? '<span class="badge new">NEW</span>' : ''}${x.importance >= 4 && !x.synthetic ? '<span class="badge hot">重要</span>' : ''}${x.community ? '<span class="badge com">社区</span>' : ''}</h3>
+        <h3 class="r-title">${esc(x.title)}${isNew ? '<span class="badge new">NEW</span>' : ''}${isMajor(x) ? '<span class="badge hot">重要</span>' : ''}${x.community ? '<span class="badge com">社区</span>' : ''}</h3>
         ${x.summary ? `<p class="r-sum">${esc(x.summary)}</p>` : ''}
         <div class="r-more"><div><div class="r-more-in">
           <span class="orig">${showOrig ? `${esc(x.originalTitle)} · ` : ''}${esc(x.sourceName || '')}${x.url ? ` · ${esc(domain(x.url) || '本站')}` : ''}</span>
-          <a class="btn" href="${esc(linkOf(x.url))}" target="_blank" rel="noopener">阅读原文 ↗</a>
+          <span class="r-actions">${actionsHtml(x)}</span>
         </div></div></div>
       </div>
       <span class="r-tag">${esc(CAT[x.category])}</span>
-      <a class="r-go" href="${esc(linkOf(x.url))}" target="_blank" rel="noopener" aria-label="打开原文">→</a>
+      <button class="r-go" type="button" aria-label="展开 / 收起">${CHEVRON}</button>
     </article>`;
   }
 
+  // 同一来源在 1 小时内连发 3 条以上（比如博客一次推送一批），合成一组，避免刷屏
+  let units = [];
+  function buildUnits(arr) {
+    const out = [];
+    for (let i = 0; i < arr.length; ) {
+      const x = arr[i];
+      let j = i + 1;
+      while (
+        j < arr.length && x.source && arr[j].source === x.source &&
+        Date.parse(arr[j - 1].publishedAt) - Date.parse(arr[j].publishedAt) <= 3600 * 1000 &&
+        sameDay(new Date(arr[j].publishedAt), new Date(x.publishedAt))
+      ) j++;
+      if (j - i >= 3) { out.push({ group: arr.slice(i, j) }); i = j; }
+      else { out.push({ item: x }); i++; }
+    }
+    return out;
+  }
+  const unitFirst = (u) => (u.item || u.group[0]);
+
+  function groupHtml(g, i) {
+    const x = g[0];
+    const cc = {};
+    for (const y of g) cc[y.category] = (cc[y.category] || 0) + 1;
+    const main = Object.entries(cc).sort((a, b) => b[1] - a[1])[0][0];
+    const d = new Date(x.publishedAt);
+    const hot = g.filter(isMajor).length;
+    return `<div class="row-group" data-gid="${esc(x.id)}" style="--i:${i}">
+      <div class="row group-head cat-${esc(main)}" tabindex="0">
+        <time class="r-time" data-vendor="${esc(vendorName(x.vendor))}"><b>${pad(d.getMonth() + 1)}.${pad(d.getDate())}</b><span>${pad(d.getHours())}:${pad(d.getMinutes())}</span></time>
+        <span class="r-vendor">${vlogo(x.vendor)}<span>${esc(vendorName(x.vendor))}</span></span>
+        <div class="r-main">
+          <h3 class="r-title">${esc(x.sourceName || vendorName(x.vendor))} 集中发布了 ${g.length} 条${hot ? `<span class="badge hot">含 ${hot} 条重要</span>` : ''}</h3>
+          <ul class="gh-list">${g.slice(0, 3).map((y) => `<li>${esc(y.title)}</li>`).join('')}${g.length > 3 ? `<li class="more">还有 ${g.length - 3} 条…</li>` : ''}</ul>
+        </div>
+        <span class="r-tag gh-count">${g.length} 条</span>
+        <button class="r-go" type="button" aria-label="展开这一组">${CHEVRON}</button>
+      </div>
+      <div class="group-body"><div>${g.map((y) => rowHtml(y)).join('')}</div></div>
+    </div>`;
+  }
+
+  // 按天加分隔线；动画序号 --i 让新加载的一批依次浮入
+  let lastDayKey = '';
   function appendRows(n) {
     const box = $('#feed-list');
-    const end = Math.min(list.length, rendered + n);
-    box.insertAdjacentHTML('beforeend', list.slice(rendered, end).map(rowHtml).join(''));
+    const end = Math.min(units.length, rendered + n);
+    let html = '';
+    const now = new Date();
+    const yest = new Date(now); yest.setDate(now.getDate() - 1);
+    for (let k = rendered; k < end; k++) {
+      const u = units[k];
+      const d = new Date(unitFirst(u).publishedAt);
+      const key = `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`;
+      if (key !== lastDayKey) {
+        lastDayKey = key;
+        const cnt = list.filter((x) => sameDay(new Date(x.publishedAt), d)).length;
+        const label = sameDay(d, now) ? '今天' : sameDay(d, yest) ? '昨天' : ['周日', '周一', '周二', '周三', '周四', '周五', '周六'][d.getDay()];
+        html += `<div class="day-sep" style="--i:${k - rendered}"><b>${label}</b><span>${d.getMonth() + 1}月${d.getDate()}日</span><i></i><small>${cnt} 条</small></div>`;
+      }
+      html += u.item ? rowHtml(u.item, k - rendered) : groupHtml(u.group, k - rendered);
+    }
+    box.insertAdjacentHTML('beforeend', html);
     rendered = end;
   }
 
@@ -344,27 +430,77 @@
     if (!box) return;
     renderTabs();
     list = filtered();
+    units = buildUnits(list);
     rendered = 0;
+    lastDayKey = '';
     box.innerHTML = list.length ? '' : '<p class="rows-empty">没有符合条件的动态</p>';
     if (list.length) appendRows(PAGE);
     $$('#vendors [data-vendor]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.vendor === ui.vendor)));
   }
 
-  function toggleOpen(el, force) { el.classList.toggle('open', force); }
+  function toggleOpen(el, force) {
+    if (el.classList.contains('group-head')) el.parentElement.classList.toggle('open', force);
+    else el.classList.toggle('open', force);
+    hidePeek();
+  }
 
   function jumpTo(id) {
     if (!$('#feed-list')) { location.href = `/?focus=${encodeURIComponent(id)}`; return; }
     if (!filtered().some((x) => x.id === id)) { Object.assign(ui, { cat: 'all', vendor: 'all', important: false }); $('#important').checked = false; syncUrl(); }
     renderFeed();
-    const idx = list.findIndex((x) => x.id === id);
-    if (idx < 0) return;
-    if (idx >= rendered) appendRows(idx - rendered + 1);
+    const ui0 = units.findIndex((u) => (u.item ? u.item.id === id : u.group.some((y) => y.id === id)));
+    if (ui0 < 0) return;
+    if (ui0 >= rendered) appendRows(ui0 - rendered + 1);
     const el = $(`.row[data-id="${CSS.escape(id)}"]`);
     if (!el) return;
+    el.closest('.row-group')?.classList.add('open');
     el.classList.add('open', 'flash');
     el.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
     setTimeout(() => el.classList.remove('flash'), 1800);
     select(el, false);
+  }
+
+  // 悬停预览：鼠标停在一条上约 0.3 秒，旁边浮出完整中文摘要（不挤动列表）
+  const canHover = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  let peekEl = null, peekTimer = 0, peekHide = 0, peekFor = null;
+  function hidePeek() { clearTimeout(peekTimer); if (peekEl) peekEl.hidden = true; peekFor = null; }
+  function showPeek(row) {
+    const x = itemById(row.dataset.id);
+    if (!x || row.classList.contains('open')) return;
+    if (!peekEl) {
+      peekEl = document.createElement('div');
+      peekEl.className = 'peek';
+      peekEl.hidden = true;
+      document.body.appendChild(peekEl);
+      peekEl.addEventListener('mouseenter', () => clearTimeout(peekHide));
+      peekEl.addEventListener('mouseleave', () => { peekHide = setTimeout(hidePeek, 150); });
+    }
+    peekEl.style.setProperty('--card-c', `var(--c-${x.category})`);
+    peekEl.innerHTML = `<div class="hl-meta" style="margin:0">${vlogo(x.vendor)}<b>${esc(vendorName(x.vendor))}</b><span class="r-tag">${esc(CAT[x.category])}</span><span>${esc(ago(new Date(x.publishedAt)))}</span></div>
+      <h4>${esc(x.title)}</h4>
+      ${x.summary ? `<p>${esc(x.summary)}</p>` : ''}
+      ${x.originalTitle && x.originalTitle !== x.title ? `<p class="peek-orig">${esc(x.originalTitle)}</p>` : ''}
+      <div class="peek-actions">${actionsHtml(x)}</div>`;
+    peekEl.hidden = false;
+    peekFor = row;
+    const r = row.getBoundingClientRect();
+    const w = peekEl.offsetWidth, h = peekEl.offsetHeight;
+    const right = innerWidth - r.right;
+    let left = right >= w + 24 ? r.right + 12 : Math.max(12, r.right - w - 12);
+    let top = Math.min(Math.max(70, r.top - 8), innerHeight - h - 12);
+    if (right < w + 24) top = r.bottom + h + 12 < innerHeight ? r.bottom + 6 : Math.max(70, r.top - h - 6);
+    peekEl.style.left = `${left}px`;
+    peekEl.style.top = `${top}px`;
+  }
+  if (canHover && $('#feed-list')) {
+    $('#feed-list').addEventListener('mouseover', (e) => {
+      const row = e.target.closest('.row:not(.group-head)');
+      if (!row || row === peekFor) return;
+      clearTimeout(peekTimer); clearTimeout(peekHide);
+      peekTimer = setTimeout(() => showPeek(row), 320);
+    });
+    $('#feed-list').addEventListener('mouseleave', () => { clearTimeout(peekTimer); peekHide = setTimeout(hidePeek, 150); });
+    addEventListener('scroll', () => { if (peekEl && !peekEl.hidden) hidePeek(); }, { passive: true });
   }
 
   // ================= 首页：右栏 =================
@@ -436,13 +572,13 @@
         const deg = i * span + span * (0.12 + 0.76 * hash01(x.id));
         const r = 0.12 + 0.68 * Math.sqrt(Math.min(1, Math.max(0, now - Date.parse(x.publishedAt)) / WIN));
         const [left, top] = pos(deg, r);
-        return `<button class="blip${x.importance >= 4 ? ' big' : ''}" type="button" data-id="${esc(x.id)}"
+        return `<button class="blip${x.importance >= 4 ? ' big' : ''}${x.id === headlineId ? ' hl' : ''}" type="button" data-id="${esc(x.id)}"
           style="left:${left.toFixed(2)}%;top:${top.toFixed(2)}%;--b:var(--c-${esc(x.category)});--d:${((deg / 360) * 6).toFixed(2)}s"
           aria-label="${esc(x.title)}"></button>`;
       })
       .join('');
     const cap = $('#radar-cap');
-    if (cap) cap.textContent = recent.length ? `最近 7 天 ${recent.length} 条动态 · 越靠近中心越新 · 点光点查看` : '最近 7 天暂无动态';
+    if (cap) cap.textContent = recent.length ? `最近 7 天 ${recent.length} 条动态 · 点光点查看${headlineId && recent.some((x) => x.id === headlineId) ? ' · 橙色光圈是今日头条' : ''}` : '最近 7 天暂无动态';
     const sw = $('#radar-sweep');
     if (sw) { sw.style.animation = 'none'; void sw.offsetWidth; sw.style.animation = ''; }
     const first = recent.find((x) => x.importance >= 4) || recent[0];
@@ -653,10 +789,11 @@
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); palOpen(); return; }
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.target.matches('input, textarea, select')) return;
-    const rows = $$('.row');
+    const visRows = () => $('.row').filter((r) => !r.closest('.row-group:not(.open) .group-body'));
+    const rows = visRows();
     const i = sel ? rows.indexOf(sel) : -1;
     if (e.key === '/') { e.preventDefault(); palOpen(); }
-    else if (e.key === 'j' && rows.length) { e.preventDefault(); if (i + 1 >= rows.length - 3 && rendered < list.length) appendRows(PAGE); const all = $$('.row'); select(all[Math.min(i + 1, all.length - 1)]); }
+    else if (e.key === 'j' && rows.length) { e.preventDefault(); if (i + 1 >= rows.length - 3 && rendered < units.length) appendRows(PAGE); const all = visRows(); select(all[Math.min(i + 1, all.length - 1)]); }
     else if (e.key === 'k' && rows.length) { e.preventDefault(); select(rows[Math.max(i - 1, 0)]); }
     else if (e.key === 'Enter' && e.target.classList.contains('row')) { e.preventDefault(); toggleOpen(e.target); }
     else if (e.key === 'o' && sel) { const a = $('.btn', sel); if (a && a.href && !a.href.endsWith('#')) open(a.href, '_blank', 'noopener'); }
@@ -746,7 +883,7 @@
     });
     addEventListener('resize', movePill);
     if ('IntersectionObserver' in window) {
-      new IntersectionObserver((es) => { if (es[0].isIntersecting && rendered < list.length) appendRows(PAGE); }, { rootMargin: '600px 0px' }).observe($('#sentinel'));
+      new IntersectionObserver((es) => { if (es[0].isIntersecting && rendered < units.length) appendRows(PAGE); }, { rootMargin: '600px 0px' }).observe($('#sentinel'));
     }
   }
 
