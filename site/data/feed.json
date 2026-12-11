@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "gemini-changelog:December 11, 2026:3d23a2aff070",
+      "source": "gemini-changelog",
+      "sourceName": "Gemini API 更新日志",
+      "vendor": "Google",
+      "category": "feature",
+      "title": "Gemini 4更新Prompt缓存计费与TTL规则",
+      "summary": "Google宣布自2027年1月12日起，Gemini 4模型的Prompt缓存写入费用调整为基础输入费率的1.25倍。同时，缓存读取折扣（0.05倍）的默认有效期（TTL）提升至至少5分钟。此次更新旨在提升缓存使用的可预测性，开发者可通过官方文档查看详情或选择提前退出该机制。",
+      "originalTitle": "Upcoming Gemini 4 prompt caching updates and pricing chang",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "importance": 4,
+      "community": false
+    },
+    {
       "id": "claude-code-releases:e66b1a06064a",
       "source": "claude-code-releases",
       "sourceName": "Claude Code Releases",
@@ -14701,5 +14715,5 @@
       "community": false
     }
   ],
-  "updatedAt": "2026-12-11T00:47:48.968Z"
+  "updatedAt": "2026-12-11T13:47:38.286Z"
 }
