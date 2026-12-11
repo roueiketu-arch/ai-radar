@@ -697,6 +697,11 @@ kbd { padding: 1px 6px; border-radius: 5px; border: 1px solid var(--line-2); fon
 .page .items { margin-top: 18px; }
 
 /* ============ 页脚 / 提示 ============ */
+.foot-brand { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 0 0 14px; }
+.foot-brand b { font-size: 15px; color: var(--text); }
+.foot-brand span { font: 600 10.5px/1 "SF Mono", ui-monospace, Menlo, Consolas, monospace; letter-spacing: 0.16em; color: var(--faint); }
+.foot-brand em { font-style: normal; color: var(--muted); }
+.lede.slogan { font-size: 19px; color: var(--text); letter-spacing: 0.04em; }
 .foot-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 16px; }
 .foot-links a { color: var(--muted); text-decoration: none; font-size: 13px; }
 .foot-links a:hover { color: var(--text); }

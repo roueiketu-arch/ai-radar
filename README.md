@@ -1,4 +1,4 @@
-# AI 雷达
+# AI 星志（AI STARLOG）
 
 网站：https://ai-radar-4cd.pages.dev
 
@@ -124,7 +124,7 @@ token 到期前 GitHub 会发邮件提醒，届时重新生成并更新第 3 步
 
 ## 改网站名
 
-网站名、英文名、副标题都在 `config/settings.json`：`siteName`、`siteNameEn`、`siteTagline`。改完推送即可，所有页面标题、顶栏、RSS 会跟着变。另外两处是图片，需要单独换：`site/favicon.svg`（图标）和 `site/og.png`（分享卡片图）。
+网站名、英文名、标语都在 `config/settings.json`：`siteName`（中文名，页面标题和顶栏）、`siteNameEn`（英文名，顶栏小字）、`siteTagline`（标语，页脚、关于页和分享描述）。改完推送即可，所有页面、RSS 会跟着变。另外两处是图片，需要单独换：`site/favicon.svg`（图标）和 `site/og.png`（分享卡片图）。
 
 ## 发布时自动生成的内容（scripts/build.mjs）
 

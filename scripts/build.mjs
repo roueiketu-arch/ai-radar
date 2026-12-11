@@ -4,7 +4,7 @@
 //   - 雷达 /radar/、额度 /reset/ 与各产品页、状态 /status/、周刊 /weekly/ 与各期、
 //     每日归档 /news/<日期>/、归档目录 /news/、关于页 /about/、404
 //   - rss.xml（动态）、resets.xml（全员重置）、weekly.xml（周刊）、sitemap.xml、robots.txt、llms.txt
-// 网站名、副标题都来自 config/settings.json（siteName / siteNameEn / siteTagline），改名只改那里
+// 网站名、英文名、标语都来自 config/settings.json（siteName / siteNameEn / siteTagline），改名只改那里
 // 用法：node scripts/build.mjs   （deploy 工作流在发布前自动运行）
 import { cp, rm, mkdir, writeFile, readFile } from 'node:fs/promises';
 import { dirname } from 'node:path';
@@ -19,7 +19,8 @@ const S = await readJson(p('config/settings.json'));
 const sources = await readJson(p('config/sources.json'));
 const SITE = S.siteUrl.replace(/\/$/, '');
 const NAME = S.siteName;
-const TAGLINE = S.siteTagline || '';
+const NAME_EN = S.siteNameEn || '';
+const TAGLINE = S.siteTagline || ''; // 标语：放页脚、关于页、分享描述（顶栏小字用英文名）
 const DIST = p('dist');
 
 const feed = await readJson(p('site/data/feed.json'), { items: [] });
@@ -111,7 +112,8 @@ function headTags({ title, desc, path, type = 'website' }) {
   ${analytics}`;
 }
 
-const footLinks = () => `<nav class="foot-links" aria-label="站点链接">
+const footLinks = () => `<p class="foot-brand"><b>${esc(NAME)}</b><span>${esc(NAME_EN)}</span><em>${esc(TAGLINE)}</em></p>
+<nav class="foot-links" aria-label="站点链接">
   <a href="/about/">关于</a>
   <a href="/weekly/">周刊</a>
   <a href="/news/">按日期浏览</a>
@@ -127,7 +129,7 @@ const NAV = [['今日', '/'], ['雷达', '/radar/'], ['额度', '/reset/'], ['�
 function header(active) {
   return `<header class="top">
     <div class="wrap top-inner">
-      <a class="brand" href="/" aria-label="${esc(NAME)}首页"><img src="/favicon.svg" alt="" width="30" height="30"><span class="brand-text"><b>${esc(NAME)}</b><small>${esc(TAGLINE)}</small></span></a>
+      <a class="brand" href="/" aria-label="${esc(NAME)}首页"><img src="/favicon.svg" alt="" width="30" height="30"><span class="brand-text"><b>${esc(NAME)}</b><small>${esc(NAME_EN)}</small></span></a>
       <nav class="top-nav" aria-label="页面导航">${NAV.map(([n, u]) => `<a href="${u}"${u === active ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</nav>
       <div class="top-right">
         <button class="search-btn" id="search-btn" type="button" aria-label="搜索"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>搜索</span><kbd>⌘K</kbd></button>
@@ -217,6 +219,7 @@ const days = [...byDay.keys()].sort().reverse();
   const jsonLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: NAME, url: `${SITE}/`, description: S.siteDescription };
   html = html
     .replaceAll('__SITE_NAME__', esc(NAME))
+    .replaceAll('__SITE_NAME_EN__', esc(NAME_EN))
     .replaceAll('__SITE_TAGLINE__', esc(TAGLINE))
     .replaceAll('__LAUNCH_DATE__', esc(S.launchDate || ''))
     .replace('<!--BUILD:HEAD-->', `${headTags({ title, desc: S.siteDescription, path: '/' })}\n  <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`);
@@ -438,7 +441,9 @@ for (let i = 0; i < days.length; i++) {
   const body = `
     <p class="crumb"><a href="/">首页</a> / 关于</p>
     <h1>关于${esc(NAME)}</h1>
-    <p class="lede">${esc(S.siteDescription)}</p>
+    <p class="lede slogan">${esc(TAGLINE)}</p>
+    <p>${esc(NAME)}（${esc(NAME_EN)}）是一本 AI 行业的航行日志。<b>跃迁</b>是新模型、新功能这样的阶跃式变化；<b>潮汐</b>是额度的涨落与重置、服务的起伏——有规律可循，又总在意料之外。我们把这两类变化按时间记下来，方便你随时查看。</p>
+    <p>${esc(S.siteDescription)}</p>
     <h2>它是怎么运转的</h2>
     <p>每 30 分钟自动抓取一次各厂商的官方博客、更新日志、GitHub 发布、模型平台和状态页；新内容由 AI 整理成中文标题和摘要，分成模型发布、功能更新、额度与价格、官方动态、服务状态五类。额度重置记录同步自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>，每条附官方原帖。每周一由 AI 挑出上一周最值得关注的 5 条，生成周刊。</p>
     <h2>信息源</h2>

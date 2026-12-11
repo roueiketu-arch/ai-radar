@@ -128,7 +128,7 @@
     const L = Date.parse(launch || '');
     const dayN = Number.isFinite(L) ? Math.round((dayStart(now) - dayStart(L)) / DAY) + 1 : 0;
     const url = esc(safeUrl(pick.url));
-    return `<div class="hl-top"><i class="dot-live"></i><span>TODAY · ${n.y}.${pad(n.mo)}.${pad(n.d)} ${wk}</span><span class="tz" title="全站时间均为北京时间">${TZ}</span>${dayN > 0 ? `<span>上线第 ${dayN} 天</span>` : ''}</div>
+    return `<div class="hl-top"><i class="dot-live"></i><span>LOG · ${n.y}.${pad(n.mo)}.${pad(n.d)} ${wk}</span><span class="tz" title="全站时间均为北京时间">${TZ}</span>${dayN > 0 ? `<span>上线第 ${dayN} 天</span>` : ''}</div>
       <div class="hl-meta">${vlogo(pick.vendor)}<b>${esc(vendorName(pick.vendor))}</b><span class="r-tag" style="--card-c:var(--c-${pick.category})">${esc(CAT[pick.category])}</span><span>${esc(ago(pick.publishedAt, now))}</span>${pick.importance >= 4 ? '<span class="badge hot">重要</span>' : ''}</div>
       <h1 class="hl-title ${pick.title.length > 30 ? 'xl-long' : pick.title.length > 20 ? 'long' : ''}"><a href="${url}" target="_blank" rel="noopener">${esc(pick.title)}</a></h1>
       ${pick.summary ? `<p class="hl-sum">${esc(pick.summary)}</p>` : ''}
