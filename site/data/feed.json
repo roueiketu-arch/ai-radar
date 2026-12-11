@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "deepmind-blog:34019ad79910",
+      "source": "deepmind-blog",
+      "sourceName": "Google DeepMind Blog",
+      "vendor": "Google",
+      "category": "statement",
+      "title": "Google DeepMind发布电网拥堵优化模型CANOS",
+      "summary": "Google DeepMind推出了CANOS-PST和CANOS-Switch两款机器学习模型，旨在毫秒级时间内解决电网拥堵问题。该模型通过图神经网络与可微分潮流求解器，能在大规模网络中迅速识别电力路由路径，相较于传统优化方法速度提升数个数量级。此项研究有助于降低因削减发电出力导致的能源成本，提升电网运行的可靠性与经济性。",
+      "originalTitle": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "publishedAt": "2026-12-11T14:59:34.000Z",
+      "importance": 3,
+      "community": false
+    },
+    {
       "id": "status:fa0516030d31",
       "source": "status-openai",
       "sourceName": "OpenAI 状态页",
@@ -14911,6 +14925,6 @@
       "community": false
     }
   ],
-  "updatedAt": "2026-12-11T13:51:14.865Z",
+  "updatedAt": "2026-12-11T15:17:48.824Z",
   "schema": 2
 }
