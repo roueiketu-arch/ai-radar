@@ -381,11 +381,16 @@
    * force：从右栏点进来时，无论在哪都滚到列表起点。
    */
   function scrollFeedTop(force = false) {
-    const el = $('#feed');
-    if (!el) return;
-    const head = $('.top')?.offsetHeight || 60;
-    const top = Math.max(0, el.getBoundingClientRect().top + scrollY - head);
-    if (force ? Math.abs(scrollY - top) > 4 : scrollY > top + 4) scrollTo({ top, behavior: smooth });
+    const list = $('#feed-list'), head = $('.feed-head');
+    if (!list || !head) return;
+    // 落点：列表第一条正好露在吸顶筛选栏（吸顶位置 + 栏高，含厂商那一行）下方
+    const stick = parseFloat(getComputedStyle(head).top) || 0;
+    const top = Math.max(0, Math.round(list.getBoundingClientRect().top + scrollY - stick - head.offsetHeight));
+    const dist = scrollY - top;
+    if (force ? Math.abs(dist) <= 4 : dist <= 4) return;
+    // 距离很远时先瞬移到目标附近，只平滑滚最后一小段：一下就到位，不会拖着长尾停在半路
+    if (!reduceMotion && Math.abs(dist) > innerHeight) scrollTo({ top: top + Math.sign(dist) * Math.round(innerHeight * 0.35), behavior: 'instant' });
+    scrollTo({ top, behavior: smooth });
   }
   function applyFilter(force = false) { syncUrl(); renderFeed(); scrollFeedTop(force); }
   function setCat(c, force) { ui.cat = c; applyFilter(force); }

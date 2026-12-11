@@ -436,7 +436,7 @@
       const pendingHtml = pending.length
         ? `<div class="pending"><b>${pending.length} 条疑似重置待确认</b>：${pending.slice(0, 2).map((x) => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join('；')}</div>`
         : '';
-      const top = (tag) => `<div class="rc-top"><span>${vlogo(p.vendor)} ${esc(vendorName(p.vendor))}</span>${tag}</div>
+      const top = (tag) => `<div class="rc-top"><span class="rc-vendor">${vlogo(p.vendor, 'lg')}${esc(vendorName(p.vendor))}</span>${tag}</div>
         <h3><a href="/reset/${esc(p.id)}/">${esc(p.name)}</a></h3><p class="scope">${esc(p.scope || '')}</p>`;
       const events = (r.events || []).filter((e) => e.product === p.id).sort((a, b) => b.at.localeCompare(a.at));
       if (!events.length) {
