@@ -1,0 +1,65 @@
+{
+  "generatedAt": "2026-12-11T13:51:20.830Z",
+  "rangeStart": "2026-12-04T13:51:14.865Z",
+  "rangeEnd": "2026-12-11T13:51:14.865Z",
+  "total": 60,
+  "intro": "本周AI领域创新密集，Google发布了AlphaFold Kinome与Gemini Nano Banana 3模型，Anthropic强化了Claude的代码与Agent管理能力。各大厂商在提升模型性能与工具生态的同时，也在积极优化企业合规与安全治理架构。",
+  "model": "gemini-3.1-flash-lite",
+  "items": [
+    {
+      "id": "deepmind-blog:59e896b56ef6",
+      "title": "Google发布分子生物学模型AlphaFold Kinome",
+      "summary": "Google DeepMind联合EMBL-EBI推出了全新的分子生物学模型AlphaFold Kinome，该模型基于AlphaFold 3构建，可预测细胞信号转导激酶如何调控蛋白质。官方在AlphaFold数据库中发布了跨越六个物种的超1.5亿条激酶信号预测，帮助科学家深入理解细胞功能及癌症等疾病机制。",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "vendor": "Google",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-10T13:59:25.000Z",
+      "why": "AlphaFold系列再进化，为激酶研究提供超1.5亿条预测数据，大幅加速生命科学领域研究进程。"
+    },
+    {
+      "id": "gemini-changelog:December 8, 2026:6353270c1b2c",
+      "title": "Gemini Nano Banana 3 正式发布并全面可用",
+      "summary": "Google 宣布 Gemini Nano Banana 3 正式在付费层推出，主要用于图像生成与编辑。核心新增功能包括原生 alpha 透明度、图层分解、对象 segmentation、直接升采样至最高 8K 分辨率、分层 SVG 生成以及基于硬遮罩的编辑等，并支持 Google 搜索 grounding 与思考水平调整。",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "vendor": "Google",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "why": "Nano Banana 3上线带来图像原生透明度及8K升采样，是多模态开发与创意工作流的重要利器。"
+    },
+    {
+      "id": "claude-code-releases:e66b1a06064a",
+      "title": "Claude Code v2.1.345发布",
+      "summary": "Claude Code v2.1.345带来多项重磅更新。新增工作流恢复功能，支持全屏模式Shift键选中文本，并优化了模型自动切换机制（如遇到加密分析内容时自动降级模型）。此外，针对企业用户增加了Workforce Identity与Entra ID登录支持，并增强了MCP工具的稳定性和插件管理体验。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "importance": 4,
+      "publishedAt": "2026-12-10T22:04:55.000Z",
+      "why": "Claude Code v2.1.345优化了工作流恢复与MCP工具稳定性，显著提升开发者的自动化编程体验。"
+    },
+    {
+      "id": "gemini-changelog:December 11, 2026:3d23a2aff070",
+      "title": "Gemini 4更新Prompt缓存计费与TTL规则",
+      "summary": "Google宣布自2027年1月12日起，Gemini 4模型的Prompt缓存写入费用调整为基础输入费率的1.25倍。同时，缓存读取折扣（0.05倍）的默认有效期（TTL）提升至至少5分钟。此次更新旨在提升缓存使用的可预测性，开发者可通过官方文档查看详情或选择提前退出该机制。",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "vendor": "Google",
+      "category": "feature",
+      "importance": 4,
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "why": "明确Gemini 4 Prompt缓存计费规则，通过TTL延长与定价透明化，助力开发者更好地控制调用成本。"
+    },
+    {
+      "id": "google-dev-blog:d7d6c469d7f8",
+      "title": "Google推出语义治理策略防意图劫持",
+      "summary": "Google介绍语义治理策略：在执行前用自然语言约束校验AI智能体的每个工具调用是否符合用户意图，以防间接提示注入和意图劫持。在AgentDojo基准上以Gemini 2.5 Flash智能体测试，攻击成功率从48.7%降至0.9%，同时保持较高任务完成度。开发者可在Gemini平台通过Agent Gateway以预览版使用。",
+      "url": "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
+      "vendor": "Google",
+      "category": "statement",
+      "importance": 4,
+      "publishedAt": "2026-12-10T16:10:56.604Z",
+      "why": "引入语义治理策略通过自然语言校验工具调用，从根源上提升了AI智能体的防注入与安全控制水平。"
+    }
+  ]
+}

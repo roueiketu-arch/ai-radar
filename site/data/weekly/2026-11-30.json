@@ -1,0 +1,67 @@
+{
+  "generatedAt": "2026-12-11T13:51:22.756Z",
+  "rangeStart": "2026-11-29T16:00:00.000Z",
+  "rangeEnd": "2026-12-06T16:00:00.000Z",
+  "total": 39,
+  "intro": "本周 AI 领域迎来重磅更新：Google 正式发布 Gemini 4 系列模型与实时 Live API；OpenAI 全球推送主动式助手 dots；多厂商模型迭代频繁，开发者需关注旧版本模型弃用带来的迁移影响。",
+  "model": "gemini-3.1-flash-lite",
+  "items": [
+    {
+      "id": "google-ai-blog:37e2b0d2c2bf",
+      "title": "Google 回顾 2026 年 11 月 AI 重大更新",
+      "summary": "Google 发布 2026 年 11 月 AI 进展回顾，核心亮点包括推出 Gemini 4 系列模型（Neon、Carbon 和 Hydrogen），平衡了快速执行与深度推理，最高支持 100 万 token 上下文。同时推出了实时世界生成模型 Genie 4，并扩展了 Gemini Omni 1.2 Flash 视频创作能力，广泛覆盖 API、Workspace 及各类软硬件生态。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "vendor": "Google",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "why": "Google 发布 Gemini 4 系列，支持百万 token 上下文与深度推理，标志其模型架构的重大升级。"
+    },
+    {
+      "id": "gemini-changelog:December 2, 2026:07db86c2461e",
+      "title": "Gemini 4 Live API 正式发布",
+      "summary": "Google 在 Gemini Live API 上发布了 Gemini 4 Live（gemini-4-live），将快速默认对话与更深层的后台推理统一在一个端点上。通过将 thinking_level 设置为 MINIMAL 可实现比 Gemini 3.8 Live 快 3 倍以上的首音频响应时间（TTFA），而设置为 LOW、MEDIUM 或 HIGH 则支持多步推理和异步工具调用。该版本新增了超 2000 种预设声音的扩展声音库、Tier 3 项目的自定义声音复制、主动视频功能以及通过 send_context_update 进行的中途指令和工具更新。",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "vendor": "Google",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-02T12:00:00.000Z",
+      "why": "Gemini 4 Live API 统一了实时对话与后台推理，大幅提升响应速度并支持主动式视频交互。"
+    },
+    {
+      "id": "openai-news:472e764eb88a",
+      "title": "ChatGPT Plus 在全球推出主动式助手 dots",
+      "summary": "OpenAI 宣布将个人主动式智能助手 dots 推广至全球 ChatGPT Plus 用户，并扩展支持欧洲经济区、英国和瑞士。该功能在 Plus、Pro、Business 等套餐中可用，并在 Enterprise 版中默认启用，可跨应用协助处理日常生活和工作事务。",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "vendor": "OpenAI",
+      "category": "feature",
+      "importance": 5,
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "why": "ChatGPT 的 dots 助手全面上线，标志着 AI 从被动响应向主动协作的场景化落地迈出关键一步。"
+    },
+    {
+      "id": "gemini-changelog:December 1, 2026:c92c127bce00",
+      "title": "Google Gemini 4 Argon模型即将停用",
+      "summary": "Google宣布gemini-4-argon模型正式弃用。自2026年12月15日起，该模型将从Google AI Studio中移除，所有API请求将自动按相同费率路由至gemini-4-carbon。由于Carbon模型可能会在复杂任务上消耗更多思考词元，官方建议用户在此之前检查thinking_level和客户端超时设置。",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "vendor": "Google",
+      "category": "feature",
+      "importance": 3,
+      "publishedAt": "2026-12-01T12:00:00.000Z",
+      "why": "Gemini 4 Argon 即将停用，开发者需根据提示调整超时设置与思考策略，避免迁移至 Carbon 产生异常。"
+    },
+    {
+      "id": "claude-release-notes:November 30, 2026:26c3e834f7da",
+      "title": "Claude Sonnet 4.5模型正式退役",
+      "summary": "Anthropic宣布已在Claude API上正式退役Claude Sonnet 4.5模型（包括 claude-sonnet-4-5-20250929 和 claude-sonnet-4-5）。所有针对该模型的API请求将返回错误，官方建议开发者迁移至Claude Sonnet 5.5。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "vendor": "Anthropic",
+      "category": "model",
+      "importance": 4,
+      "publishedAt": "2026-11-30T12:00:00.000Z",
+      "why": "Claude Sonnet 4.5 正式退役，开发者必须尽快迁移至 5.5 版本以确保 API 服务的正常运行。"
+    }
+  ],
+  "issue": 1,
+  "week": "2026-11-30"
+}

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:47:38.286Z",
+  "updatedAt": "2026-12-11T13:51:14.865Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
@@ -52,6 +52,60 @@
           "url": "https://status.claude.com/incidents/c1kmrkmv5f3d",
           "publishedAt": "2026-11-19T09:33:18.000Z",
           "resolved": true
+        },
+        {
+          "title": "Claude Meetings auto-join limited on the Team plan",
+          "url": "https://status.claude.com/incidents/b5cq662qf2wm",
+          "publishedAt": "2026-11-19T02:15:05.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors affecting the Google Docs connector",
+          "url": "https://status.claude.com/incidents/6prv10gjdpz1",
+          "publishedAt": "2026-11-18T01:44:40.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Some users unable to sign in with Apple on claude.ai and the Claude iOS app",
+          "url": "https://status.claude.com/incidents/1lglzf469c0z",
+          "publishedAt": "2026-11-17T21:51:09.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Some users unable to sign up with Apple on the Claude iOS app",
+          "url": "https://status.claude.com/incidents/ct4c2pwf2xpj",
+          "publishedAt": "2026-11-16T19:52:36.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors for Claude Sonnet 5.5 and Claude Fable 5.2",
+          "url": "https://status.claude.com/incidents/r1b4f9bbnsx1",
+          "publishedAt": "2026-11-16T09:04:39.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated purchasing errors on claude.ai",
+          "url": "https://status.claude.com/incidents/qrpz8k79qm7x",
+          "publishedAt": "2026-11-14T04:23:05.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors affecting the Microsoft 365 connector",
+          "url": "https://status.claude.com/incidents/sqn3fg1l96dl",
+          "publishedAt": "2026-11-13T21:49:44.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors on claude.ai, the Claude API, and Claude Code",
+          "url": "https://status.claude.com/incidents/34wq7gxnxvvm",
+          "publishedAt": "2026-11-13T15:38:49.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
+          "url": "https://status.claude.com/incidents/nn11wk485zfn",
+          "publishedAt": "2026-11-13T11:58:45.000Z",
+          "resolved": true
         }
       ],
       "filtered": false
@@ -59,14 +113,7 @@
     "Google": {
       "name": "Google（Gemini）",
       "page": "https://aistudio.google.com/status",
-      "items": [
-        {
-          "title": "Multiple services were experiencing issues in the europe-west2 region.",
-          "url": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj",
-          "publishedAt": "2026-11-05T06:17:42.000Z",
-          "resolved": true
-        }
-      ],
+      "items": [],
       "filtered": true
     },
     "OpenAI": {
@@ -119,6 +166,114 @@
           "title": "Elevated error rates in the Agents API",
           "url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
           "publishedAt": "2026-12-05T19:20:24.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Degraded performance with Dots and Chat",
+          "url": "https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q",
+          "publishedAt": "2026-12-01T19:03:57.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+          "url": "https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z",
+          "publishedAt": "2026-12-01T15:18:04.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Errors viewing API usage",
+          "url": "https://status.openai.com/incidents/01M8R1HB3Z8JBC95KCZCD4DBJA",
+          "publishedAt": "2026-12-01T06:20:11.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors in ChatGPT",
+          "url": "https://status.openai.com/incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+          "publishedAt": "2026-11-30T21:37:34.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex",
+          "url": "https://status.openai.com/incidents/01M8PEZ6ST0071XMVZ4067FTR0",
+          "publishedAt": "2026-11-30T14:07:00.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors with Codex GitHub reviews and pull request merges",
+          "url": "https://status.openai.com/incidents/01M89RGC3STKK2MT53TXHFMY4H",
+          "publishedAt": "2026-11-26T14:07:54.000Z",
+          "resolved": true
+        },
+        {
+          "title": "ChatGPT, ChatGPT Work, and Codex Cloud are experiencing elevated conversation errors",
+          "url": "https://status.openai.com/incidents/01M898HVZGXFV2XC4775CG9GF8",
+          "publishedAt": "2026-11-25T16:12:21.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors with GPT-6 conversations on paid ChatGPT plans",
+          "url": "https://status.openai.com/incidents/01M84HKHX73RF7HTVZQ2A9GFXP",
+          "publishedAt": "2026-11-23T16:38:46.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated error rates for gpt-6 Luna API requests",
+          "url": "https://status.openai.com/incidents/01M7T8MRF9SDBDNQ62Z6V156ZZ",
+          "publishedAt": "2026-11-19T16:58:04.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Costs API data is delayed",
+          "url": "https://status.openai.com/incidents/01M7N9VNR6X5SEC90M1YCDB36D",
+          "publishedAt": "2026-11-19T02:42:30.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated conversation errors for Free and Go users",
+          "url": "https://status.openai.com/incidents/01M7Q99XRGP8T4DWJN8DSZXA1X",
+          "publishedAt": "2026-11-18T14:13:46.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Delayed Costs Data in the Compliance API",
+          "url": "https://status.openai.com/incidents/01M7ATRS6BMZ61E4JDHJGM79Y0",
+          "publishedAt": "2026-11-16T00:17:25.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors with ChatGPT billing and Ads billing",
+          "url": "https://status.openai.com/incidents/01M7C40W0N5MZHNW0YM09QV962",
+          "publishedAt": "2026-11-14T05:27:53.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors affecting the Microsoft 365 connector",
+          "url": "https://status.openai.com/incidents/01M78GAT3AK9P9W8Z230KHFVE8",
+          "publishedAt": "2026-11-14T00:18:13.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Publishing failing",
+          "url": "https://status.openai.com/incidents/01M79GYA0GA772Y6D089AH5478",
+          "publishedAt": "2026-11-13T05:55:44.000Z",
+          "resolved": true
+        },
+        {
+          "title": "GPT-image-2.5 and 2.6 Sunburst & Flare High error rate",
+          "url": "https://status.openai.com/incidents/01M77FAXVFV338GY7G9VRENRS5",
+          "publishedAt": "2026-11-12T09:25:12.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Unable to start new Workspace Agent runs",
+          "url": "https://status.openai.com/incidents/01M76CW2D7FM7K7F8NJ4W0G08N",
+          "publishedAt": "2026-11-12T08:32:37.000Z",
+          "resolved": true
+        },
+        {
+          "title": "Elevated errors affecting logins, sign-ups, and ChatGPT features",
+          "url": "https://status.openai.com/incidents/01M765MJQK7F85SC82RMTYN0V3",
+          "publishedAt": "2026-11-11T20:52:40.000Z",
           "resolved": true
         }
       ],
