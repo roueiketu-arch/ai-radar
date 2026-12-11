@@ -68,11 +68,11 @@
             <line x1="2" y1="100" x2="198" y2="100" />
           </svg>
           <div class="radar-sweep" id="radar-sweep"></div>
-          <div class="radar-sectors" id="radar-sectors" aria-hidden="true"></div>
-          <div class="radar-blips" id="radar-blips"></div>
+          <div class="radar-sectors" id="radar-sectors" aria-hidden="true"><!--BUILD:RSECTORS--></div>
+          <div class="radar-blips" id="radar-blips"><!--BUILD:RBLIPS--></div>
           <div class="radar-core"></div>
         </div>
-        <p class="radar-cap" id="radar-cap"></p>
+        <p class="radar-cap" id="radar-cap"><!--BUILD:RCAP--></p>
       </div>
     </section>
 
@@ -82,12 +82,12 @@
     <div class="main-grid">
       <section class="feed-col" id="feed" aria-label="最新动态">
         <div class="feed-head">
-          <h2>最新动态</h2>
-          <div class="seg" id="cat-tabs" role="tablist" aria-label="分类"><span class="seg-pill" id="seg-pill"></span></div>
+          <h2>最新动态<small class="tz" title="全站时间均为北京时间">UTC+8</small></h2>
+          <div class="seg" id="cat-tabs" role="tablist" aria-label="分类"><!--BUILD:TABS--></div>
           <div class="feed-tools">
-            <label class="select"><select id="vendor-select" aria-label="厂商"><option value="all">全部厂商</option></select></label>
             <label class="switch"><input type="checkbox" id="important"><span class="track"><span class="thumb"></span></span>只看重要</label>
           </div>
+          <div class="vchips" id="vendor-chips" role="group" aria-label="按厂商筛选"><!--BUILD:VCHIPS--></div>
         </div>
         <div id="feed-list" class="rows" aria-live="polite"><!--BUILD:FEED--></div>
         <div id="sentinel" class="sentinel" aria-hidden="true"></div>
@@ -95,8 +95,8 @@
 
       <aside class="side-col">
         <section class="panel" id="digest" aria-label="本周值得关注"><!--BUILD:DIGEST--></section>
-        <section class="panel" id="trends" aria-label="趋势速览"></section>
-        <section class="panel" id="vendors" aria-label="活跃厂商"></section>
+        <section class="panel" id="trends" aria-label="趋势速览"><!--BUILD:TRENDS--></section>
+        <section class="panel" id="vendors" aria-label="活跃厂商"><!--BUILD:VENDORS--></section>
       </aside>
     </div>
   </main>
@@ -122,6 +122,7 @@
   <div class="tip" id="tip" role="tooltip" hidden></div>
   <button class="toast" id="toast" type="button" hidden></button>
 
+  <script src="/shared.js" defer></script>
   <script src="/app.js" defer></script>
 </body>
 </html>
