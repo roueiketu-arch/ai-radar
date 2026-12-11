@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:17:49.078Z",
+  "updatedAt": "2026-12-11T12:47:50.638Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
@@ -74,6 +74,12 @@
       "page": "https://status.openai.com",
       "items": [
         {
+          "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
+          "url": "https://status.openai.com/incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
+          "publishedAt": "2026-12-11T12:46:53.000Z",
+          "resolved": false
+        },
+        {
           "title": "Elevated errors with Codex and ChatGPT conversations",
           "url": "https://status.openai.com/incidents/01M9HNXJMJS7GX6CTBV93TCCWH",
           "publishedAt": "2026-12-11T06:27:21.000Z",
@@ -113,12 +119,6 @@
           "title": "Elevated error rates in the Agents API",
           "url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
           "publishedAt": "2026-12-05T19:20:24.000Z",
-          "resolved": true
-        },
-        {
-          "title": "Degraded performance with Dots and Chat",
-          "url": "https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q",
-          "publishedAt": "2026-12-01T19:03:57.000Z",
           "resolved": true
         }
       ],
