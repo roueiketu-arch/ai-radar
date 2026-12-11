@@ -93,9 +93,14 @@ const analytics = [
   .filter(Boolean)
   .join('\n  ');
 
+// 从旧地址（*.pages.dev）或 www 打开时，跳到正式域名（搜索引擎另外有 canonical 指向正式域名）
+const HOST = new URL(SITE).hostname;
+const hostRedirect = `<script>(function(h){if(h!==${JSON.stringify(HOST)}&&(/\\.pages\\.dev$/.test(h)||h===${JSON.stringify(`www.${HOST}`)}))location.replace(${JSON.stringify(SITE)}+location.pathname+location.search+location.hash)})(location.hostname)</script>`;
+
 function headTags({ title, desc, path, type = 'website' }) {
   const url = `${SITE}${path}`;
-  return `<link rel="canonical" href="${esc(url)}">
+  return `${hostRedirect}
+  <link rel="canonical" href="${esc(url)}">
   <meta property="og:type" content="${type}">
   <meta property="og:site_name" content="${esc(NAME)}">
   <meta property="og:url" content="${esc(url)}">

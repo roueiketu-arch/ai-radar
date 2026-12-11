@@ -1,6 +1,6 @@
 # AI 星志（AI STARLOG）
 
-网站：https://ai-radar-4cd.pages.dev
+网站：https://aistarlog.com（Cloudflare Pages 项目 ai-radar，原地址 ai-radar-4cd.pages.dev 会自动跳转过来）
 
 聚合各大 AI 厂商的**新模型发布、新功能、官方动态、使用技巧**，并给 **Claude / Codex / Gemini 的全员额度重置**计时：显示"距上次重置多久"、平均间隔和历史记录。重置记录自动同步自 [claude-resets.com](https://claude-resets.com)（它汇总了官方人员在 X 上的公告），每条都链接原帖。
 
