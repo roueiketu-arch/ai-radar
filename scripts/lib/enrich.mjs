@@ -6,7 +6,8 @@ import { truncate } from './util.mjs';
 /** 按模型名选择服务商：deepseek-* 走 DeepSeek，其余走 Gemini */
 export const providerOf = (model) => (model.startsWith('deepseek') ? 'deepseek' : 'gemini');
 
-export const CATEGORIES = ['model', 'feature', 'statement', 'tip', 'other'];
+// 五个分类：模型发布 / 功能更新 / 额度与价格 / 官方动态 / 服务状态
+export const CATEGORIES = ['model', 'feature', 'quota', 'statement', 'status'];
 export const VENDORS = [
   'OpenAI', 'Anthropic', 'Google', 'DeepSeek', 'Qwen', 'Mistral',
   'Moonshot', 'Zhipu', 'MiniMax', 'xAI', 'Meta', 'Other',
@@ -21,13 +22,14 @@ keep（是否收录）：
 - 软件版本更新里只有 bug 修复或很小改动 → false；有用户能感知的新功能 → true
 - community=true 的社区来源：只有实用技巧/教程，或明确提到厂商重置了用户额度时才收录，其余一律 false
 - 模型上架类（OpenRouter / Hugging Face）：主流厂商的新模型 → true；量化版、微调小变体、非文本主线的小工具 → false
+- categoryHint 为 status 的条目（官方状态页的故障记录）一律 keep=true
 
-category：
+category（只能从这五类里选）：
 - model：新模型发布、新版本、开源权重、模型上架
-- feature：产品或 API 的新功能、更新、价格调整、额度/限制政策变化
-- statement：公司公告、官方观点、研究成果、政策、合作、人事
-- tip：使用技巧、教程、最佳实践
-- other：其他
+- feature：产品 / API / 客户端的新功能与版本更新
+- quota：额度、速率限制、价格、套餐的变化（免费额度调整、降价涨价、额度上调、新套餐等）
+- statement：公司公告、官方观点、研究成果、政策、合作、人事、教程与使用技巧
+- status：服务故障与恢复；categoryHint 为 status 的条目一律归此类，titleZh 写成"某产品 + 出了什么问题"，summaryZh 说明影响范围和当前是否已恢复
 
 titleZh：不超过 30 个汉字的中文标题，直接点明发生了什么。模型名、产品名、版本号保留英文原文。
 summaryZh：2–4 句、80–200 个汉字，让读者不点原文也能明白具体内容。尽量写清：
@@ -36,7 +38,7 @@ summaryZh：2–4 句、80–200 个汉字，让读者不点原文也能明白�
   3）对用户的实际影响或用法。
   不要写"提升体验""更加强大"这类空话；软件版本更新要列出 2–3 个最重要的变化。
   只能依据输入内容，不得编造输入里没有的数字、日期或功能；输入信息确实很少时可以写短一些。
-importance（1–5）：5 = 主流厂商旗舰模型发布、或影响大量用户的额度/价格变化；4 = 重要新功能或重要模型；3 = 一般更新；2 = 小更新；1 = 琐碎。
+importance（1–5）：5 = 主流厂商旗舰模型发布、或影响大量用户的额度/价格变化；4 = 重要新功能、重要模型、大范围服务故障；3 = 一般更新；2 = 小更新、局部小故障；1 = 琐碎。
 vendor：从给定列表中选；不确定时用 vendorHint，仍不确定用 Other。
 
 quotaReset（额度重置识别）：
@@ -106,6 +108,26 @@ export async function enrichBatch(items, { apiKey, model, thinkingLevel, product
     schema: schema(products.map((p) => p.id)),
   });
   return { results: data.results || [], usage };
+}
+
+/**
+ * 通用的"带备用模型"调用：按 chain 顺序尝试，拥堵 / 模型不可用就换下一个。
+ * 周刊精选等单次调用用这个；批量整理在 run.mjs 里有自己的切换逻辑。
+ */
+export async function callJsonWithFallback({ chain, keys, levelFor, system, input, schema, deadline }) {
+  let lastErr;
+  for (const m of chain) {
+    const gen = providerOf(m) === 'deepseek' ? deepseekJson : geminiJson;
+    try {
+      const r = await gen({ apiKey: keys[providerOf(m)], model: m, thinkingLevel: levelFor(m), system, input, schema, deadline });
+      return { ...r, model: m };
+    } catch (e) {
+      lastErr = e;
+      if (e.deadline || (!e.transient && !e.modelUnavailable)) throw e;
+      console.warn(`⚠ ${m} 不可用，换下一个模型`);
+    }
+  }
+  throw lastErr || new Error('没有可用的模型');
 }
 
 /** 不调用 AI 的模拟结果，用于本地调试页面和流程 */

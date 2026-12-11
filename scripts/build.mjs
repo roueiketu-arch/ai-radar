@@ -1,8 +1,10 @@
 #!/usr/bin/env node
 // 构建：把 site/ 复制到 dist/，并用 site/data 里的数据生成
 //   - 预渲染首页（搜索引擎不执行 JS 也能看到内容）
-//   - 重置专题页 /reset/<产品>/、每日归档 /news/<日期>/、归档目录 /news/、关于页 /about/、404
-//   - rss.xml（动态）、resets.xml（全员重置）、sitemap.xml、robots.txt、llms.txt
+//   - 雷达 /radar/、额度 /reset/ 与各产品页、状态 /status/、周刊 /weekly/ 与各期、
+//     每日归档 /news/<日期>/、归档目录 /news/、关于页 /about/、404
+//   - rss.xml（动态）、resets.xml（全员重置）、weekly.xml（周刊）、sitemap.xml、robots.txt、llms.txt
+// 网站名、副标题都来自 config/settings.json（siteName / siteNameEn / siteTagline），改名只改那里
 // 用法：node scripts/build.mjs   （deploy 工作流在发布前自动运行）
 import { cp, rm, mkdir, writeFile, readFile } from 'node:fs/promises';
 import { dirname } from 'node:path';
@@ -12,11 +14,19 @@ const S = await readJson(p('config/settings.json'));
 const sources = await readJson(p('config/sources.json'));
 const SITE = S.siteUrl.replace(/\/$/, '');
 const NAME = S.siteName;
+const TAGLINE = S.siteTagline || '';
 const DIST = p('dist');
 
 const feed = await readJson(p('site/data/feed.json'), { items: [] });
 const resets = await readJson(p('site/data/resets.json'), { products: [], events: [] });
 const meta = await readJson(p('site/data/meta.json'), {});
+const digest = await readJson(p('site/data/digest.json'), null);
+const weeklyIndex = await readJson(p('site/data/weekly/index.json'), { issues: [] });
+const weeklies = [];
+for (const w of weeklyIndex.issues) {
+  const d = await readJson(p('site/data/weekly', `${w.week}.json`), null);
+  if (d) weeklies.push(d);
+}
 
 await rm(DIST, { recursive: true, force: true });
 await cp(p('site'), DIST, { recursive: true });
@@ -43,11 +53,21 @@ const dur = (ms) => {
   const d = Math.floor(ms / DAY), h = Math.floor((ms % DAY) / 3600000);
   return d ? `${d} 天${h ? ` ${h} 小时` : ''}` : `${h} 小时`;
 };
-const CAT = { model: '新模型', feature: '新功能', statement: '官方动态', tip: '使用技巧', other: '其他' };
+const CAT = { model: '模型发布', feature: '功能更新', quota: '额度与价格', statement: '官方动态', status: '服务状态', tip: '官方动态', other: '官方动态' };
+const CATS = ['model', 'feature', 'quota', 'statement', 'status'];
+const catOf = (c) => (CATS.includes(c) ? c : 'statement');
 const VENDOR = { Qwen: 'Qwen 通义', Moonshot: 'Kimi', Zhipu: '智谱 GLM', Other: '其他' };
 const vname = (v) => VENDOR[v] || v;
-const VCOLOR = { Anthropic: '#d97757', OpenAI: '#10a37f', Google: '#4c8bf5' };
+const VCOLOR = {
+  Anthropic: '#d97757', OpenAI: '#10a37f', Google: '#4c8bf5', DeepSeek: '#4d6bfe', Qwen: '#7c6cf0', Mistral: '#ff7a1a',
+  Moonshot: '#6b74ff', Zhipu: '#3d7eff', MiniMax: '#f2456b', xAI: '#8b919c', Meta: '#1877f2', GitHub: '#a371f7', Other: '#8792a2',
+};
+const INITIAL = { Anthropic: 'A', OpenAI: 'O', Google: 'G', DeepSeek: 'D', Qwen: 'Q', Mistral: 'M', Moonshot: 'K', Zhipu: 'Z', MiniMax: 'Mx', xAI: 'x', Meta: 'M', GitHub: 'GH', Other: '·' };
+const vcolor = (v) => VCOLOR[v] || VCOLOR.Other;
+const vlogo = (v) => `<span class="vlogo" style="--vc:${vcolor(v)}" aria-hidden="true">${esc(INITIAL[v] || String(v).slice(0, 1))}</span>`;
+const pname = (prod) => prod.name.replace(/\s*额度$/, '');
 const now = Date.now();
+const items = feed.items.map((x) => ({ ...x, category: catOf(x.category) }));
 
 async function out(path, content) {
   const file = p('dist', path.replace(/^\//, ''));
@@ -91,20 +111,43 @@ function headTags({ title, desc, path, type = 'website' }) {
   <meta name="twitter:image" content="${SITE}/og.png">
   <link rel="alternate" type="application/rss+xml" title="${esc(NAME)} · 动态" href="${SITE}/rss.xml">
   <link rel="alternate" type="application/rss+xml" title="${esc(NAME)} · 额度重置" href="${SITE}/resets.xml">
+  <link rel="alternate" type="application/rss+xml" title="${esc(NAME)} · 周刊" href="${SITE}/weekly.xml">
   ${analytics}`;
 }
 
 const footLinks = () => `<nav class="foot-links" aria-label="站点链接">
   <a href="/about/">关于</a>
+  <a href="/weekly/">周刊</a>
   <a href="/news/">按日期浏览</a>
-  ${resets.products.map((x) => `<a href="/reset/${esc(x.id)}/">${esc(x.name.replace(/\s*额度$/, ''))}重置记录</a>`).join('')}
+  ${resets.products.map((x) => `<a href="/reset/${esc(x.id)}/">${esc(pname(x))}重置记录</a>`).join('')}
   <a href="/rss.xml">RSS 动态</a>
   <a href="/resets.xml">RSS 重置</a>
+  <a href="/weekly.xml">RSS 周刊</a>
   ${contactLinks.join('')}
 </nav>`;
 
+// ---------------- 顶栏（首页和子页面共用） ----------------
+const NAV = [['今日', '/'], ['雷达', '/radar/'], ['额度', '/reset/'], ['状态', '/status/'], ['周刊', '/weekly/'], ['归档', '/news/']];
+function header(active) {
+  return `<header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="/" aria-label="${esc(NAME)}首页"><img src="/favicon.svg" alt="" width="30" height="30"><span class="brand-text"><b>${esc(NAME)}</b><small>${esc(TAGLINE)}</small></span></a>
+      <nav class="top-nav" aria-label="页面导航">${NAV.map(([n, u]) => `<a href="${u}"${u === active ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</nav>
+      <div class="top-right">
+        <button class="search-btn" id="search-btn" type="button" aria-label="搜索"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>搜索</span><kbd>⌘K</kbd></button>
+        <a class="icon-btn" href="/rss.xml" title="RSS 订阅" aria-label="RSS 订阅"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="6" cy="18" r="1.6" fill="currentColor"/></svg></a>
+        <button class="icon-btn" id="theme-btn" type="button" aria-label="切换深色 / 浅色">
+          <svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>`;
+}
+
 // ---------------- 子页面通用布局 ----------------
-function layout({ title, desc, path, body, type }) {
+// app: true 表示这个页面需要 app.js（雷达 / 额度 / 状态页的交互），否则用轻量的 page.js
+function layout({ title, desc, path, body, type, active, kind = 'page', app = false }) {
   return `<!doctype html>
 <html lang="zh-CN" data-theme="dark">
 <head>
@@ -120,25 +163,14 @@ function layout({ title, desc, path, body, type }) {
   <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
   <link rel="stylesheet" href="/styles.css">
 </head>
-<body>
+<body data-page="${kind}">
   <div class="bg-fx" aria-hidden="true"></div>
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="/" aria-label="${esc(NAME)}首页"><img src="/favicon.svg" alt="" width="28" height="28"><span>${esc(NAME)}</span></a>
-      <nav class="top-nav" aria-label="页面导航"><a href="/#resets">额度重置</a><a href="/#status">服务状态</a><a href="/#feed">动态</a><a href="/news/">归档</a></nav>
-      <div class="top-right">
-        <button class="icon-btn" id="theme-btn" type="button" aria-label="切换深色 / 浅色">
-          <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-        </button>
-      </div>
-    </div>
-  </header>
+  ${header(active)}
   <main class="wrap page">${body}</main>
   <footer class="foot"><div class="wrap">${footLinks()}
     <p>非官方聚合站，内容以各厂商官方发布为准；中文摘要由 AI 整理，可能有误。额度重置记录来自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>。</p>
   </div></footer>
-  <script src="/page.js" defer></script>
+  ${app ? '<div class="tip" id="tip" role="tooltip" hidden></div>\n  <script src="/app.js" defer></script>' : '<script src="/page.js" defer></script>'}
 </body>
 </html>`;
 }
@@ -158,16 +190,24 @@ function resetStats(prod) {
   };
 }
 
-// ---------------- 动态条目 ----------------
-const itemHtml = (x) => `<article class="it cat-${esc(x.category)}">
-  <div class="it-meta"><span class="cat">${esc(CAT[x.category] || '其他')}</span><span class="vend">${esc(vname(x.vendor))}</span><time datetime="${esc(x.publishedAt)}">${esc(cnDate(x.publishedAt, true))}</time>${x.importance >= 4 ? '<span class="badge hot">重要</span>' : ''}</div>
-  <h4><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a></h4>
-  ${x.summary ? `<p class="it-sum static">${esc(x.summary)}</p>` : ''}
-  <div class="it-src">${x.originalTitle && x.originalTitle !== x.title ? `${esc(x.originalTitle)} · ` : ''}${esc(x.sourceName || '')} · ${esc(domain(x.url))}</div>
+// ---------------- 动态条目（静态版，用于首页预渲染和归档页） ----------------
+const rowHtml = (x, { full = false } = {}) => {
+  const p0 = parts(x.publishedAt);
+  return `<article class="row cat-${esc(x.category)}${full ? ' static' : ''}">
+  <time class="r-time" datetime="${esc(x.publishedAt)}" data-vendor="${esc(vname(x.vendor))}"><b>${p0.month}.${p0.day}</b><span>${p0.hour}:${p0.minute}</span></time>
+  <span class="r-vendor">${vlogo(x.vendor)}<span>${esc(vname(x.vendor))}</span></span>
+  <div class="r-main">
+    <h3 class="r-title"><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a>${x.importance >= 4 ? '<span class="badge hot">重要</span>' : ''}</h3>
+    ${x.summary ? `<p class="r-sum">${esc(x.summary)}</p>` : ''}
+    ${full ? `<div class="it-src">${x.originalTitle && x.originalTitle !== x.title ? `${esc(x.originalTitle)} · ` : ''}${esc(x.sourceName || '')} · ${esc(domain(x.url))}</div>` : ''}
+  </div>
+  <span class="r-tag">${esc(CAT[x.category])}</span>
+  <a class="r-go" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener" aria-label="打开原文">→</a>
 </article>`;
+};
 
 const byDay = new Map();
-for (const x of feed.items) {
+for (const x of items) {
   const k = dayKey(x.publishedAt);
   if (!byDay.has(k)) byDay.set(k, []);
   byDay.get(k).push(x);
@@ -177,48 +217,100 @@ const days = [...byDay.keys()].sort().reverse();
 // ================= 1. 首页（预渲染） =================
 {
   let html = await readFile(p('dist/index.html'), 'utf8');
-  const title = `${NAME}｜新模型・新功能・额度重置`;
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'WebSite',
-    name: NAME,
-    url: `${SITE}/`,
-    description: S.siteDescription,
-  };
+  const title = `${NAME}｜AI 厂商动态与额度重置`;
+  const jsonLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: NAME, url: `${SITE}/`, description: S.siteDescription };
+  html = html
+    .replaceAll('__SITE_NAME__', esc(NAME))
+    .replaceAll('__SITE_TAGLINE__', esc(TAGLINE))
+    .replaceAll('__LAUNCH_DATE__', esc(S.launchDate || ''))
+    .replace('<!--BUILD:HEAD-->', `${headTags({ title, desc: S.siteDescription, path: '/' })}\n  <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`);
+
+  // 头条：近 36 小时里最重要的一条
+  const pool = items.filter((x) => x.category !== 'status');
+  const recent = pool.filter((x) => now - Date.parse(x.publishedAt) < 36 * 3600 * 1000);
+  const hl = [...(recent.length ? recent : pool)].sort((a, b) => b.importance - a.importance || b.publishedAt.localeCompare(a.publishedAt))[0];
   html = html.replace(
-    '<!--BUILD:HEAD-->',
-    `${headTags({ title, desc: S.siteDescription, path: '/' })}\n  <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`,
+    '<!--BUILD:HEADLINE-->',
+    hl
+      ? `<div class="hl-top"><i class="dot-live"></i><span>TODAY</span></div>
+      <div class="hl-meta">${vlogo(hl.vendor)}<b>${esc(vname(hl.vendor))}</b><span class="r-tag" style="--card-c:var(--c-${hl.category})">${esc(CAT[hl.category])}</span><span>${esc(cnDate(hl.publishedAt, true))}</span></div>
+      <h1 class="hl-title"><a href="${esc(safeUrl(hl.url))}" target="_blank" rel="noopener">${esc(hl.title)}</a></h1>
+      ${hl.summary ? `<p class="hl-sum">${esc(hl.summary)}</p>` : ''}`
+      : '',
   );
   html = html.replace(
-    '<!--BUILD:RESETS-->',
-    resets.products
+    '<!--BUILD:GLANCE-->',
+    `<div class="g-block g-resets-wrap"><div class="g-label"><b>额度重置</b><small>距上次全员重置</small><a href="/reset/">全部记录 →</a></div><div class="g-resets">${resets.products
       .map((prod) => {
         const st = resetStats(prod);
-        return `<article class="rc" style="--card-c:${VCOLOR[prod.vendor] || '#ff6b3d'}">
-          <div class="rc-top"><span><i class="vdot"></i>${esc(vname(prod.vendor))}</span><span class="tag">不定期</span></div>
-          <h3><a href="/reset/${esc(prod.id)}/">${esc(prod.name)}</a></h3><p class="scope">${esc(prod.scope || '')}</p>
-          <div class="rc-label">距上次全员重置</div>
-          <div class="odo">${st.last ? `${Math.floor(st.waited / DAY)} 天` : '暂无记录'}</div>
-          ${st.last ? `<p class="meter-text">上次：${esc(cnDate(st.last.at, true))}（北京时间）· 累计 ${st.events.length} 次${st.avg ? ` · 平均 ${dur(st.avg)}一次` : ''}</p>` : ''}
-        </article>`;
+        return `<a class="g-cell" href="/reset/${esc(prod.id)}/" style="--card-c:${vcolor(prod.vendor)}"><span class="g-name">${vlogo(prod.vendor)}${esc(pname(prod))}</span><span class="g-num">${st.last ? Math.floor(st.waited / DAY) : '—'}<small>天</small></span></a>`;
       })
-      .join(''),
+      .join('')}</div></div>`,
   );
+  html = html.replace('<!--BUILD:FEED-->', items.slice(0, 30).map((x) => rowHtml(x)).join(''));
   html = html.replace(
-    '<!--BUILD:FEED-->',
-    days
-      .slice(0, 3)
-      .map((k) => `<div class="day"><h3 class="day-h">${esc(cnDate(`${k}T12:00:00+08:00`))}<small>${byDay.get(k).length} 条</small></h3><div class="items">${byDay.get(k).slice(0, 15).map(itemHtml).join('')}</div></div>`)
-      .join('') + (days.length ? `<p class="more-link"><a href="/news/">查看全部历史动态 →</a></p>` : ''),
+    '<!--BUILD:DIGEST-->',
+    digest?.items?.length
+      ? `<div class="panel-head"><h2>本周值得关注</h2><small>近 7 天</small><a href="/weekly/">周刊 →</a></div>${digest.intro ? `<p class="dg-intro">${esc(digest.intro)}</p>` : ''}<ol class="dg-list">${digest.items
+          .map((x) => `<li><div><a class="dg-title" href="${esc(safeUrl(x.url))}">${esc(x.title)}</a>${x.why ? `<p class="dg-why">${esc(x.why)}</p>` : ''}</div></li>`)
+          .join('')}</ol>`
+      : '',
   );
   html = html.replace('<!--BUILD:LINKS-->', footLinks());
   await out('index.html', html);
 }
 
-// ================= 2. 重置专题页 =================
+// ================= 2. 雷达页 =================
+await out(
+  'radar/index.html',
+  layout({
+    title: `雷达：近 7 天 AI 厂商动态分布 | ${NAME}`,
+    desc: '把最近 7 天各家 AI 厂商的动态画成雷达图：按厂商分区，越靠近中心越新。',
+    path: '/radar/',
+    active: '/radar/',
+    kind: 'radar',
+    app: true,
+    body: `
+    <p class="crumb"><a href="/">首页</a> / 雷达</p>
+    <h1>雷达</h1>
+    <p class="lede">最近 7 天的每条动态都是一个光点：按厂商分区，越靠近中心越新，越大越重要。扫描线扫过时光点会闪亮，点一下看详情。</p>
+    <div class="radar-page">
+      <div class="radar-box">
+        <div class="radar" id="radar">
+          <svg class="radar-grid" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98"/><circle cx="100" cy="100" r="73.5"/><circle cx="100" cy="100" r="49"/><circle cx="100" cy="100" r="24.5"/><line x1="100" y1="2" x2="100" y2="198"/><line x1="2" y1="100" x2="198" y2="100"/></svg>
+          <div class="radar-sweep" id="radar-sweep"></div>
+          <div class="radar-sectors" id="radar-sectors" aria-hidden="true"></div>
+          <div class="radar-blips" id="radar-blips"></div>
+          <div class="radar-core"></div>
+        </div>
+        <p class="radar-cap" id="radar-cap"></p>
+        <div class="radar-legend">${CATS.map((c) => `<span style="--card-c:var(--c-${c})"><i></i>${CAT[c]}</span>`).join('')}</div>
+      </div>
+      <aside class="panel radar-detail" id="radar-detail"><p class="sub">点雷达上的光点查看详情</p></aside>
+    </div>`,
+  }),
+);
+
+// ================= 3. 额度：总览页 + 各产品页 =================
+await out(
+  'reset/index.html',
+  layout({
+    title: `AI 额度重置记录：Claude / Codex / Gemini 多久没重置了 | ${NAME}`,
+    desc: `Claude、Codex、Gemini 全员额度重置计时：${resets.products.map((x) => { const st = resetStats(x); return `${pname(x)} 已 ${Math.floor(st.waited / DAY)} 天`; }).join('，')}。附每次重置的官方原帖。`,
+    path: '/reset/',
+    active: '/reset/',
+    kind: 'resets',
+    app: true,
+    body: `
+    <p class="crumb"><a href="/">首页</a> / 额度重置</p>
+    <h1>额度重置</h1>
+    <p class="lede">各家官方宣布"给全体用户重置额度"的记录和计时。记录同步自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>，每条都能点开原帖核对。</p>
+    <div class="reset-grid" id="reset-grid" style="margin-top:22px"></div>`,
+  }),
+);
 for (const prod of resets.products) {
   const st = resetStats(prod);
-  const short = prod.name.replace(/\s*额度$/, '');
+  const short = pname(prod);
   const title = `${short} 额度重置记录：上次全员重置是什么时候 | ${NAME}`;
   const desc = st.last
     ? `${short} 上一次全员额度重置是 ${cnDate(st.last.at, true)}（北京时间），距今 ${dur(st.waited)}；已记录 ${st.events.length} 次${st.avg ? `，平均 ${dur(st.avg)}一次` : ''}。附每次重置的官方原帖。`
@@ -228,10 +320,10 @@ for (const prod of resets.products) {
     .join('');
   const others = resets.products.filter((x) => x.id !== prod.id).map((x) => `<a href="/reset/${esc(x.id)}/">${esc(x.name)}</a>`).join(' · ');
   const body = `
-    <p class="crumb"><a href="/">首页</a> / <a href="/#resets">额度重置</a> / ${esc(short)}</p>
+    <p class="crumb"><a href="/">首页</a> / <a href="/reset/">额度重置</a> / ${esc(short)}</p>
     <h1>${esc(short)} 额度重置记录</h1>
     <p class="lede">${esc(prod.scope || '')}。${esc(prod.note || '')}</p>
-    <section class="rc page-rc" style="--card-c:${VCOLOR[prod.vendor] || '#ff6b3d'}">
+    <section class="rc page-rc" style="--card-c:${vcolor(prod.vendor)}">
       <div class="rc-label">距上次全员重置</div>
       ${st.last ? `<div class="odo" data-since="${Date.parse(st.last.at)}">${Math.floor(st.waited / DAY)} 天</div>` : '<div class="odo empty">暂无记录</div>'}
       ${st.last ? `<div class="kv"><div><span>上次重置</span><b>${esc(cnDate(st.last.at, true))}</b></div><div><span>累计</span><b>${st.events.length} 次</b></div>${st.avg ? `<div><span>平均间隔</span><b>${esc(dur(st.avg))}</b></div>` : ''}<div><span>最长间隔</span><b>${esc(dur(st.longest))}</b></div></div>` : ''}
@@ -249,28 +341,92 @@ for (const prod of resets.products) {
       <p>记录同步自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>，它汇总了官方人员在 X 上的公告，每条都附原帖链接，可自行核对。</p>
     </div>
     <p class="more-link">其他额度：${others}</p>`;
-  await out(`reset/${prod.id}/index.html`, layout({ title, desc, path: `/reset/${prod.id}/`, body }));
+  await out(`reset/${prod.id}/index.html`, layout({ title, desc, path: `/reset/${prod.id}/`, body, active: '/reset/' }));
 }
 
-// ================= 3. 每日归档 =================
+// ================= 4. 状态页 =================
+await out(
+  'status/index.html',
+  layout({
+    title: `Claude / OpenAI / Gemini 服务状态与近 30 天故障 | ${NAME}`,
+    desc: '汇总 Anthropic、OpenAI、Google 官方状态页最近 30 天的故障记录。大故障之后，厂商有时会给全员重置额度。',
+    path: '/status/',
+    active: '/status/',
+    kind: 'status',
+    app: true,
+    body: `
+    <p class="crumb"><a href="/">首页</a> / 服务状态</p>
+    <h1>服务状态</h1>
+    <p class="lede">各家官方状态页最近 30 天的故障。柱子是每天的故障数，悬停查看；大故障之后，厂商有时会给全员重置额度。</p>
+    <div class="status-grid" id="status-grid" style="margin-top:22px"></div>`,
+  }),
+);
+
+// ================= 5. 周刊 =================
+const weeklyRange = (w) => `${cnDate(w.rangeStart)} – ${cnDate(Date.parse(w.rangeEnd) - 1000)}`;
+const weeklyItems = (w) =>
+  `<ol class="dg-list weekly-list">${w.items
+    .map((x) => `<li><div>
+      <a class="dg-title" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a>
+      ${x.why ? `<p class="dg-why"><b>为什么值得关注：</b>${esc(x.why)}</p>` : ''}
+      ${x.summary ? `<p class="dg-why">${esc(x.summary)}</p>` : ''}
+      <div class="dg-meta">${vlogo(x.vendor)}${esc(vname(x.vendor))} · ${esc(CAT[catOf(x.category)])} · ${esc(cnDate(x.publishedAt))}</div>
+    </div></li>`)
+    .join('')}</ol>`;
+for (const w of weeklies) {
+  const prev = weeklies.find((x) => x.issue === w.issue - 1);
+  const next = weeklies.find((x) => x.issue === w.issue + 1);
+  await out(
+    `weekly/${w.week}/index.html`,
+    layout({
+      title: `周刊第 ${w.issue} 期：${w.items[0]?.title || ''} | ${NAME}`,
+      desc: w.intro || `${weeklyRange(w)} 最值得关注的 5 条 AI 厂商动态。`,
+      path: `/weekly/${w.week}/`,
+      active: '/weekly/',
+      type: 'article',
+      body: `
+      <p class="crumb"><a href="/">首页</a> / <a href="/weekly/">周刊</a> / 第 ${w.issue} 期</p>
+      <h1>周刊第 ${w.issue} 期</h1>
+      <p class="lede">${esc(weeklyRange(w))}${w.intro ? `　${esc(w.intro)}` : ''}</p>
+      <section class="panel" style="margin-top:22px">${weeklyItems(w)}</section>
+      <nav class="pager">${prev ? `<a href="/weekly/${prev.week}/">← 第 ${prev.issue} 期</a>` : '<span></span>'}${next ? `<a href="/weekly/${next.week}/">第 ${next.issue} 期 →</a>` : '<span></span>'}</nav>`,
+    }),
+  );
+}
+await out(
+  'weekly/index.html',
+  layout({
+    title: `AI 周刊：每周最值得关注的 5 个变化 | ${NAME}`,
+    desc: '每周从各大 AI 厂商的动态里挑出最值得关注的 5 条，附"为什么值得关注"。',
+    path: '/weekly/',
+    active: '/weekly/',
+    body: `
+    <p class="crumb"><a href="/">首页</a> / 周刊</p>
+    <h1>周刊</h1>
+    <p class="lede">每周一由 AI 从上一周的动态里挑出最值得关注的 5 条，写清楚为什么重要。也可以订阅 <a href="/weekly.xml">周刊 RSS</a>。</p>
+    ${digest?.items?.length ? `<h2>这周到目前为止（近 7 天）</h2><section class="panel">${digest.intro ? `<p class="dg-intro">${esc(digest.intro)}</p>` : ''}${weeklyItems(digest)}</section>` : ''}
+    <h2>往期</h2>
+    ${weeklies.length ? `<ul class="archive">${weeklies.map((w) => `<li><a href="/weekly/${w.week}/"><b>第 ${w.issue} 期</b><span>${esc(w.week.slice(5))} 起</span><em>${esc(w.items[0]?.title || '')}</em></a></li>`).join('')}</ul>` : '<p class="sub">第一期会在下周一生成。</p>'}`,
+  }),
+);
+
+// ================= 6. 每日归档 =================
 for (let i = 0; i < days.length; i++) {
   const k = days[i];
-  const items = byDay.get(k);
+  const its = byDay.get(k);
   const date = cnDate(`${k}T12:00:00+08:00`);
-  const top = items.filter((x) => x.importance >= 4).concat(items).slice(0, 3).map((x) => x.title);
+  const top = its.filter((x) => x.importance >= 4).concat(its).slice(0, 3).map((x) => x.title);
   const title = `${date} AI 动态：${top[0] || ''} | ${NAME}`;
-  const desc = `${date}共 ${items.length} 条 AI 厂商动态：${[...new Set(top)].join('；')}。`;
+  const desc = `${date}共 ${its.length} 条 AI 厂商动态：${[...new Set(top)].join('；')}。`;
   const prev = days[i + 1], next = days[i - 1];
   const body = `
     <p class="crumb"><a href="/">首页</a> / <a href="/news/">按日期浏览</a> / ${esc(date)}</p>
     <h1>${esc(date)} AI 动态</h1>
-    <p class="lede">共 ${items.length} 条，来自各厂商官方博客、更新日志、模型平台等；中文摘要由 AI 整理。</p>
-    <div class="items">${items.map(itemHtml).join('')}</div>
+    <p class="lede">共 ${its.length} 条，来自各厂商官方博客、更新日志、状态页、模型平台等；中文摘要由 AI 整理。</p>
+    <div class="rows" style="margin-top:20px">${its.map((x) => rowHtml(x, { full: true })).join('')}</div>
     <nav class="pager">${prev ? `<a href="/news/${prev}/">← ${esc(cnDate(`${prev}T12:00:00+08:00`))}</a>` : '<span></span>'}${next ? `<a href="/news/${next}/">${esc(cnDate(`${next}T12:00:00+08:00`))} →</a>` : '<span></span>'}</nav>`;
-  await out(`news/${k}/index.html`, layout({ title, desc, path: `/news/${k}/`, body, type: 'article' }));
+  await out(`news/${k}/index.html`, layout({ title, desc, path: `/news/${k}/`, body, type: 'article', active: '/news/' }));
 }
-
-// 归档目录
 {
   const byMonth = new Map();
   for (const k of days) {
@@ -281,16 +437,16 @@ for (let i = 0; i < days.length; i++) {
   const body = `
     <p class="crumb"><a href="/">首页</a> / 按日期浏览</p>
     <h1>按日期浏览</h1>
-    <p class="lede">共 ${feed.items.length} 条动态，覆盖 ${days.length} 天。</p>
+    <p class="lede">共 ${items.length} 条动态，覆盖 ${days.length} 天。</p>
     ${[...byMonth.entries()]
       .map(([m, ks]) => `<h2>${+m.slice(0, 4)}年${+m.slice(5, 7)}月</h2><ul class="archive">${ks
         .map((k) => { const it = byDay.get(k); const best = it.find((x) => x.importance >= 4) || it[0]; return `<li><a href="/news/${k}/"><b>${+k.slice(8, 10)}日</b><span>${it.length} 条</span><em>${esc(best.title)}</em></a></li>`; })
         .join('')}</ul>`)
       .join('')}`;
-  await out('news/index.html', layout({ title: `按日期浏览 AI 动态 | ${NAME}`, desc: `${NAME}历史动态归档，按日期查看各大 AI 厂商的新模型、新功能和官方动态。`, path: '/news/', body }));
+  await out('news/index.html', layout({ title: `按日期浏览 AI 动态 | ${NAME}`, desc: `${NAME}历史动态归档，按日期查看各大 AI 厂商的新模型、新功能、额度价格和服务状态。`, path: '/news/', body, active: '/news/' }));
 }
 
-// ================= 4. 关于页 / 404 =================
+// ================= 7. 关于页 / 404 =================
 {
   const srcList = sources.filter((s) => !s.disabled).map((s) => `<li>${esc(s.name || s.id)}</li>`).join('');
   const body = `
@@ -298,22 +454,22 @@ for (let i = 0; i < days.length; i++) {
     <h1>关于${esc(NAME)}</h1>
     <p class="lede">${esc(S.siteDescription)}</p>
     <h2>它是怎么运转的</h2>
-    <p>每 30 分钟自动抓取一次各厂商的官方博客、更新日志、GitHub 发布、模型平台和状态页；新内容由 AI 整理成中文标题和摘要。额度重置记录同步自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>，每条附官方原帖。</p>
+    <p>每 30 分钟自动抓取一次各厂商的官方博客、更新日志、GitHub 发布、模型平台和状态页；新内容由 AI 整理成中文标题和摘要，分成模型发布、功能更新、额度与价格、官方动态、服务状态五类。额度重置记录同步自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>，每条附官方原帖。每周一由 AI 挑出上一周最值得关注的 5 条，生成周刊。</p>
     <h2>信息源</h2>
     <ul class="src-list">${srcList}</ul>
     <h2>订阅</h2>
-    <p><a href="/rss.xml">动态 RSS</a> · <a href="/resets.xml">额度重置 RSS</a></p>
+    <p><a href="/rss.xml">动态 RSS</a> · <a href="/resets.xml">额度重置 RSS</a> · <a href="/weekly.xml">周刊 RSS</a></p>
     <h2>免责声明</h2>
-    <p>本站为非官方聚合站，与各 AI 厂商无关联。内容以官方原文为准，AI 生成的摘要可能有误。如有错误或需要删改的内容，请通过下方方式联系。</p>
+    <p>本站为非官方聚合站，与各 AI 厂商无关联，厂商名称和标识仅用于标明信息来源。内容以官方原文为准，AI 生成的摘要可能有误。如有错误或需要删改的内容，请通过下方方式联系。</p>
     <h2>联系</h2>
     <p>${contactLinks.length ? contactLinks.join(' · ') : '暂未设置'}</p>`;
   await out('about/index.html', layout({ title: `关于 | ${NAME}`, desc: `${NAME}是什么、数据从哪来、如何联系。`, path: '/about/', body }));
   await out('404.html', layout({ title: `页面不存在 | ${NAME}`, desc: '页面不存在', path: '/404', body: `<h1>页面不存在</h1><p class="lede">这个页面可能已经移走了。<a href="/">回到首页</a> 或 <a href="/news/">按日期浏览</a>。</p>` }));
 }
 
-// ================= 5. RSS / sitemap / robots / llms.txt =================
+// ================= 8. RSS / sitemap / robots / llms.txt =================
 const xmlEsc = (s) => esc(s).replace(/&#39;/g, '&apos;');
-const rss = (title, desc, path, items) => `<?xml version="1.0" encoding="UTF-8"?>
+const rss = (title, desc, path, entries) => `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
   <title>${xmlEsc(title)}</title>
@@ -322,14 +478,14 @@ const rss = (title, desc, path, items) => `<?xml version="1.0" encoding="UTF-8"?
   <language>zh-CN</language>
   <lastBuildDate>${new Date(now).toUTCString()}</lastBuildDate>
   <atom:link href="${SITE}${path}" rel="self" type="application/rss+xml"/>
-${items.join('\n')}
+${entries.join('\n')}
 </channel>
 </rss>
 `;
 await out(
   'rss.xml',
-  rss(`${NAME} · 动态`, S.siteDescription, '/rss.xml', feed.items.slice(0, 60).map((x) => `  <item>
-    <title>${xmlEsc(`[${CAT[x.category] || '其他'}] ${x.title}`)}</title>
+  rss(`${NAME} · 动态`, S.siteDescription, '/rss.xml', items.slice(0, 60).map((x) => `  <item>
+    <title>${xmlEsc(`[${CAT[x.category]}] ${x.title}`)}</title>
     <link>${xmlEsc(safeUrl(x.url))}</link>
     <guid isPermaLink="false">${xmlEsc(x.id)}</guid>
     <pubDate>${new Date(x.publishedAt).toUTCString()}</pubDate>
@@ -337,7 +493,7 @@ await out(
     <description>${xmlEsc(`${x.summary || ''}${x.summary ? '\n' : ''}来源：${x.sourceName || domain(x.url)}`)}</description>
   </item>`)),
 );
-const prodName = Object.fromEntries(resets.products.map((x) => [x.id, x.name.replace(/\s*额度$/, '')]));
+const prodName = Object.fromEntries(resets.products.map((x) => [x.id, pname(x)]));
 await out(
   'resets.xml',
   rss(`${NAME} · 额度重置`, 'Claude / Codex / Gemini 全员额度重置提醒', '/resets.xml', [...resets.events]
@@ -351,11 +507,26 @@ await out(
     <description>${xmlEsc(`${e.note || ''}\n完整记录：${SITE}/reset/${e.product}/`)}</description>
   </item>`)),
 );
+await out(
+  'weekly.xml',
+  rss(`${NAME} · 周刊`, '每周最值得关注的 5 个 AI 厂商动态', '/weekly.xml', weeklies.map((w) => `  <item>
+    <title>${xmlEsc(`周刊第 ${w.issue} 期：${w.items[0]?.title || ''}`)}</title>
+    <link>${SITE}/weekly/${w.week}/</link>
+    <guid isPermaLink="true">${SITE}/weekly/${w.week}/</guid>
+    <pubDate>${new Date(w.generatedAt).toUTCString()}</pubDate>
+    <description>${xmlEsc(`${w.intro || ''}\n${w.items.map((x, i) => `${i + 1}. ${x.title}${x.why ? ` —— ${x.why}` : ''}`).join('\n')}`)}</description>
+  </item>`)),
+);
 
 const urls = [
   { loc: '/', lastmod: meta.updatedAt, freq: 'hourly', pri: '1.0' },
+  { loc: '/reset/', lastmod: resets.events[0]?.at, freq: 'daily', pri: '0.9' },
   ...resets.products.map((x) => ({ loc: `/reset/${x.id}/`, lastmod: resetStats(x).last?.at, freq: 'daily', pri: '0.9' })),
-  { loc: '/news/', lastmod: feed.items[0]?.publishedAt, freq: 'daily', pri: '0.7' },
+  { loc: '/status/', lastmod: meta.updatedAt, freq: 'hourly', pri: '0.7' },
+  { loc: '/radar/', lastmod: meta.updatedAt, freq: 'hourly', pri: '0.5' },
+  { loc: '/weekly/', lastmod: digest?.generatedAt, freq: 'daily', pri: '0.8' },
+  ...weeklies.map((w) => ({ loc: `/weekly/${w.week}/`, lastmod: w.generatedAt, freq: 'monthly', pri: '0.7' })),
+  { loc: '/news/', lastmod: items[0]?.publishedAt, freq: 'daily', pri: '0.7' },
   ...days.map((k) => ({ loc: `/news/${k}/`, lastmod: byDay.get(k)[0].publishedAt, freq: k === days[0] ? 'hourly' : 'monthly', pri: '0.6' })),
   { loc: '/about/', freq: 'monthly', pri: '0.3' },
 ];
@@ -375,6 +546,7 @@ ${resets.products.map((x) => { const st = resetStats(x); return `- [${x.name}]($
 
 ## 动态
 - [最新动态 RSS](${SITE}/rss.xml)
+- [周刊](${SITE}/weekly/)
 - [按日期浏览](${SITE}/news/)
 - 数据 JSON：${SITE}/data/feed.json（字段：title, summary, category, vendor, url, publishedAt）
 
@@ -382,4 +554,4 @@ ${resets.products.map((x) => { const st = resetStats(x); return `- [${x.name}]($
 - [关于本站](${SITE}/about/)
 `);
 
-console.log(`✓ 构建完成：首页 + ${resets.products.length} 个重置页 + ${days.length} 个日期页 + 归档/关于/404 + RSS×2 + sitemap（${urls.length} 个网址）`);
+console.log(`✓ 构建完成：首页 + 雷达/额度/状态/周刊页 + ${resets.products.length} 个重置页 + ${weeklies.length} 期周刊 + ${days.length} 个日期页 + RSS×3 + sitemap（${urls.length} 个网址）`);

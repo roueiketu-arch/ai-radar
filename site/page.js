@@ -9,6 +9,15 @@
       try { localStorage.setItem('theme', next); } catch (e) {}
     });
   }
+  // 子页面没有搜索面板：点搜索跳到首页并打开
+  const sb = document.getElementById('search-btn');
+  if (sb) sb.addEventListener('click', () => { location.href = '/?search=1'; });
+  document.addEventListener('keydown', (e) => {
+    if (((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') || (e.key === '/' && !e.target.matches('input, textarea'))) {
+      e.preventDefault();
+      location.href = '/?search=1';
+    }
+  });
   // 邮箱链接：HTML 里存的是倒序片段，这里拼回来
   for (const a of document.querySelectorAll('.mail-link')) {
     const m = `${[...a.dataset.u].reverse().join('')}@${[...a.dataset.d].reverse().join('')}`;

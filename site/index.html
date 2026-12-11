@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>AI 雷达｜新模型・新功能・额度重置</title>
-  <meta name="description" content="聚合 OpenAI、Anthropic、Google、DeepSeek、Qwen 等厂商的新模型发布、新功能和官方动态，附 Claude / Codex / Gemini 额度重置计时。">
-  <meta property="og:title" content="AI 雷达">
-  <meta property="og:description" content="AI 厂商新模型、新功能、官方动态，以及额度重置计时，一页扫完。">
+  <title>__SITE_NAME__｜AI 厂商动态与额度重置</title>
+  <meta name="description" content="聚合 OpenAI、Anthropic、Google、DeepSeek、Qwen 等厂商的新模型发布、新功能、额度与价格变化和服务状态，附 Claude / Codex / Gemini 额度重置计时。">
+  <meta property="og:title" content="__SITE_NAME__">
+  <meta property="og:description" content="AI 厂商动态、额度重置、服务状态，一屏看全。">
   <meta name="theme-color" content="#07090d">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <!--BUILD:HEAD-->
   <script>
     // 读取上次选择的深浅色（放在 head 里，避免页面闪一下）
@@ -17,97 +17,71 @@
       if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
     } catch (e) {}
   </script>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/styles.css">
 </head>
-<body>
+<body data-page="home" data-launch="__LAUNCH_DATE__">
   <div class="bg-fx" aria-hidden="true"></div>
 
   <header class="top">
     <div class="wrap top-inner">
-      <a class="brand" href="./" aria-label="AI 雷达首页">
-        <img src="favicon.svg" alt="" width="28" height="28">
-        <span id="site-name">AI 雷达</span>
+      <a class="brand" href="/" aria-label="__SITE_NAME__ 首页">
+        <img src="/favicon.svg" alt="" width="30" height="30">
+        <span class="brand-text"><b id="site-name">__SITE_NAME__</b><small>__SITE_TAGLINE__</small></span>
       </a>
       <nav class="top-nav" aria-label="页面导航">
-        <a href="#resets">额度重置</a>
-        <a href="#status">服务状态</a>
-        <a href="#feed">动态</a>
+        <a href="/" aria-current="page">今日</a>
+        <a href="/radar/">雷达</a>
+        <a href="/reset/">额度</a>
+        <a href="/status/">状态</a>
+        <a href="/weekly/">周刊</a>
+        <a href="/news/">归档</a>
       </nav>
       <div class="top-right">
-        <span class="live" title="数据最后更新时间"><i></i><span id="updated">连接中…</span></span>
+        <button class="search-btn" id="search-btn" type="button" aria-label="搜索">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>搜索</span><kbd>⌘K</kbd>
+        </button>
+        <a class="icon-btn" href="/rss.xml" title="RSS 订阅" aria-label="RSS 订阅">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="6" cy="18" r="1.6" fill="currentColor"/></svg>
+        </a>
         <button class="icon-btn" id="theme-btn" type="button" aria-label="切换深色 / 浅色">
-          <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
         </button>
       </div>
     </div>
   </header>
 
-  <main>
-    <section class="hero wrap">
-      <div class="hero-text">
-        <p class="eyebrow"><span class="blink"></span>AI VENDOR RADAR</p>
-        <h1>AI 雷达</h1>
-        <p class="lede">新模型、新功能、官方动态，还有 Claude / Codex / Gemini 的额度重置计时——一页扫完。</p>
-        <div class="stats" id="stats"></div>
-      </div>
-      <div class="radar-box">
-        <div class="radar" id="radar">
-          <svg class="radar-grid" viewBox="0 0 200 200" aria-hidden="true">
-            <circle cx="100" cy="100" r="98" />
-            <circle cx="100" cy="100" r="73.5" />
-            <circle cx="100" cy="100" r="49" />
-            <circle cx="100" cy="100" r="24.5" />
-            <line x1="100" y1="2" x2="100" y2="198" />
-            <line x1="2" y1="100" x2="198" y2="100" />
-          </svg>
-          <div class="radar-sweep" id="radar-sweep"></div>
-          <div class="radar-sectors" id="radar-sectors" aria-hidden="true"></div>
-          <div class="radar-blips" id="radar-blips"></div>
-          <div class="radar-core"></div>
-        </div>
-        <p class="radar-cap" id="radar-cap">最近 7 天的动态 · 越靠近中心越新 · 点光点跳到那条</p>
-      </div>
+  <main class="wrap home">
+    <!-- 第一屏：头条 + 信号示波器 -->
+    <section class="hero" aria-label="今日头条">
+      <div class="headline" id="headline"><!--BUILD:HEADLINE--></div>
+      <div class="scope" id="scope" aria-label="近 14 天动态量"></div>
     </section>
 
-    <section id="resets" class="block wrap">
-      <div class="block-head">
-        <h2><span class="idx">01</span>额度重置</h2>
-        <p class="sub">记录自动同步自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>（汇总官方人员在 X 上的公告），每条都能点开原帖核对。</p>
-      </div>
-      <div class="reset-grid" id="reset-grid"><!--BUILD:RESETS--></div>
-    </section>
+    <!-- 一眼看全：额度重置 / 服务状态 / 七天动态 -->
+    <section class="glance" id="glance" aria-label="概览"><!--BUILD:GLANCE--></section>
 
-    <section id="status" class="block wrap">
-      <div class="block-head">
-        <h2><span class="idx">02</span>服务状态</h2>
-        <p class="sub">官方状态页最近 30 天的故障。大故障之后，厂商有时会给全员重置额度。</p>
-      </div>
-      <div class="status-grid" id="status-grid"></div>
-    </section>
-
-    <section id="feed" class="block wrap">
-      <div class="block-head">
-        <h2><span class="idx">03</span>动态</h2>
-        <p class="sub">中文标题和摘要由 AI 根据原文整理，点开卡片看完整摘要，细节以原文为准。</p>
-      </div>
-      <div class="toolbar" id="toolbar">
-        <div class="seg" id="cat-tabs" role="tablist" aria-label="分类"><span class="seg-pill" id="seg-pill"></span></div>
-        <div class="tool-row">
-          <div class="chips" id="vendor-chips" aria-label="厂商"></div>
-          <div class="tool-right">
-            <label class="search">
-              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-              <input id="q" type="search" placeholder="搜索标题或摘要" aria-label="搜索" autocomplete="off">
-              <kbd>/</kbd>
-            </label>
+    <div class="main-grid">
+      <section class="feed-col" id="feed" aria-label="最新动态">
+        <div class="feed-head">
+          <h2>最新动态</h2>
+          <div class="seg" id="cat-tabs" role="tablist" aria-label="分类"><span class="seg-pill" id="seg-pill"></span></div>
+          <div class="feed-tools">
+            <label class="select"><select id="vendor-select" aria-label="厂商"><option value="all">全部厂商</option></select></label>
             <label class="switch"><input type="checkbox" id="important"><span class="track"><span class="thumb"></span></span>只看重要</label>
           </div>
         </div>
-      </div>
-      <div id="feed-list" class="feed-list" aria-live="polite"><!--BUILD:FEED--></div>
-      <div id="sentinel" class="sentinel" aria-hidden="true"></div>
-    </section>
+        <div id="feed-list" class="rows" aria-live="polite"><!--BUILD:FEED--></div>
+        <div id="sentinel" class="sentinel" aria-hidden="true"></div>
+      </section>
+
+      <aside class="side-col">
+        <section class="panel" id="digest" aria-label="本周值得关注"><!--BUILD:DIGEST--></section>
+        <section class="panel" id="trends" aria-label="趋势速览"></section>
+        <section class="panel" id="vendors" aria-label="活跃厂商"></section>
+      </aside>
+    </div>
   </main>
 
   <footer class="foot">
@@ -117,9 +91,20 @@
     </div>
   </footer>
 
+  <div class="palette" id="palette" hidden>
+    <div class="pal-box" role="dialog" aria-modal="true" aria-label="搜索">
+      <div class="pal-input">
+        <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="pal-q" type="search" placeholder="搜索动态、厂商、页面…" autocomplete="off" aria-label="搜索内容">
+        <kbd>Esc</kbd>
+      </div>
+      <ul class="pal-list" id="pal-list" role="listbox"></ul>
+      <div class="pal-foot"><span><kbd>↑</kbd><kbd>↓</kbd> 选择</span><span><kbd>Enter</kbd> 打开</span><span><kbd>Esc</kbd> 关闭</span></div>
+    </div>
+  </div>
   <div class="tip" id="tip" role="tooltip" hidden></div>
   <button class="toast" id="toast" type="button" hidden></button>
 
-  <script src="app.js" defer></script>
+  <script src="/app.js" defer></script>
 </body>
 </html>

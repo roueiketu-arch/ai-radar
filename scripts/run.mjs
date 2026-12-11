@@ -9,7 +9,8 @@
 //   node scripts/run.mjs --only=openai-news,hn      只跑指定信息源
 import { rm, mkdir, writeFile } from 'node:fs/promises';
 import { FETCHERS, fetchArticleText } from './lib/sources.mjs';
-import { enrichBatch, mockEnrich, VENDORS, CATEGORIES, providerOf } from './lib/enrich.mjs';
+import { enrichBatch, mockEnrich, VENDORS, CATEGORIES, providerOf, callJsonWithFallback } from './lib/enrich.mjs';
+import { buildDigest, beijingWeekStart, WEEK } from './lib/digest.mjs';
 import { p, readJson, writeJson, loadDotEnv, parseArgs, mapLimit, sha, dayKey, sleep, DAY } from './lib/util.mjs';
 
 loadDotEnv();
@@ -26,6 +27,18 @@ state.sources ??= {};
 state.usage ??= {};
 const feed = await readJson(p('site/data/feed.json'), { items: [] });
 const resets = await readJson(p('site/data/resets.json'));
+
+// 分类迁移（一次性）：旧版的 tip / other 并入"官方动态"；标题明显是额度、价格的改归"额度与价格"
+if ((feed.schema || 1) < 2) {
+  const quotaRe = /额度|限额|速率限制|配额|定价|降价|涨价|套餐|免费层|rate limit|pricing/i;
+  let moved = 0;
+  for (const x of feed.items) {
+    if (x.category === 'tip' || x.category === 'other') { x.category = 'statement'; moved++; }
+    if ((x.category === 'feature' || x.category === 'statement') && quotaRe.test(x.title)) { x.category = 'quota'; moved++; }
+  }
+  feed.schema = 2;
+  console.log(`… 分类迁移：调整 ${moved} 条`);
+}
 
 const backfillDays = Number(args['backfill-days'] ?? process.env.BACKFILL_DAYS ?? 0) || 0;
 const model = (args.model && args.model !== true ? args.model : process.env.MODEL_OVERRIDE) || settings.model;
@@ -83,7 +96,20 @@ await mapLimit(sources, 4, async (src) => {
     if (src.filter) v.filtered = true;
     v.items.push(...items);
     console.log(`✓ ${src.id}: ${items.length} 条状态`);
-    return;
+    // 故障记录也进入动态流（分类：服务状态），交给 AI 写中文标题和摘要
+    items = items
+      .filter((x) => x.publishedAt)
+      .map((x) => ({
+        id: `status:${sha(x.url || `${x.title}|${x.publishedAt}`)}`,
+        sourceId: src.id,
+        vendorHint: src.vendor,
+        categoryHint: 'status',
+        title: x.title,
+        url: x.url || src.page,
+        publishedAt: x.publishedAt,
+        text: `${src.name}：${x.title}（${x.resolved ? '已恢复' : '处理中'}）`,
+        community: false,
+      }));
   }
 
   if (src.type === 'reset-tracker') {
@@ -332,9 +358,57 @@ state.pending = state.pending.filter((x) => !processed.has(x.id));
   await writeJson(p('site/data/feed.json'), feed);
 }
 
+// ---------- 4. 周刊精选 ----------
+// 近 7 天滚动精选（首页右栏，12 小时更新一次）+ 每周一期（周一生成上一周）
+if (!only) {
+  const ai =
+    !dry && modelChain.length && !budgetHit
+      ? async ({ system, input, schema }) => {
+          const r = await callJsonWithFallback({ chain: modelChain, keys, levelFor, system, input, schema, deadline: Date.now() + 4 * 60_000 });
+          const [pin, pout] = settings.pricesPerMillionUsd[r.model] || [0, 0];
+          usageToday.input += r.usage.input;
+          usageToday.output += r.usage.output;
+          usageToday.thought += r.usage.thought;
+          usageToday.calls += 1;
+          usageToday.costUsd = (usageToday.costUsd || 0) + (r.usage.input * pin + (r.usage.output + r.usage.thought) * pout) / 1e6;
+          return r;
+        }
+      : null;
+
+  const digestPath = p('site/data/digest.json');
+  const prevDigest = await readJson(digestPath, null);
+  if (dry || !prevDigest || now - Date.parse(prevDigest.generatedAt) > 12 * 3600 * 1000) {
+    const d = await buildDigest({ items: feed.items, start: now - WEEK, end: now, ai });
+    if (d) {
+      await writeJson(digestPath, d);
+      console.log(`✓ 近 7 天精选：${d.items.length} 条（${d.model || '按重要程度兜底'}）`);
+    }
+  }
+
+  const thisWeek = beijingWeekStart(now);
+  const lastWeekStart = thisWeek.ts - WEEK;
+  const lastWeek = new Date(lastWeekStart + 8 * 3600 * 1000).toISOString().slice(0, 10);
+  const indexPath = p('site/data/weekly/index.json');
+  const weeklyIndex = await readJson(indexPath, { issues: [] });
+  if (!weeklyIndex.issues.some((x) => x.week === lastWeek)) {
+    const d = await buildDigest({ items: feed.items, start: lastWeekStart, end: thisWeek.ts, ai });
+    if (d) {
+      const issue = weeklyIndex.issues.length + 1;
+      await writeJson(p('site/data/weekly', `${lastWeek}.json`), { ...d, issue, week: lastWeek });
+      weeklyIndex.issues.unshift({ issue, week: lastWeek, lead: d.items[0]?.title || '', count: d.total });
+      await writeJson(indexPath, weeklyIndex);
+      console.log(`✓ 周刊第 ${issue} 期（${lastWeek} 那一周）已生成`);
+    }
+  }
+}
+
 if (Object.keys(statusOut).length) {
   for (const v of Object.values(statusOut)) {
-    v.items = v.items.sort((a, b) => (b.publishedAt || '').localeCompare(a.publishedAt || '')).slice(0, 8);
+    // 保留最近 30 天（状态页要画 30 天的故障柱），最多 40 条
+    v.items = v.items
+      .filter((x) => x.publishedAt && now - Date.parse(x.publishedAt) <= 30 * DAY)
+      .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
+      .slice(0, 40);
   }
   const prev = await readJson(p('site/data/status.json'), { vendors: {} });
   await writeJson(p('site/data/status.json'), { updatedAt: nowIso, vendors: { ...prev.vendors, ...statusOut } });
