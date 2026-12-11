@@ -53,10 +53,27 @@
   </header>
 
   <main class="wrap home">
-    <!-- 第一屏：头条 + 信号示波器 -->
+    <!-- 第一屏：头条（报纸头版式大标题）+ 雷达 -->
     <section class="hero" aria-label="今日头条">
       <div class="headline" id="headline"><!--BUILD:HEADLINE--></div>
-      <div class="scope" id="scope" aria-label="近 14 天动态量"></div>
+      <div class="hero-radar">
+        <div class="radar-head"><b>RADAR</b><span>近 7 天 · 越靠近中心越新</span><a href="/radar/">大图 →</a></div>
+        <div class="radar" id="radar">
+          <svg class="radar-grid" viewBox="0 0 200 200" aria-hidden="true">
+            <circle cx="100" cy="100" r="98" />
+            <circle cx="100" cy="100" r="73.5" />
+            <circle cx="100" cy="100" r="49" />
+            <circle cx="100" cy="100" r="24.5" />
+            <line x1="100" y1="2" x2="100" y2="198" />
+            <line x1="2" y1="100" x2="198" y2="100" />
+          </svg>
+          <div class="radar-sweep" id="radar-sweep"></div>
+          <div class="radar-sectors" id="radar-sectors" aria-hidden="true"></div>
+          <div class="radar-blips" id="radar-blips"></div>
+          <div class="radar-core"></div>
+        </div>
+        <p class="radar-cap" id="radar-cap"></p>
+      </div>
     </section>
 
     <!-- 一眼看全：额度重置 / 服务状态 / 七天动态 -->

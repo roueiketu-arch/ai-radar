@@ -186,7 +186,7 @@
     el.innerHTML = `
       <div class="hl-top"><i class="dot-live"></i><span>TODAY · ${now.getFullYear()}.${pad(now.getMonth() + 1)}.${pad(now.getDate())} ${wk}</span>${dayN > 0 ? `<span>上线第 ${dayN} 天</span>` : ''}</div>
       <div class="hl-meta">${vlogo(pick.vendor)}<b>${esc(vendorName(pick.vendor))}</b><span class="r-tag" style="--card-c:var(--c-${pick.category})">${esc(CAT[pick.category])}</span><span>${esc(ago(d))}</span>${pick.importance >= 4 ? '<span class="badge hot">重要</span>' : ''}</div>
-      <h1 class="hl-title"><a href="${esc(safeUrl(pick.url))}" target="_blank" rel="noopener">${esc(pick.title)}</a></h1>
+      <h1 class="hl-title ${pick.title.length > 30 ? 'xl-long' : pick.title.length > 20 ? 'long' : ''}"><a href="${esc(safeUrl(pick.url))}" target="_blank" rel="noopener">${esc(pick.title)}</a></h1>
       ${pick.summary ? `<p class="hl-sum">${esc(pick.summary)}</p>` : ''}
       <div class="hl-actions"><a class="btn" href="${esc(safeUrl(pick.url))}" target="_blank" rel="noopener">阅读原文 ↗</a><button class="ghost-btn" type="button" data-jump="${esc(pick.id)}">在动态里展开</button></div>`;
   }
@@ -201,9 +201,8 @@
     }
     return d;
   }
-  function renderScope() {
-    const el = $('#scope');
-    if (!el) return;
+  /** 近 14 天每天的动态量，画成迷你波形（放在横带的"七天动态"格里） */
+  function spark14() {
     const N = 14;
     const today = dayStart(Date.now());
     const counts = Array.from({ length: N }, (_, i) => {
@@ -211,26 +210,16 @@
       return items.filter((x) => { const t = Date.parse(x.publishedAt); return t >= s && t < s + DAY; }).length;
     });
     const max = Math.max(...counts, 1);
-    const pts = counts.map((c, i) => [(i / (N - 1)) * 100, 94 - (c / max) * 80]);
+    const pts = counts.map((c, i) => [(i / (N - 1)) * 100, 92 - (c / max) * 80]);
     const line = smooth(pts);
-    const pi = counts.indexOf(Math.max(...counts));
-    const n7 = items.filter((x) => within(x, 7 * DAY)).length;
-    const cat7 = {};
-    for (const x of items) if (within(x, 7 * DAY)) cat7[x.category] = (cat7[x.category] || 0) + 1;
-    el.innerHTML = `
-      <div class="scope-head"><b>SIGNAL</b><span>近 14 天动态量</span><a href="/radar/">打开雷达 →</a></div>
-      <div class="scope-big"><b>${counts[N - 1]}</b><span>今日</span><b style="font-size:22px;margin-left:10px">${n7}</b><span>近 7 天</span></div>
-      <div class="wave">
-        <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-          <defs><linearGradient id="wave-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--scan)" stop-opacity=".35"/><stop offset="1" stop-color="var(--scan)" stop-opacity="0"/></linearGradient></defs>
-          <line class="grid-l" x1="0" y1="34" x2="100" y2="34"/><line class="grid-l" x1="0" y1="64" x2="100" y2="64"/><line class="grid-l" x1="0" y1="94" x2="100" y2="94"/>
-          <path class="area" d="${line} L100,100 L0,100 Z"/><path class="line" d="${line}"/>
-        </svg>
-        <i class="peak" style="left:${pts[pi][0]}%;top:${pts[pi][1]}%" title="峰值 ${counts[pi]} 条"></i>
-        <i class="scanline"></i>
-      </div>
-      <div class="wave-axis"><span>14 天前</span><span>峰值 ${counts[pi]} 条</span><span>今天</span></div>
-      <div class="scope-cats">${CATS.map((c) => `<span style="--card-c:var(--c-${c})"><i></i>${CAT[c]} ${cat7[c] || 0}</span>`).join('')}</div>`;
+    const last = pts[N - 1];
+    return `<div class="spark" title="近 14 天每天：${counts.join(' / ')}">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <defs><linearGradient id="spark-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--scan)" stop-opacity=".35"/><stop offset="1" stop-color="var(--scan)" stop-opacity="0"/></linearGradient></defs>
+        <path class="area" d="${line} L100,100 L0,100 Z"/><path class="line" d="${line}"/>
+      </svg>
+      <i class="peak" style="left:${last[0]}%;top:${last[1]}%"></i>
+    </div><div class="spark-axis"><span>14 天前</span><span>今日 ${counts[N - 1]}</span></div>`;
   }
 
   // ================= 首页：一眼看全的横带 =================
@@ -275,9 +264,9 @@
         <ul>${rows.join('') || '<li><span></span><span class="sub">暂无数据</span><span></span></li>'}</ul>
       </div>
       <a class="g-block g-signal" href="/radar/">
-        <div class="g-label"><b>七天动态</b><small>雷达</small></div>
+        <div class="g-label"><b>七天动态</b><small>近 14 天走势</small></div>
         <div class="g-num">${n7}<small>条</small></div>
-        <em>打开雷达 →</em>
+        ${spark14()}
       </a>`;
   }
 
@@ -473,7 +462,13 @@
     const x = itemById(el.dataset.id);
     return x ? `<small>${esc(vendorName(x.vendor))} · ${esc(CAT[x.category])} · ${esc(ago(new Date(x.publishedAt)))}</small>${esc(x.title)}` : '';
   });
-  $('#radar-blips')?.addEventListener('click', (e) => { const b = e.target.closest('.blip'); if (b) showRadarDetail(b.dataset.id); });
+  // 雷达页：点光点在右侧看详情；首页：点光点跳到下面动态列表里那条并展开
+  $('#radar-blips')?.addEventListener('click', (e) => {
+    const b = e.target.closest('.blip');
+    if (!b) return;
+    if ($('#radar-detail')) showRadarDetail(b.dataset.id);
+    else { hideTip(); jumpTo(b.dataset.id); }
+  });
 
   // ================= 额度页（详细卡片） =================
   function renderResets() {
@@ -770,7 +765,6 @@
     data = { feed: feed || { items: [] }, resets, status, meta, digest };
     buildItems();
     renderHeadline();
-    renderScope();
     renderGlance();
     renderFeed();
     renderDigest();

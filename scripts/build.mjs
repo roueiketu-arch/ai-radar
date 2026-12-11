@@ -239,7 +239,7 @@ const days = [...byDay.keys()].sort().reverse();
     hl
       ? `<div class="hl-top"><i class="dot-live"></i><span>TODAY</span></div>
       <div class="hl-meta">${vlogo(hl.vendor)}<b>${esc(vname(hl.vendor))}</b><span class="r-tag" style="--card-c:var(--c-${hl.category})">${esc(CAT[hl.category])}</span><span>${esc(cnDate(hl.publishedAt, true))}</span></div>
-      <h1 class="hl-title"><a href="${esc(safeUrl(hl.url))}" target="_blank" rel="noopener">${esc(hl.title)}</a></h1>
+      <h1 class="hl-title ${hl.title.length > 30 ? 'xl-long' : hl.title.length > 20 ? 'long' : ''}"><a href="${esc(safeUrl(hl.url))}" target="_blank" rel="noopener">${esc(hl.title)}</a></h1>
       ${hl.summary ? `<p class="hl-sum">${esc(hl.summary)}</p>` : ''}`
       : '',
   );
