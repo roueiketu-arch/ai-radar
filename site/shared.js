@@ -244,10 +244,10 @@
       });
       const lp = last ? bj(last.at) : null;
       return `<a class="g-cell" href="/reset/${esc(p.id)}/" style="--card-c:${vcolor(p.vendor)}" title="近 12 周每周重置次数：${weeks.join(' / ')}">
-        <span class="g-name">${vlogo(p.vendor)}${esc(pname(p))}${avg && waited > avg ? '<small style="color:var(--accent)">· 超平均</small>' : ''}</span>
+        <span class="g-name">${vlogo(p.vendor)}${esc(pname(p))}${avg && waited > avg ? '<small class="g-overavg" style="color:var(--accent)">· 超平均</small>' : ''}</span>
         <span class="g-num"${last ? ` data-since="${ts(last.at)}" data-since-fmt="short"` : ''}>${last ? `${sinceParts(waited)[0]}<small>${sinceParts(waited)[1]}</small>` : '—<small>天</small>'}</span>
         <span class="g-bars" aria-hidden="true">${weeks.map((c) => `<i class="${c ? 'on' : ''}" style="height:${c ? 8 + Math.min(c, 3) * 7 : 3}px"></i>`).join('')}</span>
-        <span class="g-meta">${last ? `上次 ${lp.mo}/${lp.d}${avg ? ` · 平均 ${Math.round(avg / DAY)} 天一次` : ''} · 共 ${ev.length} 次` : '暂无记录'}</span>
+        <span class="g-meta">${last ? `上次 ${lp.mo}/${lp.d}<span class="g-more">${avg ? ` · 平均 ${Math.round(avg / DAY)} 天一次` : ''} · 共 ${ev.length} 次</span>` : '暂无记录'}</span>
       </a>`;
     });
     const sv = status?.vendors || {};
@@ -466,7 +466,7 @@
       note = '按重要程度';
     }
     return `
-      <div class="panel-head"><h2>本周值得关注</h2><small>近 7 天 · ${note}</small><a href="/weekly/">周刊 →</a></div>
+      <div class="panel-head"><h2>近 7 天精选</h2><small>${note}</small><button class="dg-toggle" type="button" aria-controls="digest"><span class="when-closed">展开 ${picks.length} 条</span><span class="when-open">收起</span></button><a href="/weekly/">周刊 →</a></div>
       ${dg?.intro ? `<p class="dg-intro">${esc(dg.intro)}</p>` : ''}
       <ol class="dg-list">${picks.map((x) => `<li><div>
         <a class="dg-title" href="${esc(safeUrl(x.url))}" data-jump="${esc(x.id)}">${esc(x.title)}</a>

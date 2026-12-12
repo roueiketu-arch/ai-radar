@@ -9,6 +9,10 @@
       try { localStorage.setItem('theme', next); } catch (e) {}
     });
   }
+  // 手机底部导航的"更多"菜单：点别处时收起
+  document.addEventListener('click', (e) => {
+    for (const d of document.querySelectorAll('.tab-more[open]')) if (!d.contains(e.target)) d.open = false;
+  });
   // 搜索快捷键的显示：Mac 是 ⌘K，其他系统是 Ctrl K
   if (/Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent)) {
     for (const k of document.querySelectorAll('kbd.mod-k')) k.textContent = '⌘K';

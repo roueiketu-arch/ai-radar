@@ -168,7 +168,23 @@ function header(active) {
         </button>
       </div>
     </div>
-  </header>`;
+  </header>
+  ${tabbar(active)}`;
+}
+
+// ---------------- 手机 / 平板底部导航（900px 以下顶部导航隐藏，用它替代；不依赖 JS） ----------------
+const TAB_ICON = {
+  '/': '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h12v14H6a2 2 0 0 1-2-2V5zm12 4h3v8a2 2 0 0 1-2 2M7 9h6M7 13h6M7 16h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  '/radar/': '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 12l5.5-5.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+  '/reset/': '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v4h-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  '/status/': '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2-5 4 10 2-5h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  more: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="1.7" fill="currentColor"/><circle cx="12" cy="12" r="1.7" fill="currentColor"/><circle cx="18" cy="12" r="1.7" fill="currentColor"/></svg>',
+};
+function tabbar(active) {
+  const tab = (u, n) => `<a href="${u}"${u === active ? ' aria-current="page"' : ''}>${TAB_ICON[u]}<span>${n}</span></a>`;
+  const more = [['周刊', '/weekly/'], ['按日期归档', '/news/'], ['关于', '/about/'], ['RSS 订阅', '/rss.xml']];
+  const cur = more.some(([, u]) => u === active);
+  return `<nav class="tabbar" aria-label="页面导航">${tab('/', '今日')}${tab('/radar/', '雷达')}${tab('/reset/', '额度')}${tab('/status/', '状态')}<details class="tab-more${cur ? ' cur' : ''}"><summary>${TAB_ICON.more}<span>更多</span></summary><div class="tab-menu">${more.map(([n, u]) => `<a href="${u}"${u === active ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</div></details></nav>`;
 }
 
 // ---------------- 结构化数据（JSON-LD，给搜索引擎看） ----------------
@@ -204,7 +220,7 @@ function layout({ title, desc, path, body, type, active, kind = 'page', app = fa
 <html lang="zh-CN" data-theme="dark">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(desc)}">
   <meta property="og:title" content="${esc(title)}">
@@ -306,6 +322,7 @@ const days = [...byDay.keys()].sort().reverse();
     TRENDS: A.trendsHtml(homeItems, now),
     VENDORS: A.vendorsHtml(homeItems, now, ui0),
     LINKS: footLinks(),
+    TABBAR: tabbar('/'),
   };
   for (const [k, v] of Object.entries(fill)) {
     if (!html.includes(`<!--BUILD:${k}-->`)) throw new Error(`index.html 里缺少 <!--BUILD:${k}-->`);
@@ -522,7 +539,7 @@ for (let i = 0; i < days.length; i++) {
     <p>本站为非官方聚合站，与各 AI 厂商无关联，厂商名称和标识仅用于标明信息来源。厂商图标来自 <a href="https://simpleicons.org" target="_blank" rel="noopener">Simple Icons</a>（CC0），商标归各自公司所有。内容以官方原文为准，AI 生成的摘要可能有误。如有错误或需要删改的内容，请通过下方方式联系。</p>
     <h2>联系</h2>
     <p>${contactLinks.length ? contactLinks.join(' · ') : '暂未设置'}</p>`;
-  await out('about/index.html', layout({ title: `关于 | ${NAME}`, desc: `${NAME}是什么、数据从哪来、如何联系。`, path: '/about/', body }));
+  await out('about/index.html', layout({ title: `关于 | ${NAME}`, desc: `${NAME}是什么、数据从哪来、如何联系。`, path: '/about/', body, active: '/about/' }));
   await out('404.html', layout({ title: `页面不存在 | ${NAME}`, desc: '页面不存在', path: '/404', body: `<h1>页面不存在</h1><p class="lede">这个页面可能已经移走了。<a href="/">回到首页</a> 或 <a href="/news/">按日期浏览</a>。</p>` }));
 }
 

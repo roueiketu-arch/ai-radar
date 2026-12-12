@@ -426,6 +426,18 @@
   }
   $('#theme-btn')?.addEventListener('click', toggleTheme);
 
+  // 手机底部导航的"更多"菜单：点别处时收起
+  document.addEventListener('click', (e) => {
+    for (const d of $$('.tab-more[open]')) if (!d.contains(e.target)) d.open = false;
+  });
+  // 窄屏上"近 7 天精选"默认折叠：点按钮展开 / 收起（右栏重画时状态保留在 #digest 上）
+  $('#digest')?.addEventListener('click', (e) => {
+    if (!e.target.closest('.dg-toggle')) return;
+    const d = $('#digest');
+    d.classList.toggle('open');
+    $('.dg-toggle', d)?.setAttribute('aria-expanded', String(d.classList.contains('open')));
+  });
+
   // 页脚邮箱链接：HTML 里存的是倒序片段，这里拼回来（减少被爬虫收集）
   $$('.mail-link').forEach((a) => {
     const m = `${[...a.dataset.u].reverse().join('')}@${[...a.dataset.d].reverse().join('')}`;
