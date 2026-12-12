@@ -283,8 +283,8 @@ a.icon-btn { text-decoration: none; }
 .r-more > div { overflow: clip; min-height: 0; } /* clip 不像 hidden 那样自动把最小高度降到 0，要手动写 */
 /* 展开后留一点溢出余量，按钮的光晕 / 焦点框不被裁掉；内容随展开淡入，过渡中看不到生硬的裁切边 */
 .row.open .r-more > div { overflow-clip-margin: 8px; }
-.r-more-in { opacity: 0; transition: opacity 0.2s ease; }
-.row.open .r-more-in { opacity: 1; transition: opacity 0.3s ease 0.08s; }
+.r-more-in { opacity: 0; visibility: hidden; transition: opacity 0.2s ease, visibility 0s linear 0.2s; } /* 收起时 visibility:hidden，里面的链接不会被 Tab 选中 */
+.row.open .r-more-in { opacity: 1; visibility: visible; transition: opacity 0.3s ease 0.08s, visibility 0s; }
 .r-more-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line-2); font-size: 12.5px; color: var(--faint); }
 .r-more-in .orig { overflow-wrap: anywhere; }
 .r-more-in .also a { color: var(--text); text-underline-offset: 3px; }
@@ -856,3 +856,8 @@ kbd { padding: 1px 6px; border-radius: 5px; border: 1px solid var(--line-2); fon
   .g-status .g-foot, .g-signal { display: none; }
   .hl-top span:last-child:not(.tz) { display: none; } /* "上线第 N 天" */
 }
+
+/* 收起的分组：里面的条目不进入 Tab 顺序 */
+.row-group:not(.open) .group-body > div { visibility: hidden; transition: visibility 0s linear 0.35s; }
+.row-group.open .group-body > div { visibility: visible; }
+.rows-empty p { margin: 0 0 12px; }

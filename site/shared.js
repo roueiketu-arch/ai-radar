@@ -190,9 +190,9 @@
     }
     return d;
   }
-  /** 近 14 天每天的动态量（北京时间自然日），画成迷你波形 */
+  /** 近 7 天（含今天）每天的资讯数（北京时间自然日，不含额度重置记录），画成迷你波形，和旁边的"七天动态"数字同一口径 */
   function sparkHtml(items, now) {
-    const N = 14;
+    const N = 7;
     const today = dayStart(now);
     const counts = Array.from({ length: N }, (_, i) => {
       const s = today - (N - 1 - i) * DAY;
@@ -202,13 +202,14 @@
     const pts = counts.map((c, i) => [(i / (N - 1)) * 100, 92 - (c / max) * 80]);
     const line = smooth(pts);
     const last = pts[N - 1];
-    return `<div class="spark" title="近 14 天每天：${counts.join(' / ')}">
+    const first = bj(today - (N - 1) * DAY);
+    return `<div class="spark" title="近 7 天每天：${counts.join(' / ')}">
       <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
         <defs><linearGradient id="spark-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--scan)" stop-opacity=".35"/><stop offset="1" stop-color="var(--scan)" stop-opacity="0"/></linearGradient></defs>
         <path class="area" d="${line} L100,100 L0,100 Z"/><path class="line" d="${line}"/>
       </svg>
       <i class="peak" style="left:${last[0]}%;top:${last[1].toFixed(2)}%"></i>
-    </div><div class="spark-axis"><span>14 天前</span><span>今日 ${counts[N - 1]}</span></div>`;
+    </div><div class="spark-axis"><span>${first.mo}/${first.d}</span><span>今日 ${counts[N - 1]} 条</span></div>`;
   }
   const STATUS_LABEL = { Anthropic: 'Claude', OpenAI: 'OpenAI', Google: 'Gemini' };
   // ---------- 服务状态：首页横带和状态页共用同一套判断 ----------
@@ -270,7 +271,7 @@
         <p class="g-foot">近 7 天三家共 ${inc7} 起故障记录</p>
       </div>
       <a class="g-block g-signal" href="/radar/">
-        <div class="g-label"><b>七天动态</b><small>近 14 天走势</small></div>
+        <div class="g-label"><b>七天动态</b><small>资讯，不含额度重置</small></div>
         <div class="g-num">${n7}<small>条</small></div>
         <div class="spark-wrap">${sparkHtml(items, now)}</div>
       </a>`;
@@ -387,7 +388,7 @@
         </div></div></div>
       </div>
       <span class="r-tag">${esc(CAT[x.category])}</span>
-      <button class="r-go" type="button" aria-label="展开 / 收起">${CHEVRON}</button>
+      <button class="r-go" type="button" aria-label="展开 / 收起" aria-expanded="false">${CHEVRON}</button>
     </article>`;
   }
   // 同一来源在 1 小时内连发 3 条以上（比如博客一次推送一批），合成一组，避免刷屏
@@ -423,15 +424,16 @@
           <ul class="gh-list">${g.slice(0, 3).map((y) => `<li>${esc(y.title)}</li>`).join('')}${g.length > 3 ? `<li class="more">还有 ${g.length - 3} 条…</li>` : ''}</ul>
         </div>
         <span class="r-tag gh-count">${g.length} 条</span>
-        <button class="r-go" type="button" aria-label="展开这一组">${CHEVRON}</button>
+        <button class="r-go" type="button" aria-label="展开这一组" aria-expanded="false">${CHEVRON}</button>
       </div>
       <div class="group-body"><div>${g.map((y) => rowHtml(y, 0, o)).join('')}</div></div>
     </div>`;
   }
+  const dayLabel = ([n, r] = [0, 0]) => [n ? `${n} 条` : '', r ? `重置 ${r} 次` : ''].filter(Boolean).join(' · ') || '0 条';
   /** 新建一份列表状态（筛选结果 → 分组单元） */
   function feedState(list) {
-    const dayCount = new Map();
-    for (const x of list) { const k = dayStart(x.publishedAt); dayCount.set(k, (dayCount.get(k) || 0) + 1); }
+    const dayCount = new Map(); // 某天的 [资讯条数, 额度重置次数]
+    for (const x of list) { const k = dayStart(x.publishedAt); const c = dayCount.get(k) || [0, 0]; c[x.synthetic ? 1 : 0]++; dayCount.set(k, c); }
     return { list, units: buildUnits(list), rendered: 0, lastDayKey: null, dayCount };
   }
   /** 接着往下渲染 n 个单元，按天（北京时间）插分隔线；--i 让新加载的一批依次浮入 */
@@ -447,7 +449,7 @@
         st.lastDayKey = key;
         const p = bj(t);
         const label = key === today ? '今天' : key === today - DAY ? '昨天' : WEEKDAY[p.w];
-        html += `<div class="day-sep" style="--i:${k - st.rendered}"><b>${label}</b><span>${p.mo}月${p.d}日</span><i></i><small>${st.dayCount.get(key) || 0} 条</small></div>`;
+        html += `<div class="day-sep" style="--i:${k - st.rendered}"><b>${label}</b><span>${p.mo}月${p.d}日</span><i></i><small>${dayLabel(st.dayCount.get(key))}</small></div>`;
       }
       const u = st.units[k];
       html += u.item ? rowHtml(u.item, k - st.rendered, o) : groupHtml(u.group, k - st.rendered, o);

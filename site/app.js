@@ -163,12 +163,17 @@
     if (!box) return;
     renderTabs();
     feed = A.feedState(A.filterItems(items, ui));
-    box.innerHTML = (feed.list.length ? A.feedChunk(feed, PAGE, rowOpts()) : '<p class="rows-empty">没有符合条件的动态</p>') + endNote();
+    box.innerHTML = (feed.list.length ? A.feedChunk(feed, PAGE, rowOpts()) : emptyHtml()) + endNote();
     if (instant) noAnim($$('.row, .row-group, .day-sep', box));
     $$('#vendors [data-vendor]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.vendor === ui.vendor)));
   }
   function appendRows(n) {
     $('#feed-list').insertAdjacentHTML('beforeend', A.feedChunk(feed, n, rowOpts()) + endNote());
+  }
+  /** 筛选结果为空：列出当前条件，给"清除筛选"按钮 */
+  function emptyHtml() {
+    const conds = [ui.cat !== 'all' && CAT[ui.cat], ui.vendor !== 'all' && vendorName(ui.vendor), ui.important && '只看重要'].filter(Boolean);
+    return `<div class="rows-empty"><p>近 ${data.feed?.days || 60} 天没有符合条件的动态${conds.length ? `（${conds.map(esc).join(' + ')}）` : ''}</p>${conds.length ? '<button class="btn" type="button" data-clear-filters>清除筛选</button>' : ''}</div>`;
   }
   /** 列表到底时提示：首页只放近 N 天，更早的在按日期归档里 */
   function endNote() {
@@ -178,8 +183,8 @@
   }
 
   function toggleOpen(el, force) {
-    if (el.classList.contains('group-head')) el.parentElement.classList.toggle('open', force);
-    else el.classList.toggle('open', force);
+    const open = el.classList.contains('group-head') ? el.parentElement.classList.toggle('open', force) : el.classList.toggle('open', force);
+    $('.r-go', el)?.setAttribute('aria-expanded', String(open));
     hidePeek();
   }
 
@@ -324,10 +329,8 @@
     const pages = PAGES.concat((data.resets?.products || []).map((p) => [`${p.name}重置记录`, `/reset/${p.id}/`]))
       .filter(([n, u]) => !terms.length || match(`${n} ${u}`))
       .map(([n, u]) => ({ kind: 'page', title: n, sub: u, href: u }));
-    const its = (terms.length
-      ? items.filter((x) => match(`${x.title} ${x.summary || ''} ${x.originalTitle || ''} ${x.vendor} ${vendorName(x.vendor)} ${CAT[x.category]}`)).slice(0, 20)
-      : items.filter(A.isMajor).slice(0, 6)
-    ).map((x) => ({ kind: 'item', id: x.id, vendor: x.vendor, title: x.title, sub: `${vendorName(x.vendor)} · ${ago(x.publishedAt)}` }));
+    const hits = terms.length ? items.filter((x) => match(`${x.title} ${x.summary || ''} ${x.originalTitle || ''} ${x.vendor} ${vendorName(x.vendor)} ${CAT[x.category]}`)) : [];
+    const its = (terms.length ? hits.slice(0, 20) : items.filter(A.isMajor).slice(0, 6)).map((x) => ({ kind: 'item', id: x.id, vendor: x.vendor, title: x.title, sub: `${vendorName(x.vendor)} · ${ago(x.publishedAt)}` }));
     palItems = [...its, ...pages.slice(0, terms.length ? 4 : 7)];
     palSel = Math.min(palSel, Math.max(0, palItems.length - 1));
     let i = 0;
@@ -335,19 +338,29 @@
     const itemsHtml = its.map(li).join('');
     const pagesHtml = palItems.slice(its.length).map(li).join('');
     $('#pal-list').innerHTML = palItems.length
-      ? `${its.length ? `<li class="pg">${terms.length ? `动态（${its.length}）` : '最近重要动态'}</li>` : ''}${itemsHtml}${pagesHtml ? `<li class="pg">页面</li>${pagesHtml}` : ''}`
-      : '<li class="pe">没有找到相关内容</li>';
+      ? `${its.length ? `<li class="pg">${terms.length ? `动态 · 匹配 ${hits.length} 条${hits.length > its.length ? `，显示最新 ${its.length} 条` : ''}` : '最近重要动态'}</li>` : ''}${itemsHtml}${pagesHtml ? `<li class="pg">页面</li>${pagesHtml}` : ''}`
+      : `<li class="pe">近 ${data.feed?.days || 60} 天里没有找到相关内容 · <a href="/news/">按日期浏览更早的</a></li>`;
   }
   function palOpen() {
     const p = $('#palette');
     if (!p) { location.href = '/?search=1'; return; } // 这一页没有搜索面板：去首页打开
+    palReturn = document.activeElement;
+    for (const el of $$('body > header, body > main, body > footer, body > nav')) el.inert = true; // 背景不可操作，Tab 不会跑到弹窗后面
     p.hidden = false;
     $('#pal-q').value = '';
     palSel = 0;
     palRender();
     setTimeout(() => $('#pal-q').focus(), 0);
   }
-  function palClose() { const p = $('#palette'); if (p) p.hidden = true; }
+  let palReturn = null;
+  function palClose() {
+    const p = $('#palette');
+    if (!p || p.hidden) return;
+    p.hidden = true;
+    for (const el of $$('[inert]')) el.inert = false;
+    palReturn?.focus?.({ preventScroll: true }); // 回到打开搜索的那个按钮
+    palReturn = null;
+  }
   function palGo(i) {
     const x = palItems[i];
     if (!x) return;
@@ -367,6 +380,7 @@
       if (e.key === 'ArrowDown') { e.preventDefault(); palSel = Math.min(palSel + 1, palItems.length - 1); palRender(); $('#pal-list [aria-selected="true"]')?.scrollIntoView({ block: 'nearest' }); }
       else if (e.key === 'ArrowUp') { e.preventDefault(); palSel = Math.max(palSel - 1, 0); palRender(); $('#pal-list [aria-selected="true"]')?.scrollIntoView({ block: 'nearest' }); }
       else if (e.key === 'Enter') { e.preventDefault(); palGo(palSel); }
+      else if (e.key === 'Tab') e.preventDefault(); // 弹窗里只有输入框可聚焦，焦点不离开
       else if (e.key === 'Escape') { e.preventDefault(); palClose(); }
     });
   } else {
@@ -386,9 +400,10 @@
   }
   document.addEventListener('keydown', (e) => {
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); palOpen(); return; }
+    if (e.key === 'Escape' && $('#palette') && !$('#palette').hidden) { e.preventDefault(); palClose(); return; }
     if (e.key === 'Escape' && popAnchor) { const a = popAnchor; closeVendorPop(); a.focus(); return; }
     if (e.metaKey || e.ctrlKey || e.altKey) return;
-    if (e.target.matches('input, textarea, select')) return;
+    if (e.target.matches?.('input, textarea, select')) return;
     const visRows = () => $$('#feed-list .row').filter((r) => !r.closest('.row-group:not(.open) .group-body'));
     const rows = visRows();
     const i = sel ? rows.indexOf(sel) : -1;
@@ -471,7 +486,7 @@
    * 否则筛选结果变短时，左边会只剩一片空白（右栏还撑着页面高度）。
    * force：从右栏点进来时，无论在哪都滚到列表起点。
    */
-  function scrollFeedTop(force = false) {
+  function scrollFeedTop(force = false, instant = false) {
     const list = $('#feed-list'), head = $('.feed-head');
     if (!list || !head) return;
     // 落点：列表第一条正好露在吸顶筛选栏（吸顶位置 + 栏高，含厂商那一行）下方
@@ -481,7 +496,7 @@
     if (force ? Math.abs(dist) <= 4 : dist <= 4) return;
     // 距离很远时先瞬移到目标附近，只平滑滚最后一小段：一下就到位，不会拖着长尾停在半路
     if (!reduceMotion && Math.abs(dist) > innerHeight) scrollTo({ top: top + Math.sign(dist) * Math.round(innerHeight * 0.35), behavior: 'instant' });
-    scrollTo({ top, behavior: smooth });
+    scrollTo({ top, behavior: instant ? "instant" : smooth });
   }
   function applyFilter(force = false) { syncUrl(); renderFeed(); scrollFeedTop(force); }
   function setCat(c, force) { ui.cat = c; applyFilter(force); }
@@ -518,6 +533,12 @@
     $('#trends').addEventListener('click', (e) => { const b = e.target.closest('[data-cat]'); if (b) setCat(b.dataset.cat, true); });
     $('#vendors').addEventListener('click', (e) => { const b = e.target.closest('[data-vendor]'); if (b) setVendor(b.dataset.vendor, true); });
     $('#feed-list').addEventListener('click', (e) => {
+      if (e.target.closest('[data-clear-filters]')) {
+        Object.assign(ui, { cat: 'all', vendor: 'all', important: false });
+        $('#important').checked = false;
+        applyFilter(true);
+        return;
+      }
       if (e.target.closest('a')) return;
       const el = e.target.closest('.row');
       if (!el) return;
@@ -620,6 +641,7 @@
     if (firstLoad) {
       const sp = new URLSearchParams(location.search);
       if (sp.get('focus')) jumpTo(sp.get('focus'));
+      else if (PAGE_KIND === 'home' && (sp.get('cat') || sp.get('v') || sp.get('hot'))) setTimeout(() => scrollFeedTop(true, true), 0); // 直接定位，不要动画
       else if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) requestAnimationFrame(() => el.scrollIntoView({ behavior: 'instant' })); }
       if (sp.get('search')) palOpen();
     }

@@ -496,7 +496,7 @@ for (let i = 0; i < days.length; i++) {
   const body = `
     <p class="crumb"><a href="/">首页</a> / <a href="/news/">按日期浏览</a> / ${esc(date)}</p>
     <h1>${esc(date)} AI 动态</h1>
-    <p class="lede">共 ${its.length} 条，来自各厂商官方博客、更新日志、状态页、模型平台等；中文摘要由 AI 整理。</p>
+    <p class="lede">共 ${its.filter((x) => !x.synthetic).length} 条资讯${its.some((x) => x.synthetic) ? `、${its.filter((x) => x.synthetic).length} 次额度重置` : ''}，来自各厂商官方博客、更新日志、状态页、模型平台等；中文摘要由 AI 整理。</p>
     <div class="rows" style="margin-top:20px">${its.map((x) => rowHtml(x, { full: true })).join('')}</div>
     <nav class="pager">${prev ? `<a href="/news/${prev}/">← ${esc(cnDate(`${prev}T12:00:00+08:00`))}</a>` : '<span></span>'}${next ? `<a href="/news/${next}/">${esc(cnDate(`${next}T12:00:00+08:00`))} →</a>` : '<span></span>'}</nav>`;
   await out(`news/${k}/index.html`, layout({ title, desc, path: `/news/${k}/`, body, type: 'article', active: '/news/', ld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${date} AI 动态`, description: desc, url: `${SITE}/news/${k}/`, inLanguage: 'zh-CN', isPartOf: { '@type': 'WebSite', name: NAME, url: `${SITE}/` }, mainEntity: { '@type': 'ItemList', numberOfItems: its.length, itemListElement: its.slice(0, 50).map((x, n) => ({ '@type': 'ListItem', position: n + 1, name: x.title, url: /^https?:/.test(x.url || '') ? x.url : `${SITE}${x.url}` })) } }] }));
