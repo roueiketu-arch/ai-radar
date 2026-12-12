@@ -41,6 +41,8 @@ export function findGroups(items, { windowDays = 4, minSim = 0.45, maxCands = 4 
     if (cands.length) groups.push({ item: x, cands });
     else clean.push(x);
   });
+  // 新的排前面：每次检查数量有上限，先处理首页上看得见的
+  groups.sort((a, b) => b.item.publishedAt.localeCompare(a.item.publishedAt));
   return { groups, clean };
 }
 
