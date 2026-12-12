@@ -293,32 +293,63 @@
   }
 
   // ================= 雷达 =================
-  const RADAR_MAX = 160;
-  /** 近 7 天每条动态一个光点：按厂商分区，越靠近中心越新 */
-  function radarHtml(items, { now, headlineId }) {
-    const WIN = 7 * DAY;
-    const week = weekItems(items, now);
-    const shown = week.slice(0, RADAR_MAX);
+  const RADAR_MAX = 200;
+  const CLUSTER_GAP = 3.4; // 两个光点中心距离小于雷达宽度的 3.4% 就会互相挡住，合成一个带数字的点
+  /** 某个时间范围内的动态（不含额度重置）：24 小时按滚动时间，其余按北京时间自然日（含今天） */
+  function radarItems(items, now, days = 7) {
+    if (days === 7) return weekItems(items, now);
+    if (days <= 1) return items.filter((x) => !x.synthetic && now - ts(x.publishedAt) <= DAY);
+    const s = dayStart(now) - (days - 1) * DAY;
+    return items.filter((x) => !x.synthetic && ts(x.publishedAt) >= s);
+  }
+  const rangeLabel = (days) => (days <= 1 ? '最近 24 小时' : `最近 ${days} 天`);
+  /**
+   * 每条动态一个光点：按厂商分区，越靠近中心越新，越大越重要。
+   * 靠得太近会互相挡住、点不中的，合成一个带数字的点（重要的、头条优先当"代表"）
+   */
+  function radarHtml(items, { now, headlineId, days = 7 }) {
+    const WIN = days <= 1 ? DAY : days * DAY;
+    const pool = radarItems(items, now, days);
+    const shown = pool.slice(0, RADAR_MAX);
     const cnt = {};
     for (const x of shown) cnt[x.vendor] = (cnt[x.vendor] || 0) + 1;
-    const vendors = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a] || a.localeCompare(b));
+    const vendors = Object.keys(cnt).sort((p, q) => cnt[q] - cnt[p] || p.localeCompare(q));
     const span = 360 / Math.max(vendors.length, 1);
     const pos = (deg, r) => [50 + 50 * r * Math.sin((deg * Math.PI) / 180), 50 - 50 * r * Math.cos((deg * Math.PI) / 180)];
     const sectors = vendors
       .map((v, i) => { const [x, y] = pos((i + 0.5) * span, 0.86); return `<span style="left:${x.toFixed(2)}%;top:${y.toFixed(2)}%">${esc(vendorName(v)).toUpperCase()}</span>`; })
       .join('');
-    const blips = shown
-      .map((x) => {
-        const i = vendors.indexOf(x.vendor);
-        const deg = i * span + span * (0.12 + 0.76 * hash01(x.id));
-        const r = 0.12 + 0.68 * Math.sqrt(Math.min(1, Math.max(0, now - ts(x.publishedAt)) / WIN));
-        const [left, top] = pos(deg, r);
-        return `<button class="blip${isMajor(x) ? ' big' : ''}${x.id === headlineId ? ' hl' : ''}" type="button" data-id="${esc(x.id)}" style="left:${left.toFixed(2)}%;top:${top.toFixed(2)}%;--b:var(--c-${esc(x.category)});--d:${((deg / 360) * 6).toFixed(2)}s" aria-label="${esc(x.title)}"></button>`;
+    const pts = shown.map((x) => {
+      const i = vendors.indexOf(x.vendor);
+      const deg = i * span + span * (0.12 + 0.76 * hash01(x.id));
+      const r = 0.12 + 0.68 * Math.sqrt(Math.min(1, Math.max(0, now - ts(x.publishedAt)) / WIN));
+      const [left, top] = pos(deg, r);
+      return { x, deg, left, top };
+    });
+    // 合并：重要的、头条先占位，后面离得太近的并进去
+    const rank = (p) => (p.x.id === headlineId ? 2 : 0) + (isMajor(p.x) ? 1 : 0);
+    const clusters = [];
+    for (const p of [...pts].sort((m, n) => rank(n) - rank(m) || n.x.publishedAt.localeCompare(m.x.publishedAt))) {
+      const c = clusters.find((k) => Math.hypot(k.left - p.left, k.top - p.top) < CLUSTER_GAP);
+      if (c) c.members.push(p.x);
+      else clusters.push({ left: p.left, top: p.top, deg: p.deg, members: [p.x] });
+    }
+    const style = (c, x) => `left:${c.left.toFixed(2)}%;top:${c.top.toFixed(2)}%;--b:var(--c-${esc(x.category)});--d:${((c.deg / 360) * 6).toFixed(2)}s`;
+    const blips = clusters
+      .map((c) => {
+        const lead = c.members[0];
+        const hl = c.members.some((x) => x.id === headlineId) ? ' hl' : '';
+        if (c.members.length === 1) {
+          return `<button class="blip${isMajor(lead) ? ' big' : ''}${hl}" type="button" data-id="${esc(lead.id)}" style="${style(c, lead)}" aria-label="${esc(lead.title)}"></button>`;
+        }
+        const ids = [...c.members].sort((m, n) => n.publishedAt.localeCompare(m.publishedAt)).map((x) => x.id);
+        return `<button class="blip cluster${c.members.some(isMajor) ? ' big' : ''}${hl}" type="button" data-id="${esc(lead.id)}" data-ids="${esc(JSON.stringify(ids))}" style="${style(c, lead)}" aria-label="${c.members.length} 条重叠的动态：${esc(c.members.map((x) => x.title).join('；').slice(0, 200))}"><span>${c.members.length}</span></button>`;
       })
       .join('');
-    const cap = week.length
-      ? `最近 7 天 ${week.length} 条动态${week.length > shown.length ? `（显示最新 ${shown.length} 条）` : ''} · 点光点查看${headlineId && shown.some((x) => x.id === headlineId) ? ' · 橙色光圈是今日头条' : ''}`
-      : '最近 7 天暂无动态';
+    const merged = clusters.filter((c) => c.members.length > 1).length;
+    const cap = pool.length
+      ? `${rangeLabel(days)} ${pool.length} 条动态${pool.length > shown.length ? `（显示最新 ${shown.length} 条）` : ''} · 点光点查看${merged ? ' · 带数字的是重叠在一起的几条' : ''}${headlineId && shown.some((x) => x.id === headlineId) ? ' · 橙色光圈是今日头条' : ''}`
+      : `${rangeLabel(days)}暂无动态`;
     return { sectors, blips, cap, focusId: (shown.find(isMajor) || shown[0])?.id || null };
   }
   /** 雷达页右侧的详情卡 */
@@ -640,7 +671,7 @@
     CAT, CATS, catOf, VENDOR, VCOLOR, INITIAL, ICONS, vendorName, vcolor, vlogo, pname,
     buildItems, weekStart, weekItems, isMajor, isImportant, tierOf, pickHeadline, headlineHtml,
     resetInfo, resetTitle, resetBadges, timerEvents, vendorStatus, sinceParts,
-    sparkHtml, glanceHtml, radarHtml, radarDetailHtml, filterItems, tabsHtml, vendorList, vendorChip, vendorChipsHtml, followChip, followToggle,
+    sparkHtml, glanceHtml, radarHtml, radarItems, radarDetailHtml, filterItems, tabsHtml, vendorList, vendorChip, vendorChipsHtml, followChip, followToggle,
     translateUrl, actionsHtml, rowHtml, buildUnits, unitFirst, groupHtml, feedState, feedChunk,
     digestHtml, trendsHtml, vendorsHtml, chars, odoParts, odoHtml, resetCardsHtml, statusCardsHtml,
   };

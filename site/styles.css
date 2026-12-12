@@ -887,3 +887,21 @@ kbd { padding: 1px 6px; border-radius: 5px; border: 1px solid var(--line-2); fon
 .item-links a { color: var(--text); text-decoration: none; }
 .item-links a:hover { text-decoration: underline; }
 .item-links span { color: var(--faint); font-size: 12.5px; white-space: nowrap; }
+
+/* 雷达：合并点、时间范围、合并点列表、暂停 */
+.blip.cluster { width: 18px; height: 18px; margin: -9px; display: grid; place-items: center; opacity: 0.85; }
+.blip.cluster.big { width: 21px; height: 21px; margin: -10.5px; }
+.blip.cluster span { font: 700 9.5px/1 "SF Mono", ui-monospace, Menlo, Consolas, monospace; color: var(--bg); pointer-events: none; }
+.radar.paused *, .radar.paused *::after, .radar:hover .radar-sweep, .radar:hover .blip, .radar:hover .blip::after { animation-play-state: paused; }
+.radar-range { display: inline-flex; gap: 2px; margin-top: 14px; padding: 3px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); }
+.radar-range button { padding: 5px 12px; border: 0; border-radius: 9px; background: transparent; color: var(--muted); font: inherit; font-size: 13px; cursor: pointer; }
+.radar-range button[aria-pressed="true"] { background: var(--text); color: var(--bg); }
+.radar-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; max-height: 360px; overflow: auto; }
+.radar-list button { display: flex; align-items: flex-start; gap: 8px; width: 100%; padding: 7px 8px; border: 0; border-radius: 9px; background: transparent; color: var(--text); font: inherit; text-align: left; cursor: pointer; }
+.radar-list button:hover, .radar-list button:focus-visible { background: var(--panel-2); outline: none; }
+.radar-list span { display: grid; gap: 2px; min-width: 0; }
+.radar-list b { font-size: 13.5px; font-weight: 600; line-height: 1.4; }
+.radar-list small { font-size: 12px; color: var(--faint); }
+.radar-pop { position: fixed; z-index: 45; width: min(340px, calc(100vw - 16px)); padding: 10px; border-radius: 12px; border: 1px solid var(--line-2); background: var(--bg-2); box-shadow: 0 18px 40px -14px rgba(0, 0, 0, 0.55); }
+.radar-pop[hidden] { display: none; }
+.radar-pop > p { margin: 2px 6px 6px; font-size: 12px; color: var(--muted); }

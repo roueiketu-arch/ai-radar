@@ -345,7 +345,8 @@ await out(
     body: `
     <p class="crumb"><a href="/">首页</a> / 雷达</p>
     <h1>雷达</h1>
-    <p class="lede">最近 7 天的每条动态都是一个光点：按厂商分区，越靠近中心越新，越大越重要。扫描线扫过时光点会闪亮，点一下看详情。</p>
+    <p class="lede">每条动态都是一个光点：按厂商分区，越靠近中心越新，越大越重要。重叠在一起的几条会合成一个带数字的点。扫描线扫过时光点会闪亮，点一下看详情；鼠标停在雷达上时扫描会暂停。</p>
+    <div class="radar-range" id="radar-range" role="group" aria-label="时间范围"><button type="button" data-days="1" aria-pressed="false">24 小时</button><button type="button" data-days="3" aria-pressed="false">3 天</button><button type="button" data-days="7" aria-pressed="true">7 天</button><button type="button" data-days="30" aria-pressed="false">30 天</button></div>
     <div class="radar-page">
       <div class="radar-box">
         <div class="radar" id="radar">

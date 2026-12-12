@@ -279,7 +279,7 @@
   function renderRadar() {
     const blips = $('#radar-blips');
     if (!blips) return;
-    const r = A.radarHtml(items, { now: Date.now(), headlineId });
+    const r = A.radarHtml(items, { now: Date.now(), headlineId, days: radarDays });
     $('#radar-sectors').innerHTML = r.sectors;
     blips.innerHTML = r.blips;
     const cap = $('#radar-cap');
@@ -291,23 +291,81 @@
     if (focus) showRadarDetail(focus);
   }
   let radarSel = null;
+  const RANGES = [1, 3, 7, 30];
+  let radarDays = (() => { const d = Number(new URLSearchParams(location.search).get('range')); return RANGES.includes(d) ? d : 7; })();
+  // 雷达页的时间范围按钮
+  $('#radar-range')?.addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-days]');
+    if (!b) return;
+    radarDays = Number(b.dataset.days);
+    for (const x of $$('#radar-range button')) x.setAttribute('aria-pressed', String(x === b));
+    history.replaceState(null, '', radarDays === 7 ? location.pathname : `${location.pathname}?range=${radarDays}`);
+    radarSel = null;
+    renderRadar();
+  });
+  if ($('#radar-range')) for (const x of $$('#radar-range button')) x.setAttribute('aria-pressed', String(Number(x.dataset.days) === radarDays));
+
+  // 合并点里有哪几条（新的在前）
+  const clusterItems = (b) => { try { return JSON.parse(b.dataset.ids || '[]').map(itemById).filter(Boolean); } catch { return []; } };
+  const clusterListHtml = (list) => `<ul class="radar-list">${list.map((x) => `<li><button type="button" data-pick="${esc(x.id)}">${vlogo(x.vendor)}<span><b>${esc(x.title)}</b><small>${esc(vendorName(x.vendor))} · ${esc(CAT[x.category])} · ${esc(ago(x.publishedAt))}</small></span></button></li>`).join('')}</ul>`;
+  // 首页：点合并点，在旁边弹出这几条的小列表，点其中一条跳到下面动态列表里
+  let radarPop = null;
+  function openRadarPop(b, list) {
+    if (!radarPop) {
+      radarPop = document.createElement('div');
+      radarPop.className = 'radar-pop';
+      radarPop.setAttribute('role', 'dialog');
+      radarPop.setAttribute('aria-label', '重叠的动态');
+      document.body.appendChild(radarPop);
+      radarPop.addEventListener('click', (e) => { const p = e.target.closest('[data-pick]'); if (p) { closeRadarPop(); jumpTo(p.dataset.pick); } });
+    }
+    radarPop.innerHTML = `<p>${list.length} 条重叠在一起的动态</p>${clusterListHtml(list)}`;
+    radarPop.hidden = false;
+    const r = b.getBoundingClientRect(), w = radarPop.offsetWidth, h = radarPop.offsetHeight;
+    radarPop.style.left = `${Math.max(8, Math.min(r.left + r.width / 2 - w / 2, innerWidth - w - 8))}px`;
+    radarPop.style.top = `${r.bottom + h + 12 < innerHeight ? r.bottom + 8 : Math.max(8, r.top - h - 8)}px`;
+  }
+  function closeRadarPop() { if (radarPop) radarPop.hidden = true; }
+  document.addEventListener('click', (e) => { if (radarPop && !radarPop.hidden && !e.target.closest('.radar-pop, .blip.cluster')) closeRadarPop(); });
+  addEventListener('scroll', () => closeRadarPop(), { passive: true });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeRadarPop(); });
+
+  // 雷达滚出屏幕时暂停动画（省电）；鼠标停在雷达上时也暂停（CSS），方便点中光点
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((es) => es.forEach((en) => en.target.classList.toggle('paused', !en.isIntersecting)));
+    for (const r of $$('.radar')) io.observe(r);
+  }
   function showRadarDetail(id) {
     const el = $('#radar-detail');
     const x = itemById(id);
     if (!el || !x) return;
     el.innerHTML = A.radarDetailHtml(x);
-    $$('.blip').forEach((b) => b.classList.toggle('on', b.dataset.id === id));
+    $$('.blip').forEach((b) => b.classList.toggle('on', b.dataset.id === id || (b.dataset.ids || '').includes(JSON.stringify(id).slice(1, -1))));
   }
   bindTips($('#radar-blips'), '.blip', (el) => {
+    if (el.classList.contains('cluster')) {
+      const list = clusterItems(el);
+      return `<small>${list.length} 条重叠的动态 · 点一下查看</small>${list.slice(0, 4).map((x) => esc(x.title)).join('<br>')}${list.length > 4 ? '<br>…' : ''}`;
+    }
     const x = itemById(el.dataset.id);
     return x ? `<small>${esc(vendorName(x.vendor))} · ${esc(CAT[x.category])} · ${esc(ago(x.publishedAt))}</small>${esc(x.title)}` : '';
   });
+  $('#radar-detail')?.addEventListener('click', (e) => { const p = e.target.closest('[data-pick]'); if (p) { radarSel = p.dataset.pick; showRadarDetail(radarSel); } });
   // 雷达页：点光点在右侧看详情；首页：点光点跳到下面动态列表里那条并展开
   $('#radar-blips')?.addEventListener('click', (e) => {
     const b = e.target.closest('.blip');
     if (!b) return;
+    hideTip();
+    if (b.classList.contains('cluster')) {
+      const list = clusterItems(b);
+      if ($('#radar-detail')) {
+        $('#radar-detail').innerHTML = `<p class="sub" style="margin:0 0 8px">${list.length} 条重叠在一起的动态，点一条看详情</p>${clusterListHtml(list)}`;
+        $$('.blip').forEach((x) => x.classList.toggle('on', x === b));
+      } else openRadarPop(b, list);
+      return;
+    }
     if ($('#radar-detail')) { radarSel = b.dataset.id; showRadarDetail(radarSel); }
-    else { hideTip(); jumpTo(b.dataset.id); }
+    else jumpTo(b.dataset.id);
   });
 
   // ================= 额度页 / 状态页（详细卡片，构建时已预渲染，这里用最新数据刷新） =================
