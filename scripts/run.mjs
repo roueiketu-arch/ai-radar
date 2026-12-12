@@ -191,7 +191,11 @@ let newResetEvents = [];
   const known = new Set(resets.events.flatMap((e) => [e.trackerId, e.url, ...(e.alsoIds || [])]).filter(Boolean));
   const GAP = 12 * 3600 * 1000; // 同一产品 12 小时内的多条公告视为同一次重置
   for (const e of resetEventsIn.sort((a, b) => a.at.localeCompare(b.at))) {
-    if (!productIds.has(e.product) || known.has(e.trackerId) || (e.url && known.has(e.url))) continue;
+    if (!productIds.has(e.product)) continue;
+    // 同一条帖子已经有记录、但缺原话（比如由不带原话的备用源先收录）：用这次的原话补上
+    const same = resets.events.find((x) => x.product === e.product && (x.trackerId === e.trackerId || (e.url && x.url === e.url) || x.alsoIds?.includes(e.trackerId)));
+    if (same && !same.note && e.note) same.note = e.note;
+    if (known.has(e.trackerId) || (e.url && known.has(e.url))) continue;
     const t = Date.parse(e.at);
     const near = resets.events.find((x) => x.product === e.product && Math.abs(Date.parse(x.at) - t) < GAP);
     known.add(e.trackerId);

@@ -52,6 +52,24 @@
     "provider": "codex"
   },
   {
+    "id": "reset-tracker-claude",
+    "type": "reset-tracker-timeline",
+    "name": "额度重置追踪（claudereset.org，Claude 备用）",
+    "url": "https://claudereset.org/api/v1/timeline.json",
+    "via": "claudereset.org",
+    "product": "claude",
+    "provider": "claude"
+  },
+  {
+    "id": "reset-tracker-gemini",
+    "type": "reset-tracker-csv",
+    "name": "额度重置追踪（gemini-resets.com，Gemini 备用）",
+    "url": "https://gemini-resets.com/api/v1/resets.csv",
+    "via": "gemini-resets.com",
+    "product": "gemini",
+    "provider": "gemini"
+  },
+  {
     "id": "openai-news",
     "type": "rss",
     "name": "OpenAI News",

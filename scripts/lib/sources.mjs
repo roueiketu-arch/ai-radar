@@ -130,6 +130,63 @@ async function resetTrackerHtml(src) {
   return out;
 }
 
+// ---------- 额度重置追踪（时间线 JSON）：claudereset.org，Claude 的备用 ----------
+// /api/v1/timeline.json 的 events[]：id（X 帖子编号）、ts、scope、kind（regular / banked）、url、summary、origin。
+// 只收 origin 为官方帖子的（不收推断出来的）。
+async function resetTrackerTimeline(src) {
+  const data = await fetchJson(src.url);
+  const out = [];
+  for (const e of data.events || []) {
+    if (!e.id || !e.ts || !e.url || (e.origin && e.origin !== 'official_post')) continue;
+    out.push({
+      product: src.product,
+      at: toIso(e.ts),
+      url: e.url,
+      note: truncate(String(e.summary || '').replace(/\s+/g, ' ').trim(), 200),
+      scope: String(e.scope || '').replace(/\+/g, ', '),
+      via: src.via,
+      trackerId: `${src.provider || src.product}:${e.id}`,
+    });
+  }
+  if (!out.length) throw new Error('没有解析到任何重置记录，接口格式可能变了');
+  return out;
+}
+
+// ---------- 额度重置追踪（CSV）：gemini-resets.com，Gemini 的备用 ----------
+// /api/v1/resets.csv 的列：id（X 帖子编号）,date,type,scope,author,url；没有原话，原话由主数据源补上
+/** 解析一行 CSV：支持双引号包起来、里面带逗号的字段（"" 表示一个引号） */
+function csvLine(line) {
+  const out = [];
+  let cur = '', q = false;
+  for (let i = 0; i < line.length; i++) {
+    const c = line[i];
+    if (q) {
+      if (c === '"' && line[i + 1] === '"') { cur += '"'; i++; }
+      else if (c === '"') q = false;
+      else cur += c;
+    } else if (c === '"') q = true;
+    else if (c === ',') { out.push(cur); cur = ''; }
+    else cur += c;
+  }
+  out.push(cur);
+  return out;
+}
+async function resetTrackerCsv(src) {
+  const [head, ...rows] = (await fetchText(src.url)).trim().split(/\r?\n/);
+  const cols = csvLine(head).map((c) => c.trim());
+  const col = (row, name) => row[cols.indexOf(name)]?.trim() || '';
+  const out = [];
+  for (const line of rows) {
+    const row = csvLine(line);
+    const id = col(row, 'id'), date = col(row, 'date'), url = col(row, 'url');
+    if (!/^\d+$/.test(id) || !Number.isFinite(Date.parse(date)) || !/^https:\/\/(x|twitter)\.com\//.test(url)) continue;
+    const scope = col(row, 'scope');
+    out.push({ product: src.product, at: toIso(date), url, note: '', scope: /^(all|everyone)$/i.test(scope) ? '' : scope, via: src.via, trackerId: `${src.provider || src.product}:${id}` });
+  }
+  if (!out.length) throw new Error('没有解析到任何重置记录，CSV 格式可能变了');
+  return out;
+}
+
 // ---------- OpenRouter 模型列表：新出现的模型 ID = 新模型上架 ----------
 async function openrouter(src, ctx) {
   const { data } = await fetchJson('https://openrouter.ai/api/v1/models');
@@ -323,6 +380,8 @@ export const FETCHERS = {
   status,
   'reset-tracker': resetTracker,
   'reset-tracker-html': resetTrackerHtml,
+  'reset-tracker-timeline': resetTrackerTimeline,
+  'reset-tracker-csv': resetTrackerCsv,
   openrouter,
   huggingface,
   'html-links': htmlLinks,
