@@ -14,6 +14,10 @@ on:
       model:
         description: "临时换模型（留空 = 用 config/settings.json 里的默认模型）"
         default: ""
+      telegram_test:
+        description: "只给 Telegram 频道发一条测试消息（配置好后勾选运行一次，确认能收到）"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
