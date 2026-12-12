@@ -409,7 +409,7 @@
     const srcs = m?.sources || [];
     const bad = srcs.filter((s) => !s.ok).length;
     foot.innerHTML = `
-      <p>非官方聚合站，内容以各厂商官方发布为准；中文标题和摘要由 AI 整理，可能有误，请以原文为准。额度重置记录来自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>。</p>
+      <p>非官方聚合站，内容以各厂商官方发布为准；中文标题和摘要由 AI 整理，可能有误，请以原文为准。额度重置记录来自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a> 和 <a href="https://codex-resets.com" target="_blank" rel="noopener">codex-resets.com</a>。</p>
       <p>每 30 分钟检查一次信息源${upd ? ` · 最近更新 ${esc(fmtDate(upd))}（${esc(ago(upd))}）` : ''} · 全站时间均为北京时间（${A.TZ}）</p>
       <p>快捷键：<kbd>${MOD_K}</kbd> / <kbd>/</kbd> 搜索 · <kbd>j</kbd><kbd>k</kbd> 上下 · <kbd>Enter</kbd> 展开 · <kbd>o</kbd> 打开原文 · <kbd>t</kbd> 切换深浅色</p>
       <details><summary>信息源（${srcs.length} 个${bad ? `，<span style="color:var(--bad)">${bad} 个异常</span>` : '，全部正常'}）</summary>

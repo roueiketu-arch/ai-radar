@@ -221,7 +221,7 @@ function layout({ title, desc, path, body, type, active, kind = 'page', app = fa
   ${header(active)}
   <main class="wrap page">${body}</main>
   <footer class="foot"><div class="wrap">${footLinks()}
-    <p>非官方聚合站，内容以各厂商官方发布为准；中文摘要由 AI 整理，可能有误。额度重置记录来自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>。</p>
+    <p>非官方聚合站，内容以各厂商官方发布为准；中文摘要由 AI 整理，可能有误。额度重置记录来自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a> 和 <a href="https://codex-resets.com" target="_blank" rel="noopener">codex-resets.com</a>。</p>
   </div></footer>
   ${app ? `<div class="tip" id="tip" role="tooltip" hidden></div>\n  <script src="${asset.shared}" defer></script>\n  <script src="${asset.app}" defer></script>` : `<script src="${asset.page}" defer></script>`}
 </body>
@@ -354,7 +354,7 @@ await out(
     body: `
     <p class="crumb"><a href="/">首页</a> / 额度重置</p>
     <h1>额度重置</h1>
-    <p class="lede">各家官方宣布"给全体用户重置额度"的记录和计时。记录同步自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>，每条都能点开原帖核对。时间均为北京时间（UTC+8）。</p>
+    <p class="lede">各家官方宣布"给全体用户重置额度"的记录和计时。记录同步自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>（Codex 另有 <a href="https://codex-resets.com" target="_blank" rel="noopener">codex-resets.com</a> 作备用，谁先收录用谁的），每条都能点开原帖核对。时间均为北京时间（UTC+8）。</p>
     <div class="reset-grid" id="reset-grid" style="margin-top:22px">${A.resetCardsHtml(resets, now)}</div>`,
   }),
 );
@@ -388,7 +388,7 @@ for (const prod of resets.products) {
       <h3>怎么第一时间知道重置了？</h3>
       <p>本页每 30 分钟同步一次记录；也可以订阅 <a href="/resets.xml">重置 RSS</a>。</p>
       <h3>数据从哪来？</h3>
-      <p>记录同步自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>，它汇总了官方人员在 X 上的公告，每条都附原帖链接，可自行核对。</p>
+      <p>记录同步自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>（Codex 另有 <a href="https://codex-resets.com" target="_blank" rel="noopener">codex-resets.com</a> 作备用，谁先收录用谁的），它汇总了官方人员在 X 上的公告，每条都附原帖链接，可自行核对。</p>
     </div>
     <p class="more-link">其他额度：${others}</p>`;
   await out(`reset/${prod.id}/index.html`, layout({ title, desc, path: `/reset/${prod.id}/`, body, active: '/reset/', ld: [faqLd(body)] }));
@@ -507,7 +507,7 @@ for (let i = 0; i < days.length; i++) {
     <p>${esc(NAME)}（${esc(NAME_EN)}）是一本 AI 行业的航行日志。<b>跃迁</b>是新模型、新功能这样的阶跃式变化；<b>潮汐</b>是额度的涨落与重置、服务的起伏——有规律可循，又总在意料之外。我们把这两类变化按时间记下来，方便你随时查看。</p>
     <p>${esc(S.siteDescription)}</p>
     <h2>它是怎么运转的</h2>
-    <p>每 30 分钟自动抓取一次各厂商的官方博客、更新日志、GitHub 发布、模型平台和状态页；新内容由 AI 整理成中文标题和摘要，分成模型发布、功能更新、额度与价格、官方动态、服务状态五类。额度重置记录同步自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>，每条附官方原帖。每周一由 AI 挑出上一周最值得关注的 5 条，生成周刊。</p>
+    <p>每 30 分钟自动抓取一次各厂商的官方博客、更新日志、GitHub 发布、模型平台和状态页；新内容由 AI 整理成中文标题和摘要，分成模型发布、功能更新、额度与价格、官方动态、服务状态五类。额度重置记录同步自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a> 和 <a href="https://codex-resets.com" target="_blank" rel="noopener">codex-resets.com</a>（Codex 另有 <a href="https://codex-resets.com" target="_blank" rel="noopener">codex-resets.com</a> 作备用，谁先收录用谁的），每条附官方原帖。每周一由 AI 挑出上一周最值得关注的 5 条，生成周刊。</p>
     <h2>信息源</h2>
     <ul class="src-list">${srcList}</ul>
     <h2>订阅</h2>
@@ -609,7 +609,7 @@ await out('llms.txt', `# ${NAME}
 
 > ${S.siteDescription}
 
-## 额度重置（每 30 分钟同步，数据来源 claude-resets.com）
+## 额度重置（每 30 分钟同步，数据来源 claude-resets.com，Codex 另有 codex-resets.com 备用）
 ${resets.products.map((x) => { const st = resetStats(x); return `- [${x.name}](${SITE}/reset/${x.id}/)：${st.last ? `上次全员重置 ${new Date(st.last.at).toISOString()}，累计 ${st.events.length} 次` : '暂无记录'}`; }).join('\n')}
 
 ## 动态

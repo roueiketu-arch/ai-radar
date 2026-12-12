@@ -84,7 +84,7 @@ npm run reset -- confirm <候选ID>
 npm run reset -- reject <候选ID>
 ```
 
-**重置记录一般不用管**：每 30 分钟会从 claude-resets.com 同步一次。只有它漏掉、而你自己看到了重置消息时，才需要手动补记：
+**重置记录一般不用管**：每 30 分钟会从 claude-resets.com 同步一次（Codex 另外从 codex-resets.com 同步作备用，两边谁先收录就用谁的，同一条公告不会重复）。只有它漏掉、而你自己看到了重置消息时，才需要手动补记：
 
 ```bash
 npm run reset -- add codex 2026-12-01T10:00:00+08:00 https://x.com/... 备注
@@ -191,7 +191,7 @@ npm run update -- --only=openai-news --max-llm=8
 
 ## 已知限制
 
-- **官方人员在 X 上的发言没有直接接入**（X 的接口收费且不稳定）。额度重置靠 claude-resets.com 的汇总数据；如果这个第三方站点停更或改版，会收到"数据源异常"提醒，届时需要手动补记或换数据源。
+- **官方人员在 X 上的发言没有直接接入**（X 的接口收费且不稳定）。额度重置靠 claude-resets.com 的汇总数据（Codex 另有 codex-resets.com 备用，它没有数据接口，是解析网页的，改版时会触发"数据源异常"提醒）；如果这个第三方站点停更或改版，会收到"数据源异常"提醒，届时需要手动补记或换数据源。
 - Google 没有专门的 Gemini 故障订阅，服务状态里的 Google 卡片是从 Google Cloud / Workspace 状态订阅中筛出的 Gemini 相关故障，可能不全，卡片上附了 AI Studio 官方状态页链接。
 - Reddit 屏蔽了自动抓取，没有接入。
 - Anthropic 新闻页没有 RSS，是解析网页抓的；对方改版后可能失效，届时会收到异常提醒。

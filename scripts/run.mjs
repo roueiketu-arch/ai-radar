@@ -127,7 +127,7 @@ await mapLimit(sources, 4, async (src) => {
       }));
   }
 
-  if (src.type === 'reset-tracker') {
+  if (src.type.startsWith('reset-tracker')) { // claude-resets.com（数据接口）和 codex-resets.com（网页）
     resetEventsIn.push(...items);
     console.log(`✓ ${src.id}: ${items.length} 条重置记录`);
     return;

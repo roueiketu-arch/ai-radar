@@ -110,6 +110,26 @@ async function resetTracker(src) {
   return out;
 }
 
+// ---------- 额度重置追踪（网页版）：只有网页、没有数据接口的追踪站，比如 codex-resets.com ----------
+// 作为 claude-resets.com 的备用：两边谁先收录就用谁的。trackerId 和上面一样用"产品:X 帖子编号"，
+// 同一条公告两边都收录时会被认出来，不会重复。
+// 页面里每条记录是 <li class="log-item" data-tweet-id="…">，含时间（data-datetime）、原话、X 原帖链接。
+// 编号带 "observed-" 前缀的是追踪站根据现象推断的重置时间，不是官方公告，跳过（只记有官方原帖的）。
+async function resetTrackerHtml(src) {
+  const html = await fetchText(src.url);
+  const out = [];
+  for (const [, id, body] of html.matchAll(/<li class="log-item"[^>]*data-tweet-id="(\d+)"[^>]*>([\s\S]*?)<\/li>/g)) {
+    const at = (body.match(/data-datetime="([^"]+)"/) || [])[1];
+    if (!at || !Number.isFinite(Date.parse(at))) continue;
+    const text = htmlToText((body.match(/<p class="log-item-text"[^>]*>([\s\S]*?)<\/p>/) || [])[1] || '').replace(/\s+/g, ' ').trim();
+    const url = (body.match(/href="(https:\/\/(?:x|twitter)\.com\/[^"/]+\/status\/\d+)"/) || [])[1] || '';
+    out.push({ product: src.product, at: toIso(at), url, note: truncate(text, 200), scope: '', via: src.via, trackerId: `${src.provider || src.product}:${id}` });
+  }
+  // 一条都没解析出来，多半是网站改版了：报错，让"数据源异常"提醒能发现，而不是悄悄失效
+  if (!out.length) throw new Error('没有解析到任何重置记录，页面结构可能变了');
+  return out;
+}
+
 // ---------- OpenRouter 模型列表：新出现的模型 ID = 新模型上架 ----------
 async function openrouter(src, ctx) {
   const { data } = await fetchJson('https://openrouter.ai/api/v1/models');
@@ -302,6 +322,7 @@ export const FETCHERS = {
   rss,
   status,
   'reset-tracker': resetTracker,
+  'reset-tracker-html': resetTrackerHtml,
   openrouter,
   huggingface,
   'html-links': htmlLinks,
