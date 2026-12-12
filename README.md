@@ -122,6 +122,15 @@ token 到期前 GitHub 会发邮件提醒，届时重新生成并更新第 3 步
 
 动态分五类：**模型发布、功能更新、额度与价格、官方动态、服务状态**（状态页的故障也会进入动态流）。搜索：任意页面按 `⌘K` / `Ctrl+K` 或 `/`。
 
+## Telegram 推送
+
+新的全员额度重置、以及网站上标"重要"的动态，会推送到 Telegram 频道（`scripts/notify.mjs`，每次更新后运行）。
+
+- 配置：仓库 Settings → Secrets and variables → Actions，Secret 加 `TELEGRAM_BOT_TOKEN`，Variable 加 `TELEGRAM_CHAT_ID`（如 `@频道用户名`）。没配置就自动跳过。
+- 第一次运行只记下现有内容，不发消息；之后只推送 48 小时内的新内容，每次最多 6 条（`config/settings.json` 的 `notify` 可调）。
+- 测试：Actions → update → Run workflow，勾选"只给 Telegram 频道发一条测试消息"。
+- 本地预览：`node scripts/notify.mjs --preview`（只打印，不发送）。
+
 ## 改网站名
 
 网站名、英文名、标语都在 `config/settings.json`：`siteName`（中文名，页面标题和顶栏）、`siteNameEn`（英文名，顶栏小字）、`siteTagline`（标语，页脚、关于页和分享描述）。改完推送即可，所有页面、RSS 会跟着变。另外两处是图片，需要单独换：`site/favicon.svg`（图标）和 `site/og.png`（分享卡片图）。

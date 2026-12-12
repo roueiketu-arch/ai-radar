@@ -19,7 +19,11 @@
     "bing": ""
   },
   "model": "gemini-3.1-flash-lite",
-  "fallbackModels": ["gemini-3.5-flash-lite", "deepseek-flash", "gemini-3.6-flash"],
+  "fallbackModels": [
+    "gemini-3.5-flash-lite",
+    "deepseek-flash",
+    "gemini-3.6-flash"
+  ],
   "thinkingLevel": {
     "default": "minimal",
     "gemini-3.8-flash": "low",
@@ -28,12 +32,30 @@
     "gemini-3.5-flash-lite": "minimal"
   },
   "pricesPerMillionUsd": {
-    "gemini-3.1-flash-lite": [0.25, 1.5],
-    "gemini-3.5-flash-lite": [0.3, 2.5],
-    "gemini-3.8-flash": [1.5, 7.5],
-    "gemini-4-hydrogen": [1.5, 7.5],
-    "deepseek-flash": [0.28, 1.11],
-    "gemini-3.6-flash": [1.5, 7.5]
+    "gemini-3.1-flash-lite": [
+      0.25,
+      1.5
+    ],
+    "gemini-3.5-flash-lite": [
+      0.3,
+      2.5
+    ],
+    "gemini-3.8-flash": [
+      1.5,
+      7.5
+    ],
+    "gemini-4-hydrogen": [
+      1.5,
+      7.5
+    ],
+    "deepseek-flash": [
+      0.28,
+      1.11
+    ],
+    "gemini-3.6-flash": [
+      1.5,
+      7.5
+    ]
   },
   "batchSize": 8,
   "concurrency": 2,
@@ -51,5 +73,11 @@
   "resetCandidateMinConfidence": 0.8,
   "autoConfirmResets": false,
   "autoConfirmMinConfidence": 0.9,
-  "healthAlertAfterFailures": 12
+  "healthAlertAfterFailures": 12,
+  "notify": {
+    "news": true,
+    "resets": true,
+    "maxPerRun": 6,
+    "maxAgeHours": 48
+  }
 }
