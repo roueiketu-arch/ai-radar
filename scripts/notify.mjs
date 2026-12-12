@@ -105,7 +105,7 @@ if (cfg.news) {
         `<b>${h(x.title)}</b>`,
         `${h(A.vendorName(x.vendor))} · ${h(A.CAT[x.category])} · ${h(A.fullTime(x.publishedAt))}`,
         x.summary ? `\n${h(truncate(x.summary, 400))}` : '',
-        `\n${[link(x.url, '阅读原文'), link(`${SITE}/?focus=${encodeURIComponent(x.id)}`, `在 ${settings.siteName} 查看`)].filter(Boolean).join(' · ')}`,
+        `\n${[link(x.url, '阅读原文'), link(`${SITE}${A.itemPath(x)}`, `在 ${settings.siteName} 查看`)].filter(Boolean).join(' · ')}`,
       ].filter(Boolean).join('\n'),
     });
   }

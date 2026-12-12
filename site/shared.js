@@ -78,6 +78,21 @@
       ? `<span class="vlogo img ${cls}" style="--vc:${vcolor(v)};--icon:url(${ICONS[v]})" aria-hidden="true"><i></i></span>`
       : `<span class="vlogo ${cls}" style="--vc:${vcolor(v)}" aria-hidden="true">${esc(INITIAL[v] || String(v).slice(0, 1))}</span>`;
   const pname = (p) => p.name.replace(/\s*额度$/, '');
+  /**
+   * 每条动态的固定地址码（12 位十六进制），由动态编号算出，浏览器和构建脚本结果一致、以后不会变。
+   * 用两个不同的 FNV-1a 散列拼起来，几千条内基本不会撞（构建时还会再检查一遍）
+   */
+  function itemSlug(id) {
+    let a = 0x811c9dc5, b = 0x5bd1e995;
+    for (const c of String(id)) {
+      const k = c.codePointAt(0);
+      a = Math.imul(a ^ k, 16777619);
+      b = Math.imul(b ^ k, 2246822519);
+    }
+    return (a >>> 0).toString(16).padStart(8, '0') + (b >>> 0).toString(16).padStart(8, '0').slice(0, 4);
+  }
+  /** 某条动态的站内详情页地址（额度重置记录没有详情页，指向它的重置记录页） */
+  const itemPath = (x) => (x.synthetic ? '' : `/item/${itemSlug(x.id)}/`);
 
   // ================= 额度重置：适用范围和生效方式 =================
   // 只有明确覆盖全体用户时才写"全员"；没写范围的显示"范围未注明"，不再默认当成全员。
@@ -390,7 +405,8 @@
   const CHEVRON = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   function actionsHtml(x, o = {}) {
     const tr = translateUrl(x.url, o.selfHost);
-    return `${tr ? `<a class="ghost-btn" href="${esc(tr)}" target="_blank" rel="noopener nofollow" title="用 Google 翻译打开原文的中文版">机翻阅读 ↗</a>` : ''}<a class="btn" href="${esc(linkOf(x.url))}" target="_blank" rel="noopener">阅读原文 ↗</a>`;
+    const page = o.noDetail ? '' : itemPath(x);
+    return `${page ? `<a class="ghost-btn" href="${page}" title="本站详情页，可分享">详情页</a>` : ''}${tr ? `<a class="ghost-btn" href="${esc(tr)}" target="_blank" rel="noopener nofollow" title="用 Google 翻译打开原文的中文版">机翻阅读 ↗</a>` : ''}<a class="btn" href="${esc(linkOf(x.url))}" target="_blank" rel="noopener">阅读原文 ↗</a>`;
   }
   // 分级排版：重要 → 大标题 + 两行摘要；一般 → 标题 + 一行摘要；琐碎 → 只有一行标题
   function rowHtml(x, i = 0, o = {}) {
@@ -620,7 +636,7 @@
   }
 
   root.AIR = {
-    esc, safeUrl, linkOf, domain, hash01, pad, DAY, TZ, ts, bj, dayStart, sameDay, WEEKDAY, fmtDate, fullTime, ago, split, durText,
+    esc, safeUrl, linkOf, domain, hash01, itemSlug, itemPath, pad, DAY, TZ, ts, bj, dayStart, sameDay, WEEKDAY, fmtDate, fullTime, ago, split, durText,
     CAT, CATS, catOf, VENDOR, VCOLOR, INITIAL, ICONS, vendorName, vcolor, vlogo, pname,
     buildItems, weekStart, weekItems, isMajor, isImportant, tierOf, pickHeadline, headlineHtml,
     resetInfo, resetTitle, resetBadges, timerEvents, vendorStatus, sinceParts,

@@ -271,7 +271,7 @@ const rowHtml = (x, { full = false } = {}) => {
   <time class="r-time" datetime="${esc(x.publishedAt)}" data-vendor="${esc(vname(x.vendor))}"><b>${p0.month}.${p0.day}</b><span>${p0.hour}:${p0.minute}</span></time>
   <span class="r-vendor">${vlogo(x.vendor)}<span>${esc(vname(x.vendor))}</span></span>
   <div class="r-main">
-    <h3 class="r-title"><a href="${esc(linkOf(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a>${A.isMajor(x) ? '<span class="badge hot">重要</span>' : ''}</h3>
+    <h3 class="r-title"><a href="${esc(A.itemPath(x) || linkOf(x.url))}"${A.itemPath(x) ? '' : ' target="_blank" rel="noopener"'}>${esc(x.title)}</a>${A.isMajor(x) ? '<span class="badge hot">重要</span>' : ''}</h3>
     ${x.summary ? `<p class="r-sum">${esc(x.summary)}</p>` : ''}
     ${full ? `<div class="it-src">${x.originalTitle && x.originalTitle !== x.title ? `${esc(x.originalTitle)} · ` : ''}${esc(x.sourceName || '')} · ${esc(domain(x.url))}</div>` : ''}
   </div>
@@ -499,7 +499,7 @@ for (let i = 0; i < days.length; i++) {
     <p class="lede">共 ${its.filter((x) => !x.synthetic).length} 条资讯${its.some((x) => x.synthetic) ? `、${its.filter((x) => x.synthetic).length} 次额度重置` : ''}，来自各厂商官方博客、更新日志、状态页、模型平台等；中文摘要由 AI 整理。</p>
     <div class="rows" style="margin-top:20px">${its.map((x) => rowHtml(x, { full: true })).join('')}</div>
     <nav class="pager">${prev ? `<a href="/news/${prev}/">← ${esc(cnDate(`${prev}T12:00:00+08:00`))}</a>` : '<span></span>'}${next ? `<a href="/news/${next}/">${esc(cnDate(`${next}T12:00:00+08:00`))} →</a>` : '<span></span>'}</nav>`;
-  await out(`news/${k}/index.html`, layout({ title, desc, path: `/news/${k}/`, body, type: 'article', active: '/news/', ld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${date} AI 动态`, description: desc, url: `${SITE}/news/${k}/`, inLanguage: 'zh-CN', isPartOf: { '@type': 'WebSite', name: NAME, url: `${SITE}/` }, mainEntity: { '@type': 'ItemList', numberOfItems: its.length, itemListElement: its.slice(0, 50).map((x, n) => ({ '@type': 'ListItem', position: n + 1, name: x.title, url: /^https?:/.test(x.url || '') ? x.url : `${SITE}${x.url}` })) } }] }));
+  await out(`news/${k}/index.html`, layout({ title, desc, path: `/news/${k}/`, body, type: 'article', active: '/news/', ld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${date} AI 动态`, description: desc, url: `${SITE}/news/${k}/`, inLanguage: 'zh-CN', isPartOf: { '@type': 'WebSite', name: NAME, url: `${SITE}/` }, mainEntity: { '@type': 'ItemList', numberOfItems: its.length, itemListElement: its.slice(0, 50).map((x, n) => ({ '@type': 'ListItem', position: n + 1, name: x.title, url: A.itemPath(x) ? `${SITE}${A.itemPath(x)}` : /^https?:/.test(x.url || '') ? x.url : `${SITE}${x.url}` })) } }] }));
 }
 {
   const byMonth = new Map();
@@ -518,6 +518,69 @@ for (let i = 0; i < days.length; i++) {
         .join('')}</ul>`)
       .join('')}`;
   await out('news/index.html', layout({ title: `按日期浏览 AI 动态 | ${NAME}`, desc: `${NAME}历史动态归档，按日期查看各大 AI 厂商的新模型、新功能、额度价格和服务状态。`, path: '/news/', body, active: '/news/' }));
+}
+
+// ================= 6b. 每条动态的详情页 /item/<12 位码>/ =================
+// 可分享的固定地址：中文标题、摘要、原文、来源，加上同厂商和同一天的相关动态
+const itemPages = [];
+{
+  const feedSince = Date.parse(feed.since || 0) || 0;
+  const byVendor = new Map();
+  for (const x of items) {
+    if (!byVendor.has(x.vendor)) byVendor.set(x.vendor, []);
+    byVendor.get(x.vendor).push(x);
+  }
+  const seen = new Map();
+  const titleCount = new Map(); // 标题相同的（比如同一模型的不同版本），网页标题后面加日期区分
+  for (const x of items) titleCount.set(x.title, (titleCount.get(x.title) || 0) + 1);
+  const linkLi = (y) => `<li><a href="${A.itemPath(y)}">${esc(y.title)}</a><span>${esc(vname(y.vendor))} · ${esc(cnDate(y.publishedAt))}</span></li>`;
+  for (const x of items) {
+    const slug = A.itemSlug(x.id);
+    if (seen.has(slug)) { console.warn(`⚠ 详情页地址码重复：${x.id} 和 ${seen.get(slug)}，跳过后者`); continue; }
+    seen.set(slug, x.id);
+    const path = `/item/${slug}/`;
+    const k = dayKey(x.publishedAt);
+    const date = cnDate(`${k}T12:00:00+08:00`);
+    const t = Date.parse(x.publishedAt);
+    const sameVendor = (byVendor.get(x.vendor) || []).filter((y) => y !== x && Math.abs(Date.parse(y.publishedAt) - t) < 30 * DAY).slice(0, 6);
+    const sameDay = (byDay.get(k) || []).filter((y) => y.id !== x.id && !y.synthetic && y.vendor !== x.vendor).slice(0, 8);
+    const tr = A.translateUrl(x.url, selfHost);
+    const body = `
+    <p class="crumb"><a href="/">首页</a> / <a href="/news/">按日期浏览</a> / <a href="/news/${k}/">${esc(date)}</a> / 动态详情</p>
+    <article class="item-page" style="--card-c:var(--c-${esc(x.category)})">
+      <div class="hl-meta" style="margin-top:0">${vlogo(x.vendor)}<b>${esc(vname(x.vendor))}</b><span class="r-tag">${esc(CAT[x.category])}</span><time datetime="${esc(x.publishedAt)}">${esc(cnDate(x.publishedAt, true))}（北京时间）</time>${A.isMajor(x) ? '<span class="badge hot">重要</span>' : ''}</div>
+      <h1>${esc(x.title)}</h1>
+      ${x.summary ? `<p class="lede">${esc(x.summary)}</p>` : ''}
+      <dl class="item-facts">
+        ${x.originalTitle && x.originalTitle !== x.title ? `<div><dt>原文标题</dt><dd>${esc(x.originalTitle)}</dd></div>` : ''}
+        <div><dt>来源</dt><dd>${esc(x.sourceName || '')}${x.url ? ` · ${esc(domain(x.url))}` : ''}</dd></div>
+        ${x.also?.length ? `<div><dt>也见于</dt><dd>${x.also.map((a) => `<a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener">${esc(a.sourceName || domain(a.url))}</a>`).join('、')}</dd></div>` : ''}
+      </dl>
+      <div class="hl-actions"><a class="btn" href="${esc(linkOf(x.url))}" target="_blank" rel="noopener">阅读原文 ↗</a>${tr ? `<a class="ghost-btn" href="${esc(tr)}" target="_blank" rel="noopener nofollow">机翻阅读 ↗</a>` : ''}${t >= feedSince ? `<a class="ghost-btn" href="/?focus=${encodeURIComponent(x.id)}">在首页列表中查看</a>` : ''}</div>
+      <p class="sub">中文标题和摘要由 AI 根据原文整理，可能有误，请以原文为准。</p>
+    </article>
+    ${sameVendor.length ? `<h2>${esc(vname(x.vendor))} 近期动态</h2><ul class="item-links">${sameVendor.map(linkLi).join('')}</ul>` : ''}
+    ${sameDay.length ? `<h2>同一天的其他动态</h2><ul class="item-links">${sameDay.map(linkLi).join('')}</ul>` : ''}
+    <p class="more-link"><a href="/news/${k}/">← ${esc(date)}的全部动态</a></p>`;
+    const desc = (x.summary || x.title).replace(/\s+/g, ' ').slice(0, 150);
+    await out(`item/${slug}/index.html`, layout({
+      title: fitTitle('', x.title, `${titleCount.get(x.title) > 1 ? `（${cnDate(x.publishedAt)}）` : ''} | ${NAME}`),
+      desc,
+      path,
+      body,
+      type: 'article',
+      active: '/news/',
+      ld: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: x.title.slice(0, 110), description: desc, datePublished: x.publishedAt, dateModified: x.publishedAt, inLanguage: 'zh-CN', image: `${SITE}/og.png`, author: ORG, publisher: ORG, isBasedOn: x.url, mainEntityOfPage: `${SITE}${path}` }],
+    }));
+    itemPages.push({ path, lastmod: x.publishedAt });
+    // 被合并掉的旧条目：旧地址跳到合并后的这一页（搜索引擎按 canonical 归到新页）
+    for (const old of x.mergedIds || []) {
+      const oldSlug = A.itemSlug(old);
+      if (seen.has(oldSlug)) continue;
+      seen.set(oldSlug, old);
+      await out(`item/${oldSlug}/index.html`, `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="${SITE}${path}"><meta http-equiv="refresh" content="0; url=${path}"><title>${esc(x.title)}</title></head><body><p>这条动态已合并，<a href="${path}">前往新页面</a>。</p></body></html>`);
+    }
+  }
 }
 
 // ================= 7. 关于页 / 404 =================
@@ -562,11 +625,11 @@ await out(
   'rss.xml',
   rss(`${NAME} · 动态`, S.siteDescription, '/rss.xml', items.slice(0, 60).map((x) => `  <item>
     <title>${xmlEsc(`[${CAT[x.category]}] ${x.title}`)}</title>
-    <link>${xmlEsc(safeUrl(x.url))}</link>
+    <link>${xmlEsc(`${SITE}${A.itemPath(x)}`)}</link>
     <guid isPermaLink="false">${xmlEsc(x.id)}</guid>
     <pubDate>${new Date(x.publishedAt).toUTCString()}</pubDate>
     <category>${xmlEsc(vname(x.vendor))}</category>
-    <description>${xmlEsc(`${x.summary || ''}${x.summary ? '\n' : ''}来源：${x.sourceName || domain(x.url)}`)}</description>
+    <description>${xmlEsc(`${x.summary || ''}${x.summary ? '\n' : ''}来源：${x.sourceName || domain(x.url)}\n原文：${safeUrl(x.url)}`)}</description>
   </item>`)),
 );
 const prodName = Object.fromEntries(resets.products.map((x) => [x.id, pname(x)]));
@@ -605,6 +668,7 @@ const urls = [
   { loc: '/news/', lastmod: items[0]?.publishedAt, freq: 'daily', pri: '0.7' },
   ...days.map((k) => ({ loc: `/news/${k}/`, lastmod: byDay.get(k)[0].publishedAt, freq: k === days[0] ? 'hourly' : 'monthly', pri: '0.6' })),
   { loc: '/about/', freq: 'monthly', pri: '0.3' },
+  ...itemPages.map((p) => ({ loc: p.path, lastmod: p.lastmod, freq: 'monthly', pri: '0.5' })),
 ];
 await out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -645,4 +709,4 @@ ${resets.products.map((x) => { const st = resetStats(x); return `- [${x.name}]($
 - [关于本站](${SITE}/about/)
 `);
 
-console.log(`✓ 构建完成：首页 + 雷达/额度/状态/周刊页 + ${resets.products.length} 个重置页 + ${weeklies.length} 期周刊 + ${days.length} 个日期页 + RSS×3 + sitemap（${urls.length} 个网址）`);
+console.log(`✓ 构建完成：首页 + 雷达/额度/状态/周刊页 + ${itemPages.length} 个详情页 + ${resets.products.length} 个重置页 + ${weeklies.length} 期周刊 + ${days.length} 个日期页 + RSS×3 + sitemap（${urls.length} 个网址）`);
