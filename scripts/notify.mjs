@@ -66,7 +66,7 @@ const prod = Object.fromEntries(resets.products.map((x) => [x.id, x]));
 
 // 第一次运行：只记录，不发
 if (!st) {
-  const sent = [...resets.events.map(resetId), ...items.map((x) => x.id)];
+  const sent = [...resets.events.map(resetId), ...items.flatMap((x) => [x.id, ...(x.mergedIds || [])])];
   if (!preview) await writeJson(statePath, { initializedAt: new Date(now).toISOString(), sent: sent.slice(0, 5000) });
   console.log(`ℹ 第一次运行：已记下现有 ${sent.length} 条，之后只推送新的`);
   process.exit(0);
@@ -95,9 +95,11 @@ if (cfg.resets) {
 
 if (cfg.news) {
   for (const x of [...items].reverse()) { // 从旧到新发，频道里按时间顺序排
-    if (sentSet.has(x.id) || !fresh(x.publishedAt) || !A.isMajor(x)) continue;
+    // 合并过的条目：任何一个来源推过了就不再推（比如 OpenRouter 上架先推了，官方博客合并进来后不重复推）
+    if ([x.id, ...(x.mergedIds || [])].some((id) => sentSet.has(id)) || !fresh(x.publishedAt) || !A.isMajor(x)) continue;
     queue.push({
       id: x.id,
+      ids: [x.id, ...(x.mergedIds || [])],
       text: [
         `<b>${h(x.title)}</b>`,
         `${h(A.vendorName(x.vendor))} · ${h(A.CAT[x.category])} · ${h(A.fullTime(x.publishedAt))}`,
@@ -122,7 +124,7 @@ let ok = 0;
 for (const m of batch) {
   try {
     await send(m.text);
-    sentSet.add(m.id);
+    for (const id of m.ids || [m.id]) sentSet.add(id);
     ok++;
     await sleep(1500); // 频道每分钟限 20 条，留足间隔
   } catch (e) {

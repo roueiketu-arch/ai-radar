@@ -306,7 +306,7 @@
         <h3 class="r-title">${esc(x.title)}${isNew ? '<span class="badge new">NEW</span>' : ''}${isMajor(x) ? '<span class="badge hot">重要</span>' : ''}${x.community ? '<span class="badge com">社区</span>' : ''}</h3>
         ${x.summary ? `<p class="r-sum">${esc(x.summary)}</p>` : ''}
         <div class="r-more"><div><div class="r-more-in">
-          <span class="orig">${showOrig ? `${esc(x.originalTitle)} · ` : ''}${esc(x.sourceName || '')}${x.url ? ` · ${esc(domain(x.url) || '本站')}` : ''}</span>
+          <span class="orig">${showOrig ? `${esc(x.originalTitle)} · ` : ''}${esc(x.sourceName || '')}${x.url ? ` · ${esc(domain(x.url) || '本站')}` : ''}${x.also?.length ? `<span class="also"> · 也见于 ${x.also.map((a) => `<a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener">${esc(a.sourceName || domain(a.url))}</a>`).join('、')}</span>` : ''}</span>
           <span class="r-actions">${actionsHtml(x, o)}</span>
         </div></div></div>
       </div>

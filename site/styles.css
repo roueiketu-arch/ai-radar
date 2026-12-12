@@ -279,6 +279,7 @@ a.icon-btn { text-decoration: none; }
 .row.open .r-more-in { opacity: 1; transition: opacity 0.3s ease 0.08s; }
 .r-more-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line-2); font-size: 12.5px; color: var(--faint); }
 .r-more-in .orig { overflow-wrap: anywhere; }
+.r-more-in .also a { color: var(--text); text-underline-offset: 3px; }
 .r-tag { padding: 2px 8px; border-radius: 7px; font-size: 11.5px; font-weight: 600; white-space: nowrap; color: var(--card-c); border: 1px solid color-mix(in srgb, var(--card-c) 45%, transparent); background: color-mix(in srgb, var(--card-c) 10%, transparent); }
 .r-go { align-self: center; color: var(--faint); text-decoration: none; font-size: 16px; transition: color 0.2s, transform 0.2s; }
 .r-go:hover { color: var(--text); transform: translateX(3px); }

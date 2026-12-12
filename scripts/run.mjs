@@ -11,6 +11,7 @@ import { rm, mkdir, writeFile } from 'node:fs/promises';
 import { FETCHERS, fetchArticleText } from './lib/sources.mjs';
 import { enrichBatch, mockEnrich, VENDORS, CATEGORIES, providerOf, callJsonWithFallback } from './lib/enrich.mjs';
 import { buildDigest, beijingWeekStart, WEEK } from './lib/digest.mjs';
+import { findGroups, judgeGroups, applyMerges } from './lib/dedupe.mjs';
 import { p, readJson, writeJson, loadDotEnv, parseArgs, mapLimit, sha, dayKey, sleep, DAY } from './lib/util.mjs';
 
 loadDotEnv();
@@ -345,6 +346,18 @@ for (const it of state.pending) {
 }
 state.pending = state.pending.filter((x) => !processed.has(x.id));
 
+// 单次 AI 调用（带备用模型），去重和周刊都用它；自动记入用量和费用
+const aiCall = async ({ system, input, schema }) => {
+  const r = await callJsonWithFallback({ chain: modelChain, keys, levelFor, system, input, schema, deadline: Date.now() + 4 * 60_000 });
+  const [pin, pout] = settings.pricesPerMillionUsd[r.model] || [0, 0];
+  usageToday.input += r.usage.input;
+  usageToday.output += r.usage.output;
+  usageToday.thought += r.usage.thought;
+  usageToday.calls += 1;
+  usageToday.costUsd = (usageToday.costUsd || 0) + (r.usage.input * pin + (r.usage.output + r.usage.thought) * pout) / 1e6;
+  return r;
+};
+
 // ---------- 3. 写出数据 ----------
 {
   const byId = new Map(feed.items.map((x) => [x.id, x]));
@@ -354,6 +367,27 @@ state.pending = state.pending.filter((x) => !processed.has(x.id));
     .filter((x) => Date.parse(x.publishedAt) >= minTime)
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
     .slice(0, settings.feedMaxItems);
+
+  // 跨信息源合并同一件事（官方博客 + OpenRouter 上架 + 更新日志……）：规则粗筛候选，AI 判断，保留最官方的一条
+  const { groups, clean } = findGroups(feed.items);
+  for (const x of clean) x.dd = 1; // 没有任何候选，不用问 AI
+  if (groups.length && !dry && modelChain.length && !budgetHit) {
+    const todo = groups.slice(0, settings.dedupeMaxGroupsPerRun ?? 90);
+    const pairs = [];
+    for (let i = 0; i < todo.length; i += 15) {
+      const chunk = todo.slice(i, i + 15);
+      try {
+        for (const [a, b] of await judgeGroups(chunk, aiCall)) pairs.push([a, b]);
+        chunk.forEach((g) => { g.item.dd = 1; });
+      } catch (e) {
+        console.warn(`⚠ 去重判断失败，下次再试：${String(e.message || e).slice(0, 200)}`);
+        break;
+      }
+    }
+    const r = applyMerges(feed.items, pairs);
+    feed.items = r.items;
+    console.log(`… 去重：检查 ${todo.length} 组候选，合并 ${r.merged} 条重复${groups.length > todo.length ? `（还有 ${groups.length - todo.length} 组下次检查）` : ''}`);
+  }
   if (newFeedItems.length || !feed.updatedAt) feed.updatedAt = nowIso;
   await writeJson(p('site/data/feed.json'), feed);
 }
@@ -361,19 +395,7 @@ state.pending = state.pending.filter((x) => !processed.has(x.id));
 // ---------- 4. 周刊精选 ----------
 // 近 7 天滚动精选（首页右栏，12 小时更新一次）+ 每周一期（周一生成上一周）
 if (!only) {
-  const ai =
-    !dry && modelChain.length && !budgetHit
-      ? async ({ system, input, schema }) => {
-          const r = await callJsonWithFallback({ chain: modelChain, keys, levelFor, system, input, schema, deadline: Date.now() + 4 * 60_000 });
-          const [pin, pout] = settings.pricesPerMillionUsd[r.model] || [0, 0];
-          usageToday.input += r.usage.input;
-          usageToday.output += r.usage.output;
-          usageToday.thought += r.usage.thought;
-          usageToday.calls += 1;
-          usageToday.costUsd = (usageToday.costUsd || 0) + (r.usage.input * pin + (r.usage.output + r.usage.thought) * pout) / 1e6;
-          return r;
-        }
-      : null;
+  const ai = !dry && modelChain.length && !budgetHit ? aiCall : null;
 
   const digestPath = p('site/data/digest.json');
   const prevDigest = await readJson(digestPath, null);

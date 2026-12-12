@@ -63,7 +63,8 @@
     apply(hEl, hms);
   }
 
-  const itemById = (id) => items.find((x) => x.id === id);
+  // 被合并掉的重复条目（mergedIds）也能找到对应的主条目，旧链接 / 周刊里的引用不会失效
+  const itemById = (id) => items.find((x) => x.id === id) || items.find((x) => x.mergedIds?.includes(id));
 
   // ================= 首页 =================
   function renderHeadline() {
@@ -114,6 +115,7 @@
 
   function jumpTo(id) {
     if (!$('#feed-list')) { location.href = `/?focus=${encodeURIComponent(id)}`; return; }
+    id = itemById(id)?.id || id;
     if (!A.filterItems(items, ui).some((x) => x.id === id)) { Object.assign(ui, { cat: 'all', vendor: 'all', important: false }); $('#important').checked = false; syncUrl(); }
     renderFeed();
     const k = feed.units.findIndex((u) => (u.item ? u.item.id === id : u.group.some((y) => y.id === id)));
