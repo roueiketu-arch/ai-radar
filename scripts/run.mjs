@@ -7,7 +7,7 @@
 //   node scripts/run.mjs --backfill-days=365  回填过去 N 天的历史内容
 //   node scripts/run.mjs --model=gemini-3.8-flash   临时换模型
 //   node scripts/run.mjs --only=openai-news,hn      只跑指定信息源
-import { rm, mkdir, writeFile } from 'node:fs/promises';
+import { rm, mkdir, writeFile, readdir, readFile } from 'node:fs/promises';
 import { FETCHERS, fetchArticleText } from './lib/sources.mjs';
 import { enrichBatch, mockEnrich, VENDORS, CATEGORIES, providerOf, callJsonWithFallback } from './lib/enrich.mjs';
 import { buildDigest, beijingWeekStart, WEEK } from './lib/digest.mjs';
@@ -29,11 +29,25 @@ state.usage ??= {};
 const feed = await readJson(p('site/data/feed.json'), { items: [] });
 const resets = await readJson(p('site/data/resets.json'));
 
+// 完整归档（site/data/archive/YYYY-MM.json）是所有条目的主存储；feed.json 只是其中近 N 天的一份
+const ARCHIVE_DIR = p('site/data/archive');
+const archiveRaw = new Map(); // 月份 → 文件原文，写回时用来判断有没有变化
+let master = [];
+for (const f of (await readdir(ARCHIVE_DIR).catch(() => [])).filter((f) => /^\d{4}-\d{2}\.json$/.test(f)).sort()) {
+  const txt = await readFile(p('site/data/archive', f), 'utf8');
+  archiveRaw.set(f.slice(0, 7), txt);
+  master.push(...JSON.parse(txt).items);
+}
+if (!master.length && feed.items.length) {
+  master = feed.items; // 第一次：从原来的 feed.json 建立归档
+  console.log(`… 首次建立完整归档：从 feed.json 导入 ${master.length} 条`);
+}
+
 // 分类迁移（一次性）：旧版的 tip / other 并入"官方动态"；标题明显是额度、价格的改归"额度与价格"
 if ((feed.schema || 1) < 2) {
   const quotaRe = /额度|限额|速率限制|配额|定价|降价|涨价|套餐|免费层|rate limit|pricing/i;
   let moved = 0;
-  for (const x of feed.items) {
+  for (const x of master) {
     if (x.category === 'tip' || x.category === 'other') { x.category = 'statement'; moved++; }
     if ((x.category === 'feature' || x.category === 'statement') && quotaRe.test(x.title)) { x.category = 'quota'; moved++; }
   }
@@ -360,13 +374,10 @@ const aiCall = async ({ system, input, schema }) => {
 
 // ---------- 3. 写出数据 ----------
 {
-  const byId = new Map(feed.items.map((x) => [x.id, x]));
+  // 在完整归档上合并新条目、去重；不再按条数或天数删除旧条目（日期归档页要长期可访问）
+  const byId = new Map(master.map((x) => [x.id, x]));
   for (const x of newFeedItems) byId.set(x.id, x);
-  const minTime = now - settings.feedMaxDays * DAY;
-  feed.items = [...byId.values()]
-    .filter((x) => Date.parse(x.publishedAt) >= minTime)
-    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
-    .slice(0, settings.feedMaxItems);
+  feed.items = [...byId.values()].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
   // 跨信息源合并同一件事（官方博客 + OpenRouter 上架 + 更新日志……）：规则粗筛候选，AI 判断，保留最官方的一条
   const { groups, clean } = findGroups(feed.items);
@@ -388,6 +399,32 @@ const aiCall = async ({ system, input, schema }) => {
     feed.items = r.items;
     console.log(`… 去重：检查 ${todo.length} 组候选，合并 ${r.merged} 条重复${groups.length > todo.length ? `（还有 ${groups.length - todo.length} 组下次检查）` : ''}`);
   }
+  master = feed.items;
+
+  // 完整归档：按月份写进 site/data/archive/YYYY-MM.json，永不因为数量或时间删除（日期归档页、RSS 用它）
+  const byMonth = new Map([...archiveRaw.keys()].map((m) => [m, []])); // 整月都被合并掉的也要写空文件
+  for (const x of master) {
+    const m = x.publishedAt.slice(0, 7);
+    if (!byMonth.has(m)) byMonth.set(m, []);
+    byMonth.get(m).push(x);
+  }
+  let monthsWritten = 0;
+  for (const [m, its] of byMonth) {
+    const txt = JSON.stringify({ month: m, items: its }, null, 2) + '\n';
+    if (archiveRaw.get(m) === txt) continue;
+    await mkdir(ARCHIVE_DIR, { recursive: true });
+    await writeFile(p('site/data/archive', `${m}.json`), txt);
+    monthsWritten++;
+  }
+  if (monthsWritten) console.log(`… 归档：更新 ${monthsWritten} 个月份文件，共 ${master.length} 条`);
+
+  // feed.json 只放近 feedDays 天（网页加载用，体积小）；起点按北京时间整天算，一天只变一次
+  const days = settings.feedDays ?? 60;
+  const since = Math.floor((now + 8 * 3600e3) / DAY) * DAY - 8 * 3600e3 - days * DAY;
+  feed.items = master.filter((x) => Date.parse(x.publishedAt) >= since);
+  feed.since = new Date(since).toISOString();
+  feed.days = days;
+  feed.total = master.length;
   if (newFeedItems.length || !feed.updatedAt) feed.updatedAt = nowIso;
   await writeJson(p('site/data/feed.json'), feed);
 }
@@ -400,7 +437,7 @@ if (!only) {
   const digestPath = p('site/data/digest.json');
   const prevDigest = await readJson(digestPath, null);
   if (dry || !prevDigest || now - Date.parse(prevDigest.generatedAt) > 12 * 3600 * 1000) {
-    const d = await buildDigest({ items: feed.items, start: now - WEEK, end: now, ai });
+    const d = await buildDigest({ items: master, start: now - WEEK, end: now, ai });
     if (d) {
       await writeJson(digestPath, d);
       console.log(`✓ 近 7 天精选：${d.items.length} 条（${d.model || '按重要程度兜底'}）`);
@@ -413,7 +450,7 @@ if (!only) {
   const indexPath = p('site/data/weekly/index.json');
   const weeklyIndex = await readJson(indexPath, { issues: [] });
   if (!weeklyIndex.issues.some((x) => x.week === lastWeek)) {
-    const d = await buildDigest({ items: feed.items, start: lastWeekStart, end: thisWeek.ts, ai });
+    const d = await buildDigest({ items: master, start: lastWeekStart, end: thisWeek.ts, ai });
     if (d) {
       const issue = weeklyIndex.issues.length + 1;
       await writeJson(p('site/data/weekly', `${lastWeek}.json`), { ...d, issue, week: lastWeek });

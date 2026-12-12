@@ -9,6 +9,10 @@
       try { localStorage.setItem('theme', next); } catch (e) {}
     });
   }
+  // 搜索快捷键的显示：Mac 是 ⌘K，其他系统是 Ctrl K
+  if (/Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent)) {
+    for (const k of document.querySelectorAll('kbd.mod-k')) k.textContent = '⌘K';
+  }
   // 子页面没有搜索面板：点搜索跳到首页并打开
   const sb = document.getElementById('search-btn');
   if (sb) sb.addEventListener('click', () => { location.href = '/?search=1'; });

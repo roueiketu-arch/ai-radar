@@ -2,13 +2,14 @@ name: deploy
 
 # 发布 site/ 到 Cloudflare Pages。
 # - 你手动推送代码或改了 resets.json：立即发布
-# - 定时数据更新：每 2 小时检查一次，有变化才发布（每月约 360 次以内）
+# - 定时数据更新：主要由 update 工作流按需触发（新重置 / Telegram 推送后立即，其余攒 3 小时）；
+#   这里每 6 小时兜底检查一次，有变化才发布。合计每月约 250 次，低于免费版的约 500 次部署
 on:
   push:
     branches: [main]
     paths: ["site/**", "scripts/build.mjs", "config/settings.json"]
   schedule:
-    - cron: "33 */2 * * *"
+    - cron: "33 */6 * * *"
   workflow_dispatch:
 
 permissions:

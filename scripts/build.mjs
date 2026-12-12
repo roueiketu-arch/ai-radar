@@ -6,7 +6,8 @@
 //   - rss.xml（动态）、resets.xml（全员重置）、weekly.xml（周刊）、sitemap.xml、robots.txt、llms.txt
 // 网站名、英文名、标语都来自 config/settings.json（siteName / siteNameEn / siteTagline），改名只改那里
 // 用法：node scripts/build.mjs   （deploy 工作流在发布前自动运行）
-import { cp, rm, mkdir, writeFile, readFile } from 'node:fs/promises';
+import { cp, rm, mkdir, writeFile, readFile, readdir } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import { dirname } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { p, readJson } from './lib/util.mjs';
@@ -60,11 +61,25 @@ const dur = (ms) => {
   return d ? `${d} 天${h ? ` ${h} 小时` : ''}` : `${h} 小时`;
 };
 const now = Date.now();
-const items = feed.items.map((x) => ({ ...x, category: catOf(x.category) })); // 只有动态（RSS 用）
-// 动态 + 额度重置事件：和首页"全部 N 条"同一口径，首页预渲染和按日期归档都用它
-const allItems = A.buildItems(feed.items, resets);
-const headline = A.pickHeadline(allItems, now);
+// 完整归档（site/data/archive/YYYY-MM.json）：日期归档页、RSS、sitemap 用；还没建立时退回 feed.json
+const archiveItems = [];
+for (const f of (await readdir(p('site/data/archive')).catch(() => [])).filter((f) => /^\d{4}-\d{2}\.json$/.test(f))) {
+  archiveItems.push(...(await readJson(p('site/data/archive', f))).items);
+}
+const masterItems = (archiveItems.length ? archiveItems : feed.items).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+const items = masterItems.map((x) => ({ ...x, category: catOf(x.category) })); // 只有动态（RSS 用）
+// 动态 + 额度重置事件：按日期归档用完整数据
+const allItems = A.buildItems(masterItems, resets);
+// 首页 / 雷达页：和浏览器加载的 feed.json（近 N 天）完全同一份数据，预渲染才和 JS 刷新后一致
+const homeItems = A.buildItems(feed.items, resets, { since: feed.since });
+const headline = A.pickHeadline(homeItems, now);
 const selfHost = new URL(SITE).hostname;
+
+// 静态文件版本号：CSS / JS 的地址带上内容哈希。浏览器会把这些文件缓存几小时，
+// 不带版本号的话，改版后老访客可能拿到"新 HTML + 旧 JS"导致页面出错
+const ver = async (f) => createHash('md5').update(await readFile(p('site', f))).digest('hex').slice(0, 8);
+const V = { css: await ver('styles.css'), shared: await ver('shared.js'), app: await ver('app.js'), page: await ver('page.js') };
+const asset = { css: `/styles.css?v=${V.css}`, shared: `/shared.js?v=${V.shared}`, app: `/app.js?v=${V.app}`, page: `/page.js?v=${V.page}` };
 
 async function out(path, content) {
   const file = p('dist', path.replace(/^\//, ''));
@@ -137,7 +152,7 @@ function header(active) {
       <a class="brand" href="/" aria-label="${esc(NAME)}首页"><img src="/favicon.svg" alt="" width="30" height="30"><span class="brand-text"><b>${esc(NAME)}</b><small>${esc(NAME_EN)}</small></span></a>
       <nav class="top-nav" aria-label="页面导航">${NAV.map(([n, u]) => `<a href="${u}"${u === active ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</nav>
       <div class="top-right">
-        <button class="search-btn" id="search-btn" type="button" aria-label="搜索"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>搜索</span><kbd>⌘K</kbd></button>
+        <button class="search-btn" id="search-btn" type="button" aria-label="搜索"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>搜索</span><kbd class="mod-k">Ctrl K</kbd></button>
         <a class="icon-btn" href="/rss.xml" title="RSS 订阅" aria-label="RSS 订阅"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="6" cy="18" r="1.6" fill="currentColor"/></svg></a>
         <button class="icon-btn" id="theme-btn" type="button" aria-label="切换深色 / 浅色">
           <svg class="i-sun" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -191,7 +206,7 @@ function layout({ title, desc, path, body, type, active, kind = 'page', app = fa
   ${headTags({ title, desc, path, type })}
   ${lds}
   <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="${asset.css}">
 </head>
 <body data-page="${kind}">
   <div class="bg-fx" aria-hidden="true"></div>
@@ -200,7 +215,7 @@ function layout({ title, desc, path, body, type, active, kind = 'page', app = fa
   <footer class="foot"><div class="wrap">${footLinks()}
     <p>非官方聚合站，内容以各厂商官方发布为准；中文摘要由 AI 整理，可能有误。额度重置记录来自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>。</p>
   </div></footer>
-  ${app ? '<div class="tip" id="tip" role="tooltip" hidden></div>\n  <script src="/shared.js" defer></script>\n  <script src="/app.js" defer></script>' : '<script src="/page.js" defer></script>'}
+  ${app ? `<div class="tip" id="tip" role="tooltip" hidden></div>\n  <script src="${asset.shared}" defer></script>\n  <script src="${asset.app}" defer></script>` : `<script src="${asset.page}" defer></script>`}
 </body>
 </html>`;
 }
@@ -253,6 +268,9 @@ const days = [...byDay.keys()].sort().reverse();
     { ...ORG, '@id': `${SITE}/#org` },
   ] };
   html = html
+    .replace('href="/styles.css"', `href="${asset.css}"`)
+    .replace('src="/shared.js"', `src="${asset.shared}"`)
+    .replace('src="/app.js"', `src="${asset.app}"`)
     .replaceAll('__SITE_NAME__', esc(NAME))
     .replaceAll('__SITE_NAME_EN__', esc(NAME_EN))
     .replaceAll('__SITE_TAGLINE__', esc(TAGLINE))
@@ -261,19 +279,19 @@ const days = [...byDay.keys()].sort().reverse();
 
   // 首屏各块全部预渲染（和 app.js 用同一套函数），JS 加载后只是用最新数据原样刷新，页面不跳动
   const ui0 = { cat: 'all', vendor: 'all', important: false };
-  const radar = A.radarHtml(allItems, { now, headlineId: headline?.id });
+  const radar = A.radarHtml(homeItems, { now, headlineId: headline?.id });
   const fill = {
     HEADLINE: A.headlineHtml(headline, { now, launch: S.launchDate }),
     RSECTORS: radar.sectors,
     RBLIPS: radar.blips,
     RCAP: esc(radar.cap),
-    GLANCE: A.glanceHtml({ items: allItems, resets, status, now }),
-    TABS: A.tabsHtml(allItems, ui0),
-    VCHIPS: A.vendorChipsHtml(allItems, ui0),
-    FEED: A.feedChunk(A.feedState(A.filterItems(allItems, ui0)), 40, { now, selfHost }),
-    DIGEST: A.digestHtml(digest, allItems, now),
-    TRENDS: A.trendsHtml(allItems, now),
-    VENDORS: A.vendorsHtml(allItems, now, ui0),
+    GLANCE: A.glanceHtml({ items: homeItems, resets, status, now }),
+    TABS: A.tabsHtml(homeItems, ui0),
+    VCHIPS: A.vendorChipsHtml(homeItems, ui0),
+    FEED: A.feedChunk(A.feedState(A.filterItems(homeItems, ui0)), 40, { now, selfHost }),
+    DIGEST: A.digestHtml(digest, homeItems, now),
+    TRENDS: A.trendsHtml(homeItems, now),
+    VENDORS: A.vendorsHtml(homeItems, now, ui0),
     LINKS: footLinks(),
   };
   for (const [k, v] of Object.entries(fill)) {
@@ -284,7 +302,7 @@ const days = [...byDay.keys()].sort().reverse();
 }
 
 // ================= 2. 雷达页 =================
-const radarPage = A.radarHtml(allItems, { now, headlineId: headline?.id });
+const radarPage = A.radarHtml(homeItems, { now, headlineId: headline?.id });
 await out(
   'radar/index.html',
   layout({
@@ -310,7 +328,7 @@ await out(
         <p class="radar-cap" id="radar-cap">${esc(radarPage.cap)}</p>
         <div class="radar-legend">${CATS.map((c) => `<span style="--card-c:var(--c-${c})"><i></i>${CAT[c]}</span>`).join('')}</div>
       </div>
-      <aside class="panel radar-detail" id="radar-detail">${A.radarDetailHtml(allItems.find((x) => x.id === radarPage.focusId), now) || '<p class="sub">点雷达上的光点查看详情</p>'}</aside>
+      <aside class="panel radar-detail" id="radar-detail">${A.radarDetailHtml(homeItems.find((x) => x.id === radarPage.focusId), now) || '<p class="sub">点雷达上的光点查看详情</p>'}</aside>
     </div>`,
   }),
 );
@@ -575,7 +593,7 @@ ${resets.products.map((x) => { const st = resetStats(x); return `- [${x.name}]($
 - [最新动态 RSS](${SITE}/rss.xml)
 - [周刊](${SITE}/weekly/)
 - [按日期浏览](${SITE}/news/)
-- 数据 JSON：${SITE}/data/feed.json（字段：title, summary, category, vendor, url, publishedAt）
+- 数据 JSON：${SITE}/data/feed.json（近 ${feed.days || 60} 天）；完整历史按月份在 ${SITE}/data/archive/YYYY-MM.json（字段：title, summary, category, vendor, url, publishedAt）
 
 ## 关于
 - [关于本站](${SITE}/about/)

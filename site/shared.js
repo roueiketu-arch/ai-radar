@@ -80,15 +80,19 @@
   const pname = (p) => p.name.replace(/\s*额度$/, '');
 
   // ================= 数据整理 =================
-  /** 动态 + 额度重置事件（重置作为"额度与价格"类动态显示，标记 synthetic，不参与头条 / 七天统计） */
-  function buildItems(feedItems, resets) {
+  /**
+   * 动态 + 额度重置事件（重置作为"额度与价格"类动态显示，标记 synthetic，不参与头条 / 七天统计）
+   * since：只并入这个时间之后的重置，和动态的时间窗口保持一致（首页只加载近一段时间的动态）
+   */
+  function buildItems(feedItems, resets, { since } = {}) {
+    const from = since ? ts(since) : -Infinity;
     const base = (feedItems || []).map((x) => ({ ...x, category: catOf(x.category) }));
     const extra = [];
     if (resets) {
       const prod = Object.fromEntries((resets.products || []).map((p) => [p.id, p]));
       for (const e of resets.events || []) {
         const p = prod[e.product];
-        if (!p) continue;
+        if (!p || ts(e.at) < from) continue;
         const scope = e.scope && !/^(all|everyone)$/i.test(e.scope) ? `（${e.scope}）` : '';
         extra.push({
           id: `reset:${e.trackerId || e.at}`,
@@ -112,6 +116,8 @@
   const weekItems = (items, now) => { const s = weekStart(now); return items.filter((x) => !x.synthetic && ts(x.publishedAt) >= s); };
   // 重要 = 5 分，或 4 分且是模型发布 / 额度与价格（读者最关心的两类）；AI 给 4 分偏多，全标重要就没有层次了
   const isMajor = (x) => !x.synthetic && (x.importance >= 5 || (x.importance >= 4 && (x.category === 'model' || x.category === 'quota')));
+  // "只看重要"筛选：重要动态 + 额度重置
+  const isImportant = (x) => isMajor(x) || !!x.synthetic;
   const tierOf = (x) => (isMajor(x) ? 't-major' : x.importance <= 2 ? 't-minor' : '');
   /** 今日头条：近 36 小时里最重要的一条 */
   function pickHeadline(items, now) {
@@ -129,7 +135,7 @@
     const dayN = Number.isFinite(L) ? Math.round((dayStart(now) - dayStart(L)) / DAY) + 1 : 0;
     const url = esc(safeUrl(pick.url));
     return `<div class="hl-top"><i class="dot-live"></i><span>LOG · ${n.y}.${pad(n.mo)}.${pad(n.d)} ${wk}</span><span class="tz" title="全站时间均为北京时间">${TZ}</span>${dayN > 0 ? `<span>上线第 ${dayN} 天</span>` : ''}</div>
-      <div class="hl-meta">${vlogo(pick.vendor)}<b>${esc(vendorName(pick.vendor))}</b><span class="r-tag" style="--card-c:var(--c-${pick.category})">${esc(CAT[pick.category])}</span><span>${esc(ago(pick.publishedAt, now))}</span>${pick.importance >= 4 ? '<span class="badge hot">重要</span>' : ''}</div>
+      <div class="hl-meta">${vlogo(pick.vendor)}<b>${esc(vendorName(pick.vendor))}</b><span class="r-tag" style="--card-c:var(--c-${pick.category})">${esc(CAT[pick.category])}</span><span>${esc(ago(pick.publishedAt, now))}</span>${isMajor(pick) ? '<span class="badge hot">重要</span>' : ''}</div>
       <h1 class="hl-title ${pick.title.length > 30 ? 'xl-long' : pick.title.length > 20 ? 'long' : ''}"><a href="${url}" target="_blank" rel="noopener">${esc(pick.title)}</a></h1>
       ${pick.summary ? `<p class="hl-sum">${esc(pick.summary)}</p>` : ''}
       <div class="hl-actions"><a class="btn" href="${url}" target="_blank" rel="noopener">阅读原文 ↗</a><button class="ghost-btn" type="button" data-jump="${esc(pick.id)}">在动态里展开</button></div>`;
@@ -233,13 +239,13 @@
         const deg = i * span + span * (0.12 + 0.76 * hash01(x.id));
         const r = 0.12 + 0.68 * Math.sqrt(Math.min(1, Math.max(0, now - ts(x.publishedAt)) / WIN));
         const [left, top] = pos(deg, r);
-        return `<button class="blip${x.importance >= 4 ? ' big' : ''}${x.id === headlineId ? ' hl' : ''}" type="button" data-id="${esc(x.id)}" style="left:${left.toFixed(2)}%;top:${top.toFixed(2)}%;--b:var(--c-${esc(x.category)});--d:${((deg / 360) * 6).toFixed(2)}s" aria-label="${esc(x.title)}"></button>`;
+        return `<button class="blip${isMajor(x) ? ' big' : ''}${x.id === headlineId ? ' hl' : ''}" type="button" data-id="${esc(x.id)}" style="left:${left.toFixed(2)}%;top:${top.toFixed(2)}%;--b:var(--c-${esc(x.category)});--d:${((deg / 360) * 6).toFixed(2)}s" aria-label="${esc(x.title)}"></button>`;
       })
       .join('');
     const cap = week.length
       ? `最近 7 天 ${week.length} 条动态${week.length > shown.length ? `（显示最新 ${shown.length} 条）` : ''} · 点光点查看${headlineId && shown.some((x) => x.id === headlineId) ? ' · 橙色光圈是今日头条' : ''}`
       : '最近 7 天暂无动态';
-    return { sectors, blips, cap, focusId: (shown.find((x) => x.importance >= 4) || shown[0])?.id || null };
+    return { sectors, blips, cap, focusId: (shown.find(isMajor) || shown[0])?.id || null };
   }
   /** 雷达页右侧的详情卡 */
   function radarDetailHtml(x, now = Date.now()) {
@@ -255,7 +261,7 @@
     return items.filter((x) =>
       (ignore === 'cat' || ui.cat === 'all' || x.category === ui.cat) &&
       (ignore === 'vendor' || ui.vendor === 'all' || x.vendor === ui.vendor) &&
-      (!ui.important || x.importance >= 4));
+      (!ui.important || isImportant(x)));
   }
   function tabsHtml(items, ui) {
     const base = filterItems(items, ui, 'cat');
@@ -511,7 +517,7 @@
   root.AIR = {
     esc, safeUrl, linkOf, domain, hash01, pad, DAY, TZ, ts, bj, dayStart, sameDay, WEEKDAY, fmtDate, fullTime, ago, split, durText,
     CAT, CATS, catOf, VENDOR, VCOLOR, INITIAL, ICONS, vendorName, vcolor, vlogo, pname,
-    buildItems, weekStart, weekItems, isMajor, tierOf, pickHeadline, headlineHtml,
+    buildItems, weekStart, weekItems, isMajor, isImportant, tierOf, pickHeadline, headlineHtml,
     sparkHtml, glanceHtml, radarHtml, radarDetailHtml, filterItems, tabsHtml, vendorChipsHtml,
     translateUrl, actionsHtml, rowHtml, buildUnits, unitFirst, groupHtml, feedState, feedChunk,
     digestHtml, trendsHtml, vendorsHtml, chars, odoParts, odoHtml, resetCardsHtml, statusCardsHtml,

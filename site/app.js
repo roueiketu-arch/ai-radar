@@ -15,6 +15,10 @@
     set: (k, v) => { try { localStorage.setItem(k, v); } catch {} },
   };
   const PAGE = 40;
+  const PAGE_KIND = document.body.dataset.page || 'home'; // home / radar / resets / status
+  // 搜索快捷键的显示：Mac 是 ⌘K，其他系统是 Ctrl K（页面默认写的是 Ctrl K）
+  const MOD_K = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent) ? '⌘K' : 'Ctrl K';
+  $$('kbd.mod-k').forEach((k) => { k.textContent = MOD_K; });
 
   const ui = { cat: 'all', vendor: 'all', important: false };
   let data = { feed: { items: [] }, resets: null, status: null, meta: null, digest: null };
@@ -99,12 +103,18 @@
     if (!box) return;
     renderTabs();
     feed = A.feedState(A.filterItems(items, ui));
-    box.innerHTML = feed.list.length ? A.feedChunk(feed, PAGE, rowOpts()) : '<p class="rows-empty">没有符合条件的动态</p>';
+    box.innerHTML = (feed.list.length ? A.feedChunk(feed, PAGE, rowOpts()) : '<p class="rows-empty">没有符合条件的动态</p>') + endNote();
     if (instant) noAnim($$('.row, .row-group, .day-sep', box));
     $$('#vendors [data-vendor]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.vendor === ui.vendor)));
   }
   function appendRows(n) {
-    $('#feed-list').insertAdjacentHTML('beforeend', A.feedChunk(feed, n, rowOpts()));
+    $('#feed-list').insertAdjacentHTML('beforeend', A.feedChunk(feed, n, rowOpts()) + endNote());
+  }
+  /** 列表到底时提示：首页只放近 N 天，更早的在按日期归档里 */
+  function endNote() {
+    const days = data.feed?.days;
+    if (!days || feed.rendered < feed.units.length) return '';
+    return `<p class="rows-end">以上是近 ${days} 天的动态 · <a href="/news/">更早的按日期浏览 →</a></p>`;
   }
 
   function toggleOpen(el, force) {
@@ -192,8 +202,11 @@
     if (cap) cap.textContent = r.cap;
     const sw = $('#radar-sweep'); // 光点重新生成后，让扫描线也从头转，保持"扫过才闪"同步
     if (sw) { sw.style.animation = 'none'; void sw.offsetWidth; sw.style.animation = ''; }
-    if (r.focusId) showRadarDetail(r.focusId);
+    // 雷达页：保留读者自己点开的那条，刷新后不跳回默认那条
+    const focus = radarSel && itemById(radarSel) ? radarSel : r.focusId;
+    if (focus) showRadarDetail(focus);
   }
+  let radarSel = null;
   function showRadarDetail(id) {
     const el = $('#radar-detail');
     const x = itemById(id);
@@ -209,7 +222,7 @@
   $('#radar-blips')?.addEventListener('click', (e) => {
     const b = e.target.closest('.blip');
     if (!b) return;
-    if ($('#radar-detail')) showRadarDetail(b.dataset.id);
+    if ($('#radar-detail')) { radarSel = b.dataset.id; showRadarDetail(radarSel); }
     else { hideTip(); jumpTo(b.dataset.id); }
   });
 
@@ -252,7 +265,7 @@
       .map(([n, u]) => ({ kind: 'page', title: n, sub: u, href: u }));
     const its = (terms.length
       ? items.filter((x) => match(`${x.title} ${x.summary || ''} ${x.originalTitle || ''} ${x.vendor} ${vendorName(x.vendor)} ${CAT[x.category]}`)).slice(0, 20)
-      : items.filter((x) => x.importance >= 4).slice(0, 6)
+      : items.filter(A.isMajor).slice(0, 6)
     ).map((x) => ({ kind: 'item', id: x.id, vendor: x.vendor, title: x.title, sub: `${vendorName(x.vendor)} · ${ago(x.publishedAt)}` }));
     palItems = [...its, ...pages.slice(0, terms.length ? 4 : 7)];
     palSel = Math.min(palSel, Math.max(0, palItems.length - 1));
@@ -337,7 +350,7 @@
     foot.innerHTML = `
       <p>非官方聚合站，内容以各厂商官方发布为准；中文标题和摘要由 AI 整理，可能有误，请以原文为准。额度重置记录来自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>。</p>
       <p>每 30 分钟检查一次信息源${upd ? ` · 最近更新 ${esc(fmtDate(upd))}（${esc(ago(upd))}）` : ''} · 全站时间均为北京时间（${A.TZ}）${m?.usageMonth ? ` · 本月 AI 整理费用约 $${m.usageMonth.estCostUsd}` : ''}</p>
-      <p>快捷键：<kbd>⌘K</kbd> / <kbd>/</kbd> 搜索 · <kbd>j</kbd><kbd>k</kbd> 上下 · <kbd>Enter</kbd> 展开 · <kbd>o</kbd> 打开原文 · <kbd>t</kbd> 切换深浅色</p>
+      <p>快捷键：<kbd>${MOD_K}</kbd> / <kbd>/</kbd> 搜索 · <kbd>j</kbd><kbd>k</kbd> 上下 · <kbd>Enter</kbd> 展开 · <kbd>o</kbd> 打开原文 · <kbd>t</kbd> 切换深浅色</p>
       <details><summary>信息源（${srcs.length} 个${bad ? `，<span style="color:var(--bad)">${bad} 个异常</span>` : '，全部正常'}）</summary>
         <ul class="src-list">${srcs.map((s) => `<li class="${s.ok ? '' : 'bad'}">${s.ok ? '●' : '○'} ${esc(s.name)}${s.ok ? '' : ` — ${esc((s.lastError || '').slice(0, 60))}`}</li>`).join('')}</ul></details>`;
   }
@@ -432,19 +445,24 @@
   async function getJson(name) {
     try {
       const r = await fetch(`/data/${name}.json?t=${Math.floor(Date.now() / 60000)}`, { cache: 'no-store' });
-      return r.ok ? await r.json() : null;
+      if (!r.ok) return null;
+      const text = await r.text();
+      return { text, json: JSON.parse(text) };
     } catch { return null; }
   }
 
-  let firstLoad = true;
-  async function load() {
-    const [feedJson, resets, status, meta, digest] = await Promise.all(['feed', 'resets', 'status', 'meta', 'digest'].map(getJson));
-    if (!feedJson && !resets && !status) return; // 网络问题：保留页面上已有（预渲染）的内容
-    const oldIds = new Set(items.map((x) => x.id));
-    data = { feed: feedJson || { items: [] }, resets, status, meta, digest };
-    items = A.buildItems(data.feed.items, resets);
+  // 每个页面只取用得到的数据：额度页不需要动态列表，状态页只要状态数据
+  const NEEDS = { home: ['feed', 'resets', 'status', 'meta', 'digest'], radar: ['feed'], resets: ['resets'], status: ['status'] };
+  const needs = NEEDS[PAGE_KIND] || NEEDS.home;
+  const rawText = {}; // 上次用过的原始数据，用来判断这次有没有变化
+  let pendingData = null; // 首页：自动刷新拿到的新数据，等读者点提示再用
+
+  /** 用一份数据重新渲染整页 */
+  function applyData(next, first = false) {
+    data = next;
+    items = A.buildItems(data.feed?.items || [], data.resets, { since: data.feed?.since });
     headlineId = A.pickHeadline(items, Date.now())?.id || null;
-    const pre = firstLoad && !!$('#feed-list .row'); // 首屏已有预渲染内容
+    const pre = first && !!$('#feed-list .row'); // 首屏已有预渲染内容
     renderHeadline();
     renderGlance();
     renderFeed({ instant: pre });
@@ -453,27 +471,58 @@
     renderResets();
     renderStatus();
     renderMeta();
+  }
+
+  function showFreshToast(n) {
+    const t = $('#toast');
+    if (!t) return;
+    t.textContent = `有 ${n} 条新动态 · 点击刷新`;
+    t.hidden = false; // 一直显示到读者点击，不会自己消失错过
+  }
+
+  let firstLoad = true;
+  async function load(auto = false) {
+    const got = Object.fromEntries(await Promise.all(needs.map(async (n) => [n, await getJson(n)])));
+    if (needs.every((n) => !got[n])) return; // 网络问题：保留页面上已有（预渲染）的内容
+    const changed = needs.filter((n) => got[n] && got[n].text !== rawText[n]);
+    if (auto && !changed.length) return; // 没有变化，什么都不动
+    const next = { ...data };
+    for (const n of needs) if (got[n]) { next[n] = got[n].json; rawText[n] = got[n].text; }
+
+    if (auto && PAGE_KIND === 'home') {
+      // 首页自动刷新：不在读者眼皮底下重排列表（会丢掉已展开 / 已往下加载的内容、滚动位置乱跳）。
+      // 只更新横带、页脚这类不影响阅读位置的数字；有新动态就提示，点了再刷新
+      const known = new Set(items.map((x) => x.id));
+      const fresh = A.buildItems(next.feed?.items || [], next.resets, { since: next.feed?.since }).filter((x) => !known.has(x.id)).length;
+      pendingData = next;
+      Object.assign(data, { status: next.status, meta: next.meta, resets: next.resets });
+      renderGlance();
+      renderMeta();
+      if (fresh) showFreshToast(fresh);
+      return;
+    }
+
+    applyData(next, firstLoad);
     if (firstLoad) {
       const sp = new URLSearchParams(location.search);
       if (sp.get('focus')) jumpTo(sp.get('focus'));
       else if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) requestAnimationFrame(() => el.scrollIntoView({ behavior: 'instant' })); }
       if (sp.get('search')) palOpen();
-    } else if ($('#toast')) {
-      const fresh = items.filter((x) => !oldIds.has(x.id)).length;
-      if (fresh) {
-        const t = $('#toast');
-        t.textContent = `有 ${fresh} 条新动态 · 点击查看`;
-        t.hidden = false;
-        setTimeout(() => { t.hidden = true; }, 12000);
-      }
     }
     firstLoad = false;
   }
-  $('#toast')?.addEventListener('click', () => { $('#toast').hidden = true; scrollFeedTop(true); });
+  $('#toast')?.addEventListener('click', () => {
+    $('#toast').hidden = true;
+    if (pendingData) { applyData(pendingData); pendingData = null; }
+    scrollFeedTop(true);
+  });
 
   if (location.hash) history.scrollRestoration = 'manual';
   bindHome();
   load();
   setInterval(tick, 1000);
-  setInterval(load, 10 * 60 * 1000);
+  // 每 10 分钟检查一次新数据；标签页在后台时不检查，切回来再补一次
+  let missed = false;
+  setInterval(() => { if (document.hidden) missed = true; else load(true); }, 10 * 60 * 1000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && missed) { missed = false; load(true); } });
 })();

@@ -9,7 +9,7 @@
   --line-2: rgba(255, 255, 255, 0.14);
   --text: #e9eef6;
   --muted: #9aa5b8;
-  --faint: #5f6a7d;
+  --faint: #7a8598; /* 对深色底 ≥ 4.5:1，小字也看得清 */
   --accent: #ff6b3d;
   --accent-2: #ffb03d;
   --accent-soft: rgba(255, 107, 61, 0.14);
@@ -38,7 +38,7 @@
   --line-2: rgba(20, 20, 30, 0.16);
   --text: #15171c;
   --muted: #5b616d;
-  --faint: #9298a3;
+  --faint: #686e7a; /* 对浅色底 ≥ 4.5:1 */
   --accent: #e2501f;
   --accent-2: #d98a00;
   --accent-soft: rgba(226, 80, 31, 0.1);
@@ -284,6 +284,8 @@ a.icon-btn { text-decoration: none; }
 .r-go { align-self: center; color: var(--faint); text-decoration: none; font-size: 16px; transition: color 0.2s, transform 0.2s; }
 .r-go:hover { color: var(--text); transform: translateX(3px); }
 .rows-empty { padding: 40px 16px; text-align: center; color: var(--faint); }
+.rows-end { margin: 0; padding: 22px 16px 26px; text-align: center; font-size: 13px; color: var(--muted); border-top: 1px dashed var(--line-2); }
+.rows-end a { color: var(--text); text-underline-offset: 3px; }
 
 /* ============ 动态列表 v2：分级排版 / 合并刷屏 / 按天分隔 / 浮入动效 / 悬停预览 ============ */
 .row::before { opacity: 0.45; }

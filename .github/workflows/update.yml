@@ -73,7 +73,7 @@ jobs:
           echo "changed=1" >> "$GITHUB_OUTPUT"
 
       # 用机器人身份提交的代码不会触发 deploy 的 push 事件，所以在这里主动触发：
-      # 有还没发布的新数据时——有新的额度重置或刚推送过 Telegram 就立即发布，否则距上次发布满 110 分钟才发布
+      # 有还没发布的新数据时——有新的额度重置或刚推送过 Telegram 就立即发布，否则距上次发布满 3 小时才发布（Cloudflare 免费版每月约 500 次部署，留足余量）
       - name: 触发发布
         run: |
           LAST=$(gh run list --workflow=deploy.yml --limit 1 --json createdAt --jq '.[0].createdAt // "1970-01-01T00:00:00Z"')
@@ -82,10 +82,10 @@ jobs:
           NOW=$(date -u +%s)
           if [ "$DATA_TS" -le "$LAST_TS" ]; then
             echo "没有未发布的新数据"
-          elif [ -f out/new-resets.md ] || [ -f out/pushed.txt ] || [ $((NOW - LAST_TS)) -ge 6600 ]; then
+          elif [ -f out/new-resets.md ] || [ -f out/pushed.txt ] || [ $((NOW - LAST_TS)) -ge 10800 ]; then
             gh workflow run deploy.yml --ref main && echo "已触发 deploy"
           else
-            echo "距上次发布 $(( (NOW - LAST_TS) / 60 )) 分钟，攒到 110 分钟再发布"
+            echo "距上次发布 $(( (NOW - LAST_TS) / 60 )) 分钟，攒到 180 分钟再发布"
           fi
         env:
           GH_TOKEN: ${{ github.token }}
