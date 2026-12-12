@@ -148,9 +148,35 @@ function header(active) {
   </header>`;
 }
 
+// ---------------- 结构化数据（JSON-LD，给搜索引擎看） ----------------
+const ORG = { '@type': 'Organization', name: NAME, alternateName: S.siteNameEn, url: `${SITE}/`, logo: `${SITE}/favicon.svg` };
+const stripTags = (s) => String(s).replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").trim();
+const ldScript = (obj) => `<script type="application/ld+json">${JSON.stringify(obj).replace(/</g, '\\u003c')}</script>`;
+/** 从页面顶部的面包屑（<p class="crumb">首页 / 额度重置 / Claude</p>）生成 BreadcrumbList */
+function breadcrumbLd(body, path) {
+  const m = body.match(/<p class="crumb">([\s\S]*?)<\/p>/);
+  if (!m) return null;
+  const parts = m[1].split(' / ');
+  const list = parts.map((seg, i) => {
+    const a = seg.match(/<a href="([^"]+)">([\s\S]*?)<\/a>/);
+    return { '@type': 'ListItem', position: i + 1, name: stripTags(a ? a[2] : seg), item: `${SITE}${a ? a[1] : path}` };
+  });
+  return { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: list };
+}
+
+/** 把页面里 <div class="faq"> 的问答（h3 + p）转成 FAQPage */
+function faqLd(body) {
+  const m = body.match(/<div class="faq">([\s\S]*?)<\/div>/);
+  if (!m) return null;
+  const qa = [...m[1].matchAll(/<h3>([\s\S]*?)<\/h3>\s*<p>([\s\S]*?)<\/p>/g)].map(([, q, a]) => ({ '@type': 'Question', name: stripTags(q), acceptedAnswer: { '@type': 'Answer', text: stripTags(a) } }));
+  return qa.length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: qa } : null;
+}
+
 // ---------------- 子页面通用布局 ----------------
 // app: true 表示这个页面需要 app.js（雷达 / 额度 / 状态页的交互），否则用轻量的 page.js
-function layout({ title, desc, path, body, type, active, kind = 'page', app = false }) {
+// ld：这一页额外的结构化数据（对象数组）；面包屑会根据页面里的 crumb 自动生成
+function layout({ title, desc, path, body, type, active, kind = 'page', app = false, ld = [] }) {
+  const lds = [breadcrumbLd(body, path), ...ld].filter(Boolean).map(ldScript).join('\n  ');
   return `<!doctype html>
 <html lang="zh-CN" data-theme="dark">
 <head>
@@ -163,6 +189,7 @@ function layout({ title, desc, path, body, type, active, kind = 'page', app = fa
   <meta name="theme-color" content="#07090d">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   ${headTags({ title, desc, path, type })}
+  ${lds}
   <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
   <link rel="stylesheet" href="/styles.css">
 </head>
@@ -221,13 +248,16 @@ const days = [...byDay.keys()].sort().reverse();
 {
   let html = await readFile(p('dist/index.html'), 'utf8');
   const title = `${NAME}｜AI 厂商动态与额度重置`;
-  const jsonLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: NAME, url: `${SITE}/`, description: S.siteDescription };
+  const jsonLd = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'WebSite', name: NAME, alternateName: S.siteNameEn, url: `${SITE}/`, description: S.siteDescription, inLanguage: 'zh-CN', publisher: { '@id': `${SITE}/#org` } },
+    { ...ORG, '@id': `${SITE}/#org` },
+  ] };
   html = html
     .replaceAll('__SITE_NAME__', esc(NAME))
     .replaceAll('__SITE_NAME_EN__', esc(NAME_EN))
     .replaceAll('__SITE_TAGLINE__', esc(TAGLINE))
     .replaceAll('__LAUNCH_DATE__', esc(S.launchDate || ''))
-    .replace('<!--BUILD:HEAD-->', `${headTags({ title, desc: S.siteDescription, path: '/' })}\n  <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`);
+    .replace('<!--BUILD:HEAD-->', `${headTags({ title, desc: S.siteDescription, path: '/' })}\n  ${ldScript(jsonLd)}`);
 
   // 首屏各块全部预渲染（和 app.js 用同一套函数），JS 加载后只是用最新数据原样刷新，页面不跳动
   const ui0 = { cat: 'all', vendor: 'all', important: false };
@@ -335,7 +365,7 @@ for (const prod of resets.products) {
       <p>记录同步自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>，它汇总了官方人员在 X 上的公告，每条都附原帖链接，可自行核对。</p>
     </div>
     <p class="more-link">其他额度：${others}</p>`;
-  await out(`reset/${prod.id}/index.html`, layout({ title, desc, path: `/reset/${prod.id}/`, body, active: '/reset/' }));
+  await out(`reset/${prod.id}/index.html`, layout({ title, desc, path: `/reset/${prod.id}/`, body, active: '/reset/', ld: [faqLd(body)] }));
 }
 
 // ================= 4. 状态页 =================
@@ -378,6 +408,7 @@ for (const w of weeklies) {
       path: `/weekly/${w.week}/`,
       active: '/weekly/',
       type: 'article',
+      ld: [{ '@context': 'https://schema.org', '@type': 'Article', headline: `周刊第 ${w.issue} 期：${w.items[0]?.title || ''}`.slice(0, 110), description: w.intro || '', datePublished: w.generatedAt, dateModified: w.generatedAt, inLanguage: 'zh-CN', image: `${SITE}/og.png`, author: ORG, publisher: ORG, mainEntityOfPage: `${SITE}/weekly/${w.week}/` }],
       body: `
       <p class="crumb"><a href="/">首页</a> / <a href="/weekly/">周刊</a> / 第 ${w.issue} 期</p>
       <h1>周刊第 ${w.issue} 期</h1>
@@ -419,7 +450,7 @@ for (let i = 0; i < days.length; i++) {
     <p class="lede">共 ${its.length} 条，来自各厂商官方博客、更新日志、状态页、模型平台等；中文摘要由 AI 整理。</p>
     <div class="rows" style="margin-top:20px">${its.map((x) => rowHtml(x, { full: true })).join('')}</div>
     <nav class="pager">${prev ? `<a href="/news/${prev}/">← ${esc(cnDate(`${prev}T12:00:00+08:00`))}</a>` : '<span></span>'}${next ? `<a href="/news/${next}/">${esc(cnDate(`${next}T12:00:00+08:00`))} →</a>` : '<span></span>'}</nav>`;
-  await out(`news/${k}/index.html`, layout({ title, desc, path: `/news/${k}/`, body, type: 'article', active: '/news/' }));
+  await out(`news/${k}/index.html`, layout({ title, desc, path: `/news/${k}/`, body, type: 'article', active: '/news/', ld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${date} AI 动态`, description: desc, url: `${SITE}/news/${k}/`, inLanguage: 'zh-CN', isPartOf: { '@type': 'WebSite', name: NAME, url: `${SITE}/` }, mainEntity: { '@type': 'ItemList', numberOfItems: its.length, itemListElement: its.slice(0, 50).map((x, n) => ({ '@type': 'ListItem', position: n + 1, name: x.title, url: /^https?:/.test(x.url || '') ? x.url : `${SITE}${x.url}` })) } }] }));
 }
 {
   const byMonth = new Map();
