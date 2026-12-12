@@ -64,7 +64,7 @@
       "at": "2026-12-01T06:19:52.000Z",
       "url": "https://x.com/_mohansolo/status/2127648858826223888",
       "note": "Resetting Gemini quota on AGY for all users 🚀 Some of the models like Gemini 3.8 Flash and Argon are leaving AGY. This allows us to simplify the options we provide in the model selector and consolida…",
-      "scope": "",
+      "scope": "all",
       "via": "claude-resets.com",
       "trackerId": "gemini:2127648858826223888"
     },
@@ -75,14 +75,15 @@
       "note": "Banked reset is online",
       "scope": "",
       "via": "claude-resets.com",
-      "trackerId": "codex:2125853628250599730"
+      "trackerId": "codex:2125853628250599730",
+      "type": "banked"
     },
     {
       "product": "gemini",
       "at": "2026-11-26T07:19:24.000Z",
       "url": "https://x.com/_mohansolo/status/2125851902009311306",
       "note": "Resetting Gemini quota for all Antigravity users for Thanksgiving! We’re very thankful for all of our users ❤️ We’re growing very quickly and are working tirelessly to make sure you all have a great e…",
-      "scope": "",
+      "scope": "all",
       "via": "claude-resets.com",
       "trackerId": "gemini:2125851902009311306"
     },
@@ -93,14 +94,15 @@
       "note": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!",
       "scope": "",
       "via": "claude-resets.com",
-      "trackerId": "codex:2125299248782778588"
+      "trackerId": "codex:2125299248782778588",
+      "type": "banked"
     },
     {
       "product": "gemini",
       "at": "2026-11-23T20:16:58.000Z",
       "url": "https://x.com/_mohansolo/status/2124960419429458207",
       "note": "Resetting Gemini quotas for everyone on Antigravity because we’re upgrading models across tiers! Paid Pro users will now have access to Carbon and Hydrogen will be available to all users as promised!…",
-      "scope": "",
+      "scope": "everyone",
       "via": "claude-resets.com",
       "trackerId": "gemini:2124960419429458207"
     },
@@ -109,7 +111,7 @@
       "at": "2026-11-21T09:18:53.000Z",
       "url": "https://x.com/_mohansolo/status/2124070033534161407",
       "note": "Reset everyone’s Gemini quota on Antigravity. The caching improvements have increased the amount you can get done in quota by 22%. Enjoy building with Neon over the weekend!",
-      "scope": "",
+      "scope": "everyone",
       "via": "claude-resets.com",
       "trackerId": "gemini:2124070033534161407"
     },
@@ -118,7 +120,7 @@
       "at": "2026-11-17T23:38:48.000Z",
       "url": "https://x.com/_mohansolo/status/2122836883877347836",
       "note": "One more thing… In honor of Antigravity turning 1, we’re resetting quota for everyone across all models!",
-      "scope": "",
+      "scope": "everyone",
       "via": "claude-resets.com",
       "trackerId": "gemini:2122836883877347836"
     },
@@ -127,7 +129,7 @@
       "at": "2026-11-13T23:13:18.000Z",
       "url": "https://x.com/_mohansolo/status/2121380918355234957",
       "note": "To mark a week of relentless shipping, we’re resetting everyone’s Gemini quota on Antigravity! Go build something amazing with swarms 🚀",
-      "scope": "",
+      "scope": "everyone",
       "via": "claude-resets.com",
       "trackerId": "gemini:2121380918355234957"
     },
@@ -138,7 +140,8 @@
       "note": "We shipped some good updates to dots today and the banked reset has been activated and should land in everyones accounts sometime soon!",
       "scope": "",
       "via": "claude-resets.com",
-      "trackerId": "codex:2120999993079451919"
+      "trackerId": "codex:2120999993079451919",
+      "type": "banked"
     },
     {
       "product": "claude",
@@ -147,7 +150,9 @@
       "note": "One free full reset for all Pro, Max, Ultra and Team users, across all models and limits, usable until December 10 at 2:00 PM PT. Anthropic offered it to make up for recent issues that used more limit…",
       "scope": "Pro, Max, Ultra + Team",
       "via": "claude-resets.com",
-      "trackerId": "claude:2120275296637321476"
+      "trackerId": "claude:2120275296637321476",
+      "type": "banked",
+      "usableUntil": "2026-12-10T22:00:00Z"
     },
     {
       "product": "claude",
@@ -159,14 +164,15 @@
       "trackerId": "claude:2119873095129550880",
       "alsoIds": [
         "claude:2119868704544711108"
-      ]
+      ],
+      "type": "banked"
     },
     {
       "product": "gemini",
       "at": "2026-11-06T23:57:39.000Z",
       "url": "https://x.com/_mohansolo/status/2118855362518675720",
       "note": "Resetting everyone’s Gemini and Argon quota on Antigravity. Lots of updates this week so want to make sure everyone can build for the weekend. Lots more to come next week!",
-      "scope": "",
+      "scope": "everyone",
       "via": "claude-resets.com",
       "trackerId": "gemini:2118855362518675720"
     },
@@ -177,7 +183,8 @@
       "note": "Day 28/ Banked 2/2",
       "scope": "",
       "via": "claude-resets.com",
-      "trackerId": "codex:2117035794678546764"
+      "trackerId": "codex:2117035794678546764",
+      "type": "banked"
     },
     {
       "product": "codex",
@@ -186,7 +193,8 @@
       "note": "Banked 1/2",
       "scope": "",
       "via": "claude-resets.com",
-      "trackerId": "codex:2116692529970311254"
+      "trackerId": "codex:2116692529970311254",
+      "type": "banked"
     },
     {
       "product": "codex",
@@ -256,7 +264,7 @@
       "at": "2026-10-16T22:18:52.000Z",
       "url": "https://x.com/_mohansolo/status/2111220356178751860",
       "note": "Lots of excitement for Argon and Gemini this week on Antigravity. Resetting Argon and Gemini model quotas for everyone. Keep building through the weekend!",
-      "scope": "",
+      "scope": "everyone",
       "via": "claude-resets.com",
       "trackerId": "gemini:2111220356178751860"
     },
@@ -294,7 +302,8 @@
       "note": "Confirmed landed across all accounts. How are we doing so far?",
       "scope": "",
       "via": "claude-resets.com",
-      "trackerId": "codex:2108040921044639779"
+      "trackerId": "codex:2108040921044639779",
+      "type": "banked"
     },
     {
       "product": "codex",
@@ -321,7 +330,8 @@
       "note": "Banked Codex reset announced for OpenAI DevDay 2026.",
       "scope": "",
       "via": "claude-resets.com",
-      "trackerId": "codex:manual-20260929T070000Z"
+      "trackerId": "codex:manual-20260929T070000Z",
+      "type": "banked"
     },
     {
       "product": "codex",
@@ -339,7 +349,8 @@
       "note": "GPT-6 Sol and Luna are out. Not only are they a very significant improvement across the board, but also in writing and general \"you know when you try it\" quality. We are also permanently reducing the…",
       "scope": "",
       "via": "claude-resets.com",
-      "trackerId": "codex:2102463847714247142"
+      "trackerId": "codex:2102463847714247142",
+      "type": "banked"
     },
     {
       "product": "claude",
@@ -348,14 +359,16 @@
       "note": "Launched Opus 5.5 with 20% higher 5-hour session limits, and gave Pro, Max and Team users a banked reset to apply any time until October 22.",
       "scope": "Pro, Max + Team",
       "via": "claude-resets.com",
-      "trackerId": "claude:2102438800836489554"
+      "trackerId": "claude:2102438800836489554",
+      "type": "banked",
+      "usableUntil": "2026-10-22T23:59:59Z"
     },
     {
       "product": "gemini",
       "at": "2026-09-16T05:03:03.000Z",
       "url": "https://x.com/_mohansolo/status/2100088051934601229",
       "note": "Fixed, rolled out quota resets for everyone",
-      "scope": "",
+      "scope": "everyone",
       "via": "claude-resets.com",
       "trackerId": "gemini:2100088051934601229"
     },
@@ -384,7 +397,8 @@
       "note": "Because we are beyond happy to have Astra rolled out today ahead of schedule and you have been super patient with us (not really, but it’s ok!)… we will do the full banked reset today too for all Plus…",
       "scope": "",
       "via": "claude-resets.com",
-      "trackerId": "codex:2096035437299237298"
+      "trackerId": "codex:2096035437299237298",
+      "type": "banked"
     },
     {
       "product": "claude",
@@ -402,14 +416,15 @@
       "note": "We will give one banked reset for every day you don't have access to Astra on your paid ChatGPT plan, starting today. Team is moving mountains to give access as fast as we can. First one will land in…",
       "scope": "",
       "via": "claude-resets.com",
-      "trackerId": "codex:2095651088502591861"
+      "trackerId": "codex:2095651088502591861",
+      "type": "banked"
     },
     {
       "product": "gemini",
       "at": "2026-09-03T17:42:48.000Z",
       "url": "https://x.com/_mohansolo/status/2095568203799806235",
       "note": "We’re resetting Gemini quotas on Antigravity. TPUs are melting with 3.8 Flash usage but we want you all to keep building!",
-      "scope": "",
+      "scope": "everyone",
       "via": "claude-resets.com",
       "trackerId": "gemini:2095568203799806235"
     },
@@ -474,7 +489,8 @@
       "note": "It's me again. I come bearing great news. First of all, we have hit 20M active users for Codex some time this week. Second of all, this is cause for celebration and during the day we will credit every…",
       "scope": "",
       "via": "claude-resets.com",
-      "trackerId": "codex:2090766694897619318"
+      "trackerId": "codex:2090766694897619318",
+      "type": "banked"
     },
     {
       "product": "codex",
@@ -544,7 +560,7 @@
       "at": "2026-07-21T18:34:32.000Z",
       "url": "https://x.com/_mohansolo/status/2079636156589994347",
       "note": "Gemini 3.6 Flash is out on Antigravity! We just reset everyone's weekly quotas, enjoy building.",
-      "scope": "",
+      "scope": "everyone",
       "via": "claude-resets.com",
       "trackerId": "gemini:2079636156589994347"
     },
@@ -600,7 +616,8 @@
       "note": "Thank you to the 7M active users who are now using Codex and ChatGPT Work. We have added a banked reset to everyone's account to celebrate the milestone. You can apply the reset in the desktop app or…",
       "scope": "",
       "via": "claude-resets.com",
-      "trackerId": "codex:2076735790567338203"
+      "trackerId": "codex:2076735790567338203",
+      "type": "banked"
     },
     {
       "product": "codex",
@@ -691,7 +708,7 @@
       "at": "2026-06-19T19:31:37.000Z",
       "url": "https://x.com/_mohansolo/status/2068054113104069058",
       "note": "We’ve root caused and mitigated the high rates of output text looping in Gemini 3.5 Flash. The new model export is rolled out. We’ve reset everyone’s weekly Gemini quotas so that you can give it a try…",
-      "scope": "",
+      "scope": "everyone",
       "via": "claude-resets.com",
       "trackerId": "gemini:2068054113104069058"
     },
@@ -727,7 +744,7 @@
       "at": "2026-06-11T19:47:37.000Z",
       "url": "https://x.com/_anshulr/status/2065159034869830019",
       "note": "We’ve heard your feedback and are launching a clearer, more detailed model quota usage dashboard. This can be found in the settings pane in the latest Antigravity 2.0 release. We are also resetting ev…",
-      "scope": "",
+      "scope": "everyone",
       "via": "claude-resets.com",
       "trackerId": "gemini:2065159034869830019"
     },
@@ -754,7 +771,7 @@
       "at": "2026-06-02T23:59:43.000Z",
       "url": "https://x.com/_mohansolo/status/2061960989143441735",
       "note": "We’ve rolled out a new version of Gemini 3.5 Flash in Antigravity that boasts much less and has higher endurance on harder tasks. Thanks for all of the feedback on the model. Keep it coming, we will a…",
-      "scope": "",
+      "scope": "everyone",
       "via": "claude-resets.com",
       "trackerId": "gemini:2061960989143441735"
     },
@@ -781,7 +798,7 @@
       "at": "2026-05-25T02:43:04.000Z",
       "url": "https://x.com/_mohansolo/status/2058740603563966758",
       "note": "We heard concerns that Antigravity consumes many tokens for simple tasks now. So, we're adding Gemini 3.5 Flash (Low) as a way to optimize token usage for these tasks. In our internal testing, it gene…",
-      "scope": "",
+      "scope": "all plans, paid and free",
       "via": "claude-resets.com",
       "trackerId": "gemini:2058740603563966758"
     },
@@ -799,7 +816,7 @@
       "at": "2026-05-22T19:44:59.000Z",
       "url": "https://x.com/_mohansolo/status/2057910616153882949",
       "note": "Thanks for all of the Antigravity feedback over the last couple of days, especially around the IDE. Our intention was never to remove the IDE support for developers, and we should have been clearer wi…",
-      "scope": "",
+      "scope": "everyone",
       "via": "claude-resets.com",
       "trackerId": "gemini:2057910616153882949"
     },
@@ -808,7 +825,7 @@
       "at": "2026-05-22T02:55:25.000Z",
       "url": "https://x.com/_mohansolo/status/2057656550286885284",
       "note": "Yesterday, we 3x’d limits on Antigravity and are seeing you build so much more. One thing we heard was people are worried about hitting their weekly limits after a couple work sessions. To give you mo…",
-      "scope": "",
+      "scope": "all paid plans",
       "via": "claude-resets.com",
       "trackerId": "gemini:2057656550286885284"
     },
@@ -817,7 +834,7 @@
       "at": "2026-05-21T05:25:12.000Z",
       "url": "https://x.com/_mohansolo/status/2057331857755422922",
       "note": "An update: we’re 3xing the rate limits for Gemini models across all paid tiers in Antigravity and resetting everyone’s Gemini quota for the week. We understand some people hit their rate limits quickl…",
-      "scope": "",
+      "scope": "all paid tiers",
       "via": "claude-resets.com",
       "trackerId": "gemini:2057331857755422922"
     },

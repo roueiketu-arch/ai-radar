@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:17:48.481Z",
+  "updatedAt": "2026-12-12T12:44:58.756Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
@@ -108,13 +108,15 @@
           "resolved": true
         }
       ],
-      "filtered": false
+      "filtered": false,
+      "fetchedAt": "2026-12-12T12:44:58.756Z"
     },
     "Google": {
       "name": "Google（Gemini）",
       "page": "https://aistudio.google.com/status",
       "items": [],
-      "filtered": true
+      "filtered": true,
+      "fetchedAt": "2026-12-12T12:44:58.756Z"
     },
     "OpenAI": {
       "name": "OpenAI 状态页",
@@ -259,7 +261,8 @@
           "resolved": true
         }
       ],
-      "filtered": false
+      "filtered": false,
+      "fetchedAt": "2026-12-12T12:44:58.756Z"
     }
   }
 }
