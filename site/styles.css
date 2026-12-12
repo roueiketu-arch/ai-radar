@@ -905,3 +905,13 @@ kbd { padding: 1px 6px; border-radius: 5px; border: 1px solid var(--line-2); fon
 .radar-pop { position: fixed; z-index: 45; width: min(340px, calc(100vw - 16px)); padding: 10px; border-radius: 12px; border: 1px solid var(--line-2); background: var(--bg-2); box-shadow: 0 18px 40px -14px rgba(0, 0, 0, 0.55); }
 .radar-pop[hidden] { display: none; }
 .radar-pop > p { margin: 2px 6px 6px; font-size: 12px; color: var(--muted); }
+
+/* 额度卡片：计时下面的"这次"范围、上次全员自动重置、时间轴图例 */
+.rc-scope { margin: 6px 0 0; font-size: 12.5px; color: var(--muted); }
+.rc-scope .rs-tag:first-child { margin-left: 4px; }
+.rc-until { margin-left: 8px; font-size: 12px; color: var(--faint); }
+.rc-alt { margin: 4px 0 0; font-size: 12.5px; color: var(--faint); }
+.strip-key { display: inline-flex; align-items: center; gap: 4px; font-size: 11px; color: var(--faint); }
+.strip-key i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--card-c); margin-left: 6px; }
+.strip-key i.off { background: transparent; box-shadow: inset 0 0 0 1.5px var(--card-c); }
+.g-cell .g-tag { color: var(--accent-2); }

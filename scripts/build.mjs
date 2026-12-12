@@ -245,10 +245,10 @@ function layout({ title, desc, path, body, type, active, kind = 'page', app = fa
 }
 
 // ---------------- 重置数据统计 ----------------
-// 计时、平均间隔等只按"计时口径"的记录算（不含只给指定套餐、或需要自己领取的），和首页、额度页一致
+// 计时、平均间隔按全部重置记录算（和其他追踪站一致）；另外记下最近一次"全员自动"的重置
 function resetStats(prod) {
-  const all = resets.events.filter((e) => e.product === prod.id).sort((a, b) => b.at.localeCompare(a.at));
-  const events = A.timerEvents(resets, prod.id);
+  const all = A.productResets(resets, prod.id);
+  const events = all;
   const gaps = events.slice(0, -1).map((e, i) => Date.parse(e.at) - Date.parse(events[i + 1].at));
   const sorted = [...gaps].sort((a, b) => a - b);
   const last = events[0];
@@ -261,6 +261,8 @@ function resetStats(prod) {
     avg: gaps.length ? gaps.reduce((a, b) => a + b, 0) / gaps.length : 0,
     median: sorted.length ? sorted[Math.floor((sorted.length - 1) / 2)] : 0,
     longest: Math.max(waited, ...gaps, 0),
+    allAuto: A.lastAllAuto(all),
+    allAutoLine: A.allAutoLine(all, now),
   };
 }
 
@@ -377,7 +379,7 @@ await out(
     body: `
     <p class="crumb"><a href="/">首页</a> / 额度重置</p>
     <h1>额度重置</h1>
-    <p class="lede">各家官方宣布的额度重置记录和计时。计时只算全员或没写范围的重置，只给指定套餐、或需要自己领取的会列在记录里但不重新计时。这里记的是厂商临时宣布的重置，个人账号每周到点自动刷新的额度请在产品的用量设置里查看。记录同步自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>，并以 <a href="https://codex-resets.com" target="_blank" rel="noopener">codex-resets.com</a>（Codex）、<a href="https://claudereset.org" target="_blank" rel="noopener">claudereset.org</a>（Claude）、<a href="https://gemini-resets.com" target="_blank" rel="noopener">gemini-resets.com</a>（Gemini） 作备用，谁先收录用谁的，每条都能点开原帖核对。时间均为北京时间（UTC+8）。</p>
+    <p class="lede">各家官方宣布的额度重置记录和计时。"距上次重置"按最近一次重置算，不论范围，和其他追踪站一致；这次只给哪些套餐、是否需要自己领取，标在计时下面，不是全员自动的会另外写出上次全员自动重置的时间。这里记的是厂商临时宣布的重置，个人账号每周到点自动刷新的额度请在产品的用量设置里查看。记录同步自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>，并以 <a href="https://codex-resets.com" target="_blank" rel="noopener">codex-resets.com</a>（Codex）、<a href="https://claudereset.org" target="_blank" rel="noopener">claudereset.org</a>（Claude）、<a href="https://gemini-resets.com" target="_blank" rel="noopener">gemini-resets.com</a>（Gemini） 作备用，谁先收录用谁的，每条都能点开原帖核对。时间均为北京时间（UTC+8）。</p>
     <div class="reset-grid" id="reset-grid" style="margin-top:22px">${A.resetCardsHtml(resets, now)}</div>`,
   }),
 );
@@ -386,10 +388,10 @@ for (const prod of resets.products) {
   const short = pname(prod);
   const title = `${short} 额度重置记录：上次重置是什么时候 | ${NAME}`;
   const desc = st.last
-    ? `${short} 上一次额度重置是 ${cnDate(st.last.at, true)}（北京时间），距今 ${dur(st.waited)}；计时口径内记录 ${st.events.length} 次${st.avg ? `，平均 ${dur(st.avg)}一次` : ''}。附每次重置的官方原帖和适用范围。`
+    ? `${short} 上一次额度重置是 ${cnDate(st.last.at, true)}（北京时间），距今 ${dur(st.waited)}（${A.resetInfo(st.last).scopeLabel}${A.resetInfo(st.last).banked ? '，需领取' : ''}）；已记录 ${st.events.length} 次${st.avg ? `，平均 ${dur(st.avg)}一次` : ''}。附每次重置的官方原帖和适用范围。`
     : `${short} 额度重置记录与计时。`;
   const rows = st.all
-    .map((e) => `<tr${A.resetInfo(e).counts ? '' : ' class="off"'}><td>${esc(cnDate(e.at, true))}</td><td>${A.resetBadges(e)}</td><td>${esc(e.note || '')}</td><td>${e.url ? `<a href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">原帖 ↗</a>` : ''}</td></tr>`)
+    .map((e) => `<tr${A.resetInfo(e).allAuto ? '' : ' class="off"'}><td>${esc(cnDate(e.at, true))}</td><td>${A.resetBadges(e)}</td><td>${esc(e.note || '')}</td><td>${e.url ? `<a href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">原帖 ↗</a>` : ''}</td></tr>`)
     .join('');
   const others = resets.products.filter((x) => x.id !== prod.id).map((x) => `<a href="/reset/${esc(x.id)}/">${esc(x.name)}</a>`).join(' · ');
   const body = `
@@ -398,17 +400,19 @@ for (const prod of resets.products) {
     <p class="lede">${esc(prod.scope || '')}。${esc(prod.note || '')}</p>
     <section class="rc page-rc" style="--card-c:${vcolor(prod.vendor)}">
       <div class="rc-label">距上次重置</div>
-      ${st.last ? `<div class="odo" data-since="${Date.parse(st.last.at)}">${Math.floor(st.waited / DAY)} 天</div>` : '<div class="odo empty">暂无记录</div>'}
-      ${st.last ? `<div class="kv"><div><span>上次重置</span><b>${esc(cnDate(st.last.at, true))}</b></div><div><span>计时口径内</span><b>${st.events.length} 次</b></div>${st.avg ? `<div><span>平均间隔</span><b>${esc(dur(st.avg))}</b></div><div><span>中位间隔</span><b>${esc(dur(st.median))}</b></div>` : ''}<div><span>最长间隔</span><b>${esc(dur(st.longest))}</b></div></div>` : ''}
+      ${st.last ? `<div class="odo" data-since="${Date.parse(st.last.at)}">${Math.floor(st.waited / DAY)} 天</div>
+      <p class="rc-scope">这次：${A.resetBadges(st.last)}${st.last.usableUntil ? `<span class="rc-until">${esc(A.untilText(st.last, now))}</span>` : ''}</p>
+      ${st.allAutoLine ? `<p class="rc-alt">${esc(st.allAutoLine)}</p>` : ''}` : '<div class="odo empty">暂无记录</div>'}
+      ${st.last ? `<div class="kv"><div><span>上次重置</span><b>${esc(cnDate(st.last.at, true))}</b></div><div><span>累计</span><b>${st.events.length} 次</b></div>${st.avg ? `<div><span>平均间隔</span><b>${esc(dur(st.avg))}</b></div><div><span>中位间隔</span><b>${esc(dur(st.median))}</b></div>` : ''}<div><span>最长间隔</span><b>${esc(dur(st.longest))}</b></div></div>` : ''}
       ${st.last?.note ? `<blockquote class="quote">${esc(st.last.note)}</blockquote>` : ''}
     </section>
     <h2>全部记录（${st.all.length} 条）</h2>
-    <p class="sub">计时只算全员或没写范围的重置，只给指定套餐、或需要自己领取的会列在记录里但不重新计时。这里记的是厂商临时宣布的重置，个人账号每周到点自动刷新的额度请在产品的用量设置里查看。</p>
+    <p class="sub">"距上次重置"按最近一次重置算，不论范围，和其他追踪站一致；这次只给哪些套餐、是否需要自己领取，标在计时下面，不是全员自动的会另外写出上次全员自动重置的时间。这里记的是厂商临时宣布的重置，个人账号每周到点自动刷新的额度请在产品的用量设置里查看。</p>
     <div class="table-wrap"><table class="table"><thead><tr><th>时间（北京时间）</th><th>范围 / 方式</th><th>官方说明</th><th>来源</th></tr></thead><tbody>${rows || '<tr><td colspan="4">暂无记录</td></tr>'}</tbody></table></div>
     <h2>常见问题</h2>
     <div class="faq">
       <h3>${esc(short)} 多久重置一次？</h3>
-      <p>${st.avg ? `按计时口径内的 ${st.events.length} 次记录计算，平均约 ${esc(dur(st.avg))}一次，中位数 ${esc(dur(st.median))}，最长一次间隔 ${esc(dur(st.longest))}。这类重置没有固定周期，历史间隔不能预测下一次，通常在新模型发布、故障补偿或里程碑庆祝时由官方人员宣布。` : '暂无足够记录。'}</p>
+      <p>${st.avg ? `按已记录的 ${st.events.length} 次计算（包括只给部分套餐和需要领取的），平均约 ${esc(dur(st.avg))}一次，中位数 ${esc(dur(st.median))}，最长一次间隔 ${esc(dur(st.longest))}。这类重置没有固定周期，历史间隔不能预测下一次，通常在新模型发布、故障补偿或里程碑庆祝时由官方人员宣布。` : '暂无足够记录。'}</p>
       <h3>怎么第一时间知道重置了？</h3>
       <p>本页每 30 分钟同步一次记录；也可以订阅 <a href="/resets.xml">重置 RSS</a>。</p>
       <h3>数据从哪来？</h3>
@@ -698,7 +702,7 @@ await out('llms.txt', `# ${NAME}
 > ${S.siteDescription}
 
 ## 额度重置（每 30 分钟同步，数据来源 claude-resets.com，备用 codex-resets.com / claudereset.org / gemini-resets.com）
-${resets.products.map((x) => { const st = resetStats(x); return `- [${x.name}](${SITE}/reset/${x.id}/)：${st.last ? `上次重置 ${new Date(st.last.at).toISOString()}（不含指定套餐、需领取的），计时口径内 ${st.events.length} 次，全部记录 ${st.all.length} 条` : '暂无记录'}`; }).join('\n')}
+${resets.products.map((x) => { const st = resetStats(x); return `- [${x.name}](${SITE}/reset/${x.id}/)：${st.last ? `上次重置 ${new Date(st.last.at).toISOString()}（${A.resetInfo(st.last).scopeLabel}${A.resetInfo(st.last).banked ? '，需领取' : ''}）${st.allAuto && st.allAuto !== st.last ? `，上次全员自动重置 ${new Date(st.allAuto.at).toISOString()}` : ''}，累计 ${st.events.length} 次` : '暂无记录'}`; }).join('\n')}
 
 ## 动态
 - [最新动态 RSS](${SITE}/rss.xml)

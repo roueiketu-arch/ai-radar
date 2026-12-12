@@ -96,7 +96,9 @@
 
   // ================= 额度重置：适用范围和生效方式 =================
   // 只有明确覆盖全体用户时才写"全员"；没写范围的显示"范围未注明"，不再默认当成全员。
-  // 首页和详情页的"距上次重置"计时、平均间隔等统计，不计入"指定套餐"和"需领取"的记录。
+  // 计时和其他追踪站（claude-resets.com、claudereset.org 等）一致："距上次重置"按最近一次重置算，不论范围和类型，
+  // 旁边标出范围、是否需要自己领取；最近一次不是全员自动的，另起一行写"上次全员自动重置"。
+  // 只调整额度上限、计数器没清零的公告不算重置（采集时就排除了）。
   const ALL_SCOPE = /^(all|everyone|all users|all plans|全员)/i;
   const ALL_NOTE = /\b(everyone|everybody|all users|for all users|all plans|all paid plans)\b/i;
   const PLAN_NOTE = /\b(business|enterprise|edu|team|teams|pro|plus|max|ultra)\b/i;
@@ -104,7 +106,7 @@
    * 一条重置记录的性质：
    *   scopeKind  all（明确全员）/ limited（指定套餐或人群）/ unknown（没写范围）
    *   banked     需要领取（存入账户的重置次数），不是自动到账
-   *   counts     是否计入"距上次重置"计时和间隔统计（指定套餐、需领取的不计入）
+   *   allAuto    是否"全员自动"的重置：不限套餐、不需要领取（没写范围的也算）
    */
   function resetInfo(e) {
     const scope = String(e.scope || '').trim();
@@ -115,7 +117,7 @@
     else if (scope) { scopeKind = 'limited'; scopeLabel = scope; }
     else if (ALL_NOTE.test(note)) { scopeKind = 'all'; scopeLabel = '全员'; }
     else if (PLAN_NOTE.test(note)) { scopeKind = 'limited'; scopeLabel = '指定套餐（见原话）'; }
-    return { scopeKind, scopeLabel, banked, counts: scopeKind !== 'limited' && !banked };
+    return { scopeKind, scopeLabel, banked, allAuto: scopeKind !== 'limited' && !banked };
   }
   /** 一条重置记录的标题，比如"Codex 全员额度重置""Claude 发放可领取的重置次数（Pro, Max）" */
   function resetTitle(name, e) {
@@ -128,11 +130,29 @@
   /** 范围 / 方式的小标签（列表、记录表里用） */
   function resetBadges(e) {
     const r = resetInfo(e);
-    return `<span class="rs-tag${r.scopeKind === 'all' ? ' all' : r.scopeKind === 'limited' ? ' lim' : ''}">${esc(r.scopeLabel)}</span>${r.banked ? `<span class="rs-tag bank" title="存入账户的重置次数，需要在产品里自己使用${e.usableUntil ? `，${fmtDate(e.usableUntil, false)}前有效` : ''}">需领取</span>` : ''}`;
+    return `<span class="rs-tag${r.scopeKind === 'all' ? ' all' : r.scopeKind === 'limited' ? ' lim' : ''}">${esc(r.scopeLabel)}</span>${r.banked ? `<span class="rs-tag bank" title="存入账户的重置次数，需要在产品里自己使用${e.usableUntil ? `，${untilText(e)}` : ''}">需领取</span>` : ''}`;
   }
-  /** 某产品计入计时的重置记录（新的在前） */
-  const timerEvents = (r, productId) =>
-    (r?.events || []).filter((e) => e.product === productId && resetInfo(e).counts).sort((a, b) => b.at.localeCompare(a.at));
+  /** 某产品的全部重置记录（新的在前）：计时、平均间隔都按它算 */
+  const productResets = (r, productId) =>
+    (r?.events || []).filter((e) => e.product === productId).sort((a, b) => b.at.localeCompare(a.at));
+  /** 最近一次"全员自动"的重置（不限套餐、不需领取） */
+  const lastAllAuto = (events) => events.find((e) => resetInfo(e).allAuto) || null;
+  /** 横带里放在日期后面的短标签：只标"仅限定套餐""需领取"，全员的不标 */
+  function resetShortTags(e) {
+    const r = resetInfo(e);
+    return [r.scopeKind === 'limited' && '仅限定套餐', r.banked && '需领取'].filter(Boolean).join(' · ');
+  }
+  /** "上次全员自动重置：9 月 1 日（102 天前）"——最近一次不是全员自动时才需要这一行 */
+  function allAutoLine(events, now) {
+    const last = events[0];
+    if (!last || resetInfo(last).allAuto) return '';
+    const a = lastAllAuto(events);
+    const label = a && resetInfo(a).scopeKind === 'unknown' ? '上次自动重置（范围未注明）' : '上次全员自动重置';
+    return a ? `${label}：${fmtDate(a.at, false, now)}（${Math.floor((now - ts(a.at)) / DAY)} 天前）` : '暂无全员自动重置的记录';
+  }
+  /** 需领取的重置次数：截止时间之前写"X 前可用"，过了写"已于 X 过期" */
+  const untilText = (e, now = Date.now()) =>
+    !e.usableUntil ? '' : ts(e.usableUntil) > now ? `${fmtDate(e.usableUntil, false, now)}前可用` : `已于 ${fmtDate(e.usableUntil, false, now)} 过期`;
 
   // ================= 数据整理 =================
   /**
@@ -249,7 +269,7 @@
   function glanceHtml({ items, resets, status, now }) {
     const r = resets;
     const cells = (r?.products || []).map((p) => {
-      const ev = timerEvents(r, p.id); // 只算计时口径内的（不含指定套餐、需领取）
+      const ev = productResets(r, p.id); // 全部重置记录，和其他追踪站同一口径
       const last = ev[0];
       const waited = last ? now - ts(last.at) : 0;
       const gaps = ev.slice(0, -1).map((e, i) => ts(e.at) - ts(ev[i + 1].at));
@@ -263,7 +283,7 @@
         <span class="g-name">${vlogo(p.vendor)}${esc(pname(p))}${avg && waited > avg ? '<small class="g-overavg" style="color:var(--accent)">· 超平均</small>' : ''}</span>
         <span class="g-num"${last ? ` data-since="${ts(last.at)}" data-since-fmt="short"` : ''}>${last ? `${sinceParts(waited)[0]}<small>${sinceParts(waited)[1]}</small>` : '—<small>天</small>'}</span>
         <span class="g-bars" aria-hidden="true">${weeks.map((c) => `<i class="${c ? 'on' : ''}" style="height:${c ? 8 + Math.min(c, 3) * 7 : 3}px"></i>`).join('')}</span>
-        <span class="g-meta">${last ? `上次 ${lp.mo}/${lp.d}<span class="g-more">${avg ? ` · 平均 ${Math.round(avg / DAY)} 天一次` : ''} · 共 ${ev.length} 次</span>` : '暂无记录'}</span>
+        <span class="g-meta"${last && allAutoLine(ev, now) ? ` title="${esc(allAutoLine(ev, now))}"` : ''}>${last ? `上次 ${lp.mo}/${lp.d}${resetShortTags(last) ? `<span class="g-tag"> · ${resetShortTags(last)}</span>` : ''}<span class="g-more">${avg ? ` · 平均 ${Math.round(avg / DAY)} 天一次` : ''} · 共 ${ev.length} 次</span>` : '暂无记录'}</span>
       </a>`;
     });
     const sv = status?.vendors || {};
@@ -277,7 +297,7 @@
     const inc7 = Object.values(sv).reduce((n, v) => n + (v.items || []).filter((x) => x.publishedAt && ts(x.publishedAt) >= weekStart(now)).length, 0);
     return `
       <div class="g-block g-resets-wrap">
-        <div class="g-label"><b>额度重置</b><small title="不含只给指定套餐、或需要自己领取的重置">距上次重置</small><a href="/reset/">全部记录 →</a></div>
+        <div class="g-label"><b>额度重置</b><small title="按最近一次重置算，不论范围；只给指定套餐、或需要自己领取的会在日期后面标出">距上次重置</small><a href="/reset/">全部记录 →</a></div>
         <div class="g-resets">${cells.join('') || '<span class="sub">暂无数据</span>'}</div>
       </div>
       <div class="g-block g-status">
@@ -585,7 +605,7 @@
       const top = (tag) => `<div class="rc-top"><span class="rc-vendor">${vlogo(p.vendor, 'lg')}${esc(vendorName(p.vendor))}</span>${tag}</div>
         <h3><a href="/reset/${esc(p.id)}/">${esc(p.name)}</a></h3><p class="scope">${esc(p.scope || '')}</p>`;
       const all = (r.events || []).filter((e) => e.product === p.id).sort((a, b) => b.at.localeCompare(a.at)); // 全部记录（含指定套餐、需领取）
-      const events = all.filter((e) => resetInfo(e).counts); // 计时口径
+      const events = all; // 计时、间隔都按全部重置记录算（和其他追踪站一致）
       const link = (e) => (e.url ? `<a class="src" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">${/x\.com|twitter\.com/.test(e.url) ? '原帖' : '来源'} ↗</a>` : '');
       const history = all.length
         ? `<details class="history"><summary>全部记录（${all.length}）· <a href="/reset/${esc(p.id)}/">完整页面 →</a></summary><ol>${all
@@ -610,22 +630,24 @@
         .filter((e) => now - ts(e.at) <= RANGE)
         .map((e) => {
           const info = resetInfo(e);
-          return `<button class="strip-dot${e === last ? ' last' : ''}${info.counts ? '' : ' off'}" type="button" style="left:${(100 - ((now - ts(e.at)) / RANGE) * 100).toFixed(2)}%"
+          return `<button class="strip-dot${e === last ? ' last' : ''}${info.allAuto ? '' : ' off'}" type="button" style="left:${(100 - ((now - ts(e.at)) / RANGE) * 100).toFixed(2)}%"
             data-tip-date="${esc(fmtDate(e.at, true, now))} · ${esc(info.scopeLabel)}${info.banked ? ' · 需领取' : ''}" data-tip-note="${esc((e.note || '').slice(0, 140))}" data-url="${esc(safeUrl(e.url))}" aria-label="${esc(fmtDate(e.at, true, now))} 的重置"></button>`;
         })
         .join('');
       return `<article class="rc" style="--card-c:${vcolor(p.vendor)}">
         ${top(over ? '<span class="tag hot">已超平均间隔</span>' : '<span class="tag">不定期</span>')}
-        <div class="rc-label" title="不含只给指定套餐、或需要自己领取的重置">距上次重置</div>
+        <div class="rc-label">距上次重置</div>
         <div class="odo" data-since="${lastT}">${odoHtml(waited)}</div>
+        <p class="rc-scope">这次：${resetBadges(last)}${last.usableUntil ? `<span class="rc-until">${esc(untilText(last, now))}</span>` : ''}</p>
+        ${allAutoLine(events, now) ? `<p class="rc-alt">${esc(allAutoLine(events, now))}</p>` : ''}
         ${avg ? `<div class="meter${over ? ' over' : ''}" title="已等待时长（中间刻度是历史平均间隔）">
             <div class="meter-fill" style="width:${((waited / max) * 100).toFixed(1)}%"></div>
             <i class="meter-avg" style="left:${((avg / max) * 100).toFixed(1)}%"></i></div>
           <p class="meter-text">按 ${events.length} 次记录，平均每 <b>${durText(avg)}</b> 一次${over ? `，这次已等到平均的 <b>${(waited / avg).toFixed(1)} 倍</b>` : `，按平均还差 <b>${durText(avg - waited)}</b>`}（历史间隔不能预测下一次）</p>` : ''}
         <div class="strip">${dots}<i class="strip-now"></i></div>
-        <div class="strip-axis"><span>${esc(fmtDate(now - RANGE, false, now))}</span><span>今天</span></div>
+        <div class="strip-axis"><span>${esc(fmtDate(now - RANGE, false, now))}</span><span class="strip-key"><i></i>全员 / 未注明 <i class="off"></i>限定套餐或需领取</span><span>今天</span></div>
         ${last.note ? `<blockquote class="quote">${esc(last.note)}</blockquote>` : ''}
-        <div class="rc-foot"><span>上次 ${esc(fmtDate(lastT, true, now))} ${resetBadges(last)} ${link(last)}</span><span>计时口径 ${events.length} 次 · 最长 ${durText(longest)}</span></div>
+        <div class="rc-foot"><span>上次 ${esc(fmtDate(lastT, true, now))} ${resetBadges(last)} ${link(last)}</span><span>累计 ${events.length} 次 · 最长 ${durText(longest)}</span></div>
         ${history}
         ${pendingHtml}</article>`;
     }).join('');
@@ -670,7 +692,7 @@
     esc, safeUrl, linkOf, domain, hash01, itemSlug, itemPath, pad, DAY, TZ, ts, bj, dayStart, sameDay, WEEKDAY, fmtDate, fullTime, ago, split, durText,
     CAT, CATS, catOf, VENDOR, VCOLOR, INITIAL, ICONS, vendorName, vcolor, vlogo, pname,
     buildItems, weekStart, weekItems, isMajor, isImportant, tierOf, pickHeadline, headlineHtml,
-    resetInfo, resetTitle, resetBadges, timerEvents, vendorStatus, sinceParts,
+    resetInfo, resetTitle, resetBadges, productResets, lastAllAuto, resetShortTags, allAutoLine, untilText, vendorStatus, sinceParts,
     sparkHtml, glanceHtml, radarHtml, radarItems, radarDetailHtml, filterItems, tabsHtml, vendorList, vendorChip, vendorChipsHtml, followChip, followToggle,
     translateUrl, actionsHtml, rowHtml, buildUnits, unitFirst, groupHtml, feedState, feedChunk,
     digestHtml, trendsHtml, vendorsHtml, chars, odoParts, odoHtml, resetCardsHtml, statusCardsHtml,

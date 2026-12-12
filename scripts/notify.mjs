@@ -85,7 +85,7 @@ if (cfg.resets) {
       id: resetId(e),
       text: [
         `🔄 <b>${h(A.resetTitle(A.pname(pr), e))}</b>`,
-        `适用范围：${h(info.scopeLabel)}${info.banked ? ` · 需要自己领取${e.usableUntil ? `（${h(A.fmtDate(e.usableUntil, false))}前有效）` : ''}` : ''}`,
+        `适用范围：${h(info.scopeLabel)}${info.banked ? ` · 需要自己领取${e.usableUntil ? `（${h(A.untilText(e))}）` : ''}` : ''}`,
         `${h(A.fullTime(e.at))}（北京时间）`,
         e.note ? `\n官方原话：${h(truncate(e.note, 300))}` : '',
         `\n${[link(e.url, '官方原帖'), link(`${SITE}/reset/${pr.id}/`, '重置记录与计时')].filter(Boolean).join(' · ')}`,
