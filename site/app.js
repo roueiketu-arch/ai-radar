@@ -20,13 +20,15 @@
   const MOD_K = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent) ? '⌘K' : 'Ctrl K';
   $$('kbd.mod-k').forEach((k) => { k.textContent = MOD_K; });
 
-  const ui = { cat: 'all', vendor: 'all', important: false };
+  const ui = { cat: 'all', vendor: 'all', important: false, fresh: false, follows: [], since: 0 };
   let data = { feed: { items: [] }, resets: null, status: null, meta: null, digest: null };
   let items = []; // 动态 + 额度重置事件
   let headlineId = null; // 今日头条，雷达上用橙色光圈标出
   let feed = A.feedState([]); // 当前筛选结果和已渲染进度
   const lastVisit = Number(store.get('lastVisit')) || 0;
   store.set('lastVisit', String(Date.now()));
+  ui.since = lastVisit;
+  try { ui.follows = JSON.parse(store.get('follows') || '[]').filter((v) => typeof v === 'string'); } catch { ui.follows = []; }
   const rowOpts = () => ({ lastVisit, selfHost: location.hostname });
 
   // ================= 浮动提示 =================
@@ -95,11 +97,26 @@
     // 手机上的"厂商"按钮：显示当前选中的厂商
     const pick = $('#vendor-pick');
     if (pick) {
-      $('b', pick).textContent = ui.vendor === 'all' ? '' : `：${vendorName(ui.vendor)}`;
+      $('b', pick).textContent = ui.vendor === 'all' ? '' : ui.vendor === 'follow' ? '：我的关注' : `：${vendorName(ui.vendor)}`;
       pick.setAttribute('aria-pressed', String(ui.vendor !== 'all'));
+    }
+    // "新增 N"：上次来访后出的（当前其他筛选条件下），第一次来的访客不显示
+    const fb = $('#fresh-btn');
+    if (fb) {
+      const n = ui.since ? A.filterItems(items, { ...ui, fresh: true }).length : 0;
+      $('b', fb).textContent = n;
+      fb.hidden = !n && !ui.fresh;
+      fb.setAttribute('aria-pressed', String(ui.fresh));
     }
     closeVendorPop();
     fitVendorChips();
+  }
+  /** 关注 / 取消关注一个厂商（存在本机浏览器里） */
+  function toggleFollow(v) {
+    ui.follows = ui.follows.includes(v) ? ui.follows.filter((x) => x !== v) : [...ui.follows, v];
+    store.set('follows', JSON.stringify(ui.follows));
+    if (ui.vendor === 'follow' && !ui.follows.length) ui.vendor = 'all';
+    renderFeed();
   }
 
   // ---------- 厂商筛选：放不下的收进"更多"面板 ----------
@@ -115,7 +132,8 @@
     if (row.scrollWidth > row.clientWidth + 1) {
       more.hidden = false;
       $('.n', more).textContent = `+${chips.length}`; // 先按最宽的文字预留位置
-      const limit = row.clientWidth - more.offsetWidth - 6;
+      const follow = $('.vfollow', row);
+      const limit = row.clientWidth - more.offsetWidth - 6 - (follow ? follow.offsetWidth + 6 : 0);
       for (const c of chips) if (c.offsetLeft + c.offsetWidth > limit) c.classList.add('off');
       const sel = chips.find((c) => c.getAttribute('aria-pressed') === 'true');
       if (sel?.classList.contains('off')) {
@@ -135,9 +153,10 @@
     const { vendors, vc, total } = A.vendorList(items, ui);
     const full = anchor.id === 'vendor-pick'; // 手机：列出全部厂商；电脑：只列放不下的那些
     if (!full) fitVendorChips(); // 先按当前宽度重新算一次，免得用到窗口变化前的结果
-    const list = full ? ['all', ...vendors] : vendorOverflow;
+    const list = full ? ['all', ...vendors.filter((v) => v !== 'follow')] : vendorOverflow;
     if (!list.length) return;
-    pop.innerHTML = list.map((v) => A.vendorChip(v, v === 'all' ? total : vc[v] || 0, ui.vendor === v)).join('');
+    pop.innerHTML = (full ? A.followToggle(ui) + A.vendorChip('all', total, ui.vendor === 'all') + A.followChip(items, ui) : '') +
+      list.filter((v) => !full || v !== 'all').map((v) => A.vendorChip(v, v === 'all' ? total : vc[v] || 0, ui.vendor === v)).join('');
     pop.hidden = false;
     anchor.setAttribute('aria-expanded', 'true');
     popAnchor = anchor;
@@ -172,7 +191,7 @@
   }
   /** 筛选结果为空：列出当前条件，给"清除筛选"按钮 */
   function emptyHtml() {
-    const conds = [ui.cat !== 'all' && CAT[ui.cat], ui.vendor !== 'all' && vendorName(ui.vendor), ui.important && '只看重要'].filter(Boolean);
+    const conds = [ui.cat !== 'all' && CAT[ui.cat], ui.vendor === 'follow' ? '我的关注' : ui.vendor !== 'all' && vendorName(ui.vendor), ui.important && '只看重要', ui.fresh && '上次来访后新增'].filter(Boolean);
     return `<div class="rows-empty"><p>近 ${data.feed?.days || 60} 天没有符合条件的动态${conds.length ? `（${conds.map(esc).join(' + ')}）` : ''}</p>${conds.length ? '<button class="btn" type="button" data-clear-filters>清除筛选</button>' : ''}</div>`;
   }
   /** 列表到底时提示：首页只放近 N 天，更早的在按日期归档里 */
@@ -476,7 +495,7 @@
   function syncUrl() {
     const sp = new URLSearchParams();
     if (ui.cat !== 'all') sp.set('cat', ui.cat);
-    if (ui.vendor !== 'all') sp.set('v', ui.vendor);
+    if (ui.vendor !== 'all' && ui.vendor !== 'follow') sp.set('v', ui.vendor);
     if (ui.important) sp.set('hot', '1');
     const qs = sp.toString();
     history.replaceState(null, '', `${location.pathname}${qs ? `?${qs}` : ''}${location.hash}`);
@@ -513,11 +532,15 @@
     $('#vendor-chips').addEventListener('click', (e) => {
       const more = e.target.closest('.vmore');
       if (more) { if (popAnchor === more) closeVendorPop(); else openVendorPop(more); return; }
+      const fo = e.target.closest('.vfollow');
+      if (fo) { toggleFollow(fo.dataset.follow); return; }
       const b = e.target.closest('button[data-vendor]');
       if (b) setVendor(b.dataset.vendor);
     });
     $('#vendor-pick').addEventListener('click', (e) => { const b = e.currentTarget; if (popAnchor === b) closeVendorPop(); else openVendorPop(b); });
     $('#vendor-pop').addEventListener('click', (e) => {
+      const fo = e.target.closest('.vfollow');
+      if (fo) { closeVendorPop(); toggleFollow(fo.dataset.follow); return; }
       const b = e.target.closest('button[data-vendor]');
       if (!b) return;
       closeVendorPop();
@@ -530,11 +553,12 @@
       if (popAnchor && !e.target.closest('#vendor-pop, .vmore, #vendor-pick')) closeVendorPop();
     });
     $('#important').addEventListener('change', (e) => { ui.important = e.target.checked; applyFilter(); });
+    $('#fresh-btn')?.addEventListener('click', () => { ui.fresh = !ui.fresh; applyFilter(); });
     $('#trends').addEventListener('click', (e) => { const b = e.target.closest('[data-cat]'); if (b) setCat(b.dataset.cat, true); });
     $('#vendors').addEventListener('click', (e) => { const b = e.target.closest('[data-vendor]'); if (b) setVendor(b.dataset.vendor, true); });
     $('#feed-list').addEventListener('click', (e) => {
       if (e.target.closest('[data-clear-filters]')) {
-        Object.assign(ui, { cat: 'all', vendor: 'all', important: false });
+        Object.assign(ui, { cat: 'all', vendor: 'all', important: false, fresh: false });
         $('#important').checked = false;
         applyFilter(true);
         return;

@@ -316,11 +316,17 @@
   }
 
   // ================= 筛选 =================
+  /**
+   * ui.vendor：all / 某个厂商 / follow（我关注的厂商，ui.follows）
+   * ui.fresh：只看上次来访（ui.since）之后的
+   */
   function filterItems(items, ui, ignore) {
+    const follows = ui.follows || [];
     return items.filter((x) =>
       (ignore === 'cat' || ui.cat === 'all' || x.category === ui.cat) &&
-      (ignore === 'vendor' || ui.vendor === 'all' || x.vendor === ui.vendor) &&
-      (!ui.important || isImportant(x)));
+      (ignore === 'vendor' || ui.vendor === 'all' || (ui.vendor === 'follow' ? follows.includes(x.vendor) : x.vendor === ui.vendor)) &&
+      (!ui.important || isImportant(x)) &&
+      (ignore === 'fresh' || !ui.fresh || ts(x.publishedAt) > (ui.since || 0)));
   }
   function tabsHtml(items, ui) {
     const base = filterItems(items, ui, 'cat');
@@ -350,8 +356,23 @@
   function vendorChipsHtml(items, ui) {
     const { vendors, vc, total } = vendorList(items, ui);
     return vendorChip('all', total, ui.vendor === 'all') +
-      vendors.map((v) => vendorChip(v, vc[v] || 0, ui.vendor === v)).join('') +
-      '<button type="button" class="vmore" aria-haspopup="true" aria-expanded="false" hidden>更多<span class="n"></span><i class="caret" aria-hidden="true"></i></button>';
+      followChip(items, ui) +
+      vendors.filter((v) => v !== 'follow').map((v) => vendorChip(v, vc[v] || 0, ui.vendor === v)).join('') +
+      '<button type="button" class="vmore" aria-haspopup="true" aria-expanded="false" hidden>更多<span class="n"></span><i class="caret" aria-hidden="true"></i></button>' +
+      followToggle(ui);
+  }
+  /** "★ 我的关注"：只看关注的厂商（关注了至少一家才出现） */
+  function followChip(items, ui) {
+    const follows = ui.follows || [];
+    if (!follows.length) return '';
+    const n = filterItems(items, ui, 'vendor').filter((x) => follows.includes(x.vendor)).length;
+    return `<button type="button" data-vendor="follow" aria-pressed="${ui.vendor === 'follow'}" style="--vc:var(--accent)" title="${esc(follows.map(vendorName).join('、'))}">★ 我的关注<span class="n">${n}</span></button>`;
+  }
+  /** 选中某个厂商时出现的"关注 / 已关注"开关 */
+  function followToggle(ui) {
+    if (ui.vendor === 'all' || ui.vendor === 'follow') return '';
+    const on = (ui.follows || []).includes(ui.vendor);
+    return `<button type="button" class="vfollow" data-follow="${esc(ui.vendor)}" aria-pressed="${on}">${on ? '★ 已关注' : '☆ 关注'} ${esc(vendorName(ui.vendor))}</button>`;
   }
 
   // ================= 动态列表 =================
@@ -603,7 +624,7 @@
     CAT, CATS, catOf, VENDOR, VCOLOR, INITIAL, ICONS, vendorName, vcolor, vlogo, pname,
     buildItems, weekStart, weekItems, isMajor, isImportant, tierOf, pickHeadline, headlineHtml,
     resetInfo, resetTitle, resetBadges, timerEvents, vendorStatus, sinceParts,
-    sparkHtml, glanceHtml, radarHtml, radarDetailHtml, filterItems, tabsHtml, vendorList, vendorChip, vendorChipsHtml,
+    sparkHtml, glanceHtml, radarHtml, radarDetailHtml, filterItems, tabsHtml, vendorList, vendorChip, vendorChipsHtml, followChip, followToggle,
     translateUrl, actionsHtml, rowHtml, buildUnits, unitFirst, groupHtml, feedState, feedChunk,
     digestHtml, trendsHtml, vendorsHtml, chars, odoParts, odoHtml, resetCardsHtml, statusCardsHtml,
   };

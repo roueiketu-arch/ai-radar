@@ -861,3 +861,13 @@ kbd { padding: 1px 6px; border-radius: 5px; border: 1px solid var(--line-2); fon
 .row-group:not(.open) .group-body > div { visibility: hidden; transition: visibility 0s linear 0.35s; }
 .row-group.open .group-body > div { visibility: visible; }
 .rows-empty p { margin: 0 0 12px; }
+
+/* "新增 N"：上次来访后新出的；"关注"开关 */
+.fresh-btn { display: inline-flex; align-items: center; gap: 4px; height: 28px; padding: 0 10px; border-radius: 8px; border: 1px solid color-mix(in srgb, var(--scan) 45%, transparent); background: color-mix(in srgb, var(--scan) 10%, var(--panel)); color: var(--text); font: inherit; font-size: 12.5px; cursor: pointer; white-space: nowrap; }
+.fresh-btn b { font: 700 12px/1 "SF Mono", ui-monospace, Menlo, Consolas, monospace; color: var(--scan); }
+.fresh-btn[aria-pressed="true"] { background: var(--scan); color: var(--bg); }
+.fresh-btn[aria-pressed="true"] b { color: var(--bg); }
+.fresh-btn[hidden] { display: none; }
+.vchips .vfollow, .vpop .vfollow { padding: 0 10px; color: var(--accent); border-style: dashed; }
+.vchips .vfollow[aria-pressed="true"], .vpop .vfollow[aria-pressed="true"] { color: var(--text); border-style: solid; border-color: color-mix(in srgb, var(--accent) 55%, transparent); background: color-mix(in srgb, var(--accent) 12%, var(--panel)); }
+.vpop .vfollow { flex-basis: 100%; justify-content: center; }
