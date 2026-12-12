@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-12T02:17:48.599Z",
-  "rangeStart": "2026-12-05T02:17:41.056Z",
-  "rangeEnd": "2026-12-12T02:17:41.056Z",
+  "generatedAt": "2026-12-12T14:47:47.900Z",
+  "rangeStart": "2026-12-05T14:47:44.207Z",
+  "rangeEnd": "2026-12-12T14:47:44.207Z",
   "total": 60,
-  "intro": "本周 AI 领域动作频频：OpenAI 发布旗舰模型 GPT-6.3 Astra，Google 推出全新图像模型 Nano Banana 3 及多项开发者功能，各大厂商在模型能力提升与企业级安全合规上持续发力。",
+  "intro": "本周 AI 领域动作频频。OpenAI 发布了全能旗舰模型 GPT-6.3 Astra，Google 在图像生成与生物科学领域持续输出，Anthropic 则重点强化了 Claude 的企业级合规与开发工具生态。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,7 +15,18 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-11T19:00:00.000Z",
-      "why": "OpenAI 新旗舰模型发布，性能提升且成本更低，直接利好重度使用 ChatGPT 的开发者和专业用户。"
+      "why": "GPT-6.3 Astra 提升了感知与性能，大幅扩容用户额度并降低 API 成本，直接提升开发者效率。"
+    },
+    {
+      "id": "deepmind-blog:59e896b56ef6",
+      "title": "Google发布分子生物学模型AlphaFold Kinome",
+      "summary": "Google DeepMind联合EMBL-EBI推出了全新的分子生物学模型AlphaFold Kinome，该模型基于AlphaFold 3构建，可预测细胞信号转导激酶如何调控蛋白质。官方在AlphaFold数据库中发布了跨越六个物种的超1.5亿条激酶信号预测，帮助科学家深入理解细胞功能及癌症等疾病机制。",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "vendor": "Google",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-10T13:59:25.000Z",
+      "why": "AlphaFold Kinome 扩展了蛋白质预测能力，为生命科学领域的研究与疾病分析提供了重要基准数据。"
     },
     {
       "id": "gemini-changelog:December 8, 2026:6353270c1b2c",
@@ -26,7 +37,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-08T12:00:00.000Z",
-      "why": "Google 推出的新图像模型 Nano Banana 3 支持专业级编辑功能，显著拓宽了 Gemini 的多模态应用场景。"
+      "why": "Nano Banana 3 带来强大的图像编辑与 8K 升采样能力，极大增强了 Gemini 的原生视觉创作工作流。"
     },
     {
       "id": "claude-code-releases:e66b1a06064a",
@@ -37,7 +48,7 @@
       "category": "feature",
       "importance": 4,
       "publishedAt": "2026-12-10T22:04:55.000Z",
-      "why": "Claude Code 的重大更新提升了开发工作流的自动化与安全性，进一步增强了 AI 辅助编程的实用性。"
+      "why": "Claude Code v2.1.345 强化了工作流恢复与自动模型切换，显著优化了企业开发者的自动化编程体验。"
     },
     {
       "id": "gemini-changelog:December 11, 2026:3d23a2aff070",
@@ -48,18 +59,7 @@
       "category": "feature",
       "importance": 4,
       "publishedAt": "2026-12-11T12:00:00.000Z",
-      "why": "Prompt 缓存计费规则调整，提醒开发者需重新评估生产环境下的调用成本与缓存策略。"
-    },
-    {
-      "id": "google-dev-blog:d7d6c469d7f8",
-      "title": "Google推出语义治理策略防意图劫持",
-      "summary": "Google介绍语义治理策略：在执行前用自然语言约束校验AI智能体的每个工具调用是否符合用户意图，以防间接提示注入和意图劫持。在AgentDojo基准上以Gemini 2.5 Flash智能体测试，攻击成功率从48.7%降至0.9%，同时保持较高任务完成度。开发者可在Gemini平台通过Agent Gateway以预览版使用。",
-      "url": "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
-      "vendor": "Google",
-      "category": "statement",
-      "importance": 4,
-      "publishedAt": "2026-12-10T16:10:56.604Z",
-      "why": "引入自然语言语义治理策略，为开发者提供了防范提示词注入与意图劫持的新型安全防线。"
+      "why": "Prompt 缓存计费规则调整及有效期延长，对依赖长上下文的开发者成本控制具有重要影响。"
     }
   ]
 }
