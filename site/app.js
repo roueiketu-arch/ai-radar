@@ -90,11 +90,71 @@
     const seg = $('#cat-tabs');
     if (!seg) return;
     seg.innerHTML = A.tabsHtml(items, ui);
-    const vr = $('#vendor-chips');
-    vr.innerHTML = A.vendorChipsHtml(items, ui);
+    $('#vendor-chips').innerHTML = A.vendorChipsHtml(items, ui);
     keepVisible(seg, $('[aria-selected="true"]', seg));
-    keepVisible(vr, $('[aria-pressed="true"]', vr));
+    // 手机上的"厂商"按钮：显示当前选中的厂商
+    const pick = $('#vendor-pick');
+    if (pick) {
+      $('b', pick).textContent = ui.vendor === 'all' ? '' : `：${vendorName(ui.vendor)}`;
+      pick.setAttribute('aria-pressed', String(ui.vendor !== 'all'));
+    }
+    closeVendorPop();
+    fitVendorChips();
   }
+
+  // ---------- 厂商筛选：放不下的收进"更多"面板 ----------
+  let vendorOverflow = []; // 被收进"更多"的厂商
+  /** 一行放得下几个就显示几个，其余隐藏并计入"更多 +N"；选中的厂商始终露在外面 */
+  function fitVendorChips() {
+    const row = $('#vendor-chips');
+    if (!row || !row.offsetParent) return; // 手机上整行是隐藏的，改用"厂商"按钮
+    const more = $('.vmore', row);
+    const chips = $$('button[data-vendor]', row).filter((c) => c.dataset.vendor !== 'all');
+    chips.forEach((c) => c.classList.remove('off'));
+    more.hidden = true;
+    if (row.scrollWidth > row.clientWidth + 1) {
+      more.hidden = false;
+      $('.n', more).textContent = `+${chips.length}`; // 先按最宽的文字预留位置
+      const limit = row.clientWidth - more.offsetWidth - 6;
+      for (const c of chips) if (c.offsetLeft + c.offsetWidth > limit) c.classList.add('off');
+      const sel = chips.find((c) => c.getAttribute('aria-pressed') === 'true');
+      if (sel?.classList.contains('off')) {
+        sel.classList.remove('off');
+        const vis = chips.filter((c) => c !== sel && !c.classList.contains('off'));
+        while (row.scrollWidth > row.clientWidth + 1 && vis.length) vis.pop().classList.add('off');
+      }
+    }
+    vendorOverflow = chips.filter((c) => c.classList.contains('off')).map((c) => c.dataset.vendor);
+    $('.n', more).textContent = `+${vendorOverflow.length}`;
+    more.hidden = !vendorOverflow.length;
+  }
+  let popAnchor = null;
+  function openVendorPop(anchor) {
+    const pop = $('#vendor-pop');
+    if (!pop) return;
+    const { vendors, vc, total } = A.vendorList(items, ui);
+    const full = anchor.id === 'vendor-pick'; // 手机：列出全部厂商；电脑：只列放不下的那些
+    if (!full) fitVendorChips(); // 先按当前宽度重新算一次，免得用到窗口变化前的结果
+    const list = full ? ['all', ...vendors] : vendorOverflow;
+    if (!list.length) return;
+    pop.innerHTML = list.map((v) => A.vendorChip(v, v === 'all' ? total : vc[v] || 0, ui.vendor === v)).join('');
+    pop.hidden = false;
+    anchor.setAttribute('aria-expanded', 'true');
+    popAnchor = anchor;
+    // 面板贴着按钮下方、右边对齐，不超出筛选栏
+    const head = pop.offsetParent.getBoundingClientRect(), r = anchor.getBoundingClientRect();
+    pop.style.top = `${Math.round(r.bottom - head.top + 6)}px`;
+    pop.style.left = `${Math.round(Math.max(0, Math.min(r.right - head.left - pop.offsetWidth, head.width - pop.offsetWidth)))}px`;
+  }
+  function closeVendorPop() {
+    const pop = $('#vendor-pop');
+    if (!pop || pop.hidden) return;
+    pop.hidden = true;
+    popAnchor?.setAttribute('aria-expanded', 'false');
+    popAnchor = null;
+  }
+  let fitRaf = 0;
+  addEventListener('resize', () => { cancelAnimationFrame(fitRaf); fitRaf = requestAnimationFrame(() => { closeVendorPop(); fitVendorChips(); }); });
 
   /** 去掉入场动画（首屏已有预渲染内容时，JS 接管不要让它们再闪一次） */
   const noAnim = (els) => els.forEach((el) => { el.style.animation = 'none'; });
@@ -325,6 +385,7 @@
   }
   document.addEventListener('keydown', (e) => {
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); palOpen(); return; }
+    if (e.key === 'Escape' && popAnchor) { const a = popAnchor; closeVendorPop(); a.focus(); return; }
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.target.matches('input, textarea, select')) return;
     const visRows = () => $$('#feed-list .row').filter((r) => !r.closest('.row-group:not(.open) .group-body'));
@@ -349,7 +410,7 @@
     const bad = srcs.filter((s) => !s.ok).length;
     foot.innerHTML = `
       <p>非官方聚合站，内容以各厂商官方发布为准；中文标题和摘要由 AI 整理，可能有误，请以原文为准。额度重置记录来自 <a href="https://claude-resets.com" target="_blank" rel="noopener">claude-resets.com</a>。</p>
-      <p>每 30 分钟检查一次信息源${upd ? ` · 最近更新 ${esc(fmtDate(upd))}（${esc(ago(upd))}）` : ''} · 全站时间均为北京时间（${A.TZ}）${m?.usageMonth ? ` · 本月 AI 整理费用约 $${m.usageMonth.estCostUsd}` : ''}</p>
+      <p>每 30 分钟检查一次信息源${upd ? ` · 最近更新 ${esc(fmtDate(upd))}（${esc(ago(upd))}）` : ''} · 全站时间均为北京时间（${A.TZ}）</p>
       <p>快捷键：<kbd>${MOD_K}</kbd> / <kbd>/</kbd> 搜索 · <kbd>j</kbd><kbd>k</kbd> 上下 · <kbd>Enter</kbd> 展开 · <kbd>o</kbd> 打开原文 · <kbd>t</kbd> 切换深浅色</p>
       <details><summary>信息源（${srcs.length} 个${bad ? `，<span style="color:var(--bad)">${bad} 个异常</span>` : '，全部正常'}）</summary>
         <ul class="src-list">${srcs.map((s) => `<li class="${s.ok ? '' : 'bad'}">${s.ok ? '●' : '○'} ${esc(s.name)}${s.ok ? '' : ` — ${esc((s.lastError || '').slice(0, 60))}`}</li>`).join('')}</ul></details>`;
@@ -419,7 +480,25 @@
     ui.important = sp.get('hot') === '1';
     $('#important').checked = ui.important;
     $('#cat-tabs').addEventListener('click', (e) => { const b = e.target.closest('button[data-cat]'); if (b) setCat(b.dataset.cat); });
-    $('#vendor-chips').addEventListener('click', (e) => { const b = e.target.closest('button[data-vendor]'); if (b) setVendor(b.dataset.vendor); });
+    $('#vendor-chips').addEventListener('click', (e) => {
+      const more = e.target.closest('.vmore');
+      if (more) { if (popAnchor === more) closeVendorPop(); else openVendorPop(more); return; }
+      const b = e.target.closest('button[data-vendor]');
+      if (b) setVendor(b.dataset.vendor);
+    });
+    $('#vendor-pick').addEventListener('click', (e) => { const b = e.currentTarget; if (popAnchor === b) closeVendorPop(); else openVendorPop(b); });
+    $('#vendor-pop').addEventListener('click', (e) => {
+      const b = e.target.closest('button[data-vendor]');
+      if (!b) return;
+      closeVendorPop();
+      // 面板里点"全部厂商"或另一个厂商：直接切换（不是"再点一次取消"）
+      ui.vendor = b.dataset.vendor;
+      applyFilter();
+    });
+    // 点面板外面关闭
+    document.addEventListener('click', (e) => {
+      if (popAnchor && !e.target.closest('#vendor-pop, .vmore, #vendor-pick')) closeVendorPop();
+    });
     $('#important').addEventListener('change', (e) => { ui.important = e.target.checked; applyFilter(); });
     $('#trends').addEventListener('click', (e) => { const b = e.target.closest('[data-cat]'); if (b) setCat(b.dataset.cat, true); });
     $('#vendors').addEventListener('click', (e) => { const b = e.target.closest('[data-vendor]'); if (b) setVendor(b.dataset.vendor, true); });

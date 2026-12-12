@@ -271,16 +271,28 @@
       .map((c) => `<button role="tab" type="button" data-cat="${c}" aria-selected="${ui.cat === c}">${c === 'all' ? '全部' : CAT[c]}<span class="n">${c === 'all' ? base.length : cnt[c] || 0}</span></button>`)
       .join('');
   }
-  /** 厂商快捷筛选：一行小标签（图标 + 名字 + 条数） */
-  function vendorChipsHtml(items, ui) {
+  /** 当前筛选条件下各厂商的条数（不考虑厂商筛选本身），按条数排序，"其他"放最后 */
+  function vendorList(items, ui) {
     const base = filterItems(items, ui, 'vendor');
     const vc = {};
     for (const x of base) vc[x.vendor] = (vc[x.vendor] || 0) + 1;
     const vendors = Object.keys(vc).sort((a, b) => (a === 'Other') - (b === 'Other') || vc[b] - vc[a] || a.localeCompare(b));
     if (ui.vendor !== 'all' && !vc[ui.vendor]) vendors.unshift(ui.vendor);
-    return `<button type="button" data-vendor="all" aria-pressed="${ui.vendor === 'all'}">全部厂商<span class="n">${base.length}</span></button>${vendors
-      .map((v) => `<button type="button" data-vendor="${esc(v)}" aria-pressed="${ui.vendor === v}" style="--vc:${vcolor(v)}">${vlogo(v)}${esc(vendorName(v))}<span class="n">${vc[v] || 0}</span></button>`)
-      .join('')}`;
+    return { vendors, vc, total: base.length };
+  }
+  const vendorChip = (v, n, pressed) =>
+    v === 'all'
+      ? `<button type="button" data-vendor="all" aria-pressed="${pressed}">全部厂商<span class="n">${n}</span></button>`
+      : `<button type="button" data-vendor="${esc(v)}" aria-pressed="${pressed}" style="--vc:${vcolor(v)}">${vlogo(v)}${esc(vendorName(v))}<span class="n">${n}</span></button>`;
+  /**
+   * 厂商快捷筛选：一行小标签（图标 + 名字 + 条数）。放不下的由页面脚本收进行末的"更多"按钮，
+   * 点开是列出其余厂商的面板——不靠横向滚动（电脑上鼠标滚轮滚不动横向，会看不到后面的厂商）
+   */
+  function vendorChipsHtml(items, ui) {
+    const { vendors, vc, total } = vendorList(items, ui);
+    return vendorChip('all', total, ui.vendor === 'all') +
+      vendors.map((v) => vendorChip(v, vc[v] || 0, ui.vendor === v)).join('') +
+      '<button type="button" class="vmore" aria-haspopup="true" aria-expanded="false" hidden>更多<span class="n"></span><i class="caret" aria-hidden="true"></i></button>';
   }
 
   // ================= 动态列表 =================
@@ -518,7 +530,7 @@
     esc, safeUrl, linkOf, domain, hash01, pad, DAY, TZ, ts, bj, dayStart, sameDay, WEEKDAY, fmtDate, fullTime, ago, split, durText,
     CAT, CATS, catOf, VENDOR, VCOLOR, INITIAL, ICONS, vendorName, vcolor, vlogo, pname,
     buildItems, weekStart, weekItems, isMajor, isImportant, tierOf, pickHeadline, headlineHtml,
-    sparkHtml, glanceHtml, radarHtml, radarDetailHtml, filterItems, tabsHtml, vendorChipsHtml,
+    sparkHtml, glanceHtml, radarHtml, radarDetailHtml, filterItems, tabsHtml, vendorList, vendorChip, vendorChipsHtml,
     translateUrl, actionsHtml, rowHtml, buildUnits, unitFirst, groupHtml, feedState, feedChunk,
     digestHtml, trendsHtml, vendorsHtml, chars, odoParts, odoHtml, resetCardsHtml, statusCardsHtml,
   };

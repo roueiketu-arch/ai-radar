@@ -232,17 +232,25 @@ a.icon-btn { text-decoration: none; }
 .feed-head h2 .tz { margin-left: 8px; vertical-align: 3px; cursor: help; }
 .hl-top .tz { letter-spacing: 0.06em; cursor: help; }
 /* 厂商快捷筛选：一行小标签，放不下时横向滑动 */
-.vchips { position: relative; flex: 1 0 100%; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 1px 0 2px; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 32px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 32px), transparent); }
-.vchips::-webkit-scrollbar { display: none; }
-.vchips::after { content: ""; flex: 0 0 24px; } /* 最后一个标签能滑出右侧渐隐区 */
-.vchips button { flex: none; display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 9px 0 5px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--muted); font: inherit; font-size: 12.5px; white-space: nowrap; cursor: pointer; transition: color 0.2s, border-color 0.2s, background-color 0.2s; }
-.vchips button:first-child { padding-left: 10px; }
-.vchips button:hover { color: var(--text); border-color: var(--line-2); }
-.vchips button[aria-pressed="true"] { color: var(--text); border-color: color-mix(in srgb, var(--vc, var(--text)) 60%, transparent); background: color-mix(in srgb, var(--vc, var(--text)) 14%, var(--panel)); }
-.vchips button:focus-visible { outline: 2px solid var(--accent); outline-offset: -1px; }
-.vchips .vlogo { width: 18px; height: 18px; border-radius: 5px; font-size: 9.5px; }
-.vchips .vlogo.img i { width: 11px; height: 11px; }
-.vchips .n { font: 600 11px/1 "SF Mono", ui-monospace, Menlo, Consolas, monospace; color: var(--faint); font-variant-numeric: tabular-nums; }
+/* 厂商快捷筛选：一行放得下几个就显示几个，其余收进行末的"更多"面板（不做隐藏的横向滚动） */
+.vchips { position: relative; flex: 1 0 100%; display: flex; gap: 6px; overflow: hidden; padding: 1px 0 2px; }
+.vchips button.off, .vchips .vmore[hidden] { display: none; }
+.vchips button, .vpop button, .vpick { flex: none; display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 9px 0 5px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--muted); font: inherit; font-size: 12.5px; white-space: nowrap; cursor: pointer; transition: color 0.2s, border-color 0.2s, background-color 0.2s; }
+.vchips button[data-vendor="all"], .vpop button[data-vendor="all"], .vchips .vmore, .vpick { padding-left: 10px; }
+.vchips button:hover, .vpop button:hover, .vpick:hover { color: var(--text); border-color: var(--line-2); }
+.vchips button[aria-pressed="true"], .vpop button[aria-pressed="true"], .vpick[aria-pressed="true"] { color: var(--text); border-color: color-mix(in srgb, var(--vc, var(--text)) 60%, transparent); background: color-mix(in srgb, var(--vc, var(--text)) 14%, var(--panel)); }
+.vchips button:focus-visible, .vpop button:focus-visible, .vpick:focus-visible { outline: 2px solid var(--accent); outline-offset: -1px; }
+.vchips .vlogo, .vpop .vlogo { width: 18px; height: 18px; border-radius: 5px; font-size: 9.5px; }
+.vchips .vlogo.img i, .vpop .vlogo.img i { width: 11px; height: 11px; }
+.vchips .vmore[aria-expanded="true"], .vpick[aria-expanded="true"] { color: var(--text); border-color: var(--line-2); background: var(--panel-2); }
+.caret { width: 0; height: 0; margin-left: 1px; border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 5px solid currentColor; transition: transform 0.2s; }
+[aria-expanded="true"] > .caret { transform: rotate(180deg); }
+.vpick b { font-weight: 600; color: var(--text); }
+.vpick { display: none; }
+/* "更多"面板：列出放不下的厂商（手机上列出全部） */
+.vpop { position: absolute; z-index: 20; left: 0; top: 100%; width: min(380px, 100%); display: flex; flex-wrap: wrap; gap: 6px; padding: 10px; border-radius: 12px; border: 1px solid var(--line-2); background: var(--bg-2); box-shadow: 0 18px 40px -14px rgba(0, 0, 0, 0.55); animation: palin 0.16s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.vpop[hidden] { display: none; }
+.vchips .n, .vpop .n { font: 600 11px/1 "SF Mono", ui-monospace, Menlo, Consolas, monospace; color: var(--faint); font-variant-numeric: tabular-nums; }
 
 .rows { display: grid; border-radius: 16px; background: var(--panel); box-shadow: var(--glow); overflow: hidden; }
 .row {
@@ -750,6 +758,13 @@ kbd { padding: 1px 6px; border-radius: 5px; border: 1px solid var(--line-2); fon
   .hero-radar .radar { width: min(100%, 300px); }
   .radar { width: min(320px, 84vw); }
 }
+/* 平板和手机：吸顶栏只有两行——标题 + 厂商按钮 + "只看重要"一行，分类一行；厂商在按钮弹出的面板里选 */
+@media (max-width: 900px) {
+  .feed-tools { order: 1; margin-left: auto; padding-right: 2px; gap: 8px; }
+  .feed-head .seg { order: 2; flex: 1 0 100%; }
+  .vchips { display: none; }
+  .vpick { display: inline-flex; }
+}
 @media (max-width: 640px) {
   .search-btn span, .search-btn kbd, .live span { display: none; }
   .brand-text small { display: none; }
@@ -761,10 +776,7 @@ kbd { padding: 1px 6px; border-radius: 5px; border: 1px solid var(--line-2); fon
   .g-block + .g-block { border-left: 0; border-top: 1px solid var(--line); }
   .g-resets { grid-template-columns: repeat(3, minmax(96px, 1fr)); overflow-x: auto; }
   .g-cell .g-bars { display: none; }
-  /* 手机：标题和"只看重要"一行，分类一行，厂商一行 */
-  .feed-tools { order: 1; margin-left: auto; padding-right: 2px; }
-  .feed-head .seg { order: 2; flex: 1 0 100%; }
-  .vchips { order: 3; }
+  .vpop { width: 100%; }
   .hero-radar, .dg-intro, .dg-list li:nth-child(n+4) { display: none; }
   .hl-title { font-size: 30px; }
   .hl-title.long, .hl-title.xl-long { font-size: 25px; } /* 手机上省掉示波器，精选只留前 3 条 */

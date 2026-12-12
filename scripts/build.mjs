@@ -56,6 +56,12 @@ const cnDate = (d, withTime = false) => {
   return `${x.year}年${+x.month}月${+x.day}日${withTime ? ` ${x.hour}:${x.minute}` : ''}`;
 };
 const DAY = 86400000;
+/** 页面标题控制在 60 字以内，搜索结果里不被截断：超长时截短中间的标题部分 */
+const fitTitle = (prefix, middle, suffix, max = 60) => {
+  const room = max - [...prefix].length - [...suffix].length;
+  const m = [...String(middle || '')];
+  return prefix + (m.length > room ? `${m.slice(0, Math.max(0, room - 1)).join('')}…` : m.join('')) + suffix;
+};
 const dur = (ms) => {
   const d = Math.floor(ms / DAY), h = Math.floor((ms % DAY) / 3600000);
   return d ? `${d} 天${h ? ` ${h} 小时` : ''}` : `${h} 小时`;
@@ -115,6 +121,8 @@ const hostRedirect = `<script>(function(h){if(h!==${JSON.stringify(HOST)}&&(/\\.
 function headTags({ title, desc, path, type = 'website' }) {
   const url = `${SITE}${path}`;
   return `${hostRedirect}
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
   <link rel="canonical" href="${esc(url)}">
   <meta property="og:type" content="${type}">
   <meta property="og:site_name" content="${esc(NAME)}">
@@ -421,7 +429,7 @@ for (const w of weeklies) {
   await out(
     `weekly/${w.week}/index.html`,
     layout({
-      title: `周刊第 ${w.issue} 期：${w.items[0]?.title || ''} | ${NAME}`,
+      title: fitTitle(`周刊第 ${w.issue} 期：`, w.items[0]?.title, ` | ${NAME}`),
       desc: w.intro || `${weeklyRange(w)} 最值得关注的 5 条 AI 厂商动态。`,
       path: `/weekly/${w.week}/`,
       active: '/weekly/',
@@ -459,7 +467,7 @@ for (let i = 0; i < days.length; i++) {
   const its = byDay.get(k);
   const date = cnDate(`${k}T12:00:00+08:00`);
   const top = its.filter((x) => x.importance >= 4 && !x.synthetic).concat(its).slice(0, 3).map((x) => x.title);
-  const title = `${date} AI 动态：${top[0] || ''} | ${NAME}`;
+  const title = fitTitle(`${date} AI 动态：`, top[0], ` | ${NAME}`);
   const desc = `${date}共 ${its.length} 条 AI 厂商动态：${[...new Set(top)].join('；')}。`;
   const prev = days[i + 1], next = days[i - 1];
   const body = `
@@ -582,6 +590,21 @@ ${urls.map((u) => `  <url><loc>${SITE}${u.loc}</loc>${u.lastmod ? `<lastmod>${ne
 `);
 // /data/ 不能禁止：Google 渲染页面时要读这些 JSON
 await out('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+// 网站清单：手机"添加到主屏幕"时用的名称和图标（名称跟着 settings.json 走）
+await out('manifest.webmanifest', JSON.stringify({
+  name: NAME,
+  short_name: NAME,
+  description: S.siteDescription,
+  lang: 'zh-CN',
+  start_url: '/',
+  display: 'standalone',
+  background_color: '#07090d',
+  theme_color: '#07090d',
+  icons: [
+    { src: '/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any maskable' },
+    { src: '/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' },
+  ],
+}, null, 2));
 await out('llms.txt', `# ${NAME}
 
 > ${S.siteDescription}

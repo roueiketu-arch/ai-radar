@@ -85,9 +85,11 @@
           <h2>最新动态<small class="tz" title="全站时间均为北京时间">UTC+8</small></h2>
           <div class="seg" id="cat-tabs" role="tablist" aria-label="分类"><!--BUILD:TABS--></div>
           <div class="feed-tools">
+            <button type="button" class="vpick" id="vendor-pick" aria-haspopup="true" aria-expanded="false">厂商<b></b><i class="caret" aria-hidden="true"></i></button>
             <label class="switch"><input type="checkbox" id="important"><span class="track"><span class="thumb"></span></span>只看重要</label>
           </div>
           <div class="vchips" id="vendor-chips" role="group" aria-label="按厂商筛选"><!--BUILD:VCHIPS--></div>
+          <div class="vpop" id="vendor-pop" role="group" aria-label="选择厂商" hidden></div>
         </div>
         <div id="feed-list" class="rows" aria-live="polite"><!--BUILD:FEED--></div>
         <div id="sentinel" class="sentinel" aria-hidden="true"></div>
