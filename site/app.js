@@ -307,7 +307,8 @@
     if (!b) return;
     const ul = b.previousElementSibling;
     ul.hidden = !ul.hidden;
-    b.textContent = ul.hidden ? b.textContent.replace('收起', '展开更多') : '收起';
+    b.textContent = ul.hidden ? `展开更多（${b.dataset.more}）` : '收起';
+    b.setAttribute('aria-expanded', String(!ul.hidden));
   });
 
   // ================= 搜索面板（⌘K） =================
@@ -339,7 +340,7 @@
   }
   function palOpen() {
     const p = $('#palette');
-    if (!p) return;
+    if (!p) { location.href = '/?search=1'; return; } // 这一页没有搜索面板：去首页打开
     p.hidden = false;
     $('#pal-q').value = '';
     palSel = 0;
@@ -436,9 +437,11 @@
   function tick() {
     const now = Date.now();
     $$('.odo[data-since]').forEach((el) => odoUpdate(el, now - +el.dataset.since));
-    $$('[data-since-days]').forEach((el) => {
-      const d = String(Math.floor((now - +el.dataset.sinceDays) / DAY));
-      if (el.firstChild && el.firstChild.nodeValue !== d) el.firstChild.nodeValue = d;
+    // 首页额度横带："35 分钟""8 小时""12 天"
+    $$('[data-since-fmt="short"]').forEach((el) => {
+      const [n, unit] = A.sinceParts(now - +el.dataset.since);
+      const html = `${n}<small>${unit}</small>`;
+      if (el.innerHTML !== html) el.innerHTML = html;
     });
   }
 
@@ -537,26 +540,43 @@
   let pendingData = null; // 首页：自动刷新拿到的新数据，等读者点提示再用
 
   /** 用一份数据重新渲染整页 */
-  function applyData(next, first = false) {
+  /**
+   * 用一份数据重新渲染整页。missing：这次没取到的数据文件——首次加载时页面上是预渲染的内容，
+   * 依赖这些数据的模块就不重画，保留原样（否则会出现"暂无动态"、雷达清空、七天 0 条）
+   */
+  function applyData(next, first = false, missing = []) {
+    const miss = new Set(first ? missing : []);
     data = next;
     items = A.buildItems(data.feed?.items || [], data.resets, { since: data.feed?.since });
     headlineId = A.pickHeadline(items, Date.now())?.id || null;
     const pre = first && !!$('#feed-list .row'); // 首屏已有预渲染内容
-    renderHeadline();
-    renderGlance();
-    renderFeed({ instant: pre });
-    renderSide();
-    renderRadar();
-    renderResets();
-    renderStatus();
-    renderMeta();
+    const feedOk = !miss.has('feed');
+    if (feedOk) {
+      renderHeadline();
+      renderFeed({ instant: pre });
+      renderRadar();
+    }
+    if (feedOk && !miss.has('resets') && !miss.has('status')) renderGlance();
+    if (feedOk && !miss.has('digest')) renderSide();
+    if (!miss.has('resets')) renderResets();
+    if (!miss.has('status')) renderStatus();
+    if (!miss.has('meta')) renderMeta();
   }
 
   function showFreshToast(n) {
     const t = $('#toast');
     if (!t) return;
     t.textContent = `有 ${n} 条新动态 · 点击刷新`;
+    t.dataset.mode = 'fresh';
     t.hidden = false; // 一直显示到读者点击，不会自己消失错过
+  }
+  /** 部分数据没取到：提示正在显示上次同步的内容，点一下重试 */
+  function showFailToast() {
+    const t = $('#toast');
+    if (!t || (!t.hidden && t.dataset.mode === 'fresh')) return;
+    t.textContent = '数据更新暂时失败，当前显示上次同步的内容 · 点击重试';
+    t.dataset.mode = 'retry';
+    t.hidden = false;
   }
 
   let firstLoad = true;
@@ -565,10 +585,11 @@
     if (needs.every((n) => !got[n])) return; // 网络问题：保留页面上已有（预渲染）的内容
     const changed = needs.filter((n) => got[n] && got[n].text !== rawText[n]);
     if (auto && !changed.length) return; // 没有变化，什么都不动
+    const hadFeed = !!rawText.feed; // 之前拿到过动态数据没有（首次加载失败过的话没有）
     const next = { ...data };
     for (const n of needs) if (got[n]) { next[n] = got[n].json; rawText[n] = got[n].text; }
 
-    if (auto && PAGE_KIND === 'home') {
+    if (auto && PAGE_KIND === 'home' && hadFeed) {
       // 首页自动刷新：不在读者眼皮底下重排列表（会丢掉已展开 / 已往下加载的内容、滚动位置乱跳）。
       // 只更新横带、页脚这类不影响阅读位置的数字；有新动态就提示，点了再刷新
       const known = new Set(items.map((x) => x.id));
@@ -581,7 +602,9 @@
       return;
     }
 
-    applyData(next, firstLoad);
+    const failed = needs.filter((n) => !got[n]);
+    applyData(next, firstLoad, failed);
+    if (failed.length) showFailToast();
     if (firstLoad) {
       const sp = new URLSearchParams(location.search);
       if (sp.get('focus')) jumpTo(sp.get('focus'));
@@ -591,7 +614,9 @@
     firstLoad = false;
   }
   $('#toast')?.addEventListener('click', () => {
-    $('#toast').hidden = true;
+    const t = $('#toast');
+    t.hidden = true;
+    if (t.dataset.mode === 'retry') { load(); return; } // 读者自己点的重试：直接用新数据刷新
     if (pendingData) { applyData(pendingData); pendingData = null; }
     scrollFeedTop(true);
   });

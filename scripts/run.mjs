@@ -106,7 +106,8 @@ await mapLimit(sources, 4, async (src) => {
 
   if (src.type === 'status') {
     // 同一厂商可以有多个状态源（例如 Google 的 Cloud + Workspace），合并成一张卡片
-    const v = (statusOut[src.vendor] ??= { name: src.vendorLabel || src.name, page: src.page, items: [], filtered: false });
+    // fetchedAt：这家这次成功同步的时间，网页据此判断数据是否过期
+    const v = (statusOut[src.vendor] ??= { name: src.vendorLabel || src.name, page: src.page, items: [], filtered: false, fetchedAt: nowIso });
     if (src.page && !v.page) v.page = src.page;
     if (src.filter) v.filtered = true;
     v.items.push(...items);
@@ -194,7 +195,8 @@ let newResetEvents = [];
     if (!productIds.has(e.product)) continue;
     // 同一条帖子已经有记录、但缺原话（比如由不带原话的备用源先收录）：用这次的原话补上
     const same = resets.events.find((x) => x.product === e.product && (x.trackerId === e.trackerId || (e.url && x.url === e.url) || x.alsoIds?.includes(e.trackerId)));
-    if (same && !same.note && e.note) same.note = e.note;
+    // 已有记录缺的字段，从这次的来源补上（原话、范围、类型、领取截止时间）
+    if (same) for (const k of ['note', 'scope', 'type', 'usableUntil']) if (!same[k] && e[k]) same[k] = e[k];
     if (known.has(e.trackerId) || (e.url && known.has(e.url))) continue;
     const t = Date.parse(e.at);
     const near = resets.events.find((x) => x.product === e.product && Math.abs(Date.parse(x.at) - t) < GAP);

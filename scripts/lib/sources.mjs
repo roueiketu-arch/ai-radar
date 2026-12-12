@@ -101,7 +101,9 @@ async function resetTracker(src) {
         at: toIso(e.date),
         url: e.url || '',
         note: truncate((e.note || '').replace(/\s+/g, ' ').trim(), 200),
-        scope: e.scope || '',
+        scope: e.scope || '', // 原样保留（all = 明确全员；空 = 没写范围），网页上据此区分
+        type: e.resetType === 'banked' ? 'banked' : '', // banked：存入账户、需要自己领取的重置次数
+        usableUntil: e.usableUntil || '',
         via: src.via,
         trackerId: `${provider}:${e.id}`,
       });
@@ -144,6 +146,7 @@ async function resetTrackerTimeline(src) {
       url: e.url,
       note: truncate(String(e.summary || '').replace(/\s+/g, ' ').trim(), 200),
       scope: String(e.scope || '').replace(/\+/g, ', '),
+      type: e.kind === 'banked' ? 'banked' : '',
       via: src.via,
       trackerId: `${src.provider || src.product}:${e.id}`,
     });
@@ -181,7 +184,7 @@ async function resetTrackerCsv(src) {
     const id = col(row, 'id'), date = col(row, 'date'), url = col(row, 'url');
     if (!/^\d+$/.test(id) || !Number.isFinite(Date.parse(date)) || !/^https:\/\/(x|twitter)\.com\//.test(url)) continue;
     const scope = col(row, 'scope');
-    out.push({ product: src.product, at: toIso(date), url, note: '', scope: /^(all|everyone)$/i.test(scope) ? '' : scope, via: src.via, trackerId: `${src.provider || src.product}:${id}` });
+    out.push({ product: src.product, at: toIso(date), url, note: '', scope, via: src.via, trackerId: `${src.provider || src.product}:${id}` });
   }
   if (!out.length) throw new Error('没有解析到任何重置记录，CSV 格式可能变了');
   return out;

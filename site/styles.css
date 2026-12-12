@@ -441,6 +441,7 @@ a.icon-btn { text-decoration: none; }
 .radar-box { display: grid; justify-items: center; gap: 10px; }
 .radar {
   position: relative; width: min(400px, 82vw); aspect-ratio: 1; border-radius: 50%;
+  overflow: hidden; /* 扫描层旋转到斜角时会超出圆盘，不裁切的话手机上整页会被撑宽、左右晃 */
   background: radial-gradient(circle, color-mix(in srgb, var(--scan) 7%, transparent) 0%, transparent 70%);
   box-shadow: inset 0 0 60px -20px var(--scan-soft), 0 0 0 1px var(--line);
 }
@@ -534,6 +535,7 @@ a.icon-btn { text-decoration: none; }
 }
 .strip-dot:hover, .strip-dot:focus-visible { transform: scale(1.5); outline: none; box-shadow: 0 0 0 1px var(--card-c), 0 0 12px var(--card-c); }
 .strip-dot.last { animation: lastdot 2s infinite; }
+.strip-dot.off { background: transparent; box-shadow: inset 0 0 0 1.5px var(--card-c); opacity: 0.8; } /* 指定套餐 / 需领取：不计入计时 */
 @keyframes lastdot { 50% { box-shadow: 0 0 0 1px var(--card-c), 0 0 0 6px color-mix(in srgb, var(--card-c) 25%, transparent); } }
 .strip-now { position: absolute; right: 0; bottom: -7px; width: 2px; height: 14px; background: var(--accent); }
 .strip-axis { display: flex; justify-content: space-between; margin-top: 8px; font-size: 11px; color: var(--faint); }
@@ -573,6 +575,7 @@ a.icon-btn { text-decoration: none; }
 .st-now { display: flex; align-items: center; gap: 8px; margin-top: 6px; font-size: 13px; color: var(--muted); }
 .dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 8px var(--ok); }
 .dot.bad { background: var(--bad); box-shadow: 0 0 8px var(--bad); animation: hotpulse 1.6s infinite; }
+.dot.stale { background: var(--faint); box-shadow: none; } /* 数据过期：灰色，不冒充"正常" */
 .bars { display: grid; grid-template-columns: repeat(30, 1fr); gap: 3px; height: 30px; margin-top: 14px; }
 .bars i { border-radius: 3px; background: color-mix(in srgb, var(--ok) 55%, transparent); transition: transform 0.15s; cursor: default; }
 .bars i.l1 { background: var(--accent-2); }
@@ -580,6 +583,8 @@ a.icon-btn { text-decoration: none; }
 .bars i:hover { transform: scaleY(1.25); }
 .bars-axis { display: flex; justify-content: space-between; margin-top: 6px; font-size: 11px; color: var(--faint); }
 .st ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
+.st ul[hidden] { display: none; } /* 网格样式会盖掉 hidden，"收起"要靠这一行 */
+.st-now small { margin-left: auto; color: var(--faint); font-size: 12px; }
 .st li { display: grid; grid-template-columns: 8px 1fr; gap: 10px; font-size: 13px; line-height: 1.45; }
 .st li .dot { margin-top: 6px; width: 6px; height: 6px; box-shadow: none; }
 .st li a { text-decoration: none; overflow-wrap: anywhere; }
@@ -800,3 +805,12 @@ kbd { padding: 1px 6px; border-radius: 5px; border: 1px solid var(--line-2); fon
   .reveal { opacity: 1; transform: none; }
   html { scroll-behavior: auto; }
 }
+
+/* 额度重置记录的范围 / 方式标签 */
+.rs-tag { display: inline-block; margin-left: 6px; padding: 1px 6px; border-radius: 5px; font-size: 11.5px; line-height: 1.5; color: var(--muted); border: 1px solid var(--line-2); white-space: nowrap; vertical-align: 1px; }
+.rs-tag.all { color: var(--ok); border-color: color-mix(in srgb, var(--ok) 45%, transparent); }
+.rs-tag.lim { color: var(--accent-2); border-color: color-mix(in srgb, var(--accent-2) 45%, transparent); }
+.rs-tag.bank { color: var(--text); border-style: dashed; }
+.g-status li.stale span:last-child { color: var(--faint); }
+
+.table tr.off td { color: var(--muted); } /* 不计入计时的记录（指定套餐 / 需领取） */

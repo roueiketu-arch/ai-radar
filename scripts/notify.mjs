@@ -80,11 +80,12 @@ if (cfg.resets) {
   for (const e of [...resets.events].sort((a, b) => a.at.localeCompare(b.at))) {
     if (sentSet.has(resetId(e)) || !fresh(e.at) || !prod[e.product]) continue;
     const pr = prod[e.product];
-    const scope = e.scope && !/^(all|everyone)$/i.test(e.scope) ? e.scope : '全员';
+    const info = A.resetInfo(e); // 只有明确全员才写"全员"；需领取的单独说明
     queue.push({
       id: resetId(e),
       text: [
-        `🔄 <b>${h(A.pname(pr))} 额度重置</b>（${h(scope)}）`,
+        `🔄 <b>${h(A.resetTitle(A.pname(pr), e))}</b>`,
+        `适用范围：${h(info.scopeLabel)}${info.banked ? ` · 需要自己领取${e.usableUntil ? `（${h(A.fmtDate(e.usableUntil, false))}前有效）` : ''}` : ''}`,
         `${h(A.fullTime(e.at))}（北京时间）`,
         e.note ? `\n官方原话：${h(truncate(e.note, 300))}` : '',
         `\n${[link(e.url, '官方原帖'), link(`${SITE}/reset/${pr.id}/`, '重置记录与计时')].filter(Boolean).join(' · ')}`,
