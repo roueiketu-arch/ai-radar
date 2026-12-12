@@ -5,8 +5,8 @@
 
 // 来源可信度：官方博客 > 更新日志 / 发布说明 > 模型平台上架 > 社区
 const RANK_BLOG = new Set(['openai-news', 'anthropic-news', 'deepmind-blog', 'google-ai-blog', 'google-dev-blog', 'mistral-news', 'qwen-blog']);
-const RANK_LOW = new Set(['openrouter', 'hf']);
-export const sourceRank = (src) => (RANK_BLOG.has(src) ? 3 : RANK_LOW.has(src) ? 1 : src === 'hn' ? 0 : 2);
+// 开源权重（Hugging Face）比平台上架（OpenRouter）更像"发布"本身，排在前面
+export const sourceRank = (src) => (RANK_BLOG.has(src) ? 3 : src === 'hf' ? 1.5 : src === 'openrouter' ? 1 : src === 'hn' ? 0 : 2);
 
 const bigrams = (s) => {
   const t = String(s || '').toLowerCase().replace(/[\s\-_·:：，,。、（）()\[\]【】"'“”]/g, '');
