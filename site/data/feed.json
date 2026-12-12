@@ -71,6 +71,20 @@
       "community": false
     },
     {
+      "id": "claude-release-notes:December 11, 2026:70b37cc5e99b",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude Compliance API新增项目删除功能",
+      "summary": "Anthropic更新了Compliance API，现在支持通过API删除项目及其关联文件。该操作会同步删除项目内的远程会话，可能影响正在进行的对话。用户在执行删除前应导出并备份重要数据。",
+      "originalTitle": "Delete projects in the new projects experience through the Compliance API",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "importance": 3,
+      "community": false
+    },
+    {
       "id": "status:8ada97b91d01",
       "source": "status-openai",
       "sourceName": "OpenAI 状态页",
@@ -14953,6 +14967,6 @@
       "community": false
     }
   ],
-  "updatedAt": "2026-12-11T20:17:49.297Z",
+  "updatedAt": "2026-12-12T01:36:08.312Z",
   "schema": 2
 }
