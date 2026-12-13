@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-13T21:17:38.997Z",
+  "updatedAt": "2026-12-13T21:47:39.488Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 6
+      "count": 4
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 175,
-        "comments": 154
+        "up": 212,
+        "comments": 172
       },
       "heat": 1,
       "publishedAt": "2026-12-13T19:06:06.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1323,
-        "total": 211787
+        "total": 211814
       },
       "heat": 1,
-      "publishedAt": "2026-12-13T21:17:38.997Z"
+      "publishedAt": "2026-12-13T21:47:39.488Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9220,
-        "trend": 2193
+        "likes": 9231,
+        "trend": 2192
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1067,
-        "total": 38907
+        "total": 38941
       },
       "heat": 0.807,
-      "publishedAt": "2026-12-13T21:17:38.997Z"
+      "publishedAt": "2026-12-13T21:47:39.488Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 835,
-        "total": 86931
+        "total": 86946
       },
       "heat": 0.631,
-      "publishedAt": "2026-12-13T21:17:38.997Z"
+      "publishedAt": "2026-12-13T21:47:39.488Z"
     },
     {
       "id": "hn:50876782",
@@ -115,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=50876782",
       "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "up": 197,
-        "comments": 33
+        "up": 205,
+        "comments": 35
       },
-      "heat": 0.545,
+      "heat": 0.495,
       "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 606,
-        "total": 94082
+        "total": 94092
       },
       "heat": 0.458,
-      "publishedAt": "2026-12-13T21:17:38.997Z"
+      "publishedAt": "2026-12-13T21:47:39.488Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -150,27 +150,27 @@
       "link": "",
       "metric": {
         "stars": 579,
-        "total": 271591
+        "total": 271603
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-13T21:17:38.997Z"
+      "publishedAt": "2026-12-13T21:47:39.488Z"
     },
     {
-      "id": "hn:50869724",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "titleZh": "AI Agent成功破解HDMI HDCP 2.x加密协议",
-      "why": "研究人员利用AI分析从303台显示器中提取的密钥，成功攻破了主流的HDCP 2.x数字内容保护协议。",
-      "url": "https://news.ycombinator.com/item?id=50869724",
-      "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "link": "",
       "metric": {
-        "up": 136,
-        "comments": 27
+        "likes": 998,
+        "trend": 753
       },
-      "heat": 0.393,
-      "publishedAt": "2026-12-12T21:18:38.000Z"
+      "heat": 0.344,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "hn:50876719",
@@ -184,27 +184,10 @@
       "link": "",
       "metric": {
         "up": 38,
-        "comments": 65
+        "comments": 67
       },
-      "heat": 0.348,
+      "heat": 0.309,
       "publishedAt": "2026-12-13T14:22:07.000Z"
-    },
-    {
-      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "Ideogram-4.6-dev 发布",
-      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "link": "",
-      "metric": {
-        "likes": 995,
-        "trend": 753
-      },
-      "heat": 0.343,
-      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "v2ex:1264283",
@@ -249,10 +232,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 950,
-        "trend": 637
+        "likes": 952,
+        "trend": 638
       },
-      "heat": 0.29,
+      "heat": 0.291,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -266,10 +249,10 @@
       "url": "https://news.ycombinator.com/item?id=50879674",
       "link": "https://www.air.security/blog-posts/ai-hulud",
       "metric": {
-        "up": 73,
-        "comments": 32
+        "up": 80,
+        "comments": 40
       },
-      "heat": 0.284,
+      "heat": 0.288,
       "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
@@ -283,7 +266,7 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1311,
+        "likes": 1320,
         "trend": 572
       },
       "heat": 0.261,
@@ -300,10 +283,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 566,
-        "trend": 496
+        "likes": 567,
+        "trend": 497
       },
-      "heat": 0.226,
+      "heat": 0.227,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -317,8 +300,8 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3232,
-        "trend": 434
+        "likes": 3234,
+        "trend": 433
       },
       "heat": 0.198,
       "publishedAt": "2026-11-25T03:40:42.000Z"
@@ -334,7 +317,7 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 397,
+        "likes": 399,
         "trend": 361
       },
       "heat": 0.165,
@@ -351,8 +334,8 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 646,
-        "trend": 353
+        "likes": 648,
+        "trend": 354
       },
       "heat": 0.161,
       "publishedAt": "2026-12-02T06:08:10.000Z"
@@ -369,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 193,
-        "total": 40133
+        "total": 40137
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-13T21:17:38.997Z"
+      "publishedAt": "2026-12-13T21:47:39.488Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -385,7 +368,7 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15454,
+        "likes": 15461,
         "trend": 294
       },
       "heat": 0.134,
@@ -402,8 +385,8 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "link": "",
       "metric": {
-        "likes": 3117,
-        "trend": 275
+        "likes": 3120,
+        "trend": 274
       },
       "heat": 0.125,
       "publishedAt": "2026-11-23T19:59:25.000Z"
@@ -419,8 +402,8 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 426,
-        "trend": 265
+        "likes": 430,
+        "trend": 266
       },
       "heat": 0.121,
       "publishedAt": "2026-12-07T16:20:48.000Z"
@@ -436,7 +419,7 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
       "link": "",
       "metric": {
-        "likes": 512,
+        "likes": 514,
         "trend": 253
       },
       "heat": 0.115,
@@ -453,10 +436,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 271,
-        "trend": 251
+        "likes": 275,
+        "trend": 253
       },
-      "heat": 0.114,
+      "heat": 0.115,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -470,8 +453,8 @@
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
       "link": "",
       "metric": {
-        "likes": 957,
-        "trend": 240
+        "likes": 959,
+        "trend": 238
       },
       "heat": 0.109,
       "publishedAt": "2026-12-04T05:44:10.000Z"
@@ -487,10 +470,10 @@
       "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
       "link": "",
       "metric": {
-        "likes": 741,
-        "trend": 217
+        "likes": 750,
+        "trend": 220
       },
-      "heat": 0.099,
+      "heat": 0.1,
       "publishedAt": "2026-12-04T10:01:59.000Z"
     },
     {
@@ -521,10 +504,10 @@
       "link": "",
       "metric": {
         "stars": 78,
-        "total": 53326
+        "total": 53335
       },
       "heat": 0.059,
-      "publishedAt": "2026-12-13T21:17:38.997Z"
+      "publishedAt": "2026-12-13T21:47:39.488Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -538,10 +521,10 @@
       "link": "",
       "metric": {
         "stars": 65,
-        "total": 49028
+        "total": 49034
       },
       "heat": 0.049,
-      "publishedAt": "2026-12-13T21:17:38.997Z"
+      "publishedAt": "2026-12-13T21:47:39.488Z"
     },
     {
       "id": "v2ex:1264082",
@@ -571,10 +554,10 @@
       "link": "",
       "metric": {
         "stars": 27,
-        "total": 10251
+        "total": 10257
       },
       "heat": 0.02,
-      "publishedAt": "2026-12-13T21:17:38.997Z"
+      "publishedAt": "2026-12-13T21:47:39.488Z"
     },
     {
       "id": "v2ex:1264351",
