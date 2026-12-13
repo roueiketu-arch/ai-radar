@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T14:50:09.252Z",
+  "updatedAt": "2026-12-13T15:17:39.185Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 14
+      "count": 15
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50869544",
       "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
       "metric": {
-        "up": 190,
-        "comments": 157
+        "up": 192,
+        "comments": 159
       },
       "heat": 1,
       "publishedAt": "2026-12-12T21:00:02.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1323,
-        "total": 211407
+        "total": 211431
       },
       "heat": 1,
-      "publishedAt": "2026-12-13T14:50:09.252Z"
+      "publishedAt": "2026-12-13T15:17:39.185Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9112,
-        "trend": 2263
+        "likes": 9120,
+        "trend": 2258
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1067,
-        "total": 38568
+        "total": 38592
       },
       "heat": 0.807,
-      "publishedAt": "2026-12-13T14:50:09.252Z"
+      "publishedAt": "2026-12-13T15:17:39.185Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 835,
-        "total": 86730
+        "total": 86741
       },
       "heat": 0.631,
-      "publishedAt": "2026-12-13T14:50:09.252Z"
+      "publishedAt": "2026-12-13T15:17:39.185Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 606,
-        "total": 93886
+        "total": 93898
       },
       "heat": 0.458,
-      "publishedAt": "2026-12-13T14:50:09.252Z"
+      "publishedAt": "2026-12-13T15:17:39.185Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 579,
-        "total": 271444
+        "total": 271457
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-13T14:50:09.252Z"
+      "publishedAt": "2026-12-13T15:17:39.185Z"
     },
     {
       "id": "hn:50869666",
@@ -149,10 +149,10 @@
       "url": "https://news.ycombinator.com/item?id=50869666",
       "link": "https://claude.com/pricing",
       "metric": {
-        "up": 67,
+        "up": 68,
         "comments": 72
       },
-      "heat": 0.419,
+      "heat": 0.416,
       "publishedAt": "2026-12-12T21:12:15.000Z"
     },
     {
@@ -166,10 +166,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 956,
-        "trend": 733
+        "likes": 958,
+        "trend": 734
       },
-      "heat": 0.324,
+      "heat": 0.325,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -186,7 +186,7 @@
         "likes": 932,
         "trend": 634
       },
-      "heat": 0.28,
+      "heat": 0.281,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -200,10 +200,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1235,
-        "trend": 556
+        "likes": 1237,
+        "trend": 557
       },
-      "heat": 0.246,
+      "heat": 0.247,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -218,9 +218,9 @@
       "link": "",
       "metric": {
         "likes": 3216,
-        "trend": 472
+        "trend": 469
       },
-      "heat": 0.209,
+      "heat": 0.208,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -234,11 +234,28 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 511,
-        "trend": 455
+        "likes": 515,
+        "trend": 459
       },
-      "heat": 0.201,
+      "heat": 0.203,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hn:50868221",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "A 1.1T-parameter Frontier model on a $499 laptop offline",
+      "titleZh": "在499美元笔记本上运行1.1T参数模型",
+      "why": "社区探讨大规模模型离线部署的可行性。",
+      "url": "https://news.ycombinator.com/item?id=50868221",
+      "link": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
+      "metric": {
+        "up": 61,
+        "comments": 18
+      },
+      "heat": 0.19,
+      "publishedAt": "2026-12-12T18:44:52.000Z"
     },
     {
       "id": "hn:50869673",
@@ -254,25 +271,8 @@
         "up": 55,
         "comments": 21
       },
-      "heat": 0.192,
-      "publishedAt": "2026-12-12T21:12:56.000Z"
-    },
-    {
-      "id": "hn:50868221",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "A 1.1T-parameter Frontier model on a $499 laptop offline",
-      "titleZh": "在499美元笔记本上运行1.1T参数模型",
-      "why": "社区探讨大规模模型离线部署的可行性。",
-      "url": "https://news.ycombinator.com/item?id=50868221",
-      "link": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
-      "metric": {
-        "up": 60,
-        "comments": 18
-      },
       "heat": 0.19,
-      "publishedAt": "2026-12-12T18:44:52.000Z"
+      "publishedAt": "2026-12-12T21:12:56.000Z"
     },
     {
       "id": "hf:model:GensPI/Vidu-S3",
@@ -302,10 +302,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 359,
-        "trend": 334
+        "likes": 361,
+        "trend": 336
       },
-      "heat": 0.148,
+      "heat": 0.149,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -320,10 +320,27 @@
       "link": "",
       "metric": {
         "stars": 193,
-        "total": 40042
+        "total": 40044
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-13T14:50:09.252Z"
+      "publishedAt": "2026-12-13T15:17:39.185Z"
+    },
+    {
+      "id": "hf:model:Lightricks/LTX-2.5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Lightricks/LTX-2.5（image-to-video）",
+      "titleZh": "LTX-2.5 视频生成模型爆火",
+      "why": "近期 Hugging Face 上最热门的视频生成模型，下载量极高。",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "link": "",
+      "metric": {
+        "likes": 15414,
+        "trend": 299
+      },
+      "heat": 0.132,
+      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "hf:model:Amazon-FMR/Ergo",
@@ -337,27 +354,10 @@
       "link": "",
       "metric": {
         "likes": 3104,
-        "trend": 300
+        "trend": 299
       },
-      "heat": 0.133,
+      "heat": 0.132,
       "publishedAt": "2026-11-23T19:59:25.000Z"
-    },
-    {
-      "id": "hf:model:Lightricks/LTX-2.5",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Lightricks/LTX-2.5（image-to-video）",
-      "titleZh": "LTX-2.5 视频生成模型爆火",
-      "why": "近期 Hugging Face 上最热门的视频生成模型，下载量极高。",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "link": "",
-      "metric": {
-        "likes": 15410,
-        "trend": 297
-      },
-      "heat": 0.131,
-      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -373,7 +373,7 @@
         "likes": 414,
         "trend": 261
       },
-      "heat": 0.115,
+      "heat": 0.116,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -388,7 +388,7 @@
       "link": "",
       "metric": {
         "likes": 938,
-        "trend": 250
+        "trend": 249
       },
       "heat": 0.11,
       "publishedAt": "2026-12-04T05:44:10.000Z"
@@ -421,10 +421,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 242,
-        "trend": 233
+        "likes": 243,
+        "trend": 234
       },
-      "heat": 0.103,
+      "heat": 0.104,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -456,10 +456,10 @@
       "link": "",
       "metric": {
         "stars": 78,
-        "total": 53174
+        "total": 53185
       },
       "heat": 0.059,
-      "publishedAt": "2026-12-13T14:50:09.252Z"
+      "publishedAt": "2026-12-13T15:17:39.185Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -473,10 +473,10 @@
       "link": "",
       "metric": {
         "stars": 65,
-        "total": 48920
+        "total": 48929
       },
       "heat": 0.049,
-      "publishedAt": "2026-12-13T14:50:09.252Z"
+      "publishedAt": "2026-12-13T15:17:39.185Z"
     },
     {
       "id": "v2ex:1264082",
@@ -491,7 +491,7 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.042,
+      "heat": 0.041,
       "publishedAt": "2026-12-12T03:53:59.000Z"
     },
     {
@@ -506,10 +506,26 @@
       "link": "",
       "metric": {
         "stars": 27,
-        "total": 10179
+        "total": 10185
       },
       "heat": 0.02,
-      "publishedAt": "2026-12-13T14:50:09.252Z"
+      "publishedAt": "2026-12-13T15:17:39.185Z"
+    },
+    {
+      "id": "v2ex:1264351",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT 6.3 识别出了我写的字！",
+      "titleZh": "GPT-6.3 在视频识别任务上的惊人表现",
+      "why": "网友分享 GPT-6.3 仅凭笔尾运动轨迹成功还原文字，展现极强感知能力。",
+      "url": "https://www.v2ex.com/t/1264351",
+      "link": "",
+      "metric": {
+        "comments": 1
+      },
+      "heat": 0.008,
+      "publishedAt": "2026-12-13T13:39:29.000Z"
     },
     {
       "id": "v2ex:1264331",
@@ -542,6 +558,22 @@
       },
       "heat": 0.008,
       "publishedAt": "2026-12-12T14:26:49.000Z"
+    },
+    {
+      "id": "v2ex:1264349",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "烧了 1.5 个 pro 的周额度，感觉 6.3Astra 没那么神",
+      "titleZh": "实测 GPT-6.3 Astra 在复杂算法任务中的表现",
+      "why": "用户反馈其在解决特定视觉算法难题时表现未达预期，甚至出现耗费额度无果的情况。",
+      "url": "https://www.v2ex.com/t/1264349",
+      "link": "",
+      "metric": {
+        "comments": 0
+      },
+      "heat": 0,
+      "publishedAt": "2026-12-13T13:12:55.000Z"
     }
   ],
   "homeCount": 5
