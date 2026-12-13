@@ -33,7 +33,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
+      # 手动 / 定时触发的运行默认检出"触发那一刻"的提交；前一次运行排队期间推送了新数据的话，
+      # 这里会从旧数据开始算，最后提交时冲突。所以明确检出最新的 main。
       - uses: actions/checkout@v5
+        with:
+          ref: main
 
       - uses: actions/setup-node@v5
         with:
@@ -66,10 +70,16 @@ jobs:
             exit 0
           fi
           git commit -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
+          pushed=0
           for i in 1 2 3; do
-            git pull --rebase --autostash && git push && break
+            if git pull --rebase --autostash && git push; then pushed=1; break; fi
+            git rebase --abort 2>/dev/null || true
             sleep 5
           done
+          if [ "$pushed" != 1 ]; then
+            echo "::error::数据提交失败（和别的运行冲突了），这次的结果没有保存，下次运行会重新处理"
+            exit 1
+          fi
           echo "changed=1" >> "$GITHUB_OUTPUT"
 
       # 用机器人身份提交的代码不会触发 deploy 的 push 事件，所以在这里主动触发：
