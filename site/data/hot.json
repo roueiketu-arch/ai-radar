@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T22:21:10.389Z",
+  "updatedAt": "2026-12-13T22:47:41.149Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 237,
-        "comments": 195
+        "up": 255,
+        "comments": 203
       },
       "heat": 1,
       "publishedAt": "2026-12-13T19:06:06.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1323,
-        "total": 211837
+        "total": 211858
       },
       "heat": 1,
-      "publishedAt": "2026-12-13T22:21:10.389Z"
+      "publishedAt": "2026-12-13T22:47:41.149Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,7 +64,7 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9243,
+        "likes": 9252,
         "trend": 2191
       },
       "heat": 1,
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1067,
-        "total": 38954
+        "total": 38971
       },
       "heat": 0.807,
-      "publishedAt": "2026-12-13T22:21:10.389Z"
+      "publishedAt": "2026-12-13T22:47:41.149Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 835,
-        "total": 86972
+        "total": 86981
       },
       "heat": 0.631,
-      "publishedAt": "2026-12-13T22:21:10.389Z"
+      "publishedAt": "2026-12-13T22:47:41.149Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -116,27 +116,10 @@
       "link": "",
       "metric": {
         "stars": 606,
-        "total": 94100
+        "total": 94111
       },
       "heat": 0.458,
-      "publishedAt": "2026-12-13T22:21:10.389Z"
-    },
-    {
-      "id": "hn:50876782",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "titleZh": "利用 BitTorrent 协议进行开源模型分发",
-      "why": "开发者讨论通过种子文件方式分发权重模型，以解决大模型下载和验证的便捷性。",
-      "url": "https://news.ycombinator.com/item?id=50876782",
-      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "metric": {
-        "up": 208,
-        "comments": 37
-      },
-      "heat": 0.45,
-      "publishedAt": "2026-12-13T14:26:20.000Z"
+      "publishedAt": "2026-12-13T22:47:41.149Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -150,10 +133,27 @@
       "link": "",
       "metric": {
         "stars": 579,
-        "total": 271617
+        "total": 271628
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-13T22:21:10.389Z"
+      "publishedAt": "2026-12-13T22:47:41.149Z"
+    },
+    {
+      "id": "hn:50876782",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "titleZh": "利用 BitTorrent 协议进行开源模型分发",
+      "why": "开发者讨论通过种子文件方式分发权重模型，以解决大模型下载和验证的便捷性。",
+      "url": "https://news.ycombinator.com/item?id=50876782",
+      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "metric": {
+        "up": 213,
+        "comments": 38
+      },
+      "heat": 0.437,
+      "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -166,10 +166,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1000,
-        "trend": 754
+        "likes": 1003,
+        "trend": 755
       },
-      "heat": 0.344,
+      "heat": 0.345,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -222,23 +222,6 @@
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
-      "id": "hn:50876719",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Has anyone written a complex software system with Claude?",
-      "titleZh": "用 Claude 开发复杂软件系统是否靠谱？",
-      "why": "网友讨论 Claude 在编写复杂系统时的能力表现，质疑其幻觉问题是否影响代码准确性。",
-      "url": "https://news.ycombinator.com/item?id=50876719",
-      "link": "",
-      "metric": {
-        "up": 38,
-        "comments": 67
-      },
-      "heat": 0.274,
-      "publishedAt": "2026-12-13T14:22:07.000Z"
-    },
-    {
       "id": "hn:50879674",
       "src": "hn",
       "source": "Hacker News",
@@ -250,9 +233,9 @@
       "link": "https://www.air.security/blog-posts/ai-hulud",
       "metric": {
         "up": 83,
-        "comments": 42
+        "comments": 46
       },
-      "heat": 0.266,
+      "heat": 0.265,
       "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
@@ -266,11 +249,28 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1331,
+        "likes": 1338,
         "trend": 573
       },
       "heat": 0.262,
       "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "hn:50876719",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Has anyone written a complex software system with Claude?",
+      "titleZh": "用 Claude 开发复杂软件系统是否靠谱？",
+      "why": "网友讨论 Claude 在编写复杂系统时的能力表现，质疑其幻觉问题是否影响代码准确性。",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "link": "",
+      "metric": {
+        "up": 38,
+        "comments": 67
+      },
+      "heat": 0.26,
+      "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -283,10 +283,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 574,
-        "trend": 501
+        "likes": 582,
+        "trend": 503
       },
-      "heat": 0.229,
+      "heat": 0.23,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -300,10 +300,10 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3239,
-        "trend": 426
+        "likes": 3240,
+        "trend": 422
       },
-      "heat": 0.194,
+      "heat": 0.193,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -317,7 +317,7 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 404,
+        "likes": 405,
         "trend": 362
       },
       "heat": 0.165,
@@ -334,7 +334,7 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 649,
+        "likes": 651,
         "trend": 355
       },
       "heat": 0.162,
@@ -352,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 193,
-        "total": 40151
+        "total": 40157
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-13T22:21:10.389Z"
+      "publishedAt": "2026-12-13T22:47:41.149Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -368,7 +368,7 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15466,
+        "likes": 15467,
         "trend": 294
       },
       "heat": 0.134,
@@ -385,10 +385,10 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "link": "",
       "metric": {
-        "likes": 3123,
-        "trend": 275
+        "likes": 3125,
+        "trend": 273
       },
-      "heat": 0.126,
+      "heat": 0.125,
       "publishedAt": "2026-11-23T19:59:25.000Z"
     },
     {
@@ -402,7 +402,7 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 432,
+        "likes": 436,
         "trend": 267
       },
       "heat": 0.122,
@@ -419,7 +419,7 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 280,
+        "likes": 283,
         "trend": 254
       },
       "heat": 0.116,
@@ -436,7 +436,7 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
       "link": "",
       "metric": {
-        "likes": 519,
+        "likes": 523,
         "trend": 253
       },
       "heat": 0.115,
@@ -453,10 +453,10 @@
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
       "link": "",
       "metric": {
-        "likes": 962,
-        "trend": 236
+        "likes": 965,
+        "trend": 235
       },
-      "heat": 0.108,
+      "heat": 0.107,
       "publishedAt": "2026-12-04T05:44:10.000Z"
     },
     {
@@ -470,10 +470,10 @@
       "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
       "link": "",
       "metric": {
-        "likes": 753,
-        "trend": 219
+        "likes": 756,
+        "trend": 218
       },
-      "heat": 0.1,
+      "heat": 0.099,
       "publishedAt": "2026-12-04T10:01:59.000Z"
     },
     {
@@ -504,10 +504,10 @@
       "link": "",
       "metric": {
         "stars": 78,
-        "total": 53351
+        "total": 53357
       },
       "heat": 0.059,
-      "publishedAt": "2026-12-13T22:21:10.389Z"
+      "publishedAt": "2026-12-13T22:47:41.149Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -521,10 +521,10 @@
       "link": "",
       "metric": {
         "stars": 65,
-        "total": 49040
+        "total": 49045
       },
       "heat": 0.049,
-      "publishedAt": "2026-12-13T22:21:10.389Z"
+      "publishedAt": "2026-12-13T22:47:41.149Z"
     },
     {
       "id": "v2ex:1264082",
@@ -554,10 +554,10 @@
       "link": "",
       "metric": {
         "stars": 27,
-        "total": 10265
+        "total": 10270
       },
       "heat": 0.02,
-      "publishedAt": "2026-12-13T22:21:10.389Z"
+      "publishedAt": "2026-12-13T22:47:41.149Z"
     },
     {
       "id": "v2ex:1264351",
