@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-13T20:47:38.428Z",
+  "updatedAt": "2026-12-13T21:17:38.997Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 9
+      "count": 6
     },
     "v2ex": {
       "ok": true,
@@ -20,21 +20,21 @@
   },
   "items": [
     {
-      "id": "hn:50869544",
+      "id": "hn:50879862",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "titleZh": "OpenAI营收增长出现明显放缓",
-      "why": "报道称OpenAI业务增长放缓，引发业界对其商业模式的讨论。",
-      "url": "https://news.ycombinator.com/item?id=50869544",
-      "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "titleZh": "AI 正在以每 15 天生成一个互联网内容总量级的速度扩张",
+      "why": "研究指出 AI 内容生产速度惊人，引发了关于互联网生态及数据质量的广泛讨论。",
+      "url": "https://news.ycombinator.com/item?id=50879862",
+      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 202,
-        "comments": 164
+        "up": 175,
+        "comments": 154
       },
       "heat": 1,
-      "publishedAt": "2026-12-12T21:00:02.000Z"
+      "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
       "id": "github:dietrichgebert/ponytail",
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1323,
-        "total": 211761
+        "total": 211787
       },
       "heat": 1,
-      "publishedAt": "2026-12-13T20:47:38.428Z"
+      "publishedAt": "2026-12-13T21:17:38.997Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9214,
-        "trend": 2197
+        "likes": 9220,
+        "trend": 2193
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -82,27 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1067,
-        "total": 38878
+        "total": 38907
       },
       "heat": 0.807,
-      "publishedAt": "2026-12-13T20:47:38.428Z"
-    },
-    {
-      "id": "hn:50879862",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "titleZh": "AI 正在以每 15 天生成一个互联网内容总量级的速度扩张",
-      "why": "研究指出 AI 内容生产速度惊人，引发了关于互联网生态及数据质量的广泛讨论。",
-      "url": "https://news.ycombinator.com/item?id=50879862",
-      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "metric": {
-        "up": 144,
-        "comments": 124
-      },
-      "heat": 0.74,
-      "publishedAt": "2026-12-13T19:06:06.000Z"
+      "publishedAt": "2026-12-13T21:17:38.997Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -116,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 835,
-        "total": 86915
+        "total": 86931
       },
       "heat": 0.631,
-      "publishedAt": "2026-12-13T20:47:38.428Z"
+      "publishedAt": "2026-12-13T21:17:38.997Z"
     },
     {
       "id": "hn:50876782",
@@ -132,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=50876782",
       "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "up": 185,
-        "comments": 32
+        "up": 197,
+        "comments": 33
       },
-      "heat": 0.47,
+      "heat": 0.545,
       "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
@@ -150,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 606,
-        "total": 94066
+        "total": 94082
       },
       "heat": 0.458,
-      "publishedAt": "2026-12-13T20:47:38.428Z"
+      "publishedAt": "2026-12-13T21:17:38.997Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -167,44 +150,27 @@
       "link": "",
       "metric": {
         "stars": 579,
-        "total": 271576
+        "total": 271591
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-13T20:47:38.428Z"
+      "publishedAt": "2026-12-13T21:17:38.997Z"
     },
     {
-      "id": "hn:50869666",
+      "id": "hn:50869724",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Claude Ultra Plan now only 10x Pro",
-      "titleZh": "Claude Ultra订阅价格调整",
-      "why": "网友关注Claude会员权益变动及产品性价比。",
-      "url": "https://news.ycombinator.com/item?id=50869666",
-      "link": "https://claude.com/pricing",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "titleZh": "AI Agent成功破解HDMI HDCP 2.x加密协议",
+      "why": "研究人员利用AI分析从303台显示器中提取的密钥，成功攻破了主流的HDCP 2.x数字内容保护协议。",
+      "url": "https://news.ycombinator.com/item?id=50869724",
+      "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
       "metric": {
-        "up": 68,
-        "comments": 73
+        "up": 136,
+        "comments": 27
       },
-      "heat": 0.404,
-      "publishedAt": "2026-12-12T21:12:15.000Z"
-    },
-    {
-      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "Ideogram-4.6-dev 发布",
-      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "link": "",
-      "metric": {
-        "likes": 987,
-        "trend": 750
-      },
-      "heat": 0.341,
-      "publishedAt": "2026-12-01T19:10:20.000Z"
+      "heat": 0.393,
+      "publishedAt": "2026-12-12T21:18:38.000Z"
     },
     {
       "id": "hn:50876719",
@@ -217,11 +183,28 @@
       "url": "https://news.ycombinator.com/item?id=50876719",
       "link": "",
       "metric": {
-        "up": 36,
+        "up": 38,
         "comments": 65
       },
-      "heat": 0.313,
+      "heat": 0.348,
       "publishedAt": "2026-12-13T14:22:07.000Z"
+    },
+    {
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "link": "",
+      "metric": {
+        "likes": 995,
+        "trend": 753
+      },
+      "heat": 0.343,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "v2ex:1264283",
@@ -266,28 +249,11 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 945,
+        "likes": 950,
         "trend": 637
       },
       "heat": 0.29,
       "publishedAt": "2026-12-04T16:26:20.000Z"
-    },
-    {
-      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
-      "titleZh": "Nanbeige4.3-3B 语言模型",
-      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "link": "",
-      "metric": {
-        "likes": 1302,
-        "trend": 572
-      },
-      "heat": 0.26,
-      "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
       "id": "hn:50879674",
@@ -300,11 +266,28 @@
       "url": "https://news.ycombinator.com/item?id=50879674",
       "link": "https://www.air.security/blog-posts/ai-hulud",
       "metric": {
-        "up": 61,
-        "comments": 29
+        "up": 73,
+        "comments": 32
       },
-      "heat": 0.225,
+      "heat": 0.284,
       "publishedAt": "2026-12-13T18:47:49.000Z"
+    },
+    {
+      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
+      "titleZh": "Nanbeige4.3-3B 语言模型",
+      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "link": "",
+      "metric": {
+        "likes": 1311,
+        "trend": 572
+      },
+      "heat": 0.261,
+      "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -317,28 +300,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 561,
-        "trend": 494
+        "likes": 566,
+        "trend": 496
       },
-      "heat": 0.225,
+      "heat": 0.226,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "hn:50869724",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "titleZh": "AI Agent成功破解HDMI HDCP 2.x加密协议",
-      "why": "研究人员利用AI分析从303台显示器中提取的密钥，成功攻破了主流的HDCP 2.x数字内容保护协议。",
-      "url": "https://news.ycombinator.com/item?id=50869724",
-      "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "metric": {
-        "up": 84,
-        "comments": 17
-      },
-      "heat": 0.223,
-      "publishedAt": "2026-12-12T21:18:38.000Z"
     },
     {
       "id": "hf:model:baidu/Unlimited-SVG",
@@ -351,28 +317,11 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3231,
-        "trend": 437
+        "likes": 3232,
+        "trend": 434
       },
-      "heat": 0.199,
+      "heat": 0.198,
       "publishedAt": "2026-11-25T03:40:42.000Z"
-    },
-    {
-      "id": "hn:50869673",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-      "titleZh": "AI成功破解俄方末日无线电信号",
-      "why": "AI在密码破解和数据分析领域的应用引起关注。",
-      "url": "https://news.ycombinator.com/item?id=50869673",
-      "link": "https://100toolkit.com/blog/uvb-76/",
-      "metric": {
-        "up": 57,
-        "comments": 21
-      },
-      "heat": 0.187,
-      "publishedAt": "2026-12-12T21:12:56.000Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -385,10 +334,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 394,
-        "trend": 360
+        "likes": 397,
+        "trend": 361
       },
-      "heat": 0.164,
+      "heat": 0.165,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -402,7 +351,7 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 644,
+        "likes": 646,
         "trend": 353
       },
       "heat": 0.161,
@@ -420,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 193,
-        "total": 40127
+        "total": 40133
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-13T20:47:38.428Z"
+      "publishedAt": "2026-12-13T21:17:38.997Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -436,10 +385,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15450,
-        "trend": 291
+        "likes": 15454,
+        "trend": 294
       },
-      "heat": 0.132,
+      "heat": 0.134,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -453,10 +402,10 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "link": "",
       "metric": {
-        "likes": 3116,
-        "trend": 281
+        "likes": 3117,
+        "trend": 275
       },
-      "heat": 0.128,
+      "heat": 0.125,
       "publishedAt": "2026-11-23T19:59:25.000Z"
     },
     {
@@ -470,10 +419,10 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 424,
-        "trend": 264
+        "likes": 426,
+        "trend": 265
       },
-      "heat": 0.12,
+      "heat": 0.121,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -487,7 +436,7 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
       "link": "",
       "metric": {
-        "likes": 511,
+        "likes": 512,
         "trend": 253
       },
       "heat": 0.115,
@@ -504,7 +453,7 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 269,
+        "likes": 271,
         "trend": 251
       },
       "heat": 0.114,
@@ -521,10 +470,10 @@
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
       "link": "",
       "metric": {
-        "likes": 952,
-        "trend": 242
+        "likes": 957,
+        "trend": 240
       },
-      "heat": 0.11,
+      "heat": 0.109,
       "publishedAt": "2026-12-04T05:44:10.000Z"
     },
     {
@@ -538,7 +487,7 @@
       "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
       "link": "",
       "metric": {
-        "likes": 739,
+        "likes": 741,
         "trend": 217
       },
       "heat": 0.099,
@@ -572,10 +521,10 @@
       "link": "",
       "metric": {
         "stars": 78,
-        "total": 53319
+        "total": 53326
       },
       "heat": 0.059,
-      "publishedAt": "2026-12-13T20:47:38.428Z"
+      "publishedAt": "2026-12-13T21:17:38.997Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -589,10 +538,10 @@
       "link": "",
       "metric": {
         "stars": 65,
-        "total": 49024
+        "total": 49028
       },
       "heat": 0.049,
-      "publishedAt": "2026-12-13T20:47:38.428Z"
+      "publishedAt": "2026-12-13T21:17:38.997Z"
     },
     {
       "id": "v2ex:1264082",
@@ -622,10 +571,10 @@
       "link": "",
       "metric": {
         "stars": 27,
-        "total": 10247
+        "total": 10251
       },
       "heat": 0.02,
-      "publishedAt": "2026-12-13T20:47:38.428Z"
+      "publishedAt": "2026-12-13T21:17:38.997Z"
     },
     {
       "id": "v2ex:1264351",
