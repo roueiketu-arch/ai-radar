@@ -9,6 +9,17 @@
       try { localStorage.setItem('theme', next); } catch (e) {}
     });
   }
+  // 社区热议页：按来源筛选
+  const hotFilter = document.querySelector('.hot-filter');
+  if (hotFilter) {
+    hotFilter.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-hot-filter]');
+      if (!b) return;
+      const k = b.dataset.hotFilter;
+      for (const x of hotFilter.querySelectorAll('[data-hot-filter]')) x.setAttribute('aria-pressed', String(x === b));
+      for (const li of document.querySelectorAll('.hot-page .hot-item')) li.hidden = k !== 'all' && li.dataset.src !== k;
+    });
+  }
   // 手机底部导航的"更多"菜单：点别处时收起
   document.addEventListener('click', (e) => {
     for (const d of document.querySelectorAll('.tab-more[open]')) if (!d.contains(e.target)) d.open = false;

@@ -173,7 +173,20 @@
     popAnchor = null;
   }
   let fitRaf = 0;
-  addEventListener('resize', () => { cancelAnimationFrame(fitRaf); fitRaf = requestAnimationFrame(() => { closeVendorPop(); fitVendorChips(); }); });
+  addEventListener('resize', () => { cancelAnimationFrame(fitRaf); fitRaf = requestAnimationFrame(() => { closeVendorPop(); fitVendorChips(); fitSideSticky(); }); });
+
+  /**
+   * 右栏比屏幕高时，固定在顶部会让下面的面板（社区热议、活跃厂商）永远滚不到。
+   * 这时改成"跟着页面滚，滚到右栏底部露出来再固定"：top 设成负数，让它的底边贴住屏幕底部。
+   */
+  function fitSideSticky() {
+    const el = $('.side-col');
+    if (!el) return;
+    if (getComputedStyle(el).position !== 'sticky') { el.style.top = ''; return; }
+    el.style.top = `${Math.min(76, innerHeight - el.offsetHeight - 16)}px`;
+  }
+  if ('ResizeObserver' in window && $('.side-col')) new ResizeObserver(() => fitSideSticky()).observe($('.side-col'));
+  fitSideSticky();
 
   /** 去掉入场动画（首屏已有预渲染内容时，JS 接管不要让它们再闪一次） */
   const noAnim = (els) => els.forEach((el) => { el.style.animation = 'none'; });
@@ -182,7 +195,8 @@
     if (!box) return;
     renderTabs();
     feed = A.feedState(A.filterItems(items, ui));
-    box.innerHTML = (feed.list.length ? A.feedChunk(feed, PAGE, rowOpts()) : emptyHtml()) + endNote();
+    const plain = ui.cat === 'all' && ui.vendor === 'all' && !ui.important && !ui.fresh; // 没加筛选时才显示"安静"提示
+    box.innerHTML = (plain ? A.quietNoteHtml(items, data.meta?.updatedAt, Date.now()) : '') + (feed.list.length ? A.feedChunk(feed, PAGE, rowOpts()) : emptyHtml()) + endNote();
     if (instant) noAnim($$('.row, .row-group, .day-sep', box));
     $$('#vendors [data-vendor]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.vendor === ui.vendor)));
   }
@@ -523,12 +537,13 @@
     for (const d of $$('.tab-more[open]')) if (!d.contains(e.target)) d.open = false;
   });
   // 窄屏上"近 7 天精选"默认折叠：点按钮展开 / 收起（右栏重画时状态保留在 #digest 上）
-  $('#digest')?.addEventListener('click', (e) => {
-    if (!e.target.closest('.dg-toggle')) return;
-    const d = $('#digest');
-    d.classList.toggle('open');
-    $('.dg-toggle', d)?.setAttribute('aria-expanded', String(d.classList.contains('open')));
-  });
+  for (const panel of $$('#digest, #hot')) {
+    panel.addEventListener('click', (e) => {
+      if (!e.target.closest('.dg-toggle')) return;
+      panel.classList.toggle('open');
+      $('.dg-toggle', panel)?.setAttribute('aria-expanded', String(panel.classList.contains('open')));
+    });
+  }
 
   // 页脚邮箱链接：HTML 里存的是倒序片段，这里拼回来（减少被爬虫收集）
   $$('.mail-link').forEach((a) => {
@@ -649,7 +664,7 @@
   }
 
   // 每个页面只取用得到的数据：额度页不需要动态列表，状态页只要状态数据
-  const NEEDS = { home: ['feed', 'resets', 'status', 'meta', 'digest'], radar: ['feed'], resets: ['resets'], status: ['status'] };
+  const NEEDS = { home: ['feed', 'resets', 'status', 'meta', 'digest', 'hot'], radar: ['feed'], resets: ['resets'], status: ['status'] };
   const needs = NEEDS[PAGE_KIND] || NEEDS.home;
   const rawText = {}; // 上次用过的原始数据，用来判断这次有没有变化
   let pendingData = null; // 首页：自动刷新拿到的新数据，等读者点提示再用
@@ -673,6 +688,7 @@
     }
     if (feedOk && !miss.has('resets') && !miss.has('status')) renderGlance();
     if (feedOk && !miss.has('digest')) renderSide();
+    if (!miss.has('hot') && $('#hot') && data.hot) $('#hot').innerHTML = A.hotPanelHtml(data.hot);
     if (!miss.has('resets')) renderResets();
     if (!miss.has('status')) renderStatus();
     if (!miss.has('meta')) renderMeta();

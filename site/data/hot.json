@@ -1,0 +1,694 @@
+{
+  "updatedAt": "2026-12-13T14:47:09.083Z",
+  "sources": {
+    "hn": {
+      "ok": true,
+      "count": 6
+    },
+    "v2ex": {
+      "ok": true,
+      "count": 14
+    },
+    "github": {
+      "ok": true,
+      "count": 9
+    },
+    "hf": {
+      "ok": true,
+      "count": 26
+    }
+  },
+  "items": [
+    {
+      "id": "hn:50869544",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "titleZh": "",
+      "why": "",
+      "url": "https://news.ycombinator.com/item?id=50869544",
+      "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "metric": {
+        "up": 190,
+        "comments": 157
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-12T21:00:02.000Z"
+    },
+    {
+      "id": "v2ex:1264250",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "[AIask]GPT-6.3 Astra，真的猛，一天调用量好几个 B。还好，倍率只有 0.013x，压力不大。",
+      "titleZh": "",
+      "why": "",
+      "url": "https://www.v2ex.com/t/1264250",
+      "link": "",
+      "metric": {
+        "comments": 103
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-13T03:37:53.000Z"
+    },
+    {
+      "id": "github:dietrichgebert/ponytail",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "DietrichGebert/ponytail：Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "titleZh": "",
+      "why": "",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "link": "",
+      "metric": {
+        "stars": 1323,
+        "total": 211406
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-13T14:47:09.083Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "",
+      "why": "",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 9112,
+        "trend": 2265
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "github:mksglu/context-mode",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "mksglu/context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "titleZh": "",
+      "why": "",
+      "url": "https://github.com/mksglu/context-mode",
+      "link": "",
+      "metric": {
+        "stars": 1067,
+        "total": 38563
+      },
+      "heat": 0.807,
+      "publishedAt": "2026-12-13T14:47:09.083Z"
+    },
+    {
+      "id": "github:cloudflare/security-audit-skill",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "cloudflare/security-audit-skill：A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "titleZh": "",
+      "why": "",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "link": "",
+      "metric": {
+        "stars": 835,
+        "total": 86727
+      },
+      "heat": 0.631,
+      "publishedAt": "2026-12-13T14:47:09.083Z"
+    },
+    {
+      "id": "hn:50869920",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "titleZh": "",
+      "why": "",
+      "url": "https://news.ycombinator.com/item?id=50869920",
+      "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "metric": {
+        "up": 120,
+        "comments": 82
+      },
+      "heat": 0.563,
+      "publishedAt": "2026-12-12T21:35:37.000Z"
+    },
+    {
+      "id": "github:koala73/worldmonitor",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "koala73/worldmonitor：Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "titleZh": "",
+      "why": "",
+      "url": "https://github.com/koala73/worldmonitor",
+      "link": "",
+      "metric": {
+        "stars": 606,
+        "total": 93886
+      },
+      "heat": 0.458,
+      "publishedAt": "2026-12-13T14:47:09.083Z"
+    },
+    {
+      "id": "github:nousresearch/hermes-agent",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NousResearch/hermes-agent：The agent that grows with you",
+      "titleZh": "",
+      "why": "",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "link": "",
+      "metric": {
+        "stars": 579,
+        "total": 271443
+      },
+      "heat": 0.438,
+      "publishedAt": "2026-12-13T14:47:09.083Z"
+    },
+    {
+      "id": "v2ex:1264237",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "gpt 6.3 astra ultra 未能解决我的项目问题，花了一天 10-20 小时高强度使用未果，换 gemini 不到 1 小时完美解决",
+      "titleZh": "",
+      "why": "",
+      "url": "https://www.v2ex.com/t/1264237",
+      "link": "",
+      "metric": {
+        "comments": 36
+      },
+      "heat": 0.432,
+      "publishedAt": "2026-12-13T02:39:50.000Z"
+    },
+    {
+      "id": "hn:50869666",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude Ultra Plan now only 10x Pro",
+      "titleZh": "",
+      "why": "",
+      "url": "https://news.ycombinator.com/item?id=50869666",
+      "link": "https://claude.com/pricing",
+      "metric": {
+        "up": 67,
+        "comments": 72
+      },
+      "heat": 0.419,
+      "publishedAt": "2026-12-12T21:12:15.000Z"
+    },
+    {
+      "id": "v2ex:1264289",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "年初我还在嘲笑用 ai 剪辑视频的人",
+      "titleZh": "",
+      "why": "",
+      "url": "https://www.v2ex.com/t/1264289",
+      "link": "",
+      "metric": {
+        "comments": 32
+      },
+      "heat": 0.398,
+      "publishedAt": "2026-12-13T07:40:04.000Z"
+    },
+    {
+      "id": "hn:50868206",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "titleZh": "",
+      "why": "",
+      "url": "https://news.ycombinator.com/item?id=50868206",
+      "link": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+      "metric": {
+        "up": 69,
+        "comments": 54
+      },
+      "heat": 0.351,
+      "publishedAt": "2026-12-12T18:43:23.000Z"
+    },
+    {
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "",
+      "why": "",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "link": "",
+      "metric": {
+        "likes": 956,
+        "trend": 733
+      },
+      "heat": 0.324,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "v2ex:1264259",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Astra 6.3 的前端审美提升挺大的，感觉能打 claude 了",
+      "titleZh": "",
+      "why": "",
+      "url": "https://www.v2ex.com/t/1264259",
+      "link": "",
+      "metric": {
+        "comments": 22
+      },
+      "heat": 0.314,
+      "publishedAt": "2026-12-13T04:26:43.000Z"
+    },
+    {
+      "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "CohereLabs/cohere-transcribe-2.0（automatic-speech-recognition）",
+      "titleZh": "",
+      "why": "",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "link": "",
+      "metric": {
+        "likes": 932,
+        "trend": 634
+      },
+      "heat": 0.28,
+      "publishedAt": "2026-12-04T16:26:20.000Z"
+    },
+    {
+      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
+      "titleZh": "",
+      "why": "",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "link": "",
+      "metric": {
+        "likes": 1235,
+        "trend": 556
+      },
+      "heat": 0.245,
+      "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "hf:model:baidu/Unlimited-SVG",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "baidu/Unlimited-SVG（image-text-to-text）",
+      "titleZh": "",
+      "why": "",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "link": "",
+      "metric": {
+        "likes": 3216,
+        "trend": 473
+      },
+      "heat": 0.209,
+      "publishedAt": "2026-11-25T03:40:42.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "",
+      "why": "",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 511,
+        "trend": 455
+      },
+      "heat": 0.201,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hn:50869673",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "titleZh": "",
+      "why": "",
+      "url": "https://news.ycombinator.com/item?id=50869673",
+      "link": "https://100toolkit.com/blog/uvb-76/",
+      "metric": {
+        "up": 55,
+        "comments": 21
+      },
+      "heat": 0.192,
+      "publishedAt": "2026-12-12T21:12:56.000Z"
+    },
+    {
+      "id": "hn:50868221",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "A 1.1T-parameter Frontier model on a $499 laptop offline",
+      "titleZh": "",
+      "why": "",
+      "url": "https://news.ycombinator.com/item?id=50868221",
+      "link": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
+      "metric": {
+        "up": 60,
+        "comments": 18
+      },
+      "heat": 0.19,
+      "publishedAt": "2026-12-12T18:44:52.000Z"
+    },
+    {
+      "id": "v2ex:1264266",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT-6.3 Astra 太好用了，13 号的重置卡都忘记用了。",
+      "titleZh": "",
+      "why": "",
+      "url": "https://www.v2ex.com/t/1264266",
+      "link": "",
+      "metric": {
+        "comments": 19
+      },
+      "heat": 0.161,
+      "publishedAt": "2026-12-13T05:15:38.000Z"
+    },
+    {
+      "id": "hf:model:GensPI/Vidu-S3",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "GensPI/Vidu-S3（image-to-video）",
+      "titleZh": "",
+      "why": "",
+      "url": "https://huggingface.co/GensPI/Vidu-S3",
+      "link": "",
+      "metric": {
+        "likes": 630,
+        "trend": 350
+      },
+      "heat": 0.155,
+      "publishedAt": "2026-12-02T06:08:10.000Z"
+    },
+    {
+      "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ukisai/Swift-Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "",
+      "why": "",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 359,
+        "trend": 334
+      },
+      "heat": 0.147,
+      "publishedAt": "2026-12-07T18:55:29.000Z"
+    },
+    {
+      "id": "github:alexsjones/llmfit",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
+      "titleZh": "",
+      "why": "",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "link": "",
+      "metric": {
+        "stars": 193,
+        "total": 40042
+      },
+      "heat": 0.146,
+      "publishedAt": "2026-12-13T14:47:09.083Z"
+    },
+    {
+      "id": "hf:model:Amazon-FMR/Ergo",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Amazon-FMR/Ergo（text-generation）",
+      "titleZh": "",
+      "why": "",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "link": "",
+      "metric": {
+        "likes": 3104,
+        "trend": 300
+      },
+      "heat": 0.132,
+      "publishedAt": "2026-11-23T19:59:25.000Z"
+    },
+    {
+      "id": "hf:model:Lightricks/LTX-2.5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Lightricks/LTX-2.5（image-to-video）",
+      "titleZh": "",
+      "why": "",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "link": "",
+      "metric": {
+        "likes": 15410,
+        "trend": 298
+      },
+      "heat": 0.132,
+      "publishedAt": "2026-07-23T07:55:24.000Z"
+    },
+    {
+      "id": "hf:model:google/magenta-realtime-3",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "google/magenta-realtime-3（audio-to-audio）",
+      "titleZh": "",
+      "why": "",
+      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "link": "",
+      "metric": {
+        "likes": 414,
+        "trend": 261
+      },
+      "heat": 0.115,
+      "publishedAt": "2026-12-07T16:20:48.000Z"
+    },
+    {
+      "id": "hf:model:strata-engine/Qwen4-35B-A3B-Strata",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "strata-engine/Qwen4-35B-A3B-Strata（text-generation）",
+      "titleZh": "",
+      "why": "",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "link": "",
+      "metric": {
+        "likes": 938,
+        "trend": 250
+      },
+      "heat": 0.11,
+      "publishedAt": "2026-12-04T05:44:10.000Z"
+    },
+    {
+      "id": "hf:model:CohereLabs/cohere-transcribe-2.0-nano",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "CohereLabs/cohere-transcribe-2.0-nano（automatic-speech-recognition）",
+      "titleZh": "",
+      "why": "",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+      "link": "",
+      "metric": {
+        "likes": 489,
+        "trend": 249
+      },
+      "heat": 0.11,
+      "publishedAt": "2026-12-04T16:26:26.000Z"
+    },
+    {
+      "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "thinkingmachines/Inkling-2-Mini-Base（image-text-to-text）",
+      "titleZh": "",
+      "why": "",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "link": "",
+      "metric": {
+        "likes": 242,
+        "trend": 233
+      },
+      "heat": 0.103,
+      "publishedAt": "2026-12-09T21:59:57.000Z"
+    },
+    {
+      "id": "hf:model:jesdga/Qwen4-35B-A3B-Basalt",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "jesdga/Qwen4-35B-A3B-Basalt",
+      "titleZh": "",
+      "why": "",
+      "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
+      "link": "",
+      "metric": {
+        "likes": 722,
+        "trend": 224
+      },
+      "heat": 0.099,
+      "publishedAt": "2026-12-04T10:01:59.000Z"
+    },
+    {
+      "id": "v2ex:1264341",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "6.3 Astra Ultra 干活消耗 token 的速度明显比 6 Astra 少",
+      "titleZh": "",
+      "why": "",
+      "url": "https://www.v2ex.com/t/1264341",
+      "link": "",
+      "metric": {
+        "comments": 11
+      },
+      "heat": 0.093,
+      "publishedAt": "2026-12-13T12:50:52.000Z"
+    },
+    {
+      "id": "github:keygraphhq/shannon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "titleZh": "",
+      "why": "",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "link": "",
+      "metric": {
+        "stars": 78,
+        "total": 53172
+      },
+      "heat": 0.059,
+      "publishedAt": "2026-12-13T14:47:09.083Z"
+    },
+    {
+      "id": "github:shiyu-coder/kronos",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "shiyu-coder/Kronos：Kronos: A Foundation Model for the Language of Financial Markets",
+      "titleZh": "",
+      "why": "",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "link": "",
+      "metric": {
+        "stars": 65,
+        "total": 48920
+      },
+      "heat": 0.049,
+      "publishedAt": "2026-12-13T14:47:09.083Z"
+    },
+    {
+      "id": "v2ex:1264082",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "冒充 claude 的诈骗邮件来了～",
+      "titleZh": "",
+      "why": "",
+      "url": "https://www.v2ex.com/t/1264082",
+      "link": "",
+      "metric": {
+        "comments": 5
+      },
+      "heat": 0.042,
+      "publishedAt": "2026-12-12T03:53:59.000Z"
+    },
+    {
+      "id": "v2ex:1264231",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "兄弟们 血泪教训啊 codex 没法自动帮你使用重置卡",
+      "titleZh": "",
+      "why": "",
+      "url": "https://www.v2ex.com/t/1264231",
+      "link": "",
+      "metric": {
+        "comments": 4
+      },
+      "heat": 0.034,
+      "publishedAt": "2026-12-13T01:56:55.000Z"
+    },
+    {
+      "id": "github:mervinpraison/praisonai",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "MervinPraison/PraisonAI：Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "titleZh": "",
+      "why": "",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "link": "",
+      "metric": {
+        "stars": 27,
+        "total": 10179
+      },
+      "heat": 0.02,
+      "publishedAt": "2026-12-13T14:47:09.083Z"
+    },
+    {
+      "id": "v2ex:1264358",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Gpt Astra 6.3 初体验, 3 倍用量是真耐造啊",
+      "titleZh": "",
+      "why": "",
+      "url": "https://www.v2ex.com/t/1264358",
+      "link": "",
+      "metric": {
+        "comments": 2
+      },
+      "heat": 0.017,
+      "publishedAt": "2026-12-13T14:24:19.000Z"
+    },
+    {
+      "id": "v2ex:1264258",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT-6.3 Astra 到底怎么样？提供一个可以直接上手玩的参考，昨天做了个小游戏站 worklater.games",
+      "titleZh": "",
+      "why": "",
+      "url": "https://www.v2ex.com/t/1264258",
+      "link": "",
+      "metric": {
+        "comments": 2
+      },
+      "heat": 0.017,
+      "publishedAt": "2026-12-13T04:15:49.000Z"
+    }
+  ],
+  "homeCount": 5
+}

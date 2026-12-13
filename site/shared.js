@@ -525,6 +525,14 @@
     return { list, units: buildUnits(list), rendered: 0, lastDayKey: null, dayCount };
   }
   /** 接着往下渲染 n 个单元，按天（北京时间）插分隔线；--i 让新加载的一批依次浮入 */
+  /** 安静的时候（最新一条官方资讯超过 12 小时）在列表顶部说明一下，让访客知道网站在正常工作 */
+  function quietNoteHtml(items, checkedAt, now) {
+    const latest = items.find((x) => !x.synthetic);
+    if (!latest) return '';
+    const gap = now - ts(latest.publishedAt);
+    if (gap < 12 * 3600 * 1000) return '';
+    return `<p class="quiet-note">过去 ${Math.floor(gap / 3600000)} 小时各家没有发布新的官方内容${checkedAt ? ` · 上次检查 ${esc(ago(checkedAt, now))}` : ''} · 可以看看<a href="/hot/">社区热议</a></p>`;
+  }
   function feedChunk(st, n, o = {}) {
     const now = o.now ?? Date.now();
     const end = Math.min(st.units.length, st.rendered + n);
@@ -584,6 +592,52 @@
     return `<div class="panel-head"><h2>活跃厂商</h2><small>近 7 天</small></div>
       <ul class="vendor-list">${top.map(([v, n]) => `<li><button type="button" data-vendor="${esc(v)}" aria-pressed="${ui.vendor === v}">
         ${vlogo(v)}<span>${esc(vendorName(v))}</span><span class="vbar" style="--vc:${vcolor(v)};width:${Math.max(6, (n / mx) * 100).toFixed(1)}%"></span><em>${n}</em></button></li>`).join('')}</ul>`;
+  }
+
+  // ================= 社区热议 =================
+  // 和官方动态分开：明确标注"社区内容，非官方"，不进头条、不进推送
+  const HOT_SRC = { hn: 'HN', v2ex: 'V2EX', github: 'GitHub', hf: 'HF' };
+  function hotMetric(x) {
+    const m = x.metric || {};
+    if (x.src === 'hn') return `▲ ${m.up || 0} · ${m.comments || 0} 评论`;
+    if (x.src === 'v2ex') return `${m.comments || 0} 回复`;
+    if (x.src === 'github') return `今日 +${m.stars || 0} 星`;
+    if (x.kind === 'paper') return `${m.up || 0} 赞`;
+    return `热度 ${m.trend || 0} · ${m.likes || 0} 赞`;
+  }
+  function hotItemHtml(x) {
+    return `<li class="hot-item" data-src="${esc(x.src)}"><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener nofollow">
+      <span class="hot-src s-${esc(x.src)}" title="${esc(x.source || '')}">${HOT_SRC[x.src] || esc(x.src)}</span>
+      <span class="hot-main"><b>${esc(x.titleZh || x.title)}</b>${x.why ? `<small>${esc(x.why)}</small>` : ''}</span>
+      <em>${esc(hotMetric(x))}</em></a></li>`;
+  }
+  /** 首页展示的几条：按热度，同一来源最多 2 条，免得被一家占满 */
+  function hotTop(hot, n = 5) {
+    const its = hot?.items || [];
+    const per = {};
+    const top = [];
+    for (const x of its) {
+      if (top.length >= n) break;
+      if ((per[x.src] || 0) >= 2) continue;
+      per[x.src] = (per[x.src] || 0) + 1;
+      top.push(x);
+    }
+    for (const x of its) { if (top.length >= n) break; if (!top.includes(x)) top.push(x); }
+    return top;
+  }
+  function hotPanelHtml(hot, n = 5) {
+    const top = hotTop(hot, hot?.homeCount || n);
+    return `<div class="panel-head"><h2>社区热议</h2><small title="来自 Hacker News、V2EX、GitHub 趋势榜、Hugging Face，不是官方消息">社区内容 · 非官方</small><button class="dg-toggle" type="button" aria-controls="hot"><span class="when-closed">展开 ${top.length} 条</span><span class="when-open">收起</span></button><a href="/hot/">全部 →</a></div>
+      ${top.length ? `<ol class="hot-list">${top.map(hotItemHtml).join('')}</ol>` : '<p class="sub hot-list">暂时没有数据</p>'}`;
+  }
+  /** /hot/ 页面：全部条目，按来源筛选 */
+  function hotPageHtml(hot) {
+    const its = hot?.items || [];
+    const cnt = {};
+    for (const x of its) cnt[x.src] = (cnt[x.src] || 0) + 1;
+    const btn = (k, label, n) => `<button type="button" data-hot-filter="${k}" aria-pressed="${k === 'all'}">${label}<span class="n">${n}</span></button>`;
+    return `<div class="seg hot-filter" role="group" aria-label="按来源筛选">${btn('all', '全部', its.length)}${Object.keys(HOT_SRC).filter((k) => cnt[k]).map((k) => btn(k, { hn: 'Hacker News', v2ex: 'V2EX', github: 'GitHub 趋势', hf: 'Hugging Face' }[k], cnt[k])).join('')}</div>
+      ${its.length ? `<ol class="hot-list hot-page">${its.map(hotItemHtml).join('')}</ol>` : '<p class="sub">暂时没有数据</p>'}`;
   }
 
   // ================= 额度页：详细卡片 =================
@@ -695,6 +749,6 @@
     resetInfo, resetTitle, resetBadges, productResets, lastAllAuto, resetShortTags, allAutoLine, untilText, vendorStatus, sinceParts,
     sparkHtml, glanceHtml, radarHtml, radarItems, radarDetailHtml, filterItems, tabsHtml, vendorList, vendorChip, vendorChipsHtml, followChip, followToggle,
     translateUrl, actionsHtml, rowHtml, buildUnits, unitFirst, groupHtml, feedState, feedChunk,
-    digestHtml, trendsHtml, vendorsHtml, chars, odoParts, odoHtml, resetCardsHtml, statusCardsHtml,
+    digestHtml, trendsHtml, vendorsHtml, quietNoteHtml, hotMetric, hotItemHtml, hotTop, hotPanelHtml, hotPageHtml, chars, odoParts, odoHtml, resetCardsHtml, statusCardsHtml,
   };
 })(typeof window !== 'undefined' ? window : globalThis);

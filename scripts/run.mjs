@@ -12,6 +12,7 @@ import { FETCHERS, fetchArticleText } from './lib/sources.mjs';
 import { enrichBatch, mockEnrich, VENDORS, CATEGORIES, providerOf, callJsonWithFallback } from './lib/enrich.mjs';
 import { buildDigest, beijingWeekStart, WEEK } from './lib/digest.mjs';
 import { findGroups, judgeGroups, applyMerges } from './lib/dedupe.mjs';
+import { updateHot } from './lib/hot.mjs';
 import { p, readJson, writeJson, loadDotEnv, parseArgs, mapLimit, sha, dayKey, sleep, DAY } from './lib/util.mjs';
 
 loadDotEnv();
@@ -26,6 +27,17 @@ state.seen ??= {};
 state.pending ??= [];
 state.sources ??= {};
 state.usage ??= {};
+state.migrations ??= {};
+// 一次性：收录规则改为"带新功能的小版本也收录"后，把最近 7 天被丢掉的版本更新放回去，按新规则重新判断
+if (!state.migrations.requeueReleases20261213) {
+  const RELEASE_SRC = /^(claude-code-releases|codex-releases|gemini-cli-releases):/;
+  let n = 0;
+  for (const [k, v] of Object.entries(state.seen)) {
+    if (RELEASE_SRC.test(k) && v.s === 'drop' && Date.now() - v.t < 7 * 86400000) { delete state.seen[k]; n++; }
+  }
+  state.migrations.requeueReleases20261213 = new Date().toISOString();
+  if (n) console.log(`… 重新判断最近被丢掉的 ${n} 个版本更新`);
+}
 const feed = await readJson(p('site/data/feed.json'), { items: [] });
 const resets = await readJson(p('site/data/resets.json'));
 
@@ -433,6 +445,19 @@ const aiCall = async ({ system, input, schema }) => {
   feed.total = master.length;
   if (newFeedItems.length || !feed.updatedAt) feed.updatedAt = nowIso;
   await writeJson(p('site/data/feed.json'), feed);
+}
+
+// ---------- 3b. 社区热议 ----------
+// Hacker News / V2EX / GitHub 趋势 / Hugging Face 里和 AI 相关的热门内容；每次重抓刷新热度，AI 只整理新条目
+if (!only && settings.hot?.enabled !== false) {
+  try {
+    const cache = await readJson(p('state/hot-cache.json'), {});
+    const r = await updateHot({ now, ai: !dry && modelChain.length && !budgetHit ? aiCall : null, cache, maxItems: settings.hot?.maxItems || 40 });
+    await writeJson(p('site/data/hot.json'), { ...r.hot, homeCount: settings.hot?.homeCount || 5 });
+    if (!dry) await writeJson(p('state/hot-cache.json'), r.cache);
+  } catch (e) {
+    console.warn(`⚠ 社区热议更新失败，保留上次的：${String(e.message || e).slice(0, 200)}`);
+  }
 }
 
 // ---------- 4. 周刊精选 ----------

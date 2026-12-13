@@ -29,6 +29,7 @@ const resets = await readJson(p('site/data/resets.json'), { products: [], events
 const status = await readJson(p('site/data/status.json'), null);
 const meta = await readJson(p('site/data/meta.json'), {});
 const digest = await readJson(p('site/data/digest.json'), null);
+const hot = await readJson(p('site/data/hot.json'), null); // 社区热议
 const weeklyIndex = await readJson(p('site/data/weekly/index.json'), { issues: [] });
 const weeklies = [];
 for (const w of weeklyIndex.issues) {
@@ -153,7 +154,7 @@ const footLinks = () => `<p class="foot-brand"><b>${esc(NAME)}</b><span>${esc(NA
 </nav>`;
 
 // ---------------- 顶栏（首页和子页面共用） ----------------
-const NAV = [['今日', '/'], ['雷达', '/radar/'], ['额度', '/reset/'], ['状态', '/status/'], ['周刊', '/weekly/'], ['归档', '/news/']];
+const NAV = [['今日', '/'], ['雷达', '/radar/'], ['额度', '/reset/'], ['状态', '/status/'], ['热议', '/hot/'], ['周刊', '/weekly/'], ['归档', '/news/']];
 function header(active) {
   return `<header class="top">
     <div class="wrap top-inner">
@@ -182,7 +183,7 @@ const TAB_ICON = {
 };
 function tabbar(active) {
   const tab = (u, n) => `<a href="${u}"${u === active ? ' aria-current="page"' : ''}>${TAB_ICON[u]}<span>${n}</span></a>`;
-  const more = [['周刊', '/weekly/'], ['按日期归档', '/news/'], ['关于', '/about/'], ['RSS 订阅', '/rss.xml']];
+  const more = [['社区热议', '/hot/'], ['周刊', '/weekly/'], ['按日期归档', '/news/'], ['关于', '/about/'], ['RSS 订阅', '/rss.xml']];
   const cur = more.some(([, u]) => u === active);
   return `<nav class="tabbar" aria-label="页面导航">${tab('/', '今日')}${tab('/radar/', '雷达')}${tab('/reset/', '额度')}${tab('/status/', '状态')}<details class="tab-more${cur ? ' cur' : ''}"><summary>${TAB_ICON.more}<span>更多</span></summary><div class="tab-menu">${more.map(([n, u]) => `<a href="${u}"${u === active ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</div></details></nav>`;
 }
@@ -319,12 +320,13 @@ const days = [...byDay.keys()].sort().reverse();
     GLANCE: A.glanceHtml({ items: homeItems, resets, status, now }),
     TABS: A.tabsHtml(homeItems, ui0),
     VCHIPS: A.vendorChipsHtml(homeItems, ui0),
-    FEED: A.feedChunk(A.feedState(A.filterItems(homeItems, ui0)), 40, { now, selfHost }),
+    FEED: A.quietNoteHtml(homeItems, meta.updatedAt, now) + A.feedChunk(A.feedState(A.filterItems(homeItems, ui0)), 40, { now, selfHost }),
     DIGEST: A.digestHtml(digest, homeItems, now),
     TRENDS: A.trendsHtml(homeItems, now),
     VENDORS: A.vendorsHtml(homeItems, now, ui0),
     LINKS: footLinks(),
     TABBAR: tabbar('/'),
+    HOT: A.hotPanelHtml(hot, S.hot?.homeCount || 5),
   };
   for (const [k, v] of Object.entries(fill)) {
     if (!html.includes(`<!--BUILD:${k}-->`)) throw new Error(`index.html 里缺少 <!--BUILD:${k}-->`);
@@ -437,6 +439,22 @@ await out(
     <h1>服务状态</h1>
     <p class="lede">各家官方状态页最近 30 天的故障。柱子是每天的故障数，悬停查看；大故障之后，厂商有时会给全员重置额度。时间均为北京时间（UTC+8）。</p>
     <div class="status-grid" id="status-grid" style="margin-top:22px">${A.statusCardsHtml(status, now)}</div>`,
+  }),
+);
+
+// ================= 4b. 社区热议 /hot/ =================
+await out(
+  'hot/index.html',
+  layout({
+    title: `社区热议：AI 圈今天在讨论什么 | ${NAME}`,
+    desc: '汇总 Hacker News、V2EX、GitHub 趋势榜、Hugging Face 上和 AI 相关的热门讨论、热门项目和模型，每天更新多次。社区内容，非官方消息。',
+    path: '/hot/',
+    active: '/hot/',
+    body: `
+    <p class="crumb"><a href="/">首页</a> / 社区热议</p>
+    <h1>社区热议</h1>
+    <p class="lede">Hacker News、V2EX、GitHub 趋势榜、Hugging Face 上和 AI 相关、正在被热议的内容，按热度排序，每天更新多次。<b>这些是社区内容，不是官方消息</b>，传闻和个人体验请自行判断；官方动态请看<a href="/">首页</a>。${hot?.updatedAt ? `更新于 ${esc(cnDate(hot.updatedAt, true))}（北京时间）。` : ''}</p>
+    <div style="margin-top:18px">${A.hotPageHtml(hot)}</div>`,
   }),
 );
 
@@ -668,6 +686,7 @@ const urls = [
   ...resets.products.map((x) => ({ loc: `/reset/${x.id}/`, lastmod: resetStats(x).last?.at, freq: 'daily', pri: '0.9' })),
   { loc: '/status/', lastmod: meta.updatedAt, freq: 'hourly', pri: '0.7' },
   { loc: '/radar/', lastmod: meta.updatedAt, freq: 'hourly', pri: '0.5' },
+  { loc: '/hot/', lastmod: hot?.updatedAt, freq: 'hourly', pri: '0.5' },
   { loc: '/weekly/', lastmod: digest?.generatedAt, freq: 'daily', pri: '0.8' },
   ...weeklies.map((w) => ({ loc: `/weekly/${w.week}/`, lastmod: w.generatedAt, freq: 'monthly', pri: '0.7' })),
   { loc: '/news/', lastmod: items[0]?.publishedAt, freq: 'daily', pri: '0.7' },

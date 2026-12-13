@@ -19,7 +19,7 @@ const SYSTEM = `你是一个面向中文读者的 AI 行业资讯编辑，负责
 keep（是否收录）：
 - 与 AI / 大模型 / AI 产品无关的内容 → false
 - 招聘、活动报名、纯营销软文、客户案例 → false
-- 软件版本更新里只有 bug 修复或很小改动 → false；有用户能感知的新功能 → true
+- 软件版本更新（Claude Code、Codex CLI、Gemini CLI 等的 release）：更新说明里有新增功能、新命令、新选项、新设置（Added / New / 新增 / 支持）→ keep=true，importance 给 2（小更新）；只有 bug 修复、性能改进，或更新说明为空、只有版本号 → false
 - community=true 的社区来源：只有实用技巧/教程，或明确提到厂商重置了用户额度时才收录，其余一律 false
 - 模型上架类（OpenRouter / Hugging Face）：主流厂商的新模型 → true；量化版、微调小变体、非文本主线的小工具 → false
 - categoryHint 为 status 的条目（官方状态页的故障记录）一律 keep=true

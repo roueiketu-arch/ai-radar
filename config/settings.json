@@ -78,5 +78,10 @@
     "resets": true,
     "maxPerRun": 6,
     "maxAgeHours": 48
+  },
+  "hot": {
+    "enabled": true,
+    "homeCount": 5,
+    "maxItems": 40
   }
 }

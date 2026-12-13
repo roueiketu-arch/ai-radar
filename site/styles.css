@@ -751,7 +751,9 @@ kbd { padding: 1px 6px; border-radius: 5px; border: 1px solid var(--line-2); fon
   /* 窄屏时右栏放到动态列表上面（列表是无限滚动，放下面就永远滚不到） */
   .side-col { position: static; order: -1; grid-template-columns: minmax(0, 1fr); align-items: start; }
   #trends, #vendors { display: none; } /* 趋势和活跃厂商：分类、厂商筛选里都有，窄屏省掉，让动态尽早出现 */
-  #digest .dg-toggle { display: inline-flex; }
+  #digest .dg-toggle, #hot .dg-toggle { display: inline-flex; }
+  #hot:not(.open) .hot-list { display: none; } /* 社区热议也默认折叠成一行 */
+  #hot:not(.open) .panel-head { margin-bottom: 0; }
   #digest:not(.open) .dg-intro, #digest:not(.open) .dg-list { display: none; } /* 精选默认折叠成一行 */
   #digest:not(.open) .panel-head { margin-bottom: 0; }
   .radar-page { grid-template-columns: minmax(0, 1fr); }
@@ -842,7 +844,8 @@ kbd { padding: 1px 6px; border-radius: 5px; border: 1px solid var(--line-2); fon
   .toast { bottom: calc(78px + env(safe-area-inset-bottom)); }
 }
 
-#digest .when-open, #digest.open .when-closed { display: none; }
+#digest .when-open, #digest.open .when-closed, #hot .when-open, #hot.open .when-closed { display: none; }
+#hot.open .when-open { display: inline; }
 #digest.open .when-open { display: inline; }
 
 /* 手机首页：额度三格只留产品名、距今多久、上次日期；服务状态压成一行三列；七天动态隐藏（雷达页有完整的） */
@@ -915,3 +918,28 @@ kbd { padding: 1px 6px; border-radius: 5px; border: 1px solid var(--line-2); fon
 .strip-key i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--card-c); margin-left: 6px; }
 .strip-key i.off { background: transparent; box-shadow: inset 0 0 0 1.5px var(--card-c); }
 .g-cell .g-tag { color: var(--accent-2); }
+
+/* ============ 社区热议 ============ */
+.hot-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.hot-item a { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "src main" "src metric"; gap: 2px 10px; padding: 8px 6px; border-radius: 10px; color: var(--text); text-decoration: none; }
+.hot-item a:hover { background: var(--panel-2); }
+.hot-src { grid-area: src; align-self: start; margin-top: 2px; box-sizing: border-box; min-width: 56px; padding: 2px 6px; border-radius: 6px; text-align: center; font: 700 10.5px/1.5 "SF Mono", ui-monospace, Menlo, Consolas, monospace; letter-spacing: 0.02em; color: var(--muted); border: 1px solid var(--line-2); }
+.hot-src.s-hn { color: #ff8a3d; border-color: color-mix(in srgb, #ff8a3d 45%, transparent); }
+.hot-src.s-v2ex { color: var(--text); }
+.hot-src.s-github { color: #a371f7; border-color: color-mix(in srgb, #a371f7 45%, transparent); }
+.hot-src.s-hf { color: #ffcc4d; border-color: color-mix(in srgb, #ffcc4d 45%, transparent); }
+.hot-main { grid-area: main; display: grid; gap: 2px; min-width: 0; }
+.hot-main b { font-size: 13.5px; font-weight: 600; line-height: 1.45; }
+.hot-main small { font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+.hot-item em { grid-area: metric; font: 600 11px/1.4 "SF Mono", ui-monospace, Menlo, Consolas, monospace; font-style: normal; color: var(--faint); }
+.hot-filter { margin-bottom: 12px; }
+.hot-filter button[aria-pressed="true"] { color: var(--bg); background: var(--text); }
+.hot-page .hot-item a { padding: 12px 10px; }
+.hot-page .hot-main b { font-size: 15px; }
+.hot-page .hot-item[hidden] { display: none; }
+/* 首页右栏：标题和说明各最多两行（AI 还没写中文标题时，GitHub 原标题带整段简介会很长） */
+#hot .hot-main b, #hot .hot-main small { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+
+/* 安静时的提示（列表顶部） */
+.quiet-note { margin: 0 0 6px; padding: 10px 14px; border-radius: 10px; border: 1px dashed var(--line-2); font-size: 13px; color: var(--muted); }
+.quiet-note a { color: var(--text); text-underline-offset: 3px; }
