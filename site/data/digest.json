@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T03:17:42.887Z",
-  "rangeStart": "2026-12-06T03:17:38.845Z",
-  "rangeEnd": "2026-12-13T03:17:38.845Z",
+  "generatedAt": "2026-12-13T15:47:46.661Z",
+  "rangeStart": "2026-12-06T15:47:40.877Z",
+  "rangeEnd": "2026-12-13T15:47:40.877Z",
   "total": 60,
-  "intro": "近期 AI 行业更新密集，OpenAI 发布旗舰模型 GPT-6.3 Astra，Google 推出全新图像及生物学模型，Anthropic 则聚焦于企业安全与智能体功能的持续演进。",
+  "intro": "本周 AI 领域动作频频。OpenAI 发布了旗舰模型 GPT-6.3 Astra；Google 则在模型生态和企业级应用上全线发力，推出了 AlphaFold 激酶模型及 Gemini Nano Banana 3 等工具；Anthropic 持续深耕 Agent 开发与企业合规功能，多方生态都在加速 AI 生产力布局。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,7 +15,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-11T19:00:00.000Z",
-      "why": "GPT-6.3 Astra 提升了多模态感知能力，直接利好高频使用 AI 的开发者与创作者。"
+      "why": "GPT-6.3 Astra 提升了多模态感知能力与 API 响应，并显著增加了用户配额，直接惠及开发者与重度用户。"
     },
     {
       "id": "deepmind-blog:59e896b56ef6",
@@ -26,7 +26,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-10T13:59:25.000Z",
-      "why": "AlphaFold Kinome 的发布拓展了 AI 在生物科学领域的边界，对科研工作者具有重大科研意义。"
+      "why": "AlphaFold Kinome 模型在分子生物学领域取得突破，为科学研究提供深度预测，是 AI 驱动基础科学的代表性成果。"
     },
     {
       "id": "gemini-changelog:December 8, 2026:6353270c1b2c",
@@ -37,7 +37,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-08T12:00:00.000Z",
-      "why": "Nano Banana 3 提供专业级图像编辑能力，丰富了开发者在创作流程中的多模态处理工具。"
+      "why": "Nano Banana 3 带来专业级图像编辑功能并全面可用，为创作者在 Gemini 生态内提供了更精细的图像生成与控制。"
     },
     {
       "id": "claude-code-releases:e66b1a06064a",
@@ -48,7 +48,7 @@
       "category": "feature",
       "importance": 4,
       "publishedAt": "2026-12-10T22:04:55.000Z",
-      "why": "Claude Code v2.1.345 优化了工作流与企业身份支持，切实提升了开发者编程辅助体验。"
+      "why": "Claude Code 持续迭代，增强了企业集成与工作流恢复功能，极大优化了开发者使用 AI 辅助编码的效率与体验。"
     },
     {
       "id": "gemini-changelog:December 11, 2026:3d23a2aff070",
@@ -59,7 +59,7 @@
       "category": "feature",
       "importance": 4,
       "publishedAt": "2026-12-11T12:00:00.000Z",
-      "why": "Prompt 缓存计费调整直接影响 API 成本，开发者需重新评估长期调用策略的费用支出。"
+      "why": "Gemini 4 调整 Prompt 缓存计费规则，对依赖长上下文构建 Agent 的开发者而言，成本预测与合规性管理至关重要。"
     }
   ]
 }
