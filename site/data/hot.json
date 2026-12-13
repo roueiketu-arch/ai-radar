@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-13T19:17:39.541Z",
+  "updatedAt": "2026-12-13T19:47:49.195Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 6
+      "count": 8
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50869544",
       "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
       "metric": {
-        "up": 200,
-        "comments": 161
+        "up": 202,
+        "comments": 163
       },
       "heat": 1,
       "publishedAt": "2026-12-12T21:00:02.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1323,
-        "total": 211686
+        "total": 211717
       },
       "heat": 1,
-      "publishedAt": "2026-12-13T19:17:39.541Z"
+      "publishedAt": "2026-12-13T19:47:49.195Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9187,
-        "trend": 2219
+        "likes": 9195,
+        "trend": 2208
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1067,
-        "total": 38799
+        "total": 38824
       },
       "heat": 0.807,
-      "publishedAt": "2026-12-13T19:17:39.541Z"
+      "publishedAt": "2026-12-13T19:47:49.195Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 835,
-        "total": 86877
+        "total": 86888
       },
       "heat": 0.631,
-      "publishedAt": "2026-12-13T19:17:39.541Z"
+      "publishedAt": "2026-12-13T19:47:49.195Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 606,
-        "total": 94024
+        "total": 94039
       },
       "heat": 0.458,
-      "publishedAt": "2026-12-13T19:17:39.541Z"
+      "publishedAt": "2026-12-13T19:47:49.195Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 579,
-        "total": 271545
+        "total": 271548
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-13T19:17:39.541Z"
+      "publishedAt": "2026-12-13T19:47:49.195Z"
     },
     {
       "id": "hn:50869666",
@@ -152,7 +152,7 @@
         "up": 68,
         "comments": 72
       },
-      "heat": 0.406,
+      "heat": 0.402,
       "publishedAt": "2026-12-12T21:12:15.000Z"
     },
     {
@@ -166,10 +166,10 @@
       "url": "https://news.ycombinator.com/item?id=50876782",
       "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "up": 136,
-        "comments": 25
+        "up": 153,
+        "comments": 29
       },
-      "heat": 0.356,
+      "heat": 0.4,
       "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
@@ -183,10 +183,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 975,
-        "trend": 747
+        "likes": 981,
+        "trend": 748
       },
-      "heat": 0.337,
+      "heat": 0.339,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -233,7 +233,7 @@
       "link": "",
       "metric": {
         "up": 36,
-        "comments": 59
+        "comments": 60
       },
       "heat": 0.295,
       "publishedAt": "2026-12-13T14:22:07.000Z"
@@ -249,11 +249,28 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 937,
+        "likes": 938,
         "trend": 637
       },
-      "heat": 0.287,
+      "heat": 0.288,
       "publishedAt": "2026-12-04T16:26:20.000Z"
+    },
+    {
+      "id": "hn:50879862",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "titleZh": "AI 正在以每 15 天生成一个互联网内容总量级的速度扩张",
+      "why": "研究指出 AI 内容生产速度惊人，引发了关于互联网生态及数据质量的广泛讨论。",
+      "url": "https://news.ycombinator.com/item?id=50879862",
+      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "metric": {
+        "up": 50,
+        "comments": 48
+      },
+      "heat": 0.277,
+      "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -266,10 +283,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1278,
-        "trend": 568
+        "likes": 1288,
+        "trend": 570
       },
-      "heat": 0.256,
+      "heat": 0.258,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -283,10 +300,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 543,
-        "trend": 485
+        "likes": 549,
+        "trend": 488
       },
-      "heat": 0.219,
+      "heat": 0.221,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -300,8 +317,8 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3222,
-        "trend": 444
+        "likes": 3224,
+        "trend": 442
       },
       "heat": 0.2,
       "publishedAt": "2026-11-25T03:40:42.000Z"
@@ -320,8 +337,25 @@
         "up": 57,
         "comments": 21
       },
-      "heat": 0.19,
+      "heat": 0.188,
       "publishedAt": "2026-12-12T21:12:56.000Z"
+    },
+    {
+      "id": "hn:50879674",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "titleZh": "警惕 AI Hulud：针对 AI 智能体的恶意攻击活动正在蔓延",
+      "why": "安全专家发现有针对 AI Agent 的恶意活动，社区正关注 AI 应用的安全防护挑战。",
+      "url": "https://news.ycombinator.com/item?id=50879674",
+      "link": "https://www.air.security/blog-posts/ai-hulud",
+      "metric": {
+        "up": 46,
+        "comments": 21
+      },
+      "heat": 0.167,
+      "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
       "id": "hf:model:GensPI/Vidu-S3",
@@ -334,10 +368,10 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 635,
+        "likes": 638,
         "trend": 353
       },
-      "heat": 0.159,
+      "heat": 0.16,
       "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
@@ -351,10 +385,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 377,
-        "trend": 351
+        "likes": 381,
+        "trend": 353
       },
-      "heat": 0.158,
+      "heat": 0.16,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -369,10 +403,10 @@
       "link": "",
       "metric": {
         "stars": 193,
-        "total": 40110
+        "total": 40112
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-13T19:17:39.541Z"
+      "publishedAt": "2026-12-13T19:47:49.195Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -385,7 +419,7 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15438,
+        "likes": 15443,
         "trend": 292
       },
       "heat": 0.132,
@@ -402,8 +436,8 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "link": "",
       "metric": {
-        "likes": 3108,
-        "trend": 283
+        "likes": 3110,
+        "trend": 282
       },
       "heat": 0.128,
       "publishedAt": "2026-11-23T19:59:25.000Z"
@@ -419,10 +453,10 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 416,
+        "likes": 417,
         "trend": 262
       },
-      "heat": 0.118,
+      "heat": 0.119,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -436,10 +470,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
       "link": "",
       "metric": {
-        "likes": 497,
+        "likes": 503,
         "trend": 253
       },
-      "heat": 0.114,
+      "heat": 0.115,
       "publishedAt": "2026-12-04T16:26:26.000Z"
     },
     {
@@ -453,10 +487,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 256,
-        "trend": 246
+        "likes": 260,
+        "trend": 248
       },
-      "heat": 0.111,
+      "heat": 0.112,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -473,7 +507,7 @@
         "likes": 945,
         "trend": 245
       },
-      "heat": 0.11,
+      "heat": 0.111,
       "publishedAt": "2026-12-04T05:44:10.000Z"
     },
     {
@@ -487,10 +521,10 @@
       "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
       "link": "",
       "metric": {
-        "likes": 729,
-        "trend": 219
+        "likes": 733,
+        "trend": 217
       },
-      "heat": 0.099,
+      "heat": 0.098,
       "publishedAt": "2026-12-04T10:01:59.000Z"
     },
     {
@@ -521,10 +555,10 @@
       "link": "",
       "metric": {
         "stars": 78,
-        "total": 53289
+        "total": 53300
       },
       "heat": 0.059,
-      "publishedAt": "2026-12-13T19:17:39.541Z"
+      "publishedAt": "2026-12-13T19:47:49.195Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -538,10 +572,10 @@
       "link": "",
       "metric": {
         "stars": 65,
-        "total": 49004
+        "total": 49011
       },
       "heat": 0.049,
-      "publishedAt": "2026-12-13T19:17:39.541Z"
+      "publishedAt": "2026-12-13T19:47:49.195Z"
     },
     {
       "id": "v2ex:1264082",
@@ -571,10 +605,10 @@
       "link": "",
       "metric": {
         "stars": 27,
-        "total": 10232
+        "total": 10239
       },
       "heat": 0.02,
-      "publishedAt": "2026-12-13T19:17:39.541Z"
+      "publishedAt": "2026-12-13T19:47:49.195Z"
     },
     {
       "id": "v2ex:1264351",
