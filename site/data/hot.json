@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T22:17:38.284Z",
+  "updatedAt": "2026-12-13T22:21:10.389Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 236,
-        "comments": 194
+        "up": 237,
+        "comments": 195
       },
       "heat": 1,
       "publishedAt": "2026-12-13T19:06:06.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1323,
-        "total": 211833
+        "total": 211837
       },
       "heat": 1,
-      "publishedAt": "2026-12-13T22:17:38.284Z"
+      "publishedAt": "2026-12-13T22:21:10.389Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1067,
-        "total": 38953
+        "total": 38954
       },
       "heat": 0.807,
-      "publishedAt": "2026-12-13T22:17:38.284Z"
+      "publishedAt": "2026-12-13T22:21:10.389Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 835,
-        "total": 86971
+        "total": 86972
       },
       "heat": 0.631,
-      "publishedAt": "2026-12-13T22:17:38.284Z"
+      "publishedAt": "2026-12-13T22:21:10.389Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 606,
-        "total": 94098
+        "total": 94100
       },
       "heat": 0.458,
-      "publishedAt": "2026-12-13T22:17:38.284Z"
+      "publishedAt": "2026-12-13T22:21:10.389Z"
     },
     {
       "id": "hn:50876782",
@@ -135,7 +135,7 @@
         "up": 208,
         "comments": 37
       },
-      "heat": 0.452,
+      "heat": 0.45,
       "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
@@ -153,7 +153,7 @@
         "total": 271617
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-13T22:17:38.284Z"
+      "publishedAt": "2026-12-13T22:21:10.389Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -235,7 +235,7 @@
         "up": 38,
         "comments": 67
       },
-      "heat": 0.276,
+      "heat": 0.274,
       "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
@@ -252,7 +252,7 @@
         "up": 83,
         "comments": 42
       },
-      "heat": 0.268,
+      "heat": 0.266,
       "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
@@ -266,7 +266,7 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1330,
+        "likes": 1331,
         "trend": 573
       },
       "heat": 0.262,
@@ -283,7 +283,7 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 573,
+        "likes": 574,
         "trend": 501
       },
       "heat": 0.229,
@@ -352,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 193,
-        "total": 40150
+        "total": 40151
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-13T22:17:38.284Z"
+      "publishedAt": "2026-12-13T22:21:10.389Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -402,11 +402,28 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 431,
-        "trend": 266
+        "likes": 432,
+        "trend": 267
       },
-      "heat": 0.121,
+      "heat": 0.122,
       "publishedAt": "2026-12-07T16:20:48.000Z"
+    },
+    {
+      "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "thinkingmachines/Inkling-2-Mini-Base（image-text-to-text）",
+      "titleZh": "Inkling-2-Mini-Base 多模态模型",
+      "why": "Thinking Machines 推出的轻量级图文处理模型。",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "link": "",
+      "metric": {
+        "likes": 280,
+        "trend": 254
+      },
+      "heat": 0.116,
+      "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0-nano",
@@ -424,23 +441,6 @@
       },
       "heat": 0.115,
       "publishedAt": "2026-12-04T16:26:26.000Z"
-    },
-    {
-      "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "thinkingmachines/Inkling-2-Mini-Base（image-text-to-text）",
-      "titleZh": "Inkling-2-Mini-Base 多模态模型",
-      "why": "Thinking Machines 推出的轻量级图文处理模型。",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
-      "link": "",
-      "metric": {
-        "likes": 279,
-        "trend": 253
-      },
-      "heat": 0.115,
-      "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
       "id": "hf:model:strata-engine/Qwen4-35B-A3B-Strata",
@@ -504,10 +504,10 @@
       "link": "",
       "metric": {
         "stars": 78,
-        "total": 53348
+        "total": 53351
       },
       "heat": 0.059,
-      "publishedAt": "2026-12-13T22:17:38.284Z"
+      "publishedAt": "2026-12-13T22:21:10.389Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -524,7 +524,7 @@
         "total": 49040
       },
       "heat": 0.049,
-      "publishedAt": "2026-12-13T22:17:38.284Z"
+      "publishedAt": "2026-12-13T22:21:10.389Z"
     },
     {
       "id": "v2ex:1264082",
@@ -557,7 +557,7 @@
         "total": 10265
       },
       "heat": 0.02,
-      "publishedAt": "2026-12-13T22:17:38.284Z"
+      "publishedAt": "2026-12-13T22:21:10.389Z"
     },
     {
       "id": "v2ex:1264351",
