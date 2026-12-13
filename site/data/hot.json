@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:47:49.195Z",
+  "updatedAt": "2026-12-13T20:17:39.473Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -31,7 +31,7 @@
       "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
       "metric": {
         "up": 202,
-        "comments": 163
+        "comments": 164
       },
       "heat": 1,
       "publishedAt": "2026-12-12T21:00:02.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1323,
-        "total": 211717
+        "total": 211737
       },
       "heat": 1,
-      "publishedAt": "2026-12-13T19:47:49.195Z"
+      "publishedAt": "2026-12-13T20:17:39.473Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9195,
-        "trend": 2208
+        "likes": 9206,
+        "trend": 2202
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1067,
-        "total": 38824
+        "total": 38852
       },
       "heat": 0.807,
-      "publishedAt": "2026-12-13T19:47:49.195Z"
+      "publishedAt": "2026-12-13T20:17:39.473Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -99,10 +99,27 @@
       "link": "",
       "metric": {
         "stars": 835,
-        "total": 86888
+        "total": 86898
       },
       "heat": 0.631,
-      "publishedAt": "2026-12-13T19:47:49.195Z"
+      "publishedAt": "2026-12-13T20:17:39.473Z"
+    },
+    {
+      "id": "hn:50879862",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "titleZh": "AI 正在以每 15 天生成一个互联网内容总量级的速度扩张",
+      "why": "研究指出 AI 内容生产速度惊人，引发了关于互联网生态及数据质量的广泛讨论。",
+      "url": "https://news.ycombinator.com/item?id=50879862",
+      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "metric": {
+        "up": 91,
+        "comments": 89
+      },
+      "heat": 0.508,
+      "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -116,10 +133,27 @@
       "link": "",
       "metric": {
         "stars": 606,
-        "total": 94039
+        "total": 94051
       },
       "heat": 0.458,
-      "publishedAt": "2026-12-13T19:47:49.195Z"
+      "publishedAt": "2026-12-13T20:17:39.473Z"
+    },
+    {
+      "id": "hn:50876782",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "titleZh": "利用 BitTorrent 协议进行开源模型分发",
+      "why": "开发者讨论通过种子文件方式分发权重模型，以解决大模型下载和验证的便捷性。",
+      "url": "https://news.ycombinator.com/item?id=50876782",
+      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "metric": {
+        "up": 172,
+        "comments": 31
+      },
+      "heat": 0.442,
+      "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -133,10 +167,10 @@
       "link": "",
       "metric": {
         "stars": 579,
-        "total": 271548
+        "total": 271566
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-13T19:47:49.195Z"
+      "publishedAt": "2026-12-13T20:17:39.473Z"
     },
     {
       "id": "hn:50869666",
@@ -152,25 +186,8 @@
         "up": 68,
         "comments": 72
       },
-      "heat": 0.402,
-      "publishedAt": "2026-12-12T21:12:15.000Z"
-    },
-    {
-      "id": "hn:50876782",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "titleZh": "利用 BitTorrent 协议进行开源模型分发",
-      "why": "开发者讨论通过种子文件方式分发权重模型，以解决大模型下载和验证的便捷性。",
-      "url": "https://news.ycombinator.com/item?id=50876782",
-      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "metric": {
-        "up": 153,
-        "comments": 29
-      },
       "heat": 0.4,
-      "publishedAt": "2026-12-13T14:26:20.000Z"
+      "publishedAt": "2026-12-12T21:12:15.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -183,10 +200,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 981,
-        "trend": 748
+        "likes": 984,
+        "trend": 749
       },
-      "heat": 0.339,
+      "heat": 0.34,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -206,6 +223,23 @@
       "publishedAt": "2026-12-13T06:44:28.000Z"
     },
     {
+      "id": "hn:50876719",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Has anyone written a complex software system with Claude?",
+      "titleZh": "用 Claude 开发复杂软件系统是否靠谱？",
+      "why": "网友讨论 Claude 在编写复杂系统时的能力表现，质疑其幻觉问题是否影响代码准确性。",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "link": "",
+      "metric": {
+        "up": 36,
+        "comments": 61
+      },
+      "heat": 0.298,
+      "publishedAt": "2026-12-13T14:22:07.000Z"
+    },
+    {
       "id": "v2ex:1264338",
       "src": "v2ex",
       "source": "V2EX",
@@ -222,23 +256,6 @@
       "publishedAt": "2026-12-13T12:37:13.000Z"
     },
     {
-      "id": "hn:50876719",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Has anyone written a complex software system with Claude?",
-      "titleZh": "用 Claude 开发复杂软件系统是否靠谱？",
-      "why": "网友讨论 Claude 在编写复杂系统时的能力表现，质疑其幻觉问题是否影响代码准确性。",
-      "url": "https://news.ycombinator.com/item?id=50876719",
-      "link": "",
-      "metric": {
-        "up": 36,
-        "comments": 60
-      },
-      "heat": 0.295,
-      "publishedAt": "2026-12-13T14:22:07.000Z"
-    },
-    {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
       "src": "hf",
       "source": "Hugging Face",
@@ -249,28 +266,11 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 938,
+        "likes": 940,
         "trend": 637
       },
-      "heat": 0.288,
+      "heat": 0.289,
       "publishedAt": "2026-12-04T16:26:20.000Z"
-    },
-    {
-      "id": "hn:50879862",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "titleZh": "AI 正在以每 15 天生成一个互联网内容总量级的速度扩张",
-      "why": "研究指出 AI 内容生产速度惊人，引发了关于互联网生态及数据质量的广泛讨论。",
-      "url": "https://news.ycombinator.com/item?id=50879862",
-      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "metric": {
-        "up": 50,
-        "comments": 48
-      },
-      "heat": 0.277,
-      "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -283,10 +283,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1288,
+        "likes": 1293,
         "trend": 570
       },
-      "heat": 0.258,
+      "heat": 0.259,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -300,10 +300,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 549,
-        "trend": 488
+        "likes": 554,
+        "trend": 490
       },
-      "heat": 0.221,
+      "heat": 0.223,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -317,11 +317,28 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3224,
-        "trend": 442
+        "likes": 3228,
+        "trend": 440
       },
       "heat": 0.2,
       "publishedAt": "2026-11-25T03:40:42.000Z"
+    },
+    {
+      "id": "hn:50879674",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "titleZh": "警惕 AI Hulud：针对 AI 智能体的恶意攻击活动正在蔓延",
+      "why": "安全专家发现有针对 AI Agent 的恶意活动，社区正关注 AI 应用的安全防护挑战。",
+      "url": "https://news.ycombinator.com/item?id=50879674",
+      "link": "https://www.air.security/blog-posts/ai-hulud",
+      "metric": {
+        "up": 54,
+        "comments": 25
+      },
+      "heat": 0.196,
+      "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
       "id": "hn:50869673",
@@ -337,42 +354,8 @@
         "up": 57,
         "comments": 21
       },
-      "heat": 0.188,
+      "heat": 0.187,
       "publishedAt": "2026-12-12T21:12:56.000Z"
-    },
-    {
-      "id": "hn:50879674",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "titleZh": "警惕 AI Hulud：针对 AI 智能体的恶意攻击活动正在蔓延",
-      "why": "安全专家发现有针对 AI Agent 的恶意活动，社区正关注 AI 应用的安全防护挑战。",
-      "url": "https://news.ycombinator.com/item?id=50879674",
-      "link": "https://www.air.security/blog-posts/ai-hulud",
-      "metric": {
-        "up": 46,
-        "comments": 21
-      },
-      "heat": 0.167,
-      "publishedAt": "2026-12-13T18:47:49.000Z"
-    },
-    {
-      "id": "hf:model:GensPI/Vidu-S3",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "GensPI/Vidu-S3（image-to-video）",
-      "titleZh": "Vidu-S3 视频生成模型",
-      "why": "GensPI 推出的图生视频模型，在社区引发热议。",
-      "url": "https://huggingface.co/GensPI/Vidu-S3",
-      "link": "",
-      "metric": {
-        "likes": 638,
-        "trend": 353
-      },
-      "heat": 0.16,
-      "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -385,11 +368,28 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 381,
+        "likes": 387,
+        "trend": 356
+      },
+      "heat": 0.162,
+      "publishedAt": "2026-12-07T18:55:29.000Z"
+    },
+    {
+      "id": "hf:model:GensPI/Vidu-S3",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "GensPI/Vidu-S3（image-to-video）",
+      "titleZh": "Vidu-S3 视频生成模型",
+      "why": "GensPI 推出的图生视频模型，在社区引发热议。",
+      "url": "https://huggingface.co/GensPI/Vidu-S3",
+      "link": "",
+      "metric": {
+        "likes": 641,
         "trend": 353
       },
       "heat": 0.16,
-      "publishedAt": "2026-12-07T18:55:29.000Z"
+      "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
       "id": "github:alexsjones/llmfit",
@@ -403,10 +403,10 @@
       "link": "",
       "metric": {
         "stars": 193,
-        "total": 40112
+        "total": 40120
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-13T19:47:49.195Z"
+      "publishedAt": "2026-12-13T20:17:39.473Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -419,10 +419,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15443,
-        "trend": 292
+        "likes": 15446,
+        "trend": 293
       },
-      "heat": 0.132,
+      "heat": 0.133,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -436,7 +436,7 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "link": "",
       "metric": {
-        "likes": 3110,
+        "likes": 3113,
         "trend": 282
       },
       "heat": 0.128,
@@ -453,10 +453,10 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 417,
-        "trend": 262
+        "likes": 422,
+        "trend": 264
       },
-      "heat": 0.119,
+      "heat": 0.12,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -470,7 +470,7 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
       "link": "",
       "metric": {
-        "likes": 503,
+        "likes": 506,
         "trend": 253
       },
       "heat": 0.115,
@@ -487,10 +487,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 260,
-        "trend": 248
+        "likes": 265,
+        "trend": 249
       },
-      "heat": 0.112,
+      "heat": 0.113,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -504,7 +504,7 @@
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
       "link": "",
       "metric": {
-        "likes": 945,
+        "likes": 948,
         "trend": 245
       },
       "heat": 0.111,
@@ -521,10 +521,10 @@
       "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
       "link": "",
       "metric": {
-        "likes": 733,
-        "trend": 217
+        "likes": 735,
+        "trend": 218
       },
-      "heat": 0.098,
+      "heat": 0.099,
       "publishedAt": "2026-12-04T10:01:59.000Z"
     },
     {
@@ -555,10 +555,10 @@
       "link": "",
       "metric": {
         "stars": 78,
-        "total": 53300
+        "total": 53307
       },
       "heat": 0.059,
-      "publishedAt": "2026-12-13T19:47:49.195Z"
+      "publishedAt": "2026-12-13T20:17:39.473Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -572,10 +572,10 @@
       "link": "",
       "metric": {
         "stars": 65,
-        "total": 49011
+        "total": 49021
       },
       "heat": 0.049,
-      "publishedAt": "2026-12-13T19:47:49.195Z"
+      "publishedAt": "2026-12-13T20:17:39.473Z"
     },
     {
       "id": "v2ex:1264082",
@@ -605,10 +605,10 @@
       "link": "",
       "metric": {
         "stars": 27,
-        "total": 10239
+        "total": 10243
       },
       "heat": 0.02,
-      "publishedAt": "2026-12-13T19:47:49.195Z"
+      "publishedAt": "2026-12-13T20:17:39.473Z"
     },
     {
       "id": "v2ex:1264351",
