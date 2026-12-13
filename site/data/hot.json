@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:47:40.877Z",
+  "updatedAt": "2026-12-13T16:17:39.572Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 15
+      "count": 16
     },
     "github": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=50869544",
       "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
       "metric": {
-        "up": 195,
+        "up": 196,
         "comments": 160
       },
       "heat": 1,
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1323,
-        "total": 211460
+        "total": 211499
       },
       "heat": 1,
-      "publishedAt": "2026-12-13T15:47:40.877Z"
+      "publishedAt": "2026-12-13T16:17:39.572Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9133,
-        "trend": 2256
+        "likes": 9136,
+        "trend": 2240
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1067,
-        "total": 38618
+        "total": 38650
       },
       "heat": 0.807,
-      "publishedAt": "2026-12-13T15:47:40.877Z"
+      "publishedAt": "2026-12-13T16:17:39.572Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 835,
-        "total": 86758
+        "total": 86781
       },
       "heat": 0.631,
-      "publishedAt": "2026-12-13T15:47:40.877Z"
+      "publishedAt": "2026-12-13T16:17:39.572Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 606,
-        "total": 93916
+        "total": 93935
       },
       "heat": 0.458,
-      "publishedAt": "2026-12-13T15:47:40.877Z"
+      "publishedAt": "2026-12-13T16:17:39.572Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 579,
-        "total": 271472
+        "total": 271487
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-13T15:47:40.877Z"
+      "publishedAt": "2026-12-13T16:17:39.572Z"
     },
     {
       "id": "hn:50869666",
@@ -152,7 +152,7 @@
         "up": 68,
         "comments": 72
       },
-      "heat": 0.412,
+      "heat": 0.411,
       "publishedAt": "2026-12-12T21:12:15.000Z"
     },
     {
@@ -166,11 +166,27 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 960,
-        "trend": 735
+        "likes": 964,
+        "trend": 738
       },
-      "heat": 0.326,
+      "heat": 0.329,
       "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "v2ex:1264283",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "为什么全是讨论 gpt 没有 Claude",
+      "titleZh": "Claude 相比 ChatGPT 的使用价值与讨论热度",
+      "why": "用户讨论为何社区热衷于 ChatGPT 而忽略了 Claude 的实际可用性。",
+      "url": "https://www.v2ex.com/t/1264283",
+      "link": "",
+      "metric": {
+        "comments": 23
+      },
+      "heat": 0.304,
+      "publishedAt": "2026-12-13T06:44:28.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -183,10 +199,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 933,
-        "trend": 635
+        "likes": 934,
+        "trend": 636
       },
-      "heat": 0.281,
+      "heat": 0.284,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -200,11 +216,28 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1238,
-        "trend": 558
+        "likes": 1239,
+        "trend": 559
       },
-      "heat": 0.247,
+      "heat": 0.25,
       "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 520,
+        "trend": 464
+      },
+      "heat": 0.207,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hf:model:baidu/Unlimited-SVG",
@@ -218,27 +251,10 @@
       "link": "",
       "metric": {
         "likes": 3217,
-        "trend": 465
+        "trend": 462
       },
       "heat": 0.206,
       "publishedAt": "2026-11-25T03:40:42.000Z"
-    },
-    {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 518,
-        "trend": 462
-      },
-      "heat": 0.205,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hn:50868221",
@@ -251,10 +267,10 @@
       "url": "https://news.ycombinator.com/item?id=50868221",
       "link": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
       "metric": {
-        "up": 63,
+        "up": 65,
         "comments": 18
       },
-      "heat": 0.192,
+      "heat": 0.196,
       "publishedAt": "2026-12-12T18:44:52.000Z"
     },
     {
@@ -288,7 +304,7 @@
         "likes": 631,
         "trend": 351
       },
-      "heat": 0.156,
+      "heat": 0.157,
       "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
@@ -302,10 +318,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 361,
-        "trend": 336
+        "likes": 366,
+        "trend": 341
       },
-      "heat": 0.149,
+      "heat": 0.152,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -320,10 +336,27 @@
       "link": "",
       "metric": {
         "stars": 193,
-        "total": 40056
+        "total": 40065
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-13T15:47:40.877Z"
+      "publishedAt": "2026-12-13T16:17:39.572Z"
+    },
+    {
+      "id": "hf:model:Lightricks/LTX-2.5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Lightricks/LTX-2.5（image-to-video）",
+      "titleZh": "LTX-2.5 视频生成模型爆火",
+      "why": "近期 Hugging Face 上最热门的视频生成模型，下载量极高。",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "link": "",
+      "metric": {
+        "likes": 15418,
+        "trend": 296
+      },
+      "heat": 0.132,
+      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "hf:model:Amazon-FMR/Ergo",
@@ -337,27 +370,10 @@
       "link": "",
       "metric": {
         "likes": 3105,
-        "trend": 297
+        "trend": 295
       },
       "heat": 0.132,
       "publishedAt": "2026-11-23T19:59:25.000Z"
-    },
-    {
-      "id": "hf:model:Lightricks/LTX-2.5",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Lightricks/LTX-2.5（image-to-video）",
-      "titleZh": "LTX-2.5 视频生成模型爆火",
-      "why": "近期 Hugging Face 上最热门的视频生成模型，下载量极高。",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "link": "",
-      "metric": {
-        "likes": 15416,
-        "trend": 296
-      },
-      "heat": 0.131,
-      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -373,7 +389,7 @@
         "likes": 414,
         "trend": 261
       },
-      "heat": 0.116,
+      "heat": 0.117,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -390,7 +406,7 @@
         "likes": 489,
         "trend": 249
       },
-      "heat": 0.11,
+      "heat": 0.111,
       "publishedAt": "2026-12-04T16:26:26.000Z"
     },
     {
@@ -404,7 +420,7 @@
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
       "link": "",
       "metric": {
-        "likes": 938,
+        "likes": 939,
         "trend": 245
       },
       "heat": 0.109,
@@ -421,10 +437,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 245,
-        "trend": 236
+        "likes": 247,
+        "trend": 238
       },
-      "heat": 0.105,
+      "heat": 0.106,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -438,10 +454,10 @@
       "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
       "link": "",
       "metric": {
-        "likes": 722,
-        "trend": 221
+        "likes": 723,
+        "trend": 222
       },
-      "heat": 0.098,
+      "heat": 0.099,
       "publishedAt": "2026-12-04T10:01:59.000Z"
     },
     {
@@ -456,10 +472,10 @@
       "link": "",
       "metric": {
         "stars": 78,
-        "total": 53202
+        "total": 53211
       },
       "heat": 0.059,
-      "publishedAt": "2026-12-13T15:47:40.877Z"
+      "publishedAt": "2026-12-13T16:17:39.572Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -473,10 +489,10 @@
       "link": "",
       "metric": {
         "stars": 65,
-        "total": 48940
+        "total": 48954
       },
       "heat": 0.049,
-      "publishedAt": "2026-12-13T15:47:40.877Z"
+      "publishedAt": "2026-12-13T16:17:39.572Z"
     },
     {
       "id": "v2ex:1264082",
@@ -491,7 +507,7 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.041,
+      "heat": 0.04,
       "publishedAt": "2026-12-12T03:53:59.000Z"
     },
     {
@@ -506,10 +522,10 @@
       "link": "",
       "metric": {
         "stars": 27,
-        "total": 10191
+        "total": 10200
       },
       "heat": 0.02,
-      "publishedAt": "2026-12-13T15:47:40.877Z"
+      "publishedAt": "2026-12-13T16:17:39.572Z"
     },
     {
       "id": "v2ex:1264351",
