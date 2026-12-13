@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:47:39.488Z",
+  "updatedAt": "2026-12-13T22:17:38.284Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
@@ -88,23 +88,17 @@
           "url": "https://status.claude.com/incidents/qrpz8k79qm7x",
           "publishedAt": "2026-11-14T04:23:05.000Z",
           "resolved": true
-        },
-        {
-          "title": "Elevated errors affecting the Microsoft 365 connector",
-          "url": "https://status.claude.com/incidents/sqn3fg1l96dl",
-          "publishedAt": "2026-11-13T21:49:44.000Z",
-          "resolved": true
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-13T21:47:39.488Z"
+      "fetchedAt": "2026-12-13T22:17:38.284Z"
     },
     "Google": {
       "name": "Google（Gemini）",
       "page": "https://aistudio.google.com/status",
       "items": [],
       "filtered": true,
-      "fetchedAt": "2026-12-13T21:47:39.488Z"
+      "fetchedAt": "2026-12-13T22:17:38.284Z"
     },
     "OpenAI": {
       "name": "OpenAI 状态页",
@@ -113,7 +107,7 @@
         {
           "title": "Elevated error rates in ChatGPT, Codex",
           "url": "https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R",
-          "publishedAt": "2026-12-13T21:43:07.000Z",
+          "publishedAt": "2026-12-13T21:56:13.000Z",
           "resolved": false
         },
         {
@@ -250,7 +244,7 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-13T21:47:39.488Z"
+      "fetchedAt": "2026-12-13T22:17:38.284Z"
     }
   }
 }
