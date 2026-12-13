@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T14:47:09.083Z",
+  "updatedAt": "2026-12-13T14:50:09.252Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -25,8 +25,8 @@
       "source": "Hacker News",
       "kind": "discussion",
       "title": "OpenAI reportedly sees major revenue slowdown",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "OpenAI营收增长出现明显放缓",
+      "why": "报道称OpenAI业务增长放缓，引发业界对其商业模式的讨论。",
       "url": "https://news.ycombinator.com/item?id=50869544",
       "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
       "metric": {
@@ -37,37 +37,21 @@
       "publishedAt": "2026-12-12T21:00:02.000Z"
     },
     {
-      "id": "v2ex:1264250",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "[AIask]GPT-6.3 Astra，真的猛，一天调用量好几个 B。还好，倍率只有 0.013x，压力不大。",
-      "titleZh": "",
-      "why": "",
-      "url": "https://www.v2ex.com/t/1264250",
-      "link": "",
-      "metric": {
-        "comments": 103
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-13T03:37:53.000Z"
-    },
-    {
       "id": "github:dietrichgebert/ponytail",
       "src": "github",
       "source": "GitHub 趋势",
       "kind": "repo",
       "title": "DietrichGebert/ponytail：Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "开源项目ponytail：让AI代理像懒惰的高级工程师一样思考",
+      "why": "通过反直觉优化思路提升AI编程效率，受到开发者关注。",
       "url": "https://github.com/DietrichGebert/ponytail",
       "link": "",
       "metric": {
         "stars": 1323,
-        "total": 211406
+        "total": 211407
       },
       "heat": 1,
-      "publishedAt": "2026-12-13T14:47:09.083Z"
+      "publishedAt": "2026-12-13T14:50:09.252Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -75,13 +59,13 @@
       "source": "Hugging Face",
       "kind": "model",
       "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
         "likes": 9112,
-        "trend": 2265
+        "trend": 2263
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -92,16 +76,16 @@
       "source": "GitHub 趋势",
       "kind": "repo",
       "title": "mksglu/context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "开源插件context-mode：极大减少AI编程代理的上下文占用",
+      "why": "针对AI编程代理的痛点提供优化方案，有效降低上下文开销。",
       "url": "https://github.com/mksglu/context-mode",
       "link": "",
       "metric": {
         "stars": 1067,
-        "total": 38563
+        "total": 38568
       },
       "heat": 0.807,
-      "publishedAt": "2026-12-13T14:47:09.083Z"
+      "publishedAt": "2026-12-13T14:50:09.252Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -109,33 +93,16 @@
       "source": "GitHub 趋势",
       "kind": "repo",
       "title": "cloudflare/security-audit-skill：A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "Cloudflare发布安全审计编程代理插件",
+      "why": "大厂开源AI安全工具，增强AI审计代码的准确性。",
       "url": "https://github.com/cloudflare/security-audit-skill",
       "link": "",
       "metric": {
         "stars": 835,
-        "total": 86727
+        "total": 86730
       },
       "heat": 0.631,
-      "publishedAt": "2026-12-13T14:47:09.083Z"
-    },
-    {
-      "id": "hn:50869920",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-      "titleZh": "",
-      "why": "",
-      "url": "https://news.ycombinator.com/item?id=50869920",
-      "link": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-      "metric": {
-        "up": 120,
-        "comments": 82
-      },
-      "heat": 0.563,
-      "publishedAt": "2026-12-12T21:35:37.000Z"
+      "publishedAt": "2026-12-13T14:50:09.252Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -143,8 +110,8 @@
       "source": "GitHub 趋势",
       "kind": "repo",
       "title": "koala73/worldmonitor：Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "开源项目worldmonitor：实时全球情报监控仪表盘",
+      "why": "结合AI进行情报处理和数据监控的开源项目。",
       "url": "https://github.com/koala73/worldmonitor",
       "link": "",
       "metric": {
@@ -152,7 +119,7 @@
         "total": 93886
       },
       "heat": 0.458,
-      "publishedAt": "2026-12-13T14:47:09.083Z"
+      "publishedAt": "2026-12-13T14:50:09.252Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -160,32 +127,16 @@
       "source": "GitHub 趋势",
       "kind": "repo",
       "title": "NousResearch/hermes-agent：The agent that grows with you",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "NousResearch开源hermes-agent",
+      "why": "知名模型厂商发布的可持续成长AI代理框架。",
       "url": "https://github.com/NousResearch/hermes-agent",
       "link": "",
       "metric": {
         "stars": 579,
-        "total": 271443
+        "total": 271444
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-13T14:47:09.083Z"
-    },
-    {
-      "id": "v2ex:1264237",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "gpt 6.3 astra ultra 未能解决我的项目问题，花了一天 10-20 小时高强度使用未果，换 gemini 不到 1 小时完美解决",
-      "titleZh": "",
-      "why": "",
-      "url": "https://www.v2ex.com/t/1264237",
-      "link": "",
-      "metric": {
-        "comments": 36
-      },
-      "heat": 0.432,
-      "publishedAt": "2026-12-13T02:39:50.000Z"
+      "publishedAt": "2026-12-13T14:50:09.252Z"
     },
     {
       "id": "hn:50869666",
@@ -193,8 +144,8 @@
       "source": "Hacker News",
       "kind": "discussion",
       "title": "Claude Ultra Plan now only 10x Pro",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "Claude Ultra订阅价格调整",
+      "why": "网友关注Claude会员权益变动及产品性价比。",
       "url": "https://news.ycombinator.com/item?id=50869666",
       "link": "https://claude.com/pricing",
       "metric": {
@@ -205,46 +156,13 @@
       "publishedAt": "2026-12-12T21:12:15.000Z"
     },
     {
-      "id": "v2ex:1264289",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "年初我还在嘲笑用 ai 剪辑视频的人",
-      "titleZh": "",
-      "why": "",
-      "url": "https://www.v2ex.com/t/1264289",
-      "link": "",
-      "metric": {
-        "comments": 32
-      },
-      "heat": 0.398,
-      "publishedAt": "2026-12-13T07:40:04.000Z"
-    },
-    {
-      "id": "hn:50868206",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
-      "titleZh": "",
-      "why": "",
-      "url": "https://news.ycombinator.com/item?id=50868206",
-      "link": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
-      "metric": {
-        "up": 69,
-        "comments": 54
-      },
-      "heat": 0.351,
-      "publishedAt": "2026-12-12T18:43:23.000Z"
-    },
-    {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
       "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
@@ -255,29 +173,13 @@
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
-      "id": "v2ex:1264259",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Astra 6.3 的前端审美提升挺大的，感觉能打 claude 了",
-      "titleZh": "",
-      "why": "",
-      "url": "https://www.v2ex.com/t/1264259",
-      "link": "",
-      "metric": {
-        "comments": 22
-      },
-      "heat": 0.314,
-      "publishedAt": "2026-12-13T04:26:43.000Z"
-    },
-    {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
       "title": "CohereLabs/cohere-transcribe-2.0（automatic-speech-recognition）",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "CohereLabs 推出语音转录模型 2.0",
+      "why": "CohereLabs 发布的高效自动语音识别模型，社区下载量很高。",
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
@@ -293,15 +195,15 @@
       "source": "Hugging Face",
       "kind": "model",
       "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "Nanbeige4.3-3B 语言模型",
+      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
         "likes": 1235,
         "trend": 556
       },
-      "heat": 0.245,
+      "heat": 0.246,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -310,13 +212,13 @@
       "source": "Hugging Face",
       "kind": "model",
       "title": "baidu/Unlimited-SVG（image-text-to-text）",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "百度开源 Unlimited-SVG 模型",
+      "why": "支持图文转文本任务，因处理 SVG 图像能力受到社区广泛关注。",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
         "likes": 3216,
-        "trend": 473
+        "trend": 472
       },
       "heat": 0.209,
       "publishedAt": "2026-11-25T03:40:42.000Z"
@@ -327,8 +229,8 @@
       "source": "Hugging Face",
       "kind": "model",
       "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
@@ -344,8 +246,8 @@
       "source": "Hacker News",
       "kind": "discussion",
       "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "AI成功破解俄方末日无线电信号",
+      "why": "AI在密码破解和数据分析领域的应用引起关注。",
       "url": "https://news.ycombinator.com/item?id=50869673",
       "link": "https://100toolkit.com/blog/uvb-76/",
       "metric": {
@@ -361,8 +263,8 @@
       "source": "Hacker News",
       "kind": "discussion",
       "title": "A 1.1T-parameter Frontier model on a $499 laptop offline",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "在499美元笔记本上运行1.1T参数模型",
+      "why": "社区探讨大规模模型离线部署的可行性。",
       "url": "https://news.ycombinator.com/item?id=50868221",
       "link": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
       "metric": {
@@ -373,34 +275,18 @@
       "publishedAt": "2026-12-12T18:44:52.000Z"
     },
     {
-      "id": "v2ex:1264266",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT-6.3 Astra 太好用了，13 号的重置卡都忘记用了。",
-      "titleZh": "",
-      "why": "",
-      "url": "https://www.v2ex.com/t/1264266",
-      "link": "",
-      "metric": {
-        "comments": 19
-      },
-      "heat": 0.161,
-      "publishedAt": "2026-12-13T05:15:38.000Z"
-    },
-    {
       "id": "hf:model:GensPI/Vidu-S3",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
       "title": "GensPI/Vidu-S3（image-to-video）",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "Vidu-S3 视频生成模型",
+      "why": "GensPI 推出的图生视频模型，在社区引发热议。",
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 630,
-        "trend": 350
+        "likes": 631,
+        "trend": 351
       },
       "heat": 0.155,
       "publishedAt": "2026-12-02T06:08:10.000Z"
@@ -411,15 +297,15 @@
       "source": "Hugging Face",
       "kind": "model",
       "title": "ukisai/Swift-Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "Swift-Qwen4-35B-A3B 模型",
+      "why": "基于 Qwen 架构构建的多模态语言模型。",
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
         "likes": 359,
         "trend": 334
       },
-      "heat": 0.147,
+      "heat": 0.148,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -428,8 +314,8 @@
       "source": "GitHub 趋势",
       "kind": "repo",
       "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "开源工具llmfit：一键检测本地硬件可运行的模型",
+      "why": "帮助用户快速匹配本地算力与模型，解决部署困惑。",
       "url": "https://github.com/AlexsJones/llmfit",
       "link": "",
       "metric": {
@@ -437,7 +323,7 @@
         "total": 40042
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-13T14:47:09.083Z"
+      "publishedAt": "2026-12-13T14:50:09.252Z"
     },
     {
       "id": "hf:model:Amazon-FMR/Ergo",
@@ -445,15 +331,15 @@
       "source": "Hugging Face",
       "kind": "model",
       "title": "Amazon-FMR/Ergo（text-generation）",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "Amazon-FMR 发布 Ergo 模型",
+      "why": "亚马逊研究推出的热门文本生成模型，下载量表现抢眼。",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "link": "",
       "metric": {
         "likes": 3104,
         "trend": 300
       },
-      "heat": 0.132,
+      "heat": 0.133,
       "publishedAt": "2026-11-23T19:59:25.000Z"
     },
     {
@@ -462,15 +348,15 @@
       "source": "Hugging Face",
       "kind": "model",
       "title": "Lightricks/LTX-2.5（image-to-video）",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "LTX-2.5 视频生成模型爆火",
+      "why": "近期 Hugging Face 上最热门的视频生成模型，下载量极高。",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
         "likes": 15410,
-        "trend": 298
+        "trend": 297
       },
-      "heat": 0.132,
+      "heat": 0.131,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -479,8 +365,8 @@
       "source": "Hugging Face",
       "kind": "model",
       "title": "google/magenta-realtime-3（audio-to-audio）",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "Google Magenta-realtime-3 发布",
+      "why": "谷歌推出的音频处理模型，支持实时音频转换。",
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
@@ -496,8 +382,8 @@
       "source": "Hugging Face",
       "kind": "model",
       "title": "strata-engine/Qwen4-35B-A3B-Strata（text-generation）",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "Qwen4-35B-A3B-Strata 模型",
+      "why": "基于 Qwen 的高效文本生成微调版本，社区下载量巨大。",
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
       "link": "",
       "metric": {
@@ -513,8 +399,8 @@
       "source": "Hugging Face",
       "kind": "model",
       "title": "CohereLabs/cohere-transcribe-2.0-nano（automatic-speech-recognition）",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "CohereLabs 推出轻量版语音模型",
+      "why": "在 2.0 版本基础上优化的 nano 版本，更适合低资源环境。",
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
       "link": "",
       "metric": {
@@ -530,8 +416,8 @@
       "source": "Hugging Face",
       "kind": "model",
       "title": "thinkingmachines/Inkling-2-Mini-Base（image-text-to-text）",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "Inkling-2-Mini-Base 多模态模型",
+      "why": "Thinking Machines 推出的轻量级图文处理模型。",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
@@ -547,8 +433,8 @@
       "source": "Hugging Face",
       "kind": "model",
       "title": "jesdga/Qwen4-35B-A3B-Basalt",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "Qwen4-35B-A3B-Basalt 模型",
+      "why": "Qwen 系列的高人气变体模型，获得极高关注与下载量。",
       "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
       "link": "",
       "metric": {
@@ -559,37 +445,21 @@
       "publishedAt": "2026-12-04T10:01:59.000Z"
     },
     {
-      "id": "v2ex:1264341",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "6.3 Astra Ultra 干活消耗 token 的速度明显比 6 Astra 少",
-      "titleZh": "",
-      "why": "",
-      "url": "https://www.v2ex.com/t/1264341",
-      "link": "",
-      "metric": {
-        "comments": 11
-      },
-      "heat": 0.093,
-      "publishedAt": "2026-12-13T12:50:52.000Z"
-    },
-    {
       "id": "github:keygraphhq/shannon",
       "src": "github",
       "source": "GitHub 趋势",
       "kind": "repo",
       "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "AI渗透测试工具Shannon开源",
+      "why": "AI在自动化安全漏洞挖掘领域的实际应用。",
       "url": "https://github.com/KeygraphHQ/shannon",
       "link": "",
       "metric": {
         "stars": 78,
-        "total": 53172
+        "total": 53174
       },
       "heat": 0.059,
-      "publishedAt": "2026-12-13T14:47:09.083Z"
+      "publishedAt": "2026-12-13T14:50:09.252Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -597,8 +467,8 @@
       "source": "GitHub 趋势",
       "kind": "repo",
       "title": "shiyu-coder/Kronos：Kronos: A Foundation Model for the Language of Financial Markets",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "金融市场领域基础模型Kronos开源",
+      "why": "针对特定行业场景的垂类大模型，具有较高的实用价值。",
       "url": "https://github.com/shiyu-coder/Kronos",
       "link": "",
       "metric": {
@@ -606,7 +476,7 @@
         "total": 48920
       },
       "heat": 0.049,
-      "publishedAt": "2026-12-13T14:47:09.083Z"
+      "publishedAt": "2026-12-13T14:50:09.252Z"
     },
     {
       "id": "v2ex:1264082",
@@ -614,8 +484,8 @@
       "source": "V2EX",
       "kind": "discussion",
       "title": "冒充 claude 的诈骗邮件来了～",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "警惕针对Claude用户的钓鱼邮件",
+      "why": "安全提醒，涉及AI服务账号安全。",
       "url": "https://www.v2ex.com/t/1264082",
       "link": "",
       "metric": {
@@ -625,29 +495,13 @@
       "publishedAt": "2026-12-12T03:53:59.000Z"
     },
     {
-      "id": "v2ex:1264231",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "兄弟们 血泪教训啊 codex 没法自动帮你使用重置卡",
-      "titleZh": "",
-      "why": "",
-      "url": "https://www.v2ex.com/t/1264231",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.034,
-      "publishedAt": "2026-12-13T01:56:55.000Z"
-    },
-    {
       "id": "github:mervinpraison/praisonai",
       "src": "github",
       "source": "GitHub 趋势",
       "kind": "repo",
       "title": "MervinPraison/PraisonAI：Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "titleZh": "",
-      "why": "",
+      "titleZh": "PraisonAI：完全离线运行的AI代理框架",
+      "why": "满足企业隐私与安全性需求的离线AI代理开发框架。",
       "url": "https://github.com/MervinPraison/PraisonAI",
       "link": "",
       "metric": {
@@ -655,39 +509,39 @@
         "total": 10179
       },
       "heat": 0.02,
-      "publishedAt": "2026-12-13T14:47:09.083Z"
+      "publishedAt": "2026-12-13T14:50:09.252Z"
     },
     {
-      "id": "v2ex:1264358",
+      "id": "v2ex:1264331",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "Gpt Astra 6.3 初体验, 3 倍用量是真耐造啊",
-      "titleZh": "",
-      "why": "",
-      "url": "https://www.v2ex.com/t/1264358",
+      "title": "[教程]没有苹果手机没有安卓手机只有华为，怎么给 Claude/chatgpt 充值（防自己忘了）",
+      "titleZh": "Claude/ChatGPT充值支付指南",
+      "why": "解决普通用户订阅AI服务的实际支付痛点。",
+      "url": "https://www.v2ex.com/t/1264331",
       "link": "",
       "metric": {
-        "comments": 2
+        "comments": 1
       },
-      "heat": 0.017,
-      "publishedAt": "2026-12-13T14:24:19.000Z"
+      "heat": 0.008,
+      "publishedAt": "2026-12-13T12:20:15.000Z"
     },
     {
-      "id": "v2ex:1264258",
+      "id": "v2ex:1264190",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "GPT-6.3 Astra 到底怎么样？提供一个可以直接上手玩的参考，昨天做了个小游戏站 worklater.games",
-      "titleZh": "",
-      "why": "",
-      "url": "https://www.v2ex.com/t/1264258",
+      "title": "使用 Claude 购买住宅 IP 怎么判断？四步核验家宽、商宽和机房出口",
+      "titleZh": "如何核验AI服务代理节点的住宅IP",
+      "why": "针对使用AI工具时环境配置的实操建议。",
+      "url": "https://www.v2ex.com/t/1264190",
       "link": "",
       "metric": {
-        "comments": 2
+        "comments": 1
       },
-      "heat": 0.017,
-      "publishedAt": "2026-12-13T04:15:49.000Z"
+      "heat": 0.008,
+      "publishedAt": "2026-12-12T14:26:49.000Z"
     }
   ],
   "homeCount": 5

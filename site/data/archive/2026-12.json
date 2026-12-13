@@ -2,6 +2,36 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "codex-releases:b6b8ca540942",
+      "source": "codex-releases",
+      "sourceName": "Codex CLI Releases",
+      "vendor": "OpenAI",
+      "category": "feature",
+      "title": "Codex CLI 0.177.3 发布：支持 GPT-6.3 Astra",
+      "summary": "Codex CLI 0.177.3 正式发布，将 GPT-6.3 Astra 设为默认模型，并新增对 Amazon Bedrock 和 Google Vertex AI 的支持。同时修复了相关平台对推理选项和 Fast 模式显示不兼容的问题。",
+      "originalTitle": "Codex CLI 0.177.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "publishedAt": "2026-12-11T23:28:18.000Z",
+      "importance": 2,
+      "community": false,
+      "dd": 1
+    },
+    {
+      "id": "claude-code-releases:c846736e4109",
+      "source": "claude-code-releases",
+      "sourceName": "Claude Code Releases",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude Code v2.1.346 更新：增强工具与 OpenTelemetry 支持",
+      "summary": "Claude Code v2.1.346 更新发布。主要新增包括：macOS 沙盒环境允许操作 Git 仓库、提供插件卸载警告、支持 OpenTelemetry 记录系统提示词和错误追踪，并修复了包括命令中断、对话总结丢失及长对话 prompt 报错等多项关键问题。",
+      "originalTitle": "Claude Code v2.1.346",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "publishedAt": "2026-12-11T19:54:56.000Z",
+      "importance": 2,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "openai-news:a0beaac744c1",
       "source": "openai-news",
       "sourceName": "OpenAI News",
