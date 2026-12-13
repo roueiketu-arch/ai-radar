@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:17:38.484Z",
+  "updatedAt": "2026-12-13T17:47:39.323Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 17
+      "count": 18
     },
     "github": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=50869544",
       "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
       "metric": {
-        "up": 197,
+        "up": 199,
         "comments": 160
       },
       "heat": 1,
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1323,
-        "total": 211572
+        "total": 211612
       },
       "heat": 1,
-      "publishedAt": "2026-12-13T17:17:38.484Z"
+      "publishedAt": "2026-12-13T17:47:39.323Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9158,
-        "trend": 2234
+        "likes": 9171,
+        "trend": 2235
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1067,
-        "total": 38696
+        "total": 38719
       },
       "heat": 0.807,
-      "publishedAt": "2026-12-13T17:17:38.484Z"
+      "publishedAt": "2026-12-13T17:47:39.323Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 835,
-        "total": 86812
+        "total": 86829
       },
       "heat": 0.631,
-      "publishedAt": "2026-12-13T17:17:38.484Z"
+      "publishedAt": "2026-12-13T17:47:39.323Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 606,
-        "total": 93963
+        "total": 93981
       },
       "heat": 0.458,
-      "publishedAt": "2026-12-13T17:17:38.484Z"
+      "publishedAt": "2026-12-13T17:47:39.323Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 579,
-        "total": 271508
+        "total": 271523
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-13T17:17:38.484Z"
+      "publishedAt": "2026-12-13T17:47:39.323Z"
     },
     {
       "id": "hn:50869666",
@@ -152,7 +152,7 @@
         "up": 68,
         "comments": 72
       },
-      "heat": 0.41,
+      "heat": 0.408,
       "publishedAt": "2026-12-12T21:12:15.000Z"
     },
     {
@@ -166,10 +166,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 971,
-        "trend": 744
+        "likes": 973,
+        "trend": 746
       },
-      "heat": 0.333,
+      "heat": 0.334,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -232,79 +232,11 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1251,
-        "trend": 564
+        "likes": 1259,
+        "trend": 566
       },
-      "heat": 0.252,
+      "heat": 0.253,
       "publishedAt": "2026-12-08T01:40:01.000Z"
-    },
-    {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 530,
-        "trend": 474
-      },
-      "heat": 0.212,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "hf:model:baidu/Unlimited-SVG",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "baidu/Unlimited-SVG（image-text-to-text）",
-      "titleZh": "百度开源 Unlimited-SVG 模型",
-      "why": "支持图文转文本任务，因处理 SVG 图像能力受到社区广泛关注。",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "link": "",
-      "metric": {
-        "likes": 3218,
-        "trend": 455
-      },
-      "heat": 0.204,
-      "publishedAt": "2026-11-25T03:40:42.000Z"
-    },
-    {
-      "id": "hn:50868221",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "A 1.1T-parameter Frontier model on a $499 laptop offline",
-      "titleZh": "在499美元笔记本上运行1.1T参数模型",
-      "why": "社区探讨大规模模型离线部署的可行性。",
-      "url": "https://news.ycombinator.com/item?id=50868221",
-      "link": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
-      "metric": {
-        "up": 69,
-        "comments": 18
-      },
-      "heat": 0.203,
-      "publishedAt": "2026-12-12T18:44:52.000Z"
-    },
-    {
-      "id": "hn:50869673",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
-      "titleZh": "AI成功破解俄方末日无线电信号",
-      "why": "AI在密码破解和数据分析领域的应用引起关注。",
-      "url": "https://news.ycombinator.com/item?id=50869673",
-      "link": "https://100toolkit.com/blog/uvb-76/",
-      "metric": {
-        "up": 55,
-        "comments": 21
-      },
-      "heat": 0.188,
-      "publishedAt": "2026-12-12T21:12:56.000Z"
     },
     {
       "id": "hn:50876782",
@@ -317,11 +249,79 @@
       "url": "https://news.ycombinator.com/item?id=50876782",
       "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "up": 57,
-        "comments": 17
+        "up": 76,
+        "comments": 19
       },
-      "heat": 0.176,
+      "heat": 0.22,
       "publishedAt": "2026-12-13T14:26:20.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 533,
+        "trend": 477
+      },
+      "heat": 0.213,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hn:50868221",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "A 1.1T-parameter Frontier model on a $499 laptop offline",
+      "titleZh": "在499美元笔记本上运行1.1T参数模型",
+      "why": "社区探讨大规模模型离线部署的可行性。",
+      "url": "https://news.ycombinator.com/item?id=50868221",
+      "link": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
+      "metric": {
+        "up": 72,
+        "comments": 19
+      },
+      "heat": 0.212,
+      "publishedAt": "2026-12-12T18:44:52.000Z"
+    },
+    {
+      "id": "hf:model:baidu/Unlimited-SVG",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "baidu/Unlimited-SVG（image-text-to-text）",
+      "titleZh": "百度开源 Unlimited-SVG 模型",
+      "why": "支持图文转文本任务，因处理 SVG 图像能力受到社区广泛关注。",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "link": "",
+      "metric": {
+        "likes": 3219,
+        "trend": 453
+      },
+      "heat": 0.203,
+      "publishedAt": "2026-11-25T03:40:42.000Z"
+    },
+    {
+      "id": "hn:50869673",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "titleZh": "AI成功破解俄方末日无线电信号",
+      "why": "AI在密码破解和数据分析领域的应用引起关注。",
+      "url": "https://news.ycombinator.com/item?id=50869673",
+      "link": "https://100toolkit.com/blog/uvb-76/",
+      "metric": {
+        "up": 56,
+        "comments": 21
+      },
+      "heat": 0.189,
+      "publishedAt": "2026-12-12T21:12:56.000Z"
     },
     {
       "id": "hf:model:GensPI/Vidu-S3",
@@ -351,10 +351,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 371,
-        "trend": 346
+        "likes": 374,
+        "trend": 348
       },
-      "heat": 0.155,
+      "heat": 0.156,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -369,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 193,
-        "total": 40081
+        "total": 40087
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-13T17:17:38.484Z"
+      "publishedAt": "2026-12-13T17:47:39.323Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -385,7 +385,7 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15424,
+        "likes": 15429,
         "trend": 296
       },
       "heat": 0.132,
@@ -403,9 +403,9 @@
       "link": "",
       "metric": {
         "likes": 3106,
-        "trend": 290
+        "trend": 288
       },
-      "heat": 0.13,
+      "heat": 0.129,
       "publishedAt": "2026-11-23T19:59:25.000Z"
     },
     {
@@ -470,10 +470,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 249,
-        "trend": 240
+        "likes": 251,
+        "trend": 242
       },
-      "heat": 0.107,
+      "heat": 0.108,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -487,8 +487,8 @@
       "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
       "link": "",
       "metric": {
-        "likes": 723,
-        "trend": 220
+        "likes": 724,
+        "trend": 219
       },
       "heat": 0.098,
       "publishedAt": "2026-12-04T10:01:59.000Z"
@@ -505,10 +505,10 @@
       "link": "",
       "metric": {
         "stars": 78,
-        "total": 53232
+        "total": 53243
       },
       "heat": 0.059,
-      "publishedAt": "2026-12-13T17:17:38.484Z"
+      "publishedAt": "2026-12-13T17:47:39.323Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -522,10 +522,10 @@
       "link": "",
       "metric": {
         "stars": 65,
-        "total": 48975
+        "total": 48983
       },
       "heat": 0.049,
-      "publishedAt": "2026-12-13T17:17:38.484Z"
+      "publishedAt": "2026-12-13T17:47:39.323Z"
     },
     {
       "id": "v2ex:1264082",
@@ -544,6 +544,22 @@
       "publishedAt": "2026-12-12T03:53:59.000Z"
     },
     {
+      "id": "v2ex:1264376",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT Astra 6.3 你没事吧。花了我二天建模，动画做成这样？",
+      "titleZh": "吐槽 GPT Astra 6.3 3D 建模动画生成效果",
+      "why": "网友反馈 GPT Astra 生成的动画质量不佳且存在明显的变脸问题。",
+      "url": "https://www.v2ex.com/t/1264376",
+      "link": "",
+      "metric": {
+        "comments": 3
+      },
+      "heat": 0.024,
+      "publishedAt": "2026-12-13T17:41:11.000Z"
+    },
+    {
       "id": "github:mervinpraison/praisonai",
       "src": "github",
       "source": "GitHub 趋势",
@@ -555,10 +571,10 @@
       "link": "",
       "metric": {
         "stars": 27,
-        "total": 10208
+        "total": 10216
       },
       "heat": 0.02,
-      "publishedAt": "2026-12-13T17:17:38.484Z"
+      "publishedAt": "2026-12-13T17:47:39.323Z"
     },
     {
       "id": "v2ex:1264351",
@@ -591,22 +607,6 @@
       },
       "heat": 0.008,
       "publishedAt": "2026-12-13T12:20:15.000Z"
-    },
-    {
-      "id": "v2ex:1264190",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "使用 Claude 购买住宅 IP 怎么判断？四步核验家宽、商宽和机房出口",
-      "titleZh": "如何核验AI服务代理节点的住宅IP",
-      "why": "针对使用AI工具时环境配置的实操建议。",
-      "url": "https://www.v2ex.com/t/1264190",
-      "link": "",
-      "metric": {
-        "comments": 1
-      },
-      "heat": 0.008,
-      "publishedAt": "2026-12-12T14:26:49.000Z"
     }
   ],
   "homeCount": 5
