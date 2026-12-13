@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:47:39.092Z",
+  "updatedAt": "2026-12-13T19:17:39.541Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=50869544",
       "link": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
       "metric": {
-        "up": 199,
+        "up": 200,
         "comments": 161
       },
       "heat": 1,
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1323,
-        "total": 211662
+        "total": 211686
       },
       "heat": 1,
-      "publishedAt": "2026-12-13T18:47:39.092Z"
+      "publishedAt": "2026-12-13T19:17:39.541Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,7 +64,7 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9182,
+        "likes": 9187,
         "trend": 2219
       },
       "heat": 1,
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1067,
-        "total": 38770
+        "total": 38799
       },
       "heat": 0.807,
-      "publishedAt": "2026-12-13T18:47:39.092Z"
+      "publishedAt": "2026-12-13T19:17:39.541Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 835,
-        "total": 86861
+        "total": 86877
       },
       "heat": 0.631,
-      "publishedAt": "2026-12-13T18:47:39.092Z"
+      "publishedAt": "2026-12-13T19:17:39.541Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 606,
-        "total": 94008
+        "total": 94024
       },
       "heat": 0.458,
-      "publishedAt": "2026-12-13T18:47:39.092Z"
+      "publishedAt": "2026-12-13T19:17:39.541Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 579,
-        "total": 271535
+        "total": 271545
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-13T18:47:39.092Z"
+      "publishedAt": "2026-12-13T19:17:39.541Z"
     },
     {
       "id": "hn:50869666",
@@ -152,8 +152,25 @@
         "up": 68,
         "comments": 72
       },
-      "heat": 0.407,
+      "heat": 0.406,
       "publishedAt": "2026-12-12T21:12:15.000Z"
+    },
+    {
+      "id": "hn:50876782",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "titleZh": "利用 BitTorrent 协议进行开源模型分发",
+      "why": "开发者讨论通过种子文件方式分发权重模型，以解决大模型下载和验证的便捷性。",
+      "url": "https://news.ycombinator.com/item?id=50876782",
+      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "metric": {
+        "up": 136,
+        "comments": 25
+      },
+      "heat": 0.356,
+      "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -171,23 +188,6 @@
       },
       "heat": 0.337,
       "publishedAt": "2026-12-01T19:10:20.000Z"
-    },
-    {
-      "id": "hn:50876782",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "titleZh": "利用 BitTorrent 协议进行开源模型分发",
-      "why": "开发者讨论通过种子文件方式分发权重模型，以解决大模型下载和验证的便捷性。",
-      "url": "https://news.ycombinator.com/item?id=50876782",
-      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "metric": {
-        "up": 123,
-        "comments": 23
-      },
-      "heat": 0.324,
-      "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
       "id": "v2ex:1264283",
@@ -222,6 +222,23 @@
       "publishedAt": "2026-12-13T12:37:13.000Z"
     },
     {
+      "id": "hn:50876719",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Has anyone written a complex software system with Claude?",
+      "titleZh": "用 Claude 开发复杂软件系统是否靠谱？",
+      "why": "网友讨论 Claude 在编写复杂系统时的能力表现，质疑其幻觉问题是否影响代码准确性。",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "link": "",
+      "metric": {
+        "up": 36,
+        "comments": 59
+      },
+      "heat": 0.295,
+      "publishedAt": "2026-12-13T14:22:07.000Z"
+    },
+    {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
       "src": "hf",
       "source": "Hugging Face",
@@ -239,23 +256,6 @@
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
-      "id": "hn:50876719",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Has anyone written a complex software system with Claude?",
-      "titleZh": "用 Claude 开发复杂软件系统是否靠谱？",
-      "why": "网友讨论 Claude 在编写复杂系统时的能力表现，质疑其幻觉问题是否影响代码准确性。",
-      "url": "https://news.ycombinator.com/item?id=50876719",
-      "link": "",
-      "metric": {
-        "up": 33,
-        "comments": 53
-      },
-      "heat": 0.267,
-      "publishedAt": "2026-12-13T14:22:07.000Z"
-    },
-    {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
       "src": "hf",
       "source": "Hugging Face",
@@ -266,8 +266,8 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1270,
-        "trend": 567
+        "likes": 1278,
+        "trend": 568
       },
       "heat": 0.256,
       "publishedAt": "2026-12-08T01:40:01.000Z"
@@ -283,10 +283,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 540,
-        "trend": 483
+        "likes": 543,
+        "trend": 485
       },
-      "heat": 0.218,
+      "heat": 0.219,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -300,10 +300,10 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3221,
-        "trend": 447
+        "likes": 3222,
+        "trend": 444
       },
-      "heat": 0.201,
+      "heat": 0.2,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -334,7 +334,7 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 633,
+        "likes": 635,
         "trend": 353
       },
       "heat": 0.159,
@@ -352,7 +352,7 @@
       "link": "",
       "metric": {
         "likes": 377,
-        "trend": 350
+        "trend": 351
       },
       "heat": 0.158,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -369,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 193,
-        "total": 40102
+        "total": 40110
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-13T18:47:39.092Z"
+      "publishedAt": "2026-12-13T19:17:39.541Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -385,8 +385,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15435,
-        "trend": 293
+        "likes": 15438,
+        "trend": 292
       },
       "heat": 0.132,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -402,10 +402,10 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "link": "",
       "metric": {
-        "likes": 3106,
-        "trend": 281
+        "likes": 3108,
+        "trend": 283
       },
-      "heat": 0.127,
+      "heat": 0.128,
       "publishedAt": "2026-11-23T19:59:25.000Z"
     },
     {
@@ -436,28 +436,11 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
       "link": "",
       "metric": {
-        "likes": 492,
-        "trend": 252
+        "likes": 497,
+        "trend": 253
       },
       "heat": 0.114,
       "publishedAt": "2026-12-04T16:26:26.000Z"
-    },
-    {
-      "id": "hf:model:strata-engine/Qwen4-35B-A3B-Strata",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "strata-engine/Qwen4-35B-A3B-Strata（text-generation）",
-      "titleZh": "Qwen4-35B-A3B-Strata 模型",
-      "why": "基于 Qwen 的高效文本生成微调版本，社区下载量巨大。",
-      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-      "link": "",
-      "metric": {
-        "likes": 943,
-        "trend": 247
-      },
-      "heat": 0.111,
-      "publishedAt": "2026-12-04T05:44:10.000Z"
     },
     {
       "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
@@ -470,11 +453,28 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 255,
+        "likes": 256,
         "trend": 246
       },
       "heat": 0.111,
       "publishedAt": "2026-12-09T21:59:57.000Z"
+    },
+    {
+      "id": "hf:model:strata-engine/Qwen4-35B-A3B-Strata",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "strata-engine/Qwen4-35B-A3B-Strata（text-generation）",
+      "titleZh": "Qwen4-35B-A3B-Strata 模型",
+      "why": "基于 Qwen 的高效文本生成微调版本，社区下载量巨大。",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "link": "",
+      "metric": {
+        "likes": 945,
+        "trend": 245
+      },
+      "heat": 0.11,
+      "publishedAt": "2026-12-04T05:44:10.000Z"
     },
     {
       "id": "hf:model:jesdga/Qwen4-35B-A3B-Basalt",
@@ -487,11 +487,27 @@
       "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
       "link": "",
       "metric": {
-        "likes": 726,
+        "likes": 729,
         "trend": 219
       },
       "heat": 0.099,
       "publishedAt": "2026-12-04T10:01:59.000Z"
+    },
+    {
+      "id": "v2ex:1264376",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT Astra 6.3 你没事吧。花了我二天建模，动画做成这样？",
+      "titleZh": "吐槽 GPT Astra 6.3 3D 建模动画生成效果",
+      "why": "网友反馈 GPT Astra 生成的动画质量不佳且存在明显的变脸问题。",
+      "url": "https://www.v2ex.com/t/1264376",
+      "link": "",
+      "metric": {
+        "comments": 8
+      },
+      "heat": 0.063,
+      "publishedAt": "2026-12-13T17:41:11.000Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -505,26 +521,10 @@
       "link": "",
       "metric": {
         "stars": 78,
-        "total": 53278
+        "total": 53289
       },
       "heat": 0.059,
-      "publishedAt": "2026-12-13T18:47:39.092Z"
-    },
-    {
-      "id": "v2ex:1264376",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT Astra 6.3 你没事吧。花了我二天建模，动画做成这样？",
-      "titleZh": "吐槽 GPT Astra 6.3 3D 建模动画生成效果",
-      "why": "网友反馈 GPT Astra 生成的动画质量不佳且存在明显的变脸问题。",
-      "url": "https://www.v2ex.com/t/1264376",
-      "link": "",
-      "metric": {
-        "comments": 7
-      },
-      "heat": 0.055,
-      "publishedAt": "2026-12-13T17:41:11.000Z"
+      "publishedAt": "2026-12-13T19:17:39.541Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -538,10 +538,10 @@
       "link": "",
       "metric": {
         "stars": 65,
-        "total": 48996
+        "total": 49004
       },
       "heat": 0.049,
-      "publishedAt": "2026-12-13T18:47:39.092Z"
+      "publishedAt": "2026-12-13T19:17:39.541Z"
     },
     {
       "id": "v2ex:1264082",
@@ -571,10 +571,10 @@
       "link": "",
       "metric": {
         "stars": 27,
-        "total": 10228
+        "total": 10232
       },
       "heat": 0.02,
-      "publishedAt": "2026-12-13T18:47:39.092Z"
+      "publishedAt": "2026-12-13T19:17:39.541Z"
     },
     {
       "id": "v2ex:1264351",
