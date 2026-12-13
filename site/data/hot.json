@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T22:47:41.149Z",
+  "updatedAt": "2026-12-13T23:17:39.638Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 255,
-        "comments": 203
+        "up": 280,
+        "comments": 213
       },
       "heat": 1,
       "publishedAt": "2026-12-13T19:06:06.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1323,
-        "total": 211858
+        "total": 211885
       },
       "heat": 1,
-      "publishedAt": "2026-12-13T22:47:41.149Z"
+      "publishedAt": "2026-12-13T23:17:39.638Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9252,
-        "trend": 2191
+        "likes": 9264,
+        "trend": 2193
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1067,
-        "total": 38971
+        "total": 38989
       },
       "heat": 0.807,
-      "publishedAt": "2026-12-13T22:47:41.149Z"
+      "publishedAt": "2026-12-13T23:17:39.638Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 835,
-        "total": 86981
+        "total": 86996
       },
       "heat": 0.631,
-      "publishedAt": "2026-12-13T22:47:41.149Z"
+      "publishedAt": "2026-12-13T23:17:39.638Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 606,
-        "total": 94111
+        "total": 94129
       },
       "heat": 0.458,
-      "publishedAt": "2026-12-13T22:47:41.149Z"
+      "publishedAt": "2026-12-13T23:17:39.638Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 579,
-        "total": 271628
+        "total": 271640
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-13T22:47:41.149Z"
+      "publishedAt": "2026-12-13T23:17:39.638Z"
     },
     {
       "id": "hn:50876782",
@@ -149,10 +149,10 @@
       "url": "https://news.ycombinator.com/item?id=50876782",
       "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "up": 213,
-        "comments": 38
+        "up": 227,
+        "comments": 39
       },
-      "heat": 0.437,
+      "heat": 0.432,
       "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
@@ -166,10 +166,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1003,
+        "likes": 1005,
         "trend": 755
       },
-      "heat": 0.345,
+      "heat": 0.344,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -185,7 +185,7 @@
       "metric": {
         "comments": 24
       },
-      "heat": 0.305,
+      "heat": 0.302,
       "publishedAt": "2026-12-13T06:44:28.000Z"
     },
     {
@@ -201,7 +201,7 @@
       "metric": {
         "comments": 23
       },
-      "heat": 0.297,
+      "heat": 0.295,
       "publishedAt": "2026-12-13T12:37:13.000Z"
     },
     {
@@ -215,28 +215,11 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 956,
+        "likes": 958,
         "trend": 639
       },
-      "heat": 0.292,
+      "heat": 0.291,
       "publishedAt": "2026-12-04T16:26:20.000Z"
-    },
-    {
-      "id": "hn:50879674",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "titleZh": "警惕 AI Hulud：针对 AI 智能体的恶意攻击活动正在蔓延",
-      "why": "安全专家发现有针对 AI Agent 的恶意活动，社区正关注 AI 应用的安全防护挑战。",
-      "url": "https://news.ycombinator.com/item?id=50879674",
-      "link": "https://www.air.security/blog-posts/ai-hulud",
-      "metric": {
-        "up": 83,
-        "comments": 46
-      },
-      "heat": 0.265,
-      "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -249,11 +232,28 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1338,
+        "likes": 1344,
         "trend": 573
       },
-      "heat": 0.262,
+      "heat": 0.261,
       "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "hn:50879674",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "titleZh": "警惕 AI Hulud：针对 AI 智能体的恶意攻击活动正在蔓延",
+      "why": "安全专家发现有针对 AI Agent 的恶意活动，社区正关注 AI 应用的安全防护挑战。",
+      "url": "https://news.ycombinator.com/item?id=50879674",
+      "link": "https://www.air.security/blog-posts/ai-hulud",
+      "metric": {
+        "up": 86,
+        "comments": 48
+      },
+      "heat": 0.258,
+      "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
       "id": "hn:50876719",
@@ -267,9 +267,9 @@
       "link": "",
       "metric": {
         "up": 38,
-        "comments": 67
+        "comments": 68
       },
-      "heat": 0.26,
+      "heat": 0.246,
       "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
@@ -283,8 +283,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 582,
-        "trend": 503
+        "likes": 588,
+        "trend": 504
       },
       "heat": 0.23,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -300,10 +300,10 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3240,
-        "trend": 422
+        "likes": 3241,
+        "trend": 421
       },
-      "heat": 0.193,
+      "heat": 0.192,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -317,10 +317,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 405,
-        "trend": 362
+        "likes": 408,
+        "trend": 364
       },
-      "heat": 0.165,
+      "heat": 0.166,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -334,7 +334,7 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 651,
+        "likes": 655,
         "trend": 355
       },
       "heat": 0.162,
@@ -352,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 193,
-        "total": 40157
+        "total": 40167
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-13T22:47:41.149Z"
+      "publishedAt": "2026-12-13T23:17:39.638Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -368,10 +368,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15467,
-        "trend": 294
+        "likes": 15470,
+        "trend": 295
       },
-      "heat": 0.134,
+      "heat": 0.135,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -385,8 +385,8 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "link": "",
       "metric": {
-        "likes": 3125,
-        "trend": 273
+        "likes": 3127,
+        "trend": 274
       },
       "heat": 0.125,
       "publishedAt": "2026-11-23T19:59:25.000Z"
@@ -402,7 +402,7 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 436,
+        "likes": 438,
         "trend": 267
       },
       "heat": 0.122,
@@ -436,7 +436,7 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
       "link": "",
       "metric": {
-        "likes": 523,
+        "likes": 525,
         "trend": 253
       },
       "heat": 0.115,
@@ -453,8 +453,8 @@
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
       "link": "",
       "metric": {
-        "likes": 965,
-        "trend": 235
+        "likes": 966,
+        "trend": 234
       },
       "heat": 0.107,
       "publishedAt": "2026-12-04T05:44:10.000Z"
@@ -470,10 +470,10 @@
       "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
       "link": "",
       "metric": {
-        "likes": 756,
-        "trend": 218
+        "likes": 757,
+        "trend": 219
       },
-      "heat": 0.099,
+      "heat": 0.1,
       "publishedAt": "2026-12-04T10:01:59.000Z"
     },
     {
@@ -489,7 +489,7 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.063,
+      "heat": 0.062,
       "publishedAt": "2026-12-13T17:41:11.000Z"
     },
     {
@@ -504,10 +504,10 @@
       "link": "",
       "metric": {
         "stars": 78,
-        "total": 53357
+        "total": 53369
       },
       "heat": 0.059,
-      "publishedAt": "2026-12-13T22:47:41.149Z"
+      "publishedAt": "2026-12-13T23:17:39.638Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -521,10 +521,10 @@
       "link": "",
       "metric": {
         "stars": 65,
-        "total": 49045
+        "total": 49049
       },
       "heat": 0.049,
-      "publishedAt": "2026-12-13T22:47:41.149Z"
+      "publishedAt": "2026-12-13T23:17:39.638Z"
     },
     {
       "id": "v2ex:1264082",
@@ -554,10 +554,10 @@
       "link": "",
       "metric": {
         "stars": 27,
-        "total": 10270
+        "total": 10272
       },
       "heat": 0.02,
-      "publishedAt": "2026-12-13T22:47:41.149Z"
+      "publishedAt": "2026-12-13T23:17:39.638Z"
     },
     {
       "id": "v2ex:1264351",
