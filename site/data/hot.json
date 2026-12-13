@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-13T17:47:39.323Z",
+  "updatedAt": "2026-12-13T18:17:38.503Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 7
+      "count": 8
     },
     "v2ex": {
       "ok": true,
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1323,
-        "total": 211612
+        "total": 211639
       },
       "heat": 1,
-      "publishedAt": "2026-12-13T17:47:39.323Z"
+      "publishedAt": "2026-12-13T18:17:38.503Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9171,
-        "trend": 2235
+        "likes": 9178,
+        "trend": 2230
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1067,
-        "total": 38719
+        "total": 38744
       },
       "heat": 0.807,
-      "publishedAt": "2026-12-13T17:47:39.323Z"
+      "publishedAt": "2026-12-13T18:17:38.503Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 835,
-        "total": 86829
+        "total": 86843
       },
       "heat": 0.631,
-      "publishedAt": "2026-12-13T17:47:39.323Z"
+      "publishedAt": "2026-12-13T18:17:38.503Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 606,
-        "total": 93981
+        "total": 93990
       },
       "heat": 0.458,
-      "publishedAt": "2026-12-13T17:47:39.323Z"
+      "publishedAt": "2026-12-13T18:17:38.503Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 579,
-        "total": 271523
+        "total": 271531
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-13T17:47:39.323Z"
+      "publishedAt": "2026-12-13T18:17:38.503Z"
     },
     {
       "id": "hn:50869666",
@@ -166,10 +166,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 973,
-        "trend": 746
+        "likes": 974,
+        "trend": 747
       },
-      "heat": 0.334,
+      "heat": 0.335,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -185,7 +185,7 @@
       "metric": {
         "comments": 24
       },
-      "heat": 0.307,
+      "heat": 0.305,
       "publishedAt": "2026-12-13T06:44:28.000Z"
     },
     {
@@ -201,7 +201,7 @@
       "metric": {
         "comments": 23
       },
-      "heat": 0.299,
+      "heat": 0.297,
       "publishedAt": "2026-12-13T12:37:13.000Z"
     },
     {
@@ -218,25 +218,8 @@
         "likes": 936,
         "trend": 637
       },
-      "heat": 0.285,
+      "heat": 0.286,
       "publishedAt": "2026-12-04T16:26:20.000Z"
-    },
-    {
-      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
-      "titleZh": "Nanbeige4.3-3B 语言模型",
-      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "link": "",
-      "metric": {
-        "likes": 1259,
-        "trend": 566
-      },
-      "heat": 0.253,
-      "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
       "id": "hn:50876782",
@@ -249,11 +232,45 @@
       "url": "https://news.ycombinator.com/item?id=50876782",
       "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "up": 76,
-        "comments": 19
+        "up": 100,
+        "comments": 21
       },
-      "heat": 0.22,
+      "heat": 0.274,
       "publishedAt": "2026-12-13T14:26:20.000Z"
+    },
+    {
+      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
+      "titleZh": "Nanbeige4.3-3B 语言模型",
+      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "link": "",
+      "metric": {
+        "likes": 1264,
+        "trend": 566
+      },
+      "heat": 0.254,
+      "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "hn:50876719",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Has anyone written a complex software system with Claude?",
+      "titleZh": "用 Claude 开发复杂软件系统是否靠谱？",
+      "why": "网友讨论 Claude 在编写复杂系统时的能力表现，质疑其幻觉问题是否影响代码准确性。",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "link": "",
+      "metric": {
+        "up": 31,
+        "comments": 50
+      },
+      "heat": 0.252,
+      "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -266,10 +283,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 533,
-        "trend": 477
+        "likes": 536,
+        "trend": 479
       },
-      "heat": 0.213,
+      "heat": 0.215,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -283,10 +300,10 @@
       "url": "https://news.ycombinator.com/item?id=50868221",
       "link": "https://burrittcenter.com/insights/ergo-on-a-16gb-laptop/",
       "metric": {
-        "up": 72,
+        "up": 73,
         "comments": 19
       },
-      "heat": 0.212,
+      "heat": 0.214,
       "publishedAt": "2026-12-12T18:44:52.000Z"
     },
     {
@@ -300,10 +317,10 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3219,
-        "trend": 453
+        "likes": 3220,
+        "trend": 449
       },
-      "heat": 0.203,
+      "heat": 0.201,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -351,10 +368,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 374,
-        "trend": 348
+        "likes": 375,
+        "trend": 349
       },
-      "heat": 0.156,
+      "heat": 0.157,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -369,10 +386,10 @@
       "link": "",
       "metric": {
         "stars": 193,
-        "total": 40087
+        "total": 40094
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-13T17:47:39.323Z"
+      "publishedAt": "2026-12-13T18:17:38.503Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -385,8 +402,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15429,
-        "trend": 296
+        "likes": 15430,
+        "trend": 295
       },
       "heat": 0.132,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -403,9 +420,9 @@
       "link": "",
       "metric": {
         "likes": 3106,
-        "trend": 288
+        "trend": 284
       },
-      "heat": 0.129,
+      "heat": 0.127,
       "publishedAt": "2026-11-23T19:59:25.000Z"
     },
     {
@@ -453,7 +470,7 @@
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
       "link": "",
       "metric": {
-        "likes": 941,
+        "likes": 942,
         "trend": 247
       },
       "heat": 0.111,
@@ -470,10 +487,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 251,
-        "trend": 242
+        "likes": 254,
+        "trend": 245
       },
-      "heat": 0.108,
+      "heat": 0.11,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -487,10 +504,10 @@
       "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
       "link": "",
       "metric": {
-        "likes": 724,
-        "trend": 219
+        "likes": 725,
+        "trend": 220
       },
-      "heat": 0.098,
+      "heat": 0.099,
       "publishedAt": "2026-12-04T10:01:59.000Z"
     },
     {
@@ -505,10 +522,10 @@
       "link": "",
       "metric": {
         "stars": 78,
-        "total": 53243
+        "total": 53261
       },
       "heat": 0.059,
-      "publishedAt": "2026-12-13T17:47:39.323Z"
+      "publishedAt": "2026-12-13T18:17:38.503Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -522,10 +539,10 @@
       "link": "",
       "metric": {
         "stars": 65,
-        "total": 48983
+        "total": 48987
       },
       "heat": 0.049,
-      "publishedAt": "2026-12-13T17:47:39.323Z"
+      "publishedAt": "2026-12-13T18:17:38.503Z"
     },
     {
       "id": "v2ex:1264082",
@@ -554,9 +571,9 @@
       "url": "https://www.v2ex.com/t/1264376",
       "link": "",
       "metric": {
-        "comments": 3
+        "comments": 4
       },
-      "heat": 0.024,
+      "heat": 0.031,
       "publishedAt": "2026-12-13T17:41:11.000Z"
     },
     {
@@ -571,10 +588,10 @@
       "link": "",
       "metric": {
         "stars": 27,
-        "total": 10216
+        "total": 10223
       },
       "heat": 0.02,
-      "publishedAt": "2026-12-13T17:47:39.323Z"
+      "publishedAt": "2026-12-13T18:17:38.503Z"
     },
     {
       "id": "v2ex:1264351",
