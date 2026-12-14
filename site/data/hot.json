@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-14T14:47:41.176Z",
+  "updatedAt": "2026-12-14T15:17:39.319Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 6
+      "count": 7
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50883914",
       "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
-        "up": 541,
-        "comments": 687
+        "up": 547,
+        "comments": 696
       },
       "heat": 1,
       "publishedAt": "2026-12-14T01:37:28.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2731,
-        "total": 103054
+        "total": 103161
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T14:47:41.176Z"
+      "publishedAt": "2026-12-14T15:17:39.319Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -80,11 +80,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9435,
-        "trend": 2012
+        "likes": 9452,
+        "trend": 2016
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:50889013",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "titleZh": "DeepSeek-v4.1-Flash-1214 模型发布",
+      "why": "DeepSeek发布的新版本模型引发社区关注，网友讨论其性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50889013",
+      "link": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "metric": {
+        "up": 716,
+        "comments": 355
+      },
+      "heat": 0.735,
+      "publishedAt": "2026-12-14T12:40:17.000Z"
     },
     {
       "id": "v2ex:1264557",
@@ -103,23 +120,6 @@
       "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
-      "id": "hn:50889013",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "titleZh": "DeepSeek-v4.1-Flash-1214 模型发布",
-      "why": "DeepSeek发布的新版本模型引发社区关注，网友讨论其性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50889013",
-      "link": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "metric": {
-        "up": 610,
-        "comments": 297
-      },
-      "heat": 0.629,
-      "publishedAt": "2026-12-14T12:40:17.000Z"
-    },
-    {
       "id": "github:mksglu/context-mode",
       "src": "github",
       "source": "GitHub 趋势",
@@ -131,27 +131,10 @@
       "link": "",
       "metric": {
         "stars": 1524,
-        "total": 39992
+        "total": 40021
       },
       "heat": 0.558,
-      "publishedAt": "2026-12-14T14:47:41.176Z"
-    },
-    {
-      "id": "hn:50879862",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "titleZh": "AI 正在以每 15 天生成一个互联网内容总量级的速度扩张",
-      "why": "研究指出 AI 内容生产速度惊人，引发了关于互联网生态及数据质量的广泛讨论。",
-      "url": "https://news.ycombinator.com/item?id=50879862",
-      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "metric": {
-        "up": 424,
-        "comments": 277
-      },
-      "heat": 0.511,
-      "publishedAt": "2026-12-13T19:06:06.000Z"
+      "publishedAt": "2026-12-14T15:17:39.319Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -164,11 +147,28 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 1031,
-        "trend": 967
+        "likes": 1169,
+        "trend": 1097
       },
-      "heat": 0.481,
+      "heat": 0.544,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "hn:50879862",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "titleZh": "AI 正在以每 15 天生成一个互联网内容总量级的速度扩张",
+      "why": "研究指出 AI 内容生产速度惊人，引发了关于互联网生态及数据质量的广泛讨论。",
+      "url": "https://news.ycombinator.com/item?id=50879862",
+      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "metric": {
+        "up": 426,
+        "comments": 280
+      },
+      "heat": 0.509,
+      "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
       "id": "v2ex:1264653",
@@ -197,8 +197,8 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1053,
-        "trend": 789
+        "likes": 1055,
+        "trend": 791
       },
       "heat": 0.392,
       "publishedAt": "2026-12-01T19:10:20.000Z"
@@ -214,10 +214,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 992,
-        "trend": 657
+        "likes": 995,
+        "trend": 646
       },
-      "heat": 0.327,
+      "heat": 0.32,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -250,7 +250,7 @@
         "likes": 1479,
         "trend": 589
       },
-      "heat": 0.293,
+      "heat": 0.292,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -264,10 +264,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 666,
-        "trend": 565
+        "likes": 669,
+        "trend": 568
       },
-      "heat": 0.281,
+      "heat": 0.282,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -282,10 +282,10 @@
       "link": "",
       "metric": {
         "stars": 676,
-        "total": 272060
+        "total": 272073
       },
       "heat": 0.248,
-      "publishedAt": "2026-12-14T14:47:41.176Z"
+      "publishedAt": "2026-12-14T15:17:39.319Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -299,10 +299,10 @@
       "link": "",
       "metric": {
         "stars": 672,
-        "total": 53840
+        "total": 53861
       },
       "heat": 0.246,
-      "publishedAt": "2026-12-14T14:47:41.176Z"
+      "publishedAt": "2026-12-14T15:17:39.319Z"
     },
     {
       "id": "github:alexsjones/llmfit",
@@ -316,10 +316,10 @@
       "link": "",
       "metric": {
         "stars": 553,
-        "total": 40587
+        "total": 40601
       },
       "heat": 0.202,
-      "publishedAt": "2026-12-14T14:47:41.176Z"
+      "publishedAt": "2026-12-14T15:17:39.319Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -335,7 +335,7 @@
         "likes": 458,
         "trend": 402
       },
-      "heat": 0.2,
+      "heat": 0.199,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -350,9 +350,9 @@
       "link": "",
       "metric": {
         "likes": 675,
-        "trend": 348
+        "trend": 346
       },
-      "heat": 0.173,
+      "heat": 0.172,
       "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
@@ -366,8 +366,8 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3254,
-        "trend": 341
+        "likes": 3255,
+        "trend": 340
       },
       "heat": 0.169,
       "publishedAt": "2026-11-25T03:40:42.000Z"
@@ -417,10 +417,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15539,
-        "trend": 283
+        "likes": 15540,
+        "trend": 280
       },
-      "heat": 0.141,
+      "heat": 0.139,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -435,9 +435,9 @@
       "link": "https://www.air.security/blog-posts/ai-hulud",
       "metric": {
         "up": 103,
-        "comments": 71
+        "comments": 72
       },
-      "heat": 0.128,
+      "heat": 0.127,
       "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
@@ -452,9 +452,9 @@
       "link": "",
       "metric": {
         "likes": 539,
-        "trend": 256
+        "trend": 253
       },
-      "heat": 0.127,
+      "heat": 0.125,
       "publishedAt": "2026-12-04T16:26:26.000Z"
     },
     {
@@ -468,10 +468,10 @@
       "url": "https://huggingface.co/Cloudflare/clef-2",
       "link": "",
       "metric": {
-        "likes": 277,
-        "trend": 242
+        "likes": 279,
+        "trend": 244
       },
-      "heat": 0.12,
+      "heat": 0.121,
       "publishedAt": "2026-12-08T22:06:42.000Z"
     },
     {
@@ -486,7 +486,7 @@
       "link": "",
       "metric": {
         "likes": 3142,
-        "trend": 238
+        "trend": 237
       },
       "heat": 0.118,
       "publishedAt": "2026-11-23T19:59:25.000Z"
@@ -553,8 +553,25 @@
         "up": 49,
         "comments": 31
       },
-      "heat": 0.058,
+      "heat": 0.057,
       "publishedAt": "2026-12-13T22:58:35.000Z"
+    },
+    {
+      "id": "hn:50888828",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "titleZh": "Radio ga ga：极简复古的AI语音交互设备",
+      "why": "该项目用模拟拨盘和电子墨水屏取代屏幕，带来独特的离线感AI语音交互体验。",
+      "url": "https://news.ycombinator.com/item?id=50888828",
+      "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "metric": {
+        "up": 35,
+        "comments": 29
+      },
+      "heat": 0.048,
+      "publishedAt": "2026-12-14T12:20:10.000Z"
     },
     {
       "id": "hn:50888693",
@@ -567,10 +584,10 @@
       "url": "https://news.ycombinator.com/item?id=50888693",
       "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "metric": {
-        "up": 59,
-        "comments": 12
+        "up": 62,
+        "comments": 13
       },
-      "heat": 0.043,
+      "heat": 0.045,
       "publishedAt": "2026-12-14T12:06:02.000Z"
     },
     {
@@ -585,10 +602,10 @@
       "link": "",
       "metric": {
         "stars": 99,
-        "total": 29697
+        "total": 29708
       },
       "heat": 0.036,
-      "publishedAt": "2026-12-14T14:47:41.176Z"
+      "publishedAt": "2026-12-14T15:17:39.319Z"
     },
     {
       "id": "v2ex:1264558",
@@ -634,10 +651,10 @@
       "link": "",
       "metric": {
         "stars": 70,
-        "total": 77976
+        "total": 77982
       },
       "heat": 0.026,
-      "publishedAt": "2026-12-14T14:47:41.176Z"
+      "publishedAt": "2026-12-14T15:17:39.319Z"
     },
     {
       "id": "v2ex:1264623",
