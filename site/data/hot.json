@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:47:38.927Z",
+  "updatedAt": "2026-12-14T20:17:38.956Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 1484,
-        "comments": 662
+        "up": 1528,
+        "comments": 680
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1923,
-        "total": 103770
+        "total": 103820
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T19:47:38.927Z"
+      "publishedAt": "2026-12-14T20:17:38.956Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -80,11 +80,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9532,
-        "trend": 1994
+        "likes": 9539,
+        "trend": 1987
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
+      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 1710,
+        "trend": 1589
+      },
+      "heat": 0.8,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "github:mksglu/context-mode",
@@ -98,27 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1524,
-        "total": 40176
+        "total": 40188
       },
       "heat": 0.793,
-      "publishedAt": "2026-12-14T19:47:38.927Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
-      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 1687,
-        "trend": 1567
-      },
-      "heat": 0.786,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
+      "publishedAt": "2026-12-14T20:17:38.956Z"
     },
     {
       "id": "v2ex:1264557",
@@ -148,9 +148,9 @@
       "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
         "up": 562,
-        "comments": 767
+        "comments": 772
       },
-      "heat": 0.746,
+      "heat": 0.729,
       "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
@@ -164,10 +164,10 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 398,
-        "comments": 489
+        "up": 417,
+        "comments": 515
       },
-      "heat": 0.49,
+      "heat": 0.501,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -197,10 +197,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1070,
-        "trend": 804
+        "likes": 1072,
+        "trend": 805
       },
-      "heat": 0.403,
+      "heat": 0.405,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -215,10 +215,10 @@
       "link": "",
       "metric": {
         "stars": 676,
-        "total": 272198
+        "total": 272214
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-14T19:47:38.927Z"
+      "publishedAt": "2026-12-14T20:17:38.956Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -232,10 +232,10 @@
       "link": "",
       "metric": {
         "stars": 672,
-        "total": 53973
+        "total": 53980
       },
       "heat": 0.349,
-      "publishedAt": "2026-12-14T19:47:38.927Z"
+      "publishedAt": "2026-12-14T20:17:38.956Z"
     },
     {
       "id": "v2ex:1264589",
@@ -264,10 +264,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1484,
+        "likes": 1488,
         "trend": 594
       },
-      "heat": 0.298,
+      "heat": 0.299,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -281,10 +281,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 688,
-        "trend": 585
+        "likes": 689,
+        "trend": 586
       },
-      "heat": 0.293,
+      "heat": 0.295,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -299,10 +299,10 @@
       "link": "",
       "metric": {
         "stars": 553,
-        "total": 40679
+        "total": 40689
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-14T19:47:38.927Z"
+      "publishedAt": "2026-12-14T20:17:38.956Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -315,10 +315,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1001,
-        "trend": 568
+        "likes": 1006,
+        "trend": 564
       },
-      "heat": 0.285,
+      "heat": 0.284,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -332,7 +332,7 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 464,
+        "likes": 466,
         "trend": 408
       },
       "heat": 0.205,
@@ -349,8 +349,8 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3268,
-        "trend": 318
+        "likes": 3271,
+        "trend": 316
       },
       "heat": 0.159,
       "publishedAt": "2026-11-25T03:40:42.000Z"
@@ -366,10 +366,10 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 678,
+        "likes": 679,
         "trend": 296
       },
-      "heat": 0.148,
+      "heat": 0.149,
       "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
@@ -383,7 +383,7 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 484,
+        "likes": 485,
         "trend": 295
       },
       "heat": 0.148,
@@ -400,11 +400,28 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 336,
-        "trend": 291
+        "likes": 343,
+        "trend": 293
       },
-      "heat": 0.146,
+      "heat": 0.147,
       "publishedAt": "2026-12-09T21:59:57.000Z"
+    },
+    {
+      "id": "hn:50893169",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Agent",
+      "titleZh": "Google Gemini Agent 功能引发热议",
+      "why": "网友讨论 Gemini Agent 在自动化任务执行和智能交互方面的最新潜力与表现。",
+      "url": "https://news.ycombinator.com/item?id=50893169",
+      "link": "https://gemini.google/overview/agent/",
+      "metric": {
+        "up": 198,
+        "comments": 108
+      },
+      "heat": 0.143,
+      "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -417,8 +434,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15563,
-        "trend": 283
+        "likes": 15566,
+        "trend": 282
       },
       "heat": 0.142,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -434,28 +451,11 @@
       "url": "https://huggingface.co/Cloudflare/clef-2",
       "link": "",
       "metric": {
-        "likes": 289,
-        "trend": 253
+        "likes": 290,
+        "trend": 254
       },
-      "heat": 0.127,
+      "heat": 0.128,
       "publishedAt": "2026-12-08T22:06:42.000Z"
-    },
-    {
-      "id": "hn:50893169",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Agent",
-      "titleZh": "Google Gemini Agent 功能引发热议",
-      "why": "网友讨论 Gemini Agent 在自动化任务执行和智能交互方面的最新潜力与表现。",
-      "url": "https://news.ycombinator.com/item?id=50893169",
-      "link": "https://gemini.google/overview/agent/",
-      "metric": {
-        "up": 159,
-        "comments": 92
-      },
-      "heat": 0.122,
-      "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
       "id": "hf:model:BILGEM-AI/Bilge-9B-base",
@@ -468,10 +468,10 @@
       "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
       "link": "",
       "metric": {
-        "likes": 444,
+        "likes": 448,
         "trend": 240
       },
-      "heat": 0.12,
+      "heat": 0.121,
       "publishedAt": "2026-07-17T13:46:01.000Z"
     },
     {
@@ -485,10 +485,10 @@
       "url": "https://huggingface.co/facebook/universal-brain-base",
       "link": "",
       "metric": {
-        "likes": 392,
-        "trend": 235
+        "likes": 395,
+        "trend": 236
       },
-      "heat": 0.118,
+      "heat": 0.119,
       "publishedAt": "2026-12-02T16:23:48.000Z"
     },
     {
@@ -503,10 +503,27 @@
       "link": "",
       "metric": {
         "stars": 185,
-        "total": 29790
+        "total": 29794
       },
       "heat": 0.096,
-      "publishedAt": "2026-12-14T19:47:38.927Z"
+      "publishedAt": "2026-12-14T20:17:38.956Z"
+    },
+    {
+      "id": "hn:50892409",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell Congress: No ID Checks for Open Models",
+      "titleZh": "OSAI呼吁反对开源模型实名认证",
+      "why": "OSAI组织正推动抵制针对开源AI模型开发者的身份核验要求。",
+      "url": "https://news.ycombinator.com/item?id=50892409",
+      "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+      "metric": {
+        "up": 208,
+        "comments": 29
+      },
+      "heat": 0.092,
+      "publishedAt": "2026-12-14T16:32:17.000Z"
     },
     {
       "id": "hn:50890044",
@@ -519,28 +536,11 @@
       "url": "https://news.ycombinator.com/item?id=50890044",
       "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "metric": {
-        "up": 112,
-        "comments": 42
+        "up": 118,
+        "comments": 43
       },
-      "heat": 0.07,
+      "heat": 0.071,
       "publishedAt": "2026-12-14T13:59:18.000Z"
-    },
-    {
-      "id": "hn:50892409",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell Congress: No ID Checks for Open Models – OSAI Defense",
-      "titleZh": "OSAI呼吁反对开源模型实名认证",
-      "why": "OSAI组织正推动抵制针对开源AI模型开发者的身份核验要求。",
-      "url": "https://news.ycombinator.com/item?id=50892409",
-      "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
-      "metric": {
-        "up": 163,
-        "comments": 15
-      },
-      "heat": 0.069,
-      "publishedAt": "2026-12-14T16:32:17.000Z"
     },
     {
       "id": "v2ex:1264649",
@@ -602,7 +602,7 @@
       "link": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
       "metric": {
         "up": 34,
-        "comments": 66
+        "comments": 68
       },
       "heat": 0.059,
       "publishedAt": "2026-12-14T13:32:39.000Z"
@@ -618,8 +618,8 @@
       "url": "https://news.ycombinator.com/item?id=50888828",
       "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
       "metric": {
-        "up": 63,
-        "comments": 45
+        "up": 64,
+        "comments": 46
       },
       "heat": 0.054,
       "publishedAt": "2026-12-14T12:20:10.000Z"
@@ -635,11 +635,28 @@
       "url": "https://news.ycombinator.com/item?id=50894420",
       "link": "https://twitter.com/paulg/status/2132515722815316160",
       "metric": {
-        "up": 35,
-        "comments": 53
+        "up": 36,
+        "comments": 58
+      },
+      "heat": 0.053,
+      "publishedAt": "2026-12-14T18:25:33.000Z"
+    },
+    {
+      "id": "hn:50886353",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "WSJ: How AI is impacting Math 55 at Harvard",
+      "titleZh": "AI 对哈佛大学著名数学课程 Math 55 的影响",
+      "why": "华尔街日报探讨了生成式 AI 正在如何改变顶尖大学极高难度数学课的学习方式。",
+      "url": "https://news.ycombinator.com/item?id=50886353",
+      "link": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+      "metric": {
+        "up": 52,
+        "comments": 46
       },
       "heat": 0.05,
-      "publishedAt": "2026-12-14T18:25:33.000Z"
+      "publishedAt": "2026-12-14T06:52:28.000Z"
     },
     {
       "id": "hn:50882583",
@@ -655,7 +672,7 @@
         "up": 49,
         "comments": 31
       },
-      "heat": 0.04,
+      "heat": 0.038,
       "publishedAt": "2026-12-13T22:58:35.000Z"
     },
     {
@@ -669,28 +686,11 @@
       "url": "https://news.ycombinator.com/item?id=50888693",
       "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "metric": {
-        "up": 72,
+        "up": 73,
         "comments": 17
       },
-      "heat": 0.038,
+      "heat": 0.037,
       "publishedAt": "2026-12-14T12:06:02.000Z"
-    },
-    {
-      "id": "github:openai/openai-cookbook",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "openai/openai-cookbook：Examples and guides for using the OpenAI API",
-      "titleZh": "OpenAI官方开发指南Cookbook",
-      "why": "开发者学习调用OpenAI API的最佳实践案例合集。",
-      "url": "https://github.com/openai/openai-cookbook",
-      "link": "",
-      "metric": {
-        "stars": 70,
-        "total": 78060
-      },
-      "heat": 0.036,
-      "publishedAt": "2026-12-14T19:47:38.927Z"
     }
   ],
   "homeCount": 5

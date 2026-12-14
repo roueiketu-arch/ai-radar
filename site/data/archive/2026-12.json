@@ -2,6 +2,21 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "claude-code-releases:737ae61bd9ce",
+      "source": "claude-code-releases",
+      "sourceName": "Claude Code Releases",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude Code v2.1.347 更新：新增多项工具与安全特性",
+      "summary": "Claude Code 发布 v2.1.347 版本，新增 /eval-builder 工具用于 PR 代码审查测试，并支持通过 /desktop 将会话同步至 Claude Desktop。增强了系统安全保护，防止意外删除核心系统目录，同时引入 MCP 任务处理、企业身份提供商登录及 Artifact 工具内搜索功能。用户在交互体验上可使用快捷键管理自动模式下的动作权限。",
+      "originalTitle": "Claude Code v2.1.347",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "publishedAt": "2026-12-14T19:55:28.000Z",
+      "importance": 2,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "openai-news:250fe17bbcbb",
       "source": "openai-news",
       "sourceName": "OpenAI News",
@@ -42,6 +57,21 @@
       "originalTitle": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
       "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
       "publishedAt": "2026-12-14T16:17:39.927Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
+      "id": "claude-release-notes:December 14, 2026:12a71e727720",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Anthropic Plugins API 正式脱离测试阶段",
+      "summary": "Anthropic Plugins API 已正式结束测试，不再需要特定的 beta 请求头。企业版组织现在可以使用该 API 进行插件盘点、发布自定义版本，并精细化管理插件权限。开发者需注意 API 响应中 content_scan.reason 的格式变动，建议在升级代码前核对相关对比逻辑。",
+      "originalTitle": "Plugins API out of beta",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
       "importance": 3,
       "community": false,
       "dd": 1
