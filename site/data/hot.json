@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T05:47:44.644Z",
+  "updatedAt": "2026-12-14T06:17:39.386Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50883914",
       "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
-        "up": 282,
-        "comments": 310
+        "up": 320,
+        "comments": 360
       },
       "heat": 1,
       "publishedAt": "2026-12-14T01:37:28.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1316,
-        "total": 212344
+        "total": 212379
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T05:47:44.644Z"
+      "publishedAt": "2026-12-14T06:17:39.386Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9361,
-        "trend": 2160
+        "likes": 9370,
+        "trend": 2154
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 392,
-        "comments": 252
+        "up": 398,
+        "comments": 254
       },
-      "heat": 0.993,
+      "heat": 0.871,
       "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 39410
+        "total": 39447
       },
       "heat": 0.805,
-      "publishedAt": "2026-12-14T05:47:44.644Z"
+      "publishedAt": "2026-12-14T06:17:39.386Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 820,
-        "total": 87217
+        "total": 87235
       },
       "heat": 0.623,
-      "publishedAt": "2026-12-14T05:47:44.644Z"
+      "publishedAt": "2026-12-14T06:17:39.386Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 604,
-        "total": 94373
+        "total": 94394
       },
       "heat": 0.459,
-      "publishedAt": "2026-12-14T05:47:44.644Z"
+      "publishedAt": "2026-12-14T06:17:39.386Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -150,27 +150,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 271794
+        "total": 271812
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-14T05:47:44.644Z"
-    },
-    {
-      "id": "hn:50876782",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "titleZh": "利用 BitTorrent 协议进行开源模型分发",
-      "why": "开发者讨论通过种子文件方式分发权重模型，以解决大模型下载和验证的便捷性。",
-      "url": "https://news.ycombinator.com/item?id=50876782",
-      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "metric": {
-        "up": 279,
-        "comments": 42
-      },
-      "heat": 0.402,
-      "publishedAt": "2026-12-13T14:26:20.000Z"
+      "publishedAt": "2026-12-14T06:17:39.386Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -183,11 +166,28 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1021,
-        "trend": 766
+        "likes": 1023,
+        "trend": 768
       },
-      "heat": 0.355,
+      "heat": 0.357,
       "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "hn:50876782",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "titleZh": "利用 BitTorrent 协议进行开源模型分发",
+      "why": "开发者讨论通过种子文件方式分发权重模型，以解决大模型下载和验证的便捷性。",
+      "url": "https://news.ycombinator.com/item?id=50876782",
+      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "metric": {
+        "up": 281,
+        "comments": 43
+      },
+      "heat": 0.353,
+      "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -203,7 +203,7 @@
         "likes": 981,
         "trend": 652
       },
-      "heat": 0.302,
+      "heat": 0.303,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -217,9 +217,9 @@
       "url": "https://www.v2ex.com/t/1264435",
       "link": "",
       "metric": {
-        "comments": 23
+        "comments": 24
       },
-      "heat": 0.274,
+      "heat": 0.282,
       "publishedAt": "2026-12-14T02:28:33.000Z"
     },
     {
@@ -235,7 +235,7 @@
       "metric": {
         "comments": 23
       },
-      "heat": 0.274,
+      "heat": 0.271,
       "publishedAt": "2026-12-13T17:41:11.000Z"
     },
     {
@@ -249,10 +249,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1427,
+        "likes": 1433,
         "trend": 582
       },
-      "heat": 0.269,
+      "heat": 0.27,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -266,9 +266,9 @@
       "url": "https://www.v2ex.com/t/1264420",
       "link": "",
       "metric": {
-        "comments": 21
+        "comments": 22
       },
-      "heat": 0.25,
+      "heat": 0.259,
       "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
@@ -282,10 +282,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 625,
-        "trend": 528
+        "likes": 629,
+        "trend": 532
       },
-      "heat": 0.244,
+      "heat": 0.247,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -299,28 +299,11 @@
       "url": "https://news.ycombinator.com/item?id=50879674",
       "link": "https://www.air.security/blog-posts/ai-hulud",
       "metric": {
-        "up": 96,
-        "comments": 61
+        "up": 97,
+        "comments": 62
       },
-      "heat": 0.242,
+      "heat": 0.213,
       "publishedAt": "2026-12-13T18:47:49.000Z"
-    },
-    {
-      "id": "hn:50876719",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Has anyone written a complex software system with Claude?",
-      "titleZh": "用 Claude 开发复杂软件系统是否靠谱？",
-      "why": "网友讨论 Claude 在编写复杂系统时的能力表现，质疑其幻觉问题是否影响代码准确性。",
-      "url": "https://news.ycombinator.com/item?id=50876719",
-      "link": "",
-      "metric": {
-        "up": 39,
-        "comments": 73
-      },
-      "heat": 0.205,
-      "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
       "id": "hf:model:baidu/Unlimited-SVG",
@@ -333,11 +316,28 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3255,
-        "trend": 396
+        "likes": 3256,
+        "trend": 394
       },
       "heat": 0.183,
       "publishedAt": "2026-11-25T03:40:42.000Z"
+    },
+    {
+      "id": "hn:50876719",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Has anyone written a complex software system with Claude?",
+      "titleZh": "用 Claude 开发复杂软件系统是否靠谱？",
+      "why": "网友讨论 Claude 在编写复杂系统时的能力表现，质疑其幻觉问题是否影响代码准确性。",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "link": "",
+      "metric": {
+        "up": 40,
+        "comments": 73
+      },
+      "heat": 0.179,
+      "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -353,7 +353,7 @@
         "likes": 435,
         "trend": 379
       },
-      "heat": 0.175,
+      "heat": 0.176,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -367,10 +367,10 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 673,
-        "trend": 360
+        "likes": 675,
+        "trend": 362
       },
-      "heat": 0.167,
+      "heat": 0.168,
       "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
@@ -385,10 +385,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 40344
+        "total": 40360
       },
       "heat": 0.153,
-      "publishedAt": "2026-12-14T05:47:44.644Z"
+      "publishedAt": "2026-12-14T06:17:39.386Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -401,8 +401,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15505,
-        "trend": 292
+        "likes": 15508,
+        "trend": 291
       },
       "heat": 0.135,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -418,10 +418,10 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 458,
-        "trend": 274
+        "likes": 459,
+        "trend": 275
       },
-      "heat": 0.127,
+      "heat": 0.128,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -435,8 +435,8 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "link": "",
       "metric": {
-        "likes": 3145,
-        "trend": 264
+        "likes": 3147,
+        "trend": 263
       },
       "heat": 0.122,
       "publishedAt": "2026-11-23T19:59:25.000Z"
@@ -452,10 +452,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 299,
-        "trend": 259
+        "likes": 300,
+        "trend": 260
       },
-      "heat": 0.12,
+      "heat": 0.121,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -476,21 +476,20 @@
       "publishedAt": "2026-12-04T16:26:26.000Z"
     },
     {
-      "id": "hn:50882583",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1264426",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Kaiser nurses set to strike over AI",
-      "titleZh": "Kaiser医疗中心护士因AI引入计划准备罢工",
-      "why": "医疗行业工会担忧AI技术过度介入护理流程，可能影响服务质量与工作保障。",
-      "url": "https://news.ycombinator.com/item?id=50882583",
-      "link": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+      "title": "用 GPT6.3 Astra 重置经典游戏《黄金太阳》",
+      "titleZh": "开发者利用GPT6.3 Astra重制经典游戏《黄金太阳》",
+      "why": "展示了利用先进AI模型进行游戏开发与视觉重制的实际案例，引发社区关注。",
+      "url": "https://www.v2ex.com/t/1264426",
+      "link": "",
       "metric": {
-        "up": 45,
-        "comments": 26
+        "comments": 9
       },
-      "heat": 0.108,
-      "publishedAt": "2026-12-13T22:58:35.000Z"
+      "heat": 0.106,
+      "publishedAt": "2026-12-14T02:10:05.000Z"
     },
     {
       "id": "v2ex:1264404",
@@ -505,7 +504,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.107,
+      "heat": 0.106,
       "publishedAt": "2026-12-14T01:09:46.000Z"
     },
     {
@@ -520,9 +519,9 @@
       "link": "",
       "metric": {
         "likes": 987,
-        "trend": 226
+        "trend": 225
       },
-      "heat": 0.105,
+      "heat": 0.104,
       "publishedAt": "2026-12-04T05:44:10.000Z"
     },
     {
@@ -536,27 +535,28 @@
       "url": "https://huggingface.co/facebook/universal-brain-base",
       "link": "",
       "metric": {
-        "likes": 378,
-        "trend": 222
+        "likes": 379,
+        "trend": 223
       },
-      "heat": 0.103,
+      "heat": 0.104,
       "publishedAt": "2026-12-02T16:23:48.000Z"
     },
     {
-      "id": "v2ex:1264426",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:50882583",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "用 GPT6.3 Astra 重置经典游戏《黄金太阳》",
-      "titleZh": "开发者利用GPT6.3 Astra重制经典游戏《黄金太阳》",
-      "why": "展示了利用先进AI模型进行游戏开发与视觉重制的实际案例，引发社区关注。",
-      "url": "https://www.v2ex.com/t/1264426",
-      "link": "",
+      "title": "Kaiser nurses set to strike over AI",
+      "titleZh": "Kaiser医疗中心护士因AI引入计划准备罢工",
+      "why": "医疗行业工会担忧AI技术过度介入护理流程，可能影响服务质量与工作保障。",
+      "url": "https://news.ycombinator.com/item?id=50882583",
+      "link": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
       "metric": {
-        "comments": 7
+        "up": 45,
+        "comments": 27
       },
-      "heat": 0.083,
-      "publishedAt": "2026-12-14T02:10:05.000Z"
+      "heat": 0.095,
+      "publishedAt": "2026-12-13T22:58:35.000Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -570,10 +570,10 @@
       "link": "",
       "metric": {
         "stars": 83,
-        "total": 53577
+        "total": 53600
       },
       "heat": 0.063,
-      "publishedAt": "2026-12-14T05:47:44.644Z"
+      "publishedAt": "2026-12-14T06:17:39.386Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -587,10 +587,10 @@
       "link": "",
       "metric": {
         "stars": 67,
-        "total": 49156
+        "total": 49162
       },
       "heat": 0.051,
-      "publishedAt": "2026-12-14T05:47:44.644Z"
+      "publishedAt": "2026-12-14T06:17:39.386Z"
     },
     {
       "id": "v2ex:1264351",
@@ -605,7 +605,7 @@
       "metric": {
         "comments": 3
       },
-      "heat": 0.036,
+      "heat": 0.035,
       "publishedAt": "2026-12-13T13:39:29.000Z"
     },
     {
@@ -636,10 +636,10 @@
       "link": "",
       "metric": {
         "stars": 31,
-        "total": 10383
+        "total": 10391
       },
       "heat": 0.024,
-      "publishedAt": "2026-12-14T05:47:44.644Z"
+      "publishedAt": "2026-12-14T06:17:39.386Z"
     },
     {
       "id": "v2ex:1264466",
