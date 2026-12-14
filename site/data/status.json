@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T23:17:47.990Z",
+  "updatedAt": "2026-12-14T23:47:38.468Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
@@ -85,19 +85,25 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-14T23:17:47.990Z"
+      "fetchedAt": "2026-12-14T23:47:38.468Z"
     },
     "Google": {
       "name": "Google（Gemini）",
       "page": "https://aistudio.google.com/status",
       "items": [],
       "filtered": true,
-      "fetchedAt": "2026-12-14T23:17:47.990Z"
+      "fetchedAt": "2026-12-14T23:47:38.468Z"
     },
     "OpenAI": {
       "name": "OpenAI 状态页",
       "page": "https://status.openai.com",
       "items": [
+        {
+          "title": "Delays opening and sharing files in ChatGPT",
+          "url": "https://status.openai.com/incidents/01M9VE1PE09RNXST33PT0ZTXPT",
+          "publishedAt": "2026-12-14T23:26:17.000Z",
+          "resolved": false
+        },
         {
           "title": "Elevated error rates for GPT-5.4 Scale Tier API requests in the US region",
           "url": "https://status.openai.com/incidents/01M9VARJQ2DT0ARA9MM5PCSP4H",
@@ -232,7 +238,7 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-14T23:17:47.990Z"
+      "fetchedAt": "2026-12-14T23:47:38.468Z"
     }
   }
 }
