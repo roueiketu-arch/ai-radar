@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-14T18:47:38.463Z",
+  "updatedAt": "2026-12-14T19:17:39.543Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 16
+      "count": 15
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 1383,
-        "comments": 626
+        "up": 1429,
+        "comments": 652
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1923,
-        "total": 103694
+        "total": 103738
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T18:47:38.463Z"
+      "publishedAt": "2026-12-14T19:17:39.543Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9514,
-        "trend": 1997
+        "likes": 9525,
+        "trend": 1995
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -98,27 +98,27 @@
       "link": "",
       "metric": {
         "stars": 1524,
-        "total": 40139
+        "total": 40157
       },
       "heat": 0.793,
-      "publishedAt": "2026-12-14T18:47:38.463Z"
+      "publishedAt": "2026-12-14T19:17:39.543Z"
     },
     {
-      "id": "hn:50883914",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Young viewers are losing interest in AI-made content",
-      "titleZh": "年轻一代对 AI 生成内容的热度正在迅速下降",
-      "why": "网友讨论 AI 内容泛滥带来的审美疲劳及用户偏好转移。",
-      "url": "https://news.ycombinator.com/item?id=50883914",
-      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
+      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
       "metric": {
-        "up": 561,
-        "comments": 759
+        "likes": 1653,
+        "trend": 1534
       },
-      "heat": 0.789,
-      "publishedAt": "2026-12-14T01:37:28.000Z"
+      "heat": 0.769,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "v2ex:1264557",
@@ -137,21 +137,21 @@
       "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
-      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
+      "id": "hn:50883914",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Young viewers are losing interest in AI-made content",
+      "titleZh": "年轻一代对 AI 生成内容的热度正在迅速下降",
+      "why": "网友讨论 AI 内容泛滥带来的审美疲劳及用户偏好转移。",
+      "url": "https://news.ycombinator.com/item?id=50883914",
+      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
-        "likes": 1610,
-        "trend": 1495
+        "up": 562,
+        "comments": 762
       },
-      "heat": 0.749,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
+      "heat": 0.763,
+      "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
       "id": "hn:50890747",
@@ -164,10 +164,10 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 358,
-        "comments": 422
+        "up": 386,
+        "comments": 452
       },
-      "heat": 0.456,
+      "heat": 0.472,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -197,28 +197,11 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1065,
-        "trend": 799
+        "likes": 1067,
+        "trend": 801
       },
-      "heat": 0.4,
+      "heat": 0.402,
       "publishedAt": "2026-12-01T19:10:20.000Z"
-    },
-    {
-      "id": "hn:50879862",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "titleZh": "AI 正在以每 15 天生成一个互联网内容总量级的速度扩张",
-      "why": "研究指出 AI 内容生产速度惊人，引发了关于互联网生态及数据质量的广泛讨论。",
-      "url": "https://news.ycombinator.com/item?id=50879862",
-      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "metric": {
-        "up": 433,
-        "comments": 286
-      },
-      "heat": 0.381,
-      "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -232,10 +215,10 @@
       "link": "",
       "metric": {
         "stars": 676,
-        "total": 272173
+        "total": 272184
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-14T18:47:38.463Z"
+      "publishedAt": "2026-12-14T19:17:39.543Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -249,10 +232,10 @@
       "link": "",
       "metric": {
         "stars": 672,
-        "total": 53947
+        "total": 53962
       },
       "heat": 0.349,
-      "publishedAt": "2026-12-14T18:47:38.463Z"
+      "publishedAt": "2026-12-14T19:17:39.543Z"
     },
     {
       "id": "v2ex:1264589",
@@ -281,10 +264,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1483,
-        "trend": 593
+        "likes": 1484,
+        "trend": 594
       },
-      "heat": 0.297,
+      "heat": 0.298,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -298,28 +281,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 683,
-        "trend": 580
+        "likes": 687,
+        "trend": 584
       },
-      "heat": 0.29,
+      "heat": 0.293,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "CohereLabs/cohere-transcribe-2.0（automatic-speech-recognition）",
-      "titleZh": "CohereLabs 推出语音转录模型 2.0",
-      "why": "CohereLabs 发布的高效自动语音识别模型，社区下载量很高。",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "link": "",
-      "metric": {
-        "likes": 1001,
-        "trend": 578
-      },
-      "heat": 0.289,
-      "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
       "id": "github:alexsjones/llmfit",
@@ -333,10 +299,27 @@
       "link": "",
       "metric": {
         "stars": 553,
-        "total": 40664
+        "total": 40667
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-14T18:47:38.463Z"
+      "publishedAt": "2026-12-14T19:17:39.543Z"
+    },
+    {
+      "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "CohereLabs/cohere-transcribe-2.0（automatic-speech-recognition）",
+      "titleZh": "CohereLabs 推出语音转录模型 2.0",
+      "why": "CohereLabs 发布的高效自动语音识别模型，社区下载量很高。",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "link": "",
+      "metric": {
+        "likes": 1001,
+        "trend": 572
+      },
+      "heat": 0.287,
+      "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -352,7 +335,7 @@
         "likes": 464,
         "trend": 408
       },
-      "heat": 0.204,
+      "heat": 0.205,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -366,10 +349,10 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3266,
-        "trend": 325
+        "likes": 3267,
+        "trend": 324
       },
-      "heat": 0.163,
+      "heat": 0.162,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -384,9 +367,9 @@
       "link": "",
       "metric": {
         "likes": 678,
-        "trend": 301
+        "trend": 297
       },
-      "heat": 0.151,
+      "heat": 0.149,
       "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
@@ -400,8 +383,8 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 482,
-        "trend": 293
+        "likes": 483,
+        "trend": 294
       },
       "heat": 0.147,
       "publishedAt": "2026-12-07T16:20:48.000Z"
@@ -434,8 +417,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15557,
-        "trend": 283
+        "likes": 15560,
+        "trend": 284
       },
       "heat": 0.142,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -451,10 +434,10 @@
       "url": "https://huggingface.co/Cloudflare/clef-2",
       "link": "",
       "metric": {
-        "likes": 287,
-        "trend": 252
+        "likes": 288,
+        "trend": 253
       },
-      "heat": 0.126,
+      "heat": 0.127,
       "publishedAt": "2026-12-08T22:06:42.000Z"
     },
     {
@@ -492,6 +475,23 @@
       "publishedAt": "2026-12-02T16:23:48.000Z"
     },
     {
+      "id": "hn:50893169",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Agent",
+      "titleZh": "Google Gemini Agent 功能引发热议",
+      "why": "网友讨论 Gemini Agent 在自动化任务执行和智能交互方面的最新潜力与表现。",
+      "url": "https://news.ycombinator.com/item?id=50893169",
+      "link": "https://gemini.google/overview/agent/",
+      "metric": {
+        "up": 115,
+        "comments": 82
+      },
+      "heat": 0.102,
+      "publishedAt": "2026-12-14T17:12:31.000Z"
+    },
+    {
       "id": "github:openai/skills",
       "src": "github",
       "source": "GitHub 趋势",
@@ -503,27 +503,10 @@
       "link": "",
       "metric": {
         "stars": 185,
-        "total": 29774
+        "total": 29783
       },
       "heat": 0.096,
-      "publishedAt": "2026-12-14T18:47:38.463Z"
-    },
-    {
-      "id": "hn:50879674",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "titleZh": "警惕 AI Hulud：针对 AI 智能体的恶意攻击活动正在蔓延",
-      "why": "安全专家发现有针对 AI Agent 的恶意活动，社区正关注 AI 应用的安全防护挑战。",
-      "url": "https://news.ycombinator.com/item?id=50879674",
-      "link": "https://www.air.security/blog-posts/ai-hulud",
-      "metric": {
-        "up": 104,
-        "comments": 73
-      },
-      "heat": 0.095,
-      "publishedAt": "2026-12-13T18:47:49.000Z"
+      "publishedAt": "2026-12-14T19:17:39.543Z"
     },
     {
       "id": "v2ex:1264649",
@@ -574,6 +557,23 @@
       "publishedAt": "2026-12-13T12:20:15.000Z"
     },
     {
+      "id": "hn:50890044",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "titleZh": "DeepSeek v4.1 Flash 使用体验分享",
+      "why": "网友讨论该模型在持续使用一小时后的具体表现与实际反馈。",
+      "url": "https://news.ycombinator.com/item?id=50890044",
+      "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "metric": {
+        "up": 109,
+        "comments": 36
+      },
+      "heat": 0.066,
+      "publishedAt": "2026-12-14T13:59:18.000Z"
+    },
+    {
       "id": "hn:50889685",
       "src": "hn",
       "source": "Hacker News",
@@ -585,61 +585,10 @@
       "link": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
       "metric": {
         "up": 34,
-        "comments": 64
-      },
-      "heat": 0.061,
-      "publishedAt": "2026-12-14T13:32:39.000Z"
-    },
-    {
-      "id": "hn:50893169",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Agent",
-      "titleZh": "Google Gemini Agent 功能引发热议",
-      "why": "网友讨论 Gemini Agent 在自动化任务执行和智能交互方面的最新潜力与表现。",
-      "url": "https://news.ycombinator.com/item?id=50893169",
-      "link": "https://gemini.google/overview/agent/",
-      "metric": {
-        "up": 70,
-        "comments": 44
+        "comments": 65
       },
       "heat": 0.06,
-      "publishedAt": "2026-12-14T17:12:31.000Z"
-    },
-    {
-      "id": "hn:50890044",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-      "titleZh": "DeepSeek v4.1 Flash 使用体验分享",
-      "why": "网友讨论该模型在持续使用一小时后的具体表现与实际反馈。",
-      "url": "https://news.ycombinator.com/item?id=50890044",
-      "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "metric": {
-        "up": 98,
-        "comments": 28
-      },
-      "heat": 0.058,
-      "publishedAt": "2026-12-14T13:59:18.000Z"
-    },
-    {
-      "id": "hn:50888828",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "titleZh": "Radio ga ga：极简复古的AI语音交互设备",
-      "why": "该项目用模拟拨盘和电子墨水屏取代屏幕，带来独特的离线感AI语音交互体验。",
-      "url": "https://news.ycombinator.com/item?id=50888828",
-      "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-      "metric": {
-        "up": 59,
-        "comments": 45
-      },
-      "heat": 0.057,
-      "publishedAt": "2026-12-14T12:20:10.000Z"
+      "publishedAt": "2026-12-14T13:32:39.000Z"
     },
     {
       "id": "hn:50892409",
@@ -652,11 +601,28 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 111,
-        "comments": 5
+        "up": 140,
+        "comments": 9
       },
-      "heat": 0.046,
+      "heat": 0.058,
       "publishedAt": "2026-12-14T16:32:17.000Z"
+    },
+    {
+      "id": "hn:50888828",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "titleZh": "Radio ga ga：极简复古的AI语音交互设备",
+      "why": "该项目用模拟拨盘和电子墨水屏取代屏幕，带来独特的离线感AI语音交互体验。",
+      "url": "https://news.ycombinator.com/item?id=50888828",
+      "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "metric": {
+        "up": 63,
+        "comments": 45
+      },
+      "heat": 0.056,
+      "publishedAt": "2026-12-14T12:20:10.000Z"
     },
     {
       "id": "hn:50882583",
@@ -672,7 +638,7 @@
         "up": 49,
         "comments": 31
       },
-      "heat": 0.042,
+      "heat": 0.041,
       "publishedAt": "2026-12-13T22:58:35.000Z"
     },
     {
@@ -686,11 +652,44 @@
       "url": "https://news.ycombinator.com/item?id=50888693",
       "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "metric": {
-        "up": 71,
-        "comments": 15
+        "up": 72,
+        "comments": 17
       },
-      "heat": 0.038,
+      "heat": 0.039,
       "publishedAt": "2026-12-14T12:06:02.000Z"
+    },
+    {
+      "id": "github:openai/openai-cookbook",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "openai/openai-cookbook：Examples and guides for using the OpenAI API",
+      "titleZh": "OpenAI官方开发指南Cookbook",
+      "why": "开发者学习调用OpenAI API的最佳实践案例合集。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "link": "",
+      "metric": {
+        "stars": 70,
+        "total": 78054
+      },
+      "heat": 0.036,
+      "publishedAt": "2026-12-14T19:17:39.543Z"
+    },
+    {
+      "id": "v2ex:1264558",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT 6.3 Astra 三倍用量永久生效，但是 plus 用户的 5h 限额不变",
+      "titleZh": "OpenAI 调整 GPT-4o 额度限制引发用户讨论",
+      "why": "针对 OpenAI 新的额度调整政策，用户讨论其对 Plus 会员权益的影响与合理性。",
+      "url": "https://www.v2ex.com/t/1264558",
+      "link": "",
+      "metric": {
+        "comments": 1
+      },
+      "heat": 0.033,
+      "publishedAt": "2026-12-14T06:53:44.000Z"
     }
   ],
   "homeCount": 5
