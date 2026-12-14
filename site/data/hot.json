@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T04:47:48.885Z",
+  "updatedAt": "2026-12-14T05:17:38.399Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 378,
-        "comments": 248
+        "up": 384,
+        "comments": 251
       },
       "heat": 1,
       "publishedAt": "2026-12-13T19:06:06.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1316,
-        "total": 212277
+        "total": 212306
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T04:47:48.885Z"
+      "publishedAt": "2026-12-14T05:17:38.399Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,11 +64,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9352,
-        "trend": 2161
+        "likes": 9357,
+        "trend": 2162
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:50883914",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Young viewers are losing interest in AI-made content",
+      "titleZh": "年轻一代对 AI 生成内容的热度正在迅速下降",
+      "why": "网友讨论 AI 内容泛滥带来的审美疲劳及用户偏好转移。",
+      "url": "https://news.ycombinator.com/item?id=50883914",
+      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "metric": {
+        "up": 253,
+        "comments": 267
+      },
+      "heat": 0.888,
+      "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
       "id": "github:mksglu/context-mode",
@@ -82,27 +99,10 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 39355
+        "total": 39378
       },
       "heat": 0.805,
-      "publishedAt": "2026-12-14T04:47:48.885Z"
-    },
-    {
-      "id": "hn:50883914",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Young viewers are losing interest in AI-made content",
-      "titleZh": "年轻一代对 AI 生成内容的热度正在迅速下降",
-      "why": "网友讨论 AI 内容泛滥带来的审美疲劳及用户偏好转移。",
-      "url": "https://news.ycombinator.com/item?id=50883914",
-      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "metric": {
-        "up": 218,
-        "comments": 213
-      },
-      "heat": 0.737,
-      "publishedAt": "2026-12-14T01:37:28.000Z"
+      "publishedAt": "2026-12-14T05:17:38.399Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 820,
-        "total": 87184
+        "total": 87196
       },
       "heat": 0.623,
-      "publishedAt": "2026-12-14T04:47:48.885Z"
+      "publishedAt": "2026-12-14T05:17:38.399Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 604,
-        "total": 94334
+        "total": 94348
       },
       "heat": 0.459,
-      "publishedAt": "2026-12-14T04:47:48.885Z"
+      "publishedAt": "2026-12-14T05:17:38.399Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -150,10 +150,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 271772
+        "total": 271780
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-14T04:47:48.885Z"
+      "publishedAt": "2026-12-14T05:17:38.399Z"
     },
     {
       "id": "hn:50876782",
@@ -166,10 +166,10 @@
       "url": "https://news.ycombinator.com/item?id=50876782",
       "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "up": 274,
+        "up": 275,
         "comments": 41
       },
-      "heat": 0.407,
+      "heat": 0.403,
       "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
@@ -183,8 +183,8 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1019,
-        "trend": 765
+        "likes": 1021,
+        "trend": 766
       },
       "heat": 0.354,
       "publishedAt": "2026-12-01T19:10:20.000Z"
@@ -200,10 +200,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 977,
-        "trend": 648
+        "likes": 979,
+        "trend": 650
       },
-      "heat": 0.3,
+      "heat": 0.301,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -233,8 +233,8 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1416,
-        "trend": 581
+        "likes": 1422,
+        "trend": 582
       },
       "heat": 0.269,
       "publishedAt": "2026-12-08T01:40:01.000Z"
@@ -250,10 +250,10 @@
       "url": "https://news.ycombinator.com/item?id=50879674",
       "link": "https://www.air.security/blog-posts/ai-hulud",
       "metric": {
-        "up": 93,
-        "comments": 60
+        "up": 95,
+        "comments": 61
       },
-      "heat": 0.244,
+      "heat": 0.245,
       "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
@@ -267,11 +267,27 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 621,
-        "trend": 524
+        "likes": 624,
+        "trend": 527
       },
-      "heat": 0.242,
+      "heat": 0.244,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "v2ex:1264420",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "claude 最近降智问题，有没有人遇到",
+      "titleZh": "Claude近期模型表现引发用户质疑“降智”",
+      "why": "用户反馈Claude处理任务效率变低且审美出现异常，怀疑模型后端逻辑发生变化。",
+      "url": "https://www.v2ex.com/t/1264420",
+      "link": "",
+      "metric": {
+        "comments": 19
+      },
+      "heat": 0.229,
+      "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
       "id": "hn:50876719",
@@ -287,7 +303,7 @@
         "up": 39,
         "comments": 73
       },
-      "heat": 0.212,
+      "heat": 0.209,
       "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
@@ -301,9 +317,9 @@
       "url": "https://www.v2ex.com/t/1264435",
       "link": "",
       "metric": {
-        "comments": 16
+        "comments": 17
       },
-      "heat": 0.193,
+      "heat": 0.205,
       "publishedAt": "2026-12-14T02:28:33.000Z"
     },
     {
@@ -317,8 +333,8 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3253,
-        "trend": 399
+        "likes": 3254,
+        "trend": 400
       },
       "heat": 0.185,
       "publishedAt": "2026-11-25T03:40:42.000Z"
@@ -351,7 +367,7 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 672,
+        "likes": 673,
         "trend": 360
       },
       "heat": 0.167,
@@ -369,26 +385,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 40320
+        "total": 40331
       },
       "heat": 0.153,
-      "publishedAt": "2026-12-14T04:47:48.885Z"
-    },
-    {
-      "id": "v2ex:1264420",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "claude 最近降智问题，有没有人遇到",
-      "titleZh": "Claude近期模型表现引发用户质疑“降智”",
-      "why": "用户反馈Claude处理任务效率变低且审美出现异常，怀疑模型后端逻辑发生变化。",
-      "url": "https://www.v2ex.com/t/1264420",
-      "link": "",
-      "metric": {
-        "comments": 12
-      },
-      "heat": 0.145,
-      "publishedAt": "2026-12-14T01:57:42.000Z"
+      "publishedAt": "2026-12-14T05:17:38.399Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -401,10 +401,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15501,
-        "trend": 292
+        "likes": 15503,
+        "trend": 293
       },
-      "heat": 0.135,
+      "heat": 0.136,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -418,10 +418,10 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 457,
-        "trend": 273
+        "likes": 458,
+        "trend": 274
       },
-      "heat": 0.126,
+      "heat": 0.127,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -435,10 +435,10 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "link": "",
       "metric": {
-        "likes": 3144,
-        "trend": 270
+        "likes": 3145,
+        "trend": 268
       },
-      "heat": 0.125,
+      "heat": 0.124,
       "publishedAt": "2026-11-23T19:59:25.000Z"
     },
     {
@@ -452,10 +452,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 297,
-        "trend": 258
+        "likes": 298,
+        "trend": 259
       },
-      "heat": 0.119,
+      "heat": 0.12,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -469,8 +469,8 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
       "link": "",
       "metric": {
-        "likes": 534,
-        "trend": 255
+        "likes": 535,
+        "trend": 256
       },
       "heat": 0.118,
       "publishedAt": "2026-12-04T16:26:26.000Z"
@@ -502,7 +502,7 @@
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
       "link": "",
       "metric": {
-        "likes": 985,
+        "likes": 986,
         "trend": 227
       },
       "heat": 0.105,
@@ -537,9 +537,9 @@
       "link": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
       "metric": {
         "up": 45,
-        "comments": 20
+        "comments": 21
       },
-      "heat": 0.097,
+      "heat": 0.098,
       "publishedAt": "2026-12-13T22:58:35.000Z"
     },
     {
@@ -570,10 +570,10 @@
       "link": "",
       "metric": {
         "stars": 83,
-        "total": 53552
+        "total": 53557
       },
       "heat": 0.063,
-      "publishedAt": "2026-12-14T04:47:48.885Z"
+      "publishedAt": "2026-12-14T05:17:38.399Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -587,10 +587,10 @@
       "link": "",
       "metric": {
         "stars": 67,
-        "total": 49142
+        "total": 49147
       },
       "heat": 0.051,
-      "publishedAt": "2026-12-14T04:47:48.885Z"
+      "publishedAt": "2026-12-14T05:17:38.399Z"
     },
     {
       "id": "v2ex:1264351",
@@ -636,10 +636,10 @@
       "link": "",
       "metric": {
         "stars": 31,
-        "total": 10369
+        "total": 10374
       },
       "heat": 0.024,
-      "publishedAt": "2026-12-14T04:47:48.885Z"
+      "publishedAt": "2026-12-14T05:17:38.399Z"
     },
     {
       "id": "v2ex:1264466",
