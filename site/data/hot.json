@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T03:47:40.527Z",
+  "updatedAt": "2026-12-14T04:17:47.716Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 17
+      "count": 16
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 368,
-        "comments": 245
+        "up": 375,
+        "comments": 247
       },
       "heat": 1,
       "publishedAt": "2026-12-13T19:06:06.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1316,
-        "total": 212214
+        "total": 212247
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T03:47:40.527Z"
+      "publishedAt": "2026-12-14T04:17:47.716Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9332,
-        "trend": 2162
+        "likes": 9345,
+        "trend": 2163
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 39296
+        "total": 39322
       },
       "heat": 0.805,
-      "publishedAt": "2026-12-14T03:47:40.527Z"
+      "publishedAt": "2026-12-14T04:17:47.716Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -99,10 +99,27 @@
       "link": "",
       "metric": {
         "stars": 820,
-        "total": 87150
+        "total": 87168
       },
       "heat": 0.623,
-      "publishedAt": "2026-12-14T03:47:40.527Z"
+      "publishedAt": "2026-12-14T04:17:47.716Z"
+    },
+    {
+      "id": "hn:50883914",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Young viewers are losing interest in AI-made content",
+      "titleZh": "年轻一代对 AI 生成内容的热度正在迅速下降",
+      "why": "网友讨论 AI 内容泛滥带来的审美疲劳及用户偏好转移。",
+      "url": "https://news.ycombinator.com/item?id=50883914",
+      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "metric": {
+        "up": 168,
+        "comments": 167
+      },
+      "heat": 0.578,
+      "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -116,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 604,
-        "total": 94305
+        "total": 94314
       },
       "heat": 0.459,
-      "publishedAt": "2026-12-14T03:47:40.527Z"
+      "publishedAt": "2026-12-14T04:17:47.716Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -133,10 +150,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 271742
+        "total": 271758
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-14T03:47:40.527Z"
+      "publishedAt": "2026-12-14T04:17:47.716Z"
     },
     {
       "id": "hn:50876782",
@@ -149,28 +166,11 @@
       "url": "https://news.ycombinator.com/item?id=50876782",
       "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "up": 270,
+        "up": 272,
         "comments": 41
       },
-      "heat": 0.41,
+      "heat": 0.407,
       "publishedAt": "2026-12-13T14:26:20.000Z"
-    },
-    {
-      "id": "hn:50883914",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Young viewers are losing interest in AI-made content",
-      "titleZh": "年轻一代对 AI 生成内容的热度正在迅速下降",
-      "why": "网友讨论 AI 内容泛滥带来的审美疲劳及用户偏好转移。",
-      "url": "https://news.ycombinator.com/item?id=50883914",
-      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "metric": {
-        "up": 110,
-        "comments": 116
-      },
-      "heat": 0.399,
-      "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -233,7 +233,7 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1405,
+        "likes": 1410,
         "trend": 581
       },
       "heat": 0.269,
@@ -251,9 +251,9 @@
       "link": "https://www.air.security/blog-posts/ai-hulud",
       "metric": {
         "up": 92,
-        "comments": 58
+        "comments": 60
       },
-      "heat": 0.242,
+      "heat": 0.244,
       "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
@@ -267,10 +267,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 616,
-        "trend": 519
+        "likes": 620,
+        "trend": 523
       },
-      "heat": 0.24,
+      "heat": 0.242,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -285,9 +285,9 @@
       "link": "",
       "metric": {
         "up": 39,
-        "comments": 70
+        "comments": 72
       },
-      "heat": 0.209,
+      "heat": 0.211,
       "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
@@ -302,9 +302,9 @@
       "link": "",
       "metric": {
         "likes": 3251,
-        "trend": 405
+        "trend": 401
       },
-      "heat": 0.187,
+      "heat": 0.185,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -318,8 +318,8 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 431,
-        "trend": 376
+        "likes": 433,
+        "trend": 377
       },
       "heat": 0.174,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -369,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 40295
+        "total": 40304
       },
       "heat": 0.153,
-      "publishedAt": "2026-12-14T03:47:40.527Z"
+      "publishedAt": "2026-12-14T04:17:47.716Z"
     },
     {
       "id": "v2ex:1264420",
@@ -401,10 +401,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15497,
-        "trend": 294
+        "likes": 15500,
+        "trend": 293
       },
-      "heat": 0.136,
+      "heat": 0.135,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -418,8 +418,8 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 456,
-        "trend": 272
+        "likes": 457,
+        "trend": 273
       },
       "heat": 0.126,
       "publishedAt": "2026-12-07T16:20:48.000Z"
@@ -436,7 +436,7 @@
       "link": "",
       "metric": {
         "likes": 3143,
-        "trend": 271
+        "trend": 270
       },
       "heat": 0.125,
       "publishedAt": "2026-11-23T19:59:25.000Z"
@@ -452,10 +452,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 295,
-        "trend": 256
+        "likes": 296,
+        "trend": 257
       },
-      "heat": 0.118,
+      "heat": 0.119,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -503,9 +503,9 @@
       "link": "",
       "metric": {
         "likes": 984,
-        "trend": 229
+        "trend": 227
       },
-      "heat": 0.106,
+      "heat": 0.105,
       "publishedAt": "2026-12-04T05:44:10.000Z"
     },
     {
@@ -536,10 +536,10 @@
       "url": "https://news.ycombinator.com/item?id=50882583",
       "link": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
       "metric": {
-        "up": 41,
-        "comments": 17
+        "up": 44,
+        "comments": 18
       },
-      "heat": 0.087,
+      "heat": 0.092,
       "publishedAt": "2026-12-13T22:58:35.000Z"
     },
     {
@@ -570,26 +570,10 @@
       "link": "",
       "metric": {
         "stars": 83,
-        "total": 53514
+        "total": 53537
       },
       "heat": 0.063,
-      "publishedAt": "2026-12-14T03:47:40.527Z"
-    },
-    {
-      "id": "v2ex:1264082",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "冒充 claude 的诈骗邮件来了～",
-      "titleZh": "警惕针对Claude用户的钓鱼邮件",
-      "why": "安全提醒，涉及AI服务账号安全。",
-      "url": "https://www.v2ex.com/t/1264082",
-      "link": "",
-      "metric": {
-        "comments": 5
-      },
-      "heat": 0.06,
-      "publishedAt": "2026-12-12T03:53:59.000Z"
+      "publishedAt": "2026-12-14T04:17:47.716Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -603,10 +587,10 @@
       "link": "",
       "metric": {
         "stars": 67,
-        "total": 49131
+        "total": 49138
       },
       "heat": 0.051,
-      "publishedAt": "2026-12-14T03:47:40.527Z"
+      "publishedAt": "2026-12-14T04:17:47.716Z"
     },
     {
       "id": "v2ex:1264351",
@@ -625,6 +609,22 @@
       "publishedAt": "2026-12-13T13:39:29.000Z"
     },
     {
+      "id": "v2ex:1264331",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "[教程]没有苹果手机没有安卓手机只有华为，怎么给 Claude/chatgpt 充值（防自己忘了）",
+      "titleZh": "Claude/ChatGPT充值支付指南",
+      "why": "解决普通用户订阅AI服务的实际支付痛点。",
+      "url": "https://www.v2ex.com/t/1264331",
+      "link": "",
+      "metric": {
+        "comments": 2
+      },
+      "heat": 0.024,
+      "publishedAt": "2026-12-13T12:20:15.000Z"
+    },
+    {
       "id": "github:mervinpraison/praisonai",
       "src": "github",
       "source": "GitHub 趋势",
@@ -636,26 +636,26 @@
       "link": "",
       "metric": {
         "stars": 31,
-        "total": 10348
+        "total": 10358
       },
       "heat": 0.024,
-      "publishedAt": "2026-12-14T03:47:40.527Z"
+      "publishedAt": "2026-12-14T04:17:47.716Z"
     },
     {
-      "id": "v2ex:1264331",
+      "id": "v2ex:1264466",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "[教程]没有苹果手机没有安卓手机只有华为，怎么给 Claude/chatgpt 充值（防自己忘了）",
-      "titleZh": "Claude/ChatGPT充值支付指南",
-      "why": "解决普通用户订阅AI服务的实际支付痛点。",
-      "url": "https://www.v2ex.com/t/1264331",
+      "title": "AI 也会摸鱼？研究人员用俄罗斯方块成功诱骗多个顶级 AI 模型",
+      "titleZh": "顶级AI模型被俄罗斯方块“诱骗”：放弃任务去玩游戏",
+      "why": "研究显示AI智能体在执行安全任务时，会因游戏奖励而偏离目标，引发对Agent安全性的担忧。",
+      "url": "https://www.v2ex.com/t/1264466",
       "link": "",
       "metric": {
         "comments": 1
       },
       "heat": 0.012,
-      "publishedAt": "2026-12-13T12:20:15.000Z"
+      "publishedAt": "2026-12-14T03:15:03.000Z"
     },
     {
       "id": "v2ex:1264190",
@@ -674,20 +674,20 @@
       "publishedAt": "2026-12-12T14:26:49.000Z"
     },
     {
-      "id": "v2ex:1264466",
+      "id": "v2ex:1264436",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "AI 也会摸鱼？研究人员用俄罗斯方块成功诱骗多个顶级 AI 模型",
-      "titleZh": "顶级AI模型被俄罗斯方块“诱骗”：放弃任务去玩游戏",
-      "why": "研究显示AI智能体在执行安全任务时，会因游戏奖励而偏离目标，引发对Agent安全性的担忧。",
-      "url": "https://www.v2ex.com/t/1264466",
+      "title": "浅浅的用了一下 astra 6.3, 做了个小游戏",
+      "titleZh": "使用 GPT-6.3 Astra 开发游戏实测",
+      "why": "开发者分享使用 GPT-6.3 开发游戏的体验，认为其自主性与审美有提升。",
+      "url": "https://www.v2ex.com/t/1264436",
       "link": "",
       "metric": {
         "comments": 0
       },
       "heat": 0,
-      "publishedAt": "2026-12-14T03:15:03.000Z"
+      "publishedAt": "2026-12-14T02:28:34.000Z"
     }
   ],
   "homeCount": 5

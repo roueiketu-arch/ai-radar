@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T15:47:46.661Z",
-  "rangeStart": "2026-12-06T15:47:40.877Z",
-  "rangeEnd": "2026-12-13T15:47:40.877Z",
+  "generatedAt": "2026-12-14T04:17:53.440Z",
+  "rangeStart": "2026-12-07T04:17:47.716Z",
+  "rangeEnd": "2026-12-14T04:17:47.716Z",
   "total": 60,
-  "intro": "本周 AI 领域动作频频。OpenAI 发布了旗舰模型 GPT-6.3 Astra；Google 则在模型生态和企业级应用上全线发力，推出了 AlphaFold 激酶模型及 Gemini Nano Banana 3 等工具；Anthropic 持续深耕 Agent 开发与企业合规功能，多方生态都在加速 AI 生产力布局。",
+  "intro": "本周 AI 领域更新频繁，OpenAI 发布旗舰模型 GPT-6.3 Astra，Google 推出 Nano Banana 3 图像模型及语音转写模型，Anthropic 则重点强化了 Claude 的企业级开发与安全管控能力。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,18 +15,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-11T19:00:00.000Z",
-      "why": "GPT-6.3 Astra 提升了多模态感知能力与 API 响应，并显著增加了用户配额，直接惠及开发者与重度用户。"
-    },
-    {
-      "id": "deepmind-blog:59e896b56ef6",
-      "title": "Google发布分子生物学模型AlphaFold Kinome",
-      "summary": "Google DeepMind联合EMBL-EBI推出了全新的分子生物学模型AlphaFold Kinome，该模型基于AlphaFold 3构建，可预测细胞信号转导激酶如何调控蛋白质。官方在AlphaFold数据库中发布了跨越六个物种的超1.5亿条激酶信号预测，帮助科学家深入理解细胞功能及癌症等疾病机制。",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "vendor": "Google",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-10T13:59:25.000Z",
-      "why": "AlphaFold Kinome 模型在分子生物学领域取得突破，为科学研究提供深度预测，是 AI 驱动基础科学的代表性成果。"
+      "why": "OpenAI 旗舰模型更新，直接处理视听信息能力增强，且用户可用额度与 API 性能均有提升。"
     },
     {
       "id": "gemini-changelog:December 8, 2026:6353270c1b2c",
@@ -37,7 +26,18 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-08T12:00:00.000Z",
-      "why": "Nano Banana 3 带来专业级图像编辑功能并全面可用，为创作者在 Gemini 生态内提供了更精细的图像生成与控制。"
+      "why": "Google 全新图像模型上线，支持高分辨率及专业级图层处理，显著扩展了开发者的图像工作流能力。"
+    },
+    {
+      "id": "deepmind-blog:59e896b56ef6",
+      "title": "Google发布分子生物学模型AlphaFold Kinome",
+      "summary": "Google DeepMind联合EMBL-EBI推出了全新的分子生物学模型AlphaFold Kinome，该模型基于AlphaFold 3构建，可预测细胞信号转导激酶如何调控蛋白质。官方在AlphaFold数据库中发布了跨越六个物种的超1.5亿条激酶信号预测，帮助科学家深入理解细胞功能及癌症等疾病机制。",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "vendor": "Google",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-10T13:59:25.000Z",
+      "why": "AlphaFold 系列新作助力生物科学，为科研人员提供大规模激酶信号预测，深入疾病机制研究。"
     },
     {
       "id": "claude-code-releases:e66b1a06064a",
@@ -48,18 +48,18 @@
       "category": "feature",
       "importance": 4,
       "publishedAt": "2026-12-10T22:04:55.000Z",
-      "why": "Claude Code 持续迭代，增强了企业集成与工作流恢复功能，极大优化了开发者使用 AI 辅助编码的效率与体验。"
+      "why": "Claude Code 迎来重磅更新，强化工作流恢复及企业安全身份支持，提升了开发辅助工具的生产力。"
     },
     {
-      "id": "gemini-changelog:December 11, 2026:3d23a2aff070",
-      "title": "Gemini 4更新Prompt缓存计费与TTL规则",
-      "summary": "Google宣布自2027年1月12日起，Gemini 4模型的Prompt缓存写入费用调整为基础输入费率的1.25倍。同时，缓存读取折扣（0.05倍）的默认有效期（TTL）提升至至少5分钟。此次更新旨在提升缓存使用的可预测性，开发者可通过官方文档查看详情或选择提前退出该机制。",
+      "id": "gemini-changelog:December 10, 2026:3601eea32576",
+      "title": "Gemini Transcribe 1上线，价格降37%",
+      "summary": "Google在Interactions API和generateContent API发布Gemini Transcribe 1，可作为gemini-3.5-transcribe的直接替代。支持最长8小时音频、词级时间戳、15分钟内8人说话人分离、1000词自定义词表和最多93种语言，付费层价格为每百万token音频输入1.25美元、文本输出7.5美元，较前代低37%。",
       "url": "https://ai.google.dev/gemini-api/docs/changelog",
       "vendor": "Google",
-      "category": "feature",
+      "category": "model",
       "importance": 4,
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "why": "Gemini 4 调整 Prompt 缓存计费规则，对依赖长上下文构建 Agent 的开发者而言，成本预测与合规性管理至关重要。"
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "why": "语音转写模型降价并提升性能，极大降低了大规模音频处理任务的成本，对多模态应用开发者利好。"
     }
   ]
 }
