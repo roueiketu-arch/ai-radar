@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:47:37.864Z",
+  "updatedAt": "2026-12-14T00:17:39.207Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 297,
-        "comments": 218
+        "up": 310,
+        "comments": 223
       },
       "heat": 1,
       "publishedAt": "2026-12-13T19:06:06.000Z"
@@ -47,11 +47,11 @@
       "url": "https://github.com/DietrichGebert/ponytail",
       "link": "",
       "metric": {
-        "stars": 1323,
-        "total": 211902
+        "stars": 1316,
+        "total": 211929
       },
       "heat": 1,
-      "publishedAt": "2026-12-13T23:47:37.864Z"
+      "publishedAt": "2026-12-14T00:17:39.207Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9268,
-        "trend": 2185
+        "likes": 9277,
+        "trend": 2184
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -81,11 +81,11 @@
       "url": "https://github.com/mksglu/context-mode",
       "link": "",
       "metric": {
-        "stars": 1067,
-        "total": 39010
+        "stars": 1059,
+        "total": 39037
       },
-      "heat": 0.807,
-      "publishedAt": "2026-12-13T23:47:37.864Z"
+      "heat": 0.805,
+      "publishedAt": "2026-12-14T00:17:39.207Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -98,11 +98,11 @@
       "url": "https://github.com/cloudflare/security-audit-skill",
       "link": "",
       "metric": {
-        "stars": 835,
-        "total": 87006
+        "stars": 820,
+        "total": 87021
       },
-      "heat": 0.631,
-      "publishedAt": "2026-12-13T23:47:37.864Z"
+      "heat": 0.623,
+      "publishedAt": "2026-12-14T00:17:39.207Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -115,11 +115,11 @@
       "url": "https://github.com/koala73/worldmonitor",
       "link": "",
       "metric": {
-        "stars": 606,
-        "total": 94133
+        "stars": 604,
+        "total": 94147
       },
-      "heat": 0.458,
-      "publishedAt": "2026-12-13T23:47:37.864Z"
+      "heat": 0.459,
+      "publishedAt": "2026-12-14T00:17:39.207Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -132,11 +132,11 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "link": "",
       "metric": {
-        "stars": 579,
-        "total": 271644
+        "stars": 576,
+        "total": 271656
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-13T23:47:37.864Z"
+      "publishedAt": "2026-12-14T00:17:39.207Z"
     },
     {
       "id": "hn:50876782",
@@ -149,10 +149,10 @@
       "url": "https://news.ycombinator.com/item?id=50876782",
       "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "up": 232,
+        "up": 236,
         "comments": 39
       },
-      "heat": 0.423,
+      "heat": 0.415,
       "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
@@ -166,11 +166,27 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1006,
-        "trend": 755
+        "likes": 1008,
+        "trend": 756
       },
       "heat": 0.346,
       "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "v2ex:1264338",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "[首发+送码] Mirror Hub：用手机远程控真机/模拟器，补齐 AI Coding 开发 App 的最后一步验收",
+      "titleZh": "Mirror Hub：AI 编程后的移动端调试工具",
+      "why": "开发者分享了补齐 AI Coding 链路的验收工具，支持用手机直接操作远程设备测试 App。",
+      "url": "https://www.v2ex.com/t/1264338",
+      "link": "",
+      "metric": {
+        "comments": 25
+      },
+      "heat": 0.308,
+      "publishedAt": "2026-12-13T12:37:13.000Z"
     },
     {
       "id": "v2ex:1264283",
@@ -185,24 +201,8 @@
       "metric": {
         "comments": 24
       },
-      "heat": 0.302,
+      "heat": 0.3,
       "publishedAt": "2026-12-13T06:44:28.000Z"
-    },
-    {
-      "id": "v2ex:1264338",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "[首发+送码] Mirror Hub：用手机远程控真机/模拟器，补齐 AI Coding 开发 App 的最后一步验收",
-      "titleZh": "Mirror Hub：AI 编程后的移动端调试工具",
-      "why": "开发者分享了补齐 AI Coding 链路的验收工具，支持用手机直接操作远程设备测试 App。",
-      "url": "https://www.v2ex.com/t/1264338",
-      "link": "",
-      "metric": {
-        "comments": 24
-      },
-      "heat": 0.302,
-      "publishedAt": "2026-12-13T12:37:13.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -215,10 +215,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 960,
+        "likes": 964,
         "trend": 639
       },
-      "heat": 0.292,
+      "heat": 0.293,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -232,7 +232,7 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1352,
+        "likes": 1359,
         "trend": 575
       },
       "heat": 0.263,
@@ -249,11 +249,28 @@
       "url": "https://news.ycombinator.com/item?id=50879674",
       "link": "https://www.air.security/blog-posts/ai-hulud",
       "metric": {
-        "up": 89,
-        "comments": 51
+        "up": 90,
+        "comments": 53
       },
-      "heat": 0.261,
+      "heat": 0.259,
       "publishedAt": "2026-12-13T18:47:49.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 597,
+        "trend": 506
+      },
+      "heat": 0.232,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hn:50876719",
@@ -269,25 +286,8 @@
         "up": 38,
         "comments": 68
       },
-      "heat": 0.237,
+      "heat": 0.23,
       "publishedAt": "2026-12-13T14:22:07.000Z"
-    },
-    {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 594,
-        "trend": 506
-      },
-      "heat": 0.232,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hf:model:baidu/Unlimited-SVG",
@@ -300,10 +300,10 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3242,
-        "trend": 418
+        "likes": 3246,
+        "trend": 414
       },
-      "heat": 0.191,
+      "heat": 0.19,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -317,10 +317,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 412,
-        "trend": 365
+        "likes": 416,
+        "trend": 367
       },
-      "heat": 0.167,
+      "heat": 0.168,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -334,7 +334,7 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 662,
+        "likes": 666,
         "trend": 356
       },
       "heat": 0.163,
@@ -351,11 +351,11 @@
       "url": "https://github.com/AlexsJones/llmfit",
       "link": "",
       "metric": {
-        "stars": 193,
-        "total": 40172
+        "stars": 202,
+        "total": 40175
       },
-      "heat": 0.146,
-      "publishedAt": "2026-12-13T23:47:37.864Z"
+      "heat": 0.153,
+      "publishedAt": "2026-12-14T00:17:39.207Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -368,10 +368,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15474,
-        "trend": 297
+        "likes": 15477,
+        "trend": 295
       },
-      "heat": 0.136,
+      "heat": 0.135,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -385,8 +385,8 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "link": "",
       "metric": {
-        "likes": 3133,
-        "trend": 274
+        "likes": 3136,
+        "trend": 273
       },
       "heat": 0.125,
       "publishedAt": "2026-11-23T19:59:25.000Z"
@@ -402,7 +402,7 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 444,
+        "likes": 448,
         "trend": 267
       },
       "heat": 0.122,
@@ -419,10 +419,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 286,
-        "trend": 254
+        "likes": 288,
+        "trend": 255
       },
-      "heat": 0.116,
+      "heat": 0.117,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -436,7 +436,7 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
       "link": "",
       "metric": {
-        "likes": 526,
+        "likes": 527,
         "trend": 253
       },
       "heat": 0.116,
@@ -453,7 +453,7 @@
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
       "link": "",
       "metric": {
-        "likes": 969,
+        "likes": 973,
         "trend": 234
       },
       "heat": 0.107,
@@ -470,7 +470,7 @@
       "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
       "link": "",
       "metric": {
-        "likes": 759,
+        "likes": 761,
         "trend": 219
       },
       "heat": 0.1,
@@ -487,9 +487,9 @@
       "url": "https://www.v2ex.com/t/1264376",
       "link": "",
       "metric": {
-        "comments": 9
+        "comments": 10
       },
-      "heat": 0.07,
+      "heat": 0.077,
       "publishedAt": "2026-12-13T17:41:11.000Z"
     },
     {
@@ -503,11 +503,11 @@
       "url": "https://github.com/KeygraphHQ/shannon",
       "link": "",
       "metric": {
-        "stars": 78,
-        "total": 53376
+        "stars": 83,
+        "total": 53387
       },
-      "heat": 0.059,
-      "publishedAt": "2026-12-13T23:47:37.864Z"
+      "heat": 0.063,
+      "publishedAt": "2026-12-14T00:17:39.207Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -520,11 +520,11 @@
       "url": "https://github.com/shiyu-coder/Kronos",
       "link": "",
       "metric": {
-        "stars": 65,
-        "total": 49053
+        "stars": 67,
+        "total": 49059
       },
-      "heat": 0.049,
-      "publishedAt": "2026-12-13T23:47:37.864Z"
+      "heat": 0.051,
+      "publishedAt": "2026-12-14T00:17:39.207Z"
     },
     {
       "id": "v2ex:1264082",
@@ -539,7 +539,7 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.039,
+      "heat": 0.038,
       "publishedAt": "2026-12-12T03:53:59.000Z"
     },
     {
@@ -553,11 +553,11 @@
       "url": "https://github.com/MervinPraison/PraisonAI",
       "link": "",
       "metric": {
-        "stars": 27,
-        "total": 10276
+        "stars": 31,
+        "total": 10280
       },
-      "heat": 0.02,
-      "publishedAt": "2026-12-13T23:47:37.864Z"
+      "heat": 0.024,
+      "publishedAt": "2026-12-14T00:17:39.207Z"
     },
     {
       "id": "v2ex:1264351",
