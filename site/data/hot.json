@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-14T12:47:48.109Z",
+  "updatedAt": "2026-12-14T13:17:42.811Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 7
+      "count": 8
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50883914",
       "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
-        "up": 526,
-        "comments": 649
+        "up": 528,
+        "comments": 657
       },
       "heat": 1,
       "publishedAt": "2026-12-14T01:37:28.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2731,
-        "total": 102746
+        "total": 102802
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T12:47:48.109Z"
+      "publishedAt": "2026-12-14T13:17:42.811Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9456,
-        "trend": 2068
+        "likes": 9406,
+        "trend": 2034
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -130,10 +130,10 @@
       "link": "",
       "metric": {
         "stars": 1524,
-        "total": 39911
+        "total": 39927
       },
       "heat": 0.558,
-      "publishedAt": "2026-12-14T12:47:48.109Z"
+      "publishedAt": "2026-12-14T13:17:42.811Z"
     },
     {
       "id": "hn:50879862",
@@ -146,10 +146,10 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 419,
-        "comments": 271
+        "up": 420,
+        "comments": 274
       },
-      "heat": 0.527,
+      "heat": 0.526,
       "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
@@ -163,11 +163,27 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1048,
-        "trend": 785
+        "likes": 1047,
+        "trend": 786
       },
-      "heat": 0.38,
+      "heat": 0.386,
       "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "v2ex:1264653",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "DeepSeek V4.1 Flash 顶着 gpt6.3 的热搜发布了 1214",
+      "titleZh": "DeepSeek-V4.1-Flash-1214 正式发布",
+      "why": "DeepSeek 更新了模型版本，用户正在讨论新版本的实际体验和性能表现。",
+      "url": "https://www.v2ex.com/t/1264653",
+      "link": "",
+      "metric": {
+        "comments": 13
+      },
+      "heat": 0.371,
+      "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -180,11 +196,28 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 990,
-        "trend": 660
+        "likes": 988,
+        "trend": 659
       },
-      "heat": 0.319,
+      "heat": 0.324,
       "publishedAt": "2026-12-04T16:26:20.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
+      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 652,
+        "trend": 618
+      },
+      "heat": 0.304,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -197,10 +230,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1497,
-        "trend": 592
+        "likes": 1477,
+        "trend": 587
       },
-      "heat": 0.286,
+      "heat": 0.289,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -214,10 +247,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 660,
-        "trend": 559
+        "likes": 662,
+        "trend": 561
       },
-      "heat": 0.27,
+      "heat": 0.276,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -248,10 +281,10 @@
       "link": "",
       "metric": {
         "stars": 676,
-        "total": 272016
+        "total": 272027
       },
       "heat": 0.248,
-      "publishedAt": "2026-12-14T12:47:48.109Z"
+      "publishedAt": "2026-12-14T13:17:42.811Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -265,26 +298,10 @@
       "link": "",
       "metric": {
         "stars": 672,
-        "total": 53796
+        "total": 53804
       },
       "heat": 0.246,
-      "publishedAt": "2026-12-14T12:47:48.109Z"
-    },
-    {
-      "id": "v2ex:1264653",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "DeepSeek V4.1 Flash 顶着 gpt6.3 的热搜发布了 1214",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 正式发布",
-      "why": "DeepSeek 更新了模型版本，用户正在讨论新版本的实际体验和性能表现。",
-      "url": "https://www.v2ex.com/t/1264653",
-      "link": "",
-      "metric": {
-        "comments": 8
-      },
-      "heat": 0.229,
-      "publishedAt": "2026-12-14T11:52:50.000Z"
+      "publishedAt": "2026-12-14T13:17:42.811Z"
     },
     {
       "id": "hn:50876782",
@@ -297,28 +314,11 @@
       "url": "https://news.ycombinator.com/item?id=50876782",
       "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "up": 310,
-        "comments": 42
+        "up": 314,
+        "comments": 43
       },
-      "heat": 0.216,
+      "heat": 0.217,
       "publishedAt": "2026-12-13T14:26:20.000Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
-      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 456,
-        "trend": 434
-      },
-      "heat": 0.21,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "github:alexsjones/llmfit",
@@ -332,10 +332,10 @@
       "link": "",
       "metric": {
         "stars": 553,
-        "total": 40554
+        "total": 40561
       },
       "heat": 0.202,
-      "publishedAt": "2026-12-14T12:47:48.109Z"
+      "publishedAt": "2026-12-14T13:17:42.811Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -348,10 +348,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 451,
-        "trend": 395
+        "likes": 452,
+        "trend": 396
       },
-      "heat": 0.191,
+      "heat": 0.195,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -365,8 +365,8 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 679,
-        "trend": 364
+        "likes": 675,
+        "trend": 357
       },
       "heat": 0.176,
       "publishedAt": "2026-12-02T06:08:10.000Z"
@@ -382,11 +382,28 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3267,
-        "trend": 357
+        "likes": 3252,
+        "trend": 353
       },
-      "heat": 0.173,
+      "heat": 0.174,
       "publishedAt": "2026-11-25T03:40:42.000Z"
+    },
+    {
+      "id": "hn:50889013",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "titleZh": "DeepSeek-v4.1-Flash-1214 模型发布",
+      "why": "DeepSeek发布的新版本模型引发社区关注，网友讨论其性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50889013",
+      "link": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "metric": {
+        "up": 180,
+        "comments": 61
+      },
+      "heat": 0.164,
+      "publishedAt": "2026-12-14T12:40:17.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -402,7 +419,7 @@
         "likes": 479,
         "trend": 289
       },
-      "heat": 0.14,
+      "heat": 0.142,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -416,10 +433,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15542,
-        "trend": 287
+        "likes": 15533,
+        "trend": 285
       },
-      "heat": 0.139,
+      "heat": 0.14,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -433,10 +450,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 322,
-        "trend": 278
+        "likes": 323,
+        "trend": 279
       },
-      "heat": 0.134,
+      "heat": 0.137,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -453,7 +470,7 @@
         "up": 103,
         "comments": 69
       },
-      "heat": 0.132,
+      "heat": 0.131,
       "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
@@ -468,9 +485,9 @@
       "link": "",
       "metric": {
         "likes": 539,
-        "trend": 258
+        "trend": 259
       },
-      "heat": 0.125,
+      "heat": 0.127,
       "publishedAt": "2026-12-04T16:26:26.000Z"
     },
     {
@@ -484,8 +501,8 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "link": "",
       "metric": {
-        "likes": 3152,
-        "trend": 246
+        "likes": 3140,
+        "trend": 243
       },
       "heat": 0.119,
       "publishedAt": "2026-11-23T19:59:25.000Z"
@@ -501,10 +518,10 @@
       "url": "https://huggingface.co/Cloudflare/clef-2",
       "link": "",
       "metric": {
-        "likes": 267,
-        "trend": 233
+        "likes": 270,
+        "trend": 236
       },
-      "heat": 0.113,
+      "heat": 0.116,
       "publishedAt": "2026-12-08T22:06:42.000Z"
     },
     {
@@ -518,7 +535,7 @@
       "url": "https://news.ycombinator.com/item?id=50876719",
       "link": "",
       "metric": {
-        "up": 43,
+        "up": 45,
         "comments": 80
       },
       "heat": 0.111,
@@ -538,7 +555,7 @@
         "up": 49,
         "comments": 31
       },
-      "heat": 0.061,
+      "heat": 0.06,
       "publishedAt": "2026-12-13T22:58:35.000Z"
     },
     {
@@ -601,10 +618,27 @@
       "link": "",
       "metric": {
         "stars": 99,
-        "total": 29655
+        "total": 29662
       },
       "heat": 0.036,
-      "publishedAt": "2026-12-14T12:47:48.109Z"
+      "publishedAt": "2026-12-14T13:17:42.811Z"
+    },
+    {
+      "id": "hn:50888693",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "DeepSeek-v4.1-Flash-1214 is out",
+      "titleZh": "DeepSeek-V4.1-Flash-1214 正式发布",
+      "why": "DeepSeek 发布了最新的版本，社区正在讨论其性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50888693",
+      "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "metric": {
+        "up": 45,
+        "comments": 10
+      },
+      "heat": 0.035,
+      "publishedAt": "2026-12-14T12:06:02.000Z"
     },
     {
       "id": "v2ex:1264558",
@@ -653,40 +687,6 @@
       },
       "heat": 0.029,
       "publishedAt": "2026-12-12T14:26:49.000Z"
-    },
-    {
-      "id": "github:openai/openai-cookbook",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "openai/openai-cookbook：Examples and guides for using the OpenAI API",
-      "titleZh": "OpenAI官方开发指南Cookbook",
-      "why": "开发者学习调用OpenAI API的最佳实践案例合集。",
-      "url": "https://github.com/openai/openai-cookbook",
-      "link": "",
-      "metric": {
-        "stars": 70,
-        "total": 77953
-      },
-      "heat": 0.026,
-      "publishedAt": "2026-12-14T12:47:48.109Z"
-    },
-    {
-      "id": "hn:50888693",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "DeepSeek-v4.1-Flash-1214 is out",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 正式发布",
-      "why": "DeepSeek 发布了最新的版本，社区正在讨论其性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50888693",
-      "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "metric": {
-        "up": 32,
-        "comments": 5
-      },
-      "heat": 0.023,
-      "publishedAt": "2026-12-14T12:06:02.000Z"
     }
   ],
   "homeCount": 5
