@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:47:39.066Z",
+  "updatedAt": "2026-12-14T08:17:38.615Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 26
+      "count": 27
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50883914",
       "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
-        "up": 434,
-        "comments": 503
+        "up": 465,
+        "comments": 551
       },
       "heat": 1,
       "publishedAt": "2026-12-14T01:37:28.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1264435",
       "link": "",
       "metric": {
-        "comments": 30
+        "comments": 34
       },
       "heat": 1,
       "publishedAt": "2026-12-14T02:28:33.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1316,
-        "total": 212517
+        "total": 212574
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T07:47:39.066Z"
+      "publishedAt": "2026-12-14T08:17:38.615Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9388,
-        "trend": 2140
+        "likes": 9395,
+        "trend": 2126
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -98,10 +98,26 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 39577
+        "total": 39628
       },
       "heat": 0.805,
-      "publishedAt": "2026-12-14T07:47:39.066Z"
+      "publishedAt": "2026-12-14T08:17:38.615Z"
+    },
+    {
+      "id": "v2ex:1264376",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT Astra 6.3 你没事吧。花了我二天建模，动画做成这样？",
+      "titleZh": "吐槽 GPT Astra 6.3 3D 建模动画生成效果",
+      "why": "网友反馈 GPT Astra 生成的动画质量不佳且存在明显的变脸问题。",
+      "url": "https://www.v2ex.com/t/1264376",
+      "link": "",
+      "metric": {
+        "comments": 24
+      },
+      "heat": 0.706,
+      "publishedAt": "2026-12-13T17:41:11.000Z"
     },
     {
       "id": "v2ex:1264420",
@@ -116,41 +132,8 @@
       "metric": {
         "comments": 24
       },
-      "heat": 0.8,
+      "heat": 0.706,
       "publishedAt": "2026-12-14T01:57:42.000Z"
-    },
-    {
-      "id": "v2ex:1264376",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT Astra 6.3 你没事吧。花了我二天建模，动画做成这样？",
-      "titleZh": "吐槽 GPT Astra 6.3 3D 建模动画生成效果",
-      "why": "网友反馈 GPT Astra 生成的动画质量不佳且存在明显的变脸问题。",
-      "url": "https://www.v2ex.com/t/1264376",
-      "link": "",
-      "metric": {
-        "comments": 23
-      },
-      "heat": 0.767,
-      "publishedAt": "2026-12-13T17:41:11.000Z"
-    },
-    {
-      "id": "hn:50879862",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "titleZh": "AI 正在以每 15 天生成一个互联网内容总量级的速度扩张",
-      "why": "研究指出 AI 内容生产速度惊人，引发了关于互联网生态及数据质量的广泛讨论。",
-      "url": "https://news.ycombinator.com/item?id=50879862",
-      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "metric": {
-        "up": 405,
-        "comments": 258
-      },
-      "heat": 0.64,
-      "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -164,26 +147,27 @@
       "link": "",
       "metric": {
         "stars": 820,
-        "total": 87285
+        "total": 87308
       },
       "heat": 0.623,
-      "publishedAt": "2026-12-14T07:47:39.066Z"
+      "publishedAt": "2026-12-14T08:17:38.615Z"
     },
     {
-      "id": "v2ex:1264426",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:50879862",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "用 GPT6.3 Astra 重置经典游戏《黄金太阳》",
-      "titleZh": "开发者利用GPT6.3 Astra重制经典游戏《黄金太阳》",
-      "why": "展示了利用先进AI模型进行游戏开发与视觉重制的实际案例，引发社区关注。",
-      "url": "https://www.v2ex.com/t/1264426",
-      "link": "",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "titleZh": "AI 正在以每 15 天生成一个互联网内容总量级的速度扩张",
+      "why": "研究指出 AI 内容生产速度惊人，引发了关于互联网生态及数据质量的广泛讨论。",
+      "url": "https://news.ycombinator.com/item?id=50879862",
+      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "comments": 14
+        "up": 406,
+        "comments": 259
       },
-      "heat": 0.467,
-      "publishedAt": "2026-12-14T02:10:05.000Z"
+      "heat": 0.59,
+      "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
       "id": "v2ex:1264557",
@@ -196,9 +180,9 @@
       "url": "https://www.v2ex.com/t/1264557",
       "link": "",
       "metric": {
-        "comments": 14
+        "comments": 16
       },
-      "heat": 0.467,
+      "heat": 0.471,
       "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
@@ -213,10 +197,10 @@
       "link": "",
       "metric": {
         "stars": 604,
-        "total": 94477
+        "total": 94502
       },
       "heat": 0.459,
-      "publishedAt": "2026-12-14T07:47:39.066Z"
+      "publishedAt": "2026-12-14T08:17:38.615Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -230,10 +214,26 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 271874
+        "total": 271891
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-14T07:47:39.066Z"
+      "publishedAt": "2026-12-14T08:17:38.615Z"
+    },
+    {
+      "id": "v2ex:1264426",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "用 GPT6.3 Astra 重置经典游戏《黄金太阳》",
+      "titleZh": "开发者利用GPT6.3 Astra重制经典游戏《黄金太阳》",
+      "why": "展示了利用先进AI模型进行游戏开发与视觉重制的实际案例，引发社区关注。",
+      "url": "https://www.v2ex.com/t/1264426",
+      "link": "",
+      "metric": {
+        "comments": 14
+      },
+      "heat": 0.412,
+      "publishedAt": "2026-12-14T02:10:05.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -246,11 +246,28 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1029,
-        "trend": 770
+        "likes": 1032,
+        "trend": 773
       },
-      "heat": 0.36,
+      "heat": 0.364,
       "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "CohereLabs/cohere-transcribe-2.0（automatic-speech-recognition）",
+      "titleZh": "CohereLabs 推出语音转录模型 2.0",
+      "why": "CohereLabs 发布的高效自动语音识别模型，社区下载量很高。",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "link": "",
+      "metric": {
+        "likes": 985,
+        "trend": 656
+      },
+      "heat": 0.309,
+      "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
       "id": "v2ex:1264404",
@@ -265,25 +282,8 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.333,
+      "heat": 0.294,
       "publishedAt": "2026-12-14T01:09:46.000Z"
-    },
-    {
-      "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "CohereLabs/cohere-transcribe-2.0（automatic-speech-recognition）",
-      "titleZh": "CohereLabs 推出语音转录模型 2.0",
-      "why": "CohereLabs 发布的高效自动语音识别模型，社区下载量很高。",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "link": "",
-      "metric": {
-        "likes": 982,
-        "trend": 653
-      },
-      "heat": 0.305,
-      "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -296,28 +296,11 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1455,
-        "trend": 584
+        "likes": 1465,
+        "trend": 586
       },
-      "heat": 0.273,
+      "heat": 0.276,
       "publishedAt": "2026-12-08T01:40:01.000Z"
-    },
-    {
-      "id": "hn:50876782",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "titleZh": "利用 BitTorrent 协议进行开源模型分发",
-      "why": "开发者讨论通过种子文件方式分发权重模型，以解决大模型下载和验证的便捷性。",
-      "url": "https://news.ycombinator.com/item?id=50876782",
-      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "metric": {
-        "up": 288,
-        "comments": 46
-      },
-      "heat": 0.264,
-      "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -330,11 +313,28 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 636,
-        "trend": 537
+        "likes": 641,
+        "trend": 542
       },
-      "heat": 0.251,
+      "heat": 0.255,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hn:50876782",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "titleZh": "利用 BitTorrent 协议进行开源模型分发",
+      "why": "开发者讨论通过种子文件方式分发权重模型，以解决大模型下载和验证的便捷性。",
+      "url": "https://news.ycombinator.com/item?id=50876782",
+      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "metric": {
+        "up": 291,
+        "comments": 42
+      },
+      "heat": 0.239,
+      "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -347,10 +347,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 439,
-        "trend": 383
+        "likes": 442,
+        "trend": 386
       },
-      "heat": 0.179,
+      "heat": 0.182,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -364,8 +364,8 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3257,
-        "trend": 380
+        "likes": 3260,
+        "trend": 379
       },
       "heat": 0.178,
       "publishedAt": "2026-11-25T03:40:42.000Z"
@@ -384,8 +384,25 @@
         "likes": 676,
         "trend": 362
       },
-      "heat": 0.169,
+      "heat": 0.17,
       "publishedAt": "2026-12-02T06:08:10.000Z"
+    },
+    {
+      "id": "github:alexsjones/llmfit",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
+      "titleZh": "开源工具llmfit：一键检测本地硬件可运行的模型",
+      "why": "帮助用户快速匹配本地算力与模型，解决部署困惑。",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "link": "",
+      "metric": {
+        "stars": 202,
+        "total": 40422
+      },
+      "heat": 0.153,
+      "publishedAt": "2026-12-14T08:17:38.615Z"
     },
     {
       "id": "hn:50879674",
@@ -401,25 +418,8 @@
         "up": 98,
         "comments": 62
       },
-      "heat": 0.154,
+      "heat": 0.142,
       "publishedAt": "2026-12-13T18:47:49.000Z"
-    },
-    {
-      "id": "github:alexsjones/llmfit",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
-      "titleZh": "开源工具llmfit：一键检测本地硬件可运行的模型",
-      "why": "帮助用户快速匹配本地算力与模型，解决部署困惑。",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "link": "",
-      "metric": {
-        "stars": 202,
-        "total": 40398
-      },
-      "heat": 0.153,
-      "publishedAt": "2026-12-14T07:47:39.066Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -432,28 +432,11 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15516,
-        "trend": 291
+        "likes": 15518,
+        "trend": 290
       },
       "heat": 0.136,
       "publishedAt": "2026-07-23T07:55:24.000Z"
-    },
-    {
-      "id": "hn:50876719",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Has anyone written a complex software system with Claude?",
-      "titleZh": "用 Claude 开发复杂软件系统是否靠谱？",
-      "why": "网友讨论 Claude 在编写复杂系统时的能力表现，质疑其幻觉问题是否影响代码准确性。",
-      "url": "https://news.ycombinator.com/item?id=50876719",
-      "link": "",
-      "metric": {
-        "up": 41,
-        "comments": 73
-      },
-      "heat": 0.13,
-      "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -466,10 +449,10 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 462,
-        "trend": 278
+        "likes": 463,
+        "trend": 279
       },
-      "heat": 0.13,
+      "heat": 0.131,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -483,28 +466,28 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 303,
-        "trend": 261
+        "likes": 308,
+        "trend": 266
       },
-      "heat": 0.122,
+      "heat": 0.125,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
-      "id": "hf:model:Amazon-FMR/Ergo",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Amazon-FMR/Ergo（text-generation）",
-      "titleZh": "Amazon-FMR 发布 Ergo 模型",
-      "why": "亚马逊研究推出的热门文本生成模型，下载量表现抢眼。",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "id": "hn:50876719",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Has anyone written a complex software system with Claude?",
+      "titleZh": "用 Claude 开发复杂软件系统是否靠谱？",
+      "why": "网友讨论 Claude 在编写复杂系统时的能力表现，质疑其幻觉问题是否影响代码准确性。",
+      "url": "https://news.ycombinator.com/item?id=50876719",
       "link": "",
       "metric": {
-        "likes": 3147,
-        "trend": 257
+        "up": 43,
+        "comments": 73
       },
-      "heat": 0.12,
-      "publishedAt": "2026-11-23T19:59:25.000Z"
+      "heat": 0.121,
+      "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0-nano",
@@ -517,11 +500,44 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
       "link": "",
       "metric": {
-        "likes": 535,
+        "likes": 536,
+        "trend": 257
+      },
+      "heat": 0.121,
+      "publishedAt": "2026-12-04T16:26:26.000Z"
+    },
+    {
+      "id": "hf:model:Amazon-FMR/Ergo",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Amazon-FMR/Ergo（text-generation）",
+      "titleZh": "Amazon-FMR 发布 Ergo 模型",
+      "why": "亚马逊研究推出的热门文本生成模型，下载量表现抢眼。",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "link": "",
+      "metric": {
+        "likes": 3148,
         "trend": 256
       },
       "heat": 0.12,
-      "publishedAt": "2026-12-04T16:26:26.000Z"
+      "publishedAt": "2026-11-23T19:59:25.000Z"
+    },
+    {
+      "id": "v2ex:1264589",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT-6.3 Astra 那个笔尖识别，真的没有别的模型能做出来嘛？",
+      "titleZh": "GPT-6.3 Astra 笔尖识别功能引发热议",
+      "why": "网友探讨该功能的技术原理，质疑其是否被过度神话，讨论 Agent 自主调用工具的界限。",
+      "url": "https://www.v2ex.com/t/1264589",
+      "link": "",
+      "metric": {
+        "comments": 4
+      },
+      "heat": 0.118,
+      "publishedAt": "2026-12-14T07:50:14.000Z"
     },
     {
       "id": "hf:model:facebook/universal-brain-base",
@@ -537,7 +553,7 @@
         "likes": 379,
         "trend": 223
       },
-      "heat": 0.104,
+      "heat": 0.105,
       "publishedAt": "2026-12-02T16:23:48.000Z"
     },
     {
@@ -554,24 +570,8 @@
         "likes": 255,
         "trend": 221
       },
-      "heat": 0.103,
+      "heat": 0.104,
       "publishedAt": "2026-12-08T22:06:42.000Z"
-    },
-    {
-      "id": "v2ex:1264351",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT 6.3 识别出了我写的字！",
-      "titleZh": "GPT-6.3 在视频识别任务上的惊人表现",
-      "why": "网友分享 GPT-6.3 仅凭笔尾运动轨迹成功还原文字，展现极强感知能力。",
-      "url": "https://www.v2ex.com/t/1264351",
-      "link": "",
-      "metric": {
-        "comments": 3
-      },
-      "heat": 0.1,
-      "publishedAt": "2026-12-13T13:39:29.000Z"
     },
     {
       "id": "hn:50882583",
@@ -585,10 +585,27 @@
       "link": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
       "metric": {
         "up": 45,
-        "comments": 30
+        "comments": 29
       },
-      "heat": 0.073,
+      "heat": 0.066,
       "publishedAt": "2026-12-13T22:58:35.000Z"
+    },
+    {
+      "id": "github:keygraphhq/shannon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "titleZh": "AI渗透测试工具Shannon开源",
+      "why": "AI在自动化安全漏洞挖掘领域的实际应用。",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "link": "",
+      "metric": {
+        "stars": 83,
+        "total": 53673
+      },
+      "heat": 0.063,
+      "publishedAt": "2026-12-14T08:17:38.615Z"
     },
     {
       "id": "v2ex:1264574",
@@ -603,7 +620,7 @@
       "metric": {
         "comments": 2
       },
-      "heat": 0.067,
+      "heat": 0.059,
       "publishedAt": "2026-12-14T07:26:18.000Z"
     },
     {
@@ -619,25 +636,8 @@
       "metric": {
         "comments": 2
       },
-      "heat": 0.067,
+      "heat": 0.059,
       "publishedAt": "2026-12-13T12:20:15.000Z"
-    },
-    {
-      "id": "github:keygraphhq/shannon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "titleZh": "AI渗透测试工具Shannon开源",
-      "why": "AI在自动化安全漏洞挖掘领域的实际应用。",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "link": "",
-      "metric": {
-        "stars": 83,
-        "total": 53654
-      },
-      "heat": 0.063,
-      "publishedAt": "2026-12-14T07:47:39.066Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -651,10 +651,10 @@
       "link": "",
       "metric": {
         "stars": 67,
-        "total": 49183
+        "total": 49193
       },
       "heat": 0.051,
-      "publishedAt": "2026-12-14T07:47:39.066Z"
+      "publishedAt": "2026-12-14T08:17:38.615Z"
     },
     {
       "id": "v2ex:1264466",
@@ -669,7 +669,7 @@
       "metric": {
         "comments": 1
       },
-      "heat": 0.033,
+      "heat": 0.029,
       "publishedAt": "2026-12-14T03:15:03.000Z"
     },
     {
@@ -685,7 +685,7 @@
       "metric": {
         "comments": 1
       },
-      "heat": 0.033,
+      "heat": 0.029,
       "publishedAt": "2026-12-12T14:26:49.000Z"
     }
   ],
