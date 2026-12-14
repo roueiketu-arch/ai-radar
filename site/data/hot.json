@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:17:39.386Z",
+  "updatedAt": "2026-12-14T06:47:48.645Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50883914",
       "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
-        "up": 320,
-        "comments": 360
+        "up": 365,
+        "comments": 420
       },
       "heat": 1,
       "publishedAt": "2026-12-14T01:37:28.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1316,
-        "total": 212379
+        "total": 212432
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T06:17:39.386Z"
+      "publishedAt": "2026-12-14T06:47:48.645Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,28 +64,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9370,
-        "trend": 2154
+        "likes": 9373,
+        "trend": 2145
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hn:50879862",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "titleZh": "AI 正在以每 15 天生成一个互联网内容总量级的速度扩张",
-      "why": "研究指出 AI 内容生产速度惊人，引发了关于互联网生态及数据质量的广泛讨论。",
-      "url": "https://news.ycombinator.com/item?id=50879862",
-      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "metric": {
-        "up": 398,
-        "comments": 254
-      },
-      "heat": 0.871,
-      "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
       "id": "github:mksglu/context-mode",
@@ -99,10 +82,27 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 39447
+        "total": 39484
       },
       "heat": 0.805,
-      "publishedAt": "2026-12-14T06:17:39.386Z"
+      "publishedAt": "2026-12-14T06:47:48.645Z"
+    },
+    {
+      "id": "hn:50879862",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "titleZh": "AI 正在以每 15 天生成一个互联网内容总量级的速度扩张",
+      "why": "研究指出 AI 内容生产速度惊人，引发了关于互联网生态及数据质量的广泛讨论。",
+      "url": "https://news.ycombinator.com/item?id=50879862",
+      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "metric": {
+        "up": 401,
+        "comments": 254
+      },
+      "heat": 0.754,
+      "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 820,
-        "total": 87235
+        "total": 87255
       },
       "heat": 0.623,
-      "publishedAt": "2026-12-14T06:17:39.386Z"
+      "publishedAt": "2026-12-14T06:47:48.645Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 604,
-        "total": 94394
+        "total": 94419
       },
       "heat": 0.459,
-      "publishedAt": "2026-12-14T06:17:39.386Z"
+      "publishedAt": "2026-12-14T06:47:48.645Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -150,10 +150,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 271812
+        "total": 271826
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-14T06:17:39.386Z"
+      "publishedAt": "2026-12-14T06:47:48.645Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -166,10 +166,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1023,
+        "likes": 1025,
         "trend": 768
       },
-      "heat": 0.357,
+      "heat": 0.358,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -183,10 +183,10 @@
       "url": "https://news.ycombinator.com/item?id=50876782",
       "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "up": 281,
-        "comments": 43
+        "up": 283,
+        "comments": 45
       },
-      "heat": 0.353,
+      "heat": 0.31,
       "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
@@ -203,7 +203,7 @@
         "likes": 981,
         "trend": 652
       },
-      "heat": 0.303,
+      "heat": 0.304,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -217,10 +217,27 @@
       "url": "https://www.v2ex.com/t/1264435",
       "link": "",
       "metric": {
-        "comments": 24
+        "comments": 26
       },
-      "heat": 0.282,
+      "heat": 0.302,
       "publishedAt": "2026-12-14T02:28:33.000Z"
+    },
+    {
+      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
+      "titleZh": "Nanbeige4.3-3B 语言模型",
+      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "link": "",
+      "metric": {
+        "likes": 1437,
+        "trend": 582
+      },
+      "heat": 0.271,
+      "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
       "id": "v2ex:1264376",
@@ -235,25 +252,8 @@
       "metric": {
         "comments": 23
       },
-      "heat": 0.271,
+      "heat": 0.267,
       "publishedAt": "2026-12-13T17:41:11.000Z"
-    },
-    {
-      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
-      "titleZh": "Nanbeige4.3-3B 语言模型",
-      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "link": "",
-      "metric": {
-        "likes": 1433,
-        "trend": 582
-      },
-      "heat": 0.27,
-      "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
       "id": "v2ex:1264420",
@@ -266,9 +266,9 @@
       "url": "https://www.v2ex.com/t/1264420",
       "link": "",
       "metric": {
-        "comments": 22
+        "comments": 23
       },
-      "heat": 0.259,
+      "heat": 0.267,
       "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
@@ -282,10 +282,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 629,
-        "trend": 532
+        "likes": 631,
+        "trend": 533
       },
-      "heat": 0.247,
+      "heat": 0.248,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -302,7 +302,7 @@
         "up": 97,
         "comments": 62
       },
-      "heat": 0.213,
+      "heat": 0.183,
       "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
@@ -317,27 +317,10 @@
       "link": "",
       "metric": {
         "likes": 3256,
-        "trend": 394
+        "trend": 389
       },
-      "heat": 0.183,
+      "heat": 0.181,
       "publishedAt": "2026-11-25T03:40:42.000Z"
-    },
-    {
-      "id": "hn:50876719",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Has anyone written a complex software system with Claude?",
-      "titleZh": "用 Claude 开发复杂软件系统是否靠谱？",
-      "why": "网友讨论 Claude 在编写复杂系统时的能力表现，质疑其幻觉问题是否影响代码准确性。",
-      "url": "https://news.ycombinator.com/item?id=50876719",
-      "link": "",
-      "metric": {
-        "up": 40,
-        "comments": 73
-      },
-      "heat": 0.179,
-      "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -350,10 +333,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 435,
-        "trend": 379
+        "likes": 436,
+        "trend": 380
       },
-      "heat": 0.176,
+      "heat": 0.177,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -370,8 +353,25 @@
         "likes": 675,
         "trend": 362
       },
-      "heat": 0.168,
+      "heat": 0.169,
       "publishedAt": "2026-12-02T06:08:10.000Z"
+    },
+    {
+      "id": "hn:50876719",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Has anyone written a complex software system with Claude?",
+      "titleZh": "用 Claude 开发复杂软件系统是否靠谱？",
+      "why": "网友讨论 Claude 在编写复杂系统时的能力表现，质疑其幻觉问题是否影响代码准确性。",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "link": "",
+      "metric": {
+        "up": 40,
+        "comments": 73
+      },
+      "heat": 0.154,
+      "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
       "id": "github:alexsjones/llmfit",
@@ -385,10 +385,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 40360
+        "total": 40371
       },
       "heat": 0.153,
-      "publishedAt": "2026-12-14T06:17:39.386Z"
+      "publishedAt": "2026-12-14T06:47:48.645Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -401,10 +401,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15508,
+        "likes": 15511,
         "trend": 291
       },
-      "heat": 0.135,
+      "heat": 0.136,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -418,11 +418,27 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 459,
-        "trend": 275
+        "likes": 462,
+        "trend": 278
+      },
+      "heat": 0.13,
+      "publishedAt": "2026-12-07T16:20:48.000Z"
+    },
+    {
+      "id": "v2ex:1264426",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "用 GPT6.3 Astra 重置经典游戏《黄金太阳》",
+      "titleZh": "开发者利用GPT6.3 Astra重制经典游戏《黄金太阳》",
+      "why": "展示了利用先进AI模型进行游戏开发与视觉重制的实际案例，引发社区关注。",
+      "url": "https://www.v2ex.com/t/1264426",
+      "link": "",
+      "metric": {
+        "comments": 11
       },
       "heat": 0.128,
-      "publishedAt": "2026-12-07T16:20:48.000Z"
+      "publishedAt": "2026-12-14T02:10:05.000Z"
     },
     {
       "id": "hf:model:Amazon-FMR/Ergo",
@@ -438,7 +454,7 @@
         "likes": 3147,
         "trend": 263
       },
-      "heat": 0.122,
+      "heat": 0.123,
       "publishedAt": "2026-11-23T19:59:25.000Z"
     },
     {
@@ -452,10 +468,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 300,
-        "trend": 260
+        "likes": 303,
+        "trend": 261
       },
-      "heat": 0.121,
+      "heat": 0.122,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -476,22 +492,6 @@
       "publishedAt": "2026-12-04T16:26:26.000Z"
     },
     {
-      "id": "v2ex:1264426",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "用 GPT6.3 Astra 重置经典游戏《黄金太阳》",
-      "titleZh": "开发者利用GPT6.3 Astra重制经典游戏《黄金太阳》",
-      "why": "展示了利用先进AI模型进行游戏开发与视觉重制的实际案例，引发社区关注。",
-      "url": "https://www.v2ex.com/t/1264426",
-      "link": "",
-      "metric": {
-        "comments": 9
-      },
-      "heat": 0.106,
-      "publishedAt": "2026-12-14T02:10:05.000Z"
-    },
-    {
       "id": "v2ex:1264404",
       "src": "v2ex",
       "source": "V2EX",
@@ -502,9 +502,9 @@
       "url": "https://www.v2ex.com/t/1264404",
       "link": "",
       "metric": {
-        "comments": 9
+        "comments": 10
       },
-      "heat": 0.106,
+      "heat": 0.116,
       "publishedAt": "2026-12-14T01:09:46.000Z"
     },
     {
@@ -518,10 +518,10 @@
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
       "link": "",
       "metric": {
-        "likes": 987,
+        "likes": 989,
         "trend": 225
       },
-      "heat": 0.104,
+      "heat": 0.105,
       "publishedAt": "2026-12-04T05:44:10.000Z"
     },
     {
@@ -553,9 +553,9 @@
       "link": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
       "metric": {
         "up": 45,
-        "comments": 27
+        "comments": 28
       },
-      "heat": 0.095,
+      "heat": 0.084,
       "publishedAt": "2026-12-13T22:58:35.000Z"
     },
     {
@@ -570,10 +570,10 @@
       "link": "",
       "metric": {
         "stars": 83,
-        "total": 53600
+        "total": 53616
       },
       "heat": 0.063,
-      "publishedAt": "2026-12-14T06:17:39.386Z"
+      "publishedAt": "2026-12-14T06:47:48.645Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -587,10 +587,10 @@
       "link": "",
       "metric": {
         "stars": 67,
-        "total": 49162
+        "total": 49168
       },
       "heat": 0.051,
-      "publishedAt": "2026-12-14T06:17:39.386Z"
+      "publishedAt": "2026-12-14T06:47:48.645Z"
     },
     {
       "id": "v2ex:1264351",
@@ -609,6 +609,23 @@
       "publishedAt": "2026-12-13T13:39:29.000Z"
     },
     {
+      "id": "github:mervinpraison/praisonai",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "MervinPraison/PraisonAI：Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "titleZh": "PraisonAI：完全离线运行的AI代理框架",
+      "why": "满足企业隐私与安全性需求的离线AI代理开发框架。",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "link": "",
+      "metric": {
+        "stars": 31,
+        "total": 10401
+      },
+      "heat": 0.024,
+      "publishedAt": "2026-12-14T06:47:48.645Z"
+    },
+    {
       "id": "v2ex:1264331",
       "src": "v2ex",
       "source": "V2EX",
@@ -621,25 +638,8 @@
       "metric": {
         "comments": 2
       },
-      "heat": 0.024,
+      "heat": 0.023,
       "publishedAt": "2026-12-13T12:20:15.000Z"
-    },
-    {
-      "id": "github:mervinpraison/praisonai",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "MervinPraison/PraisonAI：Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "titleZh": "PraisonAI：完全离线运行的AI代理框架",
-      "why": "满足企业隐私与安全性需求的离线AI代理开发框架。",
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "link": "",
-      "metric": {
-        "stars": 31,
-        "total": 10391
-      },
-      "heat": 0.024,
-      "publishedAt": "2026-12-14T06:17:39.386Z"
     },
     {
       "id": "v2ex:1264466",
