@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T05:17:38.399Z",
+  "updatedAt": "2026-12-14T05:47:44.644Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -20,21 +20,21 @@
   },
   "items": [
     {
-      "id": "hn:50879862",
+      "id": "hn:50883914",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "titleZh": "AI 正在以每 15 天生成一个互联网内容总量级的速度扩张",
-      "why": "研究指出 AI 内容生产速度惊人，引发了关于互联网生态及数据质量的广泛讨论。",
-      "url": "https://news.ycombinator.com/item?id=50879862",
-      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "title": "Young viewers are losing interest in AI-made content",
+      "titleZh": "年轻一代对 AI 生成内容的热度正在迅速下降",
+      "why": "网友讨论 AI 内容泛滥带来的审美疲劳及用户偏好转移。",
+      "url": "https://news.ycombinator.com/item?id=50883914",
+      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
-        "up": 384,
-        "comments": 251
+        "up": 282,
+        "comments": 310
       },
       "heat": 1,
-      "publishedAt": "2026-12-13T19:06:06.000Z"
+      "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
       "id": "github:dietrichgebert/ponytail",
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1316,
-        "total": 212306
+        "total": 212344
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T05:17:38.399Z"
+      "publishedAt": "2026-12-14T05:47:44.644Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,28 +64,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9357,
-        "trend": 2162
+        "likes": 9361,
+        "trend": 2160
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
-      "id": "hn:50883914",
+      "id": "hn:50879862",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Young viewers are losing interest in AI-made content",
-      "titleZh": "年轻一代对 AI 生成内容的热度正在迅速下降",
-      "why": "网友讨论 AI 内容泛滥带来的审美疲劳及用户偏好转移。",
-      "url": "https://news.ycombinator.com/item?id=50883914",
-      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "titleZh": "AI 正在以每 15 天生成一个互联网内容总量级的速度扩张",
+      "why": "研究指出 AI 内容生产速度惊人，引发了关于互联网生态及数据质量的广泛讨论。",
+      "url": "https://news.ycombinator.com/item?id=50879862",
+      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 253,
-        "comments": 267
+        "up": 392,
+        "comments": 252
       },
-      "heat": 0.888,
-      "publishedAt": "2026-12-14T01:37:28.000Z"
+      "heat": 0.993,
+      "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
       "id": "github:mksglu/context-mode",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 39378
+        "total": 39410
       },
       "heat": 0.805,
-      "publishedAt": "2026-12-14T05:17:38.399Z"
+      "publishedAt": "2026-12-14T05:47:44.644Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 820,
-        "total": 87196
+        "total": 87217
       },
       "heat": 0.623,
-      "publishedAt": "2026-12-14T05:17:38.399Z"
+      "publishedAt": "2026-12-14T05:47:44.644Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 604,
-        "total": 94348
+        "total": 94373
       },
       "heat": 0.459,
-      "publishedAt": "2026-12-14T05:17:38.399Z"
+      "publishedAt": "2026-12-14T05:47:44.644Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -150,10 +150,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 271780
+        "total": 271794
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-14T05:17:38.399Z"
+      "publishedAt": "2026-12-14T05:47:44.644Z"
     },
     {
       "id": "hn:50876782",
@@ -166,10 +166,10 @@
       "url": "https://news.ycombinator.com/item?id=50876782",
       "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "up": 275,
-        "comments": 41
+        "up": 279,
+        "comments": 42
       },
-      "heat": 0.403,
+      "heat": 0.402,
       "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
@@ -186,7 +186,7 @@
         "likes": 1021,
         "trend": 766
       },
-      "heat": 0.354,
+      "heat": 0.355,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -200,11 +200,27 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 979,
-        "trend": 650
+        "likes": 981,
+        "trend": 652
       },
-      "heat": 0.301,
+      "heat": 0.302,
       "publishedAt": "2026-12-04T16:26:20.000Z"
+    },
+    {
+      "id": "v2ex:1264435",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT6.3Astra 真的比 6.2 强很多么？",
+      "titleZh": "GPT-6.3 Astra 性能提升了吗？",
+      "why": "用户讨论 GPT-6.3 Astra 相比前代产品的实际性能差异。",
+      "url": "https://www.v2ex.com/t/1264435",
+      "link": "",
+      "metric": {
+        "comments": 23
+      },
+      "heat": 0.274,
+      "publishedAt": "2026-12-14T02:28:33.000Z"
     },
     {
       "id": "v2ex:1264376",
@@ -219,7 +235,7 @@
       "metric": {
         "comments": 23
       },
-      "heat": 0.277,
+      "heat": 0.274,
       "publishedAt": "2026-12-13T17:41:11.000Z"
     },
     {
@@ -233,45 +249,11 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1422,
+        "likes": 1427,
         "trend": 582
       },
       "heat": 0.269,
       "publishedAt": "2026-12-08T01:40:01.000Z"
-    },
-    {
-      "id": "hn:50879674",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "titleZh": "警惕 AI Hulud：针对 AI 智能体的恶意攻击活动正在蔓延",
-      "why": "安全专家发现有针对 AI Agent 的恶意活动，社区正关注 AI 应用的安全防护挑战。",
-      "url": "https://news.ycombinator.com/item?id=50879674",
-      "link": "https://www.air.security/blog-posts/ai-hulud",
-      "metric": {
-        "up": 95,
-        "comments": 61
-      },
-      "heat": 0.245,
-      "publishedAt": "2026-12-13T18:47:49.000Z"
-    },
-    {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 624,
-        "trend": 527
-      },
-      "heat": 0.244,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "v2ex:1264420",
@@ -284,10 +266,44 @@
       "url": "https://www.v2ex.com/t/1264420",
       "link": "",
       "metric": {
-        "comments": 19
+        "comments": 21
       },
-      "heat": 0.229,
+      "heat": 0.25,
       "publishedAt": "2026-12-14T01:57:42.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 625,
+        "trend": 528
+      },
+      "heat": 0.244,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hn:50879674",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "titleZh": "警惕 AI Hulud：针对 AI 智能体的恶意攻击活动正在蔓延",
+      "why": "安全专家发现有针对 AI Agent 的恶意活动，社区正关注 AI 应用的安全防护挑战。",
+      "url": "https://news.ycombinator.com/item?id=50879674",
+      "link": "https://www.air.security/blog-posts/ai-hulud",
+      "metric": {
+        "up": 96,
+        "comments": 61
+      },
+      "heat": 0.242,
+      "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
       "id": "hn:50876719",
@@ -303,24 +319,8 @@
         "up": 39,
         "comments": 73
       },
-      "heat": 0.209,
-      "publishedAt": "2026-12-13T14:22:07.000Z"
-    },
-    {
-      "id": "v2ex:1264435",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT6.3Astra 真的比 6.2 强很多么？",
-      "titleZh": "GPT-6.3 Astra 性能提升了吗？",
-      "why": "用户讨论 GPT-6.3 Astra 相比前代产品的实际性能差异。",
-      "url": "https://www.v2ex.com/t/1264435",
-      "link": "",
-      "metric": {
-        "comments": 17
-      },
       "heat": 0.205,
-      "publishedAt": "2026-12-14T02:28:33.000Z"
+      "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
       "id": "hf:model:baidu/Unlimited-SVG",
@@ -333,10 +333,10 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3254,
-        "trend": 400
+        "likes": 3255,
+        "trend": 396
       },
-      "heat": 0.185,
+      "heat": 0.183,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -350,8 +350,8 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 434,
-        "trend": 378
+        "likes": 435,
+        "trend": 379
       },
       "heat": 0.175,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -385,10 +385,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 40331
+        "total": 40344
       },
       "heat": 0.153,
-      "publishedAt": "2026-12-14T05:17:38.399Z"
+      "publishedAt": "2026-12-14T05:47:44.644Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -401,10 +401,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15503,
-        "trend": 293
+        "likes": 15505,
+        "trend": 292
       },
-      "heat": 0.136,
+      "heat": 0.135,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -436,9 +436,9 @@
       "link": "",
       "metric": {
         "likes": 3145,
-        "trend": 268
+        "trend": 264
       },
-      "heat": 0.124,
+      "heat": 0.122,
       "publishedAt": "2026-11-23T19:59:25.000Z"
     },
     {
@@ -452,7 +452,7 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 298,
+        "likes": 299,
         "trend": 259
       },
       "heat": 0.12,
@@ -472,8 +472,25 @@
         "likes": 535,
         "trend": 256
       },
-      "heat": 0.118,
+      "heat": 0.119,
       "publishedAt": "2026-12-04T16:26:26.000Z"
+    },
+    {
+      "id": "hn:50882583",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Kaiser nurses set to strike over AI",
+      "titleZh": "Kaiser医疗中心护士因AI引入计划准备罢工",
+      "why": "医疗行业工会担忧AI技术过度介入护理流程，可能影响服务质量与工作保障。",
+      "url": "https://news.ycombinator.com/item?id=50882583",
+      "link": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+      "metric": {
+        "up": 45,
+        "comments": 26
+      },
+      "heat": 0.108,
+      "publishedAt": "2026-12-13T22:58:35.000Z"
     },
     {
       "id": "v2ex:1264404",
@@ -488,7 +505,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.108,
+      "heat": 0.107,
       "publishedAt": "2026-12-14T01:09:46.000Z"
     },
     {
@@ -502,8 +519,8 @@
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
       "link": "",
       "metric": {
-        "likes": 986,
-        "trend": 227
+        "likes": 987,
+        "trend": 226
       },
       "heat": 0.105,
       "publishedAt": "2026-12-04T05:44:10.000Z"
@@ -526,23 +543,6 @@
       "publishedAt": "2026-12-02T16:23:48.000Z"
     },
     {
-      "id": "hn:50882583",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Kaiser nurses set to strike over AI",
-      "titleZh": "Kaiser医疗中心护士因AI引入计划准备罢工",
-      "why": "医疗行业工会担忧AI技术过度介入护理流程，可能影响服务质量与工作保障。",
-      "url": "https://news.ycombinator.com/item?id=50882583",
-      "link": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
-      "metric": {
-        "up": 45,
-        "comments": 21
-      },
-      "heat": 0.098,
-      "publishedAt": "2026-12-13T22:58:35.000Z"
-    },
-    {
       "id": "v2ex:1264426",
       "src": "v2ex",
       "source": "V2EX",
@@ -555,7 +555,7 @@
       "metric": {
         "comments": 7
       },
-      "heat": 0.084,
+      "heat": 0.083,
       "publishedAt": "2026-12-14T02:10:05.000Z"
     },
     {
@@ -570,10 +570,10 @@
       "link": "",
       "metric": {
         "stars": 83,
-        "total": 53557
+        "total": 53577
       },
       "heat": 0.063,
-      "publishedAt": "2026-12-14T05:17:38.399Z"
+      "publishedAt": "2026-12-14T05:47:44.644Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -587,10 +587,10 @@
       "link": "",
       "metric": {
         "stars": 67,
-        "total": 49147
+        "total": 49156
       },
       "heat": 0.051,
-      "publishedAt": "2026-12-14T05:17:38.399Z"
+      "publishedAt": "2026-12-14T05:47:44.644Z"
     },
     {
       "id": "v2ex:1264351",
@@ -636,10 +636,10 @@
       "link": "",
       "metric": {
         "stars": 31,
-        "total": 10374
+        "total": 10383
       },
       "heat": 0.024,
-      "publishedAt": "2026-12-14T05:17:38.399Z"
+      "publishedAt": "2026-12-14T05:47:44.644Z"
     },
     {
       "id": "v2ex:1264466",
