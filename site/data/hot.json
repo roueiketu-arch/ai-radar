@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:17:38.860Z",
+  "updatedAt": "2026-12-14T07:47:39.066Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,11 +30,27 @@
       "url": "https://news.ycombinator.com/item?id=50883914",
       "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
-        "up": 399,
-        "comments": 455
+        "up": 434,
+        "comments": 503
       },
       "heat": 1,
       "publishedAt": "2026-12-14T01:37:28.000Z"
+    },
+    {
+      "id": "v2ex:1264435",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT6.3Astra 真的比 6.2 强很多么？",
+      "titleZh": "GPT-6.3 Astra 性能提升了吗？",
+      "why": "用户讨论 GPT-6.3 Astra 相比前代产品的实际性能差异。",
+      "url": "https://www.v2ex.com/t/1264435",
+      "link": "",
+      "metric": {
+        "comments": 30
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-14T02:28:33.000Z"
     },
     {
       "id": "github:dietrichgebert/ponytail",
@@ -48,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1316,
-        "total": 212485
+        "total": 212517
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T07:17:38.860Z"
+      "publishedAt": "2026-12-14T07:47:39.066Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,8 +80,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9382,
-        "trend": 2146
+        "likes": 9388,
+        "trend": 2140
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -82,162 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 39540
+        "total": 39577
       },
       "heat": 0.805,
-      "publishedAt": "2026-12-14T07:17:38.860Z"
-    },
-    {
-      "id": "hn:50879862",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "titleZh": "AI 正在以每 15 天生成一个互联网内容总量级的速度扩张",
-      "why": "研究指出 AI 内容生产速度惊人，引发了关于互联网生态及数据质量的广泛讨论。",
-      "url": "https://news.ycombinator.com/item?id=50879862",
-      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "metric": {
-        "up": 404,
-        "comments": 256
-      },
-      "heat": 0.7,
-      "publishedAt": "2026-12-13T19:06:06.000Z"
-    },
-    {
-      "id": "github:cloudflare/security-audit-skill",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "cloudflare/security-audit-skill：A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "titleZh": "Cloudflare发布安全审计编程代理插件",
-      "why": "大厂开源AI安全工具，增强AI审计代码的准确性。",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "link": "",
-      "metric": {
-        "stars": 820,
-        "total": 87273
-      },
-      "heat": 0.623,
-      "publishedAt": "2026-12-14T07:17:38.860Z"
-    },
-    {
-      "id": "github:koala73/worldmonitor",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "koala73/worldmonitor：Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "titleZh": "开源项目worldmonitor：实时全球情报监控仪表盘",
-      "why": "结合AI进行情报处理和数据监控的开源项目。",
-      "url": "https://github.com/koala73/worldmonitor",
-      "link": "",
-      "metric": {
-        "stars": 604,
-        "total": 94451
-      },
-      "heat": 0.459,
-      "publishedAt": "2026-12-14T07:17:38.860Z"
-    },
-    {
-      "id": "github:nousresearch/hermes-agent",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NousResearch/hermes-agent：The agent that grows with you",
-      "titleZh": "NousResearch开源hermes-agent",
-      "why": "知名模型厂商发布的可持续成长AI代理框架。",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "link": "",
-      "metric": {
-        "stars": 576,
-        "total": 271854
-      },
-      "heat": 0.438,
-      "publishedAt": "2026-12-14T07:17:38.860Z"
-    },
-    {
-      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "Ideogram-4.6-dev 发布",
-      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "link": "",
-      "metric": {
-        "likes": 1026,
-        "trend": 768
-      },
-      "heat": 0.358,
-      "publishedAt": "2026-12-01T19:10:20.000Z"
-    },
-    {
-      "id": "v2ex:1264435",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT6.3Astra 真的比 6.2 强很多么？",
-      "titleZh": "GPT-6.3 Astra 性能提升了吗？",
-      "why": "用户讨论 GPT-6.3 Astra 相比前代产品的实际性能差异。",
-      "url": "https://www.v2ex.com/t/1264435",
-      "link": "",
-      "metric": {
-        "comments": 29
-      },
-      "heat": 0.326,
-      "publishedAt": "2026-12-14T02:28:33.000Z"
-    },
-    {
-      "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "CohereLabs/cohere-transcribe-2.0（automatic-speech-recognition）",
-      "titleZh": "CohereLabs 推出语音转录模型 2.0",
-      "why": "CohereLabs 发布的高效自动语音识别模型，社区下载量很高。",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "link": "",
-      "metric": {
-        "likes": 981,
-        "trend": 652
-      },
-      "heat": 0.304,
-      "publishedAt": "2026-12-04T16:26:20.000Z"
-    },
-    {
-      "id": "hn:50876782",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "titleZh": "利用 BitTorrent 协议进行开源模型分发",
-      "why": "开发者讨论通过种子文件方式分发权重模型，以解决大模型下载和验证的便捷性。",
-      "url": "https://news.ycombinator.com/item?id=50876782",
-      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "metric": {
-        "up": 284,
-        "comments": 46
-      },
-      "heat": 0.287,
-      "publishedAt": "2026-12-13T14:26:20.000Z"
-    },
-    {
-      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
-      "titleZh": "Nanbeige4.3-3B 语言模型",
-      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "link": "",
-      "metric": {
-        "likes": 1448,
-        "trend": 584
-      },
-      "heat": 0.272,
-      "publishedAt": "2026-12-08T01:40:01.000Z"
+      "publishedAt": "2026-12-14T07:47:39.066Z"
     },
     {
       "id": "v2ex:1264420",
@@ -252,7 +116,7 @@
       "metric": {
         "comments": 24
       },
-      "heat": 0.27,
+      "heat": 0.8,
       "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
@@ -268,8 +132,192 @@
       "metric": {
         "comments": 23
       },
-      "heat": 0.258,
+      "heat": 0.767,
       "publishedAt": "2026-12-13T17:41:11.000Z"
+    },
+    {
+      "id": "hn:50879862",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "titleZh": "AI 正在以每 15 天生成一个互联网内容总量级的速度扩张",
+      "why": "研究指出 AI 内容生产速度惊人，引发了关于互联网生态及数据质量的广泛讨论。",
+      "url": "https://news.ycombinator.com/item?id=50879862",
+      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "metric": {
+        "up": 405,
+        "comments": 258
+      },
+      "heat": 0.64,
+      "publishedAt": "2026-12-13T19:06:06.000Z"
+    },
+    {
+      "id": "github:cloudflare/security-audit-skill",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "cloudflare/security-audit-skill：A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "titleZh": "Cloudflare发布安全审计编程代理插件",
+      "why": "大厂开源AI安全工具，增强AI审计代码的准确性。",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "link": "",
+      "metric": {
+        "stars": 820,
+        "total": 87285
+      },
+      "heat": 0.623,
+      "publishedAt": "2026-12-14T07:47:39.066Z"
+    },
+    {
+      "id": "v2ex:1264426",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "用 GPT6.3 Astra 重置经典游戏《黄金太阳》",
+      "titleZh": "开发者利用GPT6.3 Astra重制经典游戏《黄金太阳》",
+      "why": "展示了利用先进AI模型进行游戏开发与视觉重制的实际案例，引发社区关注。",
+      "url": "https://www.v2ex.com/t/1264426",
+      "link": "",
+      "metric": {
+        "comments": 14
+      },
+      "heat": 0.467,
+      "publishedAt": "2026-12-14T02:10:05.000Z"
+    },
+    {
+      "id": "v2ex:1264557",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "现在有什么相对安全的方式用 claude 吗",
+      "titleZh": "如何更安全地使用并订阅 Claude 服务？",
+      "why": "网友探讨如何避免 Claude 账号被封禁，并寻求更安全的订阅与充值方案。",
+      "url": "https://www.v2ex.com/t/1264557",
+      "link": "",
+      "metric": {
+        "comments": 14
+      },
+      "heat": 0.467,
+      "publishedAt": "2026-12-14T06:51:18.000Z"
+    },
+    {
+      "id": "github:koala73/worldmonitor",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "koala73/worldmonitor：Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "titleZh": "开源项目worldmonitor：实时全球情报监控仪表盘",
+      "why": "结合AI进行情报处理和数据监控的开源项目。",
+      "url": "https://github.com/koala73/worldmonitor",
+      "link": "",
+      "metric": {
+        "stars": 604,
+        "total": 94477
+      },
+      "heat": 0.459,
+      "publishedAt": "2026-12-14T07:47:39.066Z"
+    },
+    {
+      "id": "github:nousresearch/hermes-agent",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NousResearch/hermes-agent：The agent that grows with you",
+      "titleZh": "NousResearch开源hermes-agent",
+      "why": "知名模型厂商发布的可持续成长AI代理框架。",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "link": "",
+      "metric": {
+        "stars": 576,
+        "total": 271874
+      },
+      "heat": 0.438,
+      "publishedAt": "2026-12-14T07:47:39.066Z"
+    },
+    {
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "link": "",
+      "metric": {
+        "likes": 1029,
+        "trend": 770
+      },
+      "heat": 0.36,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "v2ex:1264404",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT-6.3 Astra 的性价比比 GPT-6.2 还要高！",
+      "titleZh": "GPT-6.3 Astra 性价比实测，推理成本降低 38%",
+      "why": "网友实测发现新模型 GPT-6.3 Astra 比前代在执行相同任务时消耗更少积分。",
+      "url": "https://www.v2ex.com/t/1264404",
+      "link": "",
+      "metric": {
+        "comments": 10
+      },
+      "heat": 0.333,
+      "publishedAt": "2026-12-14T01:09:46.000Z"
+    },
+    {
+      "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "CohereLabs/cohere-transcribe-2.0（automatic-speech-recognition）",
+      "titleZh": "CohereLabs 推出语音转录模型 2.0",
+      "why": "CohereLabs 发布的高效自动语音识别模型，社区下载量很高。",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "link": "",
+      "metric": {
+        "likes": 982,
+        "trend": 653
+      },
+      "heat": 0.305,
+      "publishedAt": "2026-12-04T16:26:20.000Z"
+    },
+    {
+      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
+      "titleZh": "Nanbeige4.3-3B 语言模型",
+      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "link": "",
+      "metric": {
+        "likes": 1455,
+        "trend": 584
+      },
+      "heat": 0.273,
+      "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "hn:50876782",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "titleZh": "利用 BitTorrent 协议进行开源模型分发",
+      "why": "开发者讨论通过种子文件方式分发权重模型，以解决大模型下载和验证的便捷性。",
+      "url": "https://news.ycombinator.com/item?id=50876782",
+      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "metric": {
+        "up": 288,
+        "comments": 46
+      },
+      "heat": 0.264,
+      "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -282,28 +330,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 635,
+        "likes": 636,
         "trend": 537
       },
-      "heat": 0.25,
+      "heat": 0.251,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "hf:model:baidu/Unlimited-SVG",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "baidu/Unlimited-SVG（image-text-to-text）",
-      "titleZh": "百度开源 Unlimited-SVG 模型",
-      "why": "支持图文转文本任务，因处理 SVG 图像能力受到社区广泛关注。",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "link": "",
-      "metric": {
-        "likes": 3256,
-        "trend": 385
-      },
-      "heat": 0.179,
-      "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -316,28 +347,28 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 438,
-        "trend": 382
+        "likes": 439,
+        "trend": 383
       },
-      "heat": 0.178,
+      "heat": 0.179,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
-      "id": "hn:50879674",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "titleZh": "警惕 AI Hulud：针对 AI 智能体的恶意攻击活动正在蔓延",
-      "why": "安全专家发现有针对 AI Agent 的恶意活动，社区正关注 AI 应用的安全防护挑战。",
-      "url": "https://news.ycombinator.com/item?id=50879674",
-      "link": "https://www.air.security/blog-posts/ai-hulud",
+      "id": "hf:model:baidu/Unlimited-SVG",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "baidu/Unlimited-SVG（image-text-to-text）",
+      "titleZh": "百度开源 Unlimited-SVG 模型",
+      "why": "支持图文转文本任务，因处理 SVG 图像能力受到社区广泛关注。",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "link": "",
       "metric": {
-        "up": 98,
-        "comments": 62
+        "likes": 3257,
+        "trend": 380
       },
-      "heat": 0.17,
-      "publishedAt": "2026-12-13T18:47:49.000Z"
+      "heat": 0.178,
+      "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
       "id": "hf:model:GensPI/Vidu-S3",
@@ -357,6 +388,23 @@
       "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
+      "id": "hn:50879674",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "titleZh": "警惕 AI Hulud：针对 AI 智能体的恶意攻击活动正在蔓延",
+      "why": "安全专家发现有针对 AI Agent 的恶意活动，社区正关注 AI 应用的安全防护挑战。",
+      "url": "https://news.ycombinator.com/item?id=50879674",
+      "link": "https://www.air.security/blog-posts/ai-hulud",
+      "metric": {
+        "up": 98,
+        "comments": 62
+      },
+      "heat": 0.154,
+      "publishedAt": "2026-12-13T18:47:49.000Z"
+    },
+    {
       "id": "github:alexsjones/llmfit",
       "src": "github",
       "source": "GitHub 趋势",
@@ -368,10 +416,27 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 40383
+        "total": 40398
       },
       "heat": 0.153,
-      "publishedAt": "2026-12-14T07:17:38.860Z"
+      "publishedAt": "2026-12-14T07:47:39.066Z"
+    },
+    {
+      "id": "hf:model:Lightricks/LTX-2.5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Lightricks/LTX-2.5（image-to-video）",
+      "titleZh": "LTX-2.5 视频生成模型爆火",
+      "why": "近期 Hugging Face 上最热门的视频生成模型，下载量极高。",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "link": "",
+      "metric": {
+        "likes": 15516,
+        "trend": 291
+      },
+      "heat": 0.136,
+      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "hn:50876719",
@@ -387,25 +452,8 @@
         "up": 41,
         "comments": 73
       },
-      "heat": 0.143,
+      "heat": 0.13,
       "publishedAt": "2026-12-13T14:22:07.000Z"
-    },
-    {
-      "id": "hf:model:Lightricks/LTX-2.5",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Lightricks/LTX-2.5（image-to-video）",
-      "titleZh": "LTX-2.5 视频生成模型爆火",
-      "why": "近期 Hugging Face 上最热门的视频生成模型，下载量极高。",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "link": "",
-      "metric": {
-        "likes": 15513,
-        "trend": 290
-      },
-      "heat": 0.135,
-      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -423,22 +471,6 @@
       },
       "heat": 0.13,
       "publishedAt": "2026-12-07T16:20:48.000Z"
-    },
-    {
-      "id": "v2ex:1264426",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "用 GPT6.3 Astra 重置经典游戏《黄金太阳》",
-      "titleZh": "开发者利用GPT6.3 Astra重制经典游戏《黄金太阳》",
-      "why": "展示了利用先进AI模型进行游戏开发与视觉重制的实际案例，引发社区关注。",
-      "url": "https://www.v2ex.com/t/1264426",
-      "link": "",
-      "metric": {
-        "comments": 11
-      },
-      "heat": 0.124,
-      "publishedAt": "2026-12-14T02:10:05.000Z"
     },
     {
       "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
@@ -469,9 +501,9 @@
       "link": "",
       "metric": {
         "likes": 3147,
-        "trend": 260
+        "trend": 257
       },
-      "heat": 0.121,
+      "heat": 0.12,
       "publishedAt": "2026-11-23T19:59:25.000Z"
     },
     {
@@ -488,24 +520,8 @@
         "likes": 535,
         "trend": 256
       },
-      "heat": 0.119,
+      "heat": 0.12,
       "publishedAt": "2026-12-04T16:26:26.000Z"
-    },
-    {
-      "id": "v2ex:1264404",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT-6.3 Astra 的性价比比 GPT-6.2 还要高！",
-      "titleZh": "GPT-6.3 Astra 性价比实测，推理成本降低 38%",
-      "why": "网友实测发现新模型 GPT-6.3 Astra 比前代在执行相同任务时消耗更少积分。",
-      "url": "https://www.v2ex.com/t/1264404",
-      "link": "",
-      "metric": {
-        "comments": 10
-      },
-      "heat": 0.112,
-      "publishedAt": "2026-12-14T01:09:46.000Z"
     },
     {
       "id": "hf:model:facebook/universal-brain-base",
@@ -525,88 +541,21 @@
       "publishedAt": "2026-12-02T16:23:48.000Z"
     },
     {
-      "id": "hf:model:strata-engine/Qwen4-35B-A3B-Strata",
+      "id": "hf:model:Cloudflare/clef-2",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "strata-engine/Qwen4-35B-A3B-Strata（text-generation）",
-      "titleZh": "Qwen4-35B-A3B-Strata 模型",
-      "why": "基于 Qwen 的高效文本生成微调版本，社区下载量巨大。",
-      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "title": "Cloudflare/clef-2（image-text-to-text）",
+      "titleZh": "Cloudflare 发布多模态模型 clef-2",
+      "why": "该模型在 Hugging Face 受到关注，具备图像到文本的理解能力。",
+      "url": "https://huggingface.co/Cloudflare/clef-2",
       "link": "",
       "metric": {
-        "likes": 989,
-        "trend": 223
+        "likes": 255,
+        "trend": 221
       },
-      "heat": 0.104,
-      "publishedAt": "2026-12-04T05:44:10.000Z"
-    },
-    {
-      "id": "hn:50882583",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Kaiser nurses set to strike over AI",
-      "titleZh": "Kaiser医疗中心护士因AI引入计划准备罢工",
-      "why": "医疗行业工会担忧AI技术过度介入护理流程，可能影响服务质量与工作保障。",
-      "url": "https://news.ycombinator.com/item?id=50882583",
-      "link": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
-      "metric": {
-        "up": 45,
-        "comments": 29
-      },
-      "heat": 0.079,
-      "publishedAt": "2026-12-13T22:58:35.000Z"
-    },
-    {
-      "id": "github:keygraphhq/shannon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "titleZh": "AI渗透测试工具Shannon开源",
-      "why": "AI在自动化安全漏洞挖掘领域的实际应用。",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "link": "",
-      "metric": {
-        "stars": 83,
-        "total": 53632
-      },
-      "heat": 0.063,
-      "publishedAt": "2026-12-14T07:17:38.860Z"
-    },
-    {
-      "id": "v2ex:1264557",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "现在有什么相对安全的方式用 claude 吗",
-      "titleZh": "如何更安全地使用并订阅 Claude 服务？",
-      "why": "网友探讨如何避免 Claude 账号被封禁，并寻求更安全的订阅与充值方案。",
-      "url": "https://www.v2ex.com/t/1264557",
-      "link": "",
-      "metric": {
-        "comments": 5
-      },
-      "heat": 0.056,
-      "publishedAt": "2026-12-14T06:51:18.000Z"
-    },
-    {
-      "id": "github:shiyu-coder/kronos",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "shiyu-coder/Kronos：Kronos: A Foundation Model for the Language of Financial Markets",
-      "titleZh": "金融市场领域基础模型Kronos开源",
-      "why": "针对特定行业场景的垂类大模型，具有较高的实用价值。",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "link": "",
-      "metric": {
-        "stars": 67,
-        "total": 49179
-      },
-      "heat": 0.051,
-      "publishedAt": "2026-12-14T07:17:38.860Z"
+      "heat": 0.103,
+      "publishedAt": "2026-12-08T22:06:42.000Z"
     },
     {
       "id": "v2ex:1264351",
@@ -621,25 +570,41 @@
       "metric": {
         "comments": 3
       },
-      "heat": 0.034,
+      "heat": 0.1,
       "publishedAt": "2026-12-13T13:39:29.000Z"
     },
     {
-      "id": "github:mervinpraison/praisonai",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "MervinPraison/PraisonAI：Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "titleZh": "PraisonAI：完全离线运行的AI代理框架",
-      "why": "满足企业隐私与安全性需求的离线AI代理开发框架。",
-      "url": "https://github.com/MervinPraison/PraisonAI",
+      "id": "hn:50882583",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Kaiser nurses set to strike over AI",
+      "titleZh": "Kaiser医疗中心护士因AI引入计划准备罢工",
+      "why": "医疗行业工会担忧AI技术过度介入护理流程，可能影响服务质量与工作保障。",
+      "url": "https://news.ycombinator.com/item?id=50882583",
+      "link": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+      "metric": {
+        "up": 45,
+        "comments": 30
+      },
+      "heat": 0.073,
+      "publishedAt": "2026-12-13T22:58:35.000Z"
+    },
+    {
+      "id": "v2ex:1264574",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT 账号被限流了吗？",
+      "titleZh": "部分用户反馈 ChatGPT 出现服务超载报错",
+      "why": "用户反映账号频繁收到 503 报错，猜测是 OpenAI 服务器压力过大导致限流。",
+      "url": "https://www.v2ex.com/t/1264574",
       "link": "",
       "metric": {
-        "stars": 31,
-        "total": 10410
+        "comments": 2
       },
-      "heat": 0.024,
-      "publishedAt": "2026-12-14T07:17:38.860Z"
+      "heat": 0.067,
+      "publishedAt": "2026-12-14T07:26:18.000Z"
     },
     {
       "id": "v2ex:1264331",
@@ -654,8 +619,42 @@
       "metric": {
         "comments": 2
       },
-      "heat": 0.022,
+      "heat": 0.067,
       "publishedAt": "2026-12-13T12:20:15.000Z"
+    },
+    {
+      "id": "github:keygraphhq/shannon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "titleZh": "AI渗透测试工具Shannon开源",
+      "why": "AI在自动化安全漏洞挖掘领域的实际应用。",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "link": "",
+      "metric": {
+        "stars": 83,
+        "total": 53654
+      },
+      "heat": 0.063,
+      "publishedAt": "2026-12-14T07:47:39.066Z"
+    },
+    {
+      "id": "github:shiyu-coder/kronos",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "shiyu-coder/Kronos：Kronos: A Foundation Model for the Language of Financial Markets",
+      "titleZh": "金融市场领域基础模型Kronos开源",
+      "why": "针对特定行业场景的垂类大模型，具有较高的实用价值。",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "link": "",
+      "metric": {
+        "stars": 67,
+        "total": 49183
+      },
+      "heat": 0.051,
+      "publishedAt": "2026-12-14T07:47:39.066Z"
     },
     {
       "id": "v2ex:1264466",
@@ -670,7 +669,7 @@
       "metric": {
         "comments": 1
       },
-      "heat": 0.011,
+      "heat": 0.033,
       "publishedAt": "2026-12-14T03:15:03.000Z"
     },
     {
@@ -686,7 +685,7 @@
       "metric": {
         "comments": 1
       },
-      "heat": 0.011,
+      "heat": 0.033,
       "publishedAt": "2026-12-12T14:26:49.000Z"
     }
   ],
