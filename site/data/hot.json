@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:17:42.811Z",
+  "updatedAt": "2026-12-14T13:47:38.020Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,61 +30,11 @@
       "url": "https://news.ycombinator.com/item?id=50883914",
       "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
-        "up": 528,
-        "comments": 657
+        "up": 531,
+        "comments": 667
       },
       "heat": 1,
       "publishedAt": "2026-12-14T01:37:28.000Z"
-    },
-    {
-      "id": "v2ex:1264435",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT6.3Astra 真的比 6.2 强很多么？",
-      "titleZh": "GPT-6.3 Astra 性能提升了吗？",
-      "why": "用户讨论 GPT-6.3 Astra 相比前代产品的实际性能差异。",
-      "url": "https://www.v2ex.com/t/1264435",
-      "link": "",
-      "metric": {
-        "comments": 35
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-14T02:28:33.000Z"
-    },
-    {
-      "id": "github:heygen-com/hyperframes",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "heygen-com/hyperframes：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "titleZh": "HeyGen开源AI视频编辑器Hyperframes",
-      "why": "HeyGen发布的开源工具，支持通过代码生成或编辑视频。",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "link": "",
-      "metric": {
-        "stars": 2731,
-        "total": 102802
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-14T13:17:42.811Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 9406,
-        "trend": 2034
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "v2ex:1264420",
@@ -99,8 +49,42 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.857,
+      "heat": 1,
       "publishedAt": "2026-12-14T01:57:42.000Z"
+    },
+    {
+      "id": "github:heygen-com/hyperframes",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "heygen-com/hyperframes：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "titleZh": "HeyGen开源AI视频编辑器Hyperframes",
+      "why": "HeyGen发布的开源工具，支持通过代码生成或编辑视频。",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "link": "",
+      "metric": {
+        "stars": 2731,
+        "total": 102880
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-14T13:47:38.020Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 9414,
+        "trend": 2024
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "v2ex:1264557",
@@ -115,7 +99,7 @@
       "metric": {
         "comments": 22
       },
-      "heat": 0.629,
+      "heat": 0.733,
       "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
@@ -130,10 +114,10 @@
       "link": "",
       "metric": {
         "stars": 1524,
-        "total": 39927
+        "total": 39944
       },
       "heat": 0.558,
-      "publishedAt": "2026-12-14T13:17:42.811Z"
+      "publishedAt": "2026-12-14T13:47:38.020Z"
     },
     {
       "id": "hn:50879862",
@@ -147,27 +131,10 @@
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
         "up": 420,
-        "comments": 274
+        "comments": 276
       },
-      "heat": 0.526,
+      "heat": 0.521,
       "publishedAt": "2026-12-13T19:06:06.000Z"
-    },
-    {
-      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "Ideogram-4.6-dev 发布",
-      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "link": "",
-      "metric": {
-        "likes": 1047,
-        "trend": 786
-      },
-      "heat": 0.386,
-      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "v2ex:1264653",
@@ -182,25 +149,25 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.371,
+      "heat": 0.433,
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
-      "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "CohereLabs/cohere-transcribe-2.0（automatic-speech-recognition）",
-      "titleZh": "CohereLabs 推出语音转录模型 2.0",
-      "why": "CohereLabs 发布的高效自动语音识别模型，社区下载量很高。",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 988,
-        "trend": 659
+        "likes": 1049,
+        "trend": 788
       },
-      "heat": 0.324,
-      "publishedAt": "2026-12-04T16:26:20.000Z"
+      "heat": 0.389,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -213,45 +180,45 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 652,
-        "trend": 618
+        "likes": 796,
+        "trend": 751
       },
-      "heat": 0.304,
+      "heat": 0.371,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
-      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
-      "titleZh": "Nanbeige4.3-3B 语言模型",
-      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "link": "",
+      "id": "hn:50889013",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "titleZh": "DeepSeek-v4.1-Flash-1214 模型发布",
+      "why": "DeepSeek发布的新版本模型引发社区关注，网友讨论其性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50889013",
+      "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "likes": 1477,
-        "trend": 587
+        "up": 352,
+        "comments": 137
       },
-      "heat": 0.289,
-      "publishedAt": "2026-12-08T01:40:01.000Z"
+      "heat": 0.336,
+      "publishedAt": "2026-12-14T12:40:17.000Z"
     },
     {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "title": "CohereLabs/cohere-transcribe-2.0（automatic-speech-recognition）",
+      "titleZh": "CohereLabs 推出语音转录模型 2.0",
+      "why": "CohereLabs 发布的高效自动语音识别模型，社区下载量很高。",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 662,
-        "trend": 561
+        "likes": 989,
+        "trend": 658
       },
-      "heat": 0.276,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
+      "heat": 0.325,
+      "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
       "id": "v2ex:1264589",
@@ -266,8 +233,42 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.257,
+      "heat": 0.3,
       "publishedAt": "2026-12-14T07:50:14.000Z"
+    },
+    {
+      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
+      "titleZh": "Nanbeige4.3-3B 语言模型",
+      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "link": "",
+      "metric": {
+        "likes": 1478,
+        "trend": 588
+      },
+      "heat": 0.291,
+      "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 663,
+        "trend": 562
+      },
+      "heat": 0.278,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -281,10 +282,10 @@
       "link": "",
       "metric": {
         "stars": 676,
-        "total": 272027
+        "total": 272038
       },
       "heat": 0.248,
-      "publishedAt": "2026-12-14T13:17:42.811Z"
+      "publishedAt": "2026-12-14T13:47:38.020Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -298,10 +299,10 @@
       "link": "",
       "metric": {
         "stars": 672,
-        "total": 53804
+        "total": 53811
       },
       "heat": 0.246,
-      "publishedAt": "2026-12-14T13:17:42.811Z"
+      "publishedAt": "2026-12-14T13:47:38.020Z"
     },
     {
       "id": "hn:50876782",
@@ -314,10 +315,10 @@
       "url": "https://news.ycombinator.com/item?id=50876782",
       "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "up": 314,
+        "up": 316,
         "comments": 43
       },
-      "heat": 0.217,
+      "heat": 0.216,
       "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
@@ -332,10 +333,10 @@
       "link": "",
       "metric": {
         "stars": 553,
-        "total": 40561
+        "total": 40572
       },
       "heat": 0.202,
-      "publishedAt": "2026-12-14T13:17:42.811Z"
+      "publishedAt": "2026-12-14T13:47:38.020Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -348,10 +349,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 452,
-        "trend": 396
+        "likes": 455,
+        "trend": 399
       },
-      "heat": 0.195,
+      "heat": 0.197,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -366,9 +367,9 @@
       "link": "",
       "metric": {
         "likes": 675,
-        "trend": 357
+        "trend": 355
       },
-      "heat": 0.176,
+      "heat": 0.175,
       "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
@@ -382,28 +383,11 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3252,
-        "trend": 353
+        "likes": 3253,
+        "trend": 351
       },
-      "heat": 0.174,
+      "heat": 0.173,
       "publishedAt": "2026-11-25T03:40:42.000Z"
-    },
-    {
-      "id": "hn:50889013",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "titleZh": "DeepSeek-v4.1-Flash-1214 模型发布",
-      "why": "DeepSeek发布的新版本模型引发社区关注，网友讨论其性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50889013",
-      "link": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "metric": {
-        "up": 180,
-        "comments": 61
-      },
-      "heat": 0.164,
-      "publishedAt": "2026-12-14T12:40:17.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -419,7 +403,7 @@
         "likes": 479,
         "trend": 289
       },
-      "heat": 0.142,
+      "heat": 0.143,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -433,8 +417,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15533,
-        "trend": 285
+        "likes": 15535,
+        "trend": 284
       },
       "heat": 0.14,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -453,7 +437,7 @@
         "likes": 323,
         "trend": 279
       },
-      "heat": 0.137,
+      "heat": 0.138,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -468,9 +452,9 @@
       "link": "https://www.air.security/blog-posts/ai-hulud",
       "metric": {
         "up": 103,
-        "comments": 69
+        "comments": 70
       },
-      "heat": 0.131,
+      "heat": 0.13,
       "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
@@ -485,7 +469,7 @@
       "link": "",
       "metric": {
         "likes": 539,
-        "trend": 259
+        "trend": 257
       },
       "heat": 0.127,
       "publishedAt": "2026-12-04T16:26:26.000Z"
@@ -501,10 +485,10 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "link": "",
       "metric": {
-        "likes": 3140,
+        "likes": 3141,
         "trend": 243
       },
-      "heat": 0.119,
+      "heat": 0.12,
       "publishedAt": "2026-11-23T19:59:25.000Z"
     },
     {
@@ -518,10 +502,10 @@
       "url": "https://huggingface.co/Cloudflare/clef-2",
       "link": "",
       "metric": {
-        "likes": 270,
-        "trend": 236
+        "likes": 271,
+        "trend": 237
       },
-      "heat": 0.116,
+      "heat": 0.117,
       "publishedAt": "2026-12-08T22:06:42.000Z"
     },
     {
@@ -536,10 +520,58 @@
       "link": "",
       "metric": {
         "up": 45,
-        "comments": 80
+        "comments": 82
       },
-      "heat": 0.111,
+      "heat": 0.112,
       "publishedAt": "2026-12-13T14:22:07.000Z"
+    },
+    {
+      "id": "v2ex:1264649",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "把抖音和 B 站的收藏夹接入 ChatGPT Dot，已开源",
+      "titleZh": "开源工具：将抖音和B站收藏夹接入ChatGPT",
+      "why": "开发者分享了如何通过工具实现短视频收藏夹自动同步至ChatGPT，方便调用。",
+      "url": "https://www.v2ex.com/t/1264649",
+      "link": "",
+      "metric": {
+        "comments": 2
+      },
+      "heat": 0.067,
+      "publishedAt": "2026-12-14T11:33:31.000Z"
+    },
+    {
+      "id": "v2ex:1264574",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT 账号被限流了吗？",
+      "titleZh": "部分用户反馈 ChatGPT 出现服务超载报错",
+      "why": "用户反映账号频繁收到 503 报错，猜测是 OpenAI 服务器压力过大导致限流。",
+      "url": "https://www.v2ex.com/t/1264574",
+      "link": "",
+      "metric": {
+        "comments": 2
+      },
+      "heat": 0.067,
+      "publishedAt": "2026-12-14T07:26:18.000Z"
+    },
+    {
+      "id": "v2ex:1264331",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "[教程]没有苹果手机没有安卓手机只有华为，怎么给 Claude/chatgpt 充值（防自己忘了）",
+      "titleZh": "Claude/ChatGPT充值支付指南",
+      "why": "解决普通用户订阅AI服务的实际支付痛点。",
+      "url": "https://www.v2ex.com/t/1264331",
+      "link": "",
+      "metric": {
+        "comments": 2
+      },
+      "heat": 0.067,
+      "publishedAt": "2026-12-13T12:20:15.000Z"
     },
     {
       "id": "hn:50882583",
@@ -559,52 +591,21 @@
       "publishedAt": "2026-12-13T22:58:35.000Z"
     },
     {
-      "id": "v2ex:1264649",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:50888693",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "把抖音和 B 站的收藏夹接入 ChatGPT Dot，已开源",
-      "titleZh": "开源工具：将抖音和B站收藏夹接入ChatGPT",
-      "why": "开发者分享了如何通过工具实现短视频收藏夹自动同步至ChatGPT，方便调用。",
-      "url": "https://www.v2ex.com/t/1264649",
-      "link": "",
+      "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+      "titleZh": "DeepSeek-V4.1-Flash-1214 正式发布",
+      "why": "DeepSeek 发布了最新的版本，社区正在讨论其性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50888693",
+      "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "metric": {
-        "comments": 2
+        "up": 51,
+        "comments": 10
       },
-      "heat": 0.057,
-      "publishedAt": "2026-12-14T11:33:31.000Z"
-    },
-    {
-      "id": "v2ex:1264574",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT 账号被限流了吗？",
-      "titleZh": "部分用户反馈 ChatGPT 出现服务超载报错",
-      "why": "用户反映账号频繁收到 503 报错，猜测是 OpenAI 服务器压力过大导致限流。",
-      "url": "https://www.v2ex.com/t/1264574",
-      "link": "",
-      "metric": {
-        "comments": 2
-      },
-      "heat": 0.057,
-      "publishedAt": "2026-12-14T07:26:18.000Z"
-    },
-    {
-      "id": "v2ex:1264331",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "[教程]没有苹果手机没有安卓手机只有华为，怎么给 Claude/chatgpt 充值（防自己忘了）",
-      "titleZh": "Claude/ChatGPT充值支付指南",
-      "why": "解决普通用户订阅AI服务的实际支付痛点。",
-      "url": "https://www.v2ex.com/t/1264331",
-      "link": "",
-      "metric": {
-        "comments": 2
-      },
-      "heat": 0.057,
-      "publishedAt": "2026-12-13T12:20:15.000Z"
+      "heat": 0.038,
+      "publishedAt": "2026-12-14T12:06:02.000Z"
     },
     {
       "id": "github:openai/skills",
@@ -618,27 +619,10 @@
       "link": "",
       "metric": {
         "stars": 99,
-        "total": 29662
+        "total": 29676
       },
       "heat": 0.036,
-      "publishedAt": "2026-12-14T13:17:42.811Z"
-    },
-    {
-      "id": "hn:50888693",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "DeepSeek-v4.1-Flash-1214 is out",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 正式发布",
-      "why": "DeepSeek 发布了最新的版本，社区正在讨论其性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50888693",
-      "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "metric": {
-        "up": 45,
-        "comments": 10
-      },
-      "heat": 0.035,
-      "publishedAt": "2026-12-14T12:06:02.000Z"
+      "publishedAt": "2026-12-14T13:47:38.020Z"
     },
     {
       "id": "v2ex:1264558",
@@ -653,7 +637,7 @@
       "metric": {
         "comments": 1
       },
-      "heat": 0.029,
+      "heat": 0.033,
       "publishedAt": "2026-12-14T06:53:44.000Z"
     },
     {
@@ -669,7 +653,7 @@
       "metric": {
         "comments": 1
       },
-      "heat": 0.029,
+      "heat": 0.033,
       "publishedAt": "2026-12-14T03:15:03.000Z"
     },
     {
@@ -685,8 +669,25 @@
       "metric": {
         "comments": 1
       },
-      "heat": 0.029,
+      "heat": 0.033,
       "publishedAt": "2026-12-12T14:26:49.000Z"
+    },
+    {
+      "id": "github:openai/openai-cookbook",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "openai/openai-cookbook：Examples and guides for using the OpenAI API",
+      "titleZh": "OpenAI官方开发指南Cookbook",
+      "why": "开发者学习调用OpenAI API的最佳实践案例合集。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "link": "",
+      "metric": {
+        "stars": 70,
+        "total": 77965
+      },
+      "heat": 0.026,
+      "publishedAt": "2026-12-14T13:47:38.020Z"
     }
   ],
   "homeCount": 5
