@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T09:47:38.998Z",
+  "updatedAt": "2026-12-14T10:16:39.013Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50883914",
       "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
-        "up": 501,
-        "comments": 606
+        "up": 507,
+        "comments": 614
       },
       "heat": 1,
       "publishedAt": "2026-12-14T01:37:28.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1316,
-        "total": 212711
+        "total": 212752
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T09:47:38.998Z"
+      "publishedAt": "2026-12-14T10:16:39.013Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -80,11 +80,27 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9413,
-        "trend": 2111
+        "likes": 9419,
+        "trend": 2108
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "v2ex:1264420",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "claude 最近降智问题，有没有人遇到",
+      "titleZh": "Claude近期模型表现引发用户质疑“降智”",
+      "why": "用户反馈Claude处理任务效率变低且审美出现异常，怀疑模型后端逻辑发生变化。",
+      "url": "https://www.v2ex.com/t/1264420",
+      "link": "",
+      "metric": {
+        "comments": 30
+      },
+      "heat": 0.857,
+      "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
       "id": "github:mksglu/context-mode",
@@ -98,26 +114,10 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 39746
+        "total": 39779
       },
       "heat": 0.805,
-      "publishedAt": "2026-12-14T09:47:38.998Z"
-    },
-    {
-      "id": "v2ex:1264420",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "claude 最近降智问题，有没有人遇到",
-      "titleZh": "Claude近期模型表现引发用户质疑“降智”",
-      "why": "用户反馈Claude处理任务效率变低且审美出现异常，怀疑模型后端逻辑发生变化。",
-      "url": "https://www.v2ex.com/t/1264420",
-      "link": "",
-      "metric": {
-        "comments": 28
-      },
-      "heat": 0.8,
-      "publishedAt": "2026-12-14T01:57:42.000Z"
+      "publishedAt": "2026-12-14T10:16:39.013Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -131,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 820,
-        "total": 87371
+        "total": 87399
       },
       "heat": 0.623,
-      "publishedAt": "2026-12-14T09:47:38.998Z"
+      "publishedAt": "2026-12-14T10:16:39.013Z"
     },
     {
       "id": "v2ex:1264557",
@@ -163,10 +163,10 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 409,
-        "comments": 260
+        "up": 410,
+        "comments": 261
       },
-      "heat": 0.542,
+      "heat": 0.537,
       "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
@@ -181,10 +181,10 @@
       "link": "",
       "metric": {
         "stars": 604,
-        "total": 94571
+        "total": 94589
       },
       "heat": 0.459,
-      "publishedAt": "2026-12-14T09:47:38.998Z"
+      "publishedAt": "2026-12-14T10:16:39.013Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -198,10 +198,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 271937
+        "total": 271948
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-14T09:47:38.998Z"
+      "publishedAt": "2026-12-14T10:16:39.013Z"
     },
     {
       "id": "v2ex:1264426",
@@ -214,9 +214,9 @@
       "url": "https://www.v2ex.com/t/1264426",
       "link": "",
       "metric": {
-        "comments": 14
+        "comments": 15
       },
-      "heat": 0.4,
+      "heat": 0.429,
       "publishedAt": "2026-12-14T02:10:05.000Z"
     },
     {
@@ -230,10 +230,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1038,
-        "trend": 778
+        "likes": 1040,
+        "trend": 779
       },
-      "heat": 0.369,
+      "heat": 0.37,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -250,7 +250,7 @@
         "likes": 987,
         "trend": 657
       },
-      "heat": 0.311,
+      "heat": 0.312,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -264,10 +264,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1490,
-        "trend": 588
+        "likes": 1495,
+        "trend": 590
       },
-      "heat": 0.279,
+      "heat": 0.28,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -281,10 +281,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 645,
-        "trend": 545
+        "likes": 646,
+        "trend": 546
       },
-      "heat": 0.258,
+      "heat": 0.259,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -298,10 +298,10 @@
       "url": "https://news.ycombinator.com/item?id=50876782",
       "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "up": 300,
+        "up": 301,
         "comments": 42
       },
-      "heat": 0.224,
+      "heat": 0.222,
       "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
@@ -315,10 +315,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 444,
-        "trend": 388
+        "likes": 445,
+        "trend": 389
       },
-      "heat": 0.184,
+      "heat": 0.185,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -332,11 +332,28 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3260,
-        "trend": 372
+        "likes": 3261,
+        "trend": 369
       },
-      "heat": 0.176,
+      "heat": 0.175,
       "publishedAt": "2026-11-25T03:40:42.000Z"
+    },
+    {
+      "id": "hf:model:GensPI/Vidu-S3",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "GensPI/Vidu-S3（image-to-video）",
+      "titleZh": "Vidu-S3 视频生成模型",
+      "why": "GensPI 推出的图生视频模型，在社区引发热议。",
+      "url": "https://huggingface.co/GensPI/Vidu-S3",
+      "link": "",
+      "metric": {
+        "likes": 677,
+        "trend": 363
+      },
+      "heat": 0.172,
+      "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
       "id": "v2ex:1264589",
@@ -355,23 +372,6 @@
       "publishedAt": "2026-12-14T07:50:14.000Z"
     },
     {
-      "id": "hf:model:GensPI/Vidu-S3",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "GensPI/Vidu-S3（image-to-video）",
-      "titleZh": "Vidu-S3 视频生成模型",
-      "why": "GensPI 推出的图生视频模型，在社区引发热议。",
-      "url": "https://huggingface.co/GensPI/Vidu-S3",
-      "link": "",
-      "metric": {
-        "likes": 676,
-        "trend": 362
-      },
-      "heat": 0.171,
-      "publishedAt": "2026-12-02T06:08:10.000Z"
-    },
-    {
       "id": "github:alexsjones/llmfit",
       "src": "github",
       "source": "GitHub 趋势",
@@ -383,10 +383,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 40473
+        "total": 40481
       },
       "heat": 0.153,
-      "publishedAt": "2026-12-14T09:47:38.998Z"
+      "publishedAt": "2026-12-14T10:16:39.013Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -399,11 +399,28 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15526,
-        "trend": 290
+        "likes": 15529,
+        "trend": 292
       },
-      "heat": 0.137,
+      "heat": 0.139,
       "publishedAt": "2026-07-23T07:55:24.000Z"
+    },
+    {
+      "id": "hf:model:google/magenta-realtime-3",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "google/magenta-realtime-3（audio-to-audio）",
+      "titleZh": "Google Magenta-realtime-3 发布",
+      "why": "谷歌推出的音频处理模型，支持实时音频转换。",
+      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "link": "",
+      "metric": {
+        "likes": 471,
+        "trend": 282
+      },
+      "heat": 0.134,
+      "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
       "id": "hn:50879674",
@@ -419,25 +436,8 @@
         "up": 98,
         "comments": 65
       },
-      "heat": 0.133,
+      "heat": 0.131,
       "publishedAt": "2026-12-13T18:47:49.000Z"
-    },
-    {
-      "id": "hf:model:google/magenta-realtime-3",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "google/magenta-realtime-3（audio-to-audio）",
-      "titleZh": "Google Magenta-realtime-3 发布",
-      "why": "谷歌推出的音频处理模型，支持实时音频转换。",
-      "url": "https://huggingface.co/google/magenta-realtime-3",
-      "link": "",
-      "metric": {
-        "likes": 468,
-        "trend": 280
-      },
-      "heat": 0.133,
-      "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
       "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
@@ -450,10 +450,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 312,
-        "trend": 270
+        "likes": 315,
+        "trend": 272
       },
-      "heat": 0.128,
+      "heat": 0.129,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -485,9 +485,9 @@
       "link": "",
       "metric": {
         "likes": 3150,
-        "trend": 255
+        "trend": 254
       },
-      "heat": 0.121,
+      "heat": 0.12,
       "publishedAt": "2026-11-23T19:59:25.000Z"
     },
     {
@@ -504,8 +504,25 @@
         "up": 43,
         "comments": 74
       },
-      "heat": 0.112,
+      "heat": 0.11,
       "publishedAt": "2026-12-13T14:22:07.000Z"
+    },
+    {
+      "id": "hf:model:Cloudflare/clef-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Cloudflare/clef-2（image-text-to-text）",
+      "titleZh": "Cloudflare 发布多模态模型 clef-2",
+      "why": "该模型在 Hugging Face 受到关注，具备图像到文本的理解能力。",
+      "url": "https://huggingface.co/Cloudflare/clef-2",
+      "link": "",
+      "metric": {
+        "likes": 260,
+        "trend": 226
+      },
+      "heat": 0.107,
+      "publishedAt": "2026-12-08T22:06:42.000Z"
     },
     {
       "id": "hf:model:facebook/universal-brain-base",
@@ -525,23 +542,6 @@
       "publishedAt": "2026-12-02T16:23:48.000Z"
     },
     {
-      "id": "hf:model:Cloudflare/clef-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Cloudflare/clef-2（image-text-to-text）",
-      "titleZh": "Cloudflare 发布多模态模型 clef-2",
-      "why": "该模型在 Hugging Face 受到关注，具备图像到文本的理解能力。",
-      "url": "https://huggingface.co/Cloudflare/clef-2",
-      "link": "",
-      "metric": {
-        "likes": 259,
-        "trend": 225
-      },
-      "heat": 0.107,
-      "publishedAt": "2026-12-08T22:06:42.000Z"
-    },
-    {
       "id": "github:keygraphhq/shannon",
       "src": "github",
       "source": "GitHub 趋势",
@@ -553,10 +553,10 @@
       "link": "",
       "metric": {
         "stars": 83,
-        "total": 53727
+        "total": 53735
       },
       "heat": 0.063,
-      "publishedAt": "2026-12-14T09:47:38.998Z"
+      "publishedAt": "2026-12-14T10:16:39.013Z"
     },
     {
       "id": "hn:50882583",
@@ -569,7 +569,7 @@
       "url": "https://news.ycombinator.com/item?id=50882583",
       "link": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
       "metric": {
-        "up": 46,
+        "up": 48,
         "comments": 30
       },
       "heat": 0.062,
@@ -619,10 +619,10 @@
       "link": "",
       "metric": {
         "stars": 67,
-        "total": 49219
+        "total": 49223
       },
       "heat": 0.051,
-      "publishedAt": "2026-12-14T09:47:38.998Z"
+      "publishedAt": "2026-12-14T10:16:39.013Z"
     },
     {
       "id": "v2ex:1264558",
@@ -684,10 +684,10 @@
       "link": "",
       "metric": {
         "stars": 31,
-        "total": 10452
+        "total": 10454
       },
       "heat": 0.024,
-      "publishedAt": "2026-12-14T09:47:38.998Z"
+      "publishedAt": "2026-12-14T10:16:39.013Z"
     }
   ],
   "homeCount": 5
