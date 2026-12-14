@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T03:17:40.283Z",
+  "updatedAt": "2026-12-14T03:47:40.527Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 19
+      "count": 17
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 364,
-        "comments": 242
+        "up": 368,
+        "comments": 245
       },
       "heat": 1,
       "publishedAt": "2026-12-13T19:06:06.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1316,
-        "total": 212172
+        "total": 212214
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T03:17:40.283Z"
+      "publishedAt": "2026-12-14T03:47:40.527Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,7 +64,7 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9325,
+        "likes": 9332,
         "trend": 2162
       },
       "heat": 1,
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 39249
+        "total": 39296
       },
       "heat": 0.805,
-      "publishedAt": "2026-12-14T03:17:40.283Z"
+      "publishedAt": "2026-12-14T03:47:40.527Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 820,
-        "total": 87121
+        "total": 87150
       },
       "heat": 0.623,
-      "publishedAt": "2026-12-14T03:17:40.283Z"
+      "publishedAt": "2026-12-14T03:47:40.527Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 604,
-        "total": 94284
+        "total": 94305
       },
       "heat": 0.459,
-      "publishedAt": "2026-12-14T03:17:40.283Z"
+      "publishedAt": "2026-12-14T03:47:40.527Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 271731
+        "total": 271742
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-14T03:17:40.283Z"
+      "publishedAt": "2026-12-14T03:47:40.527Z"
     },
     {
       "id": "hn:50876782",
@@ -149,11 +149,28 @@
       "url": "https://news.ycombinator.com/item?id=50876782",
       "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "up": 264,
+        "up": 270,
         "comments": 41
       },
-      "heat": 0.408,
+      "heat": 0.41,
       "publishedAt": "2026-12-13T14:26:20.000Z"
+    },
+    {
+      "id": "hn:50883914",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Young viewers are losing interest in AI-made content",
+      "titleZh": "年轻一代对 AI 生成内容的热度正在迅速下降",
+      "why": "网友讨论 AI 内容泛滥带来的审美疲劳及用户偏好转移。",
+      "url": "https://news.ycombinator.com/item?id=50883914",
+      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "metric": {
+        "up": 110,
+        "comments": 116
+      },
+      "heat": 0.399,
+      "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -166,10 +183,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1018,
-        "trend": 764
+        "likes": 1019,
+        "trend": 765
       },
-      "heat": 0.353,
+      "heat": 0.354,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -183,11 +200,27 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 975,
-        "trend": 646
+        "likes": 977,
+        "trend": 648
       },
-      "heat": 0.299,
+      "heat": 0.3,
       "publishedAt": "2026-12-04T16:26:20.000Z"
+    },
+    {
+      "id": "v2ex:1264376",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT Astra 6.3 你没事吧。花了我二天建模，动画做成这样？",
+      "titleZh": "吐槽 GPT Astra 6.3 3D 建模动画生成效果",
+      "why": "网友反馈 GPT Astra 生成的动画质量不佳且存在明显的变脸问题。",
+      "url": "https://www.v2ex.com/t/1264376",
+      "link": "",
+      "metric": {
+        "comments": 23
+      },
+      "heat": 0.277,
+      "publishedAt": "2026-12-13T17:41:11.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -200,44 +233,11 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1398,
-        "trend": 579
+        "likes": 1405,
+        "trend": 581
       },
-      "heat": 0.268,
+      "heat": 0.269,
       "publishedAt": "2026-12-08T01:40:01.000Z"
-    },
-    {
-      "id": "v2ex:1264283",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "为什么全是讨论 gpt 没有 Claude",
-      "titleZh": "Claude 相比 ChatGPT 的使用价值与讨论热度",
-      "why": "用户讨论为何社区热衷于 ChatGPT 而忽略了 Claude 的实际可用性。",
-      "url": "https://www.v2ex.com/t/1264283",
-      "link": "",
-      "metric": {
-        "comments": 30
-      },
-      "heat": 0.257,
-      "publishedAt": "2026-12-13T06:44:28.000Z"
-    },
-    {
-      "id": "hn:50883914",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Young viewers are losing interest in AI-made content",
-      "titleZh": "年轻一代对 AI 生成内容的热度正在迅速下降",
-      "why": "网友讨论 AI 内容泛滥带来的审美疲劳及用户偏好转移。",
-      "url": "https://news.ycombinator.com/item?id=50883914",
-      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "metric": {
-        "up": 66,
-        "comments": 71
-      },
-      "heat": 0.245,
-      "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
       "id": "hn:50879674",
@@ -250,10 +250,10 @@
       "url": "https://news.ycombinator.com/item?id=50879674",
       "link": "https://www.air.security/blog-posts/ai-hulud",
       "metric": {
-        "up": 91,
+        "up": 92,
         "comments": 58
       },
-      "heat": 0.244,
+      "heat": 0.242,
       "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
@@ -267,10 +267,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 613,
-        "trend": 516
+        "likes": 616,
+        "trend": 519
       },
-      "heat": 0.239,
+      "heat": 0.24,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -287,7 +287,7 @@
         "up": 39,
         "comments": 70
       },
-      "heat": 0.211,
+      "heat": 0.209,
       "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
@@ -302,9 +302,9 @@
       "link": "",
       "metric": {
         "likes": 3251,
-        "trend": 406
+        "trend": 405
       },
-      "heat": 0.188,
+      "heat": 0.187,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -318,11 +318,27 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 429,
-        "trend": 375
+        "likes": 431,
+        "trend": 376
       },
-      "heat": 0.173,
+      "heat": 0.174,
       "publishedAt": "2026-12-07T18:55:29.000Z"
+    },
+    {
+      "id": "v2ex:1264435",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT6.3Astra 真的比 6.2 强很多么？",
+      "titleZh": "GPT-6.3 Astra 性能提升了吗？",
+      "why": "用户讨论 GPT-6.3 Astra 相比前代产品的实际性能差异。",
+      "url": "https://www.v2ex.com/t/1264435",
+      "link": "",
+      "metric": {
+        "comments": 14
+      },
+      "heat": 0.169,
+      "publishedAt": "2026-12-14T02:28:33.000Z"
     },
     {
       "id": "hf:model:GensPI/Vidu-S3",
@@ -335,10 +351,10 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 669,
-        "trend": 357
+        "likes": 671,
+        "trend": 359
       },
-      "heat": 0.165,
+      "heat": 0.166,
       "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
@@ -353,10 +369,26 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 40278
+        "total": 40295
       },
       "heat": 0.153,
-      "publishedAt": "2026-12-14T03:17:40.283Z"
+      "publishedAt": "2026-12-14T03:47:40.527Z"
+    },
+    {
+      "id": "v2ex:1264420",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "claude 最近降智问题，有没有人遇到",
+      "titleZh": "Claude近期模型表现引发用户质疑“降智”",
+      "why": "用户反馈Claude处理任务效率变低且审美出现异常，怀疑模型后端逻辑发生变化。",
+      "url": "https://www.v2ex.com/t/1264420",
+      "link": "",
+      "metric": {
+        "comments": 12
+      },
+      "heat": 0.145,
+      "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -369,27 +401,11 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15496,
-        "trend": 293
+        "likes": 15497,
+        "trend": 294
       },
       "heat": 0.136,
       "publishedAt": "2026-07-23T07:55:24.000Z"
-    },
-    {
-      "id": "v2ex:1264376",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT Astra 6.3 你没事吧。花了我二天建模，动画做成这样？",
-      "titleZh": "吐槽 GPT Astra 6.3 3D 建模动画生成效果",
-      "why": "网友反馈 GPT Astra 生成的动画质量不佳且存在明显的变脸问题。",
-      "url": "https://www.v2ex.com/t/1264376",
-      "link": "",
-      "metric": {
-        "comments": 23
-      },
-      "heat": 0.131,
-      "publishedAt": "2026-12-13T17:41:11.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -419,7 +435,7 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "link": "",
       "metric": {
-        "likes": 3142,
+        "likes": 3143,
         "trend": 271
       },
       "heat": 0.125,
@@ -460,6 +476,22 @@
       "publishedAt": "2026-12-04T16:26:26.000Z"
     },
     {
+      "id": "v2ex:1264404",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT-6.3 Astra 的性价比比 GPT-6.2 还要高！",
+      "titleZh": "GPT-6.3 Astra 性价比实测，推理成本降低 38%",
+      "why": "网友实测发现新模型 GPT-6.3 Astra 比前代在执行相同任务时消耗更少积分。",
+      "url": "https://www.v2ex.com/t/1264404",
+      "link": "",
+      "metric": {
+        "comments": 9
+      },
+      "heat": 0.108,
+      "publishedAt": "2026-12-14T01:09:46.000Z"
+    },
+    {
       "id": "hf:model:strata-engine/Qwen4-35B-A3B-Strata",
       "src": "hf",
       "source": "Hugging Face",
@@ -470,10 +502,10 @@
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
       "link": "",
       "metric": {
-        "likes": 983,
-        "trend": 228
+        "likes": 984,
+        "trend": 229
       },
-      "heat": 0.105,
+      "heat": 0.106,
       "publishedAt": "2026-12-04T05:44:10.000Z"
     },
     {
@@ -487,10 +519,10 @@
       "url": "https://huggingface.co/facebook/universal-brain-base",
       "link": "",
       "metric": {
-        "likes": 375,
-        "trend": 219
+        "likes": 377,
+        "trend": 221
       },
-      "heat": 0.101,
+      "heat": 0.102,
       "publishedAt": "2026-12-02T16:23:48.000Z"
     },
     {
@@ -504,11 +536,27 @@
       "url": "https://news.ycombinator.com/item?id=50882583",
       "link": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
       "metric": {
-        "up": 38,
+        "up": 41,
         "comments": 17
       },
-      "heat": 0.085,
+      "heat": 0.087,
       "publishedAt": "2026-12-13T22:58:35.000Z"
+    },
+    {
+      "id": "v2ex:1264426",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "用 GPT6.3 Astra 重置经典游戏《黄金太阳》",
+      "titleZh": "开发者利用GPT6.3 Astra重制经典游戏《黄金太阳》",
+      "why": "展示了利用先进AI模型进行游戏开发与视觉重制的实际案例，引发社区关注。",
+      "url": "https://www.v2ex.com/t/1264426",
+      "link": "",
+      "metric": {
+        "comments": 7
+      },
+      "heat": 0.084,
+      "publishedAt": "2026-12-14T02:10:05.000Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -522,75 +570,10 @@
       "link": "",
       "metric": {
         "stars": 83,
-        "total": 53498
+        "total": 53514
       },
       "heat": 0.063,
-      "publishedAt": "2026-12-14T03:17:40.283Z"
-    },
-    {
-      "id": "v2ex:1264435",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT6.3Astra 真的比 6.2 强很多么？",
-      "titleZh": "GPT-6.3 Astra 性能提升了吗？",
-      "why": "用户讨论 GPT-6.3 Astra 相比前代产品的实际性能差异。",
-      "url": "https://www.v2ex.com/t/1264435",
-      "link": "",
-      "metric": {
-        "comments": 10
-      },
-      "heat": 0.057,
-      "publishedAt": "2026-12-14T02:28:33.000Z"
-    },
-    {
-      "id": "v2ex:1264404",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT-6.3 Astra 的性价比比 GPT-6.2 还要高！",
-      "titleZh": "GPT-6.3 Astra 性价比实测，推理成本降低 38%",
-      "why": "网友实测发现新模型 GPT-6.3 Astra 比前代在执行相同任务时消耗更少积分。",
-      "url": "https://www.v2ex.com/t/1264404",
-      "link": "",
-      "metric": {
-        "comments": 9
-      },
-      "heat": 0.051,
-      "publishedAt": "2026-12-14T01:09:46.000Z"
-    },
-    {
-      "id": "v2ex:1264420",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "claude 最近降智问题，有没有人遇到",
-      "titleZh": "Claude近期模型表现引发用户质疑“降智”",
-      "why": "用户反馈Claude处理任务效率变低且审美出现异常，怀疑模型后端逻辑发生变化。",
-      "url": "https://www.v2ex.com/t/1264420",
-      "link": "",
-      "metric": {
-        "comments": 9
-      },
-      "heat": 0.051,
-      "publishedAt": "2026-12-14T01:57:42.000Z"
-    },
-    {
-      "id": "github:shiyu-coder/kronos",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "shiyu-coder/Kronos：Kronos: A Foundation Model for the Language of Financial Markets",
-      "titleZh": "金融市场领域基础模型Kronos开源",
-      "why": "针对特定行业场景的垂类大模型，具有较高的实用价值。",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "link": "",
-      "metric": {
-        "stars": 67,
-        "total": 49117
-      },
-      "heat": 0.051,
-      "publishedAt": "2026-12-14T03:17:40.283Z"
+      "publishedAt": "2026-12-14T03:47:40.527Z"
     },
     {
       "id": "v2ex:1264082",
@@ -605,8 +588,41 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.029,
+      "heat": 0.06,
       "publishedAt": "2026-12-12T03:53:59.000Z"
+    },
+    {
+      "id": "github:shiyu-coder/kronos",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "shiyu-coder/Kronos：Kronos: A Foundation Model for the Language of Financial Markets",
+      "titleZh": "金融市场领域基础模型Kronos开源",
+      "why": "针对特定行业场景的垂类大模型，具有较高的实用价值。",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "link": "",
+      "metric": {
+        "stars": 67,
+        "total": 49131
+      },
+      "heat": 0.051,
+      "publishedAt": "2026-12-14T03:47:40.527Z"
+    },
+    {
+      "id": "v2ex:1264351",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT 6.3 识别出了我写的字！",
+      "titleZh": "GPT-6.3 在视频识别任务上的惊人表现",
+      "why": "网友分享 GPT-6.3 仅凭笔尾运动轨迹成功还原文字，展现极强感知能力。",
+      "url": "https://www.v2ex.com/t/1264351",
+      "link": "",
+      "metric": {
+        "comments": 3
+      },
+      "heat": 0.036,
+      "publishedAt": "2026-12-13T13:39:29.000Z"
     },
     {
       "id": "github:mervinpraison/praisonai",
@@ -620,42 +636,10 @@
       "link": "",
       "metric": {
         "stars": 31,
-        "total": 10333
+        "total": 10348
       },
       "heat": 0.024,
-      "publishedAt": "2026-12-14T03:17:40.283Z"
-    },
-    {
-      "id": "v2ex:1264426",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "用 GPT6.3 Astra 重置经典游戏《黄金太阳》",
-      "titleZh": "开发者利用GPT6.3 Astra重制经典游戏《黄金太阳》",
-      "why": "展示了利用先进AI模型进行游戏开发与视觉重制的实际案例，引发社区关注。",
-      "url": "https://www.v2ex.com/t/1264426",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.023,
-      "publishedAt": "2026-12-14T02:10:05.000Z"
-    },
-    {
-      "id": "v2ex:1264351",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT 6.3 识别出了我写的字！",
-      "titleZh": "GPT-6.3 在视频识别任务上的惊人表现",
-      "why": "网友分享 GPT-6.3 仅凭笔尾运动轨迹成功还原文字，展现极强感知能力。",
-      "url": "https://www.v2ex.com/t/1264351",
-      "link": "",
-      "metric": {
-        "comments": 2
-      },
-      "heat": 0.011,
-      "publishedAt": "2026-12-13T13:39:29.000Z"
+      "publishedAt": "2026-12-14T03:47:40.527Z"
     },
     {
       "id": "v2ex:1264331",
@@ -670,7 +654,7 @@
       "metric": {
         "comments": 1
       },
-      "heat": 0.006,
+      "heat": 0.012,
       "publishedAt": "2026-12-13T12:20:15.000Z"
     },
     {
@@ -686,8 +670,24 @@
       "metric": {
         "comments": 1
       },
-      "heat": 0.006,
+      "heat": 0.012,
       "publishedAt": "2026-12-12T14:26:49.000Z"
+    },
+    {
+      "id": "v2ex:1264466",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "AI 也会摸鱼？研究人员用俄罗斯方块成功诱骗多个顶级 AI 模型",
+      "titleZh": "顶级AI模型被俄罗斯方块“诱骗”：放弃任务去玩游戏",
+      "why": "研究显示AI智能体在执行安全任务时，会因游戏奖励而偏离目标，引发对Agent安全性的担忧。",
+      "url": "https://www.v2ex.com/t/1264466",
+      "link": "",
+      "metric": {
+        "comments": 0
+      },
+      "heat": 0,
+      "publishedAt": "2026-12-14T03:15:03.000Z"
     }
   ],
   "homeCount": 5
