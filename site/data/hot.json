@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:47:48.645Z",
+  "updatedAt": "2026-12-14T07:17:38.860Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 16
+      "count": 18
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50883914",
       "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
-        "up": 365,
-        "comments": 420
+        "up": 399,
+        "comments": 455
       },
       "heat": 1,
       "publishedAt": "2026-12-14T01:37:28.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1316,
-        "total": 212432
+        "total": 212485
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T06:47:48.645Z"
+      "publishedAt": "2026-12-14T07:17:38.860Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9373,
-        "trend": 2145
+        "likes": 9382,
+        "trend": 2146
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 39484
+        "total": 39540
       },
       "heat": 0.805,
-      "publishedAt": "2026-12-14T06:47:48.645Z"
+      "publishedAt": "2026-12-14T07:17:38.860Z"
     },
     {
       "id": "hn:50879862",
@@ -98,10 +98,10 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 401,
-        "comments": 254
+        "up": 404,
+        "comments": 256
       },
-      "heat": 0.754,
+      "heat": 0.7,
       "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 820,
-        "total": 87255
+        "total": 87273
       },
       "heat": 0.623,
-      "publishedAt": "2026-12-14T06:47:48.645Z"
+      "publishedAt": "2026-12-14T07:17:38.860Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 604,
-        "total": 94419
+        "total": 94451
       },
       "heat": 0.459,
-      "publishedAt": "2026-12-14T06:47:48.645Z"
+      "publishedAt": "2026-12-14T07:17:38.860Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -150,10 +150,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 271826
+        "total": 271854
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-14T06:47:48.645Z"
+      "publishedAt": "2026-12-14T07:17:38.860Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -166,28 +166,27 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1025,
+        "likes": 1026,
         "trend": 768
       },
       "heat": 0.358,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
-      "id": "hn:50876782",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1264435",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "titleZh": "利用 BitTorrent 协议进行开源模型分发",
-      "why": "开发者讨论通过种子文件方式分发权重模型，以解决大模型下载和验证的便捷性。",
-      "url": "https://news.ycombinator.com/item?id=50876782",
-      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "title": "GPT6.3Astra 真的比 6.2 强很多么？",
+      "titleZh": "GPT-6.3 Astra 性能提升了吗？",
+      "why": "用户讨论 GPT-6.3 Astra 相比前代产品的实际性能差异。",
+      "url": "https://www.v2ex.com/t/1264435",
+      "link": "",
       "metric": {
-        "up": 283,
-        "comments": 45
+        "comments": 29
       },
-      "heat": 0.31,
-      "publishedAt": "2026-12-13T14:26:20.000Z"
+      "heat": 0.326,
+      "publishedAt": "2026-12-14T02:28:33.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -207,20 +206,21 @@
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
-      "id": "v2ex:1264435",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:50876782",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "GPT6.3Astra 真的比 6.2 强很多么？",
-      "titleZh": "GPT-6.3 Astra 性能提升了吗？",
-      "why": "用户讨论 GPT-6.3 Astra 相比前代产品的实际性能差异。",
-      "url": "https://www.v2ex.com/t/1264435",
-      "link": "",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "titleZh": "利用 BitTorrent 协议进行开源模型分发",
+      "why": "开发者讨论通过种子文件方式分发权重模型，以解决大模型下载和验证的便捷性。",
+      "url": "https://news.ycombinator.com/item?id=50876782",
+      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "comments": 26
+        "up": 284,
+        "comments": 46
       },
-      "heat": 0.302,
-      "publishedAt": "2026-12-14T02:28:33.000Z"
+      "heat": 0.287,
+      "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -233,11 +233,27 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1437,
-        "trend": 582
+        "likes": 1448,
+        "trend": 584
       },
-      "heat": 0.271,
+      "heat": 0.272,
       "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "v2ex:1264420",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "claude 最近降智问题，有没有人遇到",
+      "titleZh": "Claude近期模型表现引发用户质疑“降智”",
+      "why": "用户反馈Claude处理任务效率变低且审美出现异常，怀疑模型后端逻辑发生变化。",
+      "url": "https://www.v2ex.com/t/1264420",
+      "link": "",
+      "metric": {
+        "comments": 24
+      },
+      "heat": 0.27,
+      "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
       "id": "v2ex:1264376",
@@ -252,24 +268,8 @@
       "metric": {
         "comments": 23
       },
-      "heat": 0.267,
+      "heat": 0.258,
       "publishedAt": "2026-12-13T17:41:11.000Z"
-    },
-    {
-      "id": "v2ex:1264420",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "claude 最近降智问题，有没有人遇到",
-      "titleZh": "Claude近期模型表现引发用户质疑“降智”",
-      "why": "用户反馈Claude处理任务效率变低且审美出现异常，怀疑模型后端逻辑发生变化。",
-      "url": "https://www.v2ex.com/t/1264420",
-      "link": "",
-      "metric": {
-        "comments": 23
-      },
-      "heat": 0.267,
-      "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -282,28 +282,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 631,
-        "trend": 533
+        "likes": 635,
+        "trend": 537
       },
-      "heat": 0.248,
+      "heat": 0.25,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "hn:50879674",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "titleZh": "警惕 AI Hulud：针对 AI 智能体的恶意攻击活动正在蔓延",
-      "why": "安全专家发现有针对 AI Agent 的恶意活动，社区正关注 AI 应用的安全防护挑战。",
-      "url": "https://news.ycombinator.com/item?id=50879674",
-      "link": "https://www.air.security/blog-posts/ai-hulud",
-      "metric": {
-        "up": 97,
-        "comments": 62
-      },
-      "heat": 0.183,
-      "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
       "id": "hf:model:baidu/Unlimited-SVG",
@@ -317,9 +300,9 @@
       "link": "",
       "metric": {
         "likes": 3256,
-        "trend": 389
+        "trend": 385
       },
-      "heat": 0.181,
+      "heat": 0.179,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -333,11 +316,28 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 436,
-        "trend": 380
+        "likes": 438,
+        "trend": 382
       },
-      "heat": 0.177,
+      "heat": 0.178,
       "publishedAt": "2026-12-07T18:55:29.000Z"
+    },
+    {
+      "id": "hn:50879674",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "titleZh": "警惕 AI Hulud：针对 AI 智能体的恶意攻击活动正在蔓延",
+      "why": "安全专家发现有针对 AI Agent 的恶意活动，社区正关注 AI 应用的安全防护挑战。",
+      "url": "https://news.ycombinator.com/item?id=50879674",
+      "link": "https://www.air.security/blog-posts/ai-hulud",
+      "metric": {
+        "up": 98,
+        "comments": 62
+      },
+      "heat": 0.17,
+      "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
       "id": "hf:model:GensPI/Vidu-S3",
@@ -350,28 +350,11 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 675,
+        "likes": 676,
         "trend": 362
       },
       "heat": 0.169,
       "publishedAt": "2026-12-02T06:08:10.000Z"
-    },
-    {
-      "id": "hn:50876719",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Has anyone written a complex software system with Claude?",
-      "titleZh": "用 Claude 开发复杂软件系统是否靠谱？",
-      "why": "网友讨论 Claude 在编写复杂系统时的能力表现，质疑其幻觉问题是否影响代码准确性。",
-      "url": "https://news.ycombinator.com/item?id=50876719",
-      "link": "",
-      "metric": {
-        "up": 40,
-        "comments": 73
-      },
-      "heat": 0.154,
-      "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
       "id": "github:alexsjones/llmfit",
@@ -385,10 +368,27 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 40371
+        "total": 40383
       },
       "heat": 0.153,
-      "publishedAt": "2026-12-14T06:47:48.645Z"
+      "publishedAt": "2026-12-14T07:17:38.860Z"
+    },
+    {
+      "id": "hn:50876719",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Has anyone written a complex software system with Claude?",
+      "titleZh": "用 Claude 开发复杂软件系统是否靠谱？",
+      "why": "网友讨论 Claude 在编写复杂系统时的能力表现，质疑其幻觉问题是否影响代码准确性。",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "link": "",
+      "metric": {
+        "up": 41,
+        "comments": 73
+      },
+      "heat": 0.143,
+      "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -401,10 +401,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15511,
-        "trend": 291
+        "likes": 15513,
+        "trend": 290
       },
-      "heat": 0.136,
+      "heat": 0.135,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -437,25 +437,8 @@
       "metric": {
         "comments": 11
       },
-      "heat": 0.128,
+      "heat": 0.124,
       "publishedAt": "2026-12-14T02:10:05.000Z"
-    },
-    {
-      "id": "hf:model:Amazon-FMR/Ergo",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Amazon-FMR/Ergo（text-generation）",
-      "titleZh": "Amazon-FMR 发布 Ergo 模型",
-      "why": "亚马逊研究推出的热门文本生成模型，下载量表现抢眼。",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "link": "",
-      "metric": {
-        "likes": 3147,
-        "trend": 263
-      },
-      "heat": 0.123,
-      "publishedAt": "2026-11-23T19:59:25.000Z"
     },
     {
       "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
@@ -473,6 +456,23 @@
       },
       "heat": 0.122,
       "publishedAt": "2026-12-09T21:59:57.000Z"
+    },
+    {
+      "id": "hf:model:Amazon-FMR/Ergo",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Amazon-FMR/Ergo（text-generation）",
+      "titleZh": "Amazon-FMR 发布 Ergo 模型",
+      "why": "亚马逊研究推出的热门文本生成模型，下载量表现抢眼。",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "link": "",
+      "metric": {
+        "likes": 3147,
+        "trend": 260
+      },
+      "heat": 0.121,
+      "publishedAt": "2026-11-23T19:59:25.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0-nano",
@@ -504,25 +504,8 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.116,
+      "heat": 0.112,
       "publishedAt": "2026-12-14T01:09:46.000Z"
-    },
-    {
-      "id": "hf:model:strata-engine/Qwen4-35B-A3B-Strata",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "strata-engine/Qwen4-35B-A3B-Strata（text-generation）",
-      "titleZh": "Qwen4-35B-A3B-Strata 模型",
-      "why": "基于 Qwen 的高效文本生成微调版本，社区下载量巨大。",
-      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-      "link": "",
-      "metric": {
-        "likes": 989,
-        "trend": 225
-      },
-      "heat": 0.105,
-      "publishedAt": "2026-12-04T05:44:10.000Z"
     },
     {
       "id": "hf:model:facebook/universal-brain-base",
@@ -542,6 +525,23 @@
       "publishedAt": "2026-12-02T16:23:48.000Z"
     },
     {
+      "id": "hf:model:strata-engine/Qwen4-35B-A3B-Strata",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "strata-engine/Qwen4-35B-A3B-Strata（text-generation）",
+      "titleZh": "Qwen4-35B-A3B-Strata 模型",
+      "why": "基于 Qwen 的高效文本生成微调版本，社区下载量巨大。",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "link": "",
+      "metric": {
+        "likes": 989,
+        "trend": 223
+      },
+      "heat": 0.104,
+      "publishedAt": "2026-12-04T05:44:10.000Z"
+    },
+    {
       "id": "hn:50882583",
       "src": "hn",
       "source": "Hacker News",
@@ -553,9 +553,9 @@
       "link": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
       "metric": {
         "up": 45,
-        "comments": 28
+        "comments": 29
       },
-      "heat": 0.084,
+      "heat": 0.079,
       "publishedAt": "2026-12-13T22:58:35.000Z"
     },
     {
@@ -570,10 +570,26 @@
       "link": "",
       "metric": {
         "stars": 83,
-        "total": 53616
+        "total": 53632
       },
       "heat": 0.063,
-      "publishedAt": "2026-12-14T06:47:48.645Z"
+      "publishedAt": "2026-12-14T07:17:38.860Z"
+    },
+    {
+      "id": "v2ex:1264557",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "现在有什么相对安全的方式用 claude 吗",
+      "titleZh": "如何更安全地使用并订阅 Claude 服务？",
+      "why": "网友探讨如何避免 Claude 账号被封禁，并寻求更安全的订阅与充值方案。",
+      "url": "https://www.v2ex.com/t/1264557",
+      "link": "",
+      "metric": {
+        "comments": 5
+      },
+      "heat": 0.056,
+      "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -587,10 +603,10 @@
       "link": "",
       "metric": {
         "stars": 67,
-        "total": 49168
+        "total": 49179
       },
       "heat": 0.051,
-      "publishedAt": "2026-12-14T06:47:48.645Z"
+      "publishedAt": "2026-12-14T07:17:38.860Z"
     },
     {
       "id": "v2ex:1264351",
@@ -605,7 +621,7 @@
       "metric": {
         "comments": 3
       },
-      "heat": 0.035,
+      "heat": 0.034,
       "publishedAt": "2026-12-13T13:39:29.000Z"
     },
     {
@@ -620,10 +636,10 @@
       "link": "",
       "metric": {
         "stars": 31,
-        "total": 10401
+        "total": 10410
       },
       "heat": 0.024,
-      "publishedAt": "2026-12-14T06:47:48.645Z"
+      "publishedAt": "2026-12-14T07:17:38.860Z"
     },
     {
       "id": "v2ex:1264331",
@@ -638,7 +654,7 @@
       "metric": {
         "comments": 2
       },
-      "heat": 0.023,
+      "heat": 0.022,
       "publishedAt": "2026-12-13T12:20:15.000Z"
     },
     {
@@ -654,7 +670,7 @@
       "metric": {
         "comments": 1
       },
-      "heat": 0.012,
+      "heat": 0.011,
       "publishedAt": "2026-12-14T03:15:03.000Z"
     },
     {
@@ -670,24 +686,8 @@
       "metric": {
         "comments": 1
       },
-      "heat": 0.012,
+      "heat": 0.011,
       "publishedAt": "2026-12-12T14:26:49.000Z"
-    },
-    {
-      "id": "v2ex:1264436",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "浅浅的用了一下 astra 6.3, 做了个小游戏",
-      "titleZh": "使用 GPT-6.3 Astra 开发游戏实测",
-      "why": "开发者分享使用 GPT-6.3 开发游戏的体验，认为其自主性与审美有提升。",
-      "url": "https://www.v2ex.com/t/1264436",
-      "link": "",
-      "metric": {
-        "comments": 0
-      },
-      "heat": 0,
-      "publishedAt": "2026-12-14T02:28:34.000Z"
     }
   ],
   "homeCount": 5
