@@ -2,6 +2,20 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "status:ca4e2988bb0f",
+      "source": "status-openai",
+      "sourceName": "OpenAI 状态页",
+      "vendor": "OpenAI",
+      "category": "status",
+      "title": "OpenAI GPT-5.4 Scale Tier API 服务异常",
+      "summary": "OpenAI 在美国地区的 GPT-5.4 Scale Tier API 请求出现错误率升高的问题。目前该服务故障已经解决并完全恢复正常，建议相关用户检查接口调用状态。",
+      "originalTitle": "Elevated error rates for GPT-5.4 Scale Tier API requests in the US region",
+      "url": "https://status.openai.com/incidents/01M9VARJQ2DT0ARA9MM5PCSP4H",
+      "publishedAt": "2026-12-14T22:09:51.000Z",
+      "importance": 2,
+      "community": false
+    },
+    {
       "id": "claude-code-releases:737ae61bd9ce",
       "source": "claude-code-releases",
       "sourceName": "Claude Code Releases",

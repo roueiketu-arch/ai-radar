@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:17:49.195Z",
+  "updatedAt": "2026-12-14T22:47:46.963Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
@@ -85,19 +85,25 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-14T22:17:49.195Z"
+      "fetchedAt": "2026-12-14T22:47:46.963Z"
     },
     "Google": {
       "name": "Google（Gemini）",
       "page": "https://aistudio.google.com/status",
       "items": [],
       "filtered": true,
-      "fetchedAt": "2026-12-14T22:17:49.195Z"
+      "fetchedAt": "2026-12-14T22:47:46.963Z"
     },
     "OpenAI": {
       "name": "OpenAI 状态页",
       "page": "https://status.openai.com",
       "items": [
+        {
+          "title": "Elevated error rates for GPT-5.4 Scale Tier API requests in the US region",
+          "url": "https://status.openai.com/incidents/01M9VARJQ2DT0ARA9MM5PCSP4H",
+          "publishedAt": "2026-12-14T22:09:51.000Z",
+          "resolved": true
+        },
         {
           "title": "Elevated error rates in ChatGPT, Codex",
           "url": "https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R",
@@ -226,7 +232,7 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-14T22:17:49.195Z"
+      "fetchedAt": "2026-12-14T22:47:46.963Z"
     }
   }
 }
