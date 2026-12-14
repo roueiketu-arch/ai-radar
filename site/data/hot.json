@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:47:38.699Z",
+  "updatedAt": "2026-12-14T01:17:38.911Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 321,
-        "comments": 226
+        "up": 330,
+        "comments": 229
       },
       "heat": 1,
       "publishedAt": "2026-12-13T19:06:06.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1316,
-        "total": 211954
+        "total": 211994
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T00:47:38.699Z"
+      "publishedAt": "2026-12-14T01:17:38.911Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9283,
-        "trend": 2183
+        "likes": 9296,
+        "trend": 2184
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 39057
+        "total": 39090
       },
       "heat": 0.805,
-      "publishedAt": "2026-12-14T00:47:38.699Z"
+      "publishedAt": "2026-12-14T01:17:38.911Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 820,
-        "total": 87031
+        "total": 87047
       },
       "heat": 0.623,
-      "publishedAt": "2026-12-14T00:47:38.699Z"
+      "publishedAt": "2026-12-14T01:17:38.911Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 604,
-        "total": 94162
+        "total": 94177
       },
       "heat": 0.459,
-      "publishedAt": "2026-12-14T00:47:38.699Z"
+      "publishedAt": "2026-12-14T01:17:38.911Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 271661
+        "total": 271670
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-14T00:47:38.699Z"
+      "publishedAt": "2026-12-14T01:17:38.911Z"
     },
     {
       "id": "hn:50876782",
@@ -149,10 +149,10 @@
       "url": "https://news.ycombinator.com/item?id=50876782",
       "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "up": 242,
-        "comments": 39
+        "up": 249,
+        "comments": 40
       },
-      "heat": 0.414,
+      "heat": 0.418,
       "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
@@ -166,8 +166,8 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1011,
-        "trend": 757
+        "likes": 1012,
+        "trend": 758
       },
       "heat": 0.347,
       "publishedAt": "2026-12-01T19:10:20.000Z"
@@ -183,26 +183,10 @@
       "url": "https://www.v2ex.com/t/1264338",
       "link": "",
       "metric": {
-        "comments": 25
+        "comments": 27
       },
-      "heat": 0.305,
+      "heat": 0.3,
       "publishedAt": "2026-12-13T12:37:13.000Z"
-    },
-    {
-      "id": "v2ex:1264283",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "为什么全是讨论 gpt 没有 Claude",
-      "titleZh": "Claude 相比 ChatGPT 的使用价值与讨论热度",
-      "why": "用户讨论为何社区热衷于 ChatGPT 而忽略了 Claude 的实际可用性。",
-      "url": "https://www.v2ex.com/t/1264283",
-      "link": "",
-      "metric": {
-        "comments": 24
-      },
-      "heat": 0.298,
-      "publishedAt": "2026-12-13T06:44:28.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -215,11 +199,27 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 966,
-        "trend": 639
+        "likes": 971,
+        "trend": 642
       },
-      "heat": 0.293,
+      "heat": 0.294,
       "publishedAt": "2026-12-04T16:26:20.000Z"
+    },
+    {
+      "id": "v2ex:1264283",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "为什么全是讨论 gpt 没有 Claude",
+      "titleZh": "Claude 相比 ChatGPT 的使用价值与讨论热度",
+      "why": "用户讨论为何社区热衷于 ChatGPT 而忽略了 Claude 的实际可用性。",
+      "url": "https://www.v2ex.com/t/1264283",
+      "link": "",
+      "metric": {
+        "comments": 25
+      },
+      "heat": 0.286,
+      "publishedAt": "2026-12-13T06:44:28.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -232,7 +232,7 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1366,
+        "likes": 1373,
         "trend": 575
       },
       "heat": 0.263,
@@ -252,7 +252,7 @@
         "up": 90,
         "comments": 53
       },
-      "heat": 0.254,
+      "heat": 0.249,
       "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
@@ -266,10 +266,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 601,
-        "trend": 508
+        "likes": 606,
+        "trend": 512
       },
-      "heat": 0.233,
+      "heat": 0.234,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -286,7 +286,7 @@
         "up": 38,
         "comments": 68
       },
-      "heat": 0.225,
+      "heat": 0.221,
       "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
@@ -300,7 +300,7 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3246,
+        "likes": 3251,
         "trend": 413
       },
       "heat": 0.189,
@@ -317,10 +317,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 420,
-        "trend": 367
+        "likes": 422,
+        "trend": 369
       },
-      "heat": 0.168,
+      "heat": 0.169,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -334,7 +334,7 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 666,
+        "likes": 668,
         "trend": 356
       },
       "heat": 0.163,
@@ -352,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 40186
+        "total": 40203
       },
       "heat": 0.153,
-      "publishedAt": "2026-12-14T00:47:38.699Z"
+      "publishedAt": "2026-12-14T01:17:38.911Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -368,7 +368,7 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15483,
+        "likes": 15485,
         "trend": 293
       },
       "heat": 0.134,
@@ -385,8 +385,8 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "link": "",
       "metric": {
-        "likes": 3136,
-        "trend": 273
+        "likes": 3140,
+        "trend": 274
       },
       "heat": 0.125,
       "publishedAt": "2026-11-23T19:59:25.000Z"
@@ -402,10 +402,10 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 449,
-        "trend": 267
+        "likes": 452,
+        "trend": 268
       },
-      "heat": 0.122,
+      "heat": 0.123,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -419,7 +419,7 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 292,
+        "likes": 294,
         "trend": 255
       },
       "heat": 0.117,
@@ -436,7 +436,7 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
       "link": "",
       "metric": {
-        "likes": 528,
+        "likes": 532,
         "trend": 253
       },
       "heat": 0.116,
@@ -453,8 +453,8 @@
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
       "link": "",
       "metric": {
-        "likes": 975,
-        "trend": 231
+        "likes": 980,
+        "trend": 232
       },
       "heat": 0.106,
       "publishedAt": "2026-12-04T05:44:10.000Z"
@@ -470,8 +470,8 @@
       "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
       "link": "",
       "metric": {
-        "likes": 762,
-        "trend": 220
+        "likes": 764,
+        "trend": 221
       },
       "heat": 0.101,
       "publishedAt": "2026-12-04T10:01:59.000Z"
@@ -487,9 +487,9 @@
       "url": "https://www.v2ex.com/t/1264376",
       "link": "",
       "metric": {
-        "comments": 12
+        "comments": 14
       },
-      "heat": 0.092,
+      "heat": 0.1,
       "publishedAt": "2026-12-13T17:41:11.000Z"
     },
     {
@@ -504,9 +504,9 @@
       "link": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
       "metric": {
         "up": 33,
-        "comments": 13
+        "comments": 15
       },
-      "heat": 0.076,
+      "heat": 0.08,
       "publishedAt": "2026-12-13T22:58:35.000Z"
     },
     {
@@ -521,10 +521,10 @@
       "link": "",
       "metric": {
         "stars": 83,
-        "total": 53398
+        "total": 53416
       },
       "heat": 0.063,
-      "publishedAt": "2026-12-14T00:47:38.699Z"
+      "publishedAt": "2026-12-14T01:17:38.911Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -538,10 +538,26 @@
       "link": "",
       "metric": {
         "stars": 67,
-        "total": 49063
+        "total": 49072
       },
       "heat": 0.051,
-      "publishedAt": "2026-12-14T00:47:38.699Z"
+      "publishedAt": "2026-12-14T01:17:38.911Z"
+    },
+    {
+      "id": "v2ex:1264404",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT-6.3 Astra 的性价比比 GPT-6.2 还要高！",
+      "titleZh": "GPT-6.3 Astra 性价比实测，推理成本降低 38%",
+      "why": "网友实测发现新模型 GPT-6.3 Astra 比前代在执行相同任务时消耗更少积分。",
+      "url": "https://www.v2ex.com/t/1264404",
+      "link": "",
+      "metric": {
+        "comments": 5
+      },
+      "heat": 0.036,
+      "publishedAt": "2026-12-14T01:09:46.000Z"
     },
     {
       "id": "v2ex:1264082",
@@ -556,7 +572,7 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.038,
+      "heat": 0.036,
       "publishedAt": "2026-12-12T03:53:59.000Z"
     },
     {
@@ -571,10 +587,10 @@
       "link": "",
       "metric": {
         "stars": 31,
-        "total": 10284
+        "total": 10291
       },
       "heat": 0.024,
-      "publishedAt": "2026-12-14T00:47:38.699Z"
+      "publishedAt": "2026-12-14T01:17:38.911Z"
     },
     {
       "id": "v2ex:1264351",
@@ -589,7 +605,7 @@
       "metric": {
         "comments": 1
       },
-      "heat": 0.008,
+      "heat": 0.007,
       "publishedAt": "2026-12-13T13:39:29.000Z"
     },
     {
@@ -605,7 +621,7 @@
       "metric": {
         "comments": 1
       },
-      "heat": 0.008,
+      "heat": 0.007,
       "publishedAt": "2026-12-13T12:20:15.000Z"
     }
   ],
