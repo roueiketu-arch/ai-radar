@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "google-dev-blog:d5bd98d9dddb",
+      "source": "google-dev-blog",
+      "sourceName": "Google Developers Blog",
+      "vendor": "Google",
+      "category": "statement",
+      "title": "Google联合推出Agentic Resource Discovery架构",
+      "summary": "Google携手MIT媒体实验室和思科，共同发布了连接企业级AI目录、中小企业及个人AI代理的架构。该方案引入了Agentic Resource Discovery (ARD) 和可验证治理机制，旨在构建更加安全且互联的代理式Web生态，提升AI代理在企业与个人场景下的资源发现与调用效率。",
+      "originalTitle": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+      "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+      "publishedAt": "2026-12-14T16:17:39.927Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "status:6420841ba98e",
       "source": "status-openai",
       "sourceName": "OpenAI 状态页",
@@ -4290,71 +4305,11 @@
       "importance": 3,
       "community": false,
       "dd": 1
-    },
-    {
-      "id": "openai-news:fa14b8f7db46",
-      "source": "openai-news",
-      "sourceName": "OpenAI News",
-      "vendor": "OpenAI",
-      "category": "feature",
-      "title": "OpenAI Academy推出葡语AI教师课程",
-      "summary": "OpenAI 在免费学习平台 OpenAI Academy 上线面向巴西葡萄牙语的 AI for Educators 课程，覆盖中小学与高等教育教师，教其用 AI 备课、设计活动与评估。文章同时介绍 ChatGPT 的 Study Mode：在工具菜单中选择 Study 即可开启，通过逐步提问、提示与理解检查引导学习。",
-      "originalTitle": "Teaching students to think and learn through questions",
-      "url": "https://openai.com/index/teaching-students-to-think-and-learn-through-questions",
-      "publishedAt": "2026-10-15T13:00:00.000Z",
-      "importance": 2,
-      "community": false,
-      "dd": 1
-    },
-    {
-      "id": "claude-release-notes:October 15, 2026:871f101c3fd8",
-      "source": "claude-release-notes",
-      "sourceName": "Claude 平台更新日志",
-      "vendor": "Anthropic",
-      "category": "feature",
-      "title": "Claude Opus 5.5快速模式正式开放",
-      "summary": "Claude Opus 5.5 的 Fast mode 结束研究预览，无需申请、也不再需要 fast-mode-2026-02-01 beta 请求头；Start、Build、Scale 用量层级获得默认快速模式速率限制，并已在 Microsoft Foundry 的 Azure 托管部署上线。Opus 5 与 Opus 4.8 的快速模式仍在预览，需继续携带 beta 头。Models API 新增 thinking 类型 between_tools 的查询支持，Compliance API 可读取成员保存的 Instructions 偏好（企业版 beta）。",
-      "originalTitle": "Claude 平台更新日志 October 15, 2026",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "publishedAt": "2026-10-15T12:00:00.000Z",
-      "importance": 4,
-      "community": false,
-      "dd": 1
-    },
-    {
-      "id": "mistral-news:b8a89667dd94",
-      "source": "mistral-news",
-      "sourceName": "Mistral News",
-      "vendor": "Mistral",
-      "category": "model",
-      "title": "Mistral发布时序基础模型Timestral",
-      "summary": "Mistral 推出首个时间序列基础模型系列 Timestral，提供 5M、28M、123M、209M 四种参数规模，支持概率化多变量预测与过去/未来协变量。最大型号仅 209M 参数即在 GIFT-Eval、TIME、fev-bench 三项公开基准上排名第一，可在 CPU 上高效运行并支持零样本预测，也可通过 Mistral Forge 微调适配领域。",
-      "originalTitle": "Introducing Timestral",
-      "url": "https://mistral.ai/news/timestral/",
-      "publishedAt": "2026-10-15T12:00:00.000Z",
-      "importance": 4,
-      "community": false,
-      "dd": 1
-    },
-    {
-      "id": "anthropic-news:/news/an-update-on-independent-evaluators",
-      "source": "anthropic-news",
-      "sourceName": "Anthropic News",
-      "vendor": "Anthropic",
-      "category": "statement",
-      "title": "Anthropic向METR开放员工级评估权限",
-      "summary": "Anthropic 宣布已开始向非营利评估机构 METR 的团队提供员工级访问权限，用于评估前沿模型风险，METR 将公开其风险评估结果。公司同时与 SecureBio、Accenture 合作评估，并与 Hugging Face 等机构初步洽谈。Anthropic 说明了选择独立评估方的标准：专业能力、独立性、足够访问权限及公开发表自由。",
-      "originalTitle": "Anthropic update on independent evaluators",
-      "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
-      "publishedAt": "2026-10-15T00:00:00.000Z",
-      "importance": 3,
-      "community": false,
-      "dd": 1
     }
   ],
-  "updatedAt": "2026-12-14T12:47:48.109Z",
+  "updatedAt": "2026-12-14T16:17:39.927Z",
   "schema": 2,
-  "since": "2026-10-14T16:00:00.000Z",
+  "since": "2026-10-15T16:00:00.000Z",
   "days": 60,
-  "total": 980
+  "total": 981
 }
