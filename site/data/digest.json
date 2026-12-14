@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T04:17:53.440Z",
-  "rangeStart": "2026-12-07T04:17:47.716Z",
-  "rangeEnd": "2026-12-14T04:17:47.716Z",
+  "generatedAt": "2026-12-14T16:48:23.825Z",
+  "rangeStart": "2026-12-07T16:47:39.048Z",
+  "rangeEnd": "2026-12-14T16:47:39.048Z",
   "total": 60,
-  "intro": "本周 AI 领域更新频繁，OpenAI 发布旗舰模型 GPT-6.3 Astra，Google 推出 Nano Banana 3 图像模型及语音转写模型，Anthropic 则重点强化了 Claude 的企业级开发与安全管控能力。",
+  "intro": "本周 AI 领域动作频频：OpenAI 发布旗舰模型 GPT-6.3 并提升用户额度，Google 在多模态图像生成与语音转写领域持续发力，Anthropic 则重点完善了企业级代理管理与开发工具的功能。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,7 +15,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-11T19:00:00.000Z",
-      "why": "OpenAI 旗舰模型更新，直接处理视听信息能力增强，且用户可用额度与 API 性能均有提升。"
+      "why": "旗舰模型 GPT-6.3 发布，带来更强的感知能力并直接利好 ChatGPT 付费用户和 API 开发者。"
     },
     {
       "id": "gemini-changelog:December 8, 2026:6353270c1b2c",
@@ -26,18 +26,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-08T12:00:00.000Z",
-      "why": "Google 全新图像模型上线，支持高分辨率及专业级图层处理，显著扩展了开发者的图像工作流能力。"
-    },
-    {
-      "id": "deepmind-blog:59e896b56ef6",
-      "title": "Google发布分子生物学模型AlphaFold Kinome",
-      "summary": "Google DeepMind联合EMBL-EBI推出了全新的分子生物学模型AlphaFold Kinome，该模型基于AlphaFold 3构建，可预测细胞信号转导激酶如何调控蛋白质。官方在AlphaFold数据库中发布了跨越六个物种的超1.5亿条激酶信号预测，帮助科学家深入理解细胞功能及癌症等疾病机制。",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "vendor": "Google",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-10T13:59:25.000Z",
-      "why": "AlphaFold 系列新作助力生物科学，为科研人员提供大规模激酶信号预测，深入疾病机制研究。"
+      "why": "Nano Banana 3 提升了图像生成与处理的精细度，为开发者提供了强大的端侧与云端多模态工具。"
     },
     {
       "id": "claude-code-releases:e66b1a06064a",
@@ -48,7 +37,7 @@
       "category": "feature",
       "importance": 4,
       "publishedAt": "2026-12-10T22:04:55.000Z",
-      "why": "Claude Code 迎来重磅更新，强化工作流恢复及企业安全身份支持，提升了开发辅助工具的生产力。"
+      "why": "Claude Code 持续迭代，增强了工作流稳定性与企业身份集成，极大改善了开发者的编码体验。"
     },
     {
       "id": "gemini-changelog:December 10, 2026:3601eea32576",
@@ -59,7 +48,18 @@
       "category": "model",
       "importance": 4,
       "publishedAt": "2026-12-10T12:00:00.000Z",
-      "why": "语音转写模型降价并提升性能，极大降低了大规模音频处理任务的成本，对多模态应用开发者利好。"
+      "why": "新语音转写模型不仅功能更全，价格还大幅下降 37%，直接降低了开发者的语音处理成本。"
+    },
+    {
+      "id": "deepmind-blog:59e896b56ef6",
+      "title": "Google发布分子生物学模型AlphaFold Kinome",
+      "summary": "Google DeepMind联合EMBL-EBI推出了全新的分子生物学模型AlphaFold Kinome，该模型基于AlphaFold 3构建，可预测细胞信号转导激酶如何调控蛋白质。官方在AlphaFold数据库中发布了跨越六个物种的超1.5亿条激酶信号预测，帮助科学家深入理解细胞功能及癌症等疾病机制。",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "vendor": "Google",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-10T13:59:25.000Z",
+      "why": "AlphaFold Kinome 扩展了 AI 在分子生物学领域的应用，助力科研人员深入研究细胞功能与疾病机制。"
     }
   ]
 }
