@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-14T16:47:39.048Z",
+  "updatedAt": "2026-12-14T17:17:39.563Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 9
+      "count": 10
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 1048,
-        "comments": 502
+        "up": 1160,
+        "comments": 542
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2731,
-        "total": 103466
+        "total": 103534
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T16:47:39.048Z"
+      "publishedAt": "2026-12-14T17:17:39.563Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9479,
-        "trend": 2005
+        "likes": 9491,
+        "trend": 2007
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -97,10 +97,10 @@
       "url": "https://news.ycombinator.com/item?id=50883914",
       "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
-        "up": 556,
-        "comments": 721
+        "up": 557,
+        "comments": 724
       },
-      "heat": 0.974,
+      "heat": 0.893,
       "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
@@ -130,10 +130,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 1418,
-        "trend": 1318
+        "likes": 1480,
+        "trend": 1378
       },
-      "heat": 0.657,
+      "heat": 0.687,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 1524,
-        "total": 40077
+        "total": 40092
       },
       "heat": 0.558,
-      "publishedAt": "2026-12-14T16:47:39.048Z"
+      "publishedAt": "2026-12-14T17:17:39.563Z"
     },
     {
       "id": "hn:50879862",
@@ -164,10 +164,10 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 429,
+        "up": 430,
         "comments": 283
       },
-      "heat": 0.485,
+      "heat": 0.444,
       "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
@@ -197,11 +197,28 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1058,
+        "likes": 1059,
         "trend": 794
       },
       "heat": 0.396,
       "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "hn:50890747",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "titleZh": "如何缓解对AI发展的焦虑感？",
+      "why": "AI浪潮下行业变革迅速，网友们正在热议如何面对就业市场的不确定性和技术焦虑。",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "link": "",
+      "metric": {
+        "up": 237,
+        "comments": 288
+      },
+      "heat": 0.362,
+      "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
       "id": "v2ex:1264589",
@@ -220,23 +237,6 @@
       "publishedAt": "2026-12-14T07:50:14.000Z"
     },
     {
-      "id": "hn:50890747",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "titleZh": "如何缓解对AI发展的焦虑感？",
-      "why": "AI浪潮下行业变革迅速，网友们正在热议如何面对就业市场的不确定性和技术焦虑。",
-      "url": "https://news.ycombinator.com/item?id=50890747",
-      "link": "",
-      "metric": {
-        "up": 171,
-        "comments": 229
-      },
-      "heat": 0.307,
-      "publishedAt": "2026-12-14T14:50:12.000Z"
-    },
-    {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
       "src": "hf",
       "source": "Hugging Face",
@@ -247,10 +247,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 997,
-        "trend": 610
+        "likes": 998,
+        "trend": 600
       },
-      "heat": 0.304,
+      "heat": 0.299,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -267,7 +267,7 @@
         "likes": 1481,
         "trend": 591
       },
-      "heat": 0.295,
+      "heat": 0.294,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -281,10 +281,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 674,
-        "trend": 572
+        "likes": 677,
+        "trend": 574
       },
-      "heat": 0.285,
+      "heat": 0.286,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -299,10 +299,10 @@
       "link": "",
       "metric": {
         "stars": 676,
-        "total": 272117
+        "total": 272128
       },
       "heat": 0.248,
-      "publishedAt": "2026-12-14T16:47:39.048Z"
+      "publishedAt": "2026-12-14T17:17:39.563Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -316,10 +316,10 @@
       "link": "",
       "metric": {
         "stars": 672,
-        "total": 53899
+        "total": 53918
       },
       "heat": 0.246,
-      "publishedAt": "2026-12-14T16:47:39.048Z"
+      "publishedAt": "2026-12-14T17:17:39.563Z"
     },
     {
       "id": "github:alexsjones/llmfit",
@@ -333,10 +333,10 @@
       "link": "",
       "metric": {
         "stars": 553,
-        "total": 40632
+        "total": 40642
       },
       "heat": 0.202,
-      "publishedAt": "2026-12-14T16:47:39.048Z"
+      "publishedAt": "2026-12-14T17:17:39.563Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -366,7 +366,7 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3262,
+        "likes": 3263,
         "trend": 335
       },
       "heat": 0.167,
@@ -384,9 +384,9 @@
       "link": "",
       "metric": {
         "likes": 677,
-        "trend": 315
+        "trend": 312
       },
-      "heat": 0.157,
+      "heat": 0.155,
       "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
@@ -403,7 +403,7 @@
         "likes": 479,
         "trend": 290
       },
-      "heat": 0.145,
+      "heat": 0.144,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -417,8 +417,8 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 332,
-        "trend": 288
+        "likes": 334,
+        "trend": 290
       },
       "heat": 0.144,
       "publishedAt": "2026-12-09T21:59:57.000Z"
@@ -434,7 +434,7 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15550,
+        "likes": 15551,
         "trend": 281
       },
       "heat": 0.14,
@@ -451,28 +451,11 @@
       "url": "https://huggingface.co/Cloudflare/clef-2",
       "link": "",
       "metric": {
-        "likes": 282,
-        "trend": 247
+        "likes": 283,
+        "trend": 248
       },
-      "heat": 0.123,
+      "heat": 0.124,
       "publishedAt": "2026-12-08T22:06:42.000Z"
-    },
-    {
-      "id": "hn:50879674",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "titleZh": "警惕 AI Hulud：针对 AI 智能体的恶意攻击活动正在蔓延",
-      "why": "安全专家发现有针对 AI Agent 的恶意活动，社区正关注 AI 应用的安全防护挑战。",
-      "url": "https://news.ycombinator.com/item?id=50879674",
-      "link": "https://www.air.security/blog-posts/ai-hulud",
-      "metric": {
-        "up": 104,
-        "comments": 72
-      },
-      "heat": 0.121,
-      "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
       "id": "hf:model:BILGEM-AI/Bilge-9B-base",
@@ -507,6 +490,40 @@
       },
       "heat": 0.117,
       "publishedAt": "2026-11-23T19:59:25.000Z"
+    },
+    {
+      "id": "hn:50879674",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "titleZh": "警惕 AI Hulud：针对 AI 智能体的恶意攻击活动正在蔓延",
+      "why": "安全专家发现有针对 AI Agent 的恶意活动，社区正关注 AI 应用的安全防护挑战。",
+      "url": "https://news.ycombinator.com/item?id=50879674",
+      "link": "https://www.air.security/blog-posts/ai-hulud",
+      "metric": {
+        "up": 104,
+        "comments": 73
+      },
+      "heat": 0.111,
+      "publishedAt": "2026-12-13T18:47:49.000Z"
+    },
+    {
+      "id": "github:openai/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "openai/skills：Skills Catalog for Codex",
+      "titleZh": "OpenAI发布Codex技能目录",
+      "why": "官方整理的Codex技能库，为开发者提供AI开发实践参考。",
+      "url": "https://github.com/openai/skills",
+      "link": "",
+      "metric": {
+        "stars": 185,
+        "total": 29744
+      },
+      "heat": 0.068,
+      "publishedAt": "2026-12-14T17:17:39.563Z"
     },
     {
       "id": "v2ex:1264649",
@@ -567,11 +584,28 @@
       "url": "https://news.ycombinator.com/item?id=50888828",
       "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
       "metric": {
-        "up": 47,
-        "comments": 41
+        "up": 49,
+        "comments": 43
       },
-      "heat": 0.063,
+      "heat": 0.06,
       "publishedAt": "2026-12-14T12:20:10.000Z"
+    },
+    {
+      "id": "hn:50889685",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI Wealth Is Transforming Philanthropy",
+      "titleZh": "AI 财富正在重塑全球慈善事业",
+      "why": "讨论 AI 行业积累的巨大财富如何改变现有的慈善捐赠模式和方向。",
+      "url": "https://news.ycombinator.com/item?id=50889685",
+      "link": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
+      "metric": {
+        "up": 32,
+        "comments": 50
+      },
+      "heat": 0.059,
+      "publishedAt": "2026-12-14T13:32:39.000Z"
     },
     {
       "id": "hn:50882583",
@@ -587,7 +621,7 @@
         "up": 49,
         "comments": 31
       },
-      "heat": 0.054,
+      "heat": 0.049,
       "publishedAt": "2026-12-13T22:58:35.000Z"
     },
     {
@@ -604,25 +638,25 @@
         "up": 68,
         "comments": 14
       },
-      "heat": 0.047,
+      "heat": 0.043,
       "publishedAt": "2026-12-14T12:06:02.000Z"
     },
     {
-      "id": "github:openai/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "openai/skills：Skills Catalog for Codex",
-      "titleZh": "OpenAI发布Codex技能目录",
-      "why": "官方整理的Codex技能库，为开发者提供AI开发实践参考。",
-      "url": "https://github.com/openai/skills",
-      "link": "",
+      "id": "hn:50890044",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "titleZh": "DeepSeek v4.1 Flash 使用体验分享",
+      "why": "网友讨论该模型在持续使用一小时后的具体表现与实际反馈。",
+      "url": "https://news.ycombinator.com/item?id=50890044",
+      "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "metric": {
-        "stars": 99,
-        "total": 29740
+        "up": 46,
+        "comments": 17
       },
       "heat": 0.036,
-      "publishedAt": "2026-12-14T16:47:39.048Z"
+      "publishedAt": "2026-12-14T13:59:18.000Z"
     },
     {
       "id": "v2ex:1264558",
@@ -655,40 +689,6 @@
       },
       "heat": 0.033,
       "publishedAt": "2026-12-14T03:15:03.000Z"
-    },
-    {
-      "id": "hn:50890044",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-      "titleZh": "DeepSeek v4.1 Flash 使用体验分享",
-      "why": "网友讨论该模型在持续使用一小时后的具体表现与实际反馈。",
-      "url": "https://news.ycombinator.com/item?id=50890044",
-      "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "metric": {
-        "up": 36,
-        "comments": 11
-      },
-      "heat": 0.028,
-      "publishedAt": "2026-12-14T13:59:18.000Z"
-    },
-    {
-      "id": "github:openai/openai-cookbook",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "openai/openai-cookbook：Examples and guides for using the OpenAI API",
-      "titleZh": "OpenAI官方开发指南Cookbook",
-      "why": "开发者学习调用OpenAI API的最佳实践案例合集。",
-      "url": "https://github.com/openai/openai-cookbook",
-      "link": "",
-      "metric": {
-        "stars": 70,
-        "total": 78009
-      },
-      "heat": 0.026,
-      "publishedAt": "2026-12-14T16:47:39.048Z"
     }
   ],
   "homeCount": 5
