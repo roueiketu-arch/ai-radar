@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-14T15:17:39.319Z",
+  "updatedAt": "2026-12-14T15:47:39.655Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 7
+      "count": 8
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50883914",
       "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
-        "up": 547,
-        "comments": 696
+        "up": 553,
+        "comments": 699
       },
       "heat": 1,
       "publishedAt": "2026-12-14T01:37:28.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2731,
-        "total": 103161
+        "total": 103273
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T15:17:39.319Z"
+      "publishedAt": "2026-12-14T15:47:39.655Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9452,
-        "trend": 2016
+        "likes": 9464,
+        "trend": 2013
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -97,10 +97,10 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 716,
-        "comments": 355
+        "up": 837,
+        "comments": 420
       },
-      "heat": 0.735,
+      "heat": 0.86,
       "publishedAt": "2026-12-14T12:40:17.000Z"
     },
     {
@@ -114,10 +114,27 @@
       "url": "https://www.v2ex.com/t/1264557",
       "link": "",
       "metric": {
-        "comments": 22
+        "comments": 23
       },
-      "heat": 0.733,
+      "heat": 0.767,
       "publishedAt": "2026-12-14T06:51:18.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
+      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 1267,
+        "trend": 1184
+      },
+      "heat": 0.588,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "github:mksglu/context-mode",
@@ -131,27 +148,10 @@
       "link": "",
       "metric": {
         "stars": 1524,
-        "total": 40021
+        "total": 40044
       },
       "heat": 0.558,
-      "publishedAt": "2026-12-14T15:17:39.319Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
-      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 1169,
-        "trend": 1097
-      },
-      "heat": 0.544,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
+      "publishedAt": "2026-12-14T15:47:39.655Z"
     },
     {
       "id": "hn:50879862",
@@ -164,8 +164,8 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 426,
-        "comments": 280
+        "up": 427,
+        "comments": 283
       },
       "heat": 0.509,
       "publishedAt": "2026-12-13T19:06:06.000Z"
@@ -200,25 +200,8 @@
         "likes": 1055,
         "trend": 791
       },
-      "heat": 0.392,
+      "heat": 0.393,
       "publishedAt": "2026-12-01T19:10:20.000Z"
-    },
-    {
-      "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "CohereLabs/cohere-transcribe-2.0（automatic-speech-recognition）",
-      "titleZh": "CohereLabs 推出语音转录模型 2.0",
-      "why": "CohereLabs 发布的高效自动语音识别模型，社区下载量很高。",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "link": "",
-      "metric": {
-        "likes": 995,
-        "trend": 646
-      },
-      "heat": 0.32,
-      "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
       "id": "v2ex:1264589",
@@ -231,10 +214,27 @@
       "url": "https://www.v2ex.com/t/1264589",
       "link": "",
       "metric": {
-        "comments": 9
+        "comments": 10
       },
-      "heat": 0.3,
+      "heat": 0.333,
       "publishedAt": "2026-12-14T07:50:14.000Z"
+    },
+    {
+      "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "CohereLabs/cohere-transcribe-2.0（automatic-speech-recognition）",
+      "titleZh": "CohereLabs 推出语音转录模型 2.0",
+      "why": "CohereLabs 发布的高效自动语音识别模型，社区下载量很高。",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "link": "",
+      "metric": {
+        "likes": 996,
+        "trend": 637
+      },
+      "heat": 0.316,
+      "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -247,8 +247,8 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1479,
-        "trend": 589
+        "likes": 1478,
+        "trend": 588
       },
       "heat": 0.292,
       "publishedAt": "2026-12-08T01:40:01.000Z"
@@ -264,10 +264,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 669,
-        "trend": 568
+        "likes": 671,
+        "trend": 570
       },
-      "heat": 0.282,
+      "heat": 0.283,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -282,10 +282,10 @@
       "link": "",
       "metric": {
         "stars": 676,
-        "total": 272073
+        "total": 272090
       },
       "heat": 0.248,
-      "publishedAt": "2026-12-14T15:17:39.319Z"
+      "publishedAt": "2026-12-14T15:47:39.655Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -299,10 +299,10 @@
       "link": "",
       "metric": {
         "stars": 672,
-        "total": 53861
+        "total": 53872
       },
       "heat": 0.246,
-      "publishedAt": "2026-12-14T15:17:39.319Z"
+      "publishedAt": "2026-12-14T15:47:39.655Z"
     },
     {
       "id": "github:alexsjones/llmfit",
@@ -316,10 +316,10 @@
       "link": "",
       "metric": {
         "stars": 553,
-        "total": 40601
+        "total": 40614
       },
       "heat": 0.202,
-      "publishedAt": "2026-12-14T15:17:39.319Z"
+      "publishedAt": "2026-12-14T15:47:39.655Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -332,10 +332,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 458,
-        "trend": 402
+        "likes": 459,
+        "trend": 403
       },
-      "heat": 0.199,
+      "heat": 0.2,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -349,10 +349,10 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 675,
-        "trend": 346
+        "likes": 676,
+        "trend": 339
       },
-      "heat": 0.172,
+      "heat": 0.168,
       "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
@@ -366,11 +366,28 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3255,
-        "trend": 340
+        "likes": 3256,
+        "trend": 338
       },
-      "heat": 0.169,
+      "heat": 0.168,
       "publishedAt": "2026-11-25T03:40:42.000Z"
+    },
+    {
+      "id": "hn:50890747",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "titleZh": "如何缓解对AI发展的焦虑感？",
+      "why": "AI浪潮下行业变革迅速，网友们正在热议如何面对就业市场的不确定性和技术焦虑。",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "link": "",
+      "metric": {
+        "up": 87,
+        "comments": 116
+      },
+      "heat": 0.164,
+      "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -400,10 +417,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 330,
-        "trend": 286
+        "likes": 331,
+        "trend": 287
       },
-      "heat": 0.142,
+      "heat": 0.143,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -417,8 +434,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15540,
-        "trend": 280
+        "likes": 15543,
+        "trend": 279
       },
       "heat": 0.139,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -451,10 +468,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
       "link": "",
       "metric": {
-        "likes": 539,
-        "trend": 253
+        "likes": 542,
+        "trend": 247
       },
-      "heat": 0.125,
+      "heat": 0.123,
       "publishedAt": "2026-12-04T16:26:26.000Z"
     },
     {
@@ -468,10 +485,10 @@
       "url": "https://huggingface.co/Cloudflare/clef-2",
       "link": "",
       "metric": {
-        "likes": 279,
-        "trend": 244
+        "likes": 281,
+        "trend": 246
       },
-      "heat": 0.121,
+      "heat": 0.122,
       "publishedAt": "2026-12-08T22:06:42.000Z"
     },
     {
@@ -485,7 +502,7 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "link": "",
       "metric": {
-        "likes": 3142,
+        "likes": 3143,
         "trend": 237
       },
       "heat": 0.118,
@@ -567,10 +584,10 @@
       "url": "https://news.ycombinator.com/item?id=50888828",
       "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
       "metric": {
-        "up": 35,
-        "comments": 29
+        "up": 41,
+        "comments": 33
       },
-      "heat": 0.048,
+      "heat": 0.055,
       "publishedAt": "2026-12-14T12:20:10.000Z"
     },
     {
@@ -584,10 +601,10 @@
       "url": "https://news.ycombinator.com/item?id=50888693",
       "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "metric": {
-        "up": 62,
-        "comments": 13
+        "up": 67,
+        "comments": 14
       },
-      "heat": 0.045,
+      "heat": 0.049,
       "publishedAt": "2026-12-14T12:06:02.000Z"
     },
     {
@@ -602,10 +619,10 @@
       "link": "",
       "metric": {
         "stars": 99,
-        "total": 29708
+        "total": 29721
       },
       "heat": 0.036,
-      "publishedAt": "2026-12-14T15:17:39.319Z"
+      "publishedAt": "2026-12-14T15:47:39.655Z"
     },
     {
       "id": "v2ex:1264558",
@@ -651,10 +668,10 @@
       "link": "",
       "metric": {
         "stars": 70,
-        "total": 77982
+        "total": 77995
       },
       "heat": 0.026,
-      "publishedAt": "2026-12-14T15:17:39.319Z"
+      "publishedAt": "2026-12-14T15:47:39.655Z"
     },
     {
       "id": "v2ex:1264623",
@@ -671,22 +688,6 @@
       },
       "heat": 0,
       "publishedAt": "2026-12-14T09:05:02.000Z"
-    },
-    {
-      "id": "v2ex:1264436",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "浅浅的用了一下 astra 6.3, 做了个小游戏",
-      "titleZh": "使用 GPT-6.3 Astra 开发游戏实测",
-      "why": "开发者分享使用 GPT-6.3 开发游戏的体验，认为其自主性与审美有提升。",
-      "url": "https://www.v2ex.com/t/1264436",
-      "link": "",
-      "metric": {
-        "comments": 0
-      },
-      "heat": 0,
-      "publishedAt": "2026-12-14T02:28:34.000Z"
     }
   ],
   "homeCount": 5
