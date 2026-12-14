@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:17:38.911Z",
+  "updatedAt": "2026-12-14T01:47:38.129Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 330,
-        "comments": 229
+        "up": 347,
+        "comments": 233
       },
       "heat": 1,
       "publishedAt": "2026-12-13T19:06:06.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1316,
-        "total": 211994
+        "total": 212043
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T01:17:38.911Z"
+      "publishedAt": "2026-12-14T01:47:38.129Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9296,
-        "trend": 2184
+        "likes": 9303,
+        "trend": 2179
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 39090
+        "total": 39132
       },
       "heat": 0.805,
-      "publishedAt": "2026-12-14T01:17:38.911Z"
+      "publishedAt": "2026-12-14T01:47:38.129Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 820,
-        "total": 87047
+        "total": 87067
       },
       "heat": 0.623,
-      "publishedAt": "2026-12-14T01:17:38.911Z"
+      "publishedAt": "2026-12-14T01:47:38.129Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 604,
-        "total": 94177
+        "total": 94205
       },
       "heat": 0.459,
-      "publishedAt": "2026-12-14T01:17:38.911Z"
+      "publishedAt": "2026-12-14T01:47:38.129Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 271670
+        "total": 271686
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-14T01:17:38.911Z"
+      "publishedAt": "2026-12-14T01:47:38.129Z"
     },
     {
       "id": "hn:50876782",
@@ -149,10 +149,10 @@
       "url": "https://news.ycombinator.com/item?id=50876782",
       "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "up": 249,
+        "up": 253,
         "comments": 40
       },
-      "heat": 0.418,
+      "heat": 0.41,
       "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
@@ -166,27 +166,11 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1012,
-        "trend": 758
+        "likes": 1013,
+        "trend": 759
       },
-      "heat": 0.347,
+      "heat": 0.348,
       "publishedAt": "2026-12-01T19:10:20.000Z"
-    },
-    {
-      "id": "v2ex:1264338",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "[首发+送码] Mirror Hub：用手机远程控真机/模拟器，补齐 AI Coding 开发 App 的最后一步验收",
-      "titleZh": "Mirror Hub：AI 编程后的移动端调试工具",
-      "why": "开发者分享了补齐 AI Coding 链路的验收工具，支持用手机直接操作远程设备测试 App。",
-      "url": "https://www.v2ex.com/t/1264338",
-      "link": "",
-      "metric": {
-        "comments": 27
-      },
-      "heat": 0.3,
-      "publishedAt": "2026-12-13T12:37:13.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -199,11 +183,27 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 971,
-        "trend": 642
+        "likes": 973,
+        "trend": 644
       },
-      "heat": 0.294,
+      "heat": 0.296,
       "publishedAt": "2026-12-04T16:26:20.000Z"
+    },
+    {
+      "id": "v2ex:1264338",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "[首发+送码] Mirror Hub：用手机远程控真机/模拟器，补齐 AI Coding 开发 App 的最后一步验收",
+      "titleZh": "Mirror Hub：AI 编程后的移动端调试工具",
+      "why": "开发者分享了补齐 AI Coding 链路的验收工具，支持用手机直接操作远程设备测试 App。",
+      "url": "https://www.v2ex.com/t/1264338",
+      "link": "",
+      "metric": {
+        "comments": 28
+      },
+      "heat": 0.283,
+      "publishedAt": "2026-12-13T12:37:13.000Z"
     },
     {
       "id": "v2ex:1264283",
@@ -216,9 +216,9 @@
       "url": "https://www.v2ex.com/t/1264283",
       "link": "",
       "metric": {
-        "comments": 25
+        "comments": 27
       },
-      "heat": 0.286,
+      "heat": 0.276,
       "publishedAt": "2026-12-13T06:44:28.000Z"
     },
     {
@@ -232,10 +232,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1373,
+        "likes": 1378,
         "trend": 575
       },
-      "heat": 0.263,
+      "heat": 0.264,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -252,7 +252,7 @@
         "up": 90,
         "comments": 53
       },
-      "heat": 0.249,
+      "heat": 0.241,
       "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
@@ -269,7 +269,7 @@
         "likes": 606,
         "trend": 512
       },
-      "heat": 0.234,
+      "heat": 0.235,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -284,9 +284,9 @@
       "link": "",
       "metric": {
         "up": 38,
-        "comments": 68
+        "comments": 69
       },
-      "heat": 0.221,
+      "heat": 0.216,
       "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
@@ -301,7 +301,7 @@
       "link": "",
       "metric": {
         "likes": 3251,
-        "trend": 413
+        "trend": 411
       },
       "heat": 0.189,
       "publishedAt": "2026-11-25T03:40:42.000Z"
@@ -317,10 +317,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 422,
-        "trend": 369
+        "likes": 426,
+        "trend": 373
       },
-      "heat": 0.169,
+      "heat": 0.171,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -352,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 40203
+        "total": 40221
       },
       "heat": 0.153,
-      "publishedAt": "2026-12-14T01:17:38.911Z"
+      "publishedAt": "2026-12-14T01:47:38.129Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -368,7 +368,7 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15485,
+        "likes": 15486,
         "trend": 293
       },
       "heat": 0.134,
@@ -385,10 +385,10 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "link": "",
       "metric": {
-        "likes": 3140,
+        "likes": 3141,
         "trend": 274
       },
-      "heat": 0.125,
+      "heat": 0.126,
       "publishedAt": "2026-11-23T19:59:25.000Z"
     },
     {
@@ -402,8 +402,8 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 452,
-        "trend": 268
+        "likes": 453,
+        "trend": 269
       },
       "heat": 0.123,
       "publishedAt": "2026-12-07T16:20:48.000Z"
@@ -419,8 +419,8 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 294,
-        "trend": 255
+        "likes": 295,
+        "trend": 256
       },
       "heat": 0.117,
       "publishedAt": "2026-12-09T21:59:57.000Z"
@@ -436,10 +436,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
       "link": "",
       "metric": {
-        "likes": 532,
-        "trend": 253
+        "likes": 533,
+        "trend": 254
       },
-      "heat": 0.116,
+      "heat": 0.117,
       "publishedAt": "2026-12-04T16:26:26.000Z"
     },
     {
@@ -453,8 +453,8 @@
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
       "link": "",
       "metric": {
-        "likes": 980,
-        "trend": 232
+        "likes": 982,
+        "trend": 231
       },
       "heat": 0.106,
       "publishedAt": "2026-12-04T05:44:10.000Z"
@@ -471,7 +471,7 @@
       "link": "",
       "metric": {
         "likes": 764,
-        "trend": 221
+        "trend": 220
       },
       "heat": 0.101,
       "publishedAt": "2026-12-04T10:01:59.000Z"
@@ -487,9 +487,9 @@
       "url": "https://www.v2ex.com/t/1264376",
       "link": "",
       "metric": {
-        "comments": 14
+        "comments": 15
       },
-      "heat": 0.1,
+      "heat": 0.099,
       "publishedAt": "2026-12-13T17:41:11.000Z"
     },
     {
@@ -503,10 +503,10 @@
       "url": "https://news.ycombinator.com/item?id=50882583",
       "link": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
       "metric": {
-        "up": 33,
-        "comments": 15
+        "up": 35,
+        "comments": 17
       },
-      "heat": 0.08,
+      "heat": 0.085,
       "publishedAt": "2026-12-13T22:58:35.000Z"
     },
     {
@@ -521,10 +521,10 @@
       "link": "",
       "metric": {
         "stars": 83,
-        "total": 53416
+        "total": 53441
       },
       "heat": 0.063,
-      "publishedAt": "2026-12-14T01:17:38.911Z"
+      "publishedAt": "2026-12-14T01:47:38.129Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -538,10 +538,10 @@
       "link": "",
       "metric": {
         "stars": 67,
-        "total": 49072
+        "total": 49085
       },
       "heat": 0.051,
-      "publishedAt": "2026-12-14T01:17:38.911Z"
+      "publishedAt": "2026-12-14T01:47:38.129Z"
     },
     {
       "id": "v2ex:1264404",
@@ -554,9 +554,9 @@
       "url": "https://www.v2ex.com/t/1264404",
       "link": "",
       "metric": {
-        "comments": 5
+        "comments": 7
       },
-      "heat": 0.036,
+      "heat": 0.046,
       "publishedAt": "2026-12-14T01:09:46.000Z"
     },
     {
@@ -572,7 +572,7 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.036,
+      "heat": 0.033,
       "publishedAt": "2026-12-12T03:53:59.000Z"
     },
     {
@@ -587,10 +587,10 @@
       "link": "",
       "metric": {
         "stars": 31,
-        "total": 10291
+        "total": 10300
       },
       "heat": 0.024,
-      "publishedAt": "2026-12-14T01:17:38.911Z"
+      "publishedAt": "2026-12-14T01:47:38.129Z"
     },
     {
       "id": "v2ex:1264351",
