@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "google-dev-blog:6287cec5a9b1",
+      "source": "google-dev-blog",
+      "sourceName": "Google Developers Blog",
+      "vendor": "Google",
+      "category": "statement",
+      "title": "Gemini平台推出针对AI Agent领域的评估指标优化教程",
+      "summary": "Google发布了针对Gemini平台AI Agent的评估指标优化教程。该内容介绍了如何使用内置的AutoRaters进行初步分类，并教用户如何通过确定性追踪检查和多步判别器（Multi-step judges）针对特定业务规则微调评估指标。开发者可以通过这一流程评估AI Agent在生产环境中的表现，并利用开源工具对模型效果进行校准和钉选。",
+      "originalTitle": "Tuning evaluation metrics to your agent's domain",
+      "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/",
+      "publishedAt": "2026-12-14T17:47:46.252Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "google-dev-blog:d5bd98d9dddb",
       "source": "google-dev-blog",
       "sourceName": "Google Developers Blog",
@@ -4307,9 +4322,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-14T16:17:39.927Z",
+  "updatedAt": "2026-12-14T17:47:46.252Z",
   "schema": 2,
   "since": "2026-10-15T16:00:00.000Z",
   "days": 60,
-  "total": 981
+  "total": 982
 }

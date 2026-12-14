@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T17:17:39.563Z",
+  "updatedAt": "2026-12-14T17:47:46.252Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
@@ -85,14 +85,14 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-14T17:17:39.563Z"
+      "fetchedAt": "2026-12-14T17:47:46.252Z"
     },
     "Google": {
       "name": "Google（Gemini）",
       "page": "https://aistudio.google.com/status",
       "items": [],
       "filtered": true,
-      "fetchedAt": "2026-12-14T17:17:39.563Z"
+      "fetchedAt": "2026-12-14T17:47:46.252Z"
     },
     "OpenAI": {
       "name": "OpenAI 状态页",
@@ -101,8 +101,8 @@
         {
           "title": "Elevated error rates in ChatGPT, Codex",
           "url": "https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R",
-          "publishedAt": "2026-12-14T14:31:39.000Z",
-          "resolved": false
+          "publishedAt": "2026-12-14T17:27:34.000Z",
+          "resolved": true
         },
         {
           "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
@@ -226,7 +226,7 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-14T17:17:39.563Z"
+      "fetchedAt": "2026-12-14T17:47:46.252Z"
     }
   }
 }
