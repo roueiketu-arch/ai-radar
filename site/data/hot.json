@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:17:48.377Z",
+  "updatedAt": "2026-12-14T10:47:40.285Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "github": {
       "ok": true,
-      "count": 9
+      "count": 8
     },
     "hf": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50883914",
       "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
-        "up": 507,
-        "comments": 614
+        "up": 511,
+        "comments": 619
       },
       "heat": 1,
       "publishedAt": "2026-12-14T01:37:28.000Z"
@@ -53,21 +53,21 @@
       "publishedAt": "2026-12-14T02:28:33.000Z"
     },
     {
-      "id": "github:dietrichgebert/ponytail",
+      "id": "github:heygen-com/hyperframes",
       "src": "github",
       "source": "GitHub 趋势",
       "kind": "repo",
-      "title": "DietrichGebert/ponytail：Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "titleZh": "开源项目ponytail：让AI代理像懒惰的高级工程师一样思考",
-      "why": "通过反直觉优化思路提升AI编程效率，受到开发者关注。",
-      "url": "https://github.com/DietrichGebert/ponytail",
+      "title": "heygen-com/hyperframes：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "titleZh": "HeyGen开源AI视频编辑器Hyperframes",
+      "why": "HeyGen发布的开源工具，支持通过代码生成或编辑视频。",
+      "url": "https://github.com/heygen-com/hyperframes",
       "link": "",
       "metric": {
-        "stars": 1316,
-        "total": 212752
+        "stars": 2731,
+        "total": 102474
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T10:17:48.377Z"
+      "publishedAt": "2026-12-14T10:47:40.285Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9419,
-        "trend": 2108
+        "likes": 9424,
+        "trend": 2092
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -101,40 +101,6 @@
       },
       "heat": 0.857,
       "publishedAt": "2026-12-14T01:57:42.000Z"
-    },
-    {
-      "id": "github:mksglu/context-mode",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mksglu/context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "titleZh": "开源插件context-mode：极大减少AI编程代理的上下文占用",
-      "why": "针对AI编程代理的痛点提供优化方案，有效降低上下文开销。",
-      "url": "https://github.com/mksglu/context-mode",
-      "link": "",
-      "metric": {
-        "stars": 1059,
-        "total": 39781
-      },
-      "heat": 0.805,
-      "publishedAt": "2026-12-14T10:17:48.377Z"
-    },
-    {
-      "id": "github:cloudflare/security-audit-skill",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "cloudflare/security-audit-skill：A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "titleZh": "Cloudflare发布安全审计编程代理插件",
-      "why": "大厂开源AI安全工具，增强AI审计代码的准确性。",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "link": "",
-      "metric": {
-        "stars": 820,
-        "total": 87400
-      },
-      "heat": 0.623,
-      "publishedAt": "2026-12-14T10:17:48.377Z"
     },
     {
       "id": "v2ex:1264557",
@@ -163,45 +129,11 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 410,
-        "comments": 261
+        "up": 412,
+        "comments": 262
       },
-      "heat": 0.537,
+      "heat": 0.535,
       "publishedAt": "2026-12-13T19:06:06.000Z"
-    },
-    {
-      "id": "github:koala73/worldmonitor",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "koala73/worldmonitor：Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "titleZh": "开源项目worldmonitor：实时全球情报监控仪表盘",
-      "why": "结合AI进行情报处理和数据监控的开源项目。",
-      "url": "https://github.com/koala73/worldmonitor",
-      "link": "",
-      "metric": {
-        "stars": 604,
-        "total": 94592
-      },
-      "heat": 0.459,
-      "publishedAt": "2026-12-14T10:17:48.377Z"
-    },
-    {
-      "id": "github:nousresearch/hermes-agent",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NousResearch/hermes-agent：The agent that grows with you",
-      "titleZh": "NousResearch开源hermes-agent",
-      "why": "知名模型厂商发布的可持续成长AI代理框架。",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "link": "",
-      "metric": {
-        "stars": 576,
-        "total": 271949
-      },
-      "heat": 0.438,
-      "publishedAt": "2026-12-14T10:17:48.377Z"
     },
     {
       "id": "v2ex:1264426",
@@ -220,6 +152,23 @@
       "publishedAt": "2026-12-14T02:10:05.000Z"
     },
     {
+      "id": "github:mksglu/context-mode",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "mksglu/context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "titleZh": "开源插件context-mode：极大减少AI编程代理的上下文占用",
+      "why": "针对AI编程代理的痛点提供优化方案，有效降低上下文开销。",
+      "url": "https://github.com/mksglu/context-mode",
+      "link": "",
+      "metric": {
+        "stars": 1059,
+        "total": 39816
+      },
+      "heat": 0.388,
+      "publishedAt": "2026-12-14T10:47:40.285Z"
+    },
+    {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
       "src": "hf",
       "source": "Hugging Face",
@@ -230,10 +179,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1040,
-        "trend": 779
+        "likes": 1041,
+        "trend": 780
       },
-      "heat": 0.37,
+      "heat": 0.373,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -250,7 +199,7 @@
         "likes": 987,
         "trend": 657
       },
-      "heat": 0.312,
+      "heat": 0.314,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -267,7 +216,7 @@
         "likes": 1495,
         "trend": 590
       },
-      "heat": 0.28,
+      "heat": 0.282,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -281,10 +230,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 646,
-        "trend": 546
+        "likes": 648,
+        "trend": 548
       },
-      "heat": 0.259,
+      "heat": 0.262,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -301,8 +250,25 @@
         "up": 301,
         "comments": 42
       },
-      "heat": 0.222,
+      "heat": 0.22,
       "publishedAt": "2026-12-13T14:26:20.000Z"
+    },
+    {
+      "id": "github:nousresearch/hermes-agent",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NousResearch/hermes-agent：The agent that grows with you",
+      "titleZh": "NousResearch开源hermes-agent",
+      "why": "知名模型厂商发布的可持续成长AI代理框架。",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "link": "",
+      "metric": {
+        "stars": 576,
+        "total": 271956
+      },
+      "heat": 0.211,
+      "publishedAt": "2026-12-14T10:47:40.285Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -315,10 +281,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 445,
-        "trend": 389
+        "likes": 447,
+        "trend": 391
       },
-      "heat": 0.185,
+      "heat": 0.187,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -332,10 +298,10 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3261,
-        "trend": 369
+        "likes": 3262,
+        "trend": 368
       },
-      "heat": 0.175,
+      "heat": 0.176,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -349,10 +315,10 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 677,
-        "trend": 363
+        "likes": 679,
+        "trend": 364
       },
-      "heat": 0.172,
+      "heat": 0.174,
       "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
@@ -372,23 +338,6 @@
       "publishedAt": "2026-12-14T07:50:14.000Z"
     },
     {
-      "id": "github:alexsjones/llmfit",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
-      "titleZh": "开源工具llmfit：一键检测本地硬件可运行的模型",
-      "why": "帮助用户快速匹配本地算力与模型，解决部署困惑。",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "link": "",
-      "metric": {
-        "stars": 202,
-        "total": 40481
-      },
-      "heat": 0.153,
-      "publishedAt": "2026-12-14T10:17:48.377Z"
-    },
-    {
       "id": "hf:model:Lightricks/LTX-2.5",
       "src": "hf",
       "source": "Hugging Face",
@@ -399,10 +348,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15530,
-        "trend": 292
+        "likes": 15534,
+        "trend": 289
       },
-      "heat": 0.139,
+      "heat": 0.138,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -419,7 +368,7 @@
         "likes": 471,
         "trend": 282
       },
-      "heat": 0.134,
+      "heat": 0.135,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -433,7 +382,7 @@
       "url": "https://news.ycombinator.com/item?id=50879674",
       "link": "https://www.air.security/blog-posts/ai-hulud",
       "metric": {
-        "up": 98,
+        "up": 99,
         "comments": 65
       },
       "heat": 0.131,
@@ -450,10 +399,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 315,
-        "trend": 272
+        "likes": 317,
+        "trend": 274
       },
-      "heat": 0.129,
+      "heat": 0.131,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -470,7 +419,7 @@
         "likes": 536,
         "trend": 257
       },
-      "heat": 0.122,
+      "heat": 0.123,
       "publishedAt": "2026-12-04T16:26:26.000Z"
     },
     {
@@ -484,10 +433,10 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "link": "",
       "metric": {
-        "likes": 3150,
+        "likes": 3152,
         "trend": 254
       },
-      "heat": 0.12,
+      "heat": 0.121,
       "publishedAt": "2026-11-23T19:59:25.000Z"
     },
     {
@@ -504,7 +453,7 @@
         "up": 43,
         "comments": 74
       },
-      "heat": 0.11,
+      "heat": 0.109,
       "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
@@ -518,10 +467,10 @@
       "url": "https://huggingface.co/Cloudflare/clef-2",
       "link": "",
       "metric": {
-        "likes": 260,
-        "trend": 226
+        "likes": 262,
+        "trend": 228
       },
-      "heat": 0.107,
+      "heat": 0.109,
       "publishedAt": "2026-12-08T22:06:42.000Z"
     },
     {
@@ -535,28 +484,28 @@
       "url": "https://huggingface.co/facebook/universal-brain-base",
       "link": "",
       "metric": {
-        "likes": 381,
-        "trend": 225
+        "likes": 383,
+        "trend": 227
       },
-      "heat": 0.107,
+      "heat": 0.109,
       "publishedAt": "2026-12-02T16:23:48.000Z"
     },
     {
-      "id": "github:keygraphhq/shannon",
+      "id": "github:alexsjones/llmfit",
       "src": "github",
       "source": "GitHub 趋势",
       "kind": "repo",
-      "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "titleZh": "AI渗透测试工具Shannon开源",
-      "why": "AI在自动化安全漏洞挖掘领域的实际应用。",
-      "url": "https://github.com/KeygraphHQ/shannon",
+      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
+      "titleZh": "开源工具llmfit：一键检测本地硬件可运行的模型",
+      "why": "帮助用户快速匹配本地算力与模型，解决部署困惑。",
+      "url": "https://github.com/AlexsJones/llmfit",
       "link": "",
       "metric": {
-        "stars": 83,
-        "total": 53736
+        "stars": 202,
+        "total": 40495
       },
-      "heat": 0.063,
-      "publishedAt": "2026-12-14T10:17:48.377Z"
+      "heat": 0.074,
+      "publishedAt": "2026-12-14T10:47:40.285Z"
     },
     {
       "id": "hn:50882583",
@@ -608,21 +557,38 @@
       "publishedAt": "2026-12-13T12:20:15.000Z"
     },
     {
-      "id": "github:shiyu-coder/kronos",
+      "id": "github:openai/skills",
       "src": "github",
       "source": "GitHub 趋势",
       "kind": "repo",
-      "title": "shiyu-coder/Kronos：Kronos: A Foundation Model for the Language of Financial Markets",
-      "titleZh": "金融市场领域基础模型Kronos开源",
-      "why": "针对特定行业场景的垂类大模型，具有较高的实用价值。",
-      "url": "https://github.com/shiyu-coder/Kronos",
+      "title": "openai/skills：Skills Catalog for Codex",
+      "titleZh": "OpenAI发布Codex技能目录",
+      "why": "官方整理的Codex技能库，为开发者提供AI开发实践参考。",
+      "url": "https://github.com/openai/skills",
       "link": "",
       "metric": {
-        "stars": 67,
-        "total": 49223
+        "stars": 99,
+        "total": 29621
       },
-      "heat": 0.051,
-      "publishedAt": "2026-12-14T10:17:48.377Z"
+      "heat": 0.036,
+      "publishedAt": "2026-12-14T10:47:40.285Z"
+    },
+    {
+      "id": "github:keygraphhq/shannon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "titleZh": "AI渗透测试工具Shannon开源",
+      "why": "AI在自动化安全漏洞挖掘领域的实际应用。",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "link": "",
+      "metric": {
+        "stars": 83,
+        "total": 53748
+      },
+      "heat": 0.03,
+      "publishedAt": "2026-12-14T10:47:40.285Z"
     },
     {
       "id": "v2ex:1264558",
@@ -673,21 +639,53 @@
       "publishedAt": "2026-12-12T14:26:49.000Z"
     },
     {
-      "id": "github:mervinpraison/praisonai",
+      "id": "github:openai/openai-cookbook",
       "src": "github",
       "source": "GitHub 趋势",
       "kind": "repo",
-      "title": "MervinPraison/PraisonAI：Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "titleZh": "PraisonAI：完全离线运行的AI代理框架",
-      "why": "满足企业隐私与安全性需求的离线AI代理开发框架。",
-      "url": "https://github.com/MervinPraison/PraisonAI",
+      "title": "openai/openai-cookbook：Examples and guides for using the OpenAI API",
+      "titleZh": "OpenAI官方开发指南Cookbook",
+      "why": "开发者学习调用OpenAI API的最佳实践案例合集。",
+      "url": "https://github.com/openai/openai-cookbook",
       "link": "",
       "metric": {
-        "stars": 31,
-        "total": 10454
+        "stars": 70,
+        "total": 77913
       },
-      "heat": 0.024,
-      "publishedAt": "2026-12-14T10:17:48.377Z"
+      "heat": 0.026,
+      "publishedAt": "2026-12-14T10:47:40.285Z"
+    },
+    {
+      "id": "v2ex:1264623",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "通过笔轨迹猜字实测，Astra6.4 VS opus5.5 结果很震惊！",
+      "titleZh": "实测Astra 6.4与Opus 5.5轨迹猜字能力差异",
+      "why": "网友实测对比显示两款大模型在视觉理解和笔迹追踪任务上存在显著能力差距。",
+      "url": "https://www.v2ex.com/t/1264623",
+      "link": "",
+      "metric": {
+        "comments": 0
+      },
+      "heat": 0,
+      "publishedAt": "2026-12-14T09:05:02.000Z"
+    },
+    {
+      "id": "v2ex:1264436",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "浅浅的用了一下 astra 6.3, 做了个小游戏",
+      "titleZh": "使用 GPT-6.3 Astra 开发游戏实测",
+      "why": "开发者分享使用 GPT-6.3 开发游戏的体验，认为其自主性与审美有提升。",
+      "url": "https://www.v2ex.com/t/1264436",
+      "link": "",
+      "metric": {
+        "comments": 0
+      },
+      "heat": 0,
+      "publishedAt": "2026-12-14T02:28:34.000Z"
     }
   ],
   "homeCount": 5
