@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T02:47:38.176Z",
+  "updatedAt": "2026-12-14T03:17:40.283Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 17
+      "count": 19
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 358,
-        "comments": 241
+        "up": 364,
+        "comments": 242
       },
       "heat": 1,
       "publishedAt": "2026-12-13T19:06:06.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1316,
-        "total": 212126
+        "total": 212172
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T02:47:38.176Z"
+      "publishedAt": "2026-12-14T03:17:40.283Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -64,7 +64,7 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9315,
+        "likes": 9325,
         "trend": 2162
       },
       "heat": 1,
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 39215
+        "total": 39249
       },
       "heat": 0.805,
-      "publishedAt": "2026-12-14T02:47:38.176Z"
+      "publishedAt": "2026-12-14T03:17:40.283Z"
     },
     {
       "id": "github:cloudflare/security-audit-skill",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 820,
-        "total": 87102
+        "total": 87121
       },
       "heat": 0.623,
-      "publishedAt": "2026-12-14T02:47:38.176Z"
+      "publishedAt": "2026-12-14T03:17:40.283Z"
     },
     {
       "id": "github:koala73/worldmonitor",
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 604,
-        "total": 94261
+        "total": 94284
       },
       "heat": 0.459,
-      "publishedAt": "2026-12-14T02:47:38.176Z"
+      "publishedAt": "2026-12-14T03:17:40.283Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 271717
+        "total": 271731
       },
       "heat": 0.438,
-      "publishedAt": "2026-12-14T02:47:38.176Z"
+      "publishedAt": "2026-12-14T03:17:40.283Z"
     },
     {
       "id": "hn:50876782",
@@ -149,10 +149,10 @@
       "url": "https://news.ycombinator.com/item?id=50876782",
       "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
       "metric": {
-        "up": 259,
+        "up": 264,
         "comments": 41
       },
-      "heat": 0.406,
+      "heat": 0.408,
       "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
@@ -166,10 +166,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1014,
-        "trend": 760
+        "likes": 1018,
+        "trend": 764
       },
-      "heat": 0.352,
+      "heat": 0.353,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -183,10 +183,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 974,
-        "trend": 645
+        "likes": 975,
+        "trend": 646
       },
-      "heat": 0.298,
+      "heat": 0.299,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -200,11 +200,44 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1390,
-        "trend": 577
+        "likes": 1398,
+        "trend": 579
       },
-      "heat": 0.267,
+      "heat": 0.268,
       "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "v2ex:1264283",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "为什么全是讨论 gpt 没有 Claude",
+      "titleZh": "Claude 相比 ChatGPT 的使用价值与讨论热度",
+      "why": "用户讨论为何社区热衷于 ChatGPT 而忽略了 Claude 的实际可用性。",
+      "url": "https://www.v2ex.com/t/1264283",
+      "link": "",
+      "metric": {
+        "comments": 30
+      },
+      "heat": 0.257,
+      "publishedAt": "2026-12-13T06:44:28.000Z"
+    },
+    {
+      "id": "hn:50883914",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Young viewers are losing interest in AI-made content",
+      "titleZh": "年轻一代对 AI 生成内容的热度正在迅速下降",
+      "why": "网友讨论 AI 内容泛滥带来的审美疲劳及用户偏好转移。",
+      "url": "https://news.ycombinator.com/item?id=50883914",
+      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "metric": {
+        "up": 66,
+        "comments": 71
+      },
+      "heat": 0.245,
+      "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
       "id": "hn:50879674",
@@ -220,7 +253,7 @@
         "up": 91,
         "comments": 58
       },
-      "heat": 0.246,
+      "heat": 0.244,
       "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
@@ -234,10 +267,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 612,
-        "trend": 515
+        "likes": 613,
+        "trend": 516
       },
-      "heat": 0.238,
+      "heat": 0.239,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -254,7 +287,7 @@
         "up": 39,
         "comments": 70
       },
-      "heat": 0.213,
+      "heat": 0.211,
       "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
@@ -269,7 +302,7 @@
       "link": "",
       "metric": {
         "likes": 3251,
-        "trend": 407
+        "trend": 406
       },
       "heat": 0.188,
       "publishedAt": "2026-11-25T03:40:42.000Z"
@@ -285,8 +318,8 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 428,
-        "trend": 374
+        "likes": 429,
+        "trend": 375
       },
       "heat": 0.173,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -320,10 +353,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 40262
+        "total": 40278
       },
       "heat": 0.153,
-      "publishedAt": "2026-12-14T02:47:38.176Z"
+      "publishedAt": "2026-12-14T03:17:40.283Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -336,11 +369,44 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15492,
-        "trend": 291
+        "likes": 15496,
+        "trend": 293
       },
-      "heat": 0.135,
+      "heat": 0.136,
       "publishedAt": "2026-07-23T07:55:24.000Z"
+    },
+    {
+      "id": "v2ex:1264376",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT Astra 6.3 你没事吧。花了我二天建模，动画做成这样？",
+      "titleZh": "吐槽 GPT Astra 6.3 3D 建模动画生成效果",
+      "why": "网友反馈 GPT Astra 生成的动画质量不佳且存在明显的变脸问题。",
+      "url": "https://www.v2ex.com/t/1264376",
+      "link": "",
+      "metric": {
+        "comments": 23
+      },
+      "heat": 0.131,
+      "publishedAt": "2026-12-13T17:41:11.000Z"
+    },
+    {
+      "id": "hf:model:google/magenta-realtime-3",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "google/magenta-realtime-3（audio-to-audio）",
+      "titleZh": "Google Magenta-realtime-3 发布",
+      "why": "谷歌推出的音频处理模型，支持实时音频转换。",
+      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "link": "",
+      "metric": {
+        "likes": 456,
+        "trend": 272
+      },
+      "heat": 0.126,
+      "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
       "id": "hf:model:Amazon-FMR/Ergo",
@@ -358,56 +424,6 @@
       },
       "heat": 0.125,
       "publishedAt": "2026-11-23T19:59:25.000Z"
-    },
-    {
-      "id": "hf:model:google/magenta-realtime-3",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "google/magenta-realtime-3（audio-to-audio）",
-      "titleZh": "Google Magenta-realtime-3 发布",
-      "why": "谷歌推出的音频处理模型，支持实时音频转换。",
-      "url": "https://huggingface.co/google/magenta-realtime-3",
-      "link": "",
-      "metric": {
-        "likes": 454,
-        "trend": 270
-      },
-      "heat": 0.125,
-      "publishedAt": "2026-12-07T16:20:48.000Z"
-    },
-    {
-      "id": "v2ex:1264376",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT Astra 6.3 你没事吧。花了我二天建模，动画做成这样？",
-      "titleZh": "吐槽 GPT Astra 6.3 3D 建模动画生成效果",
-      "why": "网友反馈 GPT Astra 生成的动画质量不佳且存在明显的变脸问题。",
-      "url": "https://www.v2ex.com/t/1264376",
-      "link": "",
-      "metric": {
-        "comments": 21
-      },
-      "heat": 0.124,
-      "publishedAt": "2026-12-13T17:41:11.000Z"
-    },
-    {
-      "id": "hn:50883914",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Young viewers are rapidly losing interest in AI-made content",
-      "titleZh": "年轻一代对 AI 生成内容的热度正在迅速下降",
-      "why": "网友讨论 AI 内容泛滥带来的审美疲劳及用户偏好转移。",
-      "url": "https://news.ycombinator.com/item?id=50883914",
-      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "metric": {
-        "up": 34,
-        "comments": 34
-      },
-      "heat": 0.121,
-      "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
       "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
@@ -437,10 +453,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
       "link": "",
       "metric": {
-        "likes": 533,
-        "trend": 254
+        "likes": 534,
+        "trend": 255
       },
-      "heat": 0.117,
+      "heat": 0.118,
       "publishedAt": "2026-12-04T16:26:26.000Z"
     },
     {
@@ -454,28 +470,28 @@
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
       "link": "",
       "metric": {
-        "likes": 982,
-        "trend": 230
+        "likes": 983,
+        "trend": 228
       },
-      "heat": 0.106,
+      "heat": 0.105,
       "publishedAt": "2026-12-04T05:44:10.000Z"
     },
     {
-      "id": "hf:model:jesdga/Qwen4-35B-A3B-Basalt",
+      "id": "hf:model:facebook/universal-brain-base",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "jesdga/Qwen4-35B-A3B-Basalt",
-      "titleZh": "Qwen4-35B-A3B-Basalt 模型",
-      "why": "Qwen 系列的高人气变体模型，获得极高关注与下载量。",
-      "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
+      "title": "facebook/universal-brain-base",
+      "titleZh": "Meta发布universal-brain-base模型",
+      "why": "作为Hugging Face热门模型，近期下载量激增引起社区广泛关注。",
+      "url": "https://huggingface.co/facebook/universal-brain-base",
       "link": "",
       "metric": {
-        "likes": 766,
-        "trend": 220
+        "likes": 375,
+        "trend": 219
       },
-      "heat": 0.102,
-      "publishedAt": "2026-12-04T10:01:59.000Z"
+      "heat": 0.101,
+      "publishedAt": "2026-12-02T16:23:48.000Z"
     },
     {
       "id": "hn:50882583",
@@ -491,7 +507,7 @@
         "up": 38,
         "comments": 17
       },
-      "heat": 0.086,
+      "heat": 0.085,
       "publishedAt": "2026-12-13T22:58:35.000Z"
     },
     {
@@ -506,27 +522,26 @@
       "link": "",
       "metric": {
         "stars": 83,
-        "total": 53480
+        "total": 53498
       },
       "heat": 0.063,
-      "publishedAt": "2026-12-14T02:47:38.176Z"
+      "publishedAt": "2026-12-14T03:17:40.283Z"
     },
     {
-      "id": "github:shiyu-coder/kronos",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "shiyu-coder/Kronos：Kronos: A Foundation Model for the Language of Financial Markets",
-      "titleZh": "金融市场领域基础模型Kronos开源",
-      "why": "针对特定行业场景的垂类大模型，具有较高的实用价值。",
-      "url": "https://github.com/shiyu-coder/Kronos",
+      "id": "v2ex:1264435",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT6.3Astra 真的比 6.2 强很多么？",
+      "titleZh": "GPT-6.3 Astra 性能提升了吗？",
+      "why": "用户讨论 GPT-6.3 Astra 相比前代产品的实际性能差异。",
+      "url": "https://www.v2ex.com/t/1264435",
       "link": "",
       "metric": {
-        "stars": 67,
-        "total": 49109
+        "comments": 10
       },
-      "heat": 0.051,
-      "publishedAt": "2026-12-14T02:47:38.176Z"
+      "heat": 0.057,
+      "publishedAt": "2026-12-14T02:28:33.000Z"
     },
     {
       "id": "v2ex:1264404",
@@ -539,9 +554,9 @@
       "url": "https://www.v2ex.com/t/1264404",
       "link": "",
       "metric": {
-        "comments": 7
+        "comments": 9
       },
-      "heat": 0.041,
+      "heat": 0.051,
       "publishedAt": "2026-12-14T01:09:46.000Z"
     },
     {
@@ -555,10 +570,27 @@
       "url": "https://www.v2ex.com/t/1264420",
       "link": "",
       "metric": {
-        "comments": 5
+        "comments": 9
       },
-      "heat": 0.03,
+      "heat": 0.051,
       "publishedAt": "2026-12-14T01:57:42.000Z"
+    },
+    {
+      "id": "github:shiyu-coder/kronos",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "shiyu-coder/Kronos：Kronos: A Foundation Model for the Language of Financial Markets",
+      "titleZh": "金融市场领域基础模型Kronos开源",
+      "why": "针对特定行业场景的垂类大模型，具有较高的实用价值。",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "link": "",
+      "metric": {
+        "stars": 67,
+        "total": 49117
+      },
+      "heat": 0.051,
+      "publishedAt": "2026-12-14T03:17:40.283Z"
     },
     {
       "id": "v2ex:1264082",
@@ -573,7 +605,7 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.03,
+      "heat": 0.029,
       "publishedAt": "2026-12-12T03:53:59.000Z"
     },
     {
@@ -588,10 +620,10 @@
       "link": "",
       "metric": {
         "stars": 31,
-        "total": 10321
+        "total": 10333
       },
       "heat": 0.024,
-      "publishedAt": "2026-12-14T02:47:38.176Z"
+      "publishedAt": "2026-12-14T03:17:40.283Z"
     },
     {
       "id": "v2ex:1264426",
@@ -604,9 +636,9 @@
       "url": "https://www.v2ex.com/t/1264426",
       "link": "",
       "metric": {
-        "comments": 3
+        "comments": 4
       },
-      "heat": 0.018,
+      "heat": 0.023,
       "publishedAt": "2026-12-14T02:10:05.000Z"
     },
     {
@@ -622,24 +654,8 @@
       "metric": {
         "comments": 2
       },
-      "heat": 0.012,
+      "heat": 0.011,
       "publishedAt": "2026-12-13T13:39:29.000Z"
-    },
-    {
-      "id": "v2ex:1264435",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT6.3Astra 真的比 6.2 强很多么？",
-      "titleZh": "GPT-6.3 Astra 性能提升了吗？",
-      "why": "用户讨论 GPT-6.3 Astra 相比前代产品的实际性能差异。",
-      "url": "https://www.v2ex.com/t/1264435",
-      "link": "",
-      "metric": {
-        "comments": 1
-      },
-      "heat": 0.006,
-      "publishedAt": "2026-12-14T02:28:33.000Z"
     },
     {
       "id": "v2ex:1264331",
@@ -672,22 +688,6 @@
       },
       "heat": 0.006,
       "publishedAt": "2026-12-12T14:26:49.000Z"
-    },
-    {
-      "id": "v2ex:1264436",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "浅浅的用了一下 astra 6.3, 做了个小游戏",
-      "titleZh": "使用 GPT-6.3 Astra 开发游戏实测",
-      "why": "开发者分享使用 GPT-6.3 开发游戏的体验，认为其自主性与审美有提升。",
-      "url": "https://www.v2ex.com/t/1264436",
-      "link": "",
-      "metric": {
-        "comments": 0
-      },
-      "heat": 0,
-      "publishedAt": "2026-12-14T02:28:34.000Z"
     }
   ],
   "homeCount": 5
