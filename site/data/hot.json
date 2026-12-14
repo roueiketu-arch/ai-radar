@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:17:38.974Z",
+  "updatedAt": "2026-12-14T11:47:39.710Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50883914",
       "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
-        "up": 517,
-        "comments": 629
+        "up": 522,
+        "comments": 637
       },
       "heat": 1,
       "publishedAt": "2026-12-14T01:37:28.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2731,
-        "total": 102531
+        "total": 102595
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T11:17:38.974Z"
+      "publishedAt": "2026-12-14T11:47:39.710Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9428,
-        "trend": 2087
+        "likes": 9439,
+        "trend": 2077
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -119,6 +119,23 @@
       "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
+      "id": "github:mksglu/context-mode",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "mksglu/context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "titleZh": "开源插件context-mode：极大减少AI编程代理的上下文占用",
+      "why": "针对AI编程代理的痛点提供优化方案，有效降低上下文开销。",
+      "url": "https://github.com/mksglu/context-mode",
+      "link": "",
+      "metric": {
+        "stars": 1524,
+        "total": 39857
+      },
+      "heat": 0.558,
+      "publishedAt": "2026-12-14T11:47:39.710Z"
+    },
+    {
       "id": "hn:50879862",
       "src": "hn",
       "source": "Hacker News",
@@ -130,43 +147,10 @@
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
         "up": 418,
-        "comments": 262
+        "comments": 268
       },
       "heat": 0.531,
       "publishedAt": "2026-12-13T19:06:06.000Z"
-    },
-    {
-      "id": "v2ex:1264426",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "用 GPT6.3 Astra 重置经典游戏《黄金太阳》",
-      "titleZh": "开发者利用GPT6.3 Astra重制经典游戏《黄金太阳》",
-      "why": "展示了利用先进AI模型进行游戏开发与视觉重制的实际案例，引发社区关注。",
-      "url": "https://www.v2ex.com/t/1264426",
-      "link": "",
-      "metric": {
-        "comments": 15
-      },
-      "heat": 0.429,
-      "publishedAt": "2026-12-14T02:10:05.000Z"
-    },
-    {
-      "id": "github:mksglu/context-mode",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mksglu/context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "titleZh": "开源插件context-mode：极大减少AI编程代理的上下文占用",
-      "why": "针对AI编程代理的痛点提供优化方案，有效降低上下文开销。",
-      "url": "https://github.com/mksglu/context-mode",
-      "link": "",
-      "metric": {
-        "stars": 1059,
-        "total": 39843
-      },
-      "heat": 0.388,
-      "publishedAt": "2026-12-14T11:17:38.974Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -179,10 +163,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1043,
-        "trend": 782
+        "likes": 1045,
+        "trend": 783
       },
-      "heat": 0.375,
+      "heat": 0.377,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -199,7 +183,7 @@
         "likes": 987,
         "trend": 657
       },
-      "heat": 0.315,
+      "heat": 0.316,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -213,10 +197,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1495,
-        "trend": 590
+        "likes": 1496,
+        "trend": 591
       },
-      "heat": 0.283,
+      "heat": 0.285,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -230,10 +214,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 649,
-        "trend": 549
+        "likes": 654,
+        "trend": 554
       },
-      "heat": 0.263,
+      "heat": 0.267,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -247,27 +231,10 @@
       "url": "https://www.v2ex.com/t/1264589",
       "link": "",
       "metric": {
-        "comments": 8
+        "comments": 9
       },
-      "heat": 0.229,
+      "heat": 0.257,
       "publishedAt": "2026-12-14T07:50:14.000Z"
-    },
-    {
-      "id": "hn:50876782",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "titleZh": "利用 BitTorrent 协议进行开源模型分发",
-      "why": "开发者讨论通过种子文件方式分发权重模型，以解决大模型下载和验证的便捷性。",
-      "url": "https://news.ycombinator.com/item?id=50876782",
-      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "metric": {
-        "up": 304,
-        "comments": 42
-      },
-      "heat": 0.219,
-      "publishedAt": "2026-12-13T14:26:20.000Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -280,11 +247,62 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "link": "",
       "metric": {
-        "stars": 576,
-        "total": 271970
+        "stars": 676,
+        "total": 271986
       },
-      "heat": 0.211,
-      "publishedAt": "2026-12-14T11:17:38.974Z"
+      "heat": 0.248,
+      "publishedAt": "2026-12-14T11:47:39.710Z"
+    },
+    {
+      "id": "github:keygraphhq/shannon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "titleZh": "AI渗透测试工具Shannon开源",
+      "why": "AI在自动化安全漏洞挖掘领域的实际应用。",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "link": "",
+      "metric": {
+        "stars": 672,
+        "total": 53765
+      },
+      "heat": 0.246,
+      "publishedAt": "2026-12-14T11:47:39.710Z"
+    },
+    {
+      "id": "hn:50876782",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "titleZh": "利用 BitTorrent 协议进行开源模型分发",
+      "why": "开发者讨论通过种子文件方式分发权重模型，以解决大模型下载和验证的便捷性。",
+      "url": "https://news.ycombinator.com/item?id=50876782",
+      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "metric": {
+        "up": 306,
+        "comments": 42
+      },
+      "heat": 0.217,
+      "publishedAt": "2026-12-13T14:26:20.000Z"
+    },
+    {
+      "id": "github:alexsjones/llmfit",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
+      "titleZh": "开源工具llmfit：一键检测本地硬件可运行的模型",
+      "why": "帮助用户快速匹配本地算力与模型，解决部署困惑。",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "link": "",
+      "metric": {
+        "stars": 553,
+        "total": 40527
+      },
+      "heat": 0.202,
+      "publishedAt": "2026-12-14T11:47:39.710Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -297,10 +315,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 448,
-        "trend": 392
+        "likes": 449,
+        "trend": 393
       },
-      "heat": 0.188,
+      "heat": 0.189,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -317,7 +335,7 @@
         "likes": 679,
         "trend": 364
       },
-      "heat": 0.174,
+      "heat": 0.175,
       "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
@@ -331,8 +349,8 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3262,
-        "trend": 363
+        "likes": 3264,
+        "trend": 362
       },
       "heat": 0.174,
       "publishedAt": "2026-11-25T03:40:42.000Z"
@@ -348,10 +366,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15536,
-        "trend": 289
+        "likes": 15538,
+        "trend": 290
       },
-      "heat": 0.138,
+      "heat": 0.14,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -365,10 +383,10 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 473,
-        "trend": 284
+        "likes": 474,
+        "trend": 285
       },
-      "heat": 0.136,
+      "heat": 0.137,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -382,10 +400,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 318,
-        "trend": 275
+        "likes": 320,
+        "trend": 277
       },
-      "heat": 0.132,
+      "heat": 0.133,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -400,9 +418,9 @@
       "link": "https://www.air.security/blog-posts/ai-hulud",
       "metric": {
         "up": 100,
-        "comments": 65
+        "comments": 66
       },
-      "heat": 0.13,
+      "heat": 0.129,
       "publishedAt": "2026-12-13T18:47:49.000Z"
     },
     {
@@ -419,7 +437,7 @@
         "likes": 537,
         "trend": 257
       },
-      "heat": 0.123,
+      "heat": 0.124,
       "publishedAt": "2026-12-04T16:26:26.000Z"
     },
     {
@@ -436,7 +454,7 @@
         "likes": 3152,
         "trend": 251
       },
-      "heat": 0.12,
+      "heat": 0.121,
       "publishedAt": "2026-11-23T19:59:25.000Z"
     },
     {
@@ -451,9 +469,9 @@
       "link": "",
       "metric": {
         "up": 43,
-        "comments": 77
+        "comments": 79
       },
-      "heat": 0.111,
+      "heat": 0.112,
       "publishedAt": "2026-12-13T14:22:07.000Z"
     },
     {
@@ -467,10 +485,10 @@
       "url": "https://huggingface.co/Cloudflare/clef-2",
       "link": "",
       "metric": {
-        "likes": 263,
-        "trend": 229
+        "likes": 264,
+        "trend": 230
       },
-      "heat": 0.11,
+      "heat": 0.111,
       "publishedAt": "2026-12-08T22:06:42.000Z"
     },
     {
@@ -487,25 +505,8 @@
         "likes": 384,
         "trend": 228
       },
-      "heat": 0.109,
+      "heat": 0.11,
       "publishedAt": "2026-12-02T16:23:48.000Z"
-    },
-    {
-      "id": "github:alexsjones/llmfit",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
-      "titleZh": "开源工具llmfit：一键检测本地硬件可运行的模型",
-      "why": "帮助用户快速匹配本地算力与模型，解决部署困惑。",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "link": "",
-      "metric": {
-        "stars": 202,
-        "total": 40513
-      },
-      "heat": 0.074,
-      "publishedAt": "2026-12-14T11:17:38.974Z"
     },
     {
       "id": "hn:50882583",
@@ -521,7 +522,7 @@
         "up": 48,
         "comments": 31
       },
-      "heat": 0.062,
+      "heat": 0.061,
       "publishedAt": "2026-12-13T22:58:35.000Z"
     },
     {
@@ -568,27 +569,10 @@
       "link": "",
       "metric": {
         "stars": 99,
-        "total": 29626
+        "total": 29631
       },
       "heat": 0.036,
-      "publishedAt": "2026-12-14T11:17:38.974Z"
-    },
-    {
-      "id": "github:keygraphhq/shannon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "titleZh": "AI渗透测试工具Shannon开源",
-      "why": "AI在自动化安全漏洞挖掘领域的实际应用。",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "link": "",
-      "metric": {
-        "stars": 83,
-        "total": 53755
-      },
-      "heat": 0.03,
-      "publishedAt": "2026-12-14T11:17:38.974Z"
+      "publishedAt": "2026-12-14T11:47:39.710Z"
     },
     {
       "id": "v2ex:1264558",
@@ -650,10 +634,26 @@
       "link": "",
       "metric": {
         "stars": 70,
-        "total": 77919
+        "total": 77931
       },
       "heat": 0.026,
-      "publishedAt": "2026-12-14T11:17:38.974Z"
+      "publishedAt": "2026-12-14T11:47:39.710Z"
+    },
+    {
+      "id": "v2ex:1264649",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "把抖音和 B 站的收藏夹接入 ChatGPT Dot，已开源",
+      "titleZh": "开源工具：将抖音和B站收藏夹接入ChatGPT",
+      "why": "开发者分享了如何通过工具实现短视频收藏夹自动同步至ChatGPT，方便调用。",
+      "url": "https://www.v2ex.com/t/1264649",
+      "link": "",
+      "metric": {
+        "comments": 0
+      },
+      "heat": 0,
+      "publishedAt": "2026-12-14T11:33:31.000Z"
     },
     {
       "id": "v2ex:1264623",
