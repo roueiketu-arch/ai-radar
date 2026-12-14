@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-14T18:17:39.341Z",
+  "updatedAt": "2026-12-14T18:47:38.463Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 14
+      "count": 16
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 1326,
-        "comments": 604
+        "up": 1383,
+        "comments": 626
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1923,
-        "total": 103647
+        "total": 103694
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T18:17:39.341Z"
+      "publishedAt": "2026-12-14T18:47:38.463Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -80,28 +80,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9506,
-        "trend": 2002
+        "likes": 9514,
+        "trend": 1997
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hn:50883914",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Young viewers are losing interest in AI-made content",
-      "titleZh": "年轻一代对 AI 生成内容的热度正在迅速下降",
-      "why": "网友讨论 AI 内容泛滥带来的审美疲劳及用户偏好转移。",
-      "url": "https://news.ycombinator.com/item?id=50883914",
-      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "metric": {
-        "up": 560,
-        "comments": 748
-      },
-      "heat": 0.811,
-      "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
       "id": "github:mksglu/context-mode",
@@ -115,10 +98,27 @@
       "link": "",
       "metric": {
         "stars": 1524,
-        "total": 40125
+        "total": 40139
       },
       "heat": 0.793,
-      "publishedAt": "2026-12-14T18:17:39.341Z"
+      "publishedAt": "2026-12-14T18:47:38.463Z"
+    },
+    {
+      "id": "hn:50883914",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Young viewers are losing interest in AI-made content",
+      "titleZh": "年轻一代对 AI 生成内容的热度正在迅速下降",
+      "why": "网友讨论 AI 内容泛滥带来的审美疲劳及用户偏好转移。",
+      "url": "https://news.ycombinator.com/item?id=50883914",
+      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "metric": {
+        "up": 561,
+        "comments": 759
+      },
+      "heat": 0.789,
+      "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
       "id": "v2ex:1264557",
@@ -147,10 +147,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 1575,
-        "trend": 1464
+        "likes": 1610,
+        "trend": 1495
       },
-      "heat": 0.731,
+      "heat": 0.749,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -164,10 +164,10 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 331,
-        "comments": 383
+        "up": 358,
+        "comments": 422
       },
-      "heat": 0.433,
+      "heat": 0.456,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -197,10 +197,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1064,
-        "trend": 798
+        "likes": 1065,
+        "trend": 799
       },
-      "heat": 0.399,
+      "heat": 0.4,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -214,10 +214,10 @@
       "url": "https://news.ycombinator.com/item?id=50879862",
       "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "metric": {
-        "up": 432,
-        "comments": 285
+        "up": 433,
+        "comments": 286
       },
-      "heat": 0.395,
+      "heat": 0.381,
       "publishedAt": "2026-12-13T19:06:06.000Z"
     },
     {
@@ -232,10 +232,10 @@
       "link": "",
       "metric": {
         "stars": 676,
-        "total": 272157
+        "total": 272173
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-14T18:17:39.341Z"
+      "publishedAt": "2026-12-14T18:47:38.463Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -249,10 +249,10 @@
       "link": "",
       "metric": {
         "stars": 672,
-        "total": 53938
+        "total": 53947
       },
       "heat": 0.349,
-      "publishedAt": "2026-12-14T18:17:39.341Z"
+      "publishedAt": "2026-12-14T18:47:38.463Z"
     },
     {
       "id": "v2ex:1264589",
@@ -284,8 +284,25 @@
         "likes": 1483,
         "trend": 593
       },
-      "heat": 0.296,
+      "heat": 0.297,
       "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 683,
+        "trend": 580
+      },
+      "heat": 0.29,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -298,10 +315,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1000,
-        "trend": 587
+        "likes": 1001,
+        "trend": 578
       },
-      "heat": 0.293,
+      "heat": 0.289,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -316,27 +333,10 @@
       "link": "",
       "metric": {
         "stars": 553,
-        "total": 40656
+        "total": 40664
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-14T18:17:39.341Z"
-    },
-    {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 680,
-        "trend": 577
-      },
-      "heat": 0.288,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
+      "publishedAt": "2026-12-14T18:47:38.463Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -349,10 +349,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 463,
-        "trend": 407
+        "likes": 464,
+        "trend": 408
       },
-      "heat": 0.203,
+      "heat": 0.204,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -366,10 +366,10 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3265,
-        "trend": 329
+        "likes": 3266,
+        "trend": 325
       },
-      "heat": 0.164,
+      "heat": 0.163,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -384,9 +384,9 @@
       "link": "",
       "metric": {
         "likes": 678,
-        "trend": 307
+        "trend": 301
       },
-      "heat": 0.153,
+      "heat": 0.151,
       "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
@@ -403,7 +403,7 @@
         "likes": 482,
         "trend": 293
       },
-      "heat": 0.146,
+      "heat": 0.147,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -420,7 +420,7 @@
         "likes": 336,
         "trend": 291
       },
-      "heat": 0.145,
+      "heat": 0.146,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -435,7 +435,7 @@
       "link": "",
       "metric": {
         "likes": 15557,
-        "trend": 284
+        "trend": 283
       },
       "heat": 0.142,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -451,10 +451,10 @@
       "url": "https://huggingface.co/Cloudflare/clef-2",
       "link": "",
       "metric": {
-        "likes": 285,
-        "trend": 250
+        "likes": 287,
+        "trend": 252
       },
-      "heat": 0.125,
+      "heat": 0.126,
       "publishedAt": "2026-12-08T22:06:42.000Z"
     },
     {
@@ -471,7 +471,7 @@
         "likes": 443,
         "trend": 239
       },
-      "heat": 0.119,
+      "heat": 0.12,
       "publishedAt": "2026-07-17T13:46:01.000Z"
     },
     {
@@ -492,6 +492,23 @@
       "publishedAt": "2026-12-02T16:23:48.000Z"
     },
     {
+      "id": "github:openai/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "openai/skills：Skills Catalog for Codex",
+      "titleZh": "OpenAI发布Codex技能目录",
+      "why": "官方整理的Codex技能库，为开发者提供AI开发实践参考。",
+      "url": "https://github.com/openai/skills",
+      "link": "",
+      "metric": {
+        "stars": 185,
+        "total": 29774
+      },
+      "heat": 0.096,
+      "publishedAt": "2026-12-14T18:47:38.463Z"
+    },
+    {
       "id": "hn:50879674",
       "src": "hn",
       "source": "Hacker News",
@@ -505,25 +522,8 @@
         "up": 104,
         "comments": 73
       },
-      "heat": 0.099,
+      "heat": 0.095,
       "publishedAt": "2026-12-13T18:47:49.000Z"
-    },
-    {
-      "id": "github:openai/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "openai/skills：Skills Catalog for Codex",
-      "titleZh": "OpenAI发布Codex技能目录",
-      "why": "官方整理的Codex技能库，为开发者提供AI开发实践参考。",
-      "url": "https://github.com/openai/skills",
-      "link": "",
-      "metric": {
-        "stars": 185,
-        "total": 29764
-      },
-      "heat": 0.096,
-      "publishedAt": "2026-12-14T18:17:39.341Z"
     },
     {
       "id": "v2ex:1264649",
@@ -585,27 +585,27 @@
       "link": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
       "metric": {
         "up": 34,
-        "comments": 63
+        "comments": 64
       },
-      "heat": 0.063,
+      "heat": 0.061,
       "publishedAt": "2026-12-14T13:32:39.000Z"
     },
     {
-      "id": "hn:50888828",
+      "id": "hn:50893169",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "titleZh": "Radio ga ga：极简复古的AI语音交互设备",
-      "why": "该项目用模拟拨盘和电子墨水屏取代屏幕，带来独特的离线感AI语音交互体验。",
-      "url": "https://news.ycombinator.com/item?id=50888828",
-      "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "title": "Gemini Agent",
+      "titleZh": "Google Gemini Agent 功能引发热议",
+      "why": "网友讨论 Gemini Agent 在自动化任务执行和智能交互方面的最新潜力与表现。",
+      "url": "https://news.ycombinator.com/item?id=50893169",
+      "link": "https://gemini.google/overview/agent/",
       "metric": {
-        "up": 55,
-        "comments": 45
+        "up": 70,
+        "comments": 44
       },
-      "heat": 0.057,
-      "publishedAt": "2026-12-14T12:20:10.000Z"
+      "heat": 0.06,
+      "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
       "id": "hn:50890044",
@@ -618,11 +618,45 @@
       "url": "https://news.ycombinator.com/item?id=50890044",
       "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "metric": {
-        "up": 81,
-        "comments": 20
+        "up": 98,
+        "comments": 28
       },
-      "heat": 0.048,
+      "heat": 0.058,
       "publishedAt": "2026-12-14T13:59:18.000Z"
+    },
+    {
+      "id": "hn:50888828",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "titleZh": "Radio ga ga：极简复古的AI语音交互设备",
+      "why": "该项目用模拟拨盘和电子墨水屏取代屏幕，带来独特的离线感AI语音交互体验。",
+      "url": "https://news.ycombinator.com/item?id=50888828",
+      "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "metric": {
+        "up": 59,
+        "comments": 45
+      },
+      "heat": 0.057,
+      "publishedAt": "2026-12-14T12:20:10.000Z"
+    },
+    {
+      "id": "hn:50892409",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell Congress: No ID Checks for Open Models – OSAI Defense",
+      "titleZh": "OSAI呼吁反对开源模型实名认证",
+      "why": "OSAI组织正推动抵制针对开源AI模型开发者的身份核验要求。",
+      "url": "https://news.ycombinator.com/item?id=50892409",
+      "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+      "metric": {
+        "up": 111,
+        "comments": 5
+      },
+      "heat": 0.046,
+      "publishedAt": "2026-12-14T16:32:17.000Z"
     },
     {
       "id": "hn:50882583",
@@ -638,7 +672,7 @@
         "up": 49,
         "comments": 31
       },
-      "heat": 0.044,
+      "heat": 0.042,
       "publishedAt": "2026-12-13T22:58:35.000Z"
     },
     {
@@ -652,45 +686,11 @@
       "url": "https://news.ycombinator.com/item?id=50888693",
       "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "metric": {
-        "up": 70,
+        "up": 71,
         "comments": 15
       },
-      "heat": 0.039,
+      "heat": 0.038,
       "publishedAt": "2026-12-14T12:06:02.000Z"
-    },
-    {
-      "id": "github:openai/openai-cookbook",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "openai/openai-cookbook：Examples and guides for using the OpenAI API",
-      "titleZh": "OpenAI官方开发指南Cookbook",
-      "why": "开发者学习调用OpenAI API的最佳实践案例合集。",
-      "url": "https://github.com/openai/openai-cookbook",
-      "link": "",
-      "metric": {
-        "stars": 70,
-        "total": 78033
-      },
-      "heat": 0.036,
-      "publishedAt": "2026-12-14T18:17:39.341Z"
-    },
-    {
-      "id": "hn:50892409",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell Congress: No ID Checks for Open Models – OSAI Defense",
-      "titleZh": "OSAI呼吁反对开源模型实名认证",
-      "why": "OSAI组织正推动抵制针对开源AI模型开发者的身份核验要求。",
-      "url": "https://news.ycombinator.com/item?id=50892409",
-      "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
-      "metric": {
-        "up": 79,
-        "comments": 2
-      },
-      "heat": 0.033,
-      "publishedAt": "2026-12-14T16:32:17.000Z"
     }
   ],
   "homeCount": 5
