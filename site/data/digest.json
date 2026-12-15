@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T16:48:23.825Z",
-  "rangeStart": "2026-12-07T16:47:39.048Z",
-  "rangeEnd": "2026-12-14T16:47:39.048Z",
+  "generatedAt": "2026-12-15T05:17:58.733Z",
+  "rangeStart": "2026-12-08T05:17:46.433Z",
+  "rangeEnd": "2026-12-15T05:17:46.433Z",
   "total": 60,
-  "intro": "本周 AI 领域动作频频：OpenAI 发布旗舰模型 GPT-6.3 并提升用户额度，Google 在多模态图像生成与语音转写领域持续发力，Anthropic 则重点完善了企业级代理管理与开发工具的功能。",
+  "intro": "近期 AI 领域迎来爆发，OpenAI 发布 GPT-6.3 与桌面自动化功能 Skydive，Google 在多模态模型与 TPU 基础设施上全面发力，Anthropic 则聚焦企业级代理安全与合规治理。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,18 +15,29 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-11T19:00:00.000Z",
-      "why": "旗舰模型 GPT-6.3 发布，带来更强的感知能力并直接利好 ChatGPT 付费用户和 API 开发者。"
+      "why": "旗舰模型 GPT-6.3 Astra 性能跨越提升，且大幅增加了用户额度与 API 响应速度。"
     },
     {
-      "id": "gemini-changelog:December 8, 2026:6353270c1b2c",
-      "title": "Gemini Nano Banana 3 正式发布并全面可用",
-      "summary": "Google 宣布 Gemini Nano Banana 3 正式在付费层推出，主要用于图像生成与编辑。核心新增功能包括原生 alpha 透明度、图层分解、对象 segmentation、直接升采样至最高 8K 分辨率、分层 SVG 生成以及基于硬遮罩的编辑等，并支持 Google 搜索 grounding 与思考水平调整。",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "id": "openai-news:250fe17bbcbb",
+      "title": "OpenAI发布Skydive功能，支持Mac桌面自动化",
+      "summary": "Skydive是运行在macOS ChatGPT客户端上的新交互界面，允许AI实时查看并操作用户电脑。该功能基于GPT-6模型，操作速度较以往计算机使用功能提升10倍，支持语音与文字指令。目前已向除EEA、英国和瑞士外的Pro及全球Business Premium用户推送，未来将支持Windows及更多地区。",
+      "url": "https://openai.com/index/meet-skydive",
+      "vendor": "OpenAI",
+      "category": "feature",
+      "importance": 5,
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "why": "Skydive 将 AI 交互从对话提升至桌面级自动化，十倍提速让开发者能直接控制电脑。"
+    },
+    {
+      "id": "deepmind-blog:00e8920eed20",
+      "title": "Google 发布 Nano Banana 3 图像模型",
+      "summary": "Google 推出全新的 Nano Banana 3 图像模型，支持精确的对象隔离、图层拆分、透明背景、色彩调整及高达 8K 的图像上采样。用户可在 Gemini 应用、Google AI Studio、Gemini API、Google Flow 及 Adobe 和 Figma 等工具中使用。",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
       "vendor": "Google",
       "category": "model",
       "importance": 5,
-      "publishedAt": "2026-12-08T12:00:00.000Z",
-      "why": "Nano Banana 3 提升了图像生成与处理的精细度，为开发者提供了强大的端侧与云端多模态工具。"
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "why": "Nano Banana 3 图像模型支持 8K 上采样与原生图层拆分，极大提升图像处理工作流效率。"
     },
     {
       "id": "claude-code-releases:e66b1a06064a",
@@ -37,29 +48,18 @@
       "category": "feature",
       "importance": 4,
       "publishedAt": "2026-12-10T22:04:55.000Z",
-      "why": "Claude Code 持续迭代，增强了工作流稳定性与企业身份集成，极大改善了开发者的编码体验。"
+      "why": "Claude Code v2.1 引入工作流恢复与自动降级机制，显著增强了企业级编码代理的可用性。"
     },
     {
-      "id": "gemini-changelog:December 10, 2026:3601eea32576",
-      "title": "Gemini Transcribe 1上线，价格降37%",
-      "summary": "Google在Interactions API和generateContent API发布Gemini Transcribe 1，可作为gemini-3.5-transcribe的直接替代。支持最长8小时音频、词级时间戳、15分钟内8人说话人分离、1000词自定义词表和最多93种语言，付费层价格为每百万token音频输入1.25美元、文本输出7.5美元，较前代低37%。",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "id": "google-dev-blog:d7d6c469d7f8",
+      "title": "Google推出语义治理策略防意图劫持",
+      "summary": "Google介绍语义治理策略：在执行前用自然语言约束校验AI智能体的每个工具调用是否符合用户意图，以防间接提示注入和意图劫持。在AgentDojo基准上以Gemini 2.5 Flash智能体测试，攻击成功率从48.7%降至0.9%，同时保持较高任务完成度。开发者可在Gemini平台通过Agent Gateway以预览版使用。",
+      "url": "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
       "vendor": "Google",
-      "category": "model",
+      "category": "statement",
       "importance": 4,
-      "publishedAt": "2026-12-10T12:00:00.000Z",
-      "why": "新语音转写模型不仅功能更全，价格还大幅下降 37%，直接降低了开发者的语音处理成本。"
-    },
-    {
-      "id": "deepmind-blog:59e896b56ef6",
-      "title": "Google发布分子生物学模型AlphaFold Kinome",
-      "summary": "Google DeepMind联合EMBL-EBI推出了全新的分子生物学模型AlphaFold Kinome，该模型基于AlphaFold 3构建，可预测细胞信号转导激酶如何调控蛋白质。官方在AlphaFold数据库中发布了跨越六个物种的超1.5亿条激酶信号预测，帮助科学家深入理解细胞功能及癌症等疾病机制。",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "vendor": "Google",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-10T13:59:25.000Z",
-      "why": "AlphaFold Kinome 扩展了 AI 在分子生物学领域的应用，助力科研人员深入研究细胞功能与疾病机制。"
+      "publishedAt": "2026-12-10T16:10:56.604Z",
+      "why": "Google 推出的语义治理策略有效遏制了意图劫持，为开发生产级 AI Agent 提供了关键安全保障。"
     }
   ]
 }
