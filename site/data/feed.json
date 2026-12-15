@@ -46,6 +46,36 @@
       "dd": 1
     },
     {
+      "id": "claude-release-notes:December 15, 2026:6ce8c96c64ec",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude API 限制沙盒网络访问规则",
+      "summary": "Claude API 开始增加对具有受限网络访问权限的托管沙盒的调用限制，特别是针对使用其他组织 API 密钥或令牌的调用请求。此更改旨在增强沙盒环境的安全性。开发者需查阅官方文档以了解如何调整受限沙盒中的 API 调用方式。",
+      "originalTitle": "Claude API calls from limited sandboxes",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
+      "id": "claude-release-notes:December 15, 2026:503ccafcab40",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude Terraform 提供程序更新",
+      "summary": "Claude Terraform 提供程序发布新版本，引入了破坏性变更，部分参数和属性变更为对象类型。直接将这些参数设置为字符串会导致 terraform plan 失败，或可能触发资源意外变更、销毁及创建。用户需查阅变更日志以获取完整更新列表及迁移指南。",
+      "originalTitle": "Terraform provider: arguments that take objects",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "status:26b0762bfaa5",
       "source": "status-openai",
       "sourceName": "OpenAI 状态页",
@@ -4498,9 +4528,9 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-15T18:47:38.966Z",
+  "updatedAt": "2026-12-15T19:17:39.170Z",
   "schema": 2,
   "since": "2026-10-16T16:00:00.000Z",
   "days": 60,
-  "total": 996
+  "total": 998
 }
