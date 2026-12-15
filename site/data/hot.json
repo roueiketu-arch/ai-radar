@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T13:47:42.055Z",
+  "updatedAt": "2026-12-15T14:17:41.992Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 17
+      "count": 14
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 641,
-        "comments": 720
+        "up": 644,
+        "comments": 721
       },
       "heat": 1,
       "publishedAt": "2026-12-14T14:50:12.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3188,
-        "total": 105943
+        "total": 105988
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T13:47:42.055Z"
+      "publishedAt": "2026-12-15T14:17:41.992Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,28 +64,11 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2597,
-        "trend": 2299
+        "likes": 2613,
+        "trend": 2313
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 9796,
-        "trend": 1838
-      },
-      "heat": 0.799,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "v2ex:1264800",
@@ -104,6 +87,23 @@
       "publishedAt": "2026-12-15T03:56:24.000Z"
     },
     {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 9804,
+        "trend": 1837
+      },
+      "heat": 0.794,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
       "id": "hf:paper:2612.21728",
       "src": "hf",
       "source": "Hugging Face",
@@ -117,7 +117,7 @@
         "up": 42,
         "comments": 1
       },
-      "heat": 0.731,
+      "heat": 0.726,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "url": "https://news.ycombinator.com/item?id=50899404",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
-        "up": 729,
-        "comments": 331
+        "up": 740,
+        "comments": 337
       },
-      "heat": 0.668,
+      "heat": 0.678,
       "publishedAt": "2026-12-15T00:41:50.000Z"
     },
     {
@@ -148,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=50893169",
       "link": "https://gemini.google/overview/agent/",
       "metric": {
-        "up": 580,
-        "comments": 276
+        "up": 581,
+        "comments": 284
       },
-      "heat": 0.544,
+      "heat": 0.551,
       "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
@@ -166,10 +166,27 @@
       "link": "",
       "metric": {
         "stars": 1689,
-        "total": 14885
+        "total": 14962
       },
       "heat": 0.53,
-      "publishedAt": "2026-12-15T13:47:42.055Z"
+      "publishedAt": "2026-12-15T14:17:41.992Z"
+    },
+    {
+      "id": "hn:50894420",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "titleZh": "当AI开始审视人文社科领域的研究论文",
+      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
+      "url": "https://news.ycombinator.com/item?id=50894420",
+      "link": "https://twitter.com/paulg/status/2132515722815316160",
+      "metric": {
+        "up": 246,
+        "comments": 361
+      },
+      "heat": 0.464,
+      "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
       "id": "hf:paper:2612.20551",
@@ -185,7 +202,7 @@
         "up": 26,
         "comments": 1
       },
-      "heat": 0.452,
+      "heat": 0.45,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -205,21 +222,21 @@
       "publishedAt": "2026-12-15T04:56:22.000Z"
     },
     {
-      "id": "hn:50894420",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "titleZh": "当AI开始审视人文社科领域的研究论文",
-      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
-      "url": "https://news.ycombinator.com/item?id=50894420",
-      "link": "https://twitter.com/paulg/status/2132515722815316160",
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "link": "",
       "metric": {
-        "up": 235,
-        "comments": 346
+        "likes": 1162,
+        "trend": 840
       },
-      "heat": 0.445,
-      "publishedAt": "2026-12-14T18:25:33.000Z"
+      "heat": 0.363,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "hf:paper:2612.22942",
@@ -235,25 +252,8 @@
         "up": 21,
         "comments": 1
       },
-      "heat": 0.365,
+      "heat": 0.363,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "Ideogram-4.6-dev 发布",
-      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "link": "",
-      "metric": {
-        "likes": 1161,
-        "trend": 839
-      },
-      "heat": 0.365,
-      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "hn:50892409",
@@ -266,10 +266,10 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 506,
+        "up": 510,
         "comments": 110
       },
-      "heat": 0.349,
+      "heat": 0.35,
       "publishedAt": "2026-12-14T16:32:17.000Z"
     },
     {
@@ -284,10 +284,10 @@
       "link": "",
       "metric": {
         "stars": 970,
-        "total": 40857
+        "total": 40871
       },
       "heat": 0.304,
-      "publishedAt": "2026-12-15T13:47:42.055Z"
+      "publishedAt": "2026-12-15T14:17:41.992Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -301,10 +301,10 @@
       "link": "",
       "metric": {
         "stars": 904,
-        "total": 347796
+        "total": 347833
       },
       "heat": 0.284,
-      "publishedAt": "2026-12-15T13:47:42.055Z"
+      "publishedAt": "2026-12-15T14:17:41.992Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -317,8 +317,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 807,
-        "trend": 640
+        "likes": 809,
+        "trend": 642
       },
       "heat": 0.278,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -353,7 +353,7 @@
         "likes": 1549,
         "trend": 616
       },
-      "heat": 0.268,
+      "heat": 0.266,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -416,10 +416,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272676
+        "total": 272701
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-15T13:47:42.055Z"
+      "publishedAt": "2026-12-15T14:17:41.992Z"
     },
     {
       "id": "hf:paper:2612.20721",
@@ -435,7 +435,7 @@
         "up": 11,
         "comments": 1
       },
-      "heat": 0.191,
+      "heat": 0.19,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -450,10 +450,10 @@
       "link": "",
       "metric": {
         "stars": 589,
-        "total": 338197
+        "total": 338218
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-15T13:47:42.055Z"
+      "publishedAt": "2026-12-15T14:17:41.992Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -469,7 +469,7 @@
         "likes": 529,
         "trend": 426
       },
-      "heat": 0.185,
+      "heat": 0.184,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -486,7 +486,7 @@
         "up": 10,
         "comments": 1
       },
-      "heat": 0.174,
+      "heat": 0.173,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -503,7 +503,7 @@
         "up": 10,
         "comments": 1
       },
-      "heat": 0.174,
+      "heat": 0.173,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -518,27 +518,10 @@
       "link": "",
       "metric": {
         "likes": 1070,
-        "trend": 363
+        "trend": 357
       },
-      "heat": 0.158,
+      "heat": 0.154,
       "publishedAt": "2026-12-04T16:26:20.000Z"
-    },
-    {
-      "id": "hn:50890044",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-      "titleZh": "DeepSeek v4.1 Flash 使用体验分享",
-      "why": "网友讨论该模型在持续使用一小时后的具体表现与实际反馈。",
-      "url": "https://news.ycombinator.com/item?id=50890044",
-      "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "metric": {
-        "up": 179,
-        "comments": 72
-      },
-      "heat": 0.155,
-      "publishedAt": "2026-12-14T13:59:18.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -551,8 +534,8 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 554,
-        "trend": 315
+        "likes": 555,
+        "trend": 316
       },
       "heat": 0.137,
       "publishedAt": "2026-12-07T16:20:48.000Z"
@@ -568,8 +551,8 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 403,
-        "trend": 308
+        "likes": 405,
+        "trend": 310
       },
       "heat": 0.134,
       "publishedAt": "2026-12-09T21:59:57.000Z"
@@ -602,10 +585,10 @@
       "link": "",
       "metric": {
         "stars": 321,
-        "total": 49323
+        "total": 49326
       },
       "heat": 0.101,
-      "publishedAt": "2026-12-15T13:47:42.055Z"
+      "publishedAt": "2026-12-15T14:17:41.992Z"
     },
     {
       "id": "hn:50899739",
@@ -619,9 +602,9 @@
       "link": "https://nu-mcp.nubank.com.br/?lang=en",
       "metric": {
         "up": 102,
-        "comments": 41
+        "comments": 46
       },
-      "heat": 0.088,
+      "heat": 0.093,
       "publishedAt": "2026-12-15T01:24:02.000Z"
     },
     {
@@ -635,10 +618,10 @@
       "url": "https://news.ycombinator.com/item?id=50891904",
       "link": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
       "metric": {
-        "up": 133,
+        "up": 135,
         "comments": 24
       },
-      "heat": 0.087,
+      "heat": 0.088,
       "publishedAt": "2026-12-14T16:01:18.000Z"
     },
     {
@@ -668,7 +651,7 @@
       "url": "https://news.ycombinator.com/item?id=50891739",
       "link": "",
       "metric": {
-        "up": 72,
+        "up": 73,
         "comments": 43
       },
       "heat": 0.076,
@@ -689,6 +672,22 @@
       },
       "heat": 0.073,
       "publishedAt": "2026-12-15T07:41:10.000Z"
+    },
+    {
+      "id": "v2ex:1264687",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "发现 gpt-plus 不经蹬，蹬一会就没有额度了？",
+      "titleZh": "ChatGPT Plus 额度不够用怎么办？",
+      "why": "用户讨论 ChatGPT Plus 的使用限制，寻求更高频率或更稳定的替代方案。",
+      "url": "https://www.v2ex.com/t/1264687",
+      "link": "",
+      "metric": {
+        "comments": 8
+      },
+      "heat": 0.065,
+      "publishedAt": "2026-12-14T14:45:34.000Z"
     }
   ],
   "homeCount": 5

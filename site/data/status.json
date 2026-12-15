@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:47:42.055Z",
+  "updatedAt": "2026-12-15T14:17:41.992Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
@@ -85,14 +85,14 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-15T13:47:42.055Z"
+      "fetchedAt": "2026-12-15T14:17:41.992Z"
     },
     "Google": {
       "name": "Google（Gemini）",
       "page": "https://aistudio.google.com/status",
       "items": [],
       "filtered": true,
-      "fetchedAt": "2026-12-15T13:47:42.055Z"
+      "fetchedAt": "2026-12-15T14:17:41.992Z"
     },
     "OpenAI": {
       "name": "OpenAI 状态页",
@@ -101,8 +101,8 @@
         {
           "title": "Elevated errors with Responses API background mode",
           "url": "https://status.openai.com/incidents/01M9WHGEF3X6GW7EP189WBZ7A3",
-          "publishedAt": "2026-12-15T10:52:01.000Z",
-          "resolved": false
+          "publishedAt": "2026-12-15T13:48:25.000Z",
+          "resolved": true
         },
         {
           "title": "Elevated error rates across ChatGPT, Codex",
@@ -250,7 +250,7 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-15T13:47:42.055Z"
+      "fetchedAt": "2026-12-15T14:17:41.992Z"
     }
   }
 }
