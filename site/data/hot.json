@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T21:17:41.911Z",
+  "updatedAt": "2026-12-15T21:47:42.599Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 11
+      "count": 13
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50899404",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
-        "up": 885,
-        "comments": 414
+        "up": 889,
+        "comments": 416
       },
       "heat": 1,
       "publishedAt": "2026-12-15T00:41:50.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3188,
-        "total": 106501
+        "total": 106534
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T21:17:41.911Z"
+      "publishedAt": "2026-12-15T21:47:42.599Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2789,
-        "trend": 2448
+        "likes": 2792,
+        "trend": 2451
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -97,10 +97,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9890,
-        "trend": 1786
+        "likes": 9899,
+        "trend": 1785
       },
-      "heat": 0.73,
+      "heat": 0.728,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -117,7 +117,7 @@
         "up": 43,
         "comments": 1
       },
-      "heat": 0.703,
+      "heat": 0.702,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1689,
-        "total": 15732
+        "total": 15777
       },
       "heat": 0.53,
-      "publishedAt": "2026-12-15T21:17:41.911Z"
+      "publishedAt": "2026-12-15T21:47:42.599Z"
     },
     {
       "id": "v2ex:1264816",
@@ -198,11 +198,28 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1185,
+        "likes": 1187,
         "trend": 855
       },
       "heat": 0.349,
       "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "hf:paper:2612.21487",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "titleZh": "新研究提出从错误尝试中提升大模型推理能力",
+      "why": "研究者探讨如何通过分析测试时推理产生的错误路径，优化模型的思维链效果。",
+      "url": "https://huggingface.co/papers/2612.21487",
+      "link": "",
+      "metric": {
+        "up": 20,
+        "comments": 2
+      },
+      "heat": 0.326,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "github:mksglu/context-mode",
@@ -216,27 +233,10 @@
       "link": "",
       "metric": {
         "stars": 970,
-        "total": 41084
+        "total": 41097
       },
       "heat": 0.304,
-      "publishedAt": "2026-12-15T21:17:41.911Z"
-    },
-    {
-      "id": "hf:paper:2612.21487",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
-      "titleZh": "新研究提出从错误尝试中提升大模型推理能力",
-      "why": "研究者探讨如何通过分析测试时推理产生的错误路径，优化模型的思维链效果。",
-      "url": "https://huggingface.co/papers/2612.21487",
-      "link": "",
-      "metric": {
-        "up": 18,
-        "comments": 2
-      },
-      "heat": 0.294,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "publishedAt": "2026-12-15T21:47:42.599Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -250,27 +250,10 @@
       "link": "",
       "metric": {
         "stars": 904,
-        "total": 348149
+        "total": 348167
       },
       "heat": 0.284,
-      "publishedAt": "2026-12-15T21:17:41.911Z"
-    },
-    {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 840,
-        "trend": 661
-      },
-      "heat": 0.27,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
+      "publishedAt": "2026-12-15T21:47:42.599Z"
     },
     {
       "id": "hf:paper:2612.21970",
@@ -283,11 +266,28 @@
       "url": "https://huggingface.co/papers/2612.21970",
       "link": "",
       "metric": {
-        "up": 16,
+        "up": 17,
         "comments": 1
       },
-      "heat": 0.261,
+      "heat": 0.277,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 843,
+        "trend": 663
+      },
+      "heat": 0.271,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -300,8 +300,8 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1569,
-        "trend": 624
+        "likes": 1570,
+        "trend": 625
       },
       "heat": 0.255,
       "publishedAt": "2026-12-08T01:40:01.000Z"
@@ -371,6 +371,23 @@
       "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
+      "id": "hn:50905666",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Go Contributions in the LLM Era",
+      "titleZh": "LLM 时代下的 Go 语言贡献情况",
+      "why": "探讨AI工具普及后，开发者使用Go语言进行开源贡献和编程的变化。",
+      "url": "https://news.ycombinator.com/item?id=50905666",
+      "link": "https://go.dev/blog/llm-era",
+      "metric": {
+        "up": 243,
+        "comments": 66
+      },
+      "heat": 0.218,
+      "publishedAt": "2026-12-15T14:53:47.000Z"
+    },
+    {
       "id": "github:nousresearch/hermes-agent",
       "src": "github",
       "source": "GitHub 趋势",
@@ -382,27 +399,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272939
+        "total": 272946
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-15T21:17:41.911Z"
-    },
-    {
-      "id": "hn:50905666",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Go Contributions in the LLM Era",
-      "titleZh": "LLM 时代下的 Go 语言贡献情况",
-      "why": "探讨AI工具普及后，开发者使用Go语言进行开源贡献和编程的变化。",
-      "url": "https://news.ycombinator.com/item?id=50905666",
-      "link": "https://go.dev/blog/llm-era",
-      "metric": {
-        "up": 227,
-        "comments": 53
-      },
-      "heat": 0.194,
-      "publishedAt": "2026-12-15T14:53:47.000Z"
+      "publishedAt": "2026-12-15T21:47:42.599Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -416,10 +416,10 @@
       "link": "",
       "metric": {
         "stars": 589,
-        "total": 338438
+        "total": 338446
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-15T21:17:41.911Z"
+      "publishedAt": "2026-12-15T21:47:42.599Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -432,10 +432,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 544,
-        "trend": 433
+        "likes": 553,
+        "trend": 436
       },
-      "heat": 0.177,
+      "heat": 0.178,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -449,11 +449,28 @@
       "url": "https://news.ycombinator.com/item?id=50906936",
       "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "metric": {
-        "up": 119,
-        "comments": 81
+        "up": 124,
+        "comments": 85
       },
-      "heat": 0.164,
+      "heat": 0.171,
       "publishedAt": "2026-12-15T16:30:49.000Z"
+    },
+    {
+      "id": "hn:50906767",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "titleZh": "Anthropic 与 OpenAI SDK 导致 Go 二进制文件暴增 75M…",
+      "why": "开发者讨论 AI 开发工具包在 Go 语言中引发的体积膨胀问题。",
+      "url": "https://news.ycombinator.com/item?id=50906767",
+      "link": "https://jo3-l.dev/posts/chonky-sdk/",
+      "metric": {
+        "up": 125,
+        "comments": 62
+      },
+      "heat": 0.145,
+      "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
       "id": "hn:50899739",
@@ -467,44 +484,27 @@
       "link": "https://nu-mcp.nubank.com.br/?lang=en",
       "metric": {
         "up": 120,
-        "comments": 58
+        "comments": 59
       },
       "heat": 0.138,
       "publishedAt": "2026-12-15T01:24:02.000Z"
     },
     {
-      "id": "hn:50906767",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "titleZh": "Anthropic 与 OpenAI SDK 导致 Go 二进制文件暴增 75M…",
-      "why": "开发者讨论 AI 开发工具包在 Go 语言中引发的体积膨胀问题。",
-      "url": "https://news.ycombinator.com/item?id=50906767",
-      "link": "https://jo3-l.dev/posts/chonky-sdk/",
-      "metric": {
-        "up": 121,
-        "comments": 54
-      },
-      "heat": 0.134,
-      "publishedAt": "2026-12-15T16:19:24.000Z"
-    },
-    {
-      "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
+      "id": "hf:paper:2612.21946",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "model",
-      "title": "CohereLabs/cohere-transcribe-2.0（automatic-speech-recognition）",
-      "titleZh": "CohereLabs 推出语音转录模型 2.0",
-      "why": "CohereLabs 发布的高效自动语音识别模型，社区下载量很高。",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "kind": "paper",
+      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+      "titleZh": "SWE-Quant：量化金融领域的代码智能体评测基准",
+      "why": "研究者发布新基准，专门测试代码智能体处理量化金融任务时的准确性。",
+      "url": "https://huggingface.co/papers/2612.21946",
       "link": "",
       "metric": {
-        "likes": 1080,
-        "trend": 318
+        "up": 8,
+        "comments": 1
       },
-      "heat": 0.13,
-      "publishedAt": "2026-12-04T16:26:20.000Z"
+      "heat": 0.131,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
@@ -517,10 +517,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 423,
-        "trend": 317
+        "likes": 428,
+        "trend": 318
       },
-      "heat": 0.129,
+      "heat": 0.13,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -534,28 +534,28 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 466,
-        "trend": 317
+        "likes": 471,
+        "trend": 318
       },
-      "heat": 0.129,
+      "heat": 0.13,
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
-      "id": "hf:model:google/magenta-realtime-3",
+      "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "google/magenta-realtime-3（audio-to-audio）",
-      "titleZh": "Google Magenta-realtime-3 发布",
-      "why": "谷歌推出的音频处理模型，支持实时音频转换。",
-      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "title": "CohereLabs/cohere-transcribe-2.0（automatic-speech-recognition）",
+      "titleZh": "CohereLabs 推出语音转录模型 2.0",
+      "why": "CohereLabs 发布的高效自动语音识别模型，社区下载量很高。",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 566,
-        "trend": 303
+        "likes": 1080,
+        "trend": 313
       },
-      "heat": 0.124,
-      "publishedAt": "2026-12-07T16:20:48.000Z"
+      "heat": 0.128,
+      "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
       "id": "hn:50905922",
@@ -568,10 +568,10 @@
       "url": "https://news.ycombinator.com/item?id=50905922",
       "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
       "metric": {
-        "up": 77,
-        "comments": 48
+        "up": 79,
+        "comments": 49
       },
-      "heat": 0.101,
+      "heat": 0.103,
       "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
@@ -618,10 +618,10 @@
       "link": "",
       "metric": {
         "stars": 232,
-        "total": 9111
+        "total": 9122
       },
       "heat": 0.073,
-      "publishedAt": "2026-12-15T21:17:41.911Z"
+      "publishedAt": "2026-12-15T21:47:42.599Z"
     },
     {
       "id": "v2ex:1264886",
@@ -650,10 +650,10 @@
       "url": "https://news.ycombinator.com/item?id=50903238",
       "link": "",
       "metric": {
-        "up": 33,
-        "comments": 29
+        "up": 34,
+        "comments": 30
       },
-      "heat": 0.053,
+      "heat": 0.055,
       "publishedAt": "2026-12-15T10:40:41.000Z"
     },
     {
@@ -668,10 +668,10 @@
       "link": "",
       "metric": {
         "stars": 109,
-        "total": 49418
+        "total": 49423
       },
       "heat": 0.034,
-      "publishedAt": "2026-12-15T21:17:41.911Z"
+      "publishedAt": "2026-12-15T21:47:42.599Z"
     },
     {
       "id": "v2ex:1264942",
