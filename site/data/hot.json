@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T14:47:38.801Z",
+  "updatedAt": "2026-12-15T15:17:43.393Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 14
+      "count": 13
     },
     "v2ex": {
       "ok": true,
@@ -15,26 +15,26 @@
     },
     "hf": {
       "ok": true,
-      "count": 41
+      "count": 42
     }
   },
   "items": [
     {
-      "id": "hn:50890747",
+      "id": "hn:50899404",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "titleZh": "如何缓解对AI发展的焦虑感？",
-      "why": "AI浪潮下行业变革迅速，网友们正在热议如何面对就业市场的不确定性和技术焦虑。",
-      "url": "https://news.ycombinator.com/item?id=50890747",
-      "link": "",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "titleZh": "GPT-6.3 Astra 在视频生成与 3D 建模方面表现卓越",
+      "why": "网友热议新模型在多模态生成任务中的强大处理能力。",
+      "url": "https://news.ycombinator.com/item?id=50899404",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
-        "up": 647,
-        "comments": 723
+        "up": 777,
+        "comments": 361
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T14:50:12.000Z"
+      "publishedAt": "2026-12-15T00:41:50.000Z"
     },
     {
       "id": "github:heygen-com/hyperframes",
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3188,
-        "total": 106033
+        "total": 106076
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T14:47:38.801Z"
+      "publishedAt": "2026-12-15T15:17:43.393Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2623,
-        "trend": 2322
+        "likes": 2642,
+        "trend": 2338
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,27 @@
       "url": "https://www.v2ex.com/t/1264800",
       "link": "",
       "metric": {
-        "comments": 83
+        "comments": 84
       },
-      "heat": 0.79,
+      "heat": 0.792,
       "publishedAt": "2026-12-15T03:56:24.000Z"
+    },
+    {
+      "id": "hn:50893169",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Agent",
+      "titleZh": "Google Gemini Agent 功能引发热议",
+      "why": "网友讨论 Gemini Agent 在自动化任务执行和智能交互方面的最新潜力与表现。",
+      "url": "https://news.ycombinator.com/item?id=50893169",
+      "link": "https://gemini.google/overview/agent/",
+      "metric": {
+        "up": 592,
+        "comments": 293
+      },
+      "heat": 0.786,
+      "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -97,10 +114,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9812,
-        "trend": 1831
+        "likes": 9819,
+        "trend": 1828
       },
-      "heat": 0.789,
+      "heat": 0.782,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -117,42 +134,25 @@
         "up": 42,
         "comments": 1
       },
-      "heat": 0.724,
+      "heat": 0.719,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
-      "id": "hn:50899404",
+      "id": "hn:50894420",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "titleZh": "GPT-6.3 Astra 在视频生成与 3D 建模方面表现卓越",
-      "why": "网友热议新模型在多模态生成任务中的强大处理能力。",
-      "url": "https://news.ycombinator.com/item?id=50899404",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "titleZh": "当AI开始审视人文社科领域的研究论文",
+      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
+      "url": "https://news.ycombinator.com/item?id=50894420",
+      "link": "https://twitter.com/paulg/status/2132515722815316160",
       "metric": {
-        "up": 761,
-        "comments": 352
+        "up": 262,
+        "comments": 396
       },
-      "heat": 0.7,
-      "publishedAt": "2026-12-15T00:41:50.000Z"
-    },
-    {
-      "id": "hn:50893169",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Agent",
-      "titleZh": "Google Gemini Agent 功能引发热议",
-      "why": "网友讨论 Gemini Agent 在自动化任务执行和智能交互方面的最新潜力与表现。",
-      "url": "https://news.ycombinator.com/item?id=50893169",
-      "link": "https://gemini.google/overview/agent/",
-      "metric": {
-        "up": 585,
-        "comments": 288
-      },
-      "heat": 0.555,
-      "publishedAt": "2026-12-14T17:12:31.000Z"
+      "heat": 0.703,
+      "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -166,27 +166,43 @@
       "link": "",
       "metric": {
         "stars": 1689,
-        "total": 15022
+        "total": 15089
       },
       "heat": 0.53,
-      "publishedAt": "2026-12-15T14:47:38.801Z"
+      "publishedAt": "2026-12-15T15:17:43.393Z"
     },
     {
-      "id": "hn:50894420",
+      "id": "hn:50892409",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "titleZh": "当AI开始审视人文社科领域的研究论文",
-      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
-      "url": "https://news.ycombinator.com/item?id=50894420",
-      "link": "https://twitter.com/paulg/status/2132515722815316160",
+      "title": "Tell Congress: No ID Checks for Open Models",
+      "titleZh": "OSAI呼吁反对开源模型实名认证",
+      "why": "OSAI组织正推动抵制针对开源AI模型开发者的身份核验要求。",
+      "url": "https://news.ycombinator.com/item?id=50892409",
+      "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 256,
-        "comments": 377
+        "up": 520,
+        "comments": 112
       },
-      "heat": 0.483,
-      "publishedAt": "2026-12-14T18:25:33.000Z"
+      "heat": 0.496,
+      "publishedAt": "2026-12-14T16:32:17.000Z"
+    },
+    {
+      "id": "v2ex:1264816",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "让 6.3astra 尝试还原被打马赛克的内容，耗时 3 分钟",
+      "titleZh": "测试 Gemini 1.5 Pro 还原图片马赛克内容",
+      "why": "网友实测模型处理受损图片的能力，引发对 AI 视觉识别边界的讨论。",
+      "url": "https://www.v2ex.com/t/1264816",
+      "link": "",
+      "metric": {
+        "comments": 58
+      },
+      "heat": 0.464,
+      "publishedAt": "2026-12-15T04:56:22.000Z"
     },
     {
       "id": "hf:paper:2612.20551",
@@ -202,41 +218,8 @@
         "up": 26,
         "comments": 1
       },
-      "heat": 0.448,
+      "heat": 0.445,
       "publishedAt": "2026-12-12T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1264816",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "让 6.3astra 尝试还原被打马赛克的内容，耗时 3 分钟",
-      "titleZh": "测试 Gemini 1.5 Pro 还原图片马赛克内容",
-      "why": "网友实测模型处理受损图片的能力，引发对 AI 视觉识别边界的讨论。",
-      "url": "https://www.v2ex.com/t/1264816",
-      "link": "",
-      "metric": {
-        "comments": 55
-      },
-      "heat": 0.444,
-      "publishedAt": "2026-12-15T04:56:22.000Z"
-    },
-    {
-      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "Ideogram-4.6-dev 发布",
-      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "link": "",
-      "metric": {
-        "likes": 1162,
-        "trend": 840
-      },
-      "heat": 0.362,
-      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "hf:paper:2612.22942",
@@ -249,28 +232,28 @@
       "url": "https://huggingface.co/papers/2612.22942",
       "link": "",
       "metric": {
-        "up": 21,
+        "up": 22,
         "comments": 1
       },
-      "heat": 0.362,
+      "heat": 0.376,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
-      "id": "hn:50892409",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell Congress: No ID Checks for Open Models",
-      "titleZh": "OSAI呼吁反对开源模型实名认证",
-      "why": "OSAI组织正推动抵制针对开源AI模型开发者的身份核验要求。",
-      "url": "https://news.ycombinator.com/item?id=50892409",
-      "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "link": "",
       "metric": {
-        "up": 515,
-        "comments": 111
+        "likes": 1164,
+        "trend": 841
       },
-      "heat": 0.352,
-      "publishedAt": "2026-12-14T16:32:17.000Z"
+      "heat": 0.36,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "github:mksglu/context-mode",
@@ -284,10 +267,10 @@
       "link": "",
       "metric": {
         "stars": 970,
-        "total": 40883
+        "total": 40902
       },
       "heat": 0.304,
-      "publishedAt": "2026-12-15T14:47:38.801Z"
+      "publishedAt": "2026-12-15T15:17:43.393Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -301,10 +284,10 @@
       "link": "",
       "metric": {
         "stars": 904,
-        "total": 347860
+        "total": 347894
       },
       "heat": 0.284,
-      "publishedAt": "2026-12-15T14:47:38.801Z"
+      "publishedAt": "2026-12-15T15:17:43.393Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -317,11 +300,28 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 811,
-        "trend": 643
+        "likes": 813,
+        "trend": 644
       },
-      "heat": 0.277,
+      "heat": 0.275,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.22396",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "titleZh": "HiDream Video：专注物理规律与交互的视频生成模型",
+      "why": "该模型系列旨在提升视频生成的物理真实感与因果逻辑，是视频生成领域的最新进展。",
+      "url": "https://huggingface.co/papers/2612.22396",
+      "link": "",
+      "metric": {
+        "up": 16,
+        "comments": 1
+      },
+      "heat": 0.274,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "v2ex:1264557",
@@ -336,7 +336,7 @@
       "metric": {
         "comments": 33
       },
-      "heat": 0.266,
+      "heat": 0.264,
       "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
@@ -353,8 +353,24 @@
         "likes": 1549,
         "trend": 616
       },
-      "heat": 0.265,
+      "heat": 0.263,
       "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "v2ex:1264742",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有人试用 OpenAI Skydive 吗？言出法随！贾维斯时代！就是太太太费额度了",
+      "titleZh": "体验 OpenAI Skydive：响应神速但极其耗费额度",
+      "why": "用户反馈新功能带来类贾维斯的交互体验，但调用成本过高引发讨论。",
+      "url": "https://www.v2ex.com/t/1264742",
+      "link": "",
+      "metric": {
+        "comments": 31
+      },
+      "heat": 0.248,
+      "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
       "id": "v2ex:1264711",
@@ -369,24 +385,8 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.25,
+      "heat": 0.248,
       "publishedAt": "2026-12-14T23:49:23.000Z"
-    },
-    {
-      "id": "v2ex:1264742",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有人试用 OpenAI Skydive 吗？言出法随！贾维斯时代！就是太太太费额度了",
-      "titleZh": "体验 OpenAI Skydive：响应神速但极其耗费额度",
-      "why": "用户反馈新功能带来类贾维斯的交互体验，但调用成本过高引发讨论。",
-      "url": "https://www.v2ex.com/t/1264742",
-      "link": "",
-      "metric": {
-        "comments": 30
-      },
-      "heat": 0.242,
-      "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
       "id": "v2ex:1264420",
@@ -401,7 +401,7 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.242,
+      "heat": 0.24,
       "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
@@ -416,10 +416,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272717
+        "total": 272736
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-15T14:47:38.801Z"
+      "publishedAt": "2026-12-15T15:17:43.393Z"
     },
     {
       "id": "hf:paper:2612.20721",
@@ -435,7 +435,7 @@
         "up": 11,
         "comments": 1
       },
-      "heat": 0.189,
+      "heat": 0.188,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -452,7 +452,7 @@
         "up": 11,
         "comments": 1
       },
-      "heat": 0.189,
+      "heat": 0.188,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -467,10 +467,10 @@
       "link": "",
       "metric": {
         "stars": 589,
-        "total": 338235
+        "total": 338249
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-15T14:47:38.801Z"
+      "publishedAt": "2026-12-15T15:17:43.393Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -483,10 +483,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 530,
-        "trend": 427
+        "likes": 532,
+        "trend": 429
       },
-      "heat": 0.184,
+      "heat": 0.183,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -503,7 +503,7 @@
         "up": 10,
         "comments": 1
       },
-      "heat": 0.172,
+      "heat": 0.171,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -518,10 +518,27 @@
       "link": "",
       "metric": {
         "likes": 1070,
-        "trend": 352
+        "trend": 345
       },
-      "heat": 0.152,
+      "heat": 0.148,
       "publishedAt": "2026-12-04T16:26:20.000Z"
+    },
+    {
+      "id": "hn:50899739",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "titleZh": "Nubank 将为 AI Agent 提供 MCP 服务器支持",
+      "why": "Nubank 成为首家通过 MCP 协议将银行数据接入 AI Agent 的金融机构，引发讨论。",
+      "url": "https://news.ycombinator.com/item?id=50899739",
+      "link": "https://nu-mcp.nubank.com.br/?lang=en",
+      "metric": {
+        "up": 104,
+        "comments": 52
+      },
+      "heat": 0.139,
+      "publishedAt": "2026-12-15T01:24:02.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -537,25 +554,42 @@
         "likes": 555,
         "trend": 316
       },
-      "heat": 0.136,
+      "heat": 0.135,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
-      "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "thinkingmachines/Inkling-2-Mini-Base（image-text-to-text）",
-      "titleZh": "Inkling-2-Mini-Base 多模态模型",
-      "why": "Thinking Machines 推出的轻量级图文处理模型。",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "id": "hn:50891904",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "LLM Memory Calculator",
+      "titleZh": "LLM Memory Calculator：大模型显存需求在线计算工具",
+      "why": "开发者发布的实用在线工具，能根据模型参数量和量化精度快速估算所需显存。",
+      "url": "https://news.ycombinator.com/item?id=50891904",
+      "link": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "metric": {
+        "up": 141,
+        "comments": 25
+      },
+      "heat": 0.127,
+      "publishedAt": "2026-12-14T16:01:18.000Z"
+    },
+    {
+      "id": "hn:50891739",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "titleZh": "AgentJam：让 AI Agent 之间实现互联、通信与交易",
+      "why": "开发者推出新平台，旨在解决 AI Agent 各自为战的问题，实现跨代理协作。",
+      "url": "https://news.ycombinator.com/item?id=50891739",
       "link": "",
       "metric": {
-        "likes": 405,
-        "trend": 310
+        "up": 75,
+        "comments": 43
       },
-      "heat": 0.134,
-      "publishedAt": "2026-12-09T21:59:57.000Z"
+      "heat": 0.107,
+      "publishedAt": "2026-12-14T15:50:47.000Z"
     },
     {
       "id": "v2ex:1264653",
@@ -570,7 +604,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.105,
+      "heat": 0.104,
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
@@ -585,44 +619,27 @@
       "link": "",
       "metric": {
         "stars": 321,
-        "total": 49330
+        "total": 49337
       },
       "heat": 0.101,
-      "publishedAt": "2026-12-15T14:47:38.801Z"
+      "publishedAt": "2026-12-15T15:17:43.393Z"
     },
     {
-      "id": "hn:50899739",
+      "id": "hn:50893372",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "titleZh": "Nubank 将为 AI Agent 提供 MCP 服务器支持",
-      "why": "Nubank 成为首家通过 MCP 协议将银行数据接入 AI Agent 的金融机构，引发讨论。",
-      "url": "https://news.ycombinator.com/item?id=50899739",
-      "link": "https://nu-mcp.nubank.com.br/?lang=en",
+      "title": "3M open-weight models, and what's inside one",
+      "titleZh": "深度解析 3M 参数规模开源模型的内部架构",
+      "why": "该文详细拆解了超小参数模型的技术细节，引发开发者对轻量级 AI 的讨论。",
+      "url": "https://news.ycombinator.com/item?id=50893372",
+      "link": "https://ngrok.com/blog/open-weight-models",
       "metric": {
-        "up": 103,
-        "comments": 51
+        "up": 82,
+        "comments": 20
       },
-      "heat": 0.098,
-      "publishedAt": "2026-12-15T01:24:02.000Z"
-    },
-    {
-      "id": "hn:50891904",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "LLM Memory Calculator",
-      "titleZh": "LLM Memory Calculator：大模型显存需求在线计算工具",
-      "why": "开发者发布的实用在线工具，能根据模型参数量和量化精度快速估算所需显存。",
-      "url": "https://news.ycombinator.com/item?id=50891904",
-      "link": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-      "metric": {
-        "up": 139,
-        "comments": 25
-      },
-      "heat": 0.09,
-      "publishedAt": "2026-12-14T16:01:18.000Z"
+      "heat": 0.081,
+      "publishedAt": "2026-12-14T17:23:32.000Z"
     },
     {
       "id": "v2ex:1264770",
@@ -637,25 +654,8 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.081,
+      "heat": 0.08,
       "publishedAt": "2026-12-15T03:03:09.000Z"
-    },
-    {
-      "id": "hn:50891739",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-      "titleZh": "AgentJam：让 AI Agent 之间实现互联、通信与交易",
-      "why": "开发者推出新平台，旨在解决 AI Agent 各自为战的问题，实现跨代理协作。",
-      "url": "https://news.ycombinator.com/item?id=50891739",
-      "link": "",
-      "metric": {
-        "up": 74,
-        "comments": 43
-      },
-      "heat": 0.076,
-      "publishedAt": "2026-12-14T15:50:47.000Z"
     },
     {
       "id": "v2ex:1264886",
@@ -670,25 +670,25 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.073,
+      "heat": 0.072,
       "publishedAt": "2026-12-15T07:41:10.000Z"
     },
     {
-      "id": "hn:50893372",
+      "id": "hn:50897003",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "3M open-weight models, and what's inside one",
-      "titleZh": "深度解析 3M 参数规模开源模型的内部架构",
-      "why": "该文详细拆解了超小参数模型的技术细节，引发开发者对轻量级 AI 的讨论。",
-      "url": "https://news.ycombinator.com/item?id=50893372",
-      "link": "https://ngrok.com/blog/open-weight-models",
+      "title": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
+      "titleZh": "Anthropic 发布了晦涩难懂的 Lean 形式化验证证明",
+      "why": "社区正在讨论其模型生成的数学证明是否具有实际的可靠性和可读性。",
+      "url": "https://news.ycombinator.com/item?id=50897003",
+      "link": "https://math.mit.edu/~drew/alpoge-anon-claude/",
       "metric": {
-        "up": 81,
-        "comments": 20
+        "up": 36,
+        "comments": 23
       },
-      "heat": 0.058,
-      "publishedAt": "2026-12-14T17:23:32.000Z"
+      "heat": 0.055,
+      "publishedAt": "2026-12-14T20:58:22.000Z"
     }
   ],
   "homeCount": 5
