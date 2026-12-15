@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:47:45.735Z",
+  "updatedAt": "2026-12-15T20:17:46.280Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50899404",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
-        "up": 879,
-        "comments": 410
+        "up": 882,
+        "comments": 412
       },
       "heat": 1,
       "publishedAt": "2026-12-15T00:41:50.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3188,
-        "total": 106430
+        "total": 106456
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T19:47:45.735Z"
+      "publishedAt": "2026-12-15T20:17:46.280Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2742,
-        "trend": 2418
+        "likes": 2761,
+        "trend": 2426
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -97,10 +97,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9867,
-        "trend": 1798
+        "likes": 9877,
+        "trend": 1789
       },
-      "heat": 0.744,
+      "heat": 0.737,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -117,7 +117,7 @@
         "up": 43,
         "comments": 1
       },
-      "heat": 0.711,
+      "heat": 0.709,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1689,
-        "total": 15594
+        "total": 15639
       },
       "heat": 0.53,
-      "publishedAt": "2026-12-15T19:47:45.735Z"
+      "publishedAt": "2026-12-15T20:17:46.280Z"
     },
     {
       "id": "v2ex:1264816",
@@ -167,7 +167,7 @@
         "up": 26,
         "comments": 1
       },
-      "heat": 0.43,
+      "heat": 0.429,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -184,7 +184,7 @@
         "up": 25,
         "comments": 1
       },
-      "heat": 0.414,
+      "heat": 0.412,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -198,10 +198,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1177,
-        "trend": 853
+        "likes": 1179,
+        "trend": 854
       },
-      "heat": 0.353,
+      "heat": 0.352,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -216,10 +216,10 @@
       "link": "",
       "metric": {
         "stars": 970,
-        "total": 41061
+        "total": 41071
       },
       "heat": 0.304,
-      "publishedAt": "2026-12-15T19:47:45.735Z"
+      "publishedAt": "2026-12-15T20:17:46.280Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -233,10 +233,10 @@
       "link": "",
       "metric": {
         "stars": 904,
-        "total": 348089
+        "total": 348116
       },
       "heat": 0.284,
-      "publishedAt": "2026-12-15T19:47:45.735Z"
+      "publishedAt": "2026-12-15T20:17:46.280Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -249,10 +249,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 831,
-        "trend": 659
+        "likes": 834,
+        "trend": 660
       },
-      "heat": 0.273,
+      "heat": 0.272,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -266,10 +266,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1555,
-        "trend": 621
+        "likes": 1558,
+        "trend": 622
       },
-      "heat": 0.257,
+      "heat": 0.256,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -337,21 +337,21 @@
       "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
-      "id": "github:nousresearch/hermes-agent",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NousResearch/hermes-agent：The agent that grows with you",
-      "titleZh": "NousResearch开源hermes-agent",
-      "why": "知名模型厂商发布的可持续成长AI代理框架。",
-      "url": "https://github.com/NousResearch/hermes-agent",
+      "id": "hf:paper:2612.21487",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "titleZh": "新研究提出从错误尝试中提升大模型推理能力",
+      "why": "研究者探讨如何通过分析测试时推理产生的错误路径，优化模型的思维链效果。",
+      "url": "https://huggingface.co/papers/2612.21487",
       "link": "",
       "metric": {
-        "stars": 671,
-        "total": 272896
+        "up": 14,
+        "comments": 2
       },
-      "heat": 0.21,
-      "publishedAt": "2026-12-15T19:47:45.735Z"
+      "heat": 0.231,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.21970",
@@ -364,11 +364,28 @@
       "url": "https://huggingface.co/papers/2612.21970",
       "link": "",
       "metric": {
-        "up": 12,
+        "up": 13,
         "comments": 1
       },
-      "heat": 0.199,
+      "heat": 0.214,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "github:nousresearch/hermes-agent",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NousResearch/hermes-agent：The agent that grows with you",
+      "titleZh": "NousResearch开源hermes-agent",
+      "why": "知名模型厂商发布的可持续成长AI代理框架。",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "link": "",
+      "metric": {
+        "stars": 671,
+        "total": 272911
+      },
+      "heat": 0.21,
+      "publishedAt": "2026-12-15T20:17:46.280Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -382,10 +399,10 @@
       "link": "",
       "metric": {
         "stars": 589,
-        "total": 338409
+        "total": 338421
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-15T19:47:45.735Z"
+      "publishedAt": "2026-12-15T20:17:46.280Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -398,45 +415,11 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 535,
-        "trend": 432
+        "likes": 539,
+        "trend": 433
       },
-      "heat": 0.179,
+      "heat": 0.178,
       "publishedAt": "2026-12-07T18:55:29.000Z"
-    },
-    {
-      "id": "hf:paper:2612.21487",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
-      "titleZh": "新研究提出从错误尝试中提升大模型推理能力",
-      "why": "研究者探讨如何通过分析测试时推理产生的错误路径，优化模型的思维链效果。",
-      "url": "https://huggingface.co/papers/2612.21487",
-      "link": "",
-      "metric": {
-        "up": 10,
-        "comments": 2
-      },
-      "heat": 0.165,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50899739",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "titleZh": "Nubank 将为 AI Agent 提供 MCP 服务器支持",
-      "why": "Nubank 成为首家通过 MCP 协议将银行数据接入 AI Agent 的金融机构，引发讨论。",
-      "url": "https://news.ycombinator.com/item?id=50899739",
-      "link": "https://nu-mcp.nubank.com.br/?lang=en",
-      "metric": {
-        "up": 118,
-        "comments": 58
-      },
-      "heat": 0.138,
-      "publishedAt": "2026-12-15T01:24:02.000Z"
     },
     {
       "id": "hn:50905666",
@@ -449,10 +432,10 @@
       "url": "https://news.ycombinator.com/item?id=50905666",
       "link": "https://go.dev/blog/llm-era",
       "metric": {
-        "up": 162,
-        "comments": 35
+        "up": 187,
+        "comments": 40
       },
-      "heat": 0.137,
+      "heat": 0.157,
       "publishedAt": "2026-12-15T14:53:47.000Z"
     },
     {
@@ -466,11 +449,28 @@
       "url": "https://news.ycombinator.com/item?id=50906936",
       "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "metric": {
-        "up": 97,
-        "comments": 65
+        "up": 103,
+        "comments": 69
       },
-      "heat": 0.134,
+      "heat": 0.141,
       "publishedAt": "2026-12-15T16:30:49.000Z"
+    },
+    {
+      "id": "hn:50899739",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "titleZh": "Nubank 将为 AI Agent 提供 MCP 服务器支持",
+      "why": "Nubank 成为首家通过 MCP 协议将银行数据接入 AI Agent 的金融机构，引发讨论。",
+      "url": "https://news.ycombinator.com/item?id=50899739",
+      "link": "https://nu-mcp.nubank.com.br/?lang=en",
+      "metric": {
+        "up": 120,
+        "comments": 58
+      },
+      "heat": 0.138,
+      "publishedAt": "2026-12-15T01:24:02.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -483,8 +483,8 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1074,
-        "trend": 325
+        "likes": 1077,
+        "trend": 324
       },
       "heat": 0.134,
       "publishedAt": "2026-12-04T16:26:20.000Z"
@@ -500,7 +500,7 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 413,
+        "likes": 418,
         "trend": 317
       },
       "heat": 0.131,
@@ -517,8 +517,8 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 455,
-        "trend": 314
+        "likes": 459,
+        "trend": 315
       },
       "heat": 0.13,
       "publishedAt": "2026-12-10T13:37:26.000Z"
@@ -534,11 +534,28 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 558,
-        "trend": 312
+        "likes": 561,
+        "trend": 308
       },
-      "heat": 0.129,
+      "heat": 0.127,
       "publishedAt": "2026-12-07T16:20:48.000Z"
+    },
+    {
+      "id": "hn:50906767",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "titleZh": "Anthropic 与 OpenAI SDK 导致 Go 二进制文件暴增 75M…",
+      "why": "开发者讨论 AI 开发工具包在 Go 语言中引发的体积膨胀问题。",
+      "url": "https://news.ycombinator.com/item?id=50906767",
+      "link": "https://jo3-l.dev/posts/chonky-sdk/",
+      "metric": {
+        "up": 105,
+        "comments": 42
+      },
+      "heat": 0.111,
+      "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
       "id": "v2ex:1264653",
@@ -557,23 +574,6 @@
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
-      "id": "hn:50906767",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "titleZh": "Anthropic 与 OpenAI SDK 导致 Go 二进制文件暴增 75M…",
-      "why": "开发者讨论 AI 开发工具包在 Go 语言中引发的体积膨胀问题。",
-      "url": "https://news.ycombinator.com/item?id=50906767",
-      "link": "https://jo3-l.dev/posts/chonky-sdk/",
-      "metric": {
-        "up": 98,
-        "comments": 35
-      },
-      "heat": 0.099,
-      "publishedAt": "2026-12-15T16:19:24.000Z"
-    },
-    {
       "id": "hn:50905922",
       "src": "hn",
       "source": "Hacker News",
@@ -584,10 +584,10 @@
       "url": "https://news.ycombinator.com/item?id=50905922",
       "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
       "metric": {
-        "up": 69,
+        "up": 72,
         "comments": 40
       },
-      "heat": 0.088,
+      "heat": 0.089,
       "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
@@ -618,10 +618,10 @@
       "link": "",
       "metric": {
         "stars": 232,
-        "total": 9079
+        "total": 9092
       },
       "heat": 0.073,
-      "publishedAt": "2026-12-15T19:47:45.735Z"
+      "publishedAt": "2026-12-15T20:17:46.280Z"
     },
     {
       "id": "v2ex:1264886",
@@ -650,10 +650,10 @@
       "url": "https://news.ycombinator.com/item?id=50897003",
       "link": "https://math.mit.edu/~drew/alpoge-anon-claude/",
       "metric": {
-        "up": 36,
-        "comments": 26
+        "up": 37,
+        "comments": 27
       },
-      "heat": 0.052,
+      "heat": 0.053,
       "publishedAt": "2026-12-14T20:58:22.000Z"
     },
     {
@@ -668,9 +668,9 @@
       "link": "",
       "metric": {
         "up": 32,
-        "comments": 26
+        "comments": 28
       },
-      "heat": 0.049,
+      "heat": 0.052,
       "publishedAt": "2026-12-15T10:40:41.000Z"
     },
     {
@@ -685,10 +685,10 @@
       "link": "",
       "metric": {
         "stars": 109,
-        "total": 49401
+        "total": 49402
       },
       "heat": 0.034,
-      "publishedAt": "2026-12-15T19:47:45.735Z"
+      "publishedAt": "2026-12-15T20:17:46.280Z"
     }
   ],
   "homeCount": 5

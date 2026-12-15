@@ -2,6 +2,36 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "google-dev-blog:17068c1039fa",
+      "source": "google-dev-blog",
+      "sourceName": "Google Developers Blog",
+      "vendor": "Google",
+      "category": "feature",
+      "title": "Google AI Studio 新增应用发布与监控功能",
+      "summary": "Google AI Studio 推出三项更新以优化开发流程：用户现在可免费发布最多 10 个应用程序；集成内置 Firestore 数据库查看器，支持实时检查和编辑数据；引入自动发布的 App 分析工具，帮助开发者监控应用的实时流量。这些工具旨在简化从开发到上线后的数据管理与性能评估环节。",
+      "originalTitle": "Google AI Studio: Publish more, see your data, track usage",
+      "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+      "publishedAt": "2026-12-15T20:17:46.280Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
+      "id": "claude-code-releases:528bc4edaf11",
+      "source": "claude-code-releases",
+      "sourceName": "Claude Code Releases",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude Code v2.1.348 发布",
+      "summary": "Claude Code 更新至 v2.1.348，新增多项功能以提升开发效率。主要亮点包括：为 UserPromptSubmit 钩子添加输入附件支持、引入全屏模式下的文本选择与链接打开快捷键，以及新增 CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP 配置项用于自动恢复受损的配置文件。此外，新版本还针对 Windows 环境增加了误删主目录的保护检查，并修复了多项自动模式下的执行逻辑漏洞与网络连接问题。",
+      "originalTitle": "Claude Code v2.1.348",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "publishedAt": "2026-12-15T20:07:02.000Z",
+      "importance": 2,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "deepmind-blog:c89a305ded37",
       "source": "deepmind-blog",
       "sourceName": "Google DeepMind Blog",
