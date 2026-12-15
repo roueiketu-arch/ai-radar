@@ -150,6 +150,21 @@
       "dd": 1
     },
     {
+      "id": "claude-release-notes:December 15, 2026:cd8d0f023f31",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude API 现支持 MCP 消息追踪",
+      "summary": "Anthropic 宣布 Claude API 现支持为发送至 MCP 服务器的请求与通知（如 initialize、tools/list 和 tools/call）添加 OpenTelemetry 追踪信息。通过 Messages API 或 Managed Agents 会话中的 MCP 客户端 span，开发者可以更精确地监控和调试与 MCP 服务器的交互，方便进行分布式追踪。",
+      "originalTitle": "OpenTelemetry spans for MCP messages",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "status:26b0762bfaa5",
       "source": "status-openai",
       "sourceName": "OpenAI 状态页",
@@ -4602,9 +4617,9 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-15T20:47:46.538Z",
+  "updatedAt": "2026-12-15T21:17:41.911Z",
   "schema": 2,
   "since": "2026-10-16T16:00:00.000Z",
   "days": 60,
-  "total": 1003
+  "total": 1004
 }
