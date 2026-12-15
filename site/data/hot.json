@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-15T12:17:43.945Z",
+  "updatedAt": "2026-12-15T12:47:39.528Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 21
+      "count": 18
     },
     "v2ex": {
       "ok": true,
-      "count": 23
+      "count": 22
     },
     "github": {
       "ok": true,
@@ -20,21 +20,21 @@
   },
   "items": [
     {
-      "id": "hn:50889013",
+      "id": "hn:50890747",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "titleZh": "DeepSeek-v4.1-Flash-1214 模型发布",
-      "why": "DeepSeek发布的新版本模型引发社区关注，网友讨论其性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50889013",
-      "link": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "titleZh": "如何缓解对AI发展的焦虑感？",
+      "why": "AI浪潮下行业变革迅速，网友们正在热议如何面对就业市场的不确定性和技术焦虑。",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "link": "",
       "metric": {
-        "up": 2214,
-        "comments": 936
+        "up": 635,
+        "comments": 718
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T12:40:17.000Z"
+      "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
       "id": "github:heygen-com/hyperframes",
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3188,
-        "total": 105787
+        "total": 105850
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T12:17:43.945Z"
+      "publishedAt": "2026-12-15T12:47:39.528Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2535,
-        "trend": 2259
+        "likes": 2556,
+        "trend": 2269
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9763,
-        "trend": 1852
+        "likes": 9771,
+        "trend": 1849
       },
-      "heat": 0.82,
+      "heat": 0.815,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -117,8 +117,42 @@
         "up": 41,
         "comments": 1
       },
-      "heat": 0.726,
+      "heat": 0.723,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50899404",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "titleZh": "GPT-6.3 Astra 在视频生成与 3D 建模方面表现卓越",
+      "why": "网友热议新模型在多模态生成任务中的强大处理能力。",
+      "url": "https://news.ycombinator.com/item?id=50899404",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "metric": {
+        "up": 702,
+        "comments": 318
+      },
+      "heat": 0.646,
+      "publishedAt": "2026-12-15T00:41:50.000Z"
+    },
+    {
+      "id": "hn:50893169",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Agent",
+      "titleZh": "Google Gemini Agent 功能引发热议",
+      "why": "网友讨论 Gemini Agent 在自动化任务执行和智能交互方面的最新潜力与表现。",
+      "url": "https://news.ycombinator.com/item?id=50893169",
+      "link": "https://gemini.google/overview/agent/",
+      "metric": {
+        "up": 565,
+        "comments": 270
+      },
+      "heat": 0.534,
+      "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -132,27 +166,27 @@
       "link": "",
       "metric": {
         "stars": 1689,
-        "total": 14678
+        "total": 14750
       },
       "heat": 0.53,
-      "publishedAt": "2026-12-15T12:17:43.945Z"
+      "publishedAt": "2026-12-15T12:47:39.528Z"
     },
     {
-      "id": "hn:50890747",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "titleZh": "如何缓解对AI发展的焦虑感？",
-      "why": "AI浪潮下行业变革迅速，网友们正在热议如何面对就业市场的不确定性和技术焦虑。",
-      "url": "https://news.ycombinator.com/item?id=50890747",
+      "id": "hf:paper:2612.20551",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+      "titleZh": "SENS：通过需求导向合成实现 LLM 自我演进",
+      "why": "提出一种新方法，通过分析模型能力缺口并动态合成针对性训练数据，实现大模型的持续自我进化。",
+      "url": "https://huggingface.co/papers/2612.20551",
       "link": "",
       "metric": {
-        "up": 634,
-        "comments": 717
+        "up": 25,
+        "comments": 1
       },
-      "heat": 0.506,
-      "publishedAt": "2026-12-14T14:50:12.000Z"
+      "heat": 0.441,
+      "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
       "id": "v2ex:1264816",
@@ -171,21 +205,21 @@
       "publishedAt": "2026-12-15T04:56:22.000Z"
     },
     {
-      "id": "hf:paper:2612.20551",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
-      "titleZh": "SENS：通过需求导向合成实现 LLM 自我演进",
-      "why": "提出一种新方法，通过分析模型能力缺口并动态合成针对性训练数据，实现大模型的持续自我进化。",
-      "url": "https://huggingface.co/papers/2612.20551",
-      "link": "",
+      "id": "hn:50894420",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "titleZh": "当AI开始审视人文社科领域的研究论文",
+      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
+      "url": "https://news.ycombinator.com/item?id=50894420",
+      "link": "https://twitter.com/paulg/status/2132515722815316160",
       "metric": {
-        "up": 23,
-        "comments": 1
+        "up": 218,
+        "comments": 301
       },
-      "heat": 0.407,
-      "publishedAt": "2026-12-12T19:00:00.000Z"
+      "heat": 0.396,
+      "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -198,28 +232,45 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1146,
-        "trend": 834
+        "likes": 1153,
+        "trend": 835
       },
-      "heat": 0.369,
+      "heat": 0.368,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
-      "id": "hn:50899404",
+      "id": "hn:50892409",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "titleZh": "GPT-6.3 Astra 在视频生成与 3D 建模方面表现卓越",
-      "why": "网友热议新模型在多模态生成任务中的强大处理能力。",
-      "url": "https://news.ycombinator.com/item?id=50899404",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "title": "Tell Congress: No ID Checks for Open Models",
+      "titleZh": "OSAI呼吁反对开源模型实名认证",
+      "why": "OSAI组织正推动抵制针对开源AI模型开发者的身份核验要求。",
+      "url": "https://news.ycombinator.com/item?id=50892409",
+      "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 689,
-        "comments": 311
+        "up": 501,
+        "comments": 108
       },
-      "heat": 0.321,
-      "publishedAt": "2026-12-15T00:41:50.000Z"
+      "heat": 0.346,
+      "publishedAt": "2026-12-14T16:32:17.000Z"
+    },
+    {
+      "id": "hf:paper:2612.22942",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "titleZh": "TAM：将3D点跟踪器改造为机器人操作策略",
+      "why": "该研究提出一种新方法，通过重用预训练视频扩散模型来实现通用的机器人动作规划。",
+      "url": "https://huggingface.co/papers/2612.22942",
+      "link": "",
+      "metric": {
+        "up": 18,
+        "comments": 1
+      },
+      "heat": 0.317,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "github:mksglu/context-mode",
@@ -233,10 +284,10 @@
       "link": "",
       "metric": {
         "stars": 970,
-        "total": 40812
+        "total": 40823
       },
       "heat": 0.304,
-      "publishedAt": "2026-12-15T12:17:43.945Z"
+      "publishedAt": "2026-12-15T12:47:39.528Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -250,27 +301,10 @@
       "link": "",
       "metric": {
         "stars": 904,
-        "total": 347707
+        "total": 347731
       },
       "heat": 0.284,
-      "publishedAt": "2026-12-15T12:17:43.945Z"
-    },
-    {
-      "id": "hf:paper:2612.22942",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-      "titleZh": "TAM：将3D点跟踪器改造为机器人操作策略",
-      "why": "该研究提出一种新方法，通过重用预训练视频扩散模型来实现通用的机器人动作规划。",
-      "url": "https://huggingface.co/papers/2612.22942",
-      "link": "",
-      "metric": {
-        "up": 16,
-        "comments": 1
-      },
-      "heat": 0.283,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "publishedAt": "2026-12-15T12:47:39.528Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -283,10 +317,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 786,
-        "trend": 630
+        "likes": 791,
+        "trend": 631
       },
-      "heat": 0.279,
+      "heat": 0.278,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -316,28 +350,11 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1539,
+        "likes": 1545,
         "trend": 615
       },
-      "heat": 0.272,
+      "heat": 0.271,
       "publishedAt": "2026-12-08T01:40:01.000Z"
-    },
-    {
-      "id": "hn:50893169",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Agent",
-      "titleZh": "Google Gemini Agent 功能引发热议",
-      "why": "网友讨论 Gemini Agent 在自动化任务执行和智能交互方面的最新潜力与表现。",
-      "url": "https://news.ycombinator.com/item?id=50893169",
-      "link": "https://gemini.google/overview/agent/",
-      "metric": {
-        "up": 559,
-        "comments": 270
-      },
-      "heat": 0.269,
-      "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
       "id": "v2ex:1264711",
@@ -399,10 +416,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272605
+        "total": 272632
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-15T12:17:43.945Z"
+      "publishedAt": "2026-12-15T12:47:39.528Z"
     },
     {
       "id": "hf:paper:2612.20721",
@@ -418,25 +435,8 @@
         "up": 11,
         "comments": 1
       },
-      "heat": 0.195,
+      "heat": 0.194,
       "publishedAt": "2026-12-12T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50894420",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "titleZh": "当AI开始审视人文社科领域的研究论文",
-      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
-      "url": "https://news.ycombinator.com/item?id=50894420",
-      "link": "https://twitter.com/paulg/status/2132515722815316160",
-      "metric": {
-        "up": 213,
-        "comments": 285
-      },
-      "heat": 0.192,
-      "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -449,8 +449,8 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 518,
-        "trend": 422
+        "likes": 527,
+        "trend": 425
       },
       "heat": 0.187,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -467,10 +467,10 @@
       "link": "",
       "metric": {
         "stars": 589,
-        "total": 338147
+        "total": 338167
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-15T12:17:43.945Z"
+      "publishedAt": "2026-12-15T12:47:39.528Z"
     },
     {
       "id": "hf:paper:2612.20507",
@@ -486,7 +486,7 @@
         "up": 10,
         "comments": 1
       },
-      "heat": 0.177,
+      "heat": 0.176,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -503,25 +503,8 @@
         "up": 10,
         "comments": 1
       },
-      "heat": 0.177,
+      "heat": 0.176,
       "publishedAt": "2026-12-12T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50892409",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell Congress: No ID Checks for Open Models",
-      "titleZh": "OSAI呼吁反对开源模型实名认证",
-      "why": "OSAI组织正推动抵制针对开源AI模型开发者的身份核验要求。",
-      "url": "https://news.ycombinator.com/item?id=50892409",
-      "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
-      "metric": {
-        "up": 498,
-        "comments": 106
-      },
-      "heat": 0.174,
-      "publishedAt": "2026-12-14T16:32:17.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -534,11 +517,28 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1057,
-        "trend": 382
+        "likes": 1065,
+        "trend": 377
       },
-      "heat": 0.169,
+      "heat": 0.166,
       "publishedAt": "2026-12-04T16:26:20.000Z"
+    },
+    {
+      "id": "hn:50890044",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "titleZh": "DeepSeek v4.1 Flash 使用体验分享",
+      "why": "网友讨论该模型在持续使用一小时后的具体表现与实际反馈。",
+      "url": "https://news.ycombinator.com/item?id=50890044",
+      "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "metric": {
+        "up": 179,
+        "comments": 69
+      },
+      "heat": 0.153,
+      "publishedAt": "2026-12-14T13:59:18.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -551,10 +551,10 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 541,
+        "likes": 546,
         "trend": 313
       },
-      "heat": 0.139,
+      "heat": 0.138,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -568,7 +568,7 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 395,
+        "likes": 398,
         "trend": 308
       },
       "heat": 0.136,
@@ -591,6 +591,23 @@
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
+      "id": "hn:50889685",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI Wealth Is Transforming Philanthropy",
+      "titleZh": "AI 财富正在重塑全球慈善事业",
+      "why": "讨论 AI 行业积累的巨大财富如何改变现有的慈善捐赠模式和方向。",
+      "url": "https://news.ycombinator.com/item?id=50889685",
+      "link": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
+      "metric": {
+        "up": 39,
+        "comments": 86
+      },
+      "heat": 0.102,
+      "publishedAt": "2026-12-14T13:32:39.000Z"
+    },
+    {
       "id": "github:shiyu-coder/kronos",
       "src": "github",
       "source": "GitHub 趋势",
@@ -602,10 +619,27 @@
       "link": "",
       "metric": {
         "stars": 321,
-        "total": 49307
+        "total": 49311
       },
       "heat": 0.101,
-      "publishedAt": "2026-12-15T12:17:43.945Z"
+      "publishedAt": "2026-12-15T12:47:39.528Z"
+    },
+    {
+      "id": "hn:50891904",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "LLM Memory Calculator",
+      "titleZh": "LLM Memory Calculator：大模型显存需求在线计算工具",
+      "why": "开发者发布的实用在线工具，能根据模型参数量和量化精度快速估算所需显存。",
+      "url": "https://news.ycombinator.com/item?id=50891904",
+      "link": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "metric": {
+        "up": 129,
+        "comments": 21
+      },
+      "heat": 0.083,
+      "publishedAt": "2026-12-14T16:01:18.000Z"
     },
     {
       "id": "v2ex:1264770",
@@ -624,21 +658,21 @@
       "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
-      "id": "hn:50890044",
+      "id": "hn:50891739",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-      "titleZh": "DeepSeek v4.1 Flash 使用体验分享",
-      "why": "网友讨论该模型在持续使用一小时后的具体表现与实际反馈。",
-      "url": "https://news.ycombinator.com/item?id=50890044",
-      "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "titleZh": "AgentJam：让 AI Agent 之间实现互联、通信与交易",
+      "why": "开发者推出新平台，旨在解决 AI Agent 各自为战的问题，实现跨代理协作。",
+      "url": "https://news.ycombinator.com/item?id=50891739",
+      "link": "",
       "metric": {
-        "up": 177,
-        "comments": 69
+        "up": 72,
+        "comments": 42
       },
-      "heat": 0.077,
-      "publishedAt": "2026-12-14T13:59:18.000Z"
+      "heat": 0.075,
+      "publishedAt": "2026-12-14T15:50:47.000Z"
     },
     {
       "id": "v2ex:1264886",
@@ -655,39 +689,6 @@
       },
       "heat": 0.074,
       "publishedAt": "2026-12-15T07:41:10.000Z"
-    },
-    {
-      "id": "v2ex:1264687",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "发现 gpt-plus 不经蹬，蹬一会就没有额度了？",
-      "titleZh": "ChatGPT Plus 额度不够用怎么办？",
-      "why": "用户讨论 ChatGPT Plus 的使用限制，寻求更高频率或更稳定的替代方案。",
-      "url": "https://www.v2ex.com/t/1264687",
-      "link": "",
-      "metric": {
-        "comments": 8
-      },
-      "heat": 0.066,
-      "publishedAt": "2026-12-14T14:45:34.000Z"
-    },
-    {
-      "id": "hn:50889685",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI Wealth Is Transforming Philanthropy",
-      "titleZh": "AI 财富正在重塑全球慈善事业",
-      "why": "讨论 AI 行业积累的巨大财富如何改变现有的慈善捐赠模式和方向。",
-      "url": "https://news.ycombinator.com/item?id=50889685",
-      "link": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
-      "metric": {
-        "up": 39,
-        "comments": 85
-      },
-      "heat": 0.051,
-      "publishedAt": "2026-12-14T13:32:39.000Z"
     }
   ],
   "homeCount": 5
