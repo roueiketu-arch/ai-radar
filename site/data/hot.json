@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:17:39.320Z",
+  "updatedAt": "2026-12-15T08:47:46.713Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 20
+      "count": 22
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 2104,
-        "comments": 890
+        "up": 2125,
+        "comments": 892
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1527,
-        "total": 40647
+        "total": 40682
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T08:17:39.320Z"
+      "publishedAt": "2026-12-15T08:47:46.713Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2387,
-        "trend": 2137
+        "likes": 2407,
+        "trend": 2152
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1514,
-        "total": 105263
+        "total": 105349
       },
       "heat": 0.991,
-      "publishedAt": "2026-12-15T08:17:39.320Z"
+      "publishedAt": "2026-12-15T08:47:46.713Z"
     },
     {
       "id": "v2ex:1264800",
@@ -98,9 +98,9 @@
       "url": "https://www.v2ex.com/t/1264800",
       "link": "",
       "metric": {
-        "comments": 80
+        "comments": 82
       },
-      "heat": 0.905,
+      "heat": 0.89,
       "publishedAt": "2026-12-15T03:56:24.000Z"
     },
     {
@@ -114,10 +114,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9703,
-        "trend": 1889
+        "likes": 9715,
+        "trend": 1884
       },
-      "heat": 0.884,
+      "heat": 0.875,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -131,11 +131,28 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 620,
-        "comments": 704
+        "up": 622,
+        "comments": 706
       },
-      "heat": 0.522,
+      "heat": 0.52,
       "publishedAt": "2026-12-14T14:50:12.000Z"
+    },
+    {
+      "id": "hf:paper:2612.21728",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+      "titleZh": "AuxGeoWAM：引入几何去噪以提升机器人动作模型精度",
+      "why": "通过在机器人世界模型中引入几何监督，解决抓取任务中因视觉深度误差导致的定位不准问题。",
+      "url": "https://huggingface.co/papers/2612.21728",
+      "link": "",
+      "metric": {
+        "up": 28,
+        "comments": 1
+      },
+      "heat": 0.52,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -149,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 673,
-        "total": 54284
+        "total": 54300
       },
       "heat": 0.441,
-      "publishedAt": "2026-12-15T08:17:39.320Z"
+      "publishedAt": "2026-12-15T08:47:46.713Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -166,27 +183,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272479
+        "total": 272498
       },
       "heat": 0.439,
-      "publishedAt": "2026-12-15T08:17:39.320Z"
-    },
-    {
-      "id": "hf:paper:2612.21728",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
-      "titleZh": "AuxGeoWAM：引入几何去噪以提升机器人动作模型精度",
-      "why": "通过在机器人世界模型中引入几何监督，解决抓取任务中因视觉深度误差导致的定位不准问题。",
-      "url": "https://huggingface.co/papers/2612.21728",
-      "link": "",
-      "metric": {
-        "up": 23,
-        "comments": 1
-      },
-      "heat": 0.431,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "publishedAt": "2026-12-15T08:47:46.713Z"
     },
     {
       "id": "hf:paper:2612.20551",
@@ -199,10 +199,10 @@
       "url": "https://huggingface.co/papers/2612.20551",
       "link": "",
       "metric": {
-        "up": 21,
+        "up": 22,
         "comments": 1
       },
-      "heat": 0.393,
+      "heat": 0.409,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -216,11 +216,27 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1128,
-        "trend": 827
+        "likes": 1129,
+        "trend": 828
       },
-      "heat": 0.387,
+      "heat": 0.385,
       "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "v2ex:1264816",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "让 6.3astra 尝试还原被打马赛克的内容，耗时 3 分钟",
+      "titleZh": "测试 Gemini 1.5 Pro 还原图片马赛克内容",
+      "why": "网友实测模型处理受损图片的能力，引发对 AI 视觉识别边界的讨论。",
+      "url": "https://www.v2ex.com/t/1264816",
+      "link": "",
+      "metric": {
+        "comments": 40
+      },
+      "heat": 0.367,
+      "publishedAt": "2026-12-15T04:56:22.000Z"
     },
     {
       "id": "github:alexsjones/llmfit",
@@ -234,26 +250,27 @@
       "link": "",
       "metric": {
         "stars": 547,
-        "total": 40942
+        "total": 40956
       },
       "heat": 0.358,
-      "publishedAt": "2026-12-15T08:17:39.320Z"
+      "publishedAt": "2026-12-15T08:47:46.713Z"
     },
     {
-      "id": "v2ex:1264816",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "让 6.3astra 尝试还原被打马赛克的内容，耗时 3 分钟",
-      "titleZh": "测试 Gemini 1.5 Pro 还原图片马赛克内容",
-      "why": "网友实测模型处理受损图片的能力，引发对 AI 视觉识别边界的讨论。",
-      "url": "https://www.v2ex.com/t/1264816",
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "comments": 32
+        "likes": 763,
+        "trend": 622
       },
-      "heat": 0.305,
-      "publishedAt": "2026-12-15T04:56:22.000Z"
+      "heat": 0.289,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "v2ex:1264711",
@@ -268,7 +285,7 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.295,
+      "heat": 0.284,
       "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
@@ -284,41 +301,8 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.295,
+      "heat": 0.284,
       "publishedAt": "2026-12-14T06:51:18.000Z"
-    },
-    {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 762,
-        "trend": 621
-      },
-      "heat": 0.291,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "v2ex:1264420",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "claude 最近降智问题，有没有人遇到",
-      "titleZh": "Claude近期模型表现引发用户质疑“降智”",
-      "why": "用户反馈Claude处理任务效率变低且审美出现异常，怀疑模型后端逻辑发生变化。",
-      "url": "https://www.v2ex.com/t/1264420",
-      "link": "",
-      "metric": {
-        "comments": 30
-      },
-      "heat": 0.286,
-      "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -334,25 +318,24 @@
         "likes": 1525,
         "trend": 610
       },
-      "heat": 0.285,
+      "heat": 0.283,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
-      "id": "hn:50893169",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1264420",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Gemini Agent",
-      "titleZh": "Google Gemini Agent 功能引发热议",
-      "why": "网友讨论 Gemini Agent 在自动化任务执行和智能交互方面的最新潜力与表现。",
-      "url": "https://news.ycombinator.com/item?id=50893169",
-      "link": "https://gemini.google/overview/agent/",
+      "title": "claude 最近降智问题，有没有人遇到",
+      "titleZh": "Claude近期模型表现引发用户质疑“降智”",
+      "why": "用户反馈Claude处理任务效率变低且审美出现异常，怀疑模型后端逻辑发生变化。",
+      "url": "https://www.v2ex.com/t/1264420",
+      "link": "",
       "metric": {
-        "up": 512,
-        "comments": 252
+        "comments": 30
       },
-      "heat": 0.262,
-      "publishedAt": "2026-12-14T17:12:31.000Z"
+      "heat": 0.275,
+      "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
       "id": "hn:50899404",
@@ -365,11 +348,28 @@
       "url": "https://news.ycombinator.com/item?id=50899404",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
-        "up": 533,
-        "comments": 229
+        "up": 563,
+        "comments": 246
       },
-      "heat": 0.255,
+      "heat": 0.27,
       "publishedAt": "2026-12-15T00:41:50.000Z"
+    },
+    {
+      "id": "hn:50893169",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Agent",
+      "titleZh": "Google Gemini Agent 功能引发热议",
+      "why": "网友讨论 Gemini Agent 在自动化任务执行和智能交互方面的最新潜力与表现。",
+      "url": "https://news.ycombinator.com/item?id=50893169",
+      "link": "https://gemini.google/overview/agent/",
+      "metric": {
+        "up": 520,
+        "comments": 258
+      },
+      "heat": 0.265,
+      "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
       "id": "v2ex:1264742",
@@ -384,7 +384,7 @@
       "metric": {
         "comments": 21
       },
-      "heat": 0.2,
+      "heat": 0.193,
       "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
@@ -401,7 +401,7 @@
         "likes": 500,
         "trend": 416
       },
-      "heat": 0.195,
+      "heat": 0.193,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -416,9 +416,9 @@
       "link": "",
       "metric": {
         "likes": 1044,
-        "trend": 410
+        "trend": 404
       },
-      "heat": 0.192,
+      "heat": 0.188,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -435,7 +435,7 @@
         "up": 10,
         "comments": 1
       },
-      "heat": 0.187,
+      "heat": 0.186,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -449,10 +449,10 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 482,
+        "up": 483,
         "comments": 97
       },
-      "heat": 0.174,
+      "heat": 0.173,
       "publishedAt": "2026-12-14T16:32:17.000Z"
     },
     {
@@ -469,7 +469,7 @@
         "up": 9,
         "comments": 1
       },
-      "heat": 0.168,
+      "heat": 0.167,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -483,10 +483,10 @@
       "url": "https://news.ycombinator.com/item?id=50894420",
       "link": "https://twitter.com/paulg/status/2132515722815316160",
       "metric": {
-        "up": 171,
-        "comments": 219
+        "up": 180,
+        "comments": 228
       },
-      "heat": 0.157,
+      "heat": 0.163,
       "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
@@ -503,7 +503,7 @@
         "up": 8,
         "comments": 1
       },
-      "heat": 0.15,
+      "heat": 0.149,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -520,7 +520,7 @@
         "likes": 527,
         "trend": 310
       },
-      "heat": 0.145,
+      "heat": 0.144,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -534,8 +534,8 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 378,
-        "trend": 304
+        "likes": 379,
+        "trend": 305
       },
       "heat": 0.142,
       "publishedAt": "2026-12-09T21:59:57.000Z"
@@ -551,10 +551,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15655,
-        "trend": 295
+        "likes": 15659,
+        "trend": 294
       },
-      "heat": 0.138,
+      "heat": 0.137,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -570,7 +570,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.124,
+      "heat": 0.119,
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
@@ -586,7 +586,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.095,
+      "heat": 0.092,
       "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
@@ -601,7 +601,7 @@
       "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "metric": {
         "up": 174,
-        "comments": 65
+        "comments": 66
       },
       "heat": 0.078,
       "publishedAt": "2026-12-14T13:59:18.000Z"
@@ -619,8 +619,24 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.076,
+      "heat": 0.073,
       "publishedAt": "2026-12-14T14:45:34.000Z"
+    },
+    {
+      "id": "v2ex:1264886",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "大家怎么看待 ChatGPT 最新版本自带的“模型提供商”",
+      "titleZh": "如何看待ChatGPT新增的“模型提供商”设置？",
+      "why": "网友讨论该功能是否意味着OpenAI正在识别并应对第三方中转服务。",
+      "url": "https://www.v2ex.com/t/1264886",
+      "link": "",
+      "metric": {
+        "comments": 7
+      },
+      "heat": 0.064,
+      "publishedAt": "2026-12-15T07:41:10.000Z"
     },
     {
       "id": "github:openai/skills",
@@ -634,10 +650,10 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 30046
+        "total": 30062
       },
       "heat": 0.062,
-      "publishedAt": "2026-12-15T08:17:39.320Z"
+      "publishedAt": "2026-12-15T08:47:46.713Z"
     },
     {
       "id": "hn:50889685",
@@ -650,10 +666,10 @@
       "url": "https://news.ycombinator.com/item?id=50889685",
       "link": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
       "metric": {
-        "up": 38,
+        "up": 39,
         "comments": 83
       },
-      "heat": 0.053,
+      "heat": 0.052,
       "publishedAt": "2026-12-14T13:32:39.000Z"
     },
     {
@@ -670,25 +686,8 @@
         "up": 33,
         "comments": 72
       },
-      "heat": 0.046,
+      "heat": 0.045,
       "publishedAt": "2026-12-14T12:19:32.000Z"
-    },
-    {
-      "id": "hn:50888828",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "titleZh": "Radio ga ga：极简复古的AI语音交互设备",
-      "why": "该项目用模拟拨盘和电子墨水屏取代屏幕，带来独特的离线感AI语音交互体验。",
-      "url": "https://news.ycombinator.com/item?id=50888828",
-      "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-      "metric": {
-        "up": 72,
-        "comments": 48
-      },
-      "heat": 0.043,
-      "publishedAt": "2026-12-14T12:20:10.000Z"
     }
   ],
   "homeCount": 5
