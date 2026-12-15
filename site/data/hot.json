@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:47:38.860Z",
+  "updatedAt": "2026-12-15T03:17:38.148Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 20
+      "count": 19
     },
     "github": {
       "ok": true,
@@ -30,27 +30,11 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 1914,
-        "comments": 822
+        "up": 1935,
+        "comments": 831
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
-    },
-    {
-      "id": "v2ex:1264496",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "关于冯骥称 GPT-6.3 惨绝人寰的一些看法",
-      "titleZh": "网友热议GPT-6.3 Astra的震撼表现",
-      "why": "针对模型超强能力引发的焦虑讨论，体现了用户对前沿AI进化速度的深刻感知。",
-      "url": "https://www.v2ex.com/t/1264496",
-      "link": "",
-      "metric": {
-        "comments": 50
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-14T04:00:51.000Z"
     },
     {
       "id": "github:mksglu/context-mode",
@@ -64,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1527,
-        "total": 40397
+        "total": 40426
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T02:47:38.860Z"
+      "publishedAt": "2026-12-15T03:17:38.148Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -80,11 +64,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9644,
-        "trend": 1939
+        "likes": 9654,
+        "trend": 1937
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
+      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 2137,
+        "trend": 1932
+      },
+      "heat": 0.997,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "github:heygen-com/hyperframes",
@@ -98,27 +99,10 @@
       "link": "",
       "metric": {
         "stars": 1514,
-        "total": 104517
+        "total": 104601
       },
       "heat": 0.991,
-      "publishedAt": "2026-12-15T02:47:38.860Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
-      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 2106,
-        "trend": 1907
-      },
-      "heat": 0.983,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
+      "publishedAt": "2026-12-15T03:17:38.148Z"
     },
     {
       "id": "hn:50890747",
@@ -131,11 +115,62 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 549,
-        "comments": 658
+        "up": 564,
+        "comments": 667
       },
-      "heat": 0.524,
+      "heat": 0.528,
       "publishedAt": "2026-12-14T14:50:12.000Z"
+    },
+    {
+      "id": "github:keygraphhq/shannon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "titleZh": "AI渗透测试工具Shannon开源",
+      "why": "AI在自动化安全漏洞挖掘领域的实际应用。",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "link": "",
+      "metric": {
+        "stars": 673,
+        "total": 54135
+      },
+      "heat": 0.441,
+      "publishedAt": "2026-12-15T03:17:38.148Z"
+    },
+    {
+      "id": "github:nousresearch/hermes-agent",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NousResearch/hermes-agent：The agent that grows with you",
+      "titleZh": "NousResearch开源hermes-agent",
+      "why": "知名模型厂商发布的可持续成长AI代理框架。",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "link": "",
+      "metric": {
+        "stars": 671,
+        "total": 272377
+      },
+      "heat": 0.439,
+      "publishedAt": "2026-12-15T03:17:38.148Z"
+    },
+    {
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "link": "",
+      "metric": {
+        "likes": 1115,
+        "trend": 817
+      },
+      "heat": 0.422,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "v2ex:1264420",
@@ -150,59 +185,24 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.462,
+      "heat": 0.417,
       "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
-      "id": "github:keygraphhq/shannon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "titleZh": "AI渗透测试工具Shannon开源",
-      "why": "AI在自动化安全漏洞挖掘领域的实际应用。",
-      "url": "https://github.com/KeygraphHQ/shannon",
+      "id": "v2ex:1264711",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有没有人的 codex 重置了呀",
+      "titleZh": "Codex 使用额度疑似出现异常重置",
+      "why": "用户反馈额度在未到重置周期时自动恢复满额，推测可能存在系统Bug。",
+      "url": "https://www.v2ex.com/t/1264711",
       "link": "",
       "metric": {
-        "stars": 673,
-        "total": 54119
+        "comments": 28
       },
-      "heat": 0.441,
-      "publishedAt": "2026-12-15T02:47:38.860Z"
-    },
-    {
-      "id": "github:nousresearch/hermes-agent",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NousResearch/hermes-agent：The agent that grows with you",
-      "titleZh": "NousResearch开源hermes-agent",
-      "why": "知名模型厂商发布的可持续成长AI代理框架。",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "link": "",
-      "metric": {
-        "stars": 671,
-        "total": 272358
-      },
-      "heat": 0.439,
-      "publishedAt": "2026-12-15T02:47:38.860Z"
-    },
-    {
-      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "Ideogram-4.6-dev 发布",
-      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "link": "",
-      "metric": {
-        "likes": 1113,
-        "trend": 815
-      },
-      "heat": 0.42,
-      "publishedAt": "2026-12-01T19:10:20.000Z"
+      "heat": 0.389,
+      "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
       "id": "v2ex:1264557",
@@ -217,24 +217,8 @@
       "metric": {
         "comments": 27
       },
-      "heat": 0.415,
+      "heat": 0.375,
       "publishedAt": "2026-12-14T06:51:18.000Z"
-    },
-    {
-      "id": "v2ex:1264711",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有没有人的 codex 重置了呀",
-      "titleZh": "Codex 使用额度疑似出现异常重置",
-      "why": "用户反馈额度在未到重置周期时自动恢复满额，推测可能存在系统Bug。",
-      "url": "https://www.v2ex.com/t/1264711",
-      "link": "",
-      "metric": {
-        "comments": 26
-      },
-      "heat": 0.4,
-      "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
       "id": "github:alexsjones/llmfit",
@@ -248,10 +232,10 @@
       "link": "",
       "metric": {
         "stars": 547,
-        "total": 40805
+        "total": 40818
       },
       "heat": 0.358,
-      "publishedAt": "2026-12-15T02:47:38.860Z"
+      "publishedAt": "2026-12-15T03:17:38.148Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -284,8 +268,25 @@
         "likes": 1515,
         "trend": 600
       },
-      "heat": 0.309,
+      "heat": 0.31,
       "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "hn:50893169",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Agent",
+      "titleZh": "Google Gemini Agent 功能引发热议",
+      "why": "网友讨论 Gemini Agent 在自动化任务执行和智能交互方面的最新潜力与表现。",
+      "url": "https://news.ycombinator.com/item?id=50893169",
+      "link": "https://gemini.google/overview/agent/",
+      "metric": {
+        "up": 444,
+        "comments": 216
+      },
+      "heat": 0.244,
+      "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -299,27 +300,10 @@
       "link": "",
       "metric": {
         "likes": 1035,
-        "trend": 477
+        "trend": 473
       },
-      "heat": 0.246,
+      "heat": 0.244,
       "publishedAt": "2026-12-04T16:26:20.000Z"
-    },
-    {
-      "id": "hn:50893169",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Agent",
-      "titleZh": "Google Gemini Agent 功能引发热议",
-      "why": "网友讨论 Gemini Agent 在自动化任务执行和智能交互方面的最新潜力与表现。",
-      "url": "https://news.ycombinator.com/item?id=50893169",
-      "link": "https://gemini.google/overview/agent/",
-      "metric": {
-        "up": 430,
-        "comments": 209
-      },
-      "heat": 0.238,
-      "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -339,6 +323,22 @@
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
+      "id": "v2ex:1264589",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT-6.3 Astra 那个笔尖识别，真的没有别的模型能做出来嘛？",
+      "titleZh": "GPT-6.3 Astra 笔尖识别功能引发热议",
+      "why": "网友探讨该功能的技术原理，质疑其是否被过度神话，讨论 Agent 自主调用工具的界限。",
+      "url": "https://www.v2ex.com/t/1264589",
+      "link": "",
+      "metric": {
+        "comments": 13
+      },
+      "heat": 0.181,
+      "publishedAt": "2026-12-14T07:50:14.000Z"
+    },
+    {
       "id": "v2ex:1264653",
       "src": "v2ex",
       "source": "V2EX",
@@ -351,7 +351,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.2,
+      "heat": 0.181,
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
@@ -365,27 +365,11 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 442,
+        "up": 446,
         "comments": 91
       },
       "heat": 0.175,
       "publishedAt": "2026-12-14T16:32:17.000Z"
-    },
-    {
-      "id": "v2ex:1264589",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT-6.3 Astra 那个笔尖识别，真的没有别的模型能做出来嘛？",
-      "titleZh": "GPT-6.3 Astra 笔尖识别功能引发热议",
-      "why": "网友探讨该功能的技术原理，质疑其是否被过度神话，讨论 Agent 自主调用工具的界限。",
-      "url": "https://www.v2ex.com/t/1264589",
-      "link": "",
-      "metric": {
-        "comments": 11
-      },
-      "heat": 0.169,
-      "publishedAt": "2026-12-14T07:50:14.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -398,8 +382,8 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 519,
-        "trend": 304
+        "likes": 520,
+        "trend": 305
       },
       "heat": 0.157,
       "publishedAt": "2026-12-07T16:20:48.000Z"
@@ -415,8 +399,8 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 374,
-        "trend": 300
+        "likes": 375,
+        "trend": 301
       },
       "heat": 0.155,
       "publishedAt": "2026-12-09T21:59:57.000Z"
@@ -432,7 +416,7 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15630,
+        "likes": 15631,
         "trend": 293
       },
       "heat": 0.151,
@@ -449,10 +433,10 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3304,
-        "trend": 287
+        "likes": 3305,
+        "trend": 288
       },
-      "heat": 0.148,
+      "heat": 0.149,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -467,9 +451,9 @@
       "link": "",
       "metric": {
         "likes": 710,
-        "trend": 275
+        "trend": 270
       },
-      "heat": 0.142,
+      "heat": 0.139,
       "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
@@ -500,8 +484,8 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 369,
-        "trend": 257
+        "likes": 370,
+        "trend": 258
       },
       "heat": 0.133,
       "publishedAt": "2026-12-10T13:37:26.000Z"
@@ -524,23 +508,6 @@
       "publishedAt": "2026-07-17T13:46:01.000Z"
     },
     {
-      "id": "hn:50890044",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-      "titleZh": "DeepSeek v4.1 Flash 使用体验分享",
-      "why": "网友讨论该模型在持续使用一小时后的具体表现与实际反馈。",
-      "url": "https://news.ycombinator.com/item?id=50890044",
-      "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "metric": {
-        "up": 170,
-        "comments": 61
-      },
-      "heat": 0.082,
-      "publishedAt": "2026-12-14T13:59:18.000Z"
-    },
-    {
       "id": "hn:50899404",
       "src": "hn",
       "source": "Hacker News",
@@ -551,10 +518,10 @@
       "url": "https://news.ycombinator.com/item?id=50899404",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
-        "up": 160,
-        "comments": 64
+        "up": 203,
+        "comments": 87
       },
-      "heat": 0.081,
+      "heat": 0.105,
       "publishedAt": "2026-12-15T00:41:50.000Z"
     },
     {
@@ -568,11 +535,28 @@
       "url": "https://news.ycombinator.com/item?id=50894420",
       "link": "https://twitter.com/paulg/status/2132515722815316160",
       "metric": {
-        "up": 84,
-        "comments": 100
+        "up": 92,
+        "comments": 111
       },
-      "heat": 0.08,
+      "heat": 0.087,
       "publishedAt": "2026-12-14T18:25:33.000Z"
+    },
+    {
+      "id": "hn:50890044",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "titleZh": "DeepSeek v4.1 Flash 使用体验分享",
+      "why": "网友讨论该模型在持续使用一小时后的具体表现与实际反馈。",
+      "url": "https://news.ycombinator.com/item?id=50890044",
+      "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "metric": {
+        "up": 170,
+        "comments": 62
+      },
+      "heat": 0.082,
+      "publishedAt": "2026-12-14T13:59:18.000Z"
     },
     {
       "id": "hn:50886353",
@@ -585,11 +569,28 @@
       "url": "https://news.ycombinator.com/item?id=50886353",
       "link": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
       "metric": {
-        "up": 84,
+        "up": 85,
         "comments": 97
       },
       "heat": 0.078,
       "publishedAt": "2026-12-14T06:52:28.000Z"
+    },
+    {
+      "id": "github:openai/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "openai/skills：Skills Catalog for Codex",
+      "titleZh": "OpenAI发布Codex技能目录",
+      "why": "官方整理的Codex技能库，为开发者提供AI开发实践参考。",
+      "url": "https://github.com/openai/skills",
+      "link": "",
+      "metric": {
+        "stars": 95,
+        "total": 29928
+      },
+      "heat": 0.062,
+      "publishedAt": "2026-12-15T03:17:38.148Z"
     },
     {
       "id": "v2ex:1264712",
@@ -604,25 +605,8 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.062,
+      "heat": 0.056,
       "publishedAt": "2026-12-15T00:04:24.000Z"
-    },
-    {
-      "id": "github:openai/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "openai/skills：Skills Catalog for Codex",
-      "titleZh": "OpenAI发布Codex技能目录",
-      "why": "官方整理的Codex技能库，为开发者提供AI开发实践参考。",
-      "url": "https://github.com/openai/skills",
-      "link": "",
-      "metric": {
-        "stars": 95,
-        "total": 29911
-      },
-      "heat": 0.062,
-      "publishedAt": "2026-12-15T02:47:38.860Z"
     },
     {
       "id": "hn:50889685",
@@ -655,7 +639,7 @@
         "up": 33,
         "comments": 72
       },
-      "heat": 0.05,
+      "heat": 0.049,
       "publishedAt": "2026-12-14T12:19:32.000Z"
     },
     {
@@ -672,8 +656,24 @@
         "up": 70,
         "comments": 48
       },
-      "heat": 0.047,
+      "heat": 0.046,
       "publishedAt": "2026-12-14T12:20:10.000Z"
+    },
+    {
+      "id": "v2ex:1264742",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有人试用 OpenAI Skydive 吗？言出法随！贾维斯时代！就是太太太费额度了",
+      "titleZh": "体验 OpenAI Skydive：响应神速但极其耗费额度",
+      "why": "用户反馈新功能带来类贾维斯的交互体验，但调用成本过高引发讨论。",
+      "url": "https://www.v2ex.com/t/1264742",
+      "link": "",
+      "metric": {
+        "comments": 3
+      },
+      "heat": 0.042,
+      "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
       "id": "github:openai/openai-cookbook",
@@ -687,10 +687,10 @@
       "link": "",
       "metric": {
         "stars": 61,
-        "total": 78168
+        "total": 78179
       },
       "heat": 0.04,
-      "publishedAt": "2026-12-15T02:47:38.860Z"
+      "publishedAt": "2026-12-15T03:17:38.148Z"
     }
   ],
   "homeCount": 5
