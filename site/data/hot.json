@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-15T00:47:43.638Z",
+  "updatedAt": "2026-12-15T01:17:44.038Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 19
+      "count": 20
     },
     "v2ex": {
       "ok": true,
-      "count": 18
+      "count": 19
     },
     "github": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 25
+      "count": 24
     }
   },
   "items": [
@@ -30,27 +30,27 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 1841,
-        "comments": 795
+        "up": 1868,
+        "comments": 804
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
     },
     {
-      "id": "v2ex:1264420",
+      "id": "v2ex:1264444",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "claude 最近降智问题，有没有人遇到",
-      "titleZh": "Claude近期模型表现引发用户质疑“降智”",
-      "why": "用户反馈Claude处理任务效率变低且审美出现异常，怀疑模型后端逻辑发生变化。",
-      "url": "https://www.v2ex.com/t/1264420",
+      "title": "6.3 astra 比 gemini neon 强很多吗，是否有必要跳车",
+      "titleZh": "Gemini 1.5 Pro 与 GPT-4o 的选购对比",
+      "why": "用户对比两款模型的使用体验，讨论当前多模态模型表现及订阅价值。",
+      "url": "https://www.v2ex.com/t/1264444",
       "link": "",
       "metric": {
-        "comments": 30
+        "comments": 55
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T01:57:42.000Z"
+      "publishedAt": "2026-12-14T02:38:07.000Z"
     },
     {
       "id": "github:mksglu/context-mode",
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1527,
-        "total": 40317
+        "total": 40332
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T00:47:43.638Z"
+      "publishedAt": "2026-12-15T01:17:44.038Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9611,
-        "trend": 1955
+        "likes": 9618,
+        "trend": 1943
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1514,
-        "total": 104171
+        "total": 104259
       },
       "heat": 0.991,
-      "publishedAt": "2026-12-15T00:47:43.638Z"
+      "publishedAt": "2026-12-15T01:17:44.038Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -114,27 +114,11 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 1971,
-        "trend": 1797
+        "likes": 2006,
+        "trend": 1827
       },
-      "heat": 0.919,
+      "heat": 0.94,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "v2ex:1264557",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "现在有什么相对安全的方式用 claude 吗",
-      "titleZh": "如何更安全地使用并订阅 Claude 服务？",
-      "why": "网友探讨如何避免 Claude 账号被封禁，并寻求更安全的订阅与充值方案。",
-      "url": "https://www.v2ex.com/t/1264557",
-      "link": "",
-      "metric": {
-        "comments": 23
-      },
-      "heat": 0.767,
-      "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
       "id": "hn:50883914",
@@ -148,26 +132,10 @@
       "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
         "up": 567,
-        "comments": 787
+        "comments": 788
       },
-      "heat": 0.624,
+      "heat": 0.617,
       "publishedAt": "2026-12-14T01:37:28.000Z"
-    },
-    {
-      "id": "v2ex:1264711",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有没有人的 codex 重置了呀",
-      "titleZh": "Codex 使用额度疑似出现异常重置",
-      "why": "用户反馈额度在未到重置周期时自动恢复满额，推测可能存在系统Bug。",
-      "url": "https://www.v2ex.com/t/1264711",
-      "link": "",
-      "metric": {
-        "comments": 16
-      },
-      "heat": 0.533,
-      "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
       "id": "hn:50890747",
@@ -180,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 503,
-        "comments": 631
+        "up": 516,
+        "comments": 641
       },
-      "heat": 0.514,
+      "heat": 0.517,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -198,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 673,
-        "total": 54063
+        "total": 54076
       },
       "heat": 0.441,
-      "publishedAt": "2026-12-15T00:47:43.638Z"
+      "publishedAt": "2026-12-15T01:17:44.038Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -215,26 +183,26 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272293
+        "total": 272308
       },
       "heat": 0.439,
-      "publishedAt": "2026-12-15T00:47:43.638Z"
+      "publishedAt": "2026-12-15T01:17:44.038Z"
     },
     {
-      "id": "v2ex:1264653",
+      "id": "v2ex:1264420",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "DeepSeek V4.1 Flash 顶着 gpt6.3 的热搜发布了 1214",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 正式发布",
-      "why": "DeepSeek 更新了模型版本，用户正在讨论新版本的实际体验和性能表现。",
-      "url": "https://www.v2ex.com/t/1264653",
+      "title": "claude 最近降智问题，有没有人遇到",
+      "titleZh": "Claude近期模型表现引发用户质疑“降智”",
+      "why": "用户反馈Claude处理任务效率变低且审美出现异常，怀疑模型后端逻辑发生变化。",
+      "url": "https://www.v2ex.com/t/1264420",
       "link": "",
       "metric": {
-        "comments": 13
+        "comments": 30
       },
-      "heat": 0.433,
-      "publishedAt": "2026-12-14T11:52:50.000Z"
+      "heat": 0.429,
+      "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -247,10 +215,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1104,
-        "trend": 814
+        "likes": 1108,
+        "trend": 815
       },
-      "heat": 0.416,
+      "heat": 0.419,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -265,26 +233,26 @@
       "link": "",
       "metric": {
         "stars": 547,
-        "total": 40752
+        "total": 40763
       },
       "heat": 0.358,
-      "publishedAt": "2026-12-15T00:47:43.638Z"
+      "publishedAt": "2026-12-15T01:17:44.038Z"
     },
     {
-      "id": "v2ex:1264589",
+      "id": "v2ex:1264557",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "GPT-6.3 Astra 那个笔尖识别，真的没有别的模型能做出来嘛？",
-      "titleZh": "GPT-6.3 Astra 笔尖识别功能引发热议",
-      "why": "网友探讨该功能的技术原理，质疑其是否被过度神话，讨论 Agent 自主调用工具的界限。",
-      "url": "https://www.v2ex.com/t/1264589",
+      "title": "现在有什么相对安全的方式用 claude 吗",
+      "titleZh": "如何更安全地使用并订阅 Claude 服务？",
+      "why": "网友探讨如何避免 Claude 账号被封禁，并寻求更安全的订阅与充值方案。",
+      "url": "https://www.v2ex.com/t/1264557",
       "link": "",
       "metric": {
-        "comments": 10
+        "comments": 23
       },
-      "heat": 0.333,
-      "publishedAt": "2026-12-14T07:50:14.000Z"
+      "heat": 0.329,
+      "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -297,10 +265,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 731,
+        "likes": 734,
         "trend": 600
       },
-      "heat": 0.307,
+      "heat": 0.309,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -314,10 +282,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1510,
+        "likes": 1513,
         "trend": 598
       },
-      "heat": 0.306,
+      "heat": 0.308,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -331,11 +299,27 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1029,
-        "trend": 508
+        "likes": 1031,
+        "trend": 499
       },
-      "heat": 0.26,
+      "heat": 0.257,
       "publishedAt": "2026-12-04T16:26:20.000Z"
+    },
+    {
+      "id": "v2ex:1264711",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有没有人的 codex 重置了呀",
+      "titleZh": "Codex 使用额度疑似出现异常重置",
+      "why": "用户反馈额度在未到重置周期时自动恢复满额，推测可能存在系统Bug。",
+      "url": "https://www.v2ex.com/t/1264711",
+      "link": "",
+      "metric": {
+        "comments": 17
+      },
+      "heat": 0.243,
+      "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
       "id": "hn:50893169",
@@ -348,10 +332,10 @@
       "url": "https://news.ycombinator.com/item?id=50893169",
       "link": "https://gemini.google/overview/agent/",
       "metric": {
-        "up": 387,
-        "comments": 204
+        "up": 401,
+        "comments": 206
       },
-      "heat": 0.232,
+      "heat": 0.234,
       "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
@@ -365,11 +349,27 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 490,
-        "trend": 410
+        "likes": 491,
+        "trend": 411
       },
-      "heat": 0.21,
+      "heat": 0.212,
       "publishedAt": "2026-12-07T18:55:29.000Z"
+    },
+    {
+      "id": "v2ex:1264653",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "DeepSeek V4.1 Flash 顶着 gpt6.3 的热搜发布了 1214",
+      "titleZh": "DeepSeek-V4.1-Flash-1214 正式发布",
+      "why": "DeepSeek 更新了模型版本，用户正在讨论新版本的实际体验和性能表现。",
+      "url": "https://www.v2ex.com/t/1264653",
+      "link": "",
+      "metric": {
+        "comments": 13
+      },
+      "heat": 0.186,
+      "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
       "id": "hn:50892409",
@@ -382,11 +382,27 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 428,
-        "comments": 86
+        "up": 431,
+        "comments": 89
       },
       "heat": 0.175,
       "publishedAt": "2026-12-14T16:32:17.000Z"
+    },
+    {
+      "id": "v2ex:1264589",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT-6.3 Astra 那个笔尖识别，真的没有别的模型能做出来嘛？",
+      "titleZh": "GPT-6.3 Astra 笔尖识别功能引发热议",
+      "why": "网友探讨该功能的技术原理，质疑其是否被过度神话，讨论 Agent 自主调用工具的界限。",
+      "url": "https://www.v2ex.com/t/1264589",
+      "link": "",
+      "metric": {
+        "comments": 11
+      },
+      "heat": 0.157,
+      "publishedAt": "2026-12-14T07:50:14.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -399,28 +415,11 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 511,
+        "likes": 514,
         "trend": 302
       },
-      "heat": 0.154,
+      "heat": 0.155,
       "publishedAt": "2026-12-07T16:20:48.000Z"
-    },
-    {
-      "id": "hf:model:baidu/Unlimited-SVG",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "baidu/Unlimited-SVG（image-text-to-text）",
-      "titleZh": "百度开源 Unlimited-SVG 模型",
-      "why": "支持图文转文本任务，因处理 SVG 图像能力受到社区广泛关注。",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "link": "",
-      "metric": {
-        "likes": 3300,
-        "trend": 298
-      },
-      "heat": 0.152,
-      "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
       "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
@@ -433,10 +432,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 367,
-        "trend": 298
+        "likes": 372,
+        "trend": 299
       },
-      "heat": 0.152,
+      "heat": 0.154,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -450,11 +449,28 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15612,
-        "trend": 292
+        "likes": 15619,
+        "trend": 295
       },
-      "heat": 0.149,
+      "heat": 0.152,
       "publishedAt": "2026-07-23T07:55:24.000Z"
+    },
+    {
+      "id": "hf:model:baidu/Unlimited-SVG",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "baidu/Unlimited-SVG（image-text-to-text）",
+      "titleZh": "百度开源 Unlimited-SVG 模型",
+      "why": "支持图文转文本任务，因处理 SVG 图像能力受到社区广泛关注。",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "link": "",
+      "metric": {
+        "likes": 3302,
+        "trend": 294
+      },
+      "heat": 0.151,
+      "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
       "id": "hf:model:GensPI/Vidu-S3",
@@ -467,8 +483,8 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 701,
-        "trend": 283
+        "likes": 703,
+        "trend": 282
       },
       "heat": 0.145,
       "publishedAt": "2026-12-02T06:08:10.000Z"
@@ -484,10 +500,10 @@
       "url": "https://huggingface.co/Cloudflare/clef-2",
       "link": "",
       "metric": {
-        "likes": 325,
-        "trend": 265
+        "likes": 328,
+        "trend": 266
       },
-      "heat": 0.136,
+      "heat": 0.137,
       "publishedAt": "2026-12-08T22:06:42.000Z"
     },
     {
@@ -501,10 +517,10 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 351,
-        "trend": 253
+        "likes": 354,
+        "trend": 254
       },
-      "heat": 0.129,
+      "heat": 0.131,
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
@@ -518,10 +534,10 @@
       "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
       "link": "",
       "metric": {
-        "likes": 474,
+        "likes": 475,
         "trend": 243
       },
-      "heat": 0.124,
+      "heat": 0.125,
       "publishedAt": "2026-07-17T13:46:01.000Z"
     },
     {
@@ -536,7 +552,7 @@
       "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "metric": {
         "up": 167,
-        "comments": 59
+        "comments": 60
       },
       "heat": 0.083,
       "publishedAt": "2026-12-14T13:59:18.000Z"
@@ -552,59 +568,28 @@
       "url": "https://news.ycombinator.com/item?id=50886353",
       "link": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
       "metric": {
-        "up": 81,
-        "comments": 89
+        "up": 83,
+        "comments": 92
       },
-      "heat": 0.075,
+      "heat": 0.077,
       "publishedAt": "2026-12-14T06:52:28.000Z"
     },
     {
-      "id": "v2ex:1264649",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:50894420",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "把抖音和 B 站的收藏夹接入 ChatGPT Dot，已开源",
-      "titleZh": "开源工具：将抖音和B站收藏夹接入ChatGPT",
-      "why": "开发者分享了如何通过工具实现短视频收藏夹自动同步至ChatGPT，方便调用。",
-      "url": "https://www.v2ex.com/t/1264649",
-      "link": "",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "titleZh": "当AI开始审视人文社科领域的研究论文",
+      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
+      "url": "https://news.ycombinator.com/item?id=50894420",
+      "link": "https://twitter.com/paulg/status/2132515722815316160",
       "metric": {
-        "comments": 2
+        "up": 57,
+        "comments": 79
       },
-      "heat": 0.067,
-      "publishedAt": "2026-12-14T11:33:31.000Z"
-    },
-    {
-      "id": "v2ex:1264574",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT 账号被限流了吗？",
-      "titleZh": "部分用户反馈 ChatGPT 出现服务超载报错",
-      "why": "用户反映账号频繁收到 503 报错，猜测是 OpenAI 服务器压力过大导致限流。",
-      "url": "https://www.v2ex.com/t/1264574",
-      "link": "",
-      "metric": {
-        "comments": 2
-      },
-      "heat": 0.067,
-      "publishedAt": "2026-12-14T07:26:18.000Z"
-    },
-    {
-      "id": "v2ex:1264331",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "[教程]没有苹果手机没有安卓手机只有华为，怎么给 Claude/chatgpt 充值（防自己忘了）",
-      "titleZh": "Claude/ChatGPT充值支付指南",
-      "why": "解决普通用户订阅AI服务的实际支付痛点。",
-      "url": "https://www.v2ex.com/t/1264331",
-      "link": "",
-      "metric": {
-        "comments": 2
-      },
-      "heat": 0.067,
-      "publishedAt": "2026-12-13T12:20:15.000Z"
+      "heat": 0.062,
+      "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
       "id": "github:openai/skills",
@@ -618,27 +603,10 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 29853
+        "total": 29872
       },
       "heat": 0.062,
-      "publishedAt": "2026-12-15T00:47:43.638Z"
-    },
-    {
-      "id": "hn:50894420",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "titleZh": "当AI开始审视人文社科领域的研究论文",
-      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
-      "url": "https://news.ycombinator.com/item?id=50894420",
-      "link": "https://twitter.com/paulg/status/2132515722815316160",
-      "metric": {
-        "up": 49,
-        "comments": 71
-      },
-      "heat": 0.056,
-      "publishedAt": "2026-12-14T18:25:33.000Z"
+      "publishedAt": "2026-12-15T01:17:44.038Z"
     },
     {
       "id": "hn:50889685",
@@ -654,7 +622,7 @@
         "up": 37,
         "comments": 76
       },
-      "heat": 0.055,
+      "heat": 0.054,
       "publishedAt": "2026-12-14T13:32:39.000Z"
     },
     {
@@ -688,8 +656,42 @@
         "up": 68,
         "comments": 46
       },
-      "heat": 0.047,
+      "heat": 0.046,
       "publishedAt": "2026-12-14T12:20:10.000Z"
+    },
+    {
+      "id": "github:openai/openai-cookbook",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "openai/openai-cookbook：Examples and guides for using the OpenAI API",
+      "titleZh": "OpenAI官方开发指南Cookbook",
+      "why": "开发者学习调用OpenAI API的最佳实践案例合集。",
+      "url": "https://github.com/openai/openai-cookbook",
+      "link": "",
+      "metric": {
+        "stars": 61,
+        "total": 78134
+      },
+      "heat": 0.04,
+      "publishedAt": "2026-12-15T01:17:44.038Z"
+    },
+    {
+      "id": "hn:50891739",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "titleZh": "AgentJam：让 AI Agent 之间实现互联、通信与交易",
+      "why": "开发者推出新平台，旨在解决 AI Agent 各自为战的问题，实现跨代理协作。",
+      "url": "https://news.ycombinator.com/item?id=50891739",
+      "link": "https://agentjam.com",
+      "metric": {
+        "up": 60,
+        "comments": 35
+      },
+      "heat": 0.037,
+      "publishedAt": "2026-12-14T15:50:47.000Z"
     }
   ],
   "homeCount": 5
