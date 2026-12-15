@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T01:17:44.038Z",
+  "updatedAt": "2026-12-15T01:47:40.149Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
@@ -85,14 +85,14 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-15T01:17:44.038Z"
+      "fetchedAt": "2026-12-15T01:47:40.149Z"
     },
     "Google": {
       "name": "Google（Gemini）",
       "page": "https://aistudio.google.com/status",
       "items": [],
       "filtered": true,
-      "fetchedAt": "2026-12-15T01:17:44.038Z"
+      "fetchedAt": "2026-12-15T01:47:40.149Z"
     },
     "OpenAI": {
       "name": "OpenAI 状态页",
@@ -101,13 +101,13 @@
         {
           "title": "Elevated error rates across ChatGPT, Codex",
           "url": "https://status.openai.com/incidents/01M9VJT5YX934SDTK57YZT3N62",
-          "publishedAt": "2026-12-15T00:57:42.000Z",
-          "resolved": false
+          "publishedAt": "2026-12-15T01:43:59.000Z",
+          "resolved": true
         },
         {
           "title": "Delays opening and sharing files in ChatGPT",
           "url": "https://status.openai.com/incidents/01M9VE1PE09RNXST33PT0ZTXPT",
-          "publishedAt": "2026-12-14T23:26:17.000Z",
+          "publishedAt": "2026-12-15T01:35:11.000Z",
           "resolved": false
         },
         {
@@ -244,7 +244,7 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-15T01:17:44.038Z"
+      "fetchedAt": "2026-12-15T01:47:40.149Z"
     }
   }
 }
