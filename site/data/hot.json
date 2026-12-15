@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T23:47:38.468Z",
+  "updatedAt": "2026-12-15T00:17:39.535Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 1788,
-        "comments": 773
+        "up": 1820,
+        "comments": 788
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
@@ -53,21 +53,21 @@
       "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
-      "id": "github:heygen-com/hyperframes",
+      "id": "github:mksglu/context-mode",
       "src": "github",
       "source": "GitHub 趋势",
       "kind": "repo",
-      "title": "heygen-com/hyperframes：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "titleZh": "HeyGen开源AI视频编辑器Hyperframes",
-      "why": "HeyGen发布的开源工具，支持通过代码生成或编辑视频。",
-      "url": "https://github.com/heygen-com/hyperframes",
+      "title": "mksglu/context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "titleZh": "开源插件context-mode：极大减少AI编程代理的上下文占用",
+      "why": "针对AI编程代理的痛点提供优化方案，有效降低上下文开销。",
+      "url": "https://github.com/mksglu/context-mode",
       "link": "",
       "metric": {
-        "stars": 1923,
-        "total": 104077
+        "stars": 1527,
+        "total": 40307
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T23:47:38.468Z"
+      "publishedAt": "2026-12-15T00:17:39.535Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -80,11 +80,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9591,
-        "trend": 1956
+        "likes": 9599,
+        "trend": 1953
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "github:heygen-com/hyperframes",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "heygen-com/hyperframes：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "titleZh": "HeyGen开源AI视频编辑器Hyperframes",
+      "why": "HeyGen发布的开源工具，支持通过代码生成或编辑视频。",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "link": "",
+      "metric": {
+        "stars": 1514,
+        "total": 104127
+      },
+      "heat": 0.991,
+      "publishedAt": "2026-12-15T00:17:39.535Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -97,28 +114,11 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 1930,
-        "trend": 1765
+        "likes": 1952,
+        "trend": 1782
       },
-      "heat": 0.902,
+      "heat": 0.912,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "github:mksglu/context-mode",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mksglu/context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "titleZh": "开源插件context-mode：极大减少AI编程代理的上下文占用",
-      "why": "针对AI编程代理的痛点提供优化方案，有效降低上下文开销。",
-      "url": "https://github.com/mksglu/context-mode",
-      "link": "",
-      "metric": {
-        "stars": 1524,
-        "total": 40288
-      },
-      "heat": 0.793,
-      "publishedAt": "2026-12-14T23:47:38.468Z"
     },
     {
       "id": "v2ex:1264557",
@@ -148,9 +148,9 @@
       "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
         "up": 566,
-        "comments": 785
+        "comments": 786
       },
-      "heat": 0.641,
+      "heat": 0.63,
       "publishedAt": "2026-12-14T01:37:28.000Z"
     },
     {
@@ -164,11 +164,45 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 490,
-        "comments": 616
+        "up": 499,
+        "comments": 626
       },
       "heat": 0.516,
       "publishedAt": "2026-12-14T14:50:12.000Z"
+    },
+    {
+      "id": "github:keygraphhq/shannon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "titleZh": "AI渗透测试工具Shannon开源",
+      "why": "AI在自动化安全漏洞挖掘领域的实际应用。",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "link": "",
+      "metric": {
+        "stars": 673,
+        "total": 54056
+      },
+      "heat": 0.441,
+      "publishedAt": "2026-12-15T00:17:39.535Z"
+    },
+    {
+      "id": "github:nousresearch/hermes-agent",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NousResearch/hermes-agent：The agent that grows with you",
+      "titleZh": "NousResearch开源hermes-agent",
+      "why": "知名模型厂商发布的可持续成长AI代理框架。",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "link": "",
+      "metric": {
+        "stars": 671,
+        "total": 272285
+      },
+      "heat": 0.439,
+      "publishedAt": "2026-12-15T00:17:39.535Z"
     },
     {
       "id": "v2ex:1264653",
@@ -197,45 +231,28 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1100,
-        "trend": 813
+        "likes": 1102,
+        "trend": 814
       },
-      "heat": 0.416,
+      "heat": 0.417,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
-      "id": "github:nousresearch/hermes-agent",
+      "id": "github:alexsjones/llmfit",
       "src": "github",
       "source": "GitHub 趋势",
       "kind": "repo",
-      "title": "NousResearch/hermes-agent：The agent that grows with you",
-      "titleZh": "NousResearch开源hermes-agent",
-      "why": "知名模型厂商发布的可持续成长AI代理框架。",
-      "url": "https://github.com/NousResearch/hermes-agent",
+      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
+      "titleZh": "开源工具llmfit：一键检测本地硬件可运行的模型",
+      "why": "帮助用户快速匹配本地算力与模型，解决部署困惑。",
+      "url": "https://github.com/AlexsJones/llmfit",
       "link": "",
       "metric": {
-        "stars": 676,
-        "total": 272277
+        "stars": 547,
+        "total": 40739
       },
-      "heat": 0.352,
-      "publishedAt": "2026-12-14T23:47:38.468Z"
-    },
-    {
-      "id": "github:keygraphhq/shannon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "titleZh": "AI渗透测试工具Shannon开源",
-      "why": "AI在自动化安全漏洞挖掘领域的实际应用。",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "link": "",
-      "metric": {
-        "stars": 672,
-        "total": 54046
-      },
-      "heat": 0.349,
-      "publishedAt": "2026-12-14T23:47:38.468Z"
+      "heat": 0.358,
+      "publishedAt": "2026-12-15T00:17:39.535Z"
     },
     {
       "id": "v2ex:1264589",
@@ -264,10 +281,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 720,
-        "trend": 597
+        "likes": 725,
+        "trend": 599
       },
-      "heat": 0.305,
+      "heat": 0.307,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -281,28 +298,27 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1502,
-        "trend": 596
+        "likes": 1507,
+        "trend": 598
       },
-      "heat": 0.305,
+      "heat": 0.306,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
-      "id": "github:alexsjones/llmfit",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
-      "titleZh": "开源工具llmfit：一键检测本地硬件可运行的模型",
-      "why": "帮助用户快速匹配本地算力与模型，解决部署困惑。",
-      "url": "https://github.com/AlexsJones/llmfit",
+      "id": "v2ex:1264711",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有没有人的 codex 重置了呀",
+      "titleZh": "Codex 使用额度疑似出现异常重置",
+      "why": "用户反馈额度在未到重置周期时自动恢复满额，推测可能存在系统Bug。",
+      "url": "https://www.v2ex.com/t/1264711",
       "link": "",
       "metric": {
-        "stars": 553,
-        "total": 40732
+        "comments": 8
       },
-      "heat": 0.288,
-      "publishedAt": "2026-12-14T23:47:38.468Z"
+      "heat": 0.267,
+      "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -315,10 +331,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1023,
-        "trend": 509
+        "likes": 1025,
+        "trend": 505
       },
-      "heat": 0.26,
+      "heat": 0.259,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -332,10 +348,10 @@
       "url": "https://news.ycombinator.com/item?id=50893169",
       "link": "https://gemini.google/overview/agent/",
       "metric": {
-        "up": 362,
-        "comments": 192
+        "up": 375,
+        "comments": 201
       },
-      "heat": 0.224,
+      "heat": 0.229,
       "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
@@ -349,10 +365,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 483,
-        "trend": 409
+        "likes": 487,
+        "trend": 410
       },
-      "heat": 0.209,
+      "heat": 0.21,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -366,10 +382,10 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 393,
-        "comments": 73
+        "up": 415,
+        "comments": 80
       },
-      "heat": 0.162,
+      "heat": 0.169,
       "publishedAt": "2026-12-14T16:32:17.000Z"
     },
     {
@@ -386,7 +402,7 @@
         "likes": 506,
         "trend": 302
       },
-      "heat": 0.154,
+      "heat": 0.155,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -400,10 +416,10 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3292,
-        "trend": 298
+        "likes": 3295,
+        "trend": 299
       },
-      "heat": 0.152,
+      "heat": 0.153,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -417,10 +433,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 363,
-        "trend": 297
+        "likes": 365,
+        "trend": 298
       },
-      "heat": 0.152,
+      "heat": 0.153,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -434,8 +450,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15609,
-        "trend": 292
+        "likes": 15611,
+        "trend": 291
       },
       "heat": 0.149,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -451,7 +467,7 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 694,
+        "likes": 698,
         "trend": 285
       },
       "heat": 0.146,
@@ -468,10 +484,10 @@
       "url": "https://huggingface.co/Cloudflare/clef-2",
       "link": "",
       "metric": {
-        "likes": 321,
+        "likes": 323,
         "trend": 265
       },
-      "heat": 0.135,
+      "heat": 0.136,
       "publishedAt": "2026-12-08T22:06:42.000Z"
     },
     {
@@ -485,10 +501,10 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 341,
-        "trend": 247
+        "likes": 347,
+        "trend": 250
       },
-      "heat": 0.126,
+      "heat": 0.128,
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
@@ -502,28 +518,11 @@
       "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
       "link": "",
       "metric": {
-        "likes": 471,
+        "likes": 474,
         "trend": 243
       },
       "heat": 0.124,
       "publishedAt": "2026-07-17T13:46:01.000Z"
-    },
-    {
-      "id": "github:openai/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "openai/skills：Skills Catalog for Codex",
-      "titleZh": "OpenAI发布Codex技能目录",
-      "why": "官方整理的Codex技能库，为开发者提供AI开发实践参考。",
-      "url": "https://github.com/openai/skills",
-      "link": "",
-      "metric": {
-        "stars": 185,
-        "total": 29838
-      },
-      "heat": 0.096,
-      "publishedAt": "2026-12-14T23:47:38.468Z"
     },
     {
       "id": "hn:50890044",
@@ -536,11 +535,28 @@
       "url": "https://news.ycombinator.com/item?id=50890044",
       "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "metric": {
-        "up": 161,
-        "comments": 57
+        "up": 165,
+        "comments": 58
       },
-      "heat": 0.082,
+      "heat": 0.083,
       "publishedAt": "2026-12-14T13:59:18.000Z"
+    },
+    {
+      "id": "hn:50886353",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "How AI is impacting Math 55 at Harvard",
+      "titleZh": "AI 对哈佛大学著名数学课程 Math 55 的影响",
+      "why": "华尔街日报探讨了生成式 AI 正在如何改变顶尖大学极高难度数学课的学习方式。",
+      "url": "https://news.ycombinator.com/item?id=50886353",
+      "link": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+      "metric": {
+        "up": 77,
+        "comments": 81
+      },
+      "heat": 0.07,
+      "publishedAt": "2026-12-14T06:52:28.000Z"
     },
     {
       "id": "v2ex:1264649",
@@ -591,21 +607,21 @@
       "publishedAt": "2026-12-13T12:20:15.000Z"
     },
     {
-      "id": "hn:50886353",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "How AI is impacting Math 55 at Harvard",
-      "titleZh": "AI 对哈佛大学著名数学课程 Math 55 的影响",
-      "why": "华尔街日报探讨了生成式 AI 正在如何改变顶尖大学极高难度数学课的学习方式。",
-      "url": "https://news.ycombinator.com/item?id=50886353",
-      "link": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+      "id": "github:openai/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "openai/skills：Skills Catalog for Codex",
+      "titleZh": "OpenAI发布Codex技能目录",
+      "why": "官方整理的Codex技能库，为开发者提供AI开发实践参考。",
+      "url": "https://github.com/openai/skills",
+      "link": "",
       "metric": {
-        "up": 70,
-        "comments": 69
+        "stars": 95,
+        "total": 29848
       },
       "heat": 0.062,
-      "publishedAt": "2026-12-14T06:52:28.000Z"
+      "publishedAt": "2026-12-15T00:17:39.535Z"
     },
     {
       "id": "hn:50889685",
@@ -618,7 +634,7 @@
       "url": "https://news.ycombinator.com/item?id=50889685",
       "link": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
       "metric": {
-        "up": 36,
+        "up": 37,
         "comments": 76
       },
       "heat": 0.056,
@@ -635,10 +651,10 @@
       "url": "https://news.ycombinator.com/item?id=50888819",
       "link": "https://firstthings.com/ai-is-not-intelligent/",
       "metric": {
-        "up": 31,
-        "comments": 70
+        "up": 32,
+        "comments": 72
       },
-      "heat": 0.051,
+      "heat": 0.052,
       "publishedAt": "2026-12-14T12:19:32.000Z"
     },
     {
@@ -652,8 +668,8 @@
       "url": "https://news.ycombinator.com/item?id=50894420",
       "link": "https://twitter.com/paulg/status/2132515722815316160",
       "metric": {
-        "up": 40,
-        "comments": 65
+        "up": 42,
+        "comments": 66
       },
       "heat": 0.051,
       "publishedAt": "2026-12-14T18:25:33.000Z"
@@ -672,25 +688,8 @@
         "up": 68,
         "comments": 46
       },
-      "heat": 0.048,
+      "heat": 0.047,
       "publishedAt": "2026-12-14T12:20:10.000Z"
-    },
-    {
-      "id": "hn:50891739",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-      "titleZh": "AgentJam：让 AI Agent 之间实现互联、通信与交易",
-      "why": "开发者推出新平台，旨在解决 AI Agent 各自为战的问题，实现跨代理协作。",
-      "url": "https://news.ycombinator.com/item?id=50891739",
-      "link": "https://agentjam.com",
-      "metric": {
-        "up": 55,
-        "comments": 34
-      },
-      "heat": 0.037,
-      "publishedAt": "2026-12-14T15:50:47.000Z"
     }
   ],
   "homeCount": 5
