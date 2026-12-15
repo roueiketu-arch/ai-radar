@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T19:17:39.170Z",
+  "updatedAt": "2026-12-15T19:47:45.735Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 11
+      "count": 12
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50899404",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
-        "up": 875,
-        "comments": 408
+        "up": 879,
+        "comments": 410
       },
       "heat": 1,
       "publishedAt": "2026-12-15T00:41:50.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3188,
-        "total": 106393
+        "total": 106430
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T19:17:39.170Z"
+      "publishedAt": "2026-12-15T19:47:45.735Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2734,
-        "trend": 2411
+        "likes": 2742,
+        "trend": 2418
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -97,10 +97,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9863,
+        "likes": 9867,
         "trend": 1798
       },
-      "heat": 0.746,
+      "heat": 0.744,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -117,7 +117,7 @@
         "up": 43,
         "comments": 1
       },
-      "heat": 0.713,
+      "heat": 0.711,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1689,
-        "total": 15550
+        "total": 15594
       },
       "heat": 0.53,
-      "publishedAt": "2026-12-15T19:17:39.170Z"
+      "publishedAt": "2026-12-15T19:47:45.735Z"
     },
     {
       "id": "v2ex:1264816",
@@ -154,6 +154,23 @@
       "publishedAt": "2026-12-15T04:56:22.000Z"
     },
     {
+      "id": "hf:paper:2612.22942",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "titleZh": "TAM：将3D点跟踪器改造为机器人操作策略",
+      "why": "该研究提出一种新方法，通过重用预训练视频扩散模型来实现通用的机器人动作规划。",
+      "url": "https://huggingface.co/papers/2612.22942",
+      "link": "",
+      "metric": {
+        "up": 26,
+        "comments": 1
+      },
+      "heat": 0.43,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
       "id": "hf:paper:2612.22396",
       "src": "hf",
       "source": "Hugging Face",
@@ -167,24 +184,7 @@
         "up": 25,
         "comments": 1
       },
-      "heat": 0.415,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.22942",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-      "titleZh": "TAM：将3D点跟踪器改造为机器人操作策略",
-      "why": "该研究提出一种新方法，通过重用预训练视频扩散模型来实现通用的机器人动作规划。",
-      "url": "https://huggingface.co/papers/2612.22942",
-      "link": "",
-      "metric": {
-        "up": 25,
-        "comments": 1
-      },
-      "heat": 0.415,
+      "heat": 0.414,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -198,10 +198,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1176,
+        "likes": 1177,
         "trend": 853
       },
-      "heat": 0.354,
+      "heat": 0.353,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -216,10 +216,10 @@
       "link": "",
       "metric": {
         "stars": 970,
-        "total": 41046
+        "total": 41061
       },
       "heat": 0.304,
-      "publishedAt": "2026-12-15T19:17:39.170Z"
+      "publishedAt": "2026-12-15T19:47:45.735Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -233,10 +233,10 @@
       "link": "",
       "metric": {
         "stars": 904,
-        "total": 348073
+        "total": 348089
       },
       "heat": 0.284,
-      "publishedAt": "2026-12-15T19:17:39.170Z"
+      "publishedAt": "2026-12-15T19:47:45.735Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -249,10 +249,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 826,
-        "trend": 656
+        "likes": 831,
+        "trend": 659
       },
-      "heat": 0.272,
+      "heat": 0.273,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -269,7 +269,7 @@
         "likes": 1555,
         "trend": 621
       },
-      "heat": 0.258,
+      "heat": 0.257,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -348,10 +348,27 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272886
+        "total": 272896
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-15T19:17:39.170Z"
+      "publishedAt": "2026-12-15T19:47:45.735Z"
+    },
+    {
+      "id": "hf:paper:2612.21970",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "titleZh": "ArtRL：用于智能体强化学习的在线自适应任务重写框架",
+      "why": "提出新范式解决强化学习中任务难度固定导致的训练瓶颈问题。",
+      "url": "https://huggingface.co/papers/2612.21970",
+      "link": "",
+      "metric": {
+        "up": 12,
+        "comments": 1
+      },
+      "heat": 0.199,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -365,27 +382,10 @@
       "link": "",
       "metric": {
         "stars": 589,
-        "total": 338392
+        "total": 338409
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-15T19:17:39.170Z"
-    },
-    {
-      "id": "hf:paper:2612.21970",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-      "titleZh": "ArtRL：用于智能体强化学习的在线自适应任务重写框架",
-      "why": "提出新范式解决强化学习中任务难度固定导致的训练瓶颈问题。",
-      "url": "https://huggingface.co/papers/2612.21970",
-      "link": "",
-      "metric": {
-        "up": 11,
-        "comments": 1
-      },
-      "heat": 0.182,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "publishedAt": "2026-12-15T19:47:45.735Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -415,10 +415,10 @@
       "url": "https://huggingface.co/papers/2612.21487",
       "link": "",
       "metric": {
-        "up": 9,
+        "up": 10,
         "comments": 2
       },
-      "heat": 0.149,
+      "heat": 0.165,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -432,11 +432,45 @@
       "url": "https://news.ycombinator.com/item?id=50899739",
       "link": "https://nu-mcp.nubank.com.br/?lang=en",
       "metric": {
-        "up": 117,
-        "comments": 57
+        "up": 118,
+        "comments": 58
+      },
+      "heat": 0.138,
+      "publishedAt": "2026-12-15T01:24:02.000Z"
+    },
+    {
+      "id": "hn:50905666",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Go Contributions in the LLM Era",
+      "titleZh": "LLM 时代下的 Go 语言贡献情况",
+      "why": "探讨AI工具普及后，开发者使用Go语言进行开源贡献和编程的变化。",
+      "url": "https://news.ycombinator.com/item?id=50905666",
+      "link": "https://go.dev/blog/llm-era",
+      "metric": {
+        "up": 162,
+        "comments": 35
       },
       "heat": 0.137,
-      "publishedAt": "2026-12-15T01:24:02.000Z"
+      "publishedAt": "2026-12-15T14:53:47.000Z"
+    },
+    {
+      "id": "hn:50906936",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "titleZh": "ChatGPT：Chat、Work 和 Codex 功能现已共享使用限额",
+      "why": "用户讨论OpenAI调整使用限额规则及其对日常工作流的影响。",
+      "url": "https://news.ycombinator.com/item?id=50906936",
+      "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "metric": {
+        "up": 97,
+        "comments": 65
+      },
+      "heat": 0.134,
+      "publishedAt": "2026-12-15T16:30:49.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -449,10 +483,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1073,
-        "trend": 327
+        "likes": 1074,
+        "trend": 325
       },
-      "heat": 0.136,
+      "heat": 0.134,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -466,8 +500,8 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 411,
-        "trend": 315
+        "likes": 413,
+        "trend": 317
       },
       "heat": 0.131,
       "publishedAt": "2026-12-09T21:59:57.000Z"
@@ -507,40 +541,6 @@
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
-      "id": "hn:50906936",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-      "titleZh": "ChatGPT：Chat、Work 和 Codex 功能现已共享使用限额",
-      "why": "用户讨论OpenAI调整使用限额规则及其对日常工作流的影响。",
-      "url": "https://news.ycombinator.com/item?id=50906936",
-      "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "metric": {
-        "up": 86,
-        "comments": 63
-      },
-      "heat": 0.125,
-      "publishedAt": "2026-12-15T16:30:49.000Z"
-    },
-    {
-      "id": "hn:50905666",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Go Contributions in the LLM Era",
-      "titleZh": "LLM 时代下的 Go 语言贡献情况",
-      "why": "探讨AI工具普及后，开发者使用Go语言进行开源贡献和编程的变化。",
-      "url": "https://news.ycombinator.com/item?id=50905666",
-      "link": "https://go.dev/blog/llm-era",
-      "metric": {
-        "up": 145,
-        "comments": 24
-      },
-      "heat": 0.114,
-      "publishedAt": "2026-12-15T14:53:47.000Z"
-    },
-    {
       "id": "v2ex:1264653",
       "src": "v2ex",
       "source": "V2EX",
@@ -557,23 +557,6 @@
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
-      "id": "hn:50905922",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Perplexity: The Browser in the Agent API",
-      "titleZh": "Perplexity推出Agent API，意在打造AI时代的浏览器",
-      "why": "网友讨论Perplexity如何通过API接口深度集成，改变用户与浏览器交互的模式。",
-      "url": "https://news.ycombinator.com/item?id=50905922",
-      "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-      "metric": {
-        "up": 66,
-        "comments": 36
-      },
-      "heat": 0.082,
-      "publishedAt": "2026-12-15T15:13:59.000Z"
-    },
-    {
       "id": "hn:50906767",
       "src": "hn",
       "source": "Hacker News",
@@ -584,11 +567,28 @@
       "url": "https://news.ycombinator.com/item?id=50906767",
       "link": "https://jo3-l.dev/posts/chonky-sdk/",
       "metric": {
-        "up": 82,
-        "comments": 25
+        "up": 98,
+        "comments": 35
       },
-      "heat": 0.078,
+      "heat": 0.099,
       "publishedAt": "2026-12-15T16:19:24.000Z"
+    },
+    {
+      "id": "hn:50905922",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Perplexity: The Browser in the Agent API",
+      "titleZh": "Perplexity推出Agent API，意在打造AI时代的浏览器",
+      "why": "网友讨论Perplexity如何通过API接口深度集成，改变用户与浏览器交互的模式。",
+      "url": "https://news.ycombinator.com/item?id=50905922",
+      "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "metric": {
+        "up": 69,
+        "comments": 40
+      },
+      "heat": 0.088,
+      "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
       "id": "v2ex:1264770",
@@ -618,10 +618,10 @@
       "link": "",
       "metric": {
         "stars": 232,
-        "total": 9070
+        "total": 9079
       },
       "heat": 0.073,
-      "publishedAt": "2026-12-15T19:17:39.170Z"
+      "publishedAt": "2026-12-15T19:47:45.735Z"
     },
     {
       "id": "v2ex:1264886",
@@ -667,10 +667,10 @@
       "url": "https://news.ycombinator.com/item?id=50903238",
       "link": "",
       "metric": {
-        "up": 31,
-        "comments": 25
+        "up": 32,
+        "comments": 26
       },
-      "heat": 0.048,
+      "heat": 0.049,
       "publishedAt": "2026-12-15T10:40:41.000Z"
     },
     {
@@ -685,10 +685,10 @@
       "link": "",
       "metric": {
         "stars": 109,
-        "total": 49397
+        "total": 49401
       },
       "heat": 0.034,
-      "publishedAt": "2026-12-15T19:17:39.170Z"
+      "publishedAt": "2026-12-15T19:47:45.735Z"
     }
   ],
   "homeCount": 5
