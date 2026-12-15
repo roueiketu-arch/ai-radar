@@ -11719,164 +11719,180 @@
     "codex-releases:7078063b4f45": {
       "s": "drop",
       "t": 1797365866280
+    },
+    "openrouter:qwen/qwen3.8-flash-next": {
+      "s": "done",
+      "t": 1797367666538
+    },
+    "claude-release-notes:December 15, 2026:dd431125a4f1": {
+      "s": "done",
+      "t": 1797367666538
+    },
+    "status:841c3b2910e1": {
+      "s": "done",
+      "t": 1797367666538
+    },
+    "hn:50909348": {
+      "s": "drop",
+      "t": 1797367666538
     }
   },
   "pending": [],
   "sources": {
     "openrouter": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
-      "lastCount": 219,
+      "lastCount": 220,
       "initialized": true
     },
     "hf": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 116,
       "initialized": true
     },
     "reset-tracker": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 111
     },
     "openai-news": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 1470,
       "initialized": true
     },
     "anthropic-news": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 0,
       "initialized": true
     },
     "claude-release-notes": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
-      "lastCount": 7,
+      "lastCount": 8,
       "initialized": true
     },
     "gemini-changelog": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 0,
       "initialized": true
     },
     "deepmind-blog": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 100,
       "initialized": true
     },
     "google-ai-blog": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 20,
       "initialized": true
     },
     "google-dev-blog": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 20,
       "initialized": true
     },
     "mistral-news": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 99,
       "initialized": true
     },
     "qwen-blog": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 44,
       "initialized": true
     },
     "claude-code-releases": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 10,
       "initialized": true
     },
     "codex-releases": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 1,
       "initialized": true
     },
     "gemini-cli-releases": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 1,
       "initialized": true
     },
     "hn": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
-      "lastCount": 6,
+      "lastCount": 7,
       "initialized": true
     },
     "status-claude": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 22,
       "initialized": true
     },
     "status-openai": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
-      "lastCount": 97,
+      "lastCount": 98,
       "initialized": true
     },
     "status-google-cloud": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 1,
       "initialized": true
     },
     "status-google-workspace": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 0,
       "initialized": true
     },
     "reset-tracker-codex": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 71
     },
     "reset-tracker-claude": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 16
     },
     "reset-tracker-gemini": {
       "failures": 0,
-      "lastSuccess": "2026-12-15T20:17:46.280Z",
+      "lastSuccess": "2026-12-15T20:47:46.538Z",
       "lastError": null,
       "lastCount": 19
     }
@@ -11923,12 +11939,12 @@
       "costUsd": 0.022611999999999997
     },
     "2026-12-15": {
-      "input": 54753,
-      "output": 7754,
+      "input": 56793,
+      "output": 8437,
       "thought": 0,
       "cached": 0,
-      "calls": 43,
-      "costUsd": 0.025319250000000005
+      "calls": 45,
+      "costUsd": 0.026853750000000006
     }
   },
   "migrations": {

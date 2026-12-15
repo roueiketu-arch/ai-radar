@@ -1,6 +1,35 @@
 {
   "items": [
     {
+      "id": "openrouter:qwen/qwen3.8-flash-next",
+      "source": "openrouter",
+      "sourceName": "OpenRouter 模型列表",
+      "vendor": "Qwen",
+      "category": "model",
+      "title": "Qwen3.8 Flash Next 上架 OpenRouter",
+      "summary": "阿里巴巴 Qwen 团队推出的多模态推理模型 Qwen3.8 Flash Next 已在 OpenRouter 上架。该模型支持文本、图像和视频输入，拥有 262,144 token 的上下文窗口。目前输入价格为每百万 token 0.15 美元，输出价格为每百万 token 0.50 美元。",
+      "originalTitle": "Qwen: Qwen3.8 Flash Next（OpenRouter 上架）",
+      "url": "https://openrouter.ai/qwen/qwen3.8-flash-next",
+      "publishedAt": "2026-12-15T20:32:31.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
+      "id": "status:841c3b2910e1",
+      "source": "status-openai",
+      "sourceName": "OpenAI 状态页",
+      "vendor": "OpenAI",
+      "category": "status",
+      "title": "ChatGPT 插件技能加载异常",
+      "summary": "OpenAI 官方状态页显示，部分私有插件技能在 ChatGPT 中可能无法正常加载。该故障目前处于处理中状态，可能会影响相关插件功能的正常使用。",
+      "originalTitle": "Some private plugin skills may not load in ChatGPT",
+      "url": "https://status.openai.com/incidents/01M9XP3AVEKE64AMNNWTR9T4TC",
+      "publishedAt": "2026-12-15T20:25:28.000Z",
+      "importance": 2,
+      "community": false
+    },
+    {
       "id": "google-dev-blog:17068c1039fa",
       "source": "google-dev-blog",
       "sourceName": "Google Developers Blog",
@@ -99,6 +128,21 @@
       "title": "Claude Terraform 提供程序更新",
       "summary": "Claude Terraform 提供程序发布新版本，引入了破坏性变更，部分参数和属性变更为对象类型。直接将这些参数设置为字符串会导致 terraform plan 失败，或可能触发资源意外变更、销毁及创建。用户需查阅变更日志以获取完整更新列表及迁移指南。",
       "originalTitle": "Terraform provider: arguments that take objects",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
+      "id": "claude-release-notes:December 15, 2026:dd431125a4f1",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Google Cloud 版 Claude 模型支持 OpenTelemetry API 追踪",
+      "summary": "在 Google Cloud 上运行的 Claude 模型（Anthropic 管理版）现已支持 OpenTelemetry API 追踪功能。用户可通过 Claude 控制台或 Admin API 添加追踪目的地，并配置相关权限以导出请求的 API 跨度（spans）数据。",
+      "originalTitle": "OpenTelemetry API tracing on Claude Models on Google Cloud (Anthropic managed)",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
       "publishedAt": "2026-12-15T12:00:00.000Z",
       "importance": 3,
@@ -4558,9 +4602,9 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-15T20:17:46.280Z",
+  "updatedAt": "2026-12-15T20:47:46.538Z",
   "schema": 2,
   "since": "2026-10-16T16:00:00.000Z",
   "days": 60,
-  "total": 1000
+  "total": 1003
 }

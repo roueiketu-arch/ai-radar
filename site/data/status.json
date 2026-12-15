@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:17:46.280Z",
+  "updatedAt": "2026-12-15T20:47:46.538Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
@@ -85,19 +85,25 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-15T20:17:46.280Z"
+      "fetchedAt": "2026-12-15T20:47:46.538Z"
     },
     "Google": {
       "name": "Google（Gemini）",
       "page": "https://aistudio.google.com/status",
       "items": [],
       "filtered": true,
-      "fetchedAt": "2026-12-15T20:17:46.280Z"
+      "fetchedAt": "2026-12-15T20:47:46.538Z"
     },
     "OpenAI": {
       "name": "OpenAI 状态页",
       "page": "https://status.openai.com",
       "items": [
+        {
+          "title": "Some private plugin skills may not load in ChatGPT",
+          "url": "https://status.openai.com/incidents/01M9XP3AVEKE64AMNNWTR9T4TC",
+          "publishedAt": "2026-12-15T20:25:28.000Z",
+          "resolved": false
+        },
         {
           "title": "Elevated errors with Responses API background mode",
           "url": "https://status.openai.com/incidents/01M9WHGEF3X6GW7EP189WBZ7A3",
@@ -250,7 +256,7 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-15T20:17:46.280Z"
+      "fetchedAt": "2026-12-15T20:47:46.538Z"
     }
   }
 }
