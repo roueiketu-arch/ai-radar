@@ -768,6 +768,21 @@
       "dd": 1
     },
     {
+      "id": "claude-release-notes:December 10, 2026:002d828bb19f",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude API新增按项目及标签的用量与成本报告",
+      "summary": "Anthropic在Usage and Cost Analytics API中新增功能，支持按Claude.ai项目及项目标签细分查看用量与成本。目前该功能处于Beta测试阶段，仅面向拥有项目标签访问权限的Claude Enterprise企业用户开放。",
+      "originalTitle": "Usage and cost reports by project and project tag",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "status:8da286424697",
       "source": "status-openai",
       "sourceName": "OpenAI 状态页",
@@ -4439,9 +4454,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-15T01:17:44.038Z",
+  "updatedAt": "2026-12-15T02:47:38.860Z",
   "schema": 2,
   "since": "2026-10-15T16:00:00.000Z",
   "days": 60,
-  "total": 990
+  "total": 991
 }

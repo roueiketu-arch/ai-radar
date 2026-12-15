@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:17:39.482Z",
+  "updatedAt": "2026-12-15T02:47:38.860Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 19
+      "count": 20
     },
     "github": {
       "ok": true,
@@ -30,27 +30,27 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 1891,
-        "comments": 819
+        "up": 1914,
+        "comments": 822
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
     },
     {
-      "id": "v2ex:1264444",
+      "id": "v2ex:1264496",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "6.3 astra 比 gemini neon 强很多吗，是否有必要跳车",
-      "titleZh": "Gemini 1.5 Pro 与 GPT-4o 的选购对比",
-      "why": "用户对比两款模型的使用体验，讨论当前多模态模型表现及订阅价值。",
-      "url": "https://www.v2ex.com/t/1264444",
+      "title": "关于冯骥称 GPT-6.3 惨绝人寰的一些看法",
+      "titleZh": "网友热议GPT-6.3 Astra的震撼表现",
+      "why": "针对模型超强能力引发的焦虑讨论，体现了用户对前沿AI进化速度的深刻感知。",
+      "url": "https://www.v2ex.com/t/1264496",
       "link": "",
       "metric": {
-        "comments": 58
+        "comments": 50
       },
       "heat": 1,
-      "publishedAt": "2026-12-14T02:38:07.000Z"
+      "publishedAt": "2026-12-14T04:00:51.000Z"
     },
     {
       "id": "github:mksglu/context-mode",
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1527,
-        "total": 40377
+        "total": 40397
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T02:17:39.482Z"
+      "publishedAt": "2026-12-15T02:47:38.860Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9636,
-        "trend": 1938
+        "likes": 9644,
+        "trend": 1939
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1514,
-        "total": 104437
+        "total": 104517
       },
       "heat": 0.991,
-      "publishedAt": "2026-12-15T02:17:39.482Z"
+      "publishedAt": "2026-12-15T02:47:38.860Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -114,10 +114,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2069,
-        "trend": 1878
+        "likes": 2106,
+        "trend": 1907
       },
-      "heat": 0.969,
+      "heat": 0.983,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -131,62 +131,11 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 532,
-        "comments": 655
+        "up": 549,
+        "comments": 658
       },
-      "heat": 0.522,
+      "heat": 0.524,
       "publishedAt": "2026-12-14T14:50:12.000Z"
-    },
-    {
-      "id": "github:keygraphhq/shannon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "titleZh": "AI渗透测试工具Shannon开源",
-      "why": "AI在自动化安全漏洞挖掘领域的实际应用。",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "link": "",
-      "metric": {
-        "stars": 673,
-        "total": 54106
-      },
-      "heat": 0.441,
-      "publishedAt": "2026-12-15T02:17:39.482Z"
-    },
-    {
-      "id": "github:nousresearch/hermes-agent",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NousResearch/hermes-agent：The agent that grows with you",
-      "titleZh": "NousResearch开源hermes-agent",
-      "why": "知名模型厂商发布的可持续成长AI代理框架。",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "link": "",
-      "metric": {
-        "stars": 671,
-        "total": 272339
-      },
-      "heat": 0.439,
-      "publishedAt": "2026-12-15T02:17:39.482Z"
-    },
-    {
-      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "Ideogram-4.6-dev 发布",
-      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "link": "",
-      "metric": {
-        "likes": 1112,
-        "trend": 815
-      },
-      "heat": 0.421,
-      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "v2ex:1264420",
@@ -201,25 +150,59 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.411,
+      "heat": 0.462,
       "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
-      "id": "github:alexsjones/llmfit",
+      "id": "github:keygraphhq/shannon",
       "src": "github",
       "source": "GitHub 趋势",
       "kind": "repo",
-      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
-      "titleZh": "开源工具llmfit：一键检测本地硬件可运行的模型",
-      "why": "帮助用户快速匹配本地算力与模型，解决部署困惑。",
-      "url": "https://github.com/AlexsJones/llmfit",
+      "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "titleZh": "AI渗透测试工具Shannon开源",
+      "why": "AI在自动化安全漏洞挖掘领域的实际应用。",
+      "url": "https://github.com/KeygraphHQ/shannon",
       "link": "",
       "metric": {
-        "stars": 547,
-        "total": 40792
+        "stars": 673,
+        "total": 54119
       },
-      "heat": 0.358,
-      "publishedAt": "2026-12-15T02:17:39.482Z"
+      "heat": 0.441,
+      "publishedAt": "2026-12-15T02:47:38.860Z"
+    },
+    {
+      "id": "github:nousresearch/hermes-agent",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NousResearch/hermes-agent：The agent that grows with you",
+      "titleZh": "NousResearch开源hermes-agent",
+      "why": "知名模型厂商发布的可持续成长AI代理框架。",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "link": "",
+      "metric": {
+        "stars": 671,
+        "total": 272358
+      },
+      "heat": 0.439,
+      "publishedAt": "2026-12-15T02:47:38.860Z"
+    },
+    {
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "link": "",
+      "metric": {
+        "likes": 1113,
+        "trend": 815
+      },
+      "heat": 0.42,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "v2ex:1264557",
@@ -232,9 +215,9 @@
       "url": "https://www.v2ex.com/t/1264557",
       "link": "",
       "metric": {
-        "comments": 25
+        "comments": 27
       },
-      "heat": 0.342,
+      "heat": 0.415,
       "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
@@ -248,10 +231,27 @@
       "url": "https://www.v2ex.com/t/1264711",
       "link": "",
       "metric": {
-        "comments": 23
+        "comments": 26
       },
-      "heat": 0.315,
+      "heat": 0.4,
       "publishedAt": "2026-12-14T23:49:23.000Z"
+    },
+    {
+      "id": "github:alexsjones/llmfit",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
+      "titleZh": "开源工具llmfit：一键检测本地硬件可运行的模型",
+      "why": "帮助用户快速匹配本地算力与模型，解决部署困惑。",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "link": "",
+      "metric": {
+        "stars": 547,
+        "total": 40805
+      },
+      "heat": 0.358,
+      "publishedAt": "2026-12-15T02:47:38.860Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -264,10 +264,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 740,
-        "trend": 601
+        "likes": 743,
+        "trend": 604
       },
-      "heat": 0.31,
+      "heat": 0.312,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -284,7 +284,7 @@
         "likes": 1515,
         "trend": 600
       },
-      "heat": 0.31,
+      "heat": 0.309,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -298,10 +298,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1034,
-        "trend": 484
+        "likes": 1035,
+        "trend": 477
       },
-      "heat": 0.25,
+      "heat": 0.246,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -315,10 +315,10 @@
       "url": "https://news.ycombinator.com/item?id=50893169",
       "link": "https://gemini.google/overview/agent/",
       "metric": {
-        "up": 417,
+        "up": 430,
         "comments": 209
       },
-      "heat": 0.237,
+      "heat": 0.238,
       "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
@@ -332,8 +332,8 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 496,
-        "trend": 412
+        "likes": 497,
+        "trend": 413
       },
       "heat": 0.213,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -351,7 +351,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.178,
+      "heat": 0.2,
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
@@ -365,11 +365,27 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 437,
-        "comments": 90
+        "up": 442,
+        "comments": 91
       },
       "heat": 0.175,
       "publishedAt": "2026-12-14T16:32:17.000Z"
+    },
+    {
+      "id": "v2ex:1264589",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT-6.3 Astra 那个笔尖识别，真的没有别的模型能做出来嘛？",
+      "titleZh": "GPT-6.3 Astra 笔尖识别功能引发热议",
+      "why": "网友探讨该功能的技术原理，质疑其是否被过度神话，讨论 Agent 自主调用工具的界限。",
+      "url": "https://www.v2ex.com/t/1264589",
+      "link": "",
+      "metric": {
+        "comments": 11
+      },
+      "heat": 0.169,
+      "publishedAt": "2026-12-14T07:50:14.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -416,27 +432,11 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15629,
-        "trend": 294
-      },
-      "heat": 0.152,
-      "publishedAt": "2026-07-23T07:55:24.000Z"
-    },
-    {
-      "id": "v2ex:1264589",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT-6.3 Astra 那个笔尖识别，真的没有别的模型能做出来嘛？",
-      "titleZh": "GPT-6.3 Astra 笔尖识别功能引发热议",
-      "why": "网友探讨该功能的技术原理，质疑其是否被过度神话，讨论 Agent 自主调用工具的界限。",
-      "url": "https://www.v2ex.com/t/1264589",
-      "link": "",
-      "metric": {
-        "comments": 11
+        "likes": 15630,
+        "trend": 293
       },
       "heat": 0.151,
-      "publishedAt": "2026-12-14T07:50:14.000Z"
+      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "hf:model:baidu/Unlimited-SVG",
@@ -450,9 +450,9 @@
       "link": "",
       "metric": {
         "likes": 3304,
-        "trend": 291
+        "trend": 287
       },
-      "heat": 0.15,
+      "heat": 0.148,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -467,7 +467,7 @@
       "link": "",
       "metric": {
         "likes": 710,
-        "trend": 276
+        "trend": 275
       },
       "heat": 0.142,
       "publishedAt": "2026-12-02T06:08:10.000Z"
@@ -483,10 +483,10 @@
       "url": "https://huggingface.co/Cloudflare/clef-2",
       "link": "",
       "metric": {
-        "likes": 333,
-        "trend": 266
+        "likes": 334,
+        "trend": 267
       },
-      "heat": 0.137,
+      "heat": 0.138,
       "publishedAt": "2026-12-08T22:06:42.000Z"
     },
     {
@@ -534,28 +534,28 @@
       "url": "https://news.ycombinator.com/item?id=50890044",
       "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "metric": {
-        "up": 168,
+        "up": 170,
         "comments": 61
       },
       "heat": 0.082,
       "publishedAt": "2026-12-14T13:59:18.000Z"
     },
     {
-      "id": "hn:50886353",
+      "id": "hn:50899404",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "How AI is impacting Math 55 at Harvard",
-      "titleZh": "AI 对哈佛大学著名数学课程 Math 55 的影响",
-      "why": "华尔街日报探讨了生成式 AI 正在如何改变顶尖大学极高难度数学课的学习方式。",
-      "url": "https://news.ycombinator.com/item?id=50886353",
-      "link": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "titleZh": "GPT-6.3 Astra 在视频生成与 3D 建模方面表现卓越",
+      "why": "网友热议新模型在多模态生成任务中的强大处理能力。",
+      "url": "https://news.ycombinator.com/item?id=50899404",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
-        "up": 83,
-        "comments": 96
+        "up": 160,
+        "comments": 64
       },
-      "heat": 0.078,
-      "publishedAt": "2026-12-14T06:52:28.000Z"
+      "heat": 0.081,
+      "publishedAt": "2026-12-15T00:41:50.000Z"
     },
     {
       "id": "hn:50894420",
@@ -568,11 +568,44 @@
       "url": "https://news.ycombinator.com/item?id=50894420",
       "link": "https://twitter.com/paulg/status/2132515722815316160",
       "metric": {
-        "up": 73,
-        "comments": 93
+        "up": 84,
+        "comments": 100
       },
-      "heat": 0.073,
+      "heat": 0.08,
       "publishedAt": "2026-12-14T18:25:33.000Z"
+    },
+    {
+      "id": "hn:50886353",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "How AI is impacting Math 55 at Harvard",
+      "titleZh": "AI 对哈佛大学著名数学课程 Math 55 的影响",
+      "why": "华尔街日报探讨了生成式 AI 正在如何改变顶尖大学极高难度数学课的学习方式。",
+      "url": "https://news.ycombinator.com/item?id=50886353",
+      "link": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+      "metric": {
+        "up": 84,
+        "comments": 97
+      },
+      "heat": 0.078,
+      "publishedAt": "2026-12-14T06:52:28.000Z"
+    },
+    {
+      "id": "v2ex:1264712",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "一直提示 Selected model is at capacity. Please try a different model.",
+      "titleZh": "模型频繁提示容量不足无法使用",
+      "why": "用户反馈近期调用模型时持续报错，显示服务器容量已满，导致无法正常使用。",
+      "url": "https://www.v2ex.com/t/1264712",
+      "link": "",
+      "metric": {
+        "comments": 4
+      },
+      "heat": 0.062,
+      "publishedAt": "2026-12-15T00:04:24.000Z"
     },
     {
       "id": "github:openai/skills",
@@ -586,10 +619,10 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 29897
+        "total": 29911
       },
       "heat": 0.062,
-      "publishedAt": "2026-12-15T02:17:39.482Z"
+      "publishedAt": "2026-12-15T02:47:38.860Z"
     },
     {
       "id": "hn:50889685",
@@ -603,27 +636,10 @@
       "link": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
       "metric": {
         "up": 37,
-        "comments": 77
+        "comments": 78
       },
       "heat": 0.054,
       "publishedAt": "2026-12-14T13:32:39.000Z"
-    },
-    {
-      "id": "hn:50899404",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "titleZh": "GPT-6.3 Astra 在视频生成与 3D 建模方面表现卓越",
-      "why": "网友热议新模型在多模态生成任务中的强大处理能力。",
-      "url": "https://news.ycombinator.com/item?id=50899404",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "metric": {
-        "up": 105,
-        "comments": 38
-      },
-      "heat": 0.051,
-      "publishedAt": "2026-12-15T00:41:50.000Z"
     },
     {
       "id": "hn:50888819",
@@ -653,10 +669,10 @@
       "url": "https://news.ycombinator.com/item?id=50888828",
       "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
       "metric": {
-        "up": 69,
-        "comments": 47
+        "up": 70,
+        "comments": 48
       },
-      "heat": 0.046,
+      "heat": 0.047,
       "publishedAt": "2026-12-14T12:20:10.000Z"
     },
     {
@@ -671,27 +687,10 @@
       "link": "",
       "metric": {
         "stars": 61,
-        "total": 78157
+        "total": 78168
       },
       "heat": 0.04,
-      "publishedAt": "2026-12-15T02:17:39.482Z"
-    },
-    {
-      "id": "hn:50891739",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-      "titleZh": "AgentJam：让 AI Agent 之间实现互联、通信与交易",
-      "why": "开发者推出新平台，旨在解决 AI Agent 各自为战的问题，实现跨代理协作。",
-      "url": "https://news.ycombinator.com/item?id=50891739",
-      "link": "https://agentjam.com",
-      "metric": {
-        "up": 62,
-        "comments": 36
-      },
-      "heat": 0.038,
-      "publishedAt": "2026-12-14T15:50:47.000Z"
+      "publishedAt": "2026-12-15T02:47:38.860Z"
     }
   ],
   "homeCount": 5
