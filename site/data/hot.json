@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:17:39.535Z",
+  "updatedAt": "2026-12-15T00:47:43.638Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 1820,
-        "comments": 788
+        "up": 1841,
+        "comments": 795
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1527,
-        "total": 40307
+        "total": 40317
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T00:17:39.535Z"
+      "publishedAt": "2026-12-15T00:47:43.638Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9599,
-        "trend": 1953
+        "likes": 9611,
+        "trend": 1955
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1514,
-        "total": 104127
+        "total": 104171
       },
       "heat": 0.991,
-      "publishedAt": "2026-12-15T00:17:39.535Z"
+      "publishedAt": "2026-12-15T00:47:43.638Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -114,10 +114,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 1952,
-        "trend": 1782
+        "likes": 1971,
+        "trend": 1797
       },
-      "heat": 0.912,
+      "heat": 0.919,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -147,11 +147,27 @@
       "url": "https://news.ycombinator.com/item?id=50883914",
       "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
       "metric": {
-        "up": 566,
-        "comments": 786
+        "up": 567,
+        "comments": 787
       },
-      "heat": 0.63,
+      "heat": 0.624,
       "publishedAt": "2026-12-14T01:37:28.000Z"
+    },
+    {
+      "id": "v2ex:1264711",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有没有人的 codex 重置了呀",
+      "titleZh": "Codex 使用额度疑似出现异常重置",
+      "why": "用户反馈额度在未到重置周期时自动恢复满额，推测可能存在系统Bug。",
+      "url": "https://www.v2ex.com/t/1264711",
+      "link": "",
+      "metric": {
+        "comments": 16
+      },
+      "heat": 0.533,
+      "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
       "id": "hn:50890747",
@@ -164,10 +180,10 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 499,
-        "comments": 626
+        "up": 503,
+        "comments": 631
       },
-      "heat": 0.516,
+      "heat": 0.514,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -182,10 +198,10 @@
       "link": "",
       "metric": {
         "stars": 673,
-        "total": 54056
+        "total": 54063
       },
       "heat": 0.441,
-      "publishedAt": "2026-12-15T00:17:39.535Z"
+      "publishedAt": "2026-12-15T00:47:43.638Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -199,10 +215,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272285
+        "total": 272293
       },
       "heat": 0.439,
-      "publishedAt": "2026-12-15T00:17:39.535Z"
+      "publishedAt": "2026-12-15T00:47:43.638Z"
     },
     {
       "id": "v2ex:1264653",
@@ -231,10 +247,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1102,
+        "likes": 1104,
         "trend": 814
       },
-      "heat": 0.417,
+      "heat": 0.416,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -249,10 +265,10 @@
       "link": "",
       "metric": {
         "stars": 547,
-        "total": 40739
+        "total": 40752
       },
       "heat": 0.358,
-      "publishedAt": "2026-12-15T00:17:39.535Z"
+      "publishedAt": "2026-12-15T00:47:43.638Z"
     },
     {
       "id": "v2ex:1264589",
@@ -281,8 +297,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 725,
-        "trend": 599
+        "likes": 731,
+        "trend": 600
       },
       "heat": 0.307,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -298,27 +314,11 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1507,
+        "likes": 1510,
         "trend": 598
       },
       "heat": 0.306,
       "publishedAt": "2026-12-08T01:40:01.000Z"
-    },
-    {
-      "id": "v2ex:1264711",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有没有人的 codex 重置了呀",
-      "titleZh": "Codex 使用额度疑似出现异常重置",
-      "why": "用户反馈额度在未到重置周期时自动恢复满额，推测可能存在系统Bug。",
-      "url": "https://www.v2ex.com/t/1264711",
-      "link": "",
-      "metric": {
-        "comments": 8
-      },
-      "heat": 0.267,
-      "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -331,10 +331,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1025,
-        "trend": 505
+        "likes": 1029,
+        "trend": 508
       },
-      "heat": 0.259,
+      "heat": 0.26,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -348,10 +348,10 @@
       "url": "https://news.ycombinator.com/item?id=50893169",
       "link": "https://gemini.google/overview/agent/",
       "metric": {
-        "up": 375,
-        "comments": 201
+        "up": 387,
+        "comments": 204
       },
-      "heat": 0.229,
+      "heat": 0.232,
       "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
@@ -365,7 +365,7 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 487,
+        "likes": 490,
         "trend": 410
       },
       "heat": 0.21,
@@ -382,10 +382,10 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 415,
-        "comments": 80
+        "up": 428,
+        "comments": 86
       },
-      "heat": 0.169,
+      "heat": 0.175,
       "publishedAt": "2026-12-14T16:32:17.000Z"
     },
     {
@@ -399,10 +399,10 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 506,
+        "likes": 511,
         "trend": 302
       },
-      "heat": 0.155,
+      "heat": 0.154,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -416,10 +416,10 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3295,
-        "trend": 299
+        "likes": 3300,
+        "trend": 298
       },
-      "heat": 0.153,
+      "heat": 0.152,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -433,10 +433,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 365,
+        "likes": 367,
         "trend": 298
       },
-      "heat": 0.153,
+      "heat": 0.152,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -450,8 +450,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15611,
-        "trend": 291
+        "likes": 15612,
+        "trend": 292
       },
       "heat": 0.149,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -467,10 +467,10 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 698,
-        "trend": 285
+        "likes": 701,
+        "trend": 283
       },
-      "heat": 0.146,
+      "heat": 0.145,
       "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
@@ -484,7 +484,7 @@
       "url": "https://huggingface.co/Cloudflare/clef-2",
       "link": "",
       "metric": {
-        "likes": 323,
+        "likes": 325,
         "trend": 265
       },
       "heat": 0.136,
@@ -501,10 +501,10 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 347,
-        "trend": 250
+        "likes": 351,
+        "trend": 253
       },
-      "heat": 0.128,
+      "heat": 0.129,
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
@@ -535,8 +535,8 @@
       "url": "https://news.ycombinator.com/item?id=50890044",
       "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "metric": {
-        "up": 165,
-        "comments": 58
+        "up": 167,
+        "comments": 59
       },
       "heat": 0.083,
       "publishedAt": "2026-12-14T13:59:18.000Z"
@@ -552,10 +552,10 @@
       "url": "https://news.ycombinator.com/item?id=50886353",
       "link": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
       "metric": {
-        "up": 77,
-        "comments": 81
+        "up": 81,
+        "comments": 89
       },
-      "heat": 0.07,
+      "heat": 0.075,
       "publishedAt": "2026-12-14T06:52:28.000Z"
     },
     {
@@ -618,10 +618,27 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 29848
+        "total": 29853
       },
       "heat": 0.062,
-      "publishedAt": "2026-12-15T00:17:39.535Z"
+      "publishedAt": "2026-12-15T00:47:43.638Z"
+    },
+    {
+      "id": "hn:50894420",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "titleZh": "当AI开始审视人文社科领域的研究论文",
+      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
+      "url": "https://news.ycombinator.com/item?id=50894420",
+      "link": "https://twitter.com/paulg/status/2132515722815316160",
+      "metric": {
+        "up": 49,
+        "comments": 71
+      },
+      "heat": 0.056,
+      "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
       "id": "hn:50889685",
@@ -637,7 +654,7 @@
         "up": 37,
         "comments": 76
       },
-      "heat": 0.056,
+      "heat": 0.055,
       "publishedAt": "2026-12-14T13:32:39.000Z"
     },
     {
@@ -654,25 +671,8 @@
         "up": 32,
         "comments": 72
       },
-      "heat": 0.052,
-      "publishedAt": "2026-12-14T12:19:32.000Z"
-    },
-    {
-      "id": "hn:50894420",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "titleZh": "当AI开始审视人文社科领域的研究论文",
-      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
-      "url": "https://news.ycombinator.com/item?id=50894420",
-      "link": "https://twitter.com/paulg/status/2132515722815316160",
-      "metric": {
-        "up": 42,
-        "comments": 66
-      },
       "heat": 0.051,
-      "publishedAt": "2026-12-14T18:25:33.000Z"
+      "publishedAt": "2026-12-14T12:19:32.000Z"
     },
     {
       "id": "hn:50888828",
