@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T03:17:38.148Z",
+  "updatedAt": "2026-12-15T03:47:41.322Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 19
+      "count": 20
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 1935,
-        "comments": 831
+        "up": 1953,
+        "comments": 838
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
@@ -48,27 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1527,
-        "total": 40426
+        "total": 40454
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T03:17:38.148Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 9654,
-        "trend": 1937
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
+      "publishedAt": "2026-12-15T03:47:41.322Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -81,10 +64,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2137,
-        "trend": 1932
+        "likes": 2171,
+        "trend": 1959
       },
-      "heat": 0.997,
+      "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -99,10 +82,43 @@
       "link": "",
       "metric": {
         "stars": 1514,
-        "total": 104601
+        "total": 104679
       },
       "heat": 0.991,
-      "publishedAt": "2026-12-15T03:17:38.148Z"
+      "publishedAt": "2026-12-15T03:47:41.322Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 9660,
+        "trend": 1930
+      },
+      "heat": 0.985,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "v2ex:1264496",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "关于冯骥称 GPT-6.3 惨绝人寰的一些看法",
+      "titleZh": "网友热议GPT-6.3 Astra的震撼表现",
+      "why": "针对模型超强能力引发的焦虑讨论，体现了用户对前沿AI进化速度的深刻感知。",
+      "url": "https://www.v2ex.com/t/1264496",
+      "link": "",
+      "metric": {
+        "comments": 50
+      },
+      "heat": 0.89,
+      "publishedAt": "2026-12-14T04:00:51.000Z"
     },
     {
       "id": "hn:50890747",
@@ -115,10 +131,10 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 564,
-        "comments": 667
+        "up": 576,
+        "comments": 675
       },
-      "heat": 0.528,
+      "heat": 0.531,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -133,10 +149,10 @@
       "link": "",
       "metric": {
         "stars": 673,
-        "total": 54135
+        "total": 54147
       },
       "heat": 0.441,
-      "publishedAt": "2026-12-15T03:17:38.148Z"
+      "publishedAt": "2026-12-15T03:47:41.322Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -150,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272377
+        "total": 272386
       },
       "heat": 0.439,
-      "publishedAt": "2026-12-15T03:17:38.148Z"
+      "publishedAt": "2026-12-15T03:47:41.322Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -166,10 +182,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1115,
-        "trend": 817
+        "likes": 1117,
+        "trend": 818
       },
-      "heat": 0.422,
+      "heat": 0.418,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -185,7 +201,7 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.417,
+      "heat": 0.411,
       "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
@@ -201,7 +217,7 @@
       "metric": {
         "comments": 28
       },
-      "heat": 0.389,
+      "heat": 0.384,
       "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
@@ -217,7 +233,7 @@
       "metric": {
         "comments": 27
       },
-      "heat": 0.375,
+      "heat": 0.37,
       "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
@@ -232,10 +248,10 @@
       "link": "",
       "metric": {
         "stars": 547,
-        "total": 40818
+        "total": 40830
       },
       "heat": 0.358,
-      "publishedAt": "2026-12-15T03:17:38.148Z"
+      "publishedAt": "2026-12-15T03:47:41.322Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -251,7 +267,7 @@
         "likes": 743,
         "trend": 604
       },
-      "heat": 0.312,
+      "heat": 0.308,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -265,10 +281,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1515,
-        "trend": 600
+        "likes": 1516,
+        "trend": 601
       },
-      "heat": 0.31,
+      "heat": 0.307,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -282,10 +298,10 @@
       "url": "https://news.ycombinator.com/item?id=50893169",
       "link": "https://gemini.google/overview/agent/",
       "metric": {
-        "up": 444,
-        "comments": 216
+        "up": 452,
+        "comments": 225
       },
-      "heat": 0.244,
+      "heat": 0.249,
       "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
@@ -299,10 +315,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1035,
-        "trend": 473
+        "likes": 1037,
+        "trend": 465
       },
-      "heat": 0.244,
+      "heat": 0.237,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -319,7 +335,7 @@
         "likes": 497,
         "trend": 413
       },
-      "heat": 0.213,
+      "heat": 0.211,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -335,7 +351,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.181,
+      "heat": 0.178,
       "publishedAt": "2026-12-14T07:50:14.000Z"
     },
     {
@@ -351,7 +367,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.181,
+      "heat": 0.178,
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
@@ -365,10 +381,10 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 446,
+        "up": 448,
         "comments": 91
       },
-      "heat": 0.175,
+      "heat": 0.174,
       "publishedAt": "2026-12-14T16:32:17.000Z"
     },
     {
@@ -382,10 +398,10 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 520,
-        "trend": 305
+        "likes": 521,
+        "trend": 306
       },
-      "heat": 0.157,
+      "heat": 0.156,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -399,10 +415,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 375,
-        "trend": 301
+        "likes": 376,
+        "trend": 302
       },
-      "heat": 0.155,
+      "heat": 0.154,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -416,10 +432,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15631,
+        "likes": 15633,
         "trend": 293
       },
-      "heat": 0.151,
+      "heat": 0.15,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -434,9 +450,9 @@
       "link": "",
       "metric": {
         "likes": 3305,
-        "trend": 288
+        "trend": 287
       },
-      "heat": 0.149,
+      "heat": 0.147,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -450,10 +466,10 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 710,
-        "trend": 270
+        "likes": 712,
+        "trend": 268
       },
-      "heat": 0.139,
+      "heat": 0.137,
       "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
@@ -470,7 +486,7 @@
         "likes": 334,
         "trend": 267
       },
-      "heat": 0.138,
+      "heat": 0.136,
       "publishedAt": "2026-12-08T22:06:42.000Z"
     },
     {
@@ -484,11 +500,28 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 370,
-        "trend": 258
+        "likes": 372,
+        "trend": 260
       },
       "heat": 0.133,
       "publishedAt": "2026-12-10T13:37:26.000Z"
+    },
+    {
+      "id": "hn:50899404",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "titleZh": "GPT-6.3 Astra 在视频生成与 3D 建模方面表现卓越",
+      "why": "网友热议新模型在多模态生成任务中的强大处理能力。",
+      "url": "https://news.ycombinator.com/item?id=50899404",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "metric": {
+        "up": 246,
+        "comments": 111
+      },
+      "heat": 0.129,
+      "publishedAt": "2026-12-15T00:41:50.000Z"
     },
     {
       "id": "hf:model:BILGEM-AI/Bilge-9B-base",
@@ -504,25 +537,8 @@
         "likes": 481,
         "trend": 243
       },
-      "heat": 0.125,
+      "heat": 0.124,
       "publishedAt": "2026-07-17T13:46:01.000Z"
-    },
-    {
-      "id": "hn:50899404",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "titleZh": "GPT-6.3 Astra 在视频生成与 3D 建模方面表现卓越",
-      "why": "网友热议新模型在多模态生成任务中的强大处理能力。",
-      "url": "https://news.ycombinator.com/item?id=50899404",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "metric": {
-        "up": 203,
-        "comments": 87
-      },
-      "heat": 0.105,
-      "publishedAt": "2026-12-15T00:41:50.000Z"
     },
     {
       "id": "hn:50894420",
@@ -535,10 +551,10 @@
       "url": "https://news.ycombinator.com/item?id=50894420",
       "link": "https://twitter.com/paulg/status/2132515722815316160",
       "metric": {
-        "up": 92,
-        "comments": 111
+        "up": 99,
+        "comments": 117
       },
-      "heat": 0.087,
+      "heat": 0.092,
       "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
@@ -553,10 +569,26 @@
       "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "metric": {
         "up": 170,
-        "comments": 62
+        "comments": 63
       },
       "heat": 0.082,
       "publishedAt": "2026-12-14T13:59:18.000Z"
+    },
+    {
+      "id": "v2ex:1264742",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有人试用 OpenAI Skydive 吗？言出法随！贾维斯时代！就是太太太费额度了",
+      "titleZh": "体验 OpenAI Skydive：响应神速但极其耗费额度",
+      "why": "用户反馈新功能带来类贾维斯的交互体验，但调用成本过高引发讨论。",
+      "url": "https://www.v2ex.com/t/1264742",
+      "link": "",
+      "metric": {
+        "comments": 6
+      },
+      "heat": 0.082,
+      "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
       "id": "hn:50886353",
@@ -572,7 +604,7 @@
         "up": 85,
         "comments": 97
       },
-      "heat": 0.078,
+      "heat": 0.077,
       "publishedAt": "2026-12-14T06:52:28.000Z"
     },
     {
@@ -587,10 +619,26 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 29928
+        "total": 29939
       },
       "heat": 0.062,
-      "publishedAt": "2026-12-15T03:17:38.148Z"
+      "publishedAt": "2026-12-15T03:47:41.322Z"
+    },
+    {
+      "id": "v2ex:1264770",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Codex 重置有什么限制吗？",
+      "titleZh": "Codex 用户讨论额度重置限制",
+      "why": "用户交流账号额度重置规则，反映当前额度消耗速度较快。",
+      "url": "https://www.v2ex.com/t/1264770",
+      "link": "",
+      "metric": {
+        "comments": 4
+      },
+      "heat": 0.055,
+      "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
       "id": "v2ex:1264712",
@@ -605,7 +653,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.056,
+      "heat": 0.055,
       "publishedAt": "2026-12-15T00:04:24.000Z"
     },
     {
@@ -620,7 +668,7 @@
       "link": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
       "metric": {
         "up": 37,
-        "comments": 78
+        "comments": 79
       },
       "heat": 0.054,
       "publishedAt": "2026-12-14T13:32:39.000Z"
@@ -641,56 +689,6 @@
       },
       "heat": 0.049,
       "publishedAt": "2026-12-14T12:19:32.000Z"
-    },
-    {
-      "id": "hn:50888828",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "titleZh": "Radio ga ga：极简复古的AI语音交互设备",
-      "why": "该项目用模拟拨盘和电子墨水屏取代屏幕，带来独特的离线感AI语音交互体验。",
-      "url": "https://news.ycombinator.com/item?id=50888828",
-      "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-      "metric": {
-        "up": 70,
-        "comments": 48
-      },
-      "heat": 0.046,
-      "publishedAt": "2026-12-14T12:20:10.000Z"
-    },
-    {
-      "id": "v2ex:1264742",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有人试用 OpenAI Skydive 吗？言出法随！贾维斯时代！就是太太太费额度了",
-      "titleZh": "体验 OpenAI Skydive：响应神速但极其耗费额度",
-      "why": "用户反馈新功能带来类贾维斯的交互体验，但调用成本过高引发讨论。",
-      "url": "https://www.v2ex.com/t/1264742",
-      "link": "",
-      "metric": {
-        "comments": 3
-      },
-      "heat": 0.042,
-      "publishedAt": "2026-12-15T01:55:41.000Z"
-    },
-    {
-      "id": "github:openai/openai-cookbook",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "openai/openai-cookbook：Examples and guides for using the OpenAI API",
-      "titleZh": "OpenAI官方开发指南Cookbook",
-      "why": "开发者学习调用OpenAI API的最佳实践案例合集。",
-      "url": "https://github.com/openai/openai-cookbook",
-      "link": "",
-      "metric": {
-        "stars": 61,
-        "total": 78179
-      },
-      "heat": 0.04,
-      "publishedAt": "2026-12-15T03:17:38.148Z"
     }
   ],
   "homeCount": 5
