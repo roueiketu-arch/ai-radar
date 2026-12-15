@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T07:47:42.578Z",
+  "updatedAt": "2026-12-15T08:17:39.320Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 22
+      "count": 23
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 34
+      "count": 35
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 2091,
-        "comments": 887
+        "up": 2104,
+        "comments": 890
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1527,
-        "total": 40628
+        "total": 40647
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T07:47:42.578Z"
+      "publishedAt": "2026-12-15T08:17:39.320Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2364,
-        "trend": 2118
+        "likes": 2387,
+        "trend": 2137
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -82,27 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1514,
-        "total": 105194
+        "total": 105263
       },
       "heat": 0.991,
-      "publishedAt": "2026-12-15T07:47:42.578Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 9697,
-        "trend": 1898
-      },
-      "heat": 0.896,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
+      "publishedAt": "2026-12-15T08:17:39.320Z"
     },
     {
       "id": "v2ex:1264800",
@@ -115,10 +98,27 @@
       "url": "https://www.v2ex.com/t/1264800",
       "link": "",
       "metric": {
-        "comments": 72
+        "comments": 80
       },
-      "heat": 0.853,
+      "heat": 0.905,
       "publishedAt": "2026-12-15T03:56:24.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 9703,
+        "trend": 1889
+      },
+      "heat": 0.884,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hn:50890747",
@@ -131,10 +131,10 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 618,
-        "comments": 698
+        "up": 620,
+        "comments": 704
       },
-      "heat": 0.521,
+      "heat": 0.522,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -149,10 +149,10 @@
       "link": "",
       "metric": {
         "stars": 673,
-        "total": 54267
+        "total": 54284
       },
       "heat": 0.441,
-      "publishedAt": "2026-12-15T07:47:42.578Z"
+      "publishedAt": "2026-12-15T08:17:39.320Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -166,27 +166,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272467
+        "total": 272479
       },
       "heat": 0.439,
-      "publishedAt": "2026-12-15T07:47:42.578Z"
-    },
-    {
-      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "Ideogram-4.6-dev 发布",
-      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "link": "",
-      "metric": {
-        "likes": 1127,
-        "trend": 826
-      },
-      "heat": 0.39,
-      "publishedAt": "2026-12-01T19:10:20.000Z"
+      "publishedAt": "2026-12-15T08:17:39.320Z"
     },
     {
       "id": "hf:paper:2612.21728",
@@ -199,10 +182,10 @@
       "url": "https://huggingface.co/papers/2612.21728",
       "link": "",
       "metric": {
-        "up": 20,
+        "up": 23,
         "comments": 1
       },
-      "heat": 0.378,
+      "heat": 0.431,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -216,11 +199,28 @@
       "url": "https://huggingface.co/papers/2612.20551",
       "link": "",
       "metric": {
-        "up": 19,
+        "up": 21,
         "comments": 1
       },
-      "heat": 0.359,
+      "heat": 0.393,
       "publishedAt": "2026-12-12T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "link": "",
+      "metric": {
+        "likes": 1128,
+        "trend": 827
+      },
+      "heat": 0.387,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "github:alexsjones/llmfit",
@@ -234,10 +234,26 @@
       "link": "",
       "metric": {
         "stars": 547,
-        "total": 40928
+        "total": 40942
       },
       "heat": 0.358,
-      "publishedAt": "2026-12-15T07:47:42.578Z"
+      "publishedAt": "2026-12-15T08:17:39.320Z"
+    },
+    {
+      "id": "v2ex:1264816",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "让 6.3astra 尝试还原被打马赛克的内容，耗时 3 分钟",
+      "titleZh": "测试 Gemini 1.5 Pro 还原图片马赛克内容",
+      "why": "网友实测模型处理受损图片的能力，引发对 AI 视觉识别边界的讨论。",
+      "url": "https://www.v2ex.com/t/1264816",
+      "link": "",
+      "metric": {
+        "comments": 32
+      },
+      "heat": 0.305,
+      "publishedAt": "2026-12-15T04:56:22.000Z"
     },
     {
       "id": "v2ex:1264711",
@@ -252,7 +268,7 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.304,
+      "heat": 0.295,
       "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
@@ -268,24 +284,25 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.304,
+      "heat": 0.295,
       "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
-      "id": "v2ex:1264816",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "让 6.3astra 尝试还原被打马赛克的内容，耗时 3 分钟",
-      "titleZh": "测试 Gemini 1.5 Pro 还原图片马赛克内容",
-      "why": "网友实测模型处理受损图片的能力，引发对 AI 视觉识别边界的讨论。",
-      "url": "https://www.v2ex.com/t/1264816",
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "comments": 30
+        "likes": 762,
+        "trend": 621
       },
-      "heat": 0.294,
-      "publishedAt": "2026-12-15T04:56:22.000Z"
+      "heat": 0.291,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "v2ex:1264420",
@@ -300,25 +317,8 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.294,
+      "heat": 0.286,
       "publishedAt": "2026-12-14T01:57:42.000Z"
-    },
-    {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 761,
-        "trend": 620
-      },
-      "heat": 0.293,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -334,7 +334,7 @@
         "likes": 1525,
         "trend": 610
       },
-      "heat": 0.288,
+      "heat": 0.285,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -348,10 +348,10 @@
       "url": "https://news.ycombinator.com/item?id=50893169",
       "link": "https://gemini.google/overview/agent/",
       "metric": {
-        "up": 505,
-        "comments": 249
+        "up": 512,
+        "comments": 252
       },
-      "heat": 0.26,
+      "heat": 0.262,
       "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
@@ -365,10 +365,10 @@
       "url": "https://news.ycombinator.com/item?id=50899404",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
-        "up": 508,
-        "comments": 220
+        "up": 533,
+        "comments": 229
       },
-      "heat": 0.245,
+      "heat": 0.255,
       "publishedAt": "2026-12-15T00:41:50.000Z"
     },
     {
@@ -384,25 +384,8 @@
       "metric": {
         "comments": 21
       },
-      "heat": 0.206,
+      "heat": 0.2,
       "publishedAt": "2026-12-15T01:55:41.000Z"
-    },
-    {
-      "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "CohereLabs/cohere-transcribe-2.0（automatic-speech-recognition）",
-      "titleZh": "CohereLabs 推出语音转录模型 2.0",
-      "why": "CohereLabs 发布的高效自动语音识别模型，社区下载量很高。",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-      "link": "",
-      "metric": {
-        "likes": 1043,
-        "trend": 416
-      },
-      "heat": 0.196,
-      "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -415,11 +398,45 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 499,
-        "trend": 415
+        "likes": 500,
+        "trend": 416
       },
-      "heat": 0.196,
+      "heat": 0.195,
       "publishedAt": "2026-12-07T18:55:29.000Z"
+    },
+    {
+      "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "CohereLabs/cohere-transcribe-2.0（automatic-speech-recognition）",
+      "titleZh": "CohereLabs 推出语音转录模型 2.0",
+      "why": "CohereLabs 发布的高效自动语音识别模型，社区下载量很高。",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "link": "",
+      "metric": {
+        "likes": 1044,
+        "trend": 410
+      },
+      "heat": 0.192,
+      "publishedAt": "2026-12-04T16:26:20.000Z"
+    },
+    {
+      "id": "hf:paper:2612.20721",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "BiSeek: Repurposing Generative Video--Language Models for Fine-Grained Perception",
+      "titleZh": "BiSeek：提升视频大模型的细粒度感知能力",
+      "why": "该研究提出一种新方法，让多模态模型能更精准地理解视频的时空细节。",
+      "url": "https://huggingface.co/papers/2612.20721",
+      "link": "",
+      "metric": {
+        "up": 10,
+        "comments": 1
+      },
+      "heat": 0.187,
+      "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
       "id": "hn:50892409",
@@ -432,7 +449,7 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 477,
+        "up": 482,
         "comments": 97
       },
       "heat": 0.174,
@@ -452,7 +469,7 @@
         "up": 9,
         "comments": 1
       },
-      "heat": 0.17,
+      "heat": 0.168,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -466,11 +483,28 @@
       "url": "https://news.ycombinator.com/item?id=50894420",
       "link": "https://twitter.com/paulg/status/2132515722815316160",
       "metric": {
-        "up": 160,
-        "comments": 214
+        "up": 171,
+        "comments": 219
       },
-      "heat": 0.152,
+      "heat": 0.157,
       "publishedAt": "2026-12-14T18:25:33.000Z"
+    },
+    {
+      "id": "hf:paper:2612.20776",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "EraseAnything: A Unified Video Eraser for Objects and Overlays",
+      "titleZh": "EraseAnything：通用的视频目标与遮罩擦除工具",
+      "why": "该模型通过语义选择实现视频中物体及投影的自动擦除与修复。",
+      "url": "https://huggingface.co/papers/2612.20776",
+      "link": "",
+      "metric": {
+        "up": 8,
+        "comments": 1
+      },
+      "heat": 0.15,
+      "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -486,7 +520,7 @@
         "likes": 527,
         "trend": 310
       },
-      "heat": 0.146,
+      "heat": 0.145,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -503,7 +537,7 @@
         "likes": 378,
         "trend": 304
       },
-      "heat": 0.144,
+      "heat": 0.142,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -517,45 +551,11 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15652,
-        "trend": 294
+        "likes": 15655,
+        "trend": 295
       },
-      "heat": 0.139,
+      "heat": 0.138,
       "publishedAt": "2026-07-23T07:55:24.000Z"
-    },
-    {
-      "id": "hf:model:baidu/Unlimited-SVG",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "baidu/Unlimited-SVG（image-text-to-text）",
-      "titleZh": "百度开源 Unlimited-SVG 模型",
-      "why": "支持图文转文本任务，因处理 SVG 图像能力受到社区广泛关注。",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "link": "",
-      "metric": {
-        "likes": 3309,
-        "trend": 282
-      },
-      "heat": 0.133,
-      "publishedAt": "2026-11-25T03:40:42.000Z"
-    },
-    {
-      "id": "hf:paper:2612.20721",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "BiSeek: Repurposing Generative Video--Language Models for Fine-Grained Perception",
-      "titleZh": "BiSeek：提升视频大模型的细粒度感知能力",
-      "why": "该研究提出一种新方法，让多模态模型能更精准地理解视频的时空细节。",
-      "url": "https://huggingface.co/papers/2612.20721",
-      "link": "",
-      "metric": {
-        "up": 7,
-        "comments": 1
-      },
-      "heat": 0.132,
-      "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
       "id": "v2ex:1264653",
@@ -570,7 +570,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.127,
+      "heat": 0.124,
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
@@ -586,7 +586,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.098,
+      "heat": 0.095,
       "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
@@ -603,7 +603,7 @@
         "up": 174,
         "comments": 65
       },
-      "heat": 0.079,
+      "heat": 0.078,
       "publishedAt": "2026-12-14T13:59:18.000Z"
     },
     {
@@ -619,7 +619,7 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.078,
+      "heat": 0.076,
       "publishedAt": "2026-12-14T14:45:34.000Z"
     },
     {
@@ -634,10 +634,10 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 30030
+        "total": 30046
       },
       "heat": 0.062,
-      "publishedAt": "2026-12-15T07:47:42.578Z"
+      "publishedAt": "2026-12-15T08:17:39.320Z"
     },
     {
       "id": "hn:50889685",
