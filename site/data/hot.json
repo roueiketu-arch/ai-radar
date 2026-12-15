@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T04:17:40.405Z",
+  "updatedAt": "2026-12-15T04:47:39.108Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 1970,
-        "comments": 842
+        "up": 1979,
+        "comments": 852
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1527,
-        "total": 40481
+        "total": 40502
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T04:17:40.405Z"
+      "publishedAt": "2026-12-15T04:47:39.108Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2197,
-        "trend": 1977
+        "likes": 2215,
+        "trend": 1991
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1514,
-        "total": 104757
+        "total": 104815
       },
       "heat": 0.991,
-      "publishedAt": "2026-12-15T04:17:40.405Z"
+      "publishedAt": "2026-12-15T04:47:39.108Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9667,
-        "trend": 1931
+        "likes": 9669,
+        "trend": 1927
       },
-      "heat": 0.977,
+      "heat": 0.968,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -115,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 584,
-        "comments": 679
+        "up": 598,
+        "comments": 682
       },
-      "heat": 0.531,
+      "heat": 0.533,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 673,
-        "total": 54167
+        "total": 54183
       },
       "heat": 0.441,
-      "publishedAt": "2026-12-15T04:17:40.405Z"
+      "publishedAt": "2026-12-15T04:47:39.108Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -150,10 +150,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272396
+        "total": 272404
       },
       "heat": 0.439,
-      "publishedAt": "2026-12-15T04:17:40.405Z"
+      "publishedAt": "2026-12-15T04:47:39.108Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -169,7 +169,7 @@
         "likes": 1118,
         "trend": 818
       },
-      "heat": 0.414,
+      "heat": 0.411,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -185,8 +185,25 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.395,
+      "heat": 0.38,
       "publishedAt": "2026-12-14T01:57:42.000Z"
+    },
+    {
+      "id": "github:alexsjones/llmfit",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
+      "titleZh": "开源工具llmfit：一键检测本地硬件可运行的模型",
+      "why": "帮助用户快速匹配本地算力与模型，解决部署困惑。",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "link": "",
+      "metric": {
+        "stars": 547,
+        "total": 40850
+      },
+      "heat": 0.358,
+      "publishedAt": "2026-12-15T04:47:39.108Z"
     },
     {
       "id": "v2ex:1264711",
@@ -201,25 +218,8 @@
       "metric": {
         "comments": 28
       },
-      "heat": 0.368,
+      "heat": 0.354,
       "publishedAt": "2026-12-14T23:49:23.000Z"
-    },
-    {
-      "id": "github:alexsjones/llmfit",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
-      "titleZh": "开源工具llmfit：一键检测本地硬件可运行的模型",
-      "why": "帮助用户快速匹配本地算力与模型，解决部署困惑。",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "link": "",
-      "metric": {
-        "stars": 547,
-        "total": 40839
-      },
-      "heat": 0.358,
-      "publishedAt": "2026-12-15T04:17:40.405Z"
     },
     {
       "id": "v2ex:1264557",
@@ -234,7 +234,7 @@
       "metric": {
         "comments": 27
       },
-      "heat": 0.355,
+      "heat": 0.342,
       "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
@@ -248,10 +248,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 746,
-        "trend": 607
+        "likes": 747,
+        "trend": 608
       },
-      "heat": 0.307,
+      "heat": 0.305,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -268,7 +268,7 @@
         "likes": 1520,
         "trend": 605
       },
-      "heat": 0.306,
+      "heat": 0.304,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -282,10 +282,10 @@
       "url": "https://news.ycombinator.com/item?id=50893169",
       "link": "https://gemini.google/overview/agent/",
       "metric": {
-        "up": 458,
-        "comments": 228
+        "up": 468,
+        "comments": 230
       },
-      "heat": 0.25,
+      "heat": 0.252,
       "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
@@ -299,10 +299,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1040,
-        "trend": 464
+        "likes": 1041,
+        "trend": 460
       },
-      "heat": 0.235,
+      "heat": 0.231,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -319,7 +319,7 @@
         "likes": 498,
         "trend": 414
       },
-      "heat": 0.209,
+      "heat": 0.208,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -333,8 +333,8 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 456,
-        "comments": 93
+        "up": 461,
+        "comments": 94
       },
       "heat": 0.176,
       "publishedAt": "2026-12-14T16:32:17.000Z"
@@ -352,7 +352,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.171,
+      "heat": 0.165,
       "publishedAt": "2026-12-14T07:50:14.000Z"
     },
     {
@@ -368,8 +368,25 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.171,
+      "heat": 0.165,
       "publishedAt": "2026-12-14T11:52:50.000Z"
+    },
+    {
+      "id": "hn:50899404",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "titleZh": "GPT-6.3 Astra 在视频生成与 3D 建模方面表现卓越",
+      "why": "网友热议新模型在多模态生成任务中的强大处理能力。",
+      "url": "https://news.ycombinator.com/item?id=50899404",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "metric": {
+        "up": 308,
+        "comments": 143
+      },
+      "heat": 0.161,
+      "publishedAt": "2026-12-15T00:41:50.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -382,10 +399,10 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 522,
-        "trend": 306
+        "likes": 523,
+        "trend": 307
       },
-      "heat": 0.155,
+      "heat": 0.154,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -402,7 +419,7 @@
         "likes": 377,
         "trend": 303
       },
-      "heat": 0.153,
+      "heat": 0.152,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -416,8 +433,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15635,
-        "trend": 293
+        "likes": 15636,
+        "trend": 294
       },
       "heat": 0.148,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -433,28 +450,11 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3306,
+        "likes": 3307,
         "trend": 287
       },
-      "heat": 0.145,
+      "heat": 0.144,
       "publishedAt": "2026-11-25T03:40:42.000Z"
-    },
-    {
-      "id": "hn:50899404",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "titleZh": "GPT-6.3 Astra 在视频生成与 3D 建模方面表现卓越",
-      "why": "网友热议新模型在多模态生成任务中的强大处理能力。",
-      "url": "https://news.ycombinator.com/item?id=50899404",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "metric": {
-        "up": 272,
-        "comments": 126
-      },
-      "heat": 0.143,
-      "publishedAt": "2026-12-15T00:41:50.000Z"
     },
     {
       "id": "hf:model:Cloudflare/clef-2",
@@ -470,25 +470,8 @@
         "likes": 334,
         "trend": 267
       },
-      "heat": 0.135,
-      "publishedAt": "2026-12-08T22:06:42.000Z"
-    },
-    {
-      "id": "hf:model:GensPI/Vidu-S3",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "GensPI/Vidu-S3（image-to-video）",
-      "titleZh": "Vidu-S3 视频生成模型",
-      "why": "GensPI 推出的图生视频模型，在社区引发热议。",
-      "url": "https://huggingface.co/GensPI/Vidu-S3",
-      "link": "",
-      "metric": {
-        "likes": 712,
-        "trend": 264
-      },
       "heat": 0.134,
-      "publishedAt": "2026-12-02T06:08:10.000Z"
+      "publishedAt": "2026-12-08T22:06:42.000Z"
     },
     {
       "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
@@ -504,8 +487,41 @@
         "likes": 375,
         "trend": 263
       },
-      "heat": 0.133,
+      "heat": 0.132,
       "publishedAt": "2026-12-10T13:37:26.000Z"
+    },
+    {
+      "id": "hf:model:GensPI/Vidu-S3",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "GensPI/Vidu-S3（image-to-video）",
+      "titleZh": "Vidu-S3 视频生成模型",
+      "why": "GensPI 推出的图生视频模型，在社区引发热议。",
+      "url": "https://huggingface.co/GensPI/Vidu-S3",
+      "link": "",
+      "metric": {
+        "likes": 712,
+        "trend": 262
+      },
+      "heat": 0.132,
+      "publishedAt": "2026-12-02T06:08:10.000Z"
+    },
+    {
+      "id": "v2ex:1264742",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有人试用 OpenAI Skydive 吗？言出法随！贾维斯时代！就是太太太费额度了",
+      "titleZh": "体验 OpenAI Skydive：响应神速但极其耗费额度",
+      "why": "用户反馈新功能带来类贾维斯的交互体验，但调用成本过高引发讨论。",
+      "url": "https://www.v2ex.com/t/1264742",
+      "link": "",
+      "metric": {
+        "comments": 10
+      },
+      "heat": 0.127,
+      "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
       "id": "hf:model:BILGEM-AI/Bilge-9B-base",
@@ -521,7 +537,7 @@
         "likes": 481,
         "trend": 243
       },
-      "heat": 0.123,
+      "heat": 0.122,
       "publishedAt": "2026-07-17T13:46:01.000Z"
     },
     {
@@ -535,27 +551,27 @@
       "url": "https://news.ycombinator.com/item?id=50894420",
       "link": "https://twitter.com/paulg/status/2132515722815316160",
       "metric": {
-        "up": 109,
-        "comments": 128
+        "up": 121,
+        "comments": 135
       },
-      "heat": 0.1,
+      "heat": 0.106,
       "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
-      "id": "v2ex:1264742",
+      "id": "v2ex:1264770",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "有人试用 OpenAI Skydive 吗？言出法随！贾维斯时代！就是太太太费额度了",
-      "titleZh": "体验 OpenAI Skydive：响应神速但极其耗费额度",
-      "why": "用户反馈新功能带来类贾维斯的交互体验，但调用成本过高引发讨论。",
-      "url": "https://www.v2ex.com/t/1264742",
+      "title": "Codex 重置有什么限制吗？",
+      "titleZh": "Codex 用户讨论额度重置限制",
+      "why": "用户交流账号额度重置规则，反映当前额度消耗速度较快。",
+      "url": "https://www.v2ex.com/t/1264770",
       "link": "",
       "metric": {
         "comments": 7
       },
-      "heat": 0.092,
-      "publishedAt": "2026-12-15T01:55:41.000Z"
+      "heat": 0.089,
+      "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
       "id": "hn:50890044",
@@ -571,7 +587,7 @@
         "up": 171,
         "comments": 64
       },
-      "heat": 0.082,
+      "heat": 0.081,
       "publishedAt": "2026-12-14T13:59:18.000Z"
     },
     {
@@ -585,27 +601,11 @@
       "url": "https://news.ycombinator.com/item?id=50886353",
       "link": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
       "metric": {
-        "up": 85,
-        "comments": 97
+        "up": 89,
+        "comments": 98
       },
-      "heat": 0.076,
+      "heat": 0.077,
       "publishedAt": "2026-12-14T06:52:28.000Z"
-    },
-    {
-      "id": "v2ex:1264770",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Codex 重置有什么限制吗？",
-      "titleZh": "Codex 用户讨论额度重置限制",
-      "why": "用户交流账号额度重置规则，反映当前额度消耗速度较快。",
-      "url": "https://www.v2ex.com/t/1264770",
-      "link": "",
-      "metric": {
-        "comments": 5
-      },
-      "heat": 0.066,
-      "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
       "id": "github:openai/skills",
@@ -619,10 +619,10 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 29952
+        "total": 29960
       },
       "heat": 0.062,
-      "publishedAt": "2026-12-15T04:17:40.405Z"
+      "publishedAt": "2026-12-15T04:47:39.108Z"
     },
     {
       "id": "hn:50889685",
@@ -638,7 +638,7 @@
         "up": 37,
         "comments": 80
       },
-      "heat": 0.054,
+      "heat": 0.053,
       "publishedAt": "2026-12-14T13:32:39.000Z"
     },
     {
@@ -654,7 +654,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.053,
+      "heat": 0.051,
       "publishedAt": "2026-12-15T00:04:24.000Z"
     },
     {
