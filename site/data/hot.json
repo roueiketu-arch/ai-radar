@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:17:38.260Z",
+  "updatedAt": "2026-12-15T07:47:27.830Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 21
+      "count": 20
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 2073,
-        "comments": 881
+        "up": 2091,
+        "comments": 887
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1527,
-        "total": 40607
+        "total": 40628
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T07:17:38.260Z"
+      "publishedAt": "2026-12-15T07:47:27.830Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2332,
-        "trend": 2091
+        "likes": 2364,
+        "trend": 2118
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1514,
-        "total": 105121
+        "total": 105194
       },
       "heat": 0.991,
-      "publishedAt": "2026-12-15T07:17:38.260Z"
+      "publishedAt": "2026-12-15T07:47:27.830Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9690,
-        "trend": 1900
+        "likes": 9697,
+        "trend": 1898
       },
-      "heat": 0.909,
+      "heat": 0.896,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -115,9 +115,9 @@
       "url": "https://www.v2ex.com/t/1264800",
       "link": "",
       "metric": {
-        "comments": 67
+        "comments": 72
       },
-      "heat": 0.854,
+      "heat": 0.853,
       "publishedAt": "2026-12-15T03:56:24.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 615,
-        "comments": 695
+        "up": 618,
+        "comments": 698
       },
-      "heat": 0.523,
+      "heat": 0.521,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -149,10 +149,10 @@
       "link": "",
       "metric": {
         "stars": 673,
-        "total": 54256
+        "total": 54267
       },
       "heat": 0.441,
-      "publishedAt": "2026-12-15T07:17:38.260Z"
+      "publishedAt": "2026-12-15T07:47:27.830Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -166,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272456
+        "total": 272467
       },
       "heat": 0.439,
-      "publishedAt": "2026-12-15T07:17:38.260Z"
+      "publishedAt": "2026-12-15T07:47:27.830Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -182,11 +182,45 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1123,
-        "trend": 822
+        "likes": 1127,
+        "trend": 826
       },
-      "heat": 0.393,
+      "heat": 0.39,
       "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "hf:paper:2612.21728",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+      "titleZh": "AuxGeoWAM：引入几何去噪以提升机器人动作模型精度",
+      "why": "通过在机器人世界模型中引入几何监督，解决抓取任务中因视觉深度误差导致的定位不准问题。",
+      "url": "https://huggingface.co/papers/2612.21728",
+      "link": "",
+      "metric": {
+        "up": 20,
+        "comments": 1
+      },
+      "heat": 0.378,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.20551",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+      "titleZh": "SENS：通过需求导向合成实现 LLM 自我演进",
+      "why": "提出一种新方法，通过分析模型能力缺口并动态合成针对性训练数据，实现大模型的持续自我进化。",
+      "url": "https://huggingface.co/papers/2612.20551",
+      "link": "",
+      "metric": {
+        "up": 19,
+        "comments": 1
+      },
+      "heat": 0.359,
+      "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
       "id": "github:alexsjones/llmfit",
@@ -200,10 +234,10 @@
       "link": "",
       "metric": {
         "stars": 547,
-        "total": 40912
+        "total": 40927
       },
       "heat": 0.358,
-      "publishedAt": "2026-12-15T07:17:38.260Z"
+      "publishedAt": "2026-12-15T07:47:27.830Z"
     },
     {
       "id": "v2ex:1264711",
@@ -218,7 +252,7 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.323,
+      "heat": 0.304,
       "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
@@ -234,8 +268,24 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.323,
+      "heat": 0.304,
       "publishedAt": "2026-12-14T06:51:18.000Z"
+    },
+    {
+      "id": "v2ex:1264816",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "让 6.3astra 尝试还原被打马赛克的内容，耗时 3 分钟",
+      "titleZh": "测试 Gemini 1.5 Pro 还原图片马赛克内容",
+      "why": "网友实测模型处理受损图片的能力，引发对 AI 视觉识别边界的讨论。",
+      "url": "https://www.v2ex.com/t/1264816",
+      "link": "",
+      "metric": {
+        "comments": 30
+      },
+      "heat": 0.294,
+      "publishedAt": "2026-12-15T04:56:22.000Z"
     },
     {
       "id": "v2ex:1264420",
@@ -250,25 +300,8 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.313,
+      "heat": 0.294,
       "publishedAt": "2026-12-14T01:57:42.000Z"
-    },
-    {
-      "id": "hf:paper:2612.21728",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
-      "titleZh": "AuxGeoWAM：引入几何去噪以提升机器人动作模型精度",
-      "why": "通过在机器人世界模型中引入几何监督，解决抓取任务中因视觉深度误差导致的定位不准问题。",
-      "url": "https://huggingface.co/papers/2612.21728",
-      "link": "",
-      "metric": {
-        "up": 16,
-        "comments": 1
-      },
-      "heat": 0.306,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -281,27 +314,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 756,
-        "trend": 616
+        "likes": 761,
+        "trend": 620
       },
-      "heat": 0.295,
+      "heat": 0.293,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "v2ex:1264816",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "让 6.3astra 尝试还原被打马赛克的内容，耗时 3 分钟",
-      "titleZh": "测试 Gemini 1.5 Pro 还原图片马赛克内容",
-      "why": "网友实测模型处理受损图片的能力，引发对 AI 视觉识别边界的讨论。",
-      "url": "https://www.v2ex.com/t/1264816",
-      "link": "",
-      "metric": {
-        "comments": 28
-      },
-      "heat": 0.292,
-      "publishedAt": "2026-12-15T04:56:22.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -314,10 +331,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1523,
-        "trend": 608
+        "likes": 1525,
+        "trend": 610
       },
-      "heat": 0.291,
+      "heat": 0.288,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -331,28 +348,11 @@
       "url": "https://news.ycombinator.com/item?id=50893169",
       "link": "https://gemini.google/overview/agent/",
       "metric": {
-        "up": 500,
-        "comments": 247
+        "up": 505,
+        "comments": 249
       },
-      "heat": 0.259,
+      "heat": 0.26,
       "publishedAt": "2026-12-14T17:12:31.000Z"
-    },
-    {
-      "id": "hf:paper:2612.20551",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
-      "titleZh": "SENS：通过需求导向合成实现 LLM 自我演进",
-      "why": "提出一种新方法，通过分析模型能力缺口并动态合成针对性训练数据，实现大模型的持续自我进化。",
-      "url": "https://huggingface.co/papers/2612.20551",
-      "link": "",
-      "metric": {
-        "up": 12,
-        "comments": 1
-      },
-      "heat": 0.23,
-      "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
       "id": "hn:50899404",
@@ -365,10 +365,10 @@
       "url": "https://news.ycombinator.com/item?id=50899404",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
-        "up": 469,
-        "comments": 198
+        "up": 508,
+        "comments": 220
       },
-      "heat": 0.226,
+      "heat": 0.245,
       "publishedAt": "2026-12-15T00:41:50.000Z"
     },
     {
@@ -384,7 +384,7 @@
       "metric": {
         "comments": 21
       },
-      "heat": 0.219,
+      "heat": 0.206,
       "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
@@ -399,9 +399,9 @@
       "link": "",
       "metric": {
         "likes": 1043,
-        "trend": 422
+        "trend": 416
       },
-      "heat": 0.202,
+      "heat": 0.196,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -418,7 +418,7 @@
         "likes": 499,
         "trend": 415
       },
-      "heat": 0.198,
+      "heat": 0.196,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -432,8 +432,8 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 474,
-        "comments": 96
+        "up": 477,
+        "comments": 97
       },
       "heat": 0.174,
       "publishedAt": "2026-12-14T16:32:17.000Z"
@@ -452,8 +452,25 @@
         "up": 9,
         "comments": 1
       },
-      "heat": 0.172,
+      "heat": 0.17,
       "publishedAt": "2026-12-12T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50894420",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "titleZh": "当AI开始审视人文社科领域的研究论文",
+      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
+      "url": "https://news.ycombinator.com/item?id=50894420",
+      "link": "https://twitter.com/paulg/status/2132515722815316160",
+      "metric": {
+        "up": 160,
+        "comments": 214
+      },
+      "heat": 0.152,
+      "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -466,10 +483,10 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 525,
-        "trend": 309
+        "likes": 527,
+        "trend": 310
       },
-      "heat": 0.148,
+      "heat": 0.146,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -486,25 +503,8 @@
         "likes": 378,
         "trend": 304
       },
-      "heat": 0.145,
+      "heat": 0.144,
       "publishedAt": "2026-12-09T21:59:57.000Z"
-    },
-    {
-      "id": "hn:50894420",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "titleZh": "当AI开始审视人文社科领域的研究论文",
-      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
-      "url": "https://news.ycombinator.com/item?id=50894420",
-      "link": "https://twitter.com/paulg/status/2132515722815316160",
-      "metric": {
-        "up": 152,
-        "comments": 196
-      },
-      "heat": 0.142,
-      "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -517,27 +517,45 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15648,
+        "likes": 15652,
         "trend": 294
       },
-      "heat": 0.141,
+      "heat": 0.139,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
-      "id": "v2ex:1264589",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT-6.3 Astra 那个笔尖识别，真的没有别的模型能做出来嘛？",
-      "titleZh": "GPT-6.3 Astra 笔尖识别功能引发热议",
-      "why": "网友探讨该功能的技术原理，质疑其是否被过度神话，讨论 Agent 自主调用工具的界限。",
-      "url": "https://www.v2ex.com/t/1264589",
+      "id": "hf:model:baidu/Unlimited-SVG",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "baidu/Unlimited-SVG（image-text-to-text）",
+      "titleZh": "百度开源 Unlimited-SVG 模型",
+      "why": "支持图文转文本任务，因处理 SVG 图像能力受到社区广泛关注。",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "comments": 13
+        "likes": 3309,
+        "trend": 282
       },
-      "heat": 0.135,
-      "publishedAt": "2026-12-14T07:50:14.000Z"
+      "heat": 0.133,
+      "publishedAt": "2026-11-25T03:40:42.000Z"
+    },
+    {
+      "id": "hf:paper:2612.20721",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "BiSeek: Repurposing Generative Video--Language Models for Fine-Grained Perception",
+      "titleZh": "BiSeek：提升视频大模型的细粒度感知能力",
+      "why": "该研究提出一种新方法，让多模态模型能更精准地理解视频的时空细节。",
+      "url": "https://huggingface.co/papers/2612.20721",
+      "link": "",
+      "metric": {
+        "up": 7,
+        "comments": 1
+      },
+      "heat": 0.132,
+      "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
       "id": "v2ex:1264653",
@@ -552,42 +570,8 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.135,
+      "heat": 0.127,
       "publishedAt": "2026-12-14T11:52:50.000Z"
-    },
-    {
-      "id": "hf:model:baidu/Unlimited-SVG",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "baidu/Unlimited-SVG（image-text-to-text）",
-      "titleZh": "百度开源 Unlimited-SVG 模型",
-      "why": "支持图文转文本任务，因处理 SVG 图像能力受到社区广泛关注。",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "link": "",
-      "metric": {
-        "likes": 3308,
-        "trend": 282
-      },
-      "heat": 0.135,
-      "publishedAt": "2026-11-25T03:40:42.000Z"
-    },
-    {
-      "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "SteelmanLabs/Dexter-1-0.8B（robotics）",
-      "titleZh": "机器人控制模型 Dexter-1-0.8B",
-      "why": "专注于机器人控制的轻量化模型，在 Hugging Face 上热度极高。",
-      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-      "link": "",
-      "metric": {
-        "likes": 387,
-        "trend": 274
-      },
-      "heat": 0.131,
-      "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
       "id": "v2ex:1264770",
@@ -600,9 +584,9 @@
       "url": "https://www.v2ex.com/t/1264770",
       "link": "",
       "metric": {
-        "comments": 9
+        "comments": 10
       },
-      "heat": 0.094,
+      "heat": 0.098,
       "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
@@ -617,10 +601,26 @@
       "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "metric": {
         "up": 174,
-        "comments": 64
+        "comments": 65
       },
       "heat": 0.079,
       "publishedAt": "2026-12-14T13:59:18.000Z"
+    },
+    {
+      "id": "v2ex:1264687",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "发现 gpt-plus 不经蹬，蹬一会就没有额度了？",
+      "titleZh": "ChatGPT Plus 额度不够用怎么办？",
+      "why": "用户讨论 ChatGPT Plus 的使用限制，寻求更高频率或更稳定的替代方案。",
+      "url": "https://www.v2ex.com/t/1264687",
+      "link": "",
+      "metric": {
+        "comments": 8
+      },
+      "heat": 0.078,
+      "publishedAt": "2026-12-14T14:45:34.000Z"
     },
     {
       "id": "github:openai/skills",
@@ -634,10 +634,10 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 30016
+        "total": 30030
       },
       "heat": 0.062,
-      "publishedAt": "2026-12-15T07:17:38.260Z"
+      "publishedAt": "2026-12-15T07:47:27.830Z"
     },
     {
       "id": "hn:50889685",
@@ -687,7 +687,7 @@
         "up": 72,
         "comments": 48
       },
-      "heat": 0.044,
+      "heat": 0.043,
       "publishedAt": "2026-12-14T12:20:10.000Z"
     }
   ],
