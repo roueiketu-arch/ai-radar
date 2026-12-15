@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T15:17:43.393Z",
+  "updatedAt": "2026-12-15T15:47:38.100Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 13
+      "count": 12
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 42
+      "count": 43
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50899404",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
-        "up": 777,
-        "comments": 361
+        "up": 785,
+        "comments": 367
       },
       "heat": 1,
       "publishedAt": "2026-12-15T00:41:50.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3188,
-        "total": 106076
+        "total": 106114
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T15:17:43.393Z"
+      "publishedAt": "2026-12-15T15:47:38.100Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2642,
-        "trend": 2338
+        "likes": 2653,
+        "trend": 2348
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -83,7 +83,7 @@
       "metric": {
         "comments": 84
       },
-      "heat": 0.792,
+      "heat": 0.78,
       "publishedAt": "2026-12-15T03:56:24.000Z"
     },
     {
@@ -97,10 +97,10 @@
       "url": "https://news.ycombinator.com/item?id=50893169",
       "link": "https://gemini.google/overview/agent/",
       "metric": {
-        "up": 592,
-        "comments": 293
+        "up": 595,
+        "comments": 294
       },
-      "heat": 0.786,
+      "heat": 0.779,
       "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
@@ -114,11 +114,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9819,
-        "trend": 1828
+        "likes": 9825,
+        "trend": 1823
       },
-      "heat": 0.782,
+      "heat": 0.776,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:50894420",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "titleZh": "当AI开始审视人文社科领域的研究论文",
+      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
+      "url": "https://news.ycombinator.com/item?id=50894420",
+      "link": "https://twitter.com/paulg/status/2132515722815316160",
+      "metric": {
+        "up": 274,
+        "comments": 422
+      },
+      "heat": 0.736,
+      "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
       "id": "hf:paper:2612.21728",
@@ -134,25 +151,8 @@
         "up": 42,
         "comments": 1
       },
-      "heat": 0.719,
+      "heat": 0.716,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50894420",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "titleZh": "当AI开始审视人文社科领域的研究论文",
-      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
-      "url": "https://news.ycombinator.com/item?id=50894420",
-      "link": "https://twitter.com/paulg/status/2132515722815316160",
-      "metric": {
-        "up": 262,
-        "comments": 396
-      },
-      "heat": 0.703,
-      "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -166,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 1689,
-        "total": 15089
+        "total": 15174
       },
       "heat": 0.53,
-      "publishedAt": "2026-12-15T15:17:43.393Z"
+      "publishedAt": "2026-12-15T15:47:38.100Z"
     },
     {
       "id": "hn:50892409",
@@ -182,10 +182,10 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 520,
+        "up": 521,
         "comments": 112
       },
-      "heat": 0.496,
+      "heat": 0.49,
       "publishedAt": "2026-12-14T16:32:17.000Z"
     },
     {
@@ -201,7 +201,7 @@
       "metric": {
         "comments": 58
       },
-      "heat": 0.464,
+      "heat": 0.457,
       "publishedAt": "2026-12-15T04:56:22.000Z"
     },
     {
@@ -218,7 +218,7 @@
         "up": 26,
         "comments": 1
       },
-      "heat": 0.445,
+      "heat": 0.443,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -232,10 +232,27 @@
       "url": "https://huggingface.co/papers/2612.22942",
       "link": "",
       "metric": {
+        "up": 23,
+        "comments": 1
+      },
+      "heat": 0.392,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.22396",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "titleZh": "HiDream Video：专注物理规律与交互的视频生成模型",
+      "why": "该模型系列旨在提升视频生成的物理真实感与因果逻辑，是视频生成领域的最新进展。",
+      "url": "https://huggingface.co/papers/2612.22396",
+      "link": "",
+      "metric": {
         "up": 22,
         "comments": 1
       },
-      "heat": 0.376,
+      "heat": 0.375,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -249,10 +266,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1164,
-        "trend": 841
+        "likes": 1165,
+        "trend": 842
       },
-      "heat": 0.36,
+      "heat": 0.359,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -267,10 +284,10 @@
       "link": "",
       "metric": {
         "stars": 970,
-        "total": 40902
+        "total": 40926
       },
       "heat": 0.304,
-      "publishedAt": "2026-12-15T15:17:43.393Z"
+      "publishedAt": "2026-12-15T15:47:38.100Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -284,10 +301,10 @@
       "link": "",
       "metric": {
         "stars": 904,
-        "total": 347894
+        "total": 347920
       },
       "heat": 0.284,
-      "publishedAt": "2026-12-15T15:17:43.393Z"
+      "publishedAt": "2026-12-15T15:47:38.100Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -303,41 +320,8 @@
         "likes": 813,
         "trend": 644
       },
-      "heat": 0.275,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.22396",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-      "titleZh": "HiDream Video：专注物理规律与交互的视频生成模型",
-      "why": "该模型系列旨在提升视频生成的物理真实感与因果逻辑，是视频生成领域的最新进展。",
-      "url": "https://huggingface.co/papers/2612.22396",
-      "link": "",
-      "metric": {
-        "up": 16,
-        "comments": 1
-      },
       "heat": 0.274,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1264557",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "现在有什么相对安全的方式用 claude 吗",
-      "titleZh": "如何更安全地使用并订阅 Claude 服务？",
-      "why": "网友探讨如何避免 Claude 账号被封禁，并寻求更安全的订阅与充值方案。",
-      "url": "https://www.v2ex.com/t/1264557",
-      "link": "",
-      "metric": {
-        "comments": 33
-      },
-      "heat": 0.264,
-      "publishedAt": "2026-12-14T06:51:18.000Z"
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -353,8 +337,24 @@
         "likes": 1549,
         "trend": 616
       },
-      "heat": 0.263,
+      "heat": 0.262,
       "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "v2ex:1264557",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "现在有什么相对安全的方式用 claude 吗",
+      "titleZh": "如何更安全地使用并订阅 Claude 服务？",
+      "why": "网友探讨如何避免 Claude 账号被封禁，并寻求更安全的订阅与充值方案。",
+      "url": "https://www.v2ex.com/t/1264557",
+      "link": "",
+      "metric": {
+        "comments": 33
+      },
+      "heat": 0.26,
+      "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
       "id": "v2ex:1264742",
@@ -369,7 +369,7 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.248,
+      "heat": 0.244,
       "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
@@ -385,7 +385,7 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.248,
+      "heat": 0.244,
       "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
@@ -401,7 +401,7 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.24,
+      "heat": 0.236,
       "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
@@ -416,10 +416,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272736
+        "total": 272755
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-15T15:17:43.393Z"
+      "publishedAt": "2026-12-15T15:47:38.100Z"
     },
     {
       "id": "hf:paper:2612.20721",
@@ -435,7 +435,24 @@
         "up": 11,
         "comments": 1
       },
-      "heat": 0.188,
+      "heat": 0.187,
+      "publishedAt": "2026-12-12T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.20507",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
+      "titleZh": "LoopServe：提升循环大模型推理效率的新系统",
+      "why": "针对循环语言模型的特性优化了推理调度，能显著提升多轮循环计算的执行效率。",
+      "url": "https://huggingface.co/papers/2612.20507",
+      "link": "",
+      "metric": {
+        "up": 11,
+        "comments": 1
+      },
+      "heat": 0.187,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -452,7 +469,7 @@
         "up": 11,
         "comments": 1
       },
-      "heat": 0.188,
+      "heat": 0.187,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -467,10 +484,10 @@
       "link": "",
       "metric": {
         "stars": 589,
-        "total": 338249
+        "total": 338269
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-15T15:17:43.393Z"
+      "publishedAt": "2026-12-15T15:47:38.100Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -483,28 +500,11 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 532,
-        "trend": 429
+        "likes": 533,
+        "trend": 430
       },
       "heat": 0.183,
       "publishedAt": "2026-12-07T18:55:29.000Z"
-    },
-    {
-      "id": "hf:paper:2612.20507",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
-      "titleZh": "LoopServe：提升循环大模型推理效率的新系统",
-      "why": "针对循环语言模型的特性优化了推理调度，能显著提升多轮循环计算的执行效率。",
-      "url": "https://huggingface.co/papers/2612.20507",
-      "link": "",
-      "metric": {
-        "up": 10,
-        "comments": 1
-      },
-      "heat": 0.171,
-      "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -518,9 +518,9 @@
       "link": "",
       "metric": {
         "likes": 1070,
-        "trend": 345
+        "trend": 337
       },
-      "heat": 0.148,
+      "heat": 0.144,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -534,7 +534,7 @@
       "url": "https://news.ycombinator.com/item?id=50899739",
       "link": "https://nu-mcp.nubank.com.br/?lang=en",
       "metric": {
-        "up": 104,
+        "up": 107,
         "comments": 52
       },
       "heat": 0.139,
@@ -568,10 +568,10 @@
       "url": "https://news.ycombinator.com/item?id=50891904",
       "link": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
       "metric": {
-        "up": 141,
-        "comments": 25
+        "up": 142,
+        "comments": 26
       },
-      "heat": 0.127,
+      "heat": 0.128,
       "publishedAt": "2026-12-14T16:01:18.000Z"
     },
     {
@@ -585,10 +585,10 @@
       "url": "https://news.ycombinator.com/item?id=50891739",
       "link": "",
       "metric": {
-        "up": 75,
-        "comments": 43
+        "up": 76,
+        "comments": 44
       },
-      "heat": 0.107,
+      "heat": 0.108,
       "publishedAt": "2026-12-14T15:50:47.000Z"
     },
     {
@@ -604,7 +604,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.104,
+      "heat": 0.102,
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
@@ -619,10 +619,10 @@
       "link": "",
       "metric": {
         "stars": 321,
-        "total": 49337
+        "total": 49347
       },
       "heat": 0.101,
-      "publishedAt": "2026-12-15T15:17:43.393Z"
+      "publishedAt": "2026-12-15T15:47:38.100Z"
     },
     {
       "id": "hn:50893372",
@@ -638,7 +638,7 @@
         "up": 82,
         "comments": 20
       },
-      "heat": 0.081,
+      "heat": 0.08,
       "publishedAt": "2026-12-14T17:23:32.000Z"
     },
     {
@@ -654,7 +654,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.08,
+      "heat": 0.079,
       "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
@@ -670,7 +670,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.072,
+      "heat": 0.071,
       "publishedAt": "2026-12-15T07:41:10.000Z"
     },
     {
@@ -687,7 +687,7 @@
         "up": 36,
         "comments": 23
       },
-      "heat": 0.055,
+      "heat": 0.054,
       "publishedAt": "2026-12-14T20:58:22.000Z"
     }
   ],
