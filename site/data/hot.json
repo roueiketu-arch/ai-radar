@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T22:47:39.238Z",
+  "updatedAt": "2026-12-15T23:17:39.779Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 13
+      "count": 16
     },
     "v2ex": {
       "ok": true,
@@ -31,7 +31,7 @@
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
         "up": 894,
-        "comments": 419
+        "comments": 422
       },
       "heat": 1,
       "publishedAt": "2026-12-15T00:41:50.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3188,
-        "total": 106597
+        "total": 106630
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T22:47:39.238Z"
+      "publishedAt": "2026-12-15T23:17:39.779Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2808,
-        "trend": 2458
+        "likes": 2812,
+        "trend": 2459
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -83,7 +83,7 @@
       "metric": {
         "comments": 84
       },
-      "heat": 0.762,
+      "heat": 0.756,
       "publishedAt": "2026-12-15T03:56:24.000Z"
     },
     {
@@ -97,10 +97,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9906,
-        "trend": 1779
+        "likes": 9912,
+        "trend": 1776
       },
-      "heat": 0.724,
+      "heat": 0.722,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -117,7 +117,7 @@
         "up": 43,
         "comments": 1
       },
-      "heat": 0.7,
+      "heat": 0.699,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "url": "https://huggingface.co/papers/2612.21487",
       "link": "",
       "metric": {
-        "up": 36,
+        "up": 38,
         "comments": 3
       },
-      "heat": 0.586,
+      "heat": 0.618,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -149,10 +149,10 @@
       "link": "",
       "metric": {
         "stars": 1689,
-        "total": 15873
+        "total": 15920
       },
       "heat": 0.53,
-      "publishedAt": "2026-12-15T22:47:39.238Z"
+      "publishedAt": "2026-12-15T23:17:39.779Z"
     },
     {
       "id": "hf:paper:2612.22942",
@@ -168,7 +168,7 @@
         "up": 28,
         "comments": 1
       },
-      "heat": 0.456,
+      "heat": 0.455,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -184,7 +184,7 @@
       "metric": {
         "comments": 59
       },
-      "heat": 0.454,
+      "heat": 0.45,
       "publishedAt": "2026-12-15T04:56:22.000Z"
     },
     {
@@ -198,10 +198,10 @@
       "url": "https://huggingface.co/papers/2612.22396",
       "link": "",
       "metric": {
-        "up": 25,
+        "up": 26,
         "comments": 1
       },
-      "heat": 0.407,
+      "heat": 0.423,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -215,10 +215,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1190,
-        "trend": 856
+        "likes": 1199,
+        "trend": 860
       },
-      "heat": 0.348,
+      "heat": 0.35,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -233,10 +233,27 @@
       "link": "",
       "metric": {
         "stars": 970,
-        "total": 41122
+        "total": 41136
       },
       "heat": 0.304,
-      "publishedAt": "2026-12-15T22:47:39.238Z"
+      "publishedAt": "2026-12-15T23:17:39.779Z"
+    },
+    {
+      "id": "hf:paper:2612.21970",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "titleZh": "ArtRL：用于智能体强化学习的在线自适应任务重写框架",
+      "why": "提出新范式解决强化学习中任务难度固定导致的训练瓶颈问题。",
+      "url": "https://huggingface.co/papers/2612.21970",
+      "link": "",
+      "metric": {
+        "up": 18,
+        "comments": 1
+      },
+      "heat": 0.293,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -250,27 +267,10 @@
       "link": "",
       "metric": {
         "stars": 904,
-        "total": 348202
+        "total": 348234
       },
       "heat": 0.284,
-      "publishedAt": "2026-12-15T22:47:39.238Z"
-    },
-    {
-      "id": "hf:paper:2612.21970",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-      "titleZh": "ArtRL：用于智能体强化学习的在线自适应任务重写框架",
-      "why": "提出新范式解决强化学习中任务难度固定导致的训练瓶颈问题。",
-      "url": "https://huggingface.co/papers/2612.21970",
-      "link": "",
-      "metric": {
-        "up": 17,
-        "comments": 1
-      },
-      "heat": 0.277,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "publishedAt": "2026-12-15T23:17:39.779Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -283,11 +283,45 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 849,
+        "likes": 851,
         "trend": 665
       },
-      "heat": 0.271,
+      "heat": 0.27,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hn:50905666",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Go Contributions in the LLM Era",
+      "titleZh": "LLM 时代下的 Go 语言贡献情况",
+      "why": "探讨AI工具普及后，开发者使用Go语言进行开源贡献和编程的变化。",
+      "url": "https://news.ycombinator.com/item?id=50905666",
+      "link": "https://go.dev/blog/llm-era",
+      "metric": {
+        "up": 277,
+        "comments": 85
+      },
+      "heat": 0.257,
+      "publishedAt": "2026-12-15T14:53:47.000Z"
+    },
+    {
+      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
+      "titleZh": "Nanbeige4.3-3B 语言模型",
+      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "link": "",
+      "metric": {
+        "likes": 1575,
+        "trend": 625
+      },
+      "heat": 0.254,
+      "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
       "id": "v2ex:1264557",
@@ -302,42 +336,8 @@
       "metric": {
         "comments": 33
       },
-      "heat": 0.254,
+      "heat": 0.252,
       "publishedAt": "2026-12-14T06:51:18.000Z"
-    },
-    {
-      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
-      "titleZh": "Nanbeige4.3-3B 语言模型",
-      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "link": "",
-      "metric": {
-        "likes": 1572,
-        "trend": 625
-      },
-      "heat": 0.254,
-      "publishedAt": "2026-12-08T01:40:01.000Z"
-    },
-    {
-      "id": "hn:50905666",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Go Contributions in the LLM Era",
-      "titleZh": "LLM 时代下的 Go 语言贡献情况",
-      "why": "探讨AI工具普及后，开发者使用Go语言进行开源贡献和编程的变化。",
-      "url": "https://news.ycombinator.com/item?id=50905666",
-      "link": "https://go.dev/blog/llm-era",
-      "metric": {
-        "up": 265,
-        "comments": 81
-      },
-      "heat": 0.247,
-      "publishedAt": "2026-12-15T14:53:47.000Z"
     },
     {
       "id": "v2ex:1264742",
@@ -352,7 +352,7 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.238,
+      "heat": 0.237,
       "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
@@ -368,7 +368,7 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.238,
+      "heat": 0.237,
       "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
@@ -384,7 +384,7 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.231,
+      "heat": 0.229,
       "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
@@ -399,10 +399,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272980
+        "total": 272991
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-15T22:47:39.238Z"
+      "publishedAt": "2026-12-15T23:17:39.779Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -416,10 +416,10 @@
       "link": "",
       "metric": {
         "stars": 589,
-        "total": 338472
+        "total": 338480
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-15T22:47:39.238Z"
+      "publishedAt": "2026-12-15T23:17:39.779Z"
     },
     {
       "id": "hn:50906936",
@@ -439,23 +439,6 @@
       "publishedAt": "2026-12-15T16:30:49.000Z"
     },
     {
-      "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ukisai/Swift-Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "Swift-Qwen4-35B-A3B 模型",
-      "why": "基于 Qwen 架构构建的多模态语言模型。",
-      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 555,
-        "trend": 436
-      },
-      "heat": 0.177,
-      "publishedAt": "2026-12-07T18:55:29.000Z"
-    },
-    {
       "id": "hn:50906767",
       "src": "hn",
       "source": "Hacker News",
@@ -466,11 +449,45 @@
       "url": "https://news.ycombinator.com/item?id=50906767",
       "link": "https://jo3-l.dev/posts/chonky-sdk/",
       "metric": {
-        "up": 136,
-        "comments": 82
+        "up": 138,
+        "comments": 86
       },
-      "heat": 0.173,
+      "heat": 0.178,
       "publishedAt": "2026-12-15T16:19:24.000Z"
+    },
+    {
+      "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ukisai/Swift-Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "Swift-Qwen4-35B-A3B 模型",
+      "why": "基于 Qwen 架构构建的多模态语言模型。",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 557,
+        "trend": 436
+      },
+      "heat": 0.177,
+      "publishedAt": "2026-12-07T18:55:29.000Z"
+    },
+    {
+      "id": "hf:paper:2612.21946",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+      "titleZh": "SWE-Quant：量化金融领域的代码智能体评测基准",
+      "why": "研究者发布新基准，专门测试代码智能体处理量化金融任务时的准确性。",
+      "url": "https://huggingface.co/papers/2612.21946",
+      "link": "",
+      "metric": {
+        "up": 9,
+        "comments": 1
+      },
+      "heat": 0.146,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hn:50899739",
@@ -483,7 +500,7 @@
       "url": "https://news.ycombinator.com/item?id=50899739",
       "link": "https://nu-mcp.nubank.com.br/?lang=en",
       "metric": {
-        "up": 122,
+        "up": 123,
         "comments": 59
       },
       "heat": 0.139,
@@ -500,28 +517,11 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 477,
-        "trend": 320
+        "likes": 479,
+        "trend": 321
       },
-      "heat": 0.13,
+      "heat": 0.131,
       "publishedAt": "2026-12-10T13:37:26.000Z"
-    },
-    {
-      "id": "hf:paper:2612.21946",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
-      "titleZh": "SWE-Quant：量化金融领域的代码智能体评测基准",
-      "why": "研究者发布新基准，专门测试代码智能体处理量化金融任务时的准确性。",
-      "url": "https://huggingface.co/papers/2612.21946",
-      "link": "",
-      "metric": {
-        "up": 8,
-        "comments": 1
-      },
-      "heat": 0.13,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
@@ -534,8 +534,8 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 433,
-        "trend": 319
+        "likes": 439,
+        "trend": 320
       },
       "heat": 0.13,
       "publishedAt": "2026-12-09T21:59:57.000Z"
@@ -551,10 +551,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1081,
-        "trend": 310
+        "likes": 1083,
+        "trend": 308
       },
-      "heat": 0.126,
+      "heat": 0.125,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -568,10 +568,10 @@
       "url": "https://news.ycombinator.com/item?id=50905922",
       "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
       "metric": {
-        "up": 84,
-        "comments": 49
+        "up": 85,
+        "comments": 50
       },
-      "heat": 0.105,
+      "heat": 0.106,
       "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
@@ -587,7 +587,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.1,
+      "heat": 0.099,
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
@@ -603,7 +603,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.077,
+      "heat": 0.076,
       "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
@@ -618,10 +618,10 @@
       "link": "",
       "metric": {
         "stars": 232,
-        "total": 9147
+        "total": 9159
       },
       "heat": 0.073,
-      "publishedAt": "2026-12-15T22:47:39.238Z"
+      "publishedAt": "2026-12-15T23:17:39.779Z"
     },
     {
       "id": "v2ex:1264886",
@@ -640,6 +640,23 @@
       "publishedAt": "2026-12-15T07:41:10.000Z"
     },
     {
+      "id": "hn:50911359",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI Was Cheap Until We Couldn't Work Without It",
+      "titleZh": "AI 成本上升：从廉价尝鲜到依赖后的价值博弈",
+      "why": "网友探讨AI服务从早期低价推广到如今因不可或缺而产生高昂依赖成本的现状。",
+      "url": "https://news.ycombinator.com/item?id=50911359",
+      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "metric": {
+        "up": 31,
+        "comments": 42
+      },
+      "heat": 0.066,
+      "publishedAt": "2026-12-15T21:57:34.000Z"
+    },
+    {
       "id": "hn:50903238",
       "src": "hn",
       "source": "Hacker News",
@@ -650,7 +667,7 @@
       "url": "https://news.ycombinator.com/item?id=50903238",
       "link": "",
       "metric": {
-        "up": 35,
+        "up": 36,
         "comments": 30
       },
       "heat": 0.055,
@@ -668,27 +685,10 @@
       "link": "",
       "metric": {
         "stars": 109,
-        "total": 49431
+        "total": 49434
       },
       "heat": 0.034,
-      "publishedAt": "2026-12-15T22:47:39.238Z"
-    },
-    {
-      "id": "hn:50906326",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "titleZh": "HarnessKG：大模型上下文工程的新型超图记忆架构",
-      "why": "研究人员提出通过超图结构增强大模型的长期记忆能力，优化上下文处理效率。",
-      "url": "https://news.ycombinator.com/item?id=50906326",
-      "link": "https://arxiv.org/abs/2612.19018",
-      "metric": {
-        "up": 49,
-        "comments": 3
-      },
-      "heat": 0.032,
-      "publishedAt": "2026-12-15T15:44:26.000Z"
+      "publishedAt": "2026-12-15T23:17:39.779Z"
     }
   ],
   "homeCount": 5
