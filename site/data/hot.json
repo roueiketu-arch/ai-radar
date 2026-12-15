@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:47:46.713Z",
+  "updatedAt": "2026-12-15T09:17:40.768Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 35
+      "count": 37
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 2125,
-        "comments": 892
+        "up": 2137,
+        "comments": 902
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1527,
-        "total": 40682
+        "total": 40707
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T08:47:46.713Z"
+      "publishedAt": "2026-12-15T09:17:40.768Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2407,
-        "trend": 2152
+        "likes": 2430,
+        "trend": 2169
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -82,26 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1514,
-        "total": 105349
+        "total": 105419
       },
       "heat": 0.991,
-      "publishedAt": "2026-12-15T08:47:46.713Z"
-    },
-    {
-      "id": "v2ex:1264800",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "上架 deepseek-v4.1-flash-1214，送 ¥10 测试，全天闲时价",
-      "titleZh": "开发者上线 deepseek-v4.1-flash 并提供测试额度",
-      "why": "开发者在自建平台接入 DeepSeek 等主流模型，并开放额度邀请用户进行复杂场景测试。",
-      "url": "https://www.v2ex.com/t/1264800",
-      "link": "",
-      "metric": {
-        "comments": 82
-      },
-      "heat": 0.89,
-      "publishedAt": "2026-12-15T03:56:24.000Z"
+      "publishedAt": "2026-12-15T09:17:40.768Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -114,28 +98,27 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9715,
-        "trend": 1884
+        "likes": 9719,
+        "trend": 1882
       },
-      "heat": 0.875,
+      "heat": 0.868,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
-      "id": "hn:50890747",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1264800",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "titleZh": "如何缓解对AI发展的焦虑感？",
-      "why": "AI浪潮下行业变革迅速，网友们正在热议如何面对就业市场的不确定性和技术焦虑。",
-      "url": "https://news.ycombinator.com/item?id=50890747",
+      "title": "上架 deepseek-v4.1-flash-1214，送 ¥10 测试，全天闲时价",
+      "titleZh": "开发者上线 deepseek-v4.1-flash 并提供测试额度",
+      "why": "开发者在自建平台接入 DeepSeek 等主流模型，并开放额度邀请用户进行复杂场景测试。",
+      "url": "https://www.v2ex.com/t/1264800",
       "link": "",
       "metric": {
-        "up": 622,
-        "comments": 706
+        "comments": 83
       },
-      "heat": 0.52,
-      "publishedAt": "2026-12-14T14:50:12.000Z"
+      "heat": 0.867,
+      "publishedAt": "2026-12-15T03:56:24.000Z"
     },
     {
       "id": "hf:paper:2612.21728",
@@ -148,11 +131,28 @@
       "url": "https://huggingface.co/papers/2612.21728",
       "link": "",
       "metric": {
-        "up": 28,
+        "up": 32,
         "comments": 1
       },
-      "heat": 0.52,
+      "heat": 0.59,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50890747",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "titleZh": "如何缓解对AI发展的焦虑感？",
+      "why": "AI浪潮下行业变革迅速，网友们正在热议如何面对就业市场的不确定性和技术焦虑。",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "link": "",
+      "metric": {
+        "up": 625,
+        "comments": 710
+      },
+      "heat": 0.519,
+      "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -166,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 673,
-        "total": 54300
+        "total": 54312
       },
       "heat": 0.441,
-      "publishedAt": "2026-12-15T08:47:46.713Z"
+      "publishedAt": "2026-12-15T09:17:40.768Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -183,10 +183,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272498
+        "total": 272509
       },
       "heat": 0.439,
-      "publishedAt": "2026-12-15T08:47:46.713Z"
+      "publishedAt": "2026-12-15T09:17:40.768Z"
     },
     {
       "id": "hf:paper:2612.20551",
@@ -202,25 +202,8 @@
         "up": 22,
         "comments": 1
       },
-      "heat": 0.409,
+      "heat": 0.406,
       "publishedAt": "2026-12-12T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "Ideogram-4.6-dev 发布",
-      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "link": "",
-      "metric": {
-        "likes": 1129,
-        "trend": 828
-      },
-      "heat": 0.385,
-      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "v2ex:1264816",
@@ -233,10 +216,27 @@
       "url": "https://www.v2ex.com/t/1264816",
       "link": "",
       "metric": {
-        "comments": 40
+        "comments": 44
       },
-      "heat": 0.367,
+      "heat": 0.389,
       "publishedAt": "2026-12-15T04:56:22.000Z"
+    },
+    {
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "link": "",
+      "metric": {
+        "likes": 1130,
+        "trend": 828
+      },
+      "heat": 0.382,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "github:alexsjones/llmfit",
@@ -250,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 547,
-        "total": 40956
+        "total": 40967
       },
       "heat": 0.358,
-      "publishedAt": "2026-12-15T08:47:46.713Z"
+      "publishedAt": "2026-12-15T09:17:40.768Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -266,43 +266,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 763,
-        "trend": 622
+        "likes": 764,
+        "trend": 623
       },
-      "heat": 0.289,
+      "heat": 0.287,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "v2ex:1264711",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有没有人的 codex 重置了呀",
-      "titleZh": "Codex 使用额度疑似出现异常重置",
-      "why": "用户反馈额度在未到重置周期时自动恢复满额，推测可能存在系统Bug。",
-      "url": "https://www.v2ex.com/t/1264711",
-      "link": "",
-      "metric": {
-        "comments": 31
-      },
-      "heat": 0.284,
-      "publishedAt": "2026-12-14T23:49:23.000Z"
-    },
-    {
-      "id": "v2ex:1264557",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "现在有什么相对安全的方式用 claude 吗",
-      "titleZh": "如何更安全地使用并订阅 Claude 服务？",
-      "why": "网友探讨如何避免 Claude 账号被封禁，并寻求更安全的订阅与充值方案。",
-      "url": "https://www.v2ex.com/t/1264557",
-      "link": "",
-      "metric": {
-        "comments": 31
-      },
-      "heat": 0.284,
-      "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -318,8 +286,74 @@
         "likes": 1525,
         "trend": 610
       },
-      "heat": 0.283,
+      "heat": 0.281,
       "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "hn:50899404",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "titleZh": "GPT-6.3 Astra 在视频生成与 3D 建模方面表现卓越",
+      "why": "网友热议新模型在多模态生成任务中的强大处理能力。",
+      "url": "https://news.ycombinator.com/item?id=50899404",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "metric": {
+        "up": 584,
+        "comments": 258
+      },
+      "heat": 0.279,
+      "publishedAt": "2026-12-15T00:41:50.000Z"
+    },
+    {
+      "id": "v2ex:1264711",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有没有人的 codex 重置了呀",
+      "titleZh": "Codex 使用额度疑似出现异常重置",
+      "why": "用户反馈额度在未到重置周期时自动恢复满额，推测可能存在系统Bug。",
+      "url": "https://www.v2ex.com/t/1264711",
+      "link": "",
+      "metric": {
+        "comments": 31
+      },
+      "heat": 0.274,
+      "publishedAt": "2026-12-14T23:49:23.000Z"
+    },
+    {
+      "id": "v2ex:1264557",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "现在有什么相对安全的方式用 claude 吗",
+      "titleZh": "如何更安全地使用并订阅 Claude 服务？",
+      "why": "网友探讨如何避免 Claude 账号被封禁，并寻求更安全的订阅与充值方案。",
+      "url": "https://www.v2ex.com/t/1264557",
+      "link": "",
+      "metric": {
+        "comments": 31
+      },
+      "heat": 0.274,
+      "publishedAt": "2026-12-14T06:51:18.000Z"
+    },
+    {
+      "id": "hn:50893169",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Agent",
+      "titleZh": "Google Gemini Agent 功能引发热议",
+      "why": "网友讨论 Gemini Agent 在自动化任务执行和智能交互方面的最新潜力与表现。",
+      "url": "https://news.ycombinator.com/item?id=50893169",
+      "link": "https://gemini.google/overview/agent/",
+      "metric": {
+        "up": 527,
+        "comments": 259
+      },
+      "heat": 0.265,
+      "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
       "id": "v2ex:1264420",
@@ -334,42 +368,8 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.275,
-      "publishedAt": "2026-12-14T01:57:42.000Z"
-    },
-    {
-      "id": "hn:50899404",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "titleZh": "GPT-6.3 Astra 在视频生成与 3D 建模方面表现卓越",
-      "why": "网友热议新模型在多模态生成任务中的强大处理能力。",
-      "url": "https://news.ycombinator.com/item?id=50899404",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "metric": {
-        "up": 563,
-        "comments": 246
-      },
-      "heat": 0.27,
-      "publishedAt": "2026-12-15T00:41:50.000Z"
-    },
-    {
-      "id": "hn:50893169",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Agent",
-      "titleZh": "Google Gemini Agent 功能引发热议",
-      "why": "网友讨论 Gemini Agent 在自动化任务执行和智能交互方面的最新潜力与表现。",
-      "url": "https://news.ycombinator.com/item?id=50893169",
-      "link": "https://gemini.google/overview/agent/",
-      "metric": {
-        "up": 520,
-        "comments": 258
-      },
       "heat": 0.265,
-      "publishedAt": "2026-12-14T17:12:31.000Z"
+      "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
       "id": "v2ex:1264742",
@@ -382,9 +382,9 @@
       "url": "https://www.v2ex.com/t/1264742",
       "link": "",
       "metric": {
-        "comments": 21
+        "comments": 24
       },
-      "heat": 0.193,
+      "heat": 0.212,
       "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
@@ -398,8 +398,8 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 500,
-        "trend": 416
+        "likes": 502,
+        "trend": 418
       },
       "heat": 0.193,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -416,9 +416,9 @@
       "link": "",
       "metric": {
         "likes": 1044,
-        "trend": 404
+        "trend": 401
       },
-      "heat": 0.188,
+      "heat": 0.185,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -435,7 +435,7 @@
         "up": 10,
         "comments": 1
       },
-      "heat": 0.186,
+      "heat": 0.184,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -449,11 +449,28 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 483,
-        "comments": 97
+        "up": 485,
+        "comments": 100
       },
-      "heat": 0.173,
+      "heat": 0.174,
       "publishedAt": "2026-12-14T16:32:17.000Z"
+    },
+    {
+      "id": "hn:50894420",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "titleZh": "当AI开始审视人文社科领域的研究论文",
+      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
+      "url": "https://news.ycombinator.com/item?id=50894420",
+      "link": "https://twitter.com/paulg/status/2132515722815316160",
+      "metric": {
+        "up": 184,
+        "comments": 240
+      },
+      "heat": 0.168,
+      "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
       "id": "hf:paper:2612.20507",
@@ -469,25 +486,8 @@
         "up": 9,
         "comments": 1
       },
-      "heat": 0.167,
+      "heat": 0.166,
       "publishedAt": "2026-12-12T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50894420",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "titleZh": "当AI开始审视人文社科领域的研究论文",
-      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
-      "url": "https://news.ycombinator.com/item?id=50894420",
-      "link": "https://twitter.com/paulg/status/2132515722815316160",
-      "metric": {
-        "up": 180,
-        "comments": 228
-      },
-      "heat": 0.163,
-      "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
       "id": "hf:paper:2612.20776",
@@ -503,7 +503,7 @@
         "up": 8,
         "comments": 1
       },
-      "heat": 0.149,
+      "heat": 0.148,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -520,7 +520,7 @@
         "likes": 527,
         "trend": 310
       },
-      "heat": 0.144,
+      "heat": 0.143,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -537,7 +537,7 @@
         "likes": 379,
         "trend": 305
       },
-      "heat": 0.142,
+      "heat": 0.141,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -551,10 +551,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15659,
-        "trend": 294
+        "likes": 15661,
+        "trend": 293
       },
-      "heat": 0.137,
+      "heat": 0.135,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -570,7 +570,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.119,
+      "heat": 0.115,
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
@@ -586,7 +586,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.092,
+      "heat": 0.088,
       "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
@@ -601,10 +601,26 @@
       "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "metric": {
         "up": 174,
-        "comments": 66
+        "comments": 67
       },
       "heat": 0.078,
       "publishedAt": "2026-12-14T13:59:18.000Z"
+    },
+    {
+      "id": "v2ex:1264886",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "大家怎么看待 ChatGPT 最新版本自带的“模型提供商”",
+      "titleZh": "如何看待ChatGPT新增的“模型提供商”设置？",
+      "why": "网友讨论该功能是否意味着OpenAI正在识别并应对第三方中转服务。",
+      "url": "https://www.v2ex.com/t/1264886",
+      "link": "",
+      "metric": {
+        "comments": 8
+      },
+      "heat": 0.071,
+      "publishedAt": "2026-12-15T07:41:10.000Z"
     },
     {
       "id": "v2ex:1264687",
@@ -619,24 +635,8 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.073,
+      "heat": 0.071,
       "publishedAt": "2026-12-14T14:45:34.000Z"
-    },
-    {
-      "id": "v2ex:1264886",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "大家怎么看待 ChatGPT 最新版本自带的“模型提供商”",
-      "titleZh": "如何看待ChatGPT新增的“模型提供商”设置？",
-      "why": "网友讨论该功能是否意味着OpenAI正在识别并应对第三方中转服务。",
-      "url": "https://www.v2ex.com/t/1264886",
-      "link": "",
-      "metric": {
-        "comments": 7
-      },
-      "heat": 0.064,
-      "publishedAt": "2026-12-15T07:41:10.000Z"
     },
     {
       "id": "github:openai/skills",
@@ -650,10 +650,10 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 30062
+        "total": 30072
       },
       "heat": 0.062,
-      "publishedAt": "2026-12-15T08:47:46.713Z"
+      "publishedAt": "2026-12-15T09:17:40.768Z"
     },
     {
       "id": "hn:50889685",
@@ -667,9 +667,9 @@
       "link": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
       "metric": {
         "up": 39,
-        "comments": 83
+        "comments": 84
       },
-      "heat": 0.052,
+      "heat": 0.053,
       "publishedAt": "2026-12-14T13:32:39.000Z"
     },
     {
