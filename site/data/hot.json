@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T22:17:39.424Z",
+  "updatedAt": "2026-12-15T22:47:39.238Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50899404",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
-        "up": 892,
-        "comments": 418
+        "up": 894,
+        "comments": 419
       },
       "heat": 1,
       "publishedAt": "2026-12-15T00:41:50.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3188,
-        "total": 106567
+        "total": 106597
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T22:17:39.424Z"
+      "publishedAt": "2026-12-15T22:47:39.238Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2802,
-        "trend": 2455
+        "likes": 2808,
+        "trend": 2458
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -97,10 +97,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9904,
-        "trend": 1782
+        "likes": 9906,
+        "trend": 1779
       },
-      "heat": 0.726,
+      "heat": 0.724,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -117,7 +117,24 @@
         "up": 43,
         "comments": 1
       },
-      "heat": 0.701,
+      "heat": 0.7,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.21487",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "titleZh": "新研究提出从错误尝试中提升大模型推理能力",
+      "why": "研究者探讨如何通过分析测试时推理产生的错误路径，优化模型的思维链效果。",
+      "url": "https://huggingface.co/papers/2612.21487",
+      "link": "",
+      "metric": {
+        "up": 36,
+        "comments": 3
+      },
+      "heat": 0.586,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -132,10 +149,27 @@
       "link": "",
       "metric": {
         "stars": 1689,
-        "total": 15829
+        "total": 15873
       },
       "heat": 0.53,
-      "publishedAt": "2026-12-15T22:17:39.424Z"
+      "publishedAt": "2026-12-15T22:47:39.238Z"
+    },
+    {
+      "id": "hf:paper:2612.22942",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "titleZh": "TAM：将3D点跟踪器改造为机器人操作策略",
+      "why": "该研究提出一种新方法，通过重用预训练视频扩散模型来实现通用的机器人动作规划。",
+      "url": "https://huggingface.co/papers/2612.22942",
+      "link": "",
+      "metric": {
+        "up": 28,
+        "comments": 1
+      },
+      "heat": 0.456,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "v2ex:1264816",
@@ -152,23 +186,6 @@
       },
       "heat": 0.454,
       "publishedAt": "2026-12-15T04:56:22.000Z"
-    },
-    {
-      "id": "hf:paper:2612.22942",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-      "titleZh": "TAM：将3D点跟踪器改造为机器人操作策略",
-      "why": "该研究提出一种新方法，通过重用预训练视频扩散模型来实现通用的机器人动作规划。",
-      "url": "https://huggingface.co/papers/2612.22942",
-      "link": "",
-      "metric": {
-        "up": 27,
-        "comments": 1
-      },
-      "heat": 0.44,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.22396",
@@ -198,28 +215,11 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1188,
-        "trend": 855
+        "likes": 1190,
+        "trend": 856
       },
       "heat": 0.348,
       "publishedAt": "2026-12-01T19:10:20.000Z"
-    },
-    {
-      "id": "hf:paper:2612.21487",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
-      "titleZh": "新研究提出从错误尝试中提升大模型推理能力",
-      "why": "研究者探讨如何通过分析测试时推理产生的错误路径，优化模型的思维链效果。",
-      "url": "https://huggingface.co/papers/2612.21487",
-      "link": "",
-      "metric": {
-        "up": 21,
-        "comments": 3
-      },
-      "heat": 0.342,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "github:mksglu/context-mode",
@@ -233,10 +233,10 @@
       "link": "",
       "metric": {
         "stars": 970,
-        "total": 41115
+        "total": 41122
       },
       "heat": 0.304,
-      "publishedAt": "2026-12-15T22:17:39.424Z"
+      "publishedAt": "2026-12-15T22:47:39.238Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -250,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 904,
-        "total": 348185
+        "total": 348202
       },
       "heat": 0.284,
-      "publishedAt": "2026-12-15T22:17:39.424Z"
+      "publishedAt": "2026-12-15T22:47:39.238Z"
     },
     {
       "id": "hf:paper:2612.21970",
@@ -283,28 +283,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 848,
+        "likes": 849,
         "trend": 665
       },
       "heat": 0.271,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
-      "titleZh": "Nanbeige4.3-3B 语言模型",
-      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "link": "",
-      "metric": {
-        "likes": 1570,
-        "trend": 625
-      },
-      "heat": 0.255,
-      "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
       "id": "v2ex:1264557",
@@ -321,6 +304,40 @@
       },
       "heat": 0.254,
       "publishedAt": "2026-12-14T06:51:18.000Z"
+    },
+    {
+      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
+      "titleZh": "Nanbeige4.3-3B 语言模型",
+      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "link": "",
+      "metric": {
+        "likes": 1572,
+        "trend": 625
+      },
+      "heat": 0.254,
+      "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "hn:50905666",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Go Contributions in the LLM Era",
+      "titleZh": "LLM 时代下的 Go 语言贡献情况",
+      "why": "探讨AI工具普及后，开发者使用Go语言进行开源贡献和编程的变化。",
+      "url": "https://news.ycombinator.com/item?id=50905666",
+      "link": "https://go.dev/blog/llm-era",
+      "metric": {
+        "up": 265,
+        "comments": 81
+      },
+      "heat": 0.247,
+      "publishedAt": "2026-12-15T14:53:47.000Z"
     },
     {
       "id": "v2ex:1264742",
@@ -371,23 +388,6 @@
       "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
-      "id": "hn:50905666",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Go Contributions in the LLM Era",
-      "titleZh": "LLM 时代下的 Go 语言贡献情况",
-      "why": "探讨AI工具普及后，开发者使用Go语言进行开源贡献和编程的变化。",
-      "url": "https://news.ycombinator.com/item?id=50905666",
-      "link": "https://go.dev/blog/llm-era",
-      "metric": {
-        "up": 254,
-        "comments": 71
-      },
-      "heat": 0.229,
-      "publishedAt": "2026-12-15T14:53:47.000Z"
-    },
-    {
       "id": "github:nousresearch/hermes-agent",
       "src": "github",
       "source": "GitHub 趋势",
@@ -399,10 +399,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272962
+        "total": 272980
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-15T22:17:39.424Z"
+      "publishedAt": "2026-12-15T22:47:39.238Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -416,10 +416,10 @@
       "link": "",
       "metric": {
         "stars": 589,
-        "total": 338460
+        "total": 338472
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-15T22:17:39.424Z"
+      "publishedAt": "2026-12-15T22:47:39.238Z"
     },
     {
       "id": "hn:50906936",
@@ -432,10 +432,10 @@
       "url": "https://news.ycombinator.com/item?id=50906936",
       "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "metric": {
-        "up": 131,
-        "comments": 88
+        "up": 134,
+        "comments": 90
       },
-      "heat": 0.178,
+      "heat": 0.181,
       "publishedAt": "2026-12-15T16:30:49.000Z"
     },
     {
@@ -449,10 +449,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 554,
+        "likes": 555,
         "trend": 436
       },
-      "heat": 0.178,
+      "heat": 0.177,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -466,10 +466,10 @@
       "url": "https://news.ycombinator.com/item?id=50906767",
       "link": "https://jo3-l.dev/posts/chonky-sdk/",
       "metric": {
-        "up": 131,
-        "comments": 74
+        "up": 136,
+        "comments": 82
       },
-      "heat": 0.161,
+      "heat": 0.173,
       "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
@@ -500,7 +500,7 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 474,
+        "likes": 477,
         "trend": 320
       },
       "heat": 0.13,
@@ -534,8 +534,8 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 430,
-        "trend": 318
+        "likes": 433,
+        "trend": 319
       },
       "heat": 0.13,
       "publishedAt": "2026-12-09T21:59:57.000Z"
@@ -552,9 +552,9 @@
       "link": "",
       "metric": {
         "likes": 1081,
-        "trend": 311
+        "trend": 310
       },
-      "heat": 0.127,
+      "heat": 0.126,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -568,10 +568,10 @@
       "url": "https://news.ycombinator.com/item?id=50905922",
       "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
       "metric": {
-        "up": 80,
+        "up": 84,
         "comments": 49
       },
-      "heat": 0.103,
+      "heat": 0.105,
       "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
@@ -618,10 +618,10 @@
       "link": "",
       "metric": {
         "stars": 232,
-        "total": 9133
+        "total": 9147
       },
       "heat": 0.073,
-      "publishedAt": "2026-12-15T22:17:39.424Z"
+      "publishedAt": "2026-12-15T22:47:39.238Z"
     },
     {
       "id": "v2ex:1264886",
@@ -668,26 +668,27 @@
       "link": "",
       "metric": {
         "stars": 109,
-        "total": 49429
+        "total": 49431
       },
       "heat": 0.034,
-      "publishedAt": "2026-12-15T22:17:39.424Z"
+      "publishedAt": "2026-12-15T22:47:39.238Z"
     },
     {
-      "id": "v2ex:1264942",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:50906326",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "之前我的 Plus 账号是一直没有 5 小时额度，今天一看发现出现了！",
-      "titleZh": "ChatGPT Plus 账号额度限制疑云",
-      "why": "用户反馈Plus账号额度恢复情况不一，猜测与地区设置或官方额度调整有关。",
-      "url": "https://www.v2ex.com/t/1264942",
-      "link": "",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "titleZh": "HarnessKG：大模型上下文工程的新型超图记忆架构",
+      "why": "研究人员提出通过超图结构增强大模型的长期记忆能力，优化上下文处理效率。",
+      "url": "https://news.ycombinator.com/item?id=50906326",
+      "link": "https://arxiv.org/abs/2612.19018",
       "metric": {
-        "comments": 4
+        "up": 49,
+        "comments": 3
       },
-      "heat": 0.031,
-      "publishedAt": "2026-12-15T09:34:15.000Z"
+      "heat": 0.032,
+      "publishedAt": "2026-12-15T15:44:26.000Z"
     }
   ],
   "homeCount": 5
