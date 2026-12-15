@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T16:17:40.392Z",
+  "updatedAt": "2026-12-15T16:47:47.865Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 10
+      "count": 9
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50899404",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
-        "up": 804,
-        "comments": 377
+        "up": 817,
+        "comments": 382
       },
       "heat": 1,
       "publishedAt": "2026-12-15T00:41:50.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3188,
-        "total": 106163
+        "total": 106213
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T16:17:40.392Z"
+      "publishedAt": "2026-12-15T16:47:47.865Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2664,
-        "trend": 2358
+        "likes": 2678,
+        "trend": 2368
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -87,6 +87,23 @@
       "publishedAt": "2026-12-15T03:56:24.000Z"
     },
     {
+      "id": "hn:50894420",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "titleZh": "当AI开始审视人文社科领域的研究论文",
+      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
+      "url": "https://news.ycombinator.com/item?id=50894420",
+      "link": "https://twitter.com/paulg/status/2132515722815316160",
+      "metric": {
+        "up": 292,
+        "comments": 463
+      },
+      "heat": 0.77,
+      "publishedAt": "2026-12-14T18:25:33.000Z"
+    },
+    {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
       "src": "hf",
       "source": "Hugging Face",
@@ -97,10 +114,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9830,
-        "trend": 1820
+        "likes": 9837,
+        "trend": 1818
       },
-      "heat": 0.772,
+      "heat": 0.768,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -114,28 +131,11 @@
       "url": "https://news.ycombinator.com/item?id=50893169",
       "link": "https://gemini.google/overview/agent/",
       "metric": {
-        "up": 599,
-        "comments": 296
+        "up": 602,
+        "comments": 299
       },
-      "heat": 0.764,
+      "heat": 0.759,
       "publishedAt": "2026-12-14T17:12:31.000Z"
-    },
-    {
-      "id": "hn:50894420",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "titleZh": "当AI开始审视人文社科领域的研究论文",
-      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
-      "url": "https://news.ycombinator.com/item?id=50894420",
-      "link": "https://twitter.com/paulg/status/2132515722815316160",
-      "metric": {
-        "up": 280,
-        "comments": 438
-      },
-      "heat": 0.742,
-      "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
       "id": "hf:paper:2612.21728",
@@ -151,7 +151,7 @@
         "up": 42,
         "comments": 1
       },
-      "heat": 0.712,
+      "heat": 0.709,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -166,27 +166,10 @@
       "link": "",
       "metric": {
         "stars": 1689,
-        "total": 15230
+        "total": 15295
       },
       "heat": 0.53,
-      "publishedAt": "2026-12-15T16:17:40.392Z"
-    },
-    {
-      "id": "hn:50892409",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell Congress: No ID Checks for Open Models",
-      "titleZh": "OSAI呼吁反对开源模型实名认证",
-      "why": "OSAI组织正推动抵制针对开源AI模型开发者的身份核验要求。",
-      "url": "https://news.ycombinator.com/item?id=50892409",
-      "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
-      "metric": {
-        "up": 525,
-        "comments": 114
-      },
-      "heat": 0.483,
-      "publishedAt": "2026-12-14T16:32:17.000Z"
+      "publishedAt": "2026-12-15T16:47:47.865Z"
     },
     {
       "id": "v2ex:1264816",
@@ -218,7 +201,7 @@
         "up": 26,
         "comments": 1
       },
-      "heat": 0.441,
+      "heat": 0.439,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -232,10 +215,10 @@
       "url": "https://huggingface.co/papers/2612.22942",
       "link": "",
       "metric": {
-        "up": 23,
+        "up": 24,
         "comments": 1
       },
-      "heat": 0.39,
+      "heat": 0.405,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -252,7 +235,7 @@
         "up": 22,
         "comments": 1
       },
-      "heat": 0.373,
+      "heat": 0.372,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -269,7 +252,7 @@
         "likes": 1169,
         "trend": 846
       },
-      "heat": 0.359,
+      "heat": 0.357,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -284,10 +267,10 @@
       "link": "",
       "metric": {
         "stars": 970,
-        "total": 40951
+        "total": 40965
       },
       "heat": 0.304,
-      "publishedAt": "2026-12-15T16:17:40.392Z"
+      "publishedAt": "2026-12-15T16:47:47.865Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -301,10 +284,10 @@
       "link": "",
       "metric": {
         "stars": 904,
-        "total": 347954
+        "total": 347978
       },
       "heat": 0.284,
-      "publishedAt": "2026-12-15T16:17:40.392Z"
+      "publishedAt": "2026-12-15T16:47:47.865Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -317,10 +300,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 815,
-        "trend": 646
+        "likes": 816,
+        "trend": 647
       },
-      "heat": 0.274,
+      "heat": 0.273,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -334,10 +317,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1551,
-        "trend": 618
+        "likes": 1552,
+        "trend": 619
       },
-      "heat": 0.262,
+      "heat": 0.261,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -416,10 +399,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272769
+        "total": 272793
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-15T16:17:40.392Z"
+      "publishedAt": "2026-12-15T16:47:47.865Z"
     },
     {
       "id": "hf:paper:2612.20721",
@@ -435,7 +418,7 @@
         "up": 11,
         "comments": 1
       },
-      "heat": 0.187,
+      "heat": 0.186,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -452,7 +435,7 @@
         "up": 11,
         "comments": 1
       },
-      "heat": 0.187,
+      "heat": 0.186,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -469,7 +452,7 @@
         "up": 11,
         "comments": 1
       },
-      "heat": 0.187,
+      "heat": 0.186,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -484,10 +467,10 @@
       "link": "",
       "metric": {
         "stars": 589,
-        "total": 338284
+        "total": 338305
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-15T16:17:40.392Z"
+      "publishedAt": "2026-12-15T16:47:47.865Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -517,10 +500,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1070,
-        "trend": 334
+        "likes": 1071,
+        "trend": 333
       },
-      "heat": 0.142,
+      "heat": 0.141,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -537,25 +520,25 @@
         "up": 108,
         "comments": 53
       },
-      "heat": 0.137,
+      "heat": 0.135,
       "publishedAt": "2026-12-15T01:24:02.000Z"
     },
     {
-      "id": "hf:model:google/magenta-realtime-3",
+      "id": "hf:paper:2612.21487",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "model",
-      "title": "google/magenta-realtime-3（audio-to-audio）",
-      "titleZh": "Google Magenta-realtime-3 发布",
-      "why": "谷歌推出的音频处理模型，支持实时音频转换。",
-      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "kind": "paper",
+      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "titleZh": "新研究提出从错误尝试中提升大模型推理能力",
+      "why": "研究者探讨如何通过分析测试时推理产生的错误路径，优化模型的思维链效果。",
+      "url": "https://huggingface.co/papers/2612.21487",
       "link": "",
       "metric": {
-        "likes": 557,
-        "trend": 318
+        "up": 8,
+        "comments": 2
       },
       "heat": 0.135,
-      "publishedAt": "2026-12-07T16:20:48.000Z"
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "v2ex:1264653",
@@ -584,7 +567,7 @@
       "url": "https://news.ycombinator.com/item?id=50893372",
       "link": "https://ngrok.com/blog/open-weight-models",
       "metric": {
-        "up": 82,
+        "up": 83,
         "comments": 20
       },
       "heat": 0.078,
@@ -605,6 +588,23 @@
       },
       "heat": 0.078,
       "publishedAt": "2026-12-15T03:03:09.000Z"
+    },
+    {
+      "id": "github:openai/plugins",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "openai/plugins：OpenAI Plugins",
+      "titleZh": "OpenAI Plugins：OpenAI 官方插件协议库",
+      "why": "这是 OpenAI 早期开放的插件系统仓库，目前常被作为开发 AI 扩展能力的学习参考。",
+      "url": "https://github.com/openai/plugins",
+      "link": "",
+      "metric": {
+        "stars": 232,
+        "total": 9007
+      },
+      "heat": 0.073,
+      "publishedAt": "2026-12-15T16:47:47.865Z"
     },
     {
       "id": "v2ex:1264886",
@@ -636,8 +636,25 @@
         "up": 36,
         "comments": 24
       },
-      "heat": 0.054,
+      "heat": 0.053,
       "publishedAt": "2026-12-14T20:58:22.000Z"
+    },
+    {
+      "id": "hn:50905922",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Perplexity: The Browser in the Agent API",
+      "titleZh": "Perplexity推出Agent API，意在打造AI时代的浏览器",
+      "why": "网友讨论Perplexity如何通过API接口深度集成，改变用户与浏览器交互的模式。",
+      "url": "https://news.ycombinator.com/item?id=50905922",
+      "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "metric": {
+        "up": 43,
+        "comments": 20
+      },
+      "heat": 0.052,
+      "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -651,10 +668,10 @@
       "link": "",
       "metric": {
         "stars": 109,
-        "total": 49356
+        "total": 49367
       },
       "heat": 0.034,
-      "publishedAt": "2026-12-15T16:17:40.392Z"
+      "publishedAt": "2026-12-15T16:47:47.865Z"
     },
     {
       "id": "v2ex:1264942",
@@ -671,22 +688,6 @@
       },
       "heat": 0.031,
       "publishedAt": "2026-12-15T09:34:15.000Z"
-    },
-    {
-      "id": "v2ex:1264712",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "一直提示 Selected model is at capacity. Please try a different model.",
-      "titleZh": "模型频繁提示容量不足无法使用",
-      "why": "用户反馈近期调用模型时持续报错，显示服务器容量已满，导致无法正常使用。",
-      "url": "https://www.v2ex.com/t/1264712",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.031,
-      "publishedAt": "2026-12-15T00:04:24.000Z"
     }
   ],
   "homeCount": 5
