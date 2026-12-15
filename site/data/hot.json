@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T13:17:40.908Z",
+  "updatedAt": "2026-12-15T13:47:42.055Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 18
+      "count": 17
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 40
+      "count": 41
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 638,
-        "comments": 719
+        "up": 641,
+        "comments": 720
       },
       "heat": 1,
       "publishedAt": "2026-12-14T14:50:12.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3188,
-        "total": 105897
+        "total": 105943
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T13:17:40.908Z"
+      "publishedAt": "2026-12-15T13:47:42.055Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2575,
-        "trend": 2279
+        "likes": 2597,
+        "trend": 2299
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9787,
-        "trend": 1844
+        "likes": 9796,
+        "trend": 1838
       },
-      "heat": 0.809,
+      "heat": 0.799,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -100,7 +100,7 @@
       "metric": {
         "comments": 83
       },
-      "heat": 0.803,
+      "heat": 0.797,
       "publishedAt": "2026-12-15T03:56:24.000Z"
     },
     {
@@ -114,10 +114,10 @@
       "url": "https://huggingface.co/papers/2612.21728",
       "link": "",
       "metric": {
-        "up": 41,
+        "up": 42,
         "comments": 1
       },
-      "heat": 0.72,
+      "heat": 0.731,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "url": "https://news.ycombinator.com/item?id=50899404",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
-        "up": 715,
-        "comments": 322
+        "up": 729,
+        "comments": 331
       },
-      "heat": 0.655,
+      "heat": 0.668,
       "publishedAt": "2026-12-15T00:41:50.000Z"
     },
     {
@@ -148,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=50893169",
       "link": "https://gemini.google/overview/agent/",
       "metric": {
-        "up": 572,
-        "comments": 274
+        "up": 580,
+        "comments": 276
       },
-      "heat": 0.539,
+      "heat": 0.544,
       "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
@@ -166,26 +166,10 @@
       "link": "",
       "metric": {
         "stars": 1689,
-        "total": 14816
+        "total": 14885
       },
       "heat": 0.53,
-      "publishedAt": "2026-12-15T13:17:40.908Z"
-    },
-    {
-      "id": "v2ex:1264816",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "让 6.3astra 尝试还原被打马赛克的内容，耗时 3 分钟",
-      "titleZh": "测试 Gemini 1.5 Pro 还原图片马赛克内容",
-      "why": "网友实测模型处理受损图片的能力，引发对 AI 视觉识别边界的讨论。",
-      "url": "https://www.v2ex.com/t/1264816",
-      "link": "",
-      "metric": {
-        "comments": 54
-      },
-      "heat": 0.443,
-      "publishedAt": "2026-12-15T04:56:22.000Z"
+      "publishedAt": "2026-12-15T13:47:42.055Z"
     },
     {
       "id": "hf:paper:2612.20551",
@@ -198,11 +182,27 @@
       "url": "https://huggingface.co/papers/2612.20551",
       "link": "",
       "metric": {
-        "up": 25,
+        "up": 26,
         "comments": 1
       },
-      "heat": 0.439,
+      "heat": 0.452,
       "publishedAt": "2026-12-12T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1264816",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "让 6.3astra 尝试还原被打马赛克的内容，耗时 3 分钟",
+      "titleZh": "测试 Gemini 1.5 Pro 还原图片马赛克内容",
+      "why": "网友实测模型处理受损图片的能力，引发对 AI 视觉识别边界的讨论。",
+      "url": "https://www.v2ex.com/t/1264816",
+      "link": "",
+      "metric": {
+        "comments": 55
+      },
+      "heat": 0.447,
+      "publishedAt": "2026-12-15T04:56:22.000Z"
     },
     {
       "id": "hn:50894420",
@@ -215,10 +215,10 @@
       "url": "https://news.ycombinator.com/item?id=50894420",
       "link": "https://twitter.com/paulg/status/2132515722815316160",
       "metric": {
-        "up": 226,
-        "comments": 322
+        "up": 235,
+        "comments": 346
       },
-      "heat": 0.419,
+      "heat": 0.445,
       "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
@@ -235,7 +235,7 @@
         "up": 21,
         "comments": 1
       },
-      "heat": 0.369,
+      "heat": 0.365,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -249,10 +249,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1159,
-        "trend": 838
+        "likes": 1161,
+        "trend": 839
       },
-      "heat": 0.368,
+      "heat": 0.365,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -266,10 +266,10 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 503,
-        "comments": 109
+        "up": 506,
+        "comments": 110
       },
-      "heat": 0.347,
+      "heat": 0.349,
       "publishedAt": "2026-12-14T16:32:17.000Z"
     },
     {
@@ -284,10 +284,10 @@
       "link": "",
       "metric": {
         "stars": 970,
-        "total": 40846
+        "total": 40857
       },
       "heat": 0.304,
-      "publishedAt": "2026-12-15T13:17:40.908Z"
+      "publishedAt": "2026-12-15T13:47:42.055Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -301,10 +301,10 @@
       "link": "",
       "metric": {
         "stars": 904,
-        "total": 347766
+        "total": 347796
       },
       "heat": 0.284,
-      "publishedAt": "2026-12-15T13:17:40.908Z"
+      "publishedAt": "2026-12-15T13:47:42.055Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -317,8 +317,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 800,
-        "trend": 633
+        "likes": 807,
+        "trend": 640
       },
       "heat": 0.278,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -336,7 +336,7 @@
       "metric": {
         "comments": 33
       },
-      "heat": 0.27,
+      "heat": 0.268,
       "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
@@ -350,10 +350,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1547,
-        "trend": 615
+        "likes": 1549,
+        "trend": 616
       },
-      "heat": 0.27,
+      "heat": 0.268,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -369,7 +369,7 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.254,
+      "heat": 0.252,
       "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
@@ -385,7 +385,7 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.246,
+      "heat": 0.244,
       "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
@@ -401,7 +401,7 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.246,
+      "heat": 0.244,
       "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
@@ -416,10 +416,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272649
+        "total": 272676
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-15T13:17:40.908Z"
+      "publishedAt": "2026-12-15T13:47:42.055Z"
     },
     {
       "id": "hf:paper:2612.20721",
@@ -435,25 +435,8 @@
         "up": 11,
         "comments": 1
       },
-      "heat": 0.193,
+      "heat": 0.191,
       "publishedAt": "2026-12-12T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ukisai/Swift-Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "Swift-Qwen4-35B-A3B 模型",
-      "why": "基于 Qwen 架构构建的多模态语言模型。",
-      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 528,
-        "trend": 425
-      },
-      "heat": 0.186,
-      "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -467,10 +450,27 @@
       "link": "",
       "metric": {
         "stars": 589,
-        "total": 338181
+        "total": 338197
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-15T13:17:40.908Z"
+      "publishedAt": "2026-12-15T13:47:42.055Z"
+    },
+    {
+      "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ukisai/Swift-Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "Swift-Qwen4-35B-A3B 模型",
+      "why": "基于 Qwen 架构构建的多模态语言模型。",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 529,
+        "trend": 426
+      },
+      "heat": 0.185,
+      "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
       "id": "hf:paper:2612.20507",
@@ -486,7 +486,7 @@
         "up": 10,
         "comments": 1
       },
-      "heat": 0.176,
+      "heat": 0.174,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -503,7 +503,7 @@
         "up": 10,
         "comments": 1
       },
-      "heat": 0.176,
+      "heat": 0.174,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -517,10 +517,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1069,
-        "trend": 373
+        "likes": 1070,
+        "trend": 363
       },
-      "heat": 0.164,
+      "heat": 0.158,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -535,9 +535,9 @@
       "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "metric": {
         "up": 179,
-        "comments": 69
+        "comments": 72
       },
-      "heat": 0.153,
+      "heat": 0.155,
       "publishedAt": "2026-12-14T13:59:18.000Z"
     },
     {
@@ -551,10 +551,10 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 552,
-        "trend": 314
+        "likes": 554,
+        "trend": 315
       },
-      "heat": 0.138,
+      "heat": 0.137,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -568,10 +568,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 402,
+        "likes": 403,
         "trend": 308
       },
-      "heat": 0.135,
+      "heat": 0.134,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -587,25 +587,8 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.107,
+      "heat": 0.106,
       "publishedAt": "2026-12-14T11:52:50.000Z"
-    },
-    {
-      "id": "hn:50889685",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI Wealth Is Transforming Philanthropy",
-      "titleZh": "AI 财富正在重塑全球慈善事业",
-      "why": "讨论 AI 行业积累的巨大财富如何改变现有的慈善捐赠模式和方向。",
-      "url": "https://news.ycombinator.com/item?id=50889685",
-      "link": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
-      "metric": {
-        "up": 39,
-        "comments": 86
-      },
-      "heat": 0.102,
-      "publishedAt": "2026-12-14T13:32:39.000Z"
     },
     {
       "id": "github:shiyu-coder/kronos",
@@ -619,10 +602,27 @@
       "link": "",
       "metric": {
         "stars": 321,
-        "total": 49314
+        "total": 49323
       },
       "heat": 0.101,
-      "publishedAt": "2026-12-15T13:17:40.908Z"
+      "publishedAt": "2026-12-15T13:47:42.055Z"
+    },
+    {
+      "id": "hn:50899739",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "titleZh": "Nubank 将为 AI Agent 提供 MCP 服务器支持",
+      "why": "Nubank 成为首家通过 MCP 协议将银行数据接入 AI Agent 的金融机构，引发讨论。",
+      "url": "https://news.ycombinator.com/item?id=50899739",
+      "link": "https://nu-mcp.nubank.com.br/?lang=en",
+      "metric": {
+        "up": 102,
+        "comments": 41
+      },
+      "heat": 0.088,
+      "publishedAt": "2026-12-15T01:24:02.000Z"
     },
     {
       "id": "hn:50891904",
@@ -635,10 +635,10 @@
       "url": "https://news.ycombinator.com/item?id=50891904",
       "link": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
       "metric": {
-        "up": 131,
-        "comments": 21
+        "up": 133,
+        "comments": 24
       },
-      "heat": 0.083,
+      "heat": 0.087,
       "publishedAt": "2026-12-14T16:01:18.000Z"
     },
     {
@@ -654,7 +654,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.082,
+      "heat": 0.081,
       "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
@@ -675,21 +675,20 @@
       "publishedAt": "2026-12-14T15:50:47.000Z"
     },
     {
-      "id": "hn:50899739",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1264886",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "titleZh": "Nubank 将为 AI Agent 提供 MCP 服务器支持",
-      "why": "Nubank 成为首家通过 MCP 协议将银行数据接入 AI Agent 的金融机构，引发讨论。",
-      "url": "https://news.ycombinator.com/item?id=50899739",
-      "link": "https://nu-mcp.nubank.com.br/?lang=en",
+      "title": "大家怎么看待 ChatGPT 最新版本自带的“模型提供商”",
+      "titleZh": "如何看待ChatGPT新增的“模型提供商”设置？",
+      "why": "网友讨论该功能是否意味着OpenAI正在识别并应对第三方中转服务。",
+      "url": "https://www.v2ex.com/t/1264886",
+      "link": "",
       "metric": {
-        "up": 85,
-        "comments": 36
+        "comments": 9
       },
-      "heat": 0.076,
-      "publishedAt": "2026-12-15T01:24:02.000Z"
+      "heat": 0.073,
+      "publishedAt": "2026-12-15T07:41:10.000Z"
     }
   ],
   "homeCount": 5
