@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:47:38.470Z",
+  "updatedAt": "2026-12-15T06:17:38.436Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 29
+      "count": 30
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 2011,
-        "comments": 871
+        "up": 2031,
+        "comments": 874
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1527,
-        "total": 40541
+        "total": 40565
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T05:47:38.470Z"
+      "publishedAt": "2026-12-15T06:17:38.436Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2260,
-        "trend": 2030
+        "likes": 2284,
+        "trend": 2051
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1514,
-        "total": 104910
+        "total": 104987
       },
       "heat": 0.991,
-      "publishedAt": "2026-12-15T05:47:38.470Z"
+      "publishedAt": "2026-12-15T06:17:38.436Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -98,11 +98,27 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9675,
-        "trend": 1908
+        "likes": 9676,
+        "trend": 1903
       },
-      "heat": 0.94,
+      "heat": 0.928,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "v2ex:1264800",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "上架 deepseek-v4.1-flash-1214，送 ¥10 测试，全天闲时价",
+      "titleZh": "开发者上线 deepseek-v4.1-flash 并提供测试额度",
+      "why": "开发者在自建平台接入 DeepSeek 等主流模型，并开放额度邀请用户进行复杂场景测试。",
+      "url": "https://www.v2ex.com/t/1264800",
+      "link": "",
+      "metric": {
+        "comments": 45
+      },
+      "heat": 0.659,
+      "publishedAt": "2026-12-15T03:56:24.000Z"
     },
     {
       "id": "hn:50890747",
@@ -116,9 +132,9 @@
       "link": "",
       "metric": {
         "up": 606,
-        "comments": 684
+        "comments": 689
       },
-      "heat": 0.526,
+      "heat": 0.525,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -133,10 +149,10 @@
       "link": "",
       "metric": {
         "stars": 673,
-        "total": 54208
+        "total": 54219
       },
       "heat": 0.441,
-      "publishedAt": "2026-12-15T05:47:38.470Z"
+      "publishedAt": "2026-12-15T06:17:38.436Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -150,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272416
+        "total": 272423
       },
       "heat": 0.439,
-      "publishedAt": "2026-12-15T05:47:38.470Z"
+      "publishedAt": "2026-12-15T06:17:38.436Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -169,7 +185,7 @@
         "likes": 1120,
         "trend": 819
       },
-      "heat": 0.403,
+      "heat": 0.399,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -184,10 +200,26 @@
       "link": "",
       "metric": {
         "stars": 547,
-        "total": 40871
+        "total": 40880
       },
       "heat": 0.358,
-      "publishedAt": "2026-12-15T05:47:38.470Z"
+      "publishedAt": "2026-12-15T06:17:38.436Z"
+    },
+    {
+      "id": "v2ex:1264557",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "现在有什么相对安全的方式用 claude 吗",
+      "titleZh": "如何更安全地使用并订阅 Claude 服务？",
+      "why": "网友探讨如何避免 Claude 账号被封禁，并寻求更安全的订阅与充值方案。",
+      "url": "https://www.v2ex.com/t/1264557",
+      "link": "",
+      "metric": {
+        "comments": 30
+      },
+      "heat": 0.33,
+      "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
       "id": "v2ex:1264420",
@@ -202,24 +234,8 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.345,
+      "heat": 0.33,
       "publishedAt": "2026-12-14T01:57:42.000Z"
-    },
-    {
-      "id": "v2ex:1264557",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "现在有什么相对安全的方式用 claude 吗",
-      "titleZh": "如何更安全地使用并订阅 Claude 服务？",
-      "why": "网友探讨如何避免 Claude 账号被封禁，并寻求更安全的订阅与充值方案。",
-      "url": "https://www.v2ex.com/t/1264557",
-      "link": "",
-      "metric": {
-        "comments": 29
-      },
-      "heat": 0.333,
-      "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
       "id": "v2ex:1264711",
@@ -232,9 +248,9 @@
       "url": "https://www.v2ex.com/t/1264711",
       "link": "",
       "metric": {
-        "comments": 28
+        "comments": 29
       },
-      "heat": 0.322,
+      "heat": 0.319,
       "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
@@ -248,10 +264,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 749,
+        "likes": 750,
         "trend": 610
       },
-      "heat": 0.3,
+      "heat": 0.297,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -268,7 +284,7 @@
         "likes": 1520,
         "trend": 605
       },
-      "heat": 0.298,
+      "heat": 0.295,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -282,11 +298,27 @@
       "url": "https://news.ycombinator.com/item?id=50893169",
       "link": "https://gemini.google/overview/agent/",
       "metric": {
-        "up": 484,
-        "comments": 237
+        "up": 491,
+        "comments": 239
       },
-      "heat": 0.255,
+      "heat": 0.256,
       "publishedAt": "2026-12-14T17:12:31.000Z"
+    },
+    {
+      "id": "v2ex:1264816",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "让 6.3astra 尝试还原被打马赛克的内容，耗时 3 分钟",
+      "titleZh": "测试 Gemini 1.5 Pro 还原图片马赛克内容",
+      "why": "网友实测模型处理受损图片的能力，引发对 AI 视觉识别边界的讨论。",
+      "url": "https://www.v2ex.com/t/1264816",
+      "link": "",
+      "metric": {
+        "comments": 22
+      },
+      "heat": 0.242,
+      "publishedAt": "2026-12-15T04:56:22.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -300,10 +332,26 @@
       "link": "",
       "metric": {
         "likes": 1043,
-        "trend": 445
+        "trend": 437
       },
-      "heat": 0.219,
+      "heat": 0.213,
       "publishedAt": "2026-12-04T16:26:20.000Z"
+    },
+    {
+      "id": "v2ex:1264742",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有人试用 OpenAI Skydive 吗？言出法随！贾维斯时代！就是太太太费额度了",
+      "titleZh": "体验 OpenAI Skydive：响应神速但极其耗费额度",
+      "why": "用户反馈新功能带来类贾维斯的交互体验，但调用成本过高引发讨论。",
+      "url": "https://www.v2ex.com/t/1264742",
+      "link": "",
+      "metric": {
+        "comments": 19
+      },
+      "heat": 0.209,
+      "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -319,7 +367,7 @@
         "likes": 499,
         "trend": 415
       },
-      "heat": 0.204,
+      "heat": 0.202,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -333,10 +381,10 @@
       "url": "https://news.ycombinator.com/item?id=50899404",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
-        "up": 376,
-        "comments": 156
+        "up": 416,
+        "comments": 171
       },
-      "heat": 0.183,
+      "heat": 0.201,
       "publishedAt": "2026-12-15T00:41:50.000Z"
     },
     {
@@ -350,27 +398,11 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 468,
+        "up": 469,
         "comments": 94
       },
-      "heat": 0.175,
+      "heat": 0.174,
       "publishedAt": "2026-12-14T16:32:17.000Z"
-    },
-    {
-      "id": "v2ex:1264742",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有人试用 OpenAI Skydive 吗？言出法随！贾维斯时代！就是太太太费额度了",
-      "titleZh": "体验 OpenAI Skydive：响应神速但极其耗费额度",
-      "why": "用户反馈新功能带来类贾维斯的交互体验，但调用成本过高引发讨论。",
-      "url": "https://www.v2ex.com/t/1264742",
-      "link": "",
-      "metric": {
-        "comments": 14
-      },
-      "heat": 0.161,
-      "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
       "id": "hf:paper:2612.20507",
@@ -386,7 +418,7 @@
         "up": 8,
         "comments": 1
       },
-      "heat": 0.158,
+      "heat": 0.156,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -403,7 +435,7 @@
         "likes": 523,
         "trend": 307
       },
-      "heat": 0.151,
+      "heat": 0.15,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -420,24 +452,8 @@
         "likes": 378,
         "trend": 304
       },
-      "heat": 0.15,
+      "heat": 0.148,
       "publishedAt": "2026-12-09T21:59:57.000Z"
-    },
-    {
-      "id": "v2ex:1264816",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "让 6.3astra 尝试还原被打马赛克的内容，耗时 3 分钟",
-      "titleZh": "测试 Gemini 1.5 Pro 还原图片马赛克内容",
-      "why": "网友实测模型处理受损图片的能力，引发对 AI 视觉识别边界的讨论。",
-      "url": "https://www.v2ex.com/t/1264816",
-      "link": "",
-      "metric": {
-        "comments": 13
-      },
-      "heat": 0.149,
-      "publishedAt": "2026-12-15T04:56:22.000Z"
     },
     {
       "id": "v2ex:1264589",
@@ -452,7 +468,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.149,
+      "heat": 0.143,
       "publishedAt": "2026-12-14T07:50:14.000Z"
     },
     {
@@ -468,7 +484,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.149,
+      "heat": 0.143,
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
@@ -482,10 +498,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15642,
-        "trend": 295
+        "likes": 15643,
+        "trend": 294
       },
-      "heat": 0.145,
+      "heat": 0.143,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -500,10 +516,27 @@
       "link": "",
       "metric": {
         "likes": 3307,
-        "trend": 283
+        "trend": 282
       },
-      "heat": 0.139,
+      "heat": 0.137,
       "publishedAt": "2026-11-25T03:40:42.000Z"
+    },
+    {
+      "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "SteelmanLabs/Dexter-1-0.8B（robotics）",
+      "titleZh": "机器人控制模型 Dexter-1-0.8B",
+      "why": "专注于机器人控制的轻量化模型，在 Hugging Face 上热度极高。",
+      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "link": "",
+      "metric": {
+        "likes": 380,
+        "trend": 268
+      },
+      "heat": 0.131,
+      "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
       "id": "hf:model:Cloudflare/clef-2",
@@ -519,42 +552,8 @@
         "likes": 334,
         "trend": 267
       },
-      "heat": 0.132,
+      "heat": 0.13,
       "publishedAt": "2026-12-08T22:06:42.000Z"
-    },
-    {
-      "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "SteelmanLabs/Dexter-1-0.8B（robotics）",
-      "titleZh": "机器人控制模型 Dexter-1-0.8B",
-      "why": "专注于机器人控制的轻量化模型，在 Hugging Face 上热度极高。",
-      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-      "link": "",
-      "metric": {
-        "likes": 378,
-        "trend": 266
-      },
-      "heat": 0.131,
-      "publishedAt": "2026-12-10T13:37:26.000Z"
-    },
-    {
-      "id": "hf:model:GensPI/Vidu-S3",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "GensPI/Vidu-S3（image-to-video）",
-      "titleZh": "Vidu-S3 视频生成模型",
-      "why": "GensPI 推出的图生视频模型，在社区引发热议。",
-      "url": "https://huggingface.co/GensPI/Vidu-S3",
-      "link": "",
-      "metric": {
-        "likes": 713,
-        "trend": 254
-      },
-      "heat": 0.125,
-      "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
       "id": "hn:50894420",
@@ -567,11 +566,28 @@
       "url": "https://news.ycombinator.com/item?id=50894420",
       "link": "https://twitter.com/paulg/status/2132515722815316160",
       "metric": {
-        "up": 143,
-        "comments": 157
+        "up": 147,
+        "comments": 168
       },
-      "heat": 0.122,
+      "heat": 0.128,
       "publishedAt": "2026-12-14T18:25:33.000Z"
+    },
+    {
+      "id": "hf:model:GensPI/Vidu-S3",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "GensPI/Vidu-S3（image-to-video）",
+      "titleZh": "Vidu-S3 视频生成模型",
+      "why": "GensPI 推出的图生视频模型，在社区引发热议。",
+      "url": "https://huggingface.co/GensPI/Vidu-S3",
+      "link": "",
+      "metric": {
+        "likes": 714,
+        "trend": 247
+      },
+      "heat": 0.12,
+      "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
       "id": "v2ex:1264770",
@@ -586,7 +602,7 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.092,
+      "heat": 0.088,
       "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
@@ -600,7 +616,7 @@
       "url": "https://news.ycombinator.com/item?id=50890044",
       "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "metric": {
-        "up": 173,
+        "up": 174,
         "comments": 64
       },
       "heat": 0.08,
@@ -617,7 +633,7 @@
       "url": "https://news.ycombinator.com/item?id=50886353",
       "link": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
       "metric": {
-        "up": 90,
+        "up": 92,
         "comments": 98
       },
       "heat": 0.076,
@@ -635,10 +651,10 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 29986
+        "total": 29996
       },
       "heat": 0.062,
-      "publishedAt": "2026-12-15T05:47:38.470Z"
+      "publishedAt": "2026-12-15T06:17:38.436Z"
     },
     {
       "id": "hn:50889685",
@@ -652,7 +668,7 @@
       "link": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
       "metric": {
         "up": 37,
-        "comments": 81
+        "comments": 82
       },
       "heat": 0.053,
       "publishedAt": "2026-12-14T13:32:39.000Z"
@@ -673,22 +689,6 @@
       },
       "heat": 0.047,
       "publishedAt": "2026-12-14T12:19:32.000Z"
-    },
-    {
-      "id": "v2ex:1264712",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "一直提示 Selected model is at capacity. Please try a different model.",
-      "titleZh": "模型频繁提示容量不足无法使用",
-      "why": "用户反馈近期调用模型时持续报错，显示服务器容量已满，导致无法正常使用。",
-      "url": "https://www.v2ex.com/t/1264712",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.046,
-      "publishedAt": "2026-12-15T00:04:24.000Z"
     }
   ],
   "homeCount": 5
