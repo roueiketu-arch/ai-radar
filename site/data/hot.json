@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T06:17:38.436Z",
+  "updatedAt": "2026-12-15T06:47:39.300Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 21
+      "count": 22
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 30
+      "count": 31
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 2031,
-        "comments": 874
+        "up": 2049,
+        "comments": 876
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1527,
-        "total": 40565
+        "total": 40579
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T06:17:38.436Z"
+      "publishedAt": "2026-12-15T06:47:39.300Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2284,
-        "trend": 2051
+        "likes": 2311,
+        "trend": 2073
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1514,
-        "total": 104987
+        "total": 105047
       },
       "heat": 0.991,
-      "publishedAt": "2026-12-15T06:17:38.436Z"
+      "publishedAt": "2026-12-15T06:47:39.300Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9676,
-        "trend": 1903
+        "likes": 9682,
+        "trend": 1901
       },
-      "heat": 0.928,
+      "heat": 0.917,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -115,9 +115,9 @@
       "url": "https://www.v2ex.com/t/1264800",
       "link": "",
       "metric": {
-        "comments": 45
+        "comments": 56
       },
-      "heat": 0.659,
+      "heat": 0.747,
       "publishedAt": "2026-12-15T03:56:24.000Z"
     },
     {
@@ -131,8 +131,8 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 606,
-        "comments": 689
+        "up": 612,
+        "comments": 692
       },
       "heat": 0.525,
       "publishedAt": "2026-12-14T14:50:12.000Z"
@@ -149,10 +149,10 @@
       "link": "",
       "metric": {
         "stars": 673,
-        "total": 54219
+        "total": 54246
       },
       "heat": 0.441,
-      "publishedAt": "2026-12-15T06:17:38.436Z"
+      "publishedAt": "2026-12-15T06:47:39.300Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -166,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272423
+        "total": 272443
       },
       "heat": 0.439,
-      "publishedAt": "2026-12-15T06:17:38.436Z"
+      "publishedAt": "2026-12-15T06:47:39.300Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -185,7 +185,7 @@
         "likes": 1120,
         "trend": 819
       },
-      "heat": 0.399,
+      "heat": 0.395,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -200,10 +200,26 @@
       "link": "",
       "metric": {
         "stars": 547,
-        "total": 40880
+        "total": 40897
       },
       "heat": 0.358,
-      "publishedAt": "2026-12-15T06:17:38.436Z"
+      "publishedAt": "2026-12-15T06:47:39.300Z"
+    },
+    {
+      "id": "v2ex:1264711",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有没有人的 codex 重置了呀",
+      "titleZh": "Codex 使用额度疑似出现异常重置",
+      "why": "用户反馈额度在未到重置周期时自动恢复满额，推测可能存在系统Bug。",
+      "url": "https://www.v2ex.com/t/1264711",
+      "link": "",
+      "metric": {
+        "comments": 31
+      },
+      "heat": 0.326,
+      "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
       "id": "v2ex:1264557",
@@ -216,9 +232,9 @@
       "url": "https://www.v2ex.com/t/1264557",
       "link": "",
       "metric": {
-        "comments": 30
+        "comments": 31
       },
-      "heat": 0.33,
+      "heat": 0.326,
       "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
@@ -234,24 +250,8 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.33,
+      "heat": 0.316,
       "publishedAt": "2026-12-14T01:57:42.000Z"
-    },
-    {
-      "id": "v2ex:1264711",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有没有人的 codex 重置了呀",
-      "titleZh": "Codex 使用额度疑似出现异常重置",
-      "why": "用户反馈额度在未到重置周期时自动恢复满额，推测可能存在系统Bug。",
-      "url": "https://www.v2ex.com/t/1264711",
-      "link": "",
-      "metric": {
-        "comments": 29
-      },
-      "heat": 0.319,
-      "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -264,10 +264,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 750,
-        "trend": 610
+        "likes": 753,
+        "trend": 613
       },
-      "heat": 0.297,
+      "heat": 0.296,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -284,7 +284,7 @@
         "likes": 1520,
         "trend": 605
       },
-      "heat": 0.295,
+      "heat": 0.292,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -298,10 +298,10 @@
       "url": "https://news.ycombinator.com/item?id=50893169",
       "link": "https://gemini.google/overview/agent/",
       "metric": {
-        "up": 491,
-        "comments": 239
+        "up": 495,
+        "comments": 241
       },
-      "heat": 0.256,
+      "heat": 0.257,
       "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
@@ -315,10 +315,43 @@
       "url": "https://www.v2ex.com/t/1264816",
       "link": "",
       "metric": {
-        "comments": 22
+        "comments": 24
       },
-      "heat": 0.242,
+      "heat": 0.253,
       "publishedAt": "2026-12-15T04:56:22.000Z"
+    },
+    {
+      "id": "hn:50899404",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "titleZh": "GPT-6.3 Astra 在视频生成与 3D 建模方面表现卓越",
+      "why": "网友热议新模型在多模态生成任务中的强大处理能力。",
+      "url": "https://news.ycombinator.com/item?id=50899404",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "metric": {
+        "up": 445,
+        "comments": 187
+      },
+      "heat": 0.215,
+      "publishedAt": "2026-12-15T00:41:50.000Z"
+    },
+    {
+      "id": "v2ex:1264742",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有人试用 OpenAI Skydive 吗？言出法随！贾维斯时代！就是太太太费额度了",
+      "titleZh": "体验 OpenAI Skydive：响应神速但极其耗费额度",
+      "why": "用户反馈新功能带来类贾维斯的交互体验，但调用成本过高引发讨论。",
+      "url": "https://www.v2ex.com/t/1264742",
+      "link": "",
+      "metric": {
+        "comments": 20
+      },
+      "heat": 0.211,
+      "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -332,26 +365,10 @@
       "link": "",
       "metric": {
         "likes": 1043,
-        "trend": 437
+        "trend": 427
       },
-      "heat": 0.213,
+      "heat": 0.206,
       "publishedAt": "2026-12-04T16:26:20.000Z"
-    },
-    {
-      "id": "v2ex:1264742",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有人试用 OpenAI Skydive 吗？言出法随！贾维斯时代！就是太太太费额度了",
-      "titleZh": "体验 OpenAI Skydive：响应神速但极其耗费额度",
-      "why": "用户反馈新功能带来类贾维斯的交互体验，但调用成本过高引发讨论。",
-      "url": "https://www.v2ex.com/t/1264742",
-      "link": "",
-      "metric": {
-        "comments": 19
-      },
-      "heat": 0.209,
-      "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -367,25 +384,8 @@
         "likes": 499,
         "trend": 415
       },
-      "heat": 0.202,
+      "heat": 0.2,
       "publishedAt": "2026-12-07T18:55:29.000Z"
-    },
-    {
-      "id": "hn:50899404",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "titleZh": "GPT-6.3 Astra 在视频生成与 3D 建模方面表现卓越",
-      "why": "网友热议新模型在多模态生成任务中的强大处理能力。",
-      "url": "https://news.ycombinator.com/item?id=50899404",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "metric": {
-        "up": 416,
-        "comments": 171
-      },
-      "heat": 0.201,
-      "publishedAt": "2026-12-15T00:41:50.000Z"
     },
     {
       "id": "hn:50892409",
@@ -398,8 +398,8 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 469,
-        "comments": 94
+        "up": 470,
+        "comments": 95
       },
       "heat": 0.174,
       "publishedAt": "2026-12-14T16:32:17.000Z"
@@ -418,7 +418,7 @@
         "up": 8,
         "comments": 1
       },
-      "heat": 0.156,
+      "heat": 0.154,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -435,7 +435,7 @@
         "likes": 523,
         "trend": 307
       },
-      "heat": 0.15,
+      "heat": 0.148,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -452,8 +452,25 @@
         "likes": 378,
         "trend": 304
       },
-      "heat": 0.148,
+      "heat": 0.147,
       "publishedAt": "2026-12-09T21:59:57.000Z"
+    },
+    {
+      "id": "hf:model:Lightricks/LTX-2.5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Lightricks/LTX-2.5（image-to-video）",
+      "titleZh": "LTX-2.5 视频生成模型爆火",
+      "why": "近期 Hugging Face 上最热门的视频生成模型，下载量极高。",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "link": "",
+      "metric": {
+        "likes": 15646,
+        "trend": 294
+      },
+      "heat": 0.142,
+      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "v2ex:1264589",
@@ -468,7 +485,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.143,
+      "heat": 0.137,
       "publishedAt": "2026-12-14T07:50:14.000Z"
     },
     {
@@ -484,25 +501,8 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.143,
+      "heat": 0.137,
       "publishedAt": "2026-12-14T11:52:50.000Z"
-    },
-    {
-      "id": "hf:model:Lightricks/LTX-2.5",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Lightricks/LTX-2.5（image-to-video）",
-      "titleZh": "LTX-2.5 视频生成模型爆火",
-      "why": "近期 Hugging Face 上最热门的视频生成模型，下载量极高。",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "link": "",
-      "metric": {
-        "likes": 15643,
-        "trend": 294
-      },
-      "heat": 0.143,
-      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "hf:model:baidu/Unlimited-SVG",
@@ -515,11 +515,28 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3307,
+        "likes": 3308,
         "trend": 282
       },
-      "heat": 0.137,
+      "heat": 0.136,
       "publishedAt": "2026-11-25T03:40:42.000Z"
+    },
+    {
+      "id": "hn:50894420",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "titleZh": "当AI开始审视人文社科领域的研究论文",
+      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
+      "url": "https://news.ycombinator.com/item?id=50894420",
+      "link": "https://twitter.com/paulg/status/2132515722815316160",
+      "metric": {
+        "up": 149,
+        "comments": 181
+      },
+      "heat": 0.134,
+      "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
       "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
@@ -532,10 +549,10 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 380,
-        "trend": 268
+        "likes": 383,
+        "trend": 270
       },
-      "heat": 0.131,
+      "heat": 0.13,
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
@@ -549,45 +566,28 @@
       "url": "https://huggingface.co/Cloudflare/clef-2",
       "link": "",
       "metric": {
-        "likes": 334,
-        "trend": 267
+        "likes": 335,
+        "trend": 268
       },
-      "heat": 0.13,
+      "heat": 0.129,
       "publishedAt": "2026-12-08T22:06:42.000Z"
     },
     {
-      "id": "hn:50894420",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "titleZh": "当AI开始审视人文社科领域的研究论文",
-      "why": "网友讨论AI在人文社科研究中的潜在影响与学术挑战。",
-      "url": "https://news.ycombinator.com/item?id=50894420",
-      "link": "https://twitter.com/paulg/status/2132515722815316160",
-      "metric": {
-        "up": 147,
-        "comments": 168
-      },
-      "heat": 0.128,
-      "publishedAt": "2026-12-14T18:25:33.000Z"
-    },
-    {
-      "id": "hf:model:GensPI/Vidu-S3",
+      "id": "hf:model:BILGEM-AI/Bilge-9B-base",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "GensPI/Vidu-S3（image-to-video）",
-      "titleZh": "Vidu-S3 视频生成模型",
-      "why": "GensPI 推出的图生视频模型，在社区引发热议。",
-      "url": "https://huggingface.co/GensPI/Vidu-S3",
+      "title": "BILGEM-AI/Bilge-9B-base（text-generation）",
+      "titleZh": "开源模型 BILGEM-AI/Bilge-9B-base 发布",
+      "why": "作为 Hugging Face 近期热门模型，凭借优秀的参数规模获得用户广泛关注。",
+      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
       "link": "",
       "metric": {
-        "likes": 714,
-        "trend": 247
+        "likes": 484,
+        "trend": 246
       },
-      "heat": 0.12,
-      "publishedAt": "2026-12-02T06:08:10.000Z"
+      "heat": 0.119,
+      "publishedAt": "2026-07-17T13:46:01.000Z"
     },
     {
       "id": "v2ex:1264770",
@@ -600,9 +600,9 @@
       "url": "https://www.v2ex.com/t/1264770",
       "link": "",
       "metric": {
-        "comments": 8
+        "comments": 9
       },
-      "heat": 0.088,
+      "heat": 0.095,
       "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
@@ -619,7 +619,7 @@
         "up": 174,
         "comments": 64
       },
-      "heat": 0.08,
+      "heat": 0.079,
       "publishedAt": "2026-12-14T13:59:18.000Z"
     },
     {
@@ -633,7 +633,7 @@
       "url": "https://news.ycombinator.com/item?id=50886353",
       "link": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
       "metric": {
-        "up": 92,
+        "up": 94,
         "comments": 98
       },
       "heat": 0.076,
@@ -651,10 +651,10 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 29996
+        "total": 30008
       },
       "heat": 0.062,
-      "publishedAt": "2026-12-15T06:17:38.436Z"
+      "publishedAt": "2026-12-15T06:47:39.300Z"
     },
     {
       "id": "hn:50889685",
@@ -667,7 +667,7 @@
       "url": "https://news.ycombinator.com/item?id=50889685",
       "link": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
       "metric": {
-        "up": 37,
+        "up": 38,
         "comments": 82
       },
       "heat": 0.053,
