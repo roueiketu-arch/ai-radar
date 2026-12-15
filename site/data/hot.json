@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T15:47:38.100Z",
+  "updatedAt": "2026-12-15T16:17:40.392Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 12
+      "count": 10
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50899404",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
-        "up": 785,
-        "comments": 367
+        "up": 804,
+        "comments": 377
       },
       "heat": 1,
       "publishedAt": "2026-12-15T00:41:50.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3188,
-        "total": 106114
+        "total": 106163
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T15:47:38.100Z"
+      "publishedAt": "2026-12-15T16:17:40.392Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2653,
-        "trend": 2348
+        "likes": 2664,
+        "trend": 2358
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -83,25 +83,8 @@
       "metric": {
         "comments": 84
       },
-      "heat": 0.78,
+      "heat": 0.773,
       "publishedAt": "2026-12-15T03:56:24.000Z"
-    },
-    {
-      "id": "hn:50893169",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Agent",
-      "titleZh": "Google Gemini Agent 功能引发热议",
-      "why": "网友讨论 Gemini Agent 在自动化任务执行和智能交互方面的最新潜力与表现。",
-      "url": "https://news.ycombinator.com/item?id=50893169",
-      "link": "https://gemini.google/overview/agent/",
-      "metric": {
-        "up": 595,
-        "comments": 294
-      },
-      "heat": 0.779,
-      "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -114,11 +97,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9825,
-        "trend": 1823
+        "likes": 9830,
+        "trend": 1820
       },
-      "heat": 0.776,
+      "heat": 0.772,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:50893169",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Agent",
+      "titleZh": "Google Gemini Agent 功能引发热议",
+      "why": "网友讨论 Gemini Agent 在自动化任务执行和智能交互方面的最新潜力与表现。",
+      "url": "https://news.ycombinator.com/item?id=50893169",
+      "link": "https://gemini.google/overview/agent/",
+      "metric": {
+        "up": 599,
+        "comments": 296
+      },
+      "heat": 0.764,
+      "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
       "id": "hn:50894420",
@@ -131,10 +131,10 @@
       "url": "https://news.ycombinator.com/item?id=50894420",
       "link": "https://twitter.com/paulg/status/2132515722815316160",
       "metric": {
-        "up": 274,
-        "comments": 422
+        "up": 280,
+        "comments": 438
       },
-      "heat": 0.736,
+      "heat": 0.742,
       "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
@@ -151,7 +151,7 @@
         "up": 42,
         "comments": 1
       },
-      "heat": 0.716,
+      "heat": 0.712,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -166,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 1689,
-        "total": 15174
+        "total": 15230
       },
       "heat": 0.53,
-      "publishedAt": "2026-12-15T15:47:38.100Z"
+      "publishedAt": "2026-12-15T16:17:40.392Z"
     },
     {
       "id": "hn:50892409",
@@ -182,10 +182,10 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 521,
-        "comments": 112
+        "up": 525,
+        "comments": 114
       },
-      "heat": 0.49,
+      "heat": 0.483,
       "publishedAt": "2026-12-14T16:32:17.000Z"
     },
     {
@@ -199,9 +199,9 @@
       "url": "https://www.v2ex.com/t/1264816",
       "link": "",
       "metric": {
-        "comments": 58
+        "comments": 59
       },
-      "heat": 0.457,
+      "heat": 0.461,
       "publishedAt": "2026-12-15T04:56:22.000Z"
     },
     {
@@ -218,7 +218,7 @@
         "up": 26,
         "comments": 1
       },
-      "heat": 0.443,
+      "heat": 0.441,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -235,7 +235,7 @@
         "up": 23,
         "comments": 1
       },
-      "heat": 0.392,
+      "heat": 0.39,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -252,7 +252,7 @@
         "up": 22,
         "comments": 1
       },
-      "heat": 0.375,
+      "heat": 0.373,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -266,8 +266,8 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1165,
-        "trend": 842
+        "likes": 1169,
+        "trend": 846
       },
       "heat": 0.359,
       "publishedAt": "2026-12-01T19:10:20.000Z"
@@ -284,10 +284,10 @@
       "link": "",
       "metric": {
         "stars": 970,
-        "total": 40926
+        "total": 40951
       },
       "heat": 0.304,
-      "publishedAt": "2026-12-15T15:47:38.100Z"
+      "publishedAt": "2026-12-15T16:17:40.392Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -301,10 +301,10 @@
       "link": "",
       "metric": {
         "stars": 904,
-        "total": 347920
+        "total": 347954
       },
       "heat": 0.284,
-      "publishedAt": "2026-12-15T15:47:38.100Z"
+      "publishedAt": "2026-12-15T16:17:40.392Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -317,8 +317,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 813,
-        "trend": 644
+        "likes": 815,
+        "trend": 646
       },
       "heat": 0.274,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -334,8 +334,8 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1549,
-        "trend": 616
+        "likes": 1551,
+        "trend": 618
       },
       "heat": 0.262,
       "publishedAt": "2026-12-08T01:40:01.000Z"
@@ -353,7 +353,7 @@
       "metric": {
         "comments": 33
       },
-      "heat": 0.26,
+      "heat": 0.258,
       "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
@@ -369,7 +369,7 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.244,
+      "heat": 0.242,
       "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
@@ -385,7 +385,7 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.244,
+      "heat": 0.242,
       "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
@@ -401,7 +401,7 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.236,
+      "heat": 0.234,
       "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
@@ -416,10 +416,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272755
+        "total": 272769
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-15T15:47:38.100Z"
+      "publishedAt": "2026-12-15T16:17:40.392Z"
     },
     {
       "id": "hf:paper:2612.20721",
@@ -484,10 +484,10 @@
       "link": "",
       "metric": {
         "stars": 589,
-        "total": 338269
+        "total": 338284
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-15T15:47:38.100Z"
+      "publishedAt": "2026-12-15T16:17:40.392Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -503,7 +503,7 @@
         "likes": 533,
         "trend": 430
       },
-      "heat": 0.183,
+      "heat": 0.182,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -518,9 +518,9 @@
       "link": "",
       "metric": {
         "likes": 1070,
-        "trend": 337
+        "trend": 334
       },
-      "heat": 0.144,
+      "heat": 0.142,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -534,10 +534,10 @@
       "url": "https://news.ycombinator.com/item?id=50899739",
       "link": "https://nu-mcp.nubank.com.br/?lang=en",
       "metric": {
-        "up": 107,
-        "comments": 52
+        "up": 108,
+        "comments": 53
       },
-      "heat": 0.139,
+      "heat": 0.137,
       "publishedAt": "2026-12-15T01:24:02.000Z"
     },
     {
@@ -551,45 +551,11 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 555,
-        "trend": 316
+        "likes": 557,
+        "trend": 318
       },
       "heat": 0.135,
       "publishedAt": "2026-12-07T16:20:48.000Z"
-    },
-    {
-      "id": "hn:50891904",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "LLM Memory Calculator",
-      "titleZh": "LLM Memory Calculator：大模型显存需求在线计算工具",
-      "why": "开发者发布的实用在线工具，能根据模型参数量和量化精度快速估算所需显存。",
-      "url": "https://news.ycombinator.com/item?id=50891904",
-      "link": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-      "metric": {
-        "up": 142,
-        "comments": 26
-      },
-      "heat": 0.128,
-      "publishedAt": "2026-12-14T16:01:18.000Z"
-    },
-    {
-      "id": "hn:50891739",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-      "titleZh": "AgentJam：让 AI Agent 之间实现互联、通信与交易",
-      "why": "开发者推出新平台，旨在解决 AI Agent 各自为战的问题，实现跨代理协作。",
-      "url": "https://news.ycombinator.com/item?id=50891739",
-      "link": "",
-      "metric": {
-        "up": 76,
-        "comments": 44
-      },
-      "heat": 0.108,
-      "publishedAt": "2026-12-14T15:50:47.000Z"
     },
     {
       "id": "v2ex:1264653",
@@ -608,23 +574,6 @@
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
-      "id": "github:shiyu-coder/kronos",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "shiyu-coder/Kronos：Kronos: A Foundation Model for the Language of Financial Markets",
-      "titleZh": "金融市场领域基础模型Kronos开源",
-      "why": "针对特定行业场景的垂类大模型，具有较高的实用价值。",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "link": "",
-      "metric": {
-        "stars": 321,
-        "total": 49347
-      },
-      "heat": 0.101,
-      "publishedAt": "2026-12-15T15:47:38.100Z"
-    },
-    {
       "id": "hn:50893372",
       "src": "hn",
       "source": "Hacker News",
@@ -638,7 +587,7 @@
         "up": 82,
         "comments": 20
       },
-      "heat": 0.08,
+      "heat": 0.078,
       "publishedAt": "2026-12-14T17:23:32.000Z"
     },
     {
@@ -654,7 +603,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.079,
+      "heat": 0.078,
       "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
@@ -670,7 +619,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.071,
+      "heat": 0.07,
       "publishedAt": "2026-12-15T07:41:10.000Z"
     },
     {
@@ -685,10 +634,59 @@
       "link": "https://math.mit.edu/~drew/alpoge-anon-claude/",
       "metric": {
         "up": 36,
-        "comments": 23
+        "comments": 24
       },
       "heat": 0.054,
       "publishedAt": "2026-12-14T20:58:22.000Z"
+    },
+    {
+      "id": "github:shiyu-coder/kronos",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "shiyu-coder/Kronos：Kronos: A Foundation Model for the Language of Financial Markets",
+      "titleZh": "金融市场领域基础模型Kronos开源",
+      "why": "针对特定行业场景的垂类大模型，具有较高的实用价值。",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "link": "",
+      "metric": {
+        "stars": 109,
+        "total": 49356
+      },
+      "heat": 0.034,
+      "publishedAt": "2026-12-15T16:17:40.392Z"
+    },
+    {
+      "id": "v2ex:1264942",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "之前我的 Plus 账号是一直没有 5 小时额度，今天一看发现出现了！",
+      "titleZh": "ChatGPT Plus 账号额度限制疑云",
+      "why": "用户反馈Plus账号额度恢复情况不一，猜测与地区设置或官方额度调整有关。",
+      "url": "https://www.v2ex.com/t/1264942",
+      "link": "",
+      "metric": {
+        "comments": 4
+      },
+      "heat": 0.031,
+      "publishedAt": "2026-12-15T09:34:15.000Z"
+    },
+    {
+      "id": "v2ex:1264712",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "一直提示 Selected model is at capacity. Please try a different model.",
+      "titleZh": "模型频繁提示容量不足无法使用",
+      "why": "用户反馈近期调用模型时持续报错，显示服务器容量已满，导致无法正常使用。",
+      "url": "https://www.v2ex.com/t/1264712",
+      "link": "",
+      "metric": {
+        "comments": 4
+      },
+      "heat": 0.031,
+      "publishedAt": "2026-12-15T00:04:24.000Z"
     }
   ],
   "homeCount": 5
