@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T01:47:40.149Z",
+  "updatedAt": "2026-12-15T02:17:39.482Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 1881,
-        "comments": 815
+        "up": 1891,
+        "comments": 819
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1264444",
       "link": "",
       "metric": {
-        "comments": 55
+        "comments": 58
       },
       "heat": 1,
       "publishedAt": "2026-12-14T02:38:07.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1527,
-        "total": 40355
+        "total": 40377
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T01:47:40.149Z"
+      "publishedAt": "2026-12-15T02:17:39.482Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9627,
-        "trend": 1941
+        "likes": 9636,
+        "trend": 1938
       },
       "heat": 1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1514,
-        "total": 104350
+        "total": 104437
       },
       "heat": 0.991,
-      "publishedAt": "2026-12-15T01:47:40.149Z"
+      "publishedAt": "2026-12-15T02:17:39.482Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -114,10 +114,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2040,
-        "trend": 1855
+        "likes": 2069,
+        "trend": 1878
       },
-      "heat": 0.956,
+      "heat": 0.969,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 522,
-        "comments": 648
+        "up": 532,
+        "comments": 655
       },
-      "heat": 0.518,
+      "heat": 0.522,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -149,10 +149,10 @@
       "link": "",
       "metric": {
         "stars": 673,
-        "total": 54094
+        "total": 54106
       },
       "heat": 0.441,
-      "publishedAt": "2026-12-15T01:47:40.149Z"
+      "publishedAt": "2026-12-15T02:17:39.482Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -166,26 +166,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272323
+        "total": 272339
       },
       "heat": 0.439,
-      "publishedAt": "2026-12-15T01:47:40.149Z"
-    },
-    {
-      "id": "v2ex:1264420",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "claude 最近降智问题，有没有人遇到",
-      "titleZh": "Claude近期模型表现引发用户质疑“降智”",
-      "why": "用户反馈Claude处理任务效率变低且审美出现异常，怀疑模型后端逻辑发生变化。",
-      "url": "https://www.v2ex.com/t/1264420",
-      "link": "",
-      "metric": {
-        "comments": 30
-      },
-      "heat": 0.429,
-      "publishedAt": "2026-12-14T01:57:42.000Z"
+      "publishedAt": "2026-12-15T02:17:39.482Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -201,8 +185,24 @@
         "likes": 1112,
         "trend": 815
       },
-      "heat": 0.42,
+      "heat": 0.421,
       "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "v2ex:1264420",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "claude 最近降智问题，有没有人遇到",
+      "titleZh": "Claude近期模型表现引发用户质疑“降智”",
+      "why": "用户反馈Claude处理任务效率变低且审美出现异常，怀疑模型后端逻辑发生变化。",
+      "url": "https://www.v2ex.com/t/1264420",
+      "link": "",
+      "metric": {
+        "comments": 30
+      },
+      "heat": 0.411,
+      "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
       "id": "github:alexsjones/llmfit",
@@ -216,10 +216,10 @@
       "link": "",
       "metric": {
         "stars": 547,
-        "total": 40773
+        "total": 40792
       },
       "heat": 0.358,
-      "publishedAt": "2026-12-15T01:47:40.149Z"
+      "publishedAt": "2026-12-15T02:17:39.482Z"
     },
     {
       "id": "v2ex:1264557",
@@ -232,10 +232,43 @@
       "url": "https://www.v2ex.com/t/1264557",
       "link": "",
       "metric": {
+        "comments": 25
+      },
+      "heat": 0.342,
+      "publishedAt": "2026-12-14T06:51:18.000Z"
+    },
+    {
+      "id": "v2ex:1264711",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有没有人的 codex 重置了呀",
+      "titleZh": "Codex 使用额度疑似出现异常重置",
+      "why": "用户反馈额度在未到重置周期时自动恢复满额，推测可能存在系统Bug。",
+      "url": "https://www.v2ex.com/t/1264711",
+      "link": "",
+      "metric": {
         "comments": 23
       },
-      "heat": 0.329,
-      "publishedAt": "2026-12-14T06:51:18.000Z"
+      "heat": 0.315,
+      "publishedAt": "2026-12-14T23:49:23.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 740,
+        "trend": 601
+      },
+      "heat": 0.31,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -251,41 +284,8 @@
         "likes": 1515,
         "trend": 600
       },
-      "heat": 0.309,
+      "heat": 0.31,
       "publishedAt": "2026-12-08T01:40:01.000Z"
-    },
-    {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 738,
-        "trend": 600
-      },
-      "heat": 0.309,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "v2ex:1264711",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有没有人的 codex 重置了呀",
-      "titleZh": "Codex 使用额度疑似出现异常重置",
-      "why": "用户反馈额度在未到重置周期时自动恢复满额，推测可能存在系统Bug。",
-      "url": "https://www.v2ex.com/t/1264711",
-      "link": "",
-      "metric": {
-        "comments": 21
-      },
-      "heat": 0.3,
-      "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
       "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
@@ -298,10 +298,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1033,
-        "trend": 487
+        "likes": 1034,
+        "trend": 484
       },
-      "heat": 0.251,
+      "heat": 0.25,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -315,10 +315,10 @@
       "url": "https://news.ycombinator.com/item?id=50893169",
       "link": "https://gemini.google/overview/agent/",
       "metric": {
-        "up": 409,
-        "comments": 208
+        "up": 417,
+        "comments": 209
       },
-      "heat": 0.235,
+      "heat": 0.237,
       "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
@@ -332,10 +332,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 494,
-        "trend": 411
+        "likes": 496,
+        "trend": 412
       },
-      "heat": 0.212,
+      "heat": 0.213,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -351,7 +351,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.186,
+      "heat": 0.178,
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
@@ -365,27 +365,11 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 434,
+        "up": 437,
         "comments": 90
       },
       "heat": 0.175,
       "publishedAt": "2026-12-14T16:32:17.000Z"
-    },
-    {
-      "id": "v2ex:1264589",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT-6.3 Astra 那个笔尖识别，真的没有别的模型能做出来嘛？",
-      "titleZh": "GPT-6.3 Astra 笔尖识别功能引发热议",
-      "why": "网友探讨该功能的技术原理，质疑其是否被过度神话，讨论 Agent 自主调用工具的界限。",
-      "url": "https://www.v2ex.com/t/1264589",
-      "link": "",
-      "metric": {
-        "comments": 11
-      },
-      "heat": 0.157,
-      "publishedAt": "2026-12-14T07:50:14.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -398,10 +382,10 @@
       "url": "https://huggingface.co/google/magenta-realtime-3",
       "link": "",
       "metric": {
-        "likes": 517,
-        "trend": 303
+        "likes": 519,
+        "trend": 304
       },
-      "heat": 0.156,
+      "heat": 0.157,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -415,7 +399,7 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 373,
+        "likes": 374,
         "trend": 300
       },
       "heat": 0.155,
@@ -432,11 +416,27 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15623,
-        "trend": 295
+        "likes": 15629,
+        "trend": 294
       },
       "heat": 0.152,
       "publishedAt": "2026-07-23T07:55:24.000Z"
+    },
+    {
+      "id": "v2ex:1264589",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT-6.3 Astra 那个笔尖识别，真的没有别的模型能做出来嘛？",
+      "titleZh": "GPT-6.3 Astra 笔尖识别功能引发热议",
+      "why": "网友探讨该功能的技术原理，质疑其是否被过度神话，讨论 Agent 自主调用工具的界限。",
+      "url": "https://www.v2ex.com/t/1264589",
+      "link": "",
+      "metric": {
+        "comments": 11
+      },
+      "heat": 0.151,
+      "publishedAt": "2026-12-14T07:50:14.000Z"
     },
     {
       "id": "hf:model:baidu/Unlimited-SVG",
@@ -449,10 +449,10 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
       "link": "",
       "metric": {
-        "likes": 3302,
-        "trend": 293
+        "likes": 3304,
+        "trend": 291
       },
-      "heat": 0.151,
+      "heat": 0.15,
       "publishedAt": "2026-11-25T03:40:42.000Z"
     },
     {
@@ -466,10 +466,10 @@
       "url": "https://huggingface.co/GensPI/Vidu-S3",
       "link": "",
       "metric": {
-        "likes": 709,
-        "trend": 280
+        "likes": 710,
+        "trend": 276
       },
-      "heat": 0.144,
+      "heat": 0.142,
       "publishedAt": "2026-12-02T06:08:10.000Z"
     },
     {
@@ -483,7 +483,7 @@
       "url": "https://huggingface.co/Cloudflare/clef-2",
       "link": "",
       "metric": {
-        "likes": 332,
+        "likes": 333,
         "trend": 266
       },
       "heat": 0.137,
@@ -500,10 +500,10 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 366,
-        "trend": 256
+        "likes": 369,
+        "trend": 257
       },
-      "heat": 0.132,
+      "heat": 0.133,
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
@@ -517,7 +517,7 @@
       "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
       "link": "",
       "metric": {
-        "likes": 477,
+        "likes": 481,
         "trend": 243
       },
       "heat": 0.125,
@@ -534,7 +534,7 @@
       "url": "https://news.ycombinator.com/item?id=50890044",
       "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "metric": {
-        "up": 167,
+        "up": 168,
         "comments": 61
       },
       "heat": 0.082,
@@ -552,9 +552,9 @@
       "link": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
       "metric": {
         "up": 83,
-        "comments": 94
+        "comments": 96
       },
-      "heat": 0.077,
+      "heat": 0.078,
       "publishedAt": "2026-12-14T06:52:28.000Z"
     },
     {
@@ -568,10 +568,10 @@
       "url": "https://news.ycombinator.com/item?id=50894420",
       "link": "https://twitter.com/paulg/status/2132515722815316160",
       "metric": {
-        "up": 64,
-        "comments": 85
+        "up": 73,
+        "comments": 93
       },
-      "heat": 0.067,
+      "heat": 0.073,
       "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
@@ -586,10 +586,10 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 29885
+        "total": 29897
       },
       "heat": 0.062,
-      "publishedAt": "2026-12-15T01:47:40.149Z"
+      "publishedAt": "2026-12-15T02:17:39.482Z"
     },
     {
       "id": "hn:50889685",
@@ -607,6 +607,23 @@
       },
       "heat": 0.054,
       "publishedAt": "2026-12-14T13:32:39.000Z"
+    },
+    {
+      "id": "hn:50899404",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "titleZh": "GPT-6.3 Astra 在视频生成与 3D 建模方面表现卓越",
+      "why": "网友热议新模型在多模态生成任务中的强大处理能力。",
+      "url": "https://news.ycombinator.com/item?id=50899404",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "metric": {
+        "up": 105,
+        "comments": 38
+      },
+      "heat": 0.051,
+      "publishedAt": "2026-12-15T00:41:50.000Z"
     },
     {
       "id": "hn:50888819",
@@ -636,8 +653,8 @@
       "url": "https://news.ycombinator.com/item?id=50888828",
       "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
       "metric": {
-        "up": 68,
-        "comments": 46
+        "up": 69,
+        "comments": 47
       },
       "heat": 0.046,
       "publishedAt": "2026-12-14T12:20:10.000Z"
@@ -654,10 +671,10 @@
       "link": "",
       "metric": {
         "stars": 61,
-        "total": 78145
+        "total": 78157
       },
       "heat": 0.04,
-      "publishedAt": "2026-12-15T01:47:40.149Z"
+      "publishedAt": "2026-12-15T02:17:39.482Z"
     },
     {
       "id": "hn:50891739",
@@ -670,28 +687,11 @@
       "url": "https://news.ycombinator.com/item?id=50891739",
       "link": "https://agentjam.com",
       "metric": {
-        "up": 61,
-        "comments": 35
+        "up": 62,
+        "comments": 36
       },
-      "heat": 0.037,
+      "heat": 0.038,
       "publishedAt": "2026-12-14T15:50:47.000Z"
-    },
-    {
-      "id": "hn:50888693",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "DeepSeek-v4.1-Flash-1214 weights are out",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 正式发布",
-      "why": "DeepSeek 发布了最新的版本，社区正在讨论其性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50888693",
-      "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "metric": {
-        "up": 77,
-        "comments": 18
-      },
-      "heat": 0.032,
-      "publishedAt": "2026-12-14T12:06:02.000Z"
     }
   ],
   "homeCount": 5
