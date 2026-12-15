@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T09:17:40.768Z",
+  "updatedAt": "2026-12-15T09:47:41.516Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 2137,
-        "comments": 902
+        "up": 2151,
+        "comments": 906
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1527,
-        "total": 40707
+        "total": 40730
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T09:17:40.768Z"
+      "publishedAt": "2026-12-15T09:47:41.516Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2430,
-        "trend": 2169
+        "likes": 2457,
+        "trend": 2192
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1514,
-        "total": 105419
+        "total": 105490
       },
       "heat": 0.991,
-      "publishedAt": "2026-12-15T09:17:40.768Z"
+      "publishedAt": "2026-12-15T09:47:41.516Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9719,
-        "trend": 1882
+        "likes": 9726,
+        "trend": 1872
       },
-      "heat": 0.868,
+      "heat": 0.854,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -117,7 +117,7 @@
       "metric": {
         "comments": 83
       },
-      "heat": 0.867,
+      "heat": 0.852,
       "publishedAt": "2026-12-15T03:56:24.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "url": "https://huggingface.co/papers/2612.21728",
       "link": "",
       "metric": {
-        "up": 32,
+        "up": 34,
         "comments": 1
       },
-      "heat": 0.59,
+      "heat": 0.62,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -148,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 625,
+        "up": 626,
         "comments": 710
       },
-      "heat": 0.519,
+      "heat": 0.516,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -166,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 673,
-        "total": 54312
+        "total": 54327
       },
       "heat": 0.441,
-      "publishedAt": "2026-12-15T09:17:40.768Z"
+      "publishedAt": "2026-12-15T09:47:41.516Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -183,10 +183,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272509
+        "total": 272524
       },
       "heat": 0.439,
-      "publishedAt": "2026-12-15T09:17:40.768Z"
+      "publishedAt": "2026-12-15T09:47:41.516Z"
     },
     {
       "id": "hf:paper:2612.20551",
@@ -202,7 +202,7 @@
         "up": 22,
         "comments": 1
       },
-      "heat": 0.406,
+      "heat": 0.401,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -216,9 +216,9 @@
       "url": "https://www.v2ex.com/t/1264816",
       "link": "",
       "metric": {
-        "comments": 44
+        "comments": 45
       },
-      "heat": 0.389,
+      "heat": 0.391,
       "publishedAt": "2026-12-15T04:56:22.000Z"
     },
     {
@@ -232,10 +232,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1130,
-        "trend": 828
+        "likes": 1131,
+        "trend": 829
       },
-      "heat": 0.382,
+      "heat": 0.378,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -250,10 +250,27 @@
       "link": "",
       "metric": {
         "stars": 547,
-        "total": 40967
+        "total": 40980
       },
       "heat": 0.358,
-      "publishedAt": "2026-12-15T09:17:40.768Z"
+      "publishedAt": "2026-12-15T09:47:41.516Z"
+    },
+    {
+      "id": "hn:50899404",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "titleZh": "GPT-6.3 Astra 在视频生成与 3D 建模方面表现卓越",
+      "why": "网友热议新模型在多模态生成任务中的强大处理能力。",
+      "url": "https://news.ycombinator.com/item?id=50899404",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "metric": {
+        "up": 600,
+        "comments": 269
+      },
+      "heat": 0.287,
+      "publishedAt": "2026-12-15T00:41:50.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -266,10 +283,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 764,
-        "trend": 623
+        "likes": 765,
+        "trend": 624
       },
-      "heat": 0.287,
+      "heat": 0.285,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -283,28 +300,27 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1525,
-        "trend": 610
+        "likes": 1526,
+        "trend": 611
       },
-      "heat": 0.281,
+      "heat": 0.279,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
-      "id": "hn:50899404",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1264557",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "titleZh": "GPT-6.3 Astra 在视频生成与 3D 建模方面表现卓越",
-      "why": "网友热议新模型在多模态生成任务中的强大处理能力。",
-      "url": "https://news.ycombinator.com/item?id=50899404",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "title": "现在有什么相对安全的方式用 claude 吗",
+      "titleZh": "如何更安全地使用并订阅 Claude 服务？",
+      "why": "网友探讨如何避免 Claude 账号被封禁，并寻求更安全的订阅与充值方案。",
+      "url": "https://www.v2ex.com/t/1264557",
+      "link": "",
       "metric": {
-        "up": 584,
-        "comments": 258
+        "comments": 32
       },
-      "heat": 0.279,
-      "publishedAt": "2026-12-15T00:41:50.000Z"
+      "heat": 0.278,
+      "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
       "id": "v2ex:1264711",
@@ -319,24 +335,8 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.274,
+      "heat": 0.27,
       "publishedAt": "2026-12-14T23:49:23.000Z"
-    },
-    {
-      "id": "v2ex:1264557",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "现在有什么相对安全的方式用 claude 吗",
-      "titleZh": "如何更安全地使用并订阅 Claude 服务？",
-      "why": "网友探讨如何避免 Claude 账号被封禁，并寻求更安全的订阅与充值方案。",
-      "url": "https://www.v2ex.com/t/1264557",
-      "link": "",
-      "metric": {
-        "comments": 31
-      },
-      "heat": 0.274,
-      "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
       "id": "hn:50893169",
@@ -349,10 +349,10 @@
       "url": "https://news.ycombinator.com/item?id=50893169",
       "link": "https://gemini.google/overview/agent/",
       "metric": {
-        "up": 527,
-        "comments": 259
+        "up": 532,
+        "comments": 261
       },
-      "heat": 0.265,
+      "heat": 0.266,
       "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
@@ -368,7 +368,7 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.265,
+      "heat": 0.261,
       "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
@@ -382,9 +382,9 @@
       "url": "https://www.v2ex.com/t/1264742",
       "link": "",
       "metric": {
-        "comments": 24
+        "comments": 27
       },
-      "heat": 0.212,
+      "heat": 0.235,
       "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
@@ -398,10 +398,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 502,
-        "trend": 418
+        "likes": 503,
+        "trend": 419
       },
-      "heat": 0.193,
+      "heat": 0.191,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -415,10 +415,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1044,
+        "likes": 1047,
         "trend": 401
       },
-      "heat": 0.185,
+      "heat": 0.183,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -435,7 +435,7 @@
         "up": 10,
         "comments": 1
       },
-      "heat": 0.184,
+      "heat": 0.182,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -449,7 +449,7 @@
       "url": "https://news.ycombinator.com/item?id=50892409",
       "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "up": 485,
+        "up": 489,
         "comments": 100
       },
       "heat": 0.174,
@@ -466,10 +466,10 @@
       "url": "https://news.ycombinator.com/item?id=50894420",
       "link": "https://twitter.com/paulg/status/2132515722815316160",
       "metric": {
-        "up": 184,
-        "comments": 240
+        "up": 190,
+        "comments": 243
       },
-      "heat": 0.168,
+      "heat": 0.171,
       "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
@@ -486,7 +486,7 @@
         "up": 9,
         "comments": 1
       },
-      "heat": 0.166,
+      "heat": 0.164,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -500,10 +500,10 @@
       "url": "https://huggingface.co/papers/2612.20776",
       "link": "",
       "metric": {
-        "up": 8,
+        "up": 9,
         "comments": 1
       },
-      "heat": 0.148,
+      "heat": 0.164,
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
@@ -520,7 +520,7 @@
         "likes": 527,
         "trend": 310
       },
-      "heat": 0.143,
+      "heat": 0.141,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -537,7 +537,7 @@
         "likes": 379,
         "trend": 305
       },
-      "heat": 0.141,
+      "heat": 0.139,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -551,10 +551,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15661,
-        "trend": 293
+        "likes": 15663,
+        "trend": 291
       },
-      "heat": 0.135,
+      "heat": 0.133,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -570,7 +570,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.115,
+      "heat": 0.113,
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
@@ -586,7 +586,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.088,
+      "heat": 0.087,
       "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
@@ -600,8 +600,8 @@
       "url": "https://news.ycombinator.com/item?id=50890044",
       "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "metric": {
-        "up": 174,
-        "comments": 67
+        "up": 175,
+        "comments": 68
       },
       "heat": 0.078,
       "publishedAt": "2026-12-14T13:59:18.000Z"
@@ -619,7 +619,7 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.071,
+      "heat": 0.07,
       "publishedAt": "2026-12-15T07:41:10.000Z"
     },
     {
@@ -635,7 +635,7 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.071,
+      "heat": 0.07,
       "publishedAt": "2026-12-14T14:45:34.000Z"
     },
     {
@@ -650,10 +650,10 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 30072
+        "total": 30088
       },
       "heat": 0.062,
-      "publishedAt": "2026-12-15T09:17:40.768Z"
+      "publishedAt": "2026-12-15T09:47:41.516Z"
     },
     {
       "id": "hn:50889685",
@@ -669,7 +669,7 @@
         "up": 39,
         "comments": 84
       },
-      "heat": 0.053,
+      "heat": 0.052,
       "publishedAt": "2026-12-14T13:32:39.000Z"
     },
     {
