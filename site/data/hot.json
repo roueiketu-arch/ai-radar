@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:17:46.433Z",
+  "updatedAt": "2026-12-15T05:47:38.470Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 20
+      "count": 19
     },
     "github": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 26
+      "count": 29
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50889013",
       "link": "https://api-docs.deepseek.com/zh-cn/updates/",
       "metric": {
-        "up": 1995,
-        "comments": 860
+        "up": 2011,
+        "comments": 871
       },
       "heat": 1,
       "publishedAt": "2026-12-14T12:40:17.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1527,
-        "total": 40523
+        "total": 40541
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T05:17:46.433Z"
+      "publishedAt": "2026-12-15T05:47:38.470Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2233,
-        "trend": 2006
+        "likes": 2260,
+        "trend": 2030
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1514,
-        "total": 104865
+        "total": 104910
       },
       "heat": 0.991,
-      "publishedAt": "2026-12-15T05:17:46.433Z"
+      "publishedAt": "2026-12-15T05:47:38.470Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9673,
-        "trend": 1913
+        "likes": 9675,
+        "trend": 1908
       },
-      "heat": 0.954,
+      "heat": 0.94,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -115,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=50890747",
       "link": "",
       "metric": {
-        "up": 603,
-        "comments": 682
+        "up": 606,
+        "comments": 684
       },
-      "heat": 0.529,
+      "heat": 0.526,
       "publishedAt": "2026-12-14T14:50:12.000Z"
     },
     {
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 673,
-        "total": 54201
+        "total": 54208
       },
       "heat": 0.441,
-      "publishedAt": "2026-12-15T05:17:46.433Z"
+      "publishedAt": "2026-12-15T05:47:38.470Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -150,10 +150,10 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272410
+        "total": 272416
       },
       "heat": 0.439,
-      "publishedAt": "2026-12-15T05:17:46.433Z"
+      "publishedAt": "2026-12-15T05:47:38.470Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -166,11 +166,28 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1119,
+        "likes": 1120,
         "trend": 819
       },
-      "heat": 0.408,
+      "heat": 0.403,
       "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "github:alexsjones/llmfit",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
+      "titleZh": "开源工具llmfit：一键检测本地硬件可运行的模型",
+      "why": "帮助用户快速匹配本地算力与模型，解决部署困惑。",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "link": "",
+      "metric": {
+        "stars": 547,
+        "total": 40871
+      },
+      "heat": 0.358,
+      "publishedAt": "2026-12-15T05:47:38.470Z"
     },
     {
       "id": "v2ex:1264420",
@@ -185,25 +202,24 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.366,
+      "heat": 0.345,
       "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
-      "id": "github:alexsjones/llmfit",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
-      "titleZh": "开源工具llmfit：一键检测本地硬件可运行的模型",
-      "why": "帮助用户快速匹配本地算力与模型，解决部署困惑。",
-      "url": "https://github.com/AlexsJones/llmfit",
+      "id": "v2ex:1264557",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "现在有什么相对安全的方式用 claude 吗",
+      "titleZh": "如何更安全地使用并订阅 Claude 服务？",
+      "why": "网友探讨如何避免 Claude 账号被封禁，并寻求更安全的订阅与充值方案。",
+      "url": "https://www.v2ex.com/t/1264557",
       "link": "",
       "metric": {
-        "stars": 547,
-        "total": 40860
+        "comments": 29
       },
-      "heat": 0.358,
-      "publishedAt": "2026-12-15T05:17:46.433Z"
+      "heat": 0.333,
+      "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
       "id": "v2ex:1264711",
@@ -218,24 +234,8 @@
       "metric": {
         "comments": 28
       },
-      "heat": 0.341,
+      "heat": 0.322,
       "publishedAt": "2026-12-14T23:49:23.000Z"
-    },
-    {
-      "id": "v2ex:1264557",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "现在有什么相对安全的方式用 claude 吗",
-      "titleZh": "如何更安全地使用并订阅 Claude 服务？",
-      "why": "网友探讨如何避免 Claude 账号被封禁，并寻求更安全的订阅与充值方案。",
-      "url": "https://www.v2ex.com/t/1264557",
-      "link": "",
-      "metric": {
-        "comments": 28
-      },
-      "heat": 0.341,
-      "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -248,10 +248,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 747,
-        "trend": 608
+        "likes": 749,
+        "trend": 610
       },
-      "heat": 0.303,
+      "heat": 0.3,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -268,7 +268,7 @@
         "likes": 1520,
         "trend": 605
       },
-      "heat": 0.302,
+      "heat": 0.298,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -282,10 +282,10 @@
       "url": "https://news.ycombinator.com/item?id=50893169",
       "link": "https://gemini.google/overview/agent/",
       "metric": {
-        "up": 476,
-        "comments": 233
+        "up": 484,
+        "comments": 237
       },
-      "heat": 0.254,
+      "heat": 0.255,
       "publishedAt": "2026-12-14T17:12:31.000Z"
     },
     {
@@ -299,10 +299,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1041,
-        "trend": 447
+        "likes": 1043,
+        "trend": 445
       },
-      "heat": 0.223,
+      "heat": 0.219,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -316,28 +316,11 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 498,
-        "trend": 414
+        "likes": 499,
+        "trend": 415
       },
-      "heat": 0.206,
+      "heat": 0.204,
       "publishedAt": "2026-12-07T18:55:29.000Z"
-    },
-    {
-      "id": "hn:50892409",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell Congress: No ID Checks for Open Models",
-      "titleZh": "OSAI呼吁反对开源模型实名认证",
-      "why": "OSAI组织正推动抵制针对开源AI模型开发者的身份核验要求。",
-      "url": "https://news.ycombinator.com/item?id=50892409",
-      "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
-      "metric": {
-        "up": 463,
-        "comments": 94
-      },
-      "heat": 0.175,
-      "publishedAt": "2026-12-14T16:32:17.000Z"
     },
     {
       "id": "hn:50899404",
@@ -350,43 +333,61 @@
       "url": "https://news.ycombinator.com/item?id=50899404",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
-        "up": 339,
-        "comments": 151
+        "up": 376,
+        "comments": 156
       },
-      "heat": 0.173,
+      "heat": 0.183,
       "publishedAt": "2026-12-15T00:41:50.000Z"
     },
     {
-      "id": "v2ex:1264589",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:50892409",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "GPT-6.3 Astra 那个笔尖识别，真的没有别的模型能做出来嘛？",
-      "titleZh": "GPT-6.3 Astra 笔尖识别功能引发热议",
-      "why": "网友探讨该功能的技术原理，质疑其是否被过度神话，讨论 Agent 自主调用工具的界限。",
-      "url": "https://www.v2ex.com/t/1264589",
-      "link": "",
+      "title": "Tell Congress: No ID Checks for Open Models",
+      "titleZh": "OSAI呼吁反对开源模型实名认证",
+      "why": "OSAI组织正推动抵制针对开源AI模型开发者的身份核验要求。",
+      "url": "https://news.ycombinator.com/item?id=50892409",
+      "link": "https://osaidefense.org/campaigns/stop-the-trace-act/",
       "metric": {
-        "comments": 13
+        "up": 468,
+        "comments": 94
       },
-      "heat": 0.159,
-      "publishedAt": "2026-12-14T07:50:14.000Z"
+      "heat": 0.175,
+      "publishedAt": "2026-12-14T16:32:17.000Z"
     },
     {
-      "id": "v2ex:1264653",
+      "id": "v2ex:1264742",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "DeepSeek V4.1 Flash 顶着 gpt6.3 的热搜发布了 1214",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 正式发布",
-      "why": "DeepSeek 更新了模型版本，用户正在讨论新版本的实际体验和性能表现。",
-      "url": "https://www.v2ex.com/t/1264653",
+      "title": "有人试用 OpenAI Skydive 吗？言出法随！贾维斯时代！就是太太太费额度了",
+      "titleZh": "体验 OpenAI Skydive：响应神速但极其耗费额度",
+      "why": "用户反馈新功能带来类贾维斯的交互体验，但调用成本过高引发讨论。",
+      "url": "https://www.v2ex.com/t/1264742",
       "link": "",
       "metric": {
-        "comments": 13
+        "comments": 14
       },
-      "heat": 0.159,
-      "publishedAt": "2026-12-14T11:52:50.000Z"
+      "heat": 0.161,
+      "publishedAt": "2026-12-15T01:55:41.000Z"
+    },
+    {
+      "id": "hf:paper:2612.20507",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
+      "titleZh": "LoopServe：提升循环大模型推理效率的新系统",
+      "why": "针对循环语言模型的特性优化了推理调度，能显著提升多轮循环计算的执行效率。",
+      "url": "https://huggingface.co/papers/2612.20507",
+      "link": "",
+      "metric": {
+        "up": 8,
+        "comments": 1
+      },
+      "heat": 0.158,
+      "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
       "id": "hf:model:google/magenta-realtime-3",
@@ -402,7 +403,7 @@
         "likes": 523,
         "trend": 307
       },
-      "heat": 0.153,
+      "heat": 0.151,
       "publishedAt": "2026-12-07T16:20:48.000Z"
     },
     {
@@ -419,8 +420,56 @@
         "likes": 378,
         "trend": 304
       },
-      "heat": 0.152,
+      "heat": 0.15,
       "publishedAt": "2026-12-09T21:59:57.000Z"
+    },
+    {
+      "id": "v2ex:1264816",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "让 6.3astra 尝试还原被打马赛克的内容，耗时 3 分钟",
+      "titleZh": "测试 Gemini 1.5 Pro 还原图片马赛克内容",
+      "why": "网友实测模型处理受损图片的能力，引发对 AI 视觉识别边界的讨论。",
+      "url": "https://www.v2ex.com/t/1264816",
+      "link": "",
+      "metric": {
+        "comments": 13
+      },
+      "heat": 0.149,
+      "publishedAt": "2026-12-15T04:56:22.000Z"
+    },
+    {
+      "id": "v2ex:1264589",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT-6.3 Astra 那个笔尖识别，真的没有别的模型能做出来嘛？",
+      "titleZh": "GPT-6.3 Astra 笔尖识别功能引发热议",
+      "why": "网友探讨该功能的技术原理，质疑其是否被过度神话，讨论 Agent 自主调用工具的界限。",
+      "url": "https://www.v2ex.com/t/1264589",
+      "link": "",
+      "metric": {
+        "comments": 13
+      },
+      "heat": 0.149,
+      "publishedAt": "2026-12-14T07:50:14.000Z"
+    },
+    {
+      "id": "v2ex:1264653",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "DeepSeek V4.1 Flash 顶着 gpt6.3 的热搜发布了 1214",
+      "titleZh": "DeepSeek-V4.1-Flash-1214 正式发布",
+      "why": "DeepSeek 更新了模型版本，用户正在讨论新版本的实际体验和性能表现。",
+      "url": "https://www.v2ex.com/t/1264653",
+      "link": "",
+      "metric": {
+        "comments": 13
+      },
+      "heat": 0.149,
+      "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -433,10 +482,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15640,
+        "likes": 15642,
         "trend": 295
       },
-      "heat": 0.147,
+      "heat": 0.145,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -451,26 +500,10 @@
       "link": "",
       "metric": {
         "likes": 3307,
-        "trend": 284
+        "trend": 283
       },
-      "heat": 0.142,
+      "heat": 0.139,
       "publishedAt": "2026-11-25T03:40:42.000Z"
-    },
-    {
-      "id": "v2ex:1264742",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有人试用 OpenAI Skydive 吗？言出法随！贾维斯时代！就是太太太费额度了",
-      "titleZh": "体验 OpenAI Skydive：响应神速但极其耗费额度",
-      "why": "用户反馈新功能带来类贾维斯的交互体验，但调用成本过高引发讨论。",
-      "url": "https://www.v2ex.com/t/1264742",
-      "link": "",
-      "metric": {
-        "comments": 11
-      },
-      "heat": 0.134,
-      "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
       "id": "hf:model:Cloudflare/clef-2",
@@ -486,7 +519,7 @@
         "likes": 334,
         "trend": 267
       },
-      "heat": 0.133,
+      "heat": 0.132,
       "publishedAt": "2026-12-08T22:06:42.000Z"
     },
     {
@@ -500,10 +533,10 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 377,
-        "trend": 265
+        "likes": 378,
+        "trend": 266
       },
-      "heat": 0.132,
+      "heat": 0.131,
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
@@ -518,27 +551,10 @@
       "link": "",
       "metric": {
         "likes": 713,
-        "trend": 258
+        "trend": 254
       },
-      "heat": 0.129,
+      "heat": 0.125,
       "publishedAt": "2026-12-02T06:08:10.000Z"
-    },
-    {
-      "id": "hf:model:BILGEM-AI/Bilge-9B-base",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "BILGEM-AI/Bilge-9B-base（text-generation）",
-      "titleZh": "开源模型 BILGEM-AI/Bilge-9B-base 发布",
-      "why": "作为 Hugging Face 近期热门模型，凭借优秀的参数规模获得用户广泛关注。",
-      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
-      "link": "",
-      "metric": {
-        "likes": 482,
-        "trend": 244
-      },
-      "heat": 0.122,
-      "publishedAt": "2026-07-17T13:46:01.000Z"
     },
     {
       "id": "hn:50894420",
@@ -551,10 +567,10 @@
       "url": "https://news.ycombinator.com/item?id=50894420",
       "link": "https://twitter.com/paulg/status/2132515722815316160",
       "metric": {
-        "up": 132,
-        "comments": 141
+        "up": 143,
+        "comments": 157
       },
-      "heat": 0.111,
+      "heat": 0.122,
       "publishedAt": "2026-12-14T18:25:33.000Z"
     },
     {
@@ -570,7 +586,7 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.098,
+      "heat": 0.092,
       "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
@@ -584,7 +600,7 @@
       "url": "https://news.ycombinator.com/item?id=50890044",
       "link": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
       "metric": {
-        "up": 171,
+        "up": 173,
         "comments": 64
       },
       "heat": 0.08,
@@ -601,10 +617,10 @@
       "url": "https://news.ycombinator.com/item?id=50886353",
       "link": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
       "metric": {
-        "up": 89,
+        "up": 90,
         "comments": 98
       },
-      "heat": 0.077,
+      "heat": 0.076,
       "publishedAt": "2026-12-14T06:52:28.000Z"
     },
     {
@@ -619,10 +635,10 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 29973
+        "total": 29986
       },
       "heat": 0.062,
-      "publishedAt": "2026-12-15T05:17:46.433Z"
+      "publishedAt": "2026-12-15T05:47:38.470Z"
     },
     {
       "id": "hn:50889685",
@@ -636,26 +652,10 @@
       "link": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
       "metric": {
         "up": 37,
-        "comments": 80
+        "comments": 81
       },
       "heat": 0.053,
       "publishedAt": "2026-12-14T13:32:39.000Z"
-    },
-    {
-      "id": "v2ex:1264712",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "一直提示 Selected model is at capacity. Please try a different model.",
-      "titleZh": "模型频繁提示容量不足无法使用",
-      "why": "用户反馈近期调用模型时持续报错，显示服务器容量已满，导致无法正常使用。",
-      "url": "https://www.v2ex.com/t/1264712",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.049,
-      "publishedAt": "2026-12-15T00:04:24.000Z"
     },
     {
       "id": "hn:50888819",
@@ -671,25 +671,24 @@
         "up": 33,
         "comments": 72
       },
-      "heat": 0.048,
+      "heat": 0.047,
       "publishedAt": "2026-12-14T12:19:32.000Z"
     },
     {
-      "id": "hn:50888828",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1264712",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "titleZh": "Radio ga ga：极简复古的AI语音交互设备",
-      "why": "该项目用模拟拨盘和电子墨水屏取代屏幕，带来独特的离线感AI语音交互体验。",
-      "url": "https://news.ycombinator.com/item?id=50888828",
-      "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "title": "一直提示 Selected model is at capacity. Please try a different model.",
+      "titleZh": "模型频繁提示容量不足无法使用",
+      "why": "用户反馈近期调用模型时持续报错，显示服务器容量已满，导致无法正常使用。",
+      "url": "https://www.v2ex.com/t/1264712",
+      "link": "",
       "metric": {
-        "up": 71,
-        "comments": 48
+        "comments": 4
       },
-      "heat": 0.045,
-      "publishedAt": "2026-12-14T12:20:10.000Z"
+      "heat": 0.046,
+      "publishedAt": "2026-12-15T00:04:24.000Z"
     }
   ],
   "homeCount": 5
