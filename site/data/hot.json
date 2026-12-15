@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:17:39.779Z",
+  "updatedAt": "2026-12-15T23:47:40.021Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50899404",
       "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "metric": {
-        "up": 894,
-        "comments": 422
+        "up": 895,
+        "comments": 423
       },
       "heat": 1,
       "publishedAt": "2026-12-15T00:41:50.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3188,
-        "total": 106630
+        "total": 106659
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T23:17:39.779Z"
+      "publishedAt": "2026-12-15T23:47:40.021Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2812,
-        "trend": 2459
+        "likes": 2820,
+        "trend": 2464
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -97,10 +97,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9912,
-        "trend": 1776
+        "likes": 9918,
+        "trend": 1772
       },
-      "heat": 0.722,
+      "heat": 0.719,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -117,7 +117,7 @@
         "up": 43,
         "comments": 1
       },
-      "heat": 0.699,
+      "heat": 0.698,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "url": "https://huggingface.co/papers/2612.21487",
       "link": "",
       "metric": {
-        "up": 38,
+        "up": 43,
         "comments": 3
       },
-      "heat": 0.618,
+      "heat": 0.698,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -149,10 +149,10 @@
       "link": "",
       "metric": {
         "stars": 1689,
-        "total": 15920
+        "total": 15961
       },
       "heat": 0.53,
-      "publishedAt": "2026-12-15T23:17:39.779Z"
+      "publishedAt": "2026-12-15T23:47:40.021Z"
     },
     {
       "id": "hf:paper:2612.22942",
@@ -201,8 +201,25 @@
         "up": 26,
         "comments": 1
       },
-      "heat": 0.423,
+      "heat": 0.422,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "github:mattpocock/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
+      "titleZh": "Skills：专为 AI Agent 设计的技能库",
+      "why": "开发者分享了一套为 AI 代理设计的工具集，旨在提升代理执行复杂工程任务的效率。",
+      "url": "https://github.com/mattpocock/skills",
+      "link": "",
+      "metric": {
+        "stars": 1126,
+        "total": 348246
+      },
+      "heat": 0.353,
+      "publishedAt": "2026-12-15T23:47:40.021Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -215,10 +232,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1199,
+        "likes": 1203,
         "trend": 860
       },
-      "heat": 0.35,
+      "heat": 0.349,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -233,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 970,
-        "total": 41136
+        "total": 41151
       },
       "heat": 0.304,
-      "publishedAt": "2026-12-15T23:17:39.779Z"
+      "publishedAt": "2026-12-15T23:47:40.021Z"
     },
     {
       "id": "hf:paper:2612.21970",
@@ -252,42 +269,8 @@
         "up": 18,
         "comments": 1
       },
-      "heat": 0.293,
+      "heat": 0.292,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "github:mattpocock/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
-      "titleZh": "Skills：专为 AI Agent 设计的技能库",
-      "why": "开发者分享了一套为 AI 代理设计的工具集，旨在提升代理执行复杂工程任务的效率。",
-      "url": "https://github.com/mattpocock/skills",
-      "link": "",
-      "metric": {
-        "stars": 904,
-        "total": 348234
-      },
-      "heat": 0.284,
-      "publishedAt": "2026-12-15T23:17:39.779Z"
-    },
-    {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 851,
-        "trend": 665
-      },
-      "heat": 0.27,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hn:50905666",
@@ -300,11 +283,28 @@
       "url": "https://news.ycombinator.com/item?id=50905666",
       "link": "https://go.dev/blog/llm-era",
       "metric": {
-        "up": 277,
-        "comments": 85
+        "up": 287,
+        "comments": 93
       },
-      "heat": 0.257,
+      "heat": 0.272,
       "publishedAt": "2026-12-15T14:53:47.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 855,
+        "trend": 665
+      },
+      "heat": 0.27,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -317,7 +317,7 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1575,
+        "likes": 1580,
         "trend": 625
       },
       "heat": 0.254,
@@ -399,10 +399,27 @@
       "link": "",
       "metric": {
         "stars": 671,
-        "total": 272991
+        "total": 272999
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-15T23:17:39.779Z"
+      "publishedAt": "2026-12-15T23:47:40.021Z"
+    },
+    {
+      "id": "hn:50906767",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "titleZh": "Anthropic 与 OpenAI SDK 导致 Go 二进制文件暴增 75M…",
+      "why": "开发者讨论 AI 开发工具包在 Go 语言中引发的体积膨胀问题。",
+      "url": "https://news.ycombinator.com/item?id=50906767",
+      "link": "https://jo3-l.dev/posts/chonky-sdk/",
+      "metric": {
+        "up": 149,
+        "comments": 91
+      },
+      "heat": 0.19,
+      "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -416,10 +433,10 @@
       "link": "",
       "metric": {
         "stars": 589,
-        "total": 338480
+        "total": 338492
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-15T23:17:39.779Z"
+      "publishedAt": "2026-12-15T23:47:40.021Z"
     },
     {
       "id": "hn:50906936",
@@ -432,28 +449,11 @@
       "url": "https://news.ycombinator.com/item?id=50906936",
       "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "metric": {
-        "up": 134,
-        "comments": 90
+        "up": 135,
+        "comments": 92
       },
-      "heat": 0.181,
+      "heat": 0.183,
       "publishedAt": "2026-12-15T16:30:49.000Z"
-    },
-    {
-      "id": "hn:50906767",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "titleZh": "Anthropic 与 OpenAI SDK 导致 Go 二进制文件暴增 75M…",
-      "why": "开发者讨论 AI 开发工具包在 Go 语言中引发的体积膨胀问题。",
-      "url": "https://news.ycombinator.com/item?id=50906767",
-      "link": "https://jo3-l.dev/posts/chonky-sdk/",
-      "metric": {
-        "up": 138,
-        "comments": 86
-      },
-      "heat": 0.178,
-      "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -466,7 +466,7 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 557,
+        "likes": 558,
         "trend": 436
       },
       "heat": 0.177,
@@ -503,7 +503,7 @@
         "up": 123,
         "comments": 59
       },
-      "heat": 0.139,
+      "heat": 0.138,
       "publishedAt": "2026-12-15T01:24:02.000Z"
     },
     {
@@ -517,8 +517,8 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 479,
-        "trend": 321
+        "likes": 486,
+        "trend": 323
       },
       "heat": 0.131,
       "publishedAt": "2026-12-10T13:37:26.000Z"
@@ -534,7 +534,7 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 439,
+        "likes": 440,
         "trend": 320
       },
       "heat": 0.13,
@@ -551,10 +551,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1083,
-        "trend": 308
+        "likes": 1085,
+        "trend": 306
       },
-      "heat": 0.125,
+      "heat": 0.124,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -569,9 +569,9 @@
       "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
       "metric": {
         "up": 85,
-        "comments": 50
+        "comments": 52
       },
-      "heat": 0.106,
+      "heat": 0.109,
       "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
@@ -589,6 +589,23 @@
       },
       "heat": 0.099,
       "publishedAt": "2026-12-14T11:52:50.000Z"
+    },
+    {
+      "id": "hn:50911359",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI Was Cheap Until We Couldn't Work Without It",
+      "titleZh": "AI 成本上升：从廉价尝鲜到依赖后的价值博弈",
+      "why": "网友探讨AI服务从早期低价推广到如今因不可或缺而产生高昂依赖成本的现状。",
+      "url": "https://news.ycombinator.com/item?id=50911359",
+      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "metric": {
+        "up": 37,
+        "comments": 64
+      },
+      "heat": 0.095,
+      "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
       "id": "v2ex:1264770",
@@ -618,10 +635,10 @@
       "link": "",
       "metric": {
         "stars": 232,
-        "total": 9159
+        "total": 9174
       },
       "heat": 0.073,
-      "publishedAt": "2026-12-15T23:17:39.779Z"
+      "publishedAt": "2026-12-15T23:47:40.021Z"
     },
     {
       "id": "v2ex:1264886",
@@ -638,23 +655,6 @@
       },
       "heat": 0.069,
       "publishedAt": "2026-12-15T07:41:10.000Z"
-    },
-    {
-      "id": "hn:50911359",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI Was Cheap Until We Couldn't Work Without It",
-      "titleZh": "AI 成本上升：从廉价尝鲜到依赖后的价值博弈",
-      "why": "网友探讨AI服务从早期低价推广到如今因不可或缺而产生高昂依赖成本的现状。",
-      "url": "https://news.ycombinator.com/item?id=50911359",
-      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "metric": {
-        "up": 31,
-        "comments": 42
-      },
-      "heat": 0.066,
-      "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
       "id": "hn:50903238",
@@ -685,10 +685,10 @@
       "link": "",
       "metric": {
         "stars": 109,
-        "total": 49434
+        "total": 49442
       },
       "heat": 0.034,
-      "publishedAt": "2026-12-15T23:17:39.779Z"
+      "publishedAt": "2026-12-15T23:47:40.021Z"
     }
   ],
   "homeCount": 5
