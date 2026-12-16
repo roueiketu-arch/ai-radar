@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T23:18:09.345Z",
+  "updatedAt": "2026-12-16T23:47:43.195Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 19
+      "count": 20
     },
     "v2ex": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=50917761",
       "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "metric": {
-        "up": 558,
+        "up": 559,
         "comments": 335
       },
       "heat": 1,
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2615,
-        "total": 17852
+        "total": 17882
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T23:18:09.345Z"
+      "publishedAt": "2026-12-16T23:47:43.195Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3242,
-        "trend": 2748
+        "likes": 3252,
+        "trend": 2753
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=50921547",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 603,
-        "comments": 291
+        "up": 617,
+        "comments": 293
       },
-      "heat": 0.965,
+      "heat": 0.979,
       "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
@@ -98,10 +98,10 @@
       "url": "https://news.ycombinator.com/item?id=50914441",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "metric": {
-        "up": 499,
-        "comments": 287
+        "up": 500,
+        "comments": 288
       },
-      "heat": 0.874,
+      "heat": 0.876,
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
@@ -116,27 +116,10 @@
       "link": "",
       "metric": {
         "stars": 2126,
-        "total": 108495
+        "total": 108515
       },
       "heat": 0.813,
-      "publishedAt": "2026-12-16T23:18:09.345Z"
-    },
-    {
-      "id": "hn:50921426",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
-      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
-      "url": "https://news.ycombinator.com/item?id=50921426",
-      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "metric": {
-        "up": 535,
-        "comments": 213
-      },
-      "heat": 0.783,
-      "publishedAt": "2026-12-16T15:54:59.000Z"
+      "publishedAt": "2026-12-16T23:47:43.195Z"
     },
     {
       "id": "hn:50921788",
@@ -149,28 +132,28 @@
       "url": "https://news.ycombinator.com/item?id=50921788",
       "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 382,
-        "comments": 289
+        "up": 388,
+        "comments": 301
       },
-      "heat": 0.782,
+      "heat": 0.806,
       "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
+      "id": "hn:50921426",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
+      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
+      "url": "https://news.ycombinator.com/item?id=50921426",
+      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "metric": {
-        "likes": 10157,
-        "trend": 1600
+        "up": 542,
+        "comments": 217
       },
-      "heat": 0.582,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
+      "heat": 0.794,
+      "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
       "id": "hf:paper:2612.11004",
@@ -183,11 +166,28 @@
       "url": "https://huggingface.co/papers/2612.11004",
       "link": "",
       "metric": {
-        "up": 40,
+        "up": 41,
         "comments": 1
       },
-      "heat": 0.582,
+      "heat": 0.596,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 10162,
+        "trend": 1598
+      },
+      "heat": 0.58,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hf:paper:2612.24800",
@@ -218,10 +218,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349536
+        "total": 349551
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-16T23:18:09.345Z"
+      "publishedAt": "2026-12-16T23:47:43.195Z"
     },
     {
       "id": "hn:50921838",
@@ -234,8 +234,8 @@
       "url": "https://news.ycombinator.com/item?id=50921838",
       "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "metric": {
-        "up": 187,
-        "comments": 181
+        "up": 189,
+        "comments": 180
       },
       "heat": 0.447,
       "publishedAt": "2026-12-16T16:24:50.000Z"
@@ -252,10 +252,10 @@
       "link": "",
       "metric": {
         "stars": 899,
-        "total": 71228
+        "total": 71246
       },
       "heat": 0.344,
-      "publishedAt": "2026-12-16T23:18:09.345Z"
+      "publishedAt": "2026-12-16T23:47:43.195Z"
     },
     {
       "id": "hf:paper:2612.23625",
@@ -286,9 +286,9 @@
       "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "metric": {
         "up": 190,
-        "comments": 100
+        "comments": 101
       },
-      "heat": 0.318,
+      "heat": 0.319,
       "publishedAt": "2026-12-16T01:42:12.000Z"
     },
     {
@@ -302,10 +302,10 @@
       "url": "https://news.ycombinator.com/item?id=50922254",
       "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
       "metric": {
-        "up": 201,
+        "up": 205,
         "comments": 82
       },
-      "heat": 0.297,
+      "heat": 0.3,
       "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
@@ -319,10 +319,10 @@
       "url": "https://news.ycombinator.com/item?id=50913292",
       "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "metric": {
-        "up": 95,
-        "comments": 131
+        "up": 96,
+        "comments": 134
       },
-      "heat": 0.291,
+      "heat": 0.296,
       "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
@@ -336,10 +336,10 @@
       "url": "https://news.ycombinator.com/item?id=50925298",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "metric": {
-        "up": 185,
-        "comments": 73
+        "up": 196,
+        "comments": 81
       },
-      "heat": 0.27,
+      "heat": 0.291,
       "publishedAt": "2026-12-16T20:07:25.000Z"
     },
     {
@@ -353,28 +353,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 971,
-        "trend": 728
+        "likes": 974,
+        "trend": 729
       },
       "heat": 0.265,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "Ideogram-4.6-dev 发布",
-      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "link": "",
-      "metric": {
-        "likes": 1300,
-        "trend": 703
-      },
-      "heat": 0.256,
-      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "v2ex:1265213",
@@ -393,6 +376,23 @@
       "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "link": "",
+      "metric": {
+        "likes": 1303,
+        "trend": 696
+      },
+      "heat": 0.253,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
       "id": "github:openai/plugins",
       "src": "github",
       "source": "GitHub 趋势",
@@ -404,10 +404,10 @@
       "link": "",
       "metric": {
         "stars": 621,
-        "total": 10038
+        "total": 10061
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-16T23:18:09.345Z"
+      "publishedAt": "2026-12-16T23:47:43.195Z"
     },
     {
       "id": "hf:paper:2612.24999",
@@ -423,7 +423,7 @@
         "up": 14,
         "comments": 1
       },
-      "heat": 0.204,
+      "heat": 0.203,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -438,10 +438,10 @@
       "link": "",
       "metric": {
         "stars": 521,
-        "total": 1874
+        "total": 1882
       },
       "heat": 0.199,
-      "publishedAt": "2026-12-16T23:18:09.345Z"
+      "publishedAt": "2026-12-16T23:47:43.195Z"
     },
     {
       "id": "v2ex:1265240",
@@ -538,7 +538,7 @@
         "up": 12,
         "comments": 1
       },
-      "heat": 0.175,
+      "heat": 0.174,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -552,7 +552,7 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 623,
+        "likes": 624,
         "trend": 459
       },
       "heat": 0.167,
@@ -572,7 +572,7 @@
         "up": 10,
         "comments": 1
       },
-      "heat": 0.146,
+      "heat": 0.145,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -586,10 +586,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1644,
-        "trend": 380
+        "likes": 1646,
+        "trend": 378
       },
-      "heat": 0.138,
+      "heat": 0.137,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -610,23 +610,6 @@
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
-      "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "thinkingmachines/Inkling-2-Mini-Base（image-text-to-text）",
-      "titleZh": "Inkling-2-Mini-Base 多模态模型",
-      "why": "Thinking Machines 推出的轻量级图文处理模型。",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
-      "link": "",
-      "metric": {
-        "likes": 496,
-        "trend": 336
-      },
-      "heat": 0.122,
-      "publishedAt": "2026-12-09T21:59:57.000Z"
-    },
-    {
       "id": "hf:paper:2612.24625",
       "src": "hf",
       "source": "Hugging Face",
@@ -637,11 +620,28 @@
       "url": "https://huggingface.co/papers/2612.24625",
       "link": "",
       "metric": {
-        "up": 8,
-        "comments": 2
+        "up": 9,
+        "comments": 3
       },
-      "heat": 0.116,
+      "heat": 0.131,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "thinkingmachines/Inkling-2-Mini-Base（image-text-to-text）",
+      "titleZh": "Inkling-2-Mini-Base 多模态模型",
+      "why": "Thinking Machines 推出的轻量级图文处理模型。",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "link": "",
+      "metric": {
+        "likes": 497,
+        "trend": 336
+      },
+      "heat": 0.122,
+      "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
       "id": "v2ex:1265008",
@@ -671,10 +671,10 @@
       "link": "",
       "metric": {
         "stars": 170,
-        "total": 10876
+        "total": 10880
       },
       "heat": 0.065,
-      "publishedAt": "2026-12-16T23:18:09.345Z"
+      "publishedAt": "2026-12-16T23:47:43.195Z"
     },
     {
       "id": "v2ex:1265140",
