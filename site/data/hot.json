@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:17:41.009Z",
+  "updatedAt": "2026-12-16T08:47:49.624Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 18
+      "count": 19
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50911359",
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "metric": {
-        "up": 207,
-        "comments": 249
+        "up": 217,
+        "comments": 265
       },
       "heat": 1,
       "publishedAt": "2026-12-15T21:57:34.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3193,
-        "total": 107459
+        "total": 107517
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T08:17:41.009Z"
+      "publishedAt": "2026-12-16T08:47:49.624Z"
     },
     {
       "id": "hf:paper:2612.22573",
@@ -64,7 +64,7 @@
       "url": "https://huggingface.co/papers/2612.22573",
       "link": "",
       "metric": {
-        "up": 95,
+        "up": 108,
         "comments": 1
       },
       "heat": 1,
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=50905666",
       "link": "https://go.dev/blog/llm-era",
       "metric": {
-        "up": 411,
-        "comments": 146
+        "up": 419,
+        "comments": 148
       },
-      "heat": 0.997,
+      "heat": 0.957,
       "publishedAt": "2026-12-15T14:53:47.000Z"
     },
     {
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2988,
-        "trend": 2569
+        "likes": 3005,
+        "trend": 2585
       },
-      "heat": 0.676,
+      "heat": 0.598,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -115,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=50906767",
       "link": "https://jo3-l.dev/posts/chonky-sdk/",
       "metric": {
-        "up": 208,
-        "comments": 114
+        "up": 210,
+        "comments": 116
       },
-      "heat": 0.618,
+      "heat": 0.592,
       "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "url": "https://news.ycombinator.com/item?id=50914441",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "metric": {
-        "up": 174,
-        "comments": 106
+        "up": 187,
+        "comments": 115
       },
-      "heat": 0.548,
+      "heat": 0.558,
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
@@ -150,27 +150,10 @@
       "link": "",
       "metric": {
         "stars": 1685,
-        "total": 16842
+        "total": 16895
       },
       "heat": 0.528,
-      "publishedAt": "2026-12-16T08:17:41.009Z"
-    },
-    {
-      "id": "hf:paper:2612.22951",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-      "titleZh": "Just-in-Time Worlds：能实时演化的动态世界模型",
-      "why": "研究者提出一种能根据用户路径即时构建并动态演化场景的世界模型。",
-      "url": "https://huggingface.co/papers/2612.22951",
-      "link": "",
-      "metric": {
-        "up": 50,
-        "comments": 2
-      },
-      "heat": 0.526,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "publishedAt": "2026-12-16T08:47:49.624Z"
     },
     {
       "id": "hn:50906936",
@@ -183,11 +166,28 @@
       "url": "https://news.ycombinator.com/item?id=50906936",
       "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "metric": {
-        "up": 149,
+        "up": 150,
         "comments": 102
       },
-      "heat": 0.501,
+      "heat": 0.474,
       "publishedAt": "2026-12-15T16:30:49.000Z"
+    },
+    {
+      "id": "hf:paper:2612.22951",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "titleZh": "Just-in-Time Worlds：能实时演化的动态世界模型",
+      "why": "研究者提出一种能根据用户路径即时构建并动态演化场景的世界模型。",
+      "url": "https://huggingface.co/papers/2612.22951",
+      "link": "",
+      "metric": {
+        "up": 51,
+        "comments": 2
+      },
+      "heat": 0.472,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.22396",
@@ -203,7 +203,7 @@
         "up": 47,
         "comments": 2
       },
-      "heat": 0.495,
+      "heat": 0.435,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -217,10 +217,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10012,
-        "trend": 1700
+        "likes": 10015,
+        "trend": 1698
       },
-      "heat": 0.447,
+      "heat": 0.393,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -237,25 +237,25 @@
         "up": 33,
         "comments": 1
       },
-      "heat": 0.347,
+      "heat": 0.306,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
-      "id": "hf:paper:2612.22942",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-      "titleZh": "TAM：将3D点跟踪器改造为机器人操作策略",
-      "why": "该研究提出一种新方法，通过重用预训练视频扩散模型来实现通用的机器人动作规划。",
-      "url": "https://huggingface.co/papers/2612.22942",
-      "link": "",
+      "id": "hn:50913660",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Way faster lossless compression with LLMs",
+      "titleZh": "利用 LLM 实现更快的无损压缩",
+      "why": "网友探讨利用大模型的预测能力，大幅提升数据压缩速度和效率。",
+      "url": "https://news.ycombinator.com/item?id=50913660",
+      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "metric": {
-        "up": 31,
-        "comments": 1
+        "up": 126,
+        "comments": 51
       },
-      "heat": 0.326,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "heat": 0.305,
+      "publishedAt": "2026-12-16T01:42:12.000Z"
     },
     {
       "id": "github:mksglu/context-mode",
@@ -269,10 +269,10 @@
       "link": "",
       "metric": {
         "stars": 968,
-        "total": 41444
+        "total": 41470
       },
       "heat": 0.303,
-      "publishedAt": "2026-12-16T08:17:41.009Z"
+      "publishedAt": "2026-12-16T08:47:49.624Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -286,27 +286,27 @@
       "link": "",
       "metric": {
         "stars": 953,
-        "total": 348755
+        "total": 348798
       },
       "heat": 0.298,
-      "publishedAt": "2026-12-16T08:17:41.009Z"
+      "publishedAt": "2026-12-16T08:47:49.624Z"
     },
     {
-      "id": "hn:50913660",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Way faster lossless compression with LLMs",
-      "titleZh": "利用 LLM 实现更快的无损压缩",
-      "why": "网友探讨利用大模型的预测能力，大幅提升数据压缩速度和效率。",
-      "url": "https://news.ycombinator.com/item?id=50913660",
-      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "id": "hf:paper:2612.22942",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "titleZh": "TAM：将3D点跟踪器改造为机器人操作策略",
+      "why": "该研究提出一种新方法，通过重用预训练视频扩散模型来实现通用的机器人动作规划。",
+      "url": "https://huggingface.co/papers/2612.22942",
+      "link": "",
       "metric": {
-        "up": 121,
-        "comments": 44
+        "up": 32,
+        "comments": 1
       },
       "heat": 0.296,
-      "publishedAt": "2026-12-16T01:42:12.000Z"
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hn:50905922",
@@ -322,7 +322,7 @@
         "up": 91,
         "comments": 57
       },
-      "heat": 0.291,
+      "heat": 0.274,
       "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
@@ -336,10 +336,10 @@
       "url": "https://huggingface.co/papers/2612.21257",
       "link": "",
       "metric": {
-        "up": 27,
+        "up": 29,
         "comments": 1
       },
-      "heat": 0.284,
+      "heat": 0.269,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -356,7 +356,7 @@
         "up": 25,
         "comments": 1
       },
-      "heat": 0.263,
+      "heat": 0.231,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -370,11 +370,28 @@
       "url": "https://news.ycombinator.com/item?id=50913292",
       "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "metric": {
-        "up": 55,
-        "comments": 54
+        "up": 60,
+        "comments": 56
       },
-      "heat": 0.231,
+      "heat": 0.23,
       "publishedAt": "2026-12-16T01:02:34.000Z"
+    },
+    {
+      "id": "github:nousresearch/hermes-agent",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NousResearch/hermes-agent：The agent that grows with you",
+      "titleZh": "NousResearch开源hermes-agent",
+      "why": "知名模型厂商发布的可持续成长AI代理框架。",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "link": "",
+      "metric": {
+        "stars": 672,
+        "total": 273261
+      },
+      "heat": 0.21,
+      "publishedAt": "2026-12-16T08:47:49.624Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -387,10 +404,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1242,
+        "likes": 1243,
         "trend": 872
       },
-      "heat": 0.229,
+      "heat": 0.202,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -407,25 +424,8 @@
         "up": 20,
         "comments": 2
       },
-      "heat": 0.211,
+      "heat": 0.185,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "github:nousresearch/hermes-agent",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NousResearch/hermes-agent：The agent that grows with you",
-      "titleZh": "NousResearch开源hermes-agent",
-      "why": "知名模型厂商发布的可持续成长AI代理框架。",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "link": "",
-      "metric": {
-        "stars": 672,
-        "total": 273240
-      },
-      "heat": 0.21,
-      "publishedAt": "2026-12-16T08:17:41.009Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -439,10 +439,10 @@
       "link": "",
       "metric": {
         "stars": 588,
-        "total": 338805
+        "total": 338819
       },
       "heat": 0.184,
-      "publishedAt": "2026-12-16T08:17:41.009Z"
+      "publishedAt": "2026-12-16T08:47:49.624Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -455,11 +455,28 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 904,
-        "trend": 685
+        "likes": 907,
+        "trend": 687
       },
-      "heat": 0.18,
+      "heat": 0.159,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.21946",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+      "titleZh": "SWE-Quant：量化金融领域的代码智能体评测基准",
+      "why": "研究者发布新基准，专门测试代码智能体处理量化金融任务时的准确性。",
+      "url": "https://huggingface.co/papers/2612.21946",
+      "link": "",
+      "metric": {
+        "up": 17,
+        "comments": 2
+      },
+      "heat": 0.157,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.23625",
@@ -475,7 +492,7 @@
         "up": 16,
         "comments": 1
       },
-      "heat": 0.168,
+      "heat": 0.148,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -492,25 +509,8 @@
         "likes": 1610,
         "trend": 632
       },
-      "heat": 0.166,
+      "heat": 0.146,
       "publishedAt": "2026-12-08T01:40:01.000Z"
-    },
-    {
-      "id": "hn:50903238",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
-      "titleZh": "AI时代程序员面试应该怎么考？",
-      "why": "开发者讨论在AI辅助编程普及下，如何重新设计面试考核流程以评估候选人真实水平。",
-      "url": "https://news.ycombinator.com/item?id=50903238",
-      "link": "",
-      "metric": {
-        "up": 42,
-        "comments": 31
-      },
-      "heat": 0.148,
-      "publishedAt": "2026-12-15T10:40:41.000Z"
     },
     {
       "id": "v2ex:1265132",
@@ -529,6 +529,23 @@
       "publishedAt": "2026-12-16T04:38:21.000Z"
     },
     {
+      "id": "hn:50903238",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+      "titleZh": "AI时代程序员面试应该怎么考？",
+      "why": "开发者讨论在AI辅助编程普及下，如何重新设计面试考核流程以评估候选人真实水平。",
+      "url": "https://news.ycombinator.com/item?id=50903238",
+      "link": "",
+      "metric": {
+        "up": 42,
+        "comments": 31
+      },
+      "heat": 0.139,
+      "publishedAt": "2026-12-15T10:40:41.000Z"
+    },
+    {
       "id": "v2ex:1264653",
       "src": "v2ex",
       "source": "V2EX",
@@ -543,23 +560,6 @@
       },
       "heat": 0.134,
       "publishedAt": "2026-12-14T11:52:50.000Z"
-    },
-    {
-      "id": "hf:paper:2612.24999",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-      "titleZh": "灵巧手操作的层级策略学习综述",
-      "why": "探讨具身智能中灵巧手操作的核心技术与未来发展趋势。",
-      "url": "https://huggingface.co/papers/2612.24999",
-      "link": "",
-      "metric": {
-        "up": 12,
-        "comments": 1
-      },
-      "heat": 0.126,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "v2ex:1264886",
@@ -578,40 +578,6 @@
       "publishedAt": "2026-12-15T07:41:10.000Z"
     },
     {
-      "id": "hn:50906326",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "titleZh": "HarnessKG：大模型上下文工程的新型超图记忆架构",
-      "why": "研究人员提出通过超图结构增强大模型的长期记忆能力，优化上下文处理效率。",
-      "url": "https://news.ycombinator.com/item?id=50906326",
-      "link": "https://arxiv.org/abs/2612.19018",
-      "metric": {
-        "up": 54,
-        "comments": 3
-      },
-      "heat": 0.085,
-      "publishedAt": "2026-12-15T15:44:26.000Z"
-    },
-    {
-      "id": "hn:50907830",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
-      "titleZh": "Claude 被用于虚假招聘活动的调查",
-      "why": "安全研究者发现 Claude 被攻击者利用，用于制造欺诈性招聘内容。",
-      "url": "https://news.ycombinator.com/item?id=50907830",
-      "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "metric": {
-        "up": 43,
-        "comments": 8
-      },
-      "heat": 0.084,
-      "publishedAt": "2026-12-15T17:29:55.000Z"
-    },
-    {
       "id": "v2ex:1265143",
       "src": "v2ex",
       "source": "V2EX",
@@ -628,21 +594,38 @@
       "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
-      "id": "hn:50902486",
+      "id": "hn:50906326",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Evidence from Scaling Agents at Anthropic",
-      "titleZh": "Anthropic：探究AI智能体扩展规模的证据",
-      "why": "Anthropic分享了关于智能体规模化运行的最新研究发现与实践洞察。",
-      "url": "https://news.ycombinator.com/item?id=50902486",
-      "link": "https://www.anthropic.com/institute/scaling-agents",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "titleZh": "HarnessKG：大模型上下文工程的新型超图记忆架构",
+      "why": "研究人员提出通过超图结构增强大模型的长期记忆能力，优化上下文处理效率。",
+      "url": "https://news.ycombinator.com/item?id=50906326",
+      "link": "https://arxiv.org/abs/2612.19018",
       "metric": {
-        "up": 34,
-        "comments": 9
+        "up": 54,
+        "comments": 3
       },
-      "heat": 0.074,
-      "publishedAt": "2026-12-15T08:52:19.000Z"
+      "heat": 0.08,
+      "publishedAt": "2026-12-15T15:44:26.000Z"
+    },
+    {
+      "id": "hn:50907830",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
+      "titleZh": "Claude 被用于虚假招聘活动的调查",
+      "why": "安全研究者发现 Claude 被攻击者利用，用于制造欺诈性招聘内容。",
+      "url": "https://news.ycombinator.com/item?id=50907830",
+      "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "metric": {
+        "up": 44,
+        "comments": 8
+      },
+      "heat": 0.08,
+      "publishedAt": "2026-12-15T17:29:55.000Z"
     },
     {
       "id": "v2ex:1265008",
@@ -661,6 +644,39 @@
       "publishedAt": "2026-12-15T14:27:46.000Z"
     },
     {
+      "id": "hn:50902486",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Evidence from Scaling Agents at Anthropic",
+      "titleZh": "Anthropic：探究AI智能体扩展规模的证据",
+      "why": "Anthropic分享了关于智能体规模化运行的最新研究发现与实践洞察。",
+      "url": "https://news.ycombinator.com/item?id=50902486",
+      "link": "https://www.anthropic.com/institute/scaling-agents",
+      "metric": {
+        "up": 34,
+        "comments": 9
+      },
+      "heat": 0.07,
+      "publishedAt": "2026-12-15T08:52:19.000Z"
+    },
+    {
+      "id": "v2ex:1264942",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "之前我的 Plus 账号是一直没有 5 小时额度，今天一看发现出现了！",
+      "titleZh": "ChatGPT Plus 账号额度限制疑云",
+      "why": "用户反馈Plus账号额度恢复情况不一，猜测与地区设置或官方额度调整有关。",
+      "url": "https://www.v2ex.com/t/1264942",
+      "link": "",
+      "metric": {
+        "comments": 6
+      },
+      "heat": 0.062,
+      "publishedAt": "2026-12-15T09:34:15.000Z"
+    },
+    {
       "id": "v2ex:1265140",
       "src": "v2ex",
       "source": "V2EX",
@@ -675,22 +691,6 @@
       },
       "heat": 0.052,
       "publishedAt": "2026-12-16T05:34:19.000Z"
-    },
-    {
-      "id": "v2ex:1264942",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "之前我的 Plus 账号是一直没有 5 小时额度，今天一看发现出现了！",
-      "titleZh": "ChatGPT Plus 账号额度限制疑云",
-      "why": "用户反馈Plus账号额度恢复情况不一，猜测与地区设置或官方额度调整有关。",
-      "url": "https://www.v2ex.com/t/1264942",
-      "link": "",
-      "metric": {
-        "comments": 5
-      },
-      "heat": 0.052,
-      "publishedAt": "2026-12-15T09:34:15.000Z"
     }
   ],
   "homeCount": 5
