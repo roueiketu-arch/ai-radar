@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:47:41.461Z",
+  "updatedAt": "2026-12-16T02:17:42.410Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 21
+      "count": 20
     },
     "github": {
       "ok": true,
@@ -30,27 +30,11 @@
       "url": "https://news.ycombinator.com/item?id=50905666",
       "link": "https://go.dev/blog/llm-era",
       "metric": {
-        "up": 326,
-        "comments": 112
+        "up": 336,
+        "comments": 114
       },
       "heat": 1,
       "publishedAt": "2026-12-15T14:53:47.000Z"
-    },
-    {
-      "id": "v2ex:1264800",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "上架 deepseek-v4.1-flash-1214，送 ¥10 测试，全天闲时价",
-      "titleZh": "开发者上线 deepseek-v4.1-flash 并提供测试额度",
-      "why": "开发者在自建平台接入 DeepSeek 等主流模型，并开放额度邀请用户进行复杂场景测试。",
-      "url": "https://www.v2ex.com/t/1264800",
-      "link": "",
-      "metric": {
-        "comments": 84
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-15T03:56:24.000Z"
     },
     {
       "id": "github:heygen-com/hyperframes",
@@ -64,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3193,
-        "total": 106826
+        "total": 106864
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T01:47:41.461Z"
+      "publishedAt": "2026-12-16T02:17:42.410Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,11 +64,27 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2862,
-        "trend": 2488
+        "likes": 2873,
+        "trend": 2492
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "v2ex:1264800",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "上架 deepseek-v4.1-flash-1214，送 ¥10 测试，全天闲时价",
+      "titleZh": "开发者上线 deepseek-v4.1-flash 并提供测试额度",
+      "why": "开发者在自建平台接入 DeepSeek 等主流模型，并开放额度邀请用户进行复杂场景测试。",
+      "url": "https://www.v2ex.com/t/1264800",
+      "link": "",
+      "metric": {
+        "comments": 85
+      },
+      "heat": 0.99,
+      "publishedAt": "2026-12-15T03:56:24.000Z"
     },
     {
       "id": "hf:paper:2612.21487",
@@ -100,7 +100,7 @@
         "up": 46,
         "comments": 4
       },
-      "heat": 0.74,
+      "heat": 0.738,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -114,10 +114,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9939,
-        "trend": 1763
+        "likes": 9947,
+        "trend": 1758
       },
-      "heat": 0.709,
+      "heat": 0.705,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -134,7 +134,7 @@
         "up": 43,
         "comments": 2
       },
-      "heat": 0.691,
+      "heat": 0.69,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -148,8 +148,8 @@
       "url": "https://news.ycombinator.com/item?id=50906767",
       "link": "https://jo3-l.dev/posts/chonky-sdk/",
       "metric": {
-        "up": 166,
-        "comments": 100
+        "up": 169,
+        "comments": 103
       },
       "heat": 0.665,
       "publishedAt": "2026-12-15T16:19:24.000Z"
@@ -166,9 +166,9 @@
       "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "metric": {
         "up": 144,
-        "comments": 99
+        "comments": 100
       },
-      "heat": 0.622,
+      "heat": 0.61,
       "publishedAt": "2026-12-15T16:30:49.000Z"
     },
     {
@@ -182,10 +182,10 @@
       "url": "https://news.ycombinator.com/item?id=50911359",
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "metric": {
-        "up": 63,
-        "comments": 115
+        "up": 78,
+        "comments": 130
       },
-      "heat": 0.533,
+      "heat": 0.599,
       "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
@@ -200,10 +200,27 @@
       "link": "",
       "metric": {
         "stars": 1685,
-        "total": 16144
+        "total": 16225
       },
       "heat": 0.528,
-      "publishedAt": "2026-12-16T01:47:41.461Z"
+      "publishedAt": "2026-12-16T02:17:42.410Z"
+    },
+    {
+      "id": "hf:paper:2612.22396",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "titleZh": "HiDream Video：专注物理规律与交互的视频生成模型",
+      "why": "该模型系列旨在提升视频生成的物理真实感与因果逻辑，是视频生成领域的最新进展。",
+      "url": "https://huggingface.co/papers/2612.22396",
+      "link": "",
+      "metric": {
+        "up": 30,
+        "comments": 2
+      },
+      "heat": 0.482,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.22942",
@@ -223,23 +240,6 @@
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
-      "id": "hf:paper:2612.22396",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-      "titleZh": "HiDream Video：专注物理规律与交互的视频生成模型",
-      "why": "该模型系列旨在提升视频生成的物理真实感与因果逻辑，是视频生成领域的最新进展。",
-      "url": "https://huggingface.co/papers/2612.22396",
-      "link": "",
-      "metric": {
-        "up": 28,
-        "comments": 2
-      },
-      "heat": 0.45,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
       "id": "hn:50905922",
       "src": "hn",
       "source": "Hacker News",
@@ -253,7 +253,7 @@
         "up": 91,
         "comments": 55
       },
-      "heat": 0.365,
+      "heat": 0.356,
       "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
@@ -267,8 +267,8 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1214,
-        "trend": 861
+        "likes": 1219,
+        "trend": 862
       },
       "heat": 0.346,
       "publishedAt": "2026-12-01T19:10:20.000Z"
@@ -286,24 +286,8 @@
       "metric": {
         "comments": 33
       },
-      "heat": 0.333,
+      "heat": 0.327,
       "publishedAt": "2026-12-14T06:51:18.000Z"
-    },
-    {
-      "id": "v2ex:1264711",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有没有人的 codex 重置了呀",
-      "titleZh": "Codex 使用额度疑似出现异常重置",
-      "why": "用户反馈额度在未到重置周期时自动恢复满额，推测可能存在系统Bug。",
-      "url": "https://www.v2ex.com/t/1264711",
-      "link": "",
-      "metric": {
-        "comments": 32
-      },
-      "heat": 0.323,
-      "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
       "id": "v2ex:1264742",
@@ -318,24 +302,8 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.313,
+      "heat": 0.307,
       "publishedAt": "2026-12-15T01:55:41.000Z"
-    },
-    {
-      "id": "v2ex:1264420",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "claude 最近降智问题，有没有人遇到",
-      "titleZh": "Claude近期模型表现引发用户质疑“降智”",
-      "why": "用户反馈Claude处理任务效率变低且审美出现异常，怀疑模型后端逻辑发生变化。",
-      "url": "https://www.v2ex.com/t/1264420",
-      "link": "",
-      "metric": {
-        "comments": 30
-      },
-      "heat": 0.303,
-      "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
       "id": "github:mksglu/context-mode",
@@ -349,10 +317,10 @@
       "link": "",
       "metric": {
         "stars": 968,
-        "total": 41218
+        "total": 41230
       },
       "heat": 0.303,
-      "publishedAt": "2026-12-16T01:47:41.461Z"
+      "publishedAt": "2026-12-16T02:17:42.410Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -366,10 +334,10 @@
       "link": "",
       "metric": {
         "stars": 953,
-        "total": 348351
+        "total": 348386
       },
       "heat": 0.298,
-      "publishedAt": "2026-12-16T01:47:41.461Z"
+      "publishedAt": "2026-12-16T02:17:42.410Z"
     },
     {
       "id": "hf:paper:2612.21970",
@@ -399,7 +367,7 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 880,
+        "likes": 883,
         "trend": 670
       },
       "heat": 0.269,
@@ -416,8 +384,8 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1595,
-        "trend": 626
+        "likes": 1596,
+        "trend": 627
       },
       "heat": 0.252,
       "publishedAt": "2026-12-08T01:40:01.000Z"
@@ -434,10 +402,10 @@
       "link": "",
       "metric": {
         "stars": 672,
-        "total": 273050
+        "total": 273060
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-16T01:47:41.461Z"
+      "publishedAt": "2026-12-16T02:17:42.410Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -451,10 +419,10 @@
       "link": "",
       "metric": {
         "stars": 588,
-        "total": 338552
+        "total": 338569
       },
       "heat": 0.184,
-      "publishedAt": "2026-12-16T01:47:41.461Z"
+      "publishedAt": "2026-12-16T02:17:42.410Z"
     },
     {
       "id": "hn:50903238",
@@ -467,10 +435,10 @@
       "url": "https://news.ycombinator.com/item?id=50903238",
       "link": "",
       "metric": {
-        "up": 37,
+        "up": 38,
         "comments": 31
       },
-      "heat": 0.18,
+      "heat": 0.177,
       "publishedAt": "2026-12-15T10:40:41.000Z"
     },
     {
@@ -484,8 +452,8 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 567,
-        "trend": 437
+        "likes": 570,
+        "trend": 439
       },
       "heat": 0.176,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -504,8 +472,25 @@
         "up": 9,
         "comments": 2
       },
-      "heat": 0.145,
+      "heat": 0.144,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "SteelmanLabs/Dexter-1-0.8B（robotics）",
+      "titleZh": "机器人控制模型 Dexter-1-0.8B",
+      "why": "专注于机器人控制的轻量化模型，在 Hugging Face 上热度极高。",
+      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "link": "",
+      "metric": {
+        "likes": 499,
+        "trend": 325
+      },
+      "heat": 0.13,
+      "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
       "id": "v2ex:1264653",
@@ -520,25 +505,8 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.131,
+      "heat": 0.129,
       "publishedAt": "2026-12-14T11:52:50.000Z"
-    },
-    {
-      "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "SteelmanLabs/Dexter-1-0.8B（robotics）",
-      "titleZh": "机器人控制模型 Dexter-1-0.8B",
-      "why": "专注于机器人控制的轻量化模型，在 Hugging Face 上热度极高。",
-      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-      "link": "",
-      "metric": {
-        "likes": 494,
-        "trend": 324
-      },
-      "heat": 0.13,
-      "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
       "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
@@ -551,28 +519,28 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 449,
+        "likes": 451,
         "trend": 320
       },
-      "heat": 0.129,
+      "heat": 0.128,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
-      "id": "hf:model:CohereLabs/cohere-transcribe-2.0",
+      "id": "hf:model:Lightricks/LTX-2.5",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "CohereLabs/cohere-transcribe-2.0（automatic-speech-recognition）",
-      "titleZh": "CohereLabs 推出语音转录模型 2.0",
-      "why": "CohereLabs 发布的高效自动语音识别模型，社区下载量很高。",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "title": "Lightricks/LTX-2.5（image-to-video）",
+      "titleZh": "LTX-2.5 视频生成模型爆火",
+      "why": "近期 Hugging Face 上最热门的视频生成模型，下载量极高。",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 1097,
+        "likes": 15811,
         "trend": 298
       },
       "heat": 0.12,
-      "publishedAt": "2026-12-04T16:26:20.000Z"
+      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "hn:50906326",
@@ -588,7 +556,7 @@
         "up": 53,
         "comments": 3
       },
-      "heat": 0.107,
+      "heat": 0.105,
       "publishedAt": "2026-12-15T15:44:26.000Z"
     },
     {
@@ -605,7 +573,7 @@
         "up": 42,
         "comments": 8
       },
-      "heat": 0.105,
+      "heat": 0.103,
       "publishedAt": "2026-12-15T17:29:55.000Z"
     },
     {
@@ -621,8 +589,25 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.101,
+      "heat": 0.099,
       "publishedAt": "2026-12-15T03:03:09.000Z"
+    },
+    {
+      "id": "hn:50902486",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Evidence from Scaling Agents at Anthropic",
+      "titleZh": "Anthropic：探究AI智能体扩展规模的证据",
+      "why": "Anthropic分享了关于智能体规模化运行的最新研究发现与实践洞察。",
+      "url": "https://news.ycombinator.com/item?id=50902486",
+      "link": "https://www.anthropic.com/institute/scaling-agents",
+      "metric": {
+        "up": 34,
+        "comments": 8
+      },
+      "heat": 0.089,
+      "publishedAt": "2026-12-15T08:52:19.000Z"
     },
     {
       "id": "v2ex:1264886",
@@ -637,25 +622,24 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.091,
+      "heat": 0.089,
       "publishedAt": "2026-12-15T07:41:10.000Z"
     },
     {
-      "id": "hn:50902486",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1265008",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Evidence from Scaling Agents at Anthropic",
-      "titleZh": "Anthropic：探究AI智能体扩展规模的证据",
-      "why": "Anthropic分享了关于智能体规模化运行的最新研究发现与实践洞察。",
-      "url": "https://news.ycombinator.com/item?id=50902486",
-      "link": "https://www.anthropic.com/institute/scaling-agents",
+      "title": "Skydive 和我昨天做的「知了」功能类似啊，我去，我的还便宜。",
+      "titleZh": "开源桌面AI工具desktop-ai分享",
+      "why": "开发者分享其自研的桌面AI工具，因与竞品功能相似且性价比更高引发讨论。",
+      "url": "https://www.v2ex.com/t/1265008",
+      "link": "",
       "metric": {
-        "up": 33,
-        "comments": 8
+        "comments": 4
       },
-      "heat": 0.089,
-      "publishedAt": "2026-12-15T08:52:19.000Z"
+      "heat": 0.04,
+      "publishedAt": "2026-12-15T14:27:46.000Z"
     },
     {
       "id": "v2ex:1264942",
@@ -688,6 +672,23 @@
       },
       "heat": 0.04,
       "publishedAt": "2026-12-15T00:04:24.000Z"
+    },
+    {
+      "id": "github:openai/plugins",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "openai/plugins：OpenAI Plugins",
+      "titleZh": "OpenAI Plugins：OpenAI 官方插件协议库",
+      "why": "这是 OpenAI 早期开放的插件系统仓库，目前常被作为开发 AI 扩展能力的学习参考。",
+      "url": "https://github.com/openai/plugins",
+      "link": "",
+      "metric": {
+        "stars": 106,
+        "total": 9251
+      },
+      "heat": 0.033,
+      "publishedAt": "2026-12-16T02:17:42.410Z"
     }
   ],
   "homeCount": 5
