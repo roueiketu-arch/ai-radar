@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T19:47:44.895Z",
+  "updatedAt": "2026-12-16T20:17:38.557Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 18
+      "count": 19
     },
     "v2ex": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=50917761",
       "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "metric": {
-        "up": 552,
+        "up": 554,
         "comments": 331
       },
       "heat": 1,
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2615,
-        "total": 17639
+        "total": 17664
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T19:47:44.895Z"
+      "publishedAt": "2026-12-16T20:17:38.557Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3182,
-        "trend": 2714
+        "likes": 3191,
+        "trend": 2721
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,7 +81,7 @@
       "url": "https://news.ycombinator.com/item?id=50911359",
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "metric": {
-        "up": 367,
+        "up": 370,
         "comments": 422
       },
       "heat": 0.998,
@@ -98,11 +98,28 @@
       "url": "https://news.ycombinator.com/item?id=50914441",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "metric": {
-        "up": 461,
-        "comments": 269
+        "up": 473,
+        "comments": 271
       },
-      "heat": 0.823,
+      "heat": 0.835,
       "publishedAt": "2026-12-16T03:26:39.000Z"
+    },
+    {
+      "id": "hn:50921547",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Titanium",
+      "titleZh": "Gemini Titanium新模型热议",
+      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
+      "url": "https://news.ycombinator.com/item?id=50921547",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "metric": {
+        "up": 527,
+        "comments": 242
+      },
+      "heat": 0.831,
+      "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
       "id": "github:heygen-com/hyperframes",
@@ -116,61 +133,10 @@
       "link": "",
       "metric": {
         "stars": 2126,
-        "total": 108326
+        "total": 108350
       },
       "heat": 0.813,
-      "publishedAt": "2026-12-16T19:47:44.895Z"
-    },
-    {
-      "id": "hn:50921547",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Titanium",
-      "titleZh": "Gemini Titanium新模型热议",
-      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
-      "url": "https://news.ycombinator.com/item?id=50921547",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "metric": {
-        "up": 496,
-        "comments": 232
-      },
-      "heat": 0.791,
-      "publishedAt": "2026-12-16T16:03:28.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 10114,
-        "trend": 1623
-      },
-      "heat": 0.598,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hn:50921788",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "titleZh": "Allstate 遭 AI 工具持续自动化攻击",
-      "why": "讨论大规模自动化 AI 工具如何被用于针对保险公司的潜在欺诈与攻击。",
-      "url": "https://news.ycombinator.com/item?id=50921788",
-      "link": "https://www.allstate.com/serviceupdate",
-      "metric": {
-        "up": 291,
-        "comments": 210
-      },
-      "heat": 0.586,
-      "publishedAt": "2026-12-16T16:22:03.000Z"
+      "publishedAt": "2026-12-16T20:17:38.557Z"
     },
     {
       "id": "hn:50921426",
@@ -183,11 +149,45 @@
       "url": "https://news.ycombinator.com/item?id=50921426",
       "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "metric": {
-        "up": 399,
-        "comments": 152
+        "up": 423,
+        "comments": 170
       },
-      "heat": 0.579,
+      "heat": 0.627,
       "publishedAt": "2026-12-16T15:54:59.000Z"
+    },
+    {
+      "id": "hn:50921788",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "titleZh": "Allstate 遭 AI 工具持续自动化攻击",
+      "why": "讨论大规模自动化 AI 工具如何被用于针对保险公司的潜在欺诈与攻击。",
+      "url": "https://news.ycombinator.com/item?id=50921788",
+      "link": "https://www.allstate.com/serviceupdate",
+      "metric": {
+        "up": 306,
+        "comments": 219
+      },
+      "heat": 0.612,
+      "publishedAt": "2026-12-16T16:22:03.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 10120,
+        "trend": 1623
+      },
+      "heat": 0.596,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hf:paper:2612.11004",
@@ -203,7 +203,7 @@
         "up": 37,
         "comments": 1
       },
-      "heat": 0.545,
+      "heat": 0.544,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -218,10 +218,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349419
+        "total": 349438
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-16T19:47:44.895Z"
+      "publishedAt": "2026-12-16T20:17:38.557Z"
     },
     {
       "id": "hf:paper:2612.24800",
@@ -237,8 +237,25 @@
         "up": 32,
         "comments": 2
       },
-      "heat": 0.472,
+      "heat": 0.47,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50921838",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "titleZh": "这款热水器内置两张 RTX 4090 显卡",
+      "why": "网友热议这款售价 799 美元的热水器，将加热功能与 AI 计算结合的设计极具争议。",
+      "url": "https://news.ycombinator.com/item?id=50921838",
+      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "metric": {
+        "up": 144,
+        "comments": 145
+      },
+      "heat": 0.357,
+      "publishedAt": "2026-12-16T16:24:50.000Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -252,27 +269,10 @@
       "link": "",
       "metric": {
         "stars": 899,
-        "total": 71075
+        "total": 71103
       },
       "heat": 0.344,
-      "publishedAt": "2026-12-16T19:47:44.895Z"
-    },
-    {
-      "id": "hn:50921838",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "titleZh": "这款热水器内置两张 RTX 4090 显卡",
-      "why": "网友热议这款售价 799 美元的热水器，将加热功能与 AI 计算结合的设计极具争议。",
-      "url": "https://news.ycombinator.com/item?id=50921838",
-      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "metric": {
-        "up": 128,
-        "comments": 136
-      },
-      "heat": 0.329,
-      "publishedAt": "2026-12-16T16:24:50.000Z"
+      "publishedAt": "2026-12-16T20:17:38.557Z"
     },
     {
       "id": "hn:50913660",
@@ -285,10 +285,10 @@
       "url": "https://news.ycombinator.com/item?id=50913660",
       "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "metric": {
-        "up": 186,
+        "up": 187,
         "comments": 99
       },
-      "heat": 0.316,
+      "heat": 0.317,
       "publishedAt": "2026-12-16T01:42:12.000Z"
     },
     {
@@ -302,10 +302,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1276,
-        "trend": 775
+        "likes": 1280,
+        "trend": 766
       },
-      "heat": 0.286,
+      "heat": 0.282,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -322,7 +322,7 @@
         "up": 92,
         "comments": 125
       },
-      "heat": 0.282,
+      "heat": 0.281,
       "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
@@ -339,7 +339,7 @@
         "up": 19,
         "comments": 1
       },
-      "heat": 0.28,
+      "heat": 0.279,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -353,8 +353,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 943,
-        "trend": 719
+        "likes": 947,
+        "trend": 721
       },
       "heat": 0.265,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -387,10 +387,27 @@
       "link": "",
       "metric": {
         "stars": 621,
-        "total": 9907
+        "total": 9927
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-16T19:47:44.895Z"
+      "publishedAt": "2026-12-16T20:17:38.557Z"
+    },
+    {
+      "id": "hn:50922254",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "titleZh": "DeepSeek Flash 在编码基准测试中超越 Sonnet 和 GPT-6",
+      "why": "网友热议 DeepSeek Flash 模型在编程任务中的性能表现超越了主流竞品。",
+      "url": "https://news.ycombinator.com/item?id=50922254",
+      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "metric": {
+        "up": 157,
+        "comments": 52
+      },
+      "heat": 0.215,
+      "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
       "id": "github:zaneris/passenger",
@@ -404,10 +421,26 @@
       "link": "",
       "metric": {
         "stars": 521,
-        "total": 1817
+        "total": 1822
       },
       "heat": 0.199,
-      "publishedAt": "2026-12-16T19:47:44.895Z"
+      "publishedAt": "2026-12-16T20:17:38.557Z"
+    },
+    {
+      "id": "v2ex:1265240",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "ChatGPT 可以认领 @dotmail.com 邮箱了",
+      "titleZh": "ChatGPT 旗下 Dot 支持注册个性化邮箱",
+      "why": "ChatGPT 的 Dot 功能现已向 Plus 用户开放自定义个性化邮箱注册。",
+      "url": "https://www.v2ex.com/t/1265240",
+      "link": "",
+      "metric": {
+        "comments": 21
+      },
+      "heat": 0.198,
+      "publishedAt": "2026-12-16T09:19:47.000Z"
     },
     {
       "id": "v2ex:1265132",
@@ -439,7 +472,7 @@
         "up": 13,
         "comments": 1
       },
-      "heat": 0.192,
+      "heat": 0.191,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -460,22 +493,6 @@
       "publishedAt": "2026-12-16T09:15:56.000Z"
     },
     {
-      "id": "v2ex:1265240",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "ChatGPT 可以认领 @dotmail.com 邮箱了",
-      "titleZh": "ChatGPT 旗下 Dot 支持注册个性化邮箱",
-      "why": "ChatGPT 的 Dot 功能现已向 Plus 用户开放自定义个性化邮箱注册。",
-      "url": "https://www.v2ex.com/t/1265240",
-      "link": "",
-      "metric": {
-        "comments": 20
-      },
-      "heat": 0.189,
-      "publishedAt": "2026-12-16T09:19:47.000Z"
-    },
-    {
       "id": "v2ex:1265143",
       "src": "v2ex",
       "source": "V2EX",
@@ -490,23 +507,6 @@
       },
       "heat": 0.189,
       "publishedAt": "2026-12-16T05:42:30.000Z"
-    },
-    {
-      "id": "hn:50922254",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "titleZh": "DeepSeek Flash 在编码基准测试中超越 Sonnet 和 GPT-6",
-      "why": "网友热议 DeepSeek Flash 模型在编程任务中的性能表现超越了主流竞品。",
-      "url": "https://news.ycombinator.com/item?id=50922254",
-      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "metric": {
-        "up": 132,
-        "comments": 44
-      },
-      "heat": 0.181,
-      "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
       "id": "v2ex:1265236",
@@ -535,7 +535,7 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 601,
+        "likes": 603,
         "trend": 456
       },
       "heat": 0.168,
@@ -569,10 +569,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1628,
-        "trend": 426
+        "likes": 1630,
+        "trend": 420
       },
-      "heat": 0.157,
+      "heat": 0.154,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -603,10 +603,10 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 543,
+        "likes": 545,
         "trend": 360
       },
-      "heat": 0.133,
+      "heat": 0.132,
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
@@ -620,8 +620,8 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 474,
-        "trend": 334
+        "likes": 477,
+        "trend": 335
       },
       "heat": 0.123,
       "publishedAt": "2026-12-09T21:59:57.000Z"
@@ -637,8 +637,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15912,
-        "trend": 312
+        "likes": 15920,
+        "trend": 314
       },
       "heat": 0.115,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -671,10 +671,10 @@
       "link": "",
       "metric": {
         "stars": 170,
-        "total": 10830
+        "total": 10834
       },
       "heat": 0.065,
-      "publishedAt": "2026-12-16T19:47:44.895Z"
+      "publishedAt": "2026-12-16T20:17:38.557Z"
     },
     {
       "id": "v2ex:1265140",
