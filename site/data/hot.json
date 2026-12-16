@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:47:39.226Z",
+  "updatedAt": "2026-12-16T12:17:40.302Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 22
+      "count": 21
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50911359",
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "metric": {
-        "up": 273,
-        "comments": 309
+        "up": 285,
+        "comments": 318
       },
       "heat": 1,
       "publishedAt": "2026-12-15T21:57:34.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2615,
-        "total": 17157
+        "total": 17189
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T11:47:39.226Z"
+      "publishedAt": "2026-12-16T12:17:40.302Z"
     },
     {
       "id": "hf:paper:2612.22573",
@@ -64,7 +64,7 @@
       "url": "https://huggingface.co/papers/2612.22573",
       "link": "",
       "metric": {
-        "up": 136,
+        "up": 145,
         "comments": 1
       },
       "heat": 1,
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=50905666",
       "link": "https://go.dev/blog/llm-era",
       "metric": {
-        "up": 452,
-        "comments": 163
+        "up": 455,
+        "comments": 164
       },
-      "heat": 0.873,
+      "heat": 0.85,
       "publishedAt": "2026-12-15T14:53:47.000Z"
     },
     {
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 2126,
-        "total": 107782
+        "total": 107815
       },
       "heat": 0.813,
-      "publishedAt": "2026-12-16T11:47:39.226Z"
+      "publishedAt": "2026-12-16T12:17:40.302Z"
     },
     {
       "id": "hn:50914441",
@@ -115,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=50914441",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "metric": {
-        "up": 253,
-        "comments": 176
+        "up": 266,
+        "comments": 184
       },
-      "heat": 0.679,
+      "heat": 0.688,
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "url": "https://news.ycombinator.com/item?id=50906767",
       "link": "https://jo3-l.dev/posts/chonky-sdk/",
       "metric": {
-        "up": 229,
+        "up": 230,
         "comments": 119
       },
-      "heat": 0.524,
+      "heat": 0.508,
       "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
@@ -150,10 +150,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 348967
+        "total": 348991
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-16T11:47:39.226Z"
+      "publishedAt": "2026-12-16T12:17:40.302Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -166,10 +166,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3053,
-        "trend": 2619
+        "likes": 3064,
+        "trend": 2626
       },
-      "heat": 0.481,
+      "heat": 0.453,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -183,11 +183,28 @@
       "url": "https://huggingface.co/papers/2612.22396",
       "link": "",
       "metric": {
-        "up": 59,
+        "up": 61,
         "comments": 2
       },
-      "heat": 0.434,
+      "heat": 0.421,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50917761",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "titleZh": "十年过去，AI 在解析完整 CT 报告时准确率仍不理想",
+      "why": "研究显示AI在处理复杂的医疗影像报告时仍难以完全取代医生。",
+      "url": "https://news.ycombinator.com/item?id=50917761",
+      "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "metric": {
+        "up": 168,
+        "comments": 100
+      },
+      "heat": 0.4,
+      "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
       "id": "hn:50906936",
@@ -200,10 +217,10 @@
       "url": "https://news.ycombinator.com/item?id=50906936",
       "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "metric": {
-        "up": 151,
-        "comments": 103
+        "up": 152,
+        "comments": 104
       },
-      "heat": 0.401,
+      "heat": 0.391,
       "publishedAt": "2026-12-15T16:30:49.000Z"
     },
     {
@@ -220,7 +237,7 @@
         "up": 54,
         "comments": 2
       },
-      "heat": 0.397,
+      "heat": 0.372,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -234,10 +251,10 @@
       "url": "https://news.ycombinator.com/item?id=50913660",
       "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "metric": {
-        "up": 145,
-        "comments": 73
+        "up": 147,
+        "comments": 75
       },
-      "heat": 0.327,
+      "heat": 0.322,
       "publishedAt": "2026-12-16T01:42:12.000Z"
     },
     {
@@ -251,10 +268,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10039,
-        "trend": 1681
+        "likes": 10046,
+        "trend": 1677
       },
-      "heat": 0.309,
+      "heat": 0.289,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -268,10 +285,10 @@
       "url": "https://news.ycombinator.com/item?id=50913292",
       "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "metric": {
-        "up": 76,
-        "comments": 86
+        "up": 77,
+        "comments": 88
       },
-      "heat": 0.278,
+      "heat": 0.275,
       "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
@@ -285,11 +302,28 @@
       "url": "https://huggingface.co/papers/2612.11004",
       "link": "",
       "metric": {
-        "up": 34,
+        "up": 36,
         "comments": 1
       },
-      "heat": 0.25,
+      "heat": 0.248,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "github:openai/plugins",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "openai/plugins：OpenAI Plugins",
+      "titleZh": "OpenAI Plugins：OpenAI 官方插件协议库",
+      "why": "这是 OpenAI 早期开放的插件系统仓库，目前常被作为开发 AI 扩展能力的学习参考。",
+      "url": "https://github.com/openai/plugins",
+      "link": "",
+      "metric": {
+        "stars": 621,
+        "total": 9508
+      },
+      "heat": 0.237,
+      "publishedAt": "2026-12-16T12:17:40.302Z"
     },
     {
       "id": "hf:paper:2612.22942",
@@ -305,25 +339,8 @@
         "up": 33,
         "comments": 1
       },
-      "heat": 0.243,
+      "heat": 0.228,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "github:openai/plugins",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "openai/plugins：OpenAI Plugins",
-      "titleZh": "OpenAI Plugins：OpenAI 官方插件协议库",
-      "why": "这是 OpenAI 早期开放的插件系统仓库，目前常被作为开发 AI 扩展能力的学习参考。",
-      "url": "https://github.com/openai/plugins",
-      "link": "",
-      "metric": {
-        "stars": 621,
-        "total": 9486
-      },
-      "heat": 0.237,
-      "publishedAt": "2026-12-16T11:47:39.226Z"
     },
     {
       "id": "hn:50905922",
@@ -337,9 +354,9 @@
       "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
       "metric": {
         "up": 91,
-        "comments": 57
+        "comments": 58
       },
-      "heat": 0.23,
+      "heat": 0.225,
       "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
@@ -353,28 +370,11 @@
       "url": "https://huggingface.co/papers/2612.21257",
       "link": "",
       "metric": {
-        "up": 30,
+        "up": 31,
         "comments": 1
       },
-      "heat": 0.221,
+      "heat": 0.214,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50917761",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "titleZh": "十年过去，AI 在解析完整 CT 报告时准确率仍不理想",
-      "why": "研究显示AI在处理复杂的医疗影像报告时仍难以完全取代医生。",
-      "url": "https://news.ycombinator.com/item?id=50917761",
-      "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "metric": {
-        "up": 98,
-        "comments": 48
-      },
-      "heat": 0.218,
-      "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
       "id": "v2ex:1265132",
@@ -389,7 +389,7 @@
       "metric": {
         "comments": 21
       },
-      "heat": 0.208,
+      "heat": 0.206,
       "publishedAt": "2026-12-16T04:38:21.000Z"
     },
     {
@@ -404,27 +404,10 @@
       "link": "",
       "metric": {
         "stars": 521,
-        "total": 1659
+        "total": 1669
       },
       "heat": 0.199,
-      "publishedAt": "2026-12-16T11:47:39.226Z"
-    },
-    {
-      "id": "hf:paper:2612.24800",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
-      "titleZh": "Sage Evolve：解决大模型训练中过拟合与基准测试饱和问题",
-      "why": "提出了一种双循环架构，通过动态能力观察而非静态基准测试来驱动模型自我进化。",
-      "url": "https://huggingface.co/papers/2612.24800",
-      "link": "",
-      "metric": {
-        "up": 27,
-        "comments": 1
-      },
-      "heat": 0.199,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
+      "publishedAt": "2026-12-16T12:17:40.302Z"
     },
     {
       "id": "v2ex:1265143",
@@ -439,8 +422,25 @@
       "metric": {
         "comments": 20
       },
-      "heat": 0.198,
+      "heat": 0.196,
       "publishedAt": "2026-12-16T05:42:30.000Z"
+    },
+    {
+      "id": "hf:paper:2612.24800",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "titleZh": "Sage Evolve：解决大模型训练中过拟合与基准测试饱和问题",
+      "why": "提出了一种双循环架构，通过动态能力观察而非静态基准测试来驱动模型自我进化。",
+      "url": "https://huggingface.co/papers/2612.24800",
+      "link": "",
+      "metric": {
+        "up": 28,
+        "comments": 1
+      },
+      "heat": 0.193,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "v2ex:1265236",
@@ -455,7 +455,7 @@
       "metric": {
         "comments": 17
       },
-      "heat": 0.168,
+      "heat": 0.167,
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
@@ -469,10 +469,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1248,
-        "trend": 875
+        "likes": 1249,
+        "trend": 876
       },
-      "heat": 0.161,
+      "heat": 0.151,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -489,8 +489,24 @@
         "up": 20,
         "comments": 2
       },
-      "heat": 0.147,
+      "heat": 0.138,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1265240",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "ChatGPT 可以认领 @dotmail.com 邮箱了",
+      "titleZh": "ChatGPT 旗下 Dot 支持注册个性化邮箱",
+      "why": "ChatGPT 的 Dot 功能现已向 Plus 用户开放自定义个性化邮箱注册。",
+      "url": "https://www.v2ex.com/t/1265240",
+      "link": "",
+      "metric": {
+        "comments": 14
+      },
+      "heat": 0.137,
+      "publishedAt": "2026-12-16T09:19:47.000Z"
     },
     {
       "id": "hf:paper:2612.21946",
@@ -506,40 +522,8 @@
         "up": 19,
         "comments": 2
       },
-      "heat": 0.14,
+      "heat": 0.131,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1265240",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "ChatGPT 可以认领 @dotmail.com 邮箱了",
-      "titleZh": "ChatGPT 旗下 Dot 支持注册个性化邮箱",
-      "why": "ChatGPT 的 Dot 功能现已向 Plus 用户开放自定义个性化邮箱注册。",
-      "url": "https://www.v2ex.com/t/1265240",
-      "link": "",
-      "metric": {
-        "comments": 13
-      },
-      "heat": 0.129,
-      "publishedAt": "2026-12-16T09:19:47.000Z"
-    },
-    {
-      "id": "v2ex:1264653",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "DeepSeek V4.1 Flash 顶着 gpt6.3 的热搜发布了 1214",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 正式发布",
-      "why": "DeepSeek 更新了模型版本，用户正在讨论新版本的实际体验和性能表现。",
-      "url": "https://www.v2ex.com/t/1264653",
-      "link": "",
-      "metric": {
-        "comments": 13
-      },
-      "heat": 0.129,
-      "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -552,10 +536,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 916,
-        "trend": 696
+        "likes": 919,
+        "trend": 699
       },
-      "heat": 0.128,
+      "heat": 0.121,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -571,7 +555,7 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.119,
+      "heat": 0.118,
       "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
@@ -588,7 +572,7 @@
         "up": 16,
         "comments": 1
       },
-      "heat": 0.118,
+      "heat": 0.11,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -602,11 +586,28 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1617,
-        "trend": 575
+        "likes": 1618,
+        "trend": 562
       },
-      "heat": 0.106,
+      "heat": 0.097,
       "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "hn:50916885",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "titleZh": "DeepSeek Flash 在代码智能体评估中表现大幅提升",
+      "why": "该模型在最新编程能力测试中取得显著进步，引发开发者关注。",
+      "url": "https://news.ycombinator.com/item?id=50916885",
+      "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "metric": {
+        "up": 53,
+        "comments": 16
+      },
+      "heat": 0.092,
+      "publishedAt": "2026-12-16T09:15:56.000Z"
     },
     {
       "id": "v2ex:1265008",
@@ -621,7 +622,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.089,
+      "heat": 0.088,
       "publishedAt": "2026-12-15T14:27:46.000Z"
     },
     {
@@ -638,7 +639,7 @@
         "up": 56,
         "comments": 3
       },
-      "heat": 0.07,
+      "heat": 0.067,
       "publishedAt": "2026-12-15T15:44:26.000Z"
     },
     {
@@ -655,25 +656,8 @@
         "up": 45,
         "comments": 8
       },
-      "heat": 0.068,
+      "heat": 0.066,
       "publishedAt": "2026-12-15T17:29:55.000Z"
-    },
-    {
-      "id": "hn:50916885",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "titleZh": "DeepSeek Flash 在代码智能体评估中表现大幅提升",
-      "why": "该模型在最新编程能力测试中取得显著进步，引发开发者关注。",
-      "url": "https://news.ycombinator.com/item?id=50916885",
-      "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-      "metric": {
-        "up": 42,
-        "comments": 9
-      },
-      "heat": 0.067,
-      "publishedAt": "2026-12-16T09:15:56.000Z"
     },
     {
       "id": "github:jamwithai/production-agentic-rag-course",
@@ -687,10 +671,27 @@
       "link": "",
       "metric": {
         "stars": 170,
-        "total": 10684
+        "total": 10691
       },
       "heat": 0.065,
-      "publishedAt": "2026-12-16T11:47:39.226Z"
+      "publishedAt": "2026-12-16T12:17:40.302Z"
+    },
+    {
+      "id": "github:shanraisshan/claude-code-best-practice",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "shanraisshan/claude-code-best-practice：from vibe coding to agentic engineering - practice makes claude perfect",
+      "titleZh": "Claude Code最佳实践指南",
+      "why": "汇总了从简单提示词到智能体工程的演进方法，帮助用户更高效使用Claude进行开发。",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "link": "",
+      "metric": {
+        "stars": 160,
+        "total": 70696
+      },
+      "heat": 0.061,
+      "publishedAt": "2026-12-16T12:17:40.302Z"
     }
   ],
   "homeCount": 5
