@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T16:47:39.760Z",
+  "updatedAt": "2026-12-16T17:17:40.579Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 13
+      "count": 15
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50917761",
       "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "metric": {
-        "up": 541,
-        "comments": 325
+        "up": 544,
+        "comments": 327
       },
       "heat": 1,
       "publishedAt": "2026-12-16T11:02:32.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2615,
-        "total": 17468
+        "total": 17498
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T16:47:39.760Z"
+      "publishedAt": "2026-12-16T17:17:40.579Z"
     },
     {
       "id": "hf:paper:2612.22573",
@@ -64,7 +64,7 @@
       "url": "https://huggingface.co/papers/2612.22573",
       "link": "",
       "metric": {
-        "up": 196,
+        "up": 210,
         "comments": 1
       },
       "heat": 1,
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=50911359",
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "metric": {
-        "up": 354,
-        "comments": 399
+        "up": 356,
+        "comments": 402
       },
-      "heat": 0.967,
+      "heat": 0.968,
       "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 2126,
-        "total": 108164
+        "total": 108196
       },
       "heat": 0.813,
-      "publishedAt": "2026-12-16T16:47:39.760Z"
+      "publishedAt": "2026-12-16T17:17:40.579Z"
     },
     {
       "id": "hn:50914441",
@@ -115,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=50914441",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "metric": {
-        "up": 401,
-        "comments": 246
+        "up": 407,
+        "comments": 250
       },
-      "heat": 0.75,
+      "heat": 0.757,
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349296
+        "total": 349322
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-16T16:47:39.760Z"
+      "publishedAt": "2026-12-16T17:17:40.579Z"
     },
     {
       "id": "hf:paper:2612.22396",
@@ -149,11 +149,28 @@
       "url": "https://huggingface.co/papers/2612.22396",
       "link": "",
       "metric": {
-        "up": 74,
+        "up": 76,
         "comments": 2
       },
-      "heat": 0.378,
+      "heat": 0.362,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50921547",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Titanium",
+      "titleZh": "Gemini Titanium新模型热议",
+      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
+      "url": "https://news.ycombinator.com/item?id=50921547",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "metric": {
+        "up": 221,
+        "comments": 102
+      },
+      "heat": 0.355,
+      "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -167,10 +184,10 @@
       "link": "",
       "metric": {
         "stars": 899,
-        "total": 70940
+        "total": 70969
       },
       "heat": 0.344,
-      "publishedAt": "2026-12-16T16:47:39.760Z"
+      "publishedAt": "2026-12-16T17:17:40.579Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -183,10 +200,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3136,
-        "trend": 2679
+        "likes": 3142,
+        "trend": 2683
       },
-      "heat": 0.342,
+      "heat": 0.319,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -201,7 +218,7 @@
       "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "metric": {
         "up": 182,
-        "comments": 97
+        "comments": 98
       },
       "heat": 0.316,
       "publishedAt": "2026-12-16T01:42:12.000Z"
@@ -220,7 +237,7 @@
         "up": 56,
         "comments": 2
       },
-      "heat": 0.286,
+      "heat": 0.267,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -234,10 +251,10 @@
       "url": "https://news.ycombinator.com/item?id=50913292",
       "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "metric": {
-        "up": 84,
-        "comments": 112
+        "up": 85,
+        "comments": 113
       },
-      "heat": 0.259,
+      "heat": 0.26,
       "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
@@ -257,6 +274,23 @@
       "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
+      "id": "hn:50921426",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
+      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
+      "url": "https://news.ycombinator.com/item?id=50921426",
+      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "metric": {
+        "up": 184,
+        "comments": 50
+      },
+      "heat": 0.237,
+      "publishedAt": "2026-12-16T15:54:59.000Z"
+    },
+    {
       "id": "github:openai/plugins",
       "src": "github",
       "source": "GitHub 趋势",
@@ -268,44 +302,10 @@
       "link": "",
       "metric": {
         "stars": 621,
-        "total": 9760
+        "total": 9793
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-16T16:47:39.760Z"
-    },
-    {
-      "id": "hn:50921547",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Titanium",
-      "titleZh": "Gemini Titanium新模型热议",
-      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
-      "url": "https://news.ycombinator.com/item?id=50921547",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "metric": {
-        "up": 141,
-        "comments": 67
-      },
-      "heat": 0.231,
-      "publishedAt": "2026-12-16T16:03:28.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 10084,
-        "trend": 1640
-      },
-      "heat": 0.209,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
+      "publishedAt": "2026-12-16T17:17:40.579Z"
     },
     {
       "id": "github:zaneris/passenger",
@@ -319,10 +319,10 @@
       "link": "",
       "metric": {
         "stars": 521,
-        "total": 1778
+        "total": 1788
       },
       "heat": 0.199,
-      "publishedAt": "2026-12-16T16:47:39.760Z"
+      "publishedAt": "2026-12-16T17:17:40.579Z"
     },
     {
       "id": "v2ex:1265132",
@@ -339,6 +339,23 @@
       },
       "heat": 0.198,
       "publishedAt": "2026-12-16T04:38:21.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 10088,
+        "trend": 1635
+      },
+      "heat": 0.195,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "v2ex:1265240",
@@ -373,21 +390,21 @@
       "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
-      "id": "hf:paper:2612.11004",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
-      "titleZh": "AV-DuplexBench：全双工音视频对话交互评估基准",
-      "why": "针对实时AI交互中音视频融合处理能力提出的新型评价基准。",
-      "url": "https://huggingface.co/papers/2612.11004",
-      "link": "",
+      "id": "hn:50916885",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "titleZh": "DeepSeek Flash 在代码智能体评估中表现大幅提升",
+      "why": "该模型在最新编程能力测试中取得显著进步，引发开发者关注。",
+      "url": "https://news.ycombinator.com/item?id=50916885",
+      "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
       "metric": {
-        "up": 37,
-        "comments": 1
+        "up": 104,
+        "comments": 55
       },
-      "heat": 0.189,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
+      "heat": 0.179,
+      "publishedAt": "2026-12-16T09:15:56.000Z"
     },
     {
       "id": "v2ex:1265236",
@@ -406,21 +423,21 @@
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
-      "id": "hn:50916885",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "titleZh": "DeepSeek Flash 在代码智能体评估中表现大幅提升",
-      "why": "该模型在最新编程能力测试中取得显著进步，引发开发者关注。",
-      "url": "https://news.ycombinator.com/item?id=50916885",
-      "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "id": "hf:paper:2612.11004",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "titleZh": "AV-DuplexBench：全双工音视频对话交互评估基准",
+      "why": "针对实时AI交互中音视频融合处理能力提出的新型评价基准。",
+      "url": "https://huggingface.co/papers/2612.11004",
+      "link": "",
       "metric": {
-        "up": 104,
-        "comments": 54
+        "up": 37,
+        "comments": 1
       },
-      "heat": 0.178,
-      "publishedAt": "2026-12-16T09:15:56.000Z"
+      "heat": 0.176,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.22942",
@@ -436,7 +453,7 @@
         "up": 34,
         "comments": 1
       },
-      "heat": 0.173,
+      "heat": 0.162,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -453,7 +470,7 @@
         "up": 33,
         "comments": 1
       },
-      "heat": 0.168,
+      "heat": 0.157,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -470,25 +487,42 @@
         "up": 30,
         "comments": 2
       },
-      "heat": 0.153,
+      "heat": 0.143,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
-      "id": "hn:50921426",
+      "id": "hn:50921788",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
-      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
-      "url": "https://news.ycombinator.com/item?id=50921426",
-      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "titleZh": "Allstate 遭 AI 工具持续自动化攻击",
+      "why": "讨论大规模自动化 AI 工具如何被用于针对保险公司的潜在欺诈与攻击。",
+      "url": "https://news.ycombinator.com/item?id=50921788",
+      "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 116,
-        "comments": 26
+        "up": 67,
+        "comments": 29
       },
-      "heat": 0.141,
-      "publishedAt": "2026-12-16T15:54:59.000Z"
+      "heat": 0.104,
+      "publishedAt": "2026-12-16T16:22:03.000Z"
+    },
+    {
+      "id": "hn:50921838",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "titleZh": "这款热水器内置两张 RTX 4090 显卡",
+      "why": "网友热议这款售价 799 美元的热水器，将加热功能与 AI 计算结合的设计极具争议。",
+      "url": "https://news.ycombinator.com/item?id=50921838",
+      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "metric": {
+        "up": 42,
+        "comments": 41
+      },
+      "heat": 0.104,
+      "publishedAt": "2026-12-16T16:24:50.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -501,10 +535,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1264,
-        "trend": 887
+        "likes": 1265,
+        "trend": 875
       },
-      "heat": 0.113,
+      "heat": 0.104,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -521,7 +555,7 @@
         "up": 19,
         "comments": 1
       },
-      "heat": 0.097,
+      "heat": 0.09,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -538,25 +572,8 @@
         "up": 19,
         "comments": 2
       },
-      "heat": 0.097,
+      "heat": 0.09,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 935,
-        "trend": 712
-      },
-      "heat": 0.091,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "v2ex:1265008",
@@ -575,21 +592,21 @@
       "publishedAt": "2026-12-15T14:27:46.000Z"
     },
     {
-      "id": "hf:paper:2612.24999",
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-      "titleZh": "灵巧手操作的层级策略学习综述",
-      "why": "探讨具身智能中灵巧手操作的核心技术与未来发展趋势。",
-      "url": "https://huggingface.co/papers/2612.24999",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "up": 13,
-        "comments": 1
+        "likes": 936,
+        "trend": 713
       },
-      "heat": 0.066,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
+      "heat": 0.085,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "github:jamwithai/production-agentic-rag-course",
@@ -603,10 +620,27 @@
       "link": "",
       "metric": {
         "stars": 170,
-        "total": 10781
+        "total": 10789
       },
       "heat": 0.065,
-      "publishedAt": "2026-12-16T16:47:39.760Z"
+      "publishedAt": "2026-12-16T17:17:40.579Z"
+    },
+    {
+      "id": "hf:paper:2612.24999",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+      "titleZh": "灵巧手操作的层级策略学习综述",
+      "why": "探讨具身智能中灵巧手操作的核心技术与未来发展趋势。",
+      "url": "https://huggingface.co/papers/2612.24999",
+      "link": "",
+      "metric": {
+        "up": 13,
+        "comments": 1
+      },
+      "heat": 0.062,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -620,9 +654,9 @@
       "link": "",
       "metric": {
         "likes": 1623,
-        "trend": 467
+        "trend": 459
       },
-      "heat": 0.06,
+      "heat": 0.055,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -639,7 +673,7 @@
         "up": 46,
         "comments": 9
       },
-      "heat": 0.054,
+      "heat": 0.053,
       "publishedAt": "2026-12-15T17:29:55.000Z"
     },
     {
@@ -658,22 +692,6 @@
       },
       "heat": 0.048,
       "publishedAt": "2026-12-16T04:35:52.000Z"
-    },
-    {
-      "id": "v2ex:1265140",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT 的 100 刀的 pro 订阅，额度是 plus 20 美元的多少倍啊？",
-      "titleZh": "探讨 GPT Pro 与 Plus 的额度差异",
-      "why": "网友讨论 GPT 不同订阅层级之间的使用额度差距。",
-      "url": "https://www.v2ex.com/t/1265140",
-      "link": "",
-      "metric": {
-        "comments": 5
-      },
-      "heat": 0.047,
-      "publishedAt": "2026-12-16T05:34:19.000Z"
     }
   ],
   "homeCount": 5
