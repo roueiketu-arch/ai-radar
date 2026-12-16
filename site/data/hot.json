@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T15:17:39.663Z",
+  "updatedAt": "2026-12-16T15:47:40.791Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 12
+      "count": 11
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50917761",
       "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "metric": {
-        "up": 530,
-        "comments": 309
+        "up": 536,
+        "comments": 317
       },
       "heat": 1,
       "publishedAt": "2026-12-16T11:02:32.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2615,
-        "total": 17378
+        "total": 17403
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T15:17:39.663Z"
+      "publishedAt": "2026-12-16T15:47:40.791Z"
     },
     {
       "id": "hf:paper:2612.22573",
@@ -64,7 +64,7 @@
       "url": "https://huggingface.co/papers/2612.22573",
       "link": "",
       "metric": {
-        "up": 170,
+        "up": 171,
         "comments": 1
       },
       "heat": 1,
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=50911359",
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "metric": {
-        "up": 339,
-        "comments": 381
+        "up": 345,
+        "comments": 388
       },
-      "heat": 0.959,
+      "heat": 0.958,
       "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 2126,
-        "total": 108046
+        "total": 108090
       },
       "heat": 0.813,
-      "publishedAt": "2026-12-16T15:17:39.663Z"
+      "publishedAt": "2026-12-16T15:47:40.791Z"
     },
     {
       "id": "hn:50914441",
@@ -115,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=50914441",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "metric": {
-        "up": 357,
-        "comments": 226
+        "up": 375,
+        "comments": 234
       },
-      "heat": 0.705,
+      "heat": 0.721,
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
@@ -133,27 +133,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349205
+        "total": 349236
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-16T15:17:39.663Z"
-    },
-    {
-      "id": "hn:50906767",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "titleZh": "Anthropic 与 OpenAI SDK 导致 Go 二进制文件暴增 75M…",
-      "why": "开发者讨论 AI 开发工具包在 Go 语言中引发的体积膨胀问题。",
-      "url": "https://news.ycombinator.com/item?id=50906767",
-      "link": "https://jo3-l.dev/posts/chonky-sdk/",
-      "metric": {
-        "up": 237,
-        "comments": 123
-      },
-      "heat": 0.421,
-      "publishedAt": "2026-12-15T16:19:24.000Z"
+      "publishedAt": "2026-12-16T15:47:40.791Z"
     },
     {
       "id": "hf:paper:2612.22396",
@@ -166,11 +149,28 @@
       "url": "https://huggingface.co/papers/2612.22396",
       "link": "",
       "metric": {
-        "up": 71,
+        "up": 72,
         "comments": 2
       },
-      "heat": 0.418,
+      "heat": 0.421,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50906767",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "titleZh": "Anthropic 与 OpenAI SDK 导致 Go 二进制文件暴增 75M…",
+      "why": "开发者讨论 AI 开发工具包在 Go 语言中引发的体积膨胀问题。",
+      "url": "https://news.ycombinator.com/item?id=50906767",
+      "link": "https://jo3-l.dev/posts/chonky-sdk/",
+      "metric": {
+        "up": 239,
+        "comments": 123
+      },
+      "heat": 0.415,
+      "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -183,10 +183,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3109,
-        "trend": 2659
+        "likes": 3119,
+        "trend": 2664
       },
-      "heat": 0.391,
+      "heat": 0.389,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -201,9 +201,9 @@
       "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "metric": {
         "up": 154,
-        "comments": 106
+        "comments": 108
       },
-      "heat": 0.319,
+      "heat": 0.316,
       "publishedAt": "2026-12-15T16:30:49.000Z"
     },
     {
@@ -220,7 +220,7 @@
         "up": 54,
         "comments": 2
       },
-      "heat": 0.318,
+      "heat": 0.316,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -234,10 +234,10 @@
       "url": "https://news.ycombinator.com/item?id=50913660",
       "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "metric": {
-        "up": 170,
-        "comments": 90
+        "up": 175,
+        "comments": 96
       },
-      "heat": 0.305,
+      "heat": 0.314,
       "publishedAt": "2026-12-16T01:42:12.000Z"
     },
     {
@@ -251,11 +251,27 @@
       "url": "https://news.ycombinator.com/item?id=50913292",
       "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "metric": {
-        "up": 81,
-        "comments": 101
+        "up": 84,
+        "comments": 104
       },
-      "heat": 0.247,
+      "heat": 0.25,
       "publishedAt": "2026-12-16T01:02:34.000Z"
+    },
+    {
+      "id": "v2ex:1265213",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "是不是没有必要再用 claude 了",
+      "titleZh": "Claude的领先优势减弱，你还在坚持使用吗？",
+      "why": "网友讨论Claude模型性能优势不再明显，是否值得继续订阅付费。",
+      "url": "https://www.v2ex.com/t/1265213",
+      "link": "",
+      "metric": {
+        "comments": 26
+      },
+      "heat": 0.245,
+      "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -268,10 +284,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10075,
-        "trend": 1653
+        "likes": 10074,
+        "trend": 1644
       },
-      "heat": 0.243,
+      "heat": 0.24,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -286,26 +302,10 @@
       "link": "",
       "metric": {
         "stars": 621,
-        "total": 9661
+        "total": 9695
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-16T15:17:39.663Z"
-    },
-    {
-      "id": "v2ex:1265213",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "是不是没有必要再用 claude 了",
-      "titleZh": "Claude的领先优势减弱，你还在坚持使用吗？",
-      "why": "网友讨论Claude模型性能优势不再明显，是否值得继续订阅付费。",
-      "url": "https://www.v2ex.com/t/1265213",
-      "link": "",
-      "metric": {
-        "comments": 25
-      },
-      "heat": 0.236,
-      "publishedAt": "2026-12-16T08:15:12.000Z"
+      "publishedAt": "2026-12-16T15:47:40.791Z"
     },
     {
       "id": "hf:paper:2612.11004",
@@ -321,8 +321,25 @@
         "up": 36,
         "comments": 1
       },
-      "heat": 0.212,
+      "heat": 0.211,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "github:zaneris/passenger",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Zaneris/passenger：An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "titleZh": "Passenger：集成MCP服务器的开源C#开发环境",
+      "why": "这款跨平台IDE内置了MCP服务器，为编码智能体提供了更好的交互支持。",
+      "url": "https://github.com/Zaneris/passenger",
+      "link": "",
+      "metric": {
+        "stars": 521,
+        "total": 1756
+      },
+      "heat": 0.199,
+      "publishedAt": "2026-12-16T15:47:40.791Z"
     },
     {
       "id": "hf:paper:2612.22942",
@@ -338,25 +355,8 @@
         "up": 34,
         "comments": 1
       },
-      "heat": 0.2,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "github:zaneris/passenger",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Zaneris/passenger：An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "titleZh": "Passenger：集成MCP服务器的开源C#开发环境",
-      "why": "这款跨平台IDE内置了MCP服务器，为编码智能体提供了更好的交互支持。",
-      "url": "https://github.com/Zaneris/passenger",
-      "link": "",
-      "metric": {
-        "stars": 521,
-        "total": 1737
-      },
       "heat": 0.199,
-      "publishedAt": "2026-12-16T15:17:39.663Z"
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "v2ex:1265132",
@@ -388,7 +388,7 @@
         "up": 33,
         "comments": 1
       },
-      "heat": 0.194,
+      "heat": 0.193,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -440,6 +440,23 @@
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
+      "id": "hn:50916885",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "titleZh": "DeepSeek Flash 在代码智能体评估中表现大幅提升",
+      "why": "该模型在最新编程能力测试中取得显著进步，引发开发者关注。",
+      "url": "https://news.ycombinator.com/item?id=50916885",
+      "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "metric": {
+        "up": 101,
+        "comments": 52
+      },
+      "heat": 0.175,
+      "publishedAt": "2026-12-16T09:15:56.000Z"
+    },
+    {
       "id": "hf:paper:2612.24800",
       "src": "hf",
       "source": "Hugging Face",
@@ -453,25 +470,8 @@
         "up": 30,
         "comments": 2
       },
-      "heat": 0.176,
+      "heat": 0.175,
       "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50916885",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "titleZh": "DeepSeek Flash 在代码智能体评估中表现大幅提升",
-      "why": "该模型在最新编程能力测试中取得显著进步，引发开发者关注。",
-      "url": "https://news.ycombinator.com/item?id=50916885",
-      "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-      "metric": {
-        "up": 97,
-        "comments": 50
-      },
-      "heat": 0.172,
-      "publishedAt": "2026-12-16T09:15:56.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -487,7 +487,7 @@
         "likes": 1262,
         "trend": 885
       },
-      "heat": 0.13,
+      "heat": 0.129,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -504,7 +504,7 @@
         "up": 19,
         "comments": 2
       },
-      "heat": 0.112,
+      "heat": 0.111,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -521,7 +521,7 @@
         "up": 18,
         "comments": 1
       },
-      "heat": 0.106,
+      "heat": 0.105,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -535,11 +535,27 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 930,
-        "trend": 708
+        "likes": 931,
+        "trend": 709
       },
       "heat": 0.104,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "v2ex:1265008",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Skydive 和我昨天做的「知了」功能类似啊，我去，我的还便宜。",
+      "titleZh": "开源桌面AI工具desktop-ai分享",
+      "why": "开发者分享其自研的桌面AI工具，因与竞品功能相似且性价比更高引发讨论。",
+      "url": "https://www.v2ex.com/t/1265008",
+      "link": "",
+      "metric": {
+        "comments": 9
+      },
+      "heat": 0.085,
+      "publishedAt": "2026-12-15T14:27:46.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -552,10 +568,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1623,
-        "trend": 501
+        "likes": 1622,
+        "trend": 487
       },
-      "heat": 0.074,
+      "heat": 0.071,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -572,7 +588,7 @@
         "up": 12,
         "comments": 1
       },
-      "heat": 0.071,
+      "heat": 0.07,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -587,10 +603,10 @@
       "link": "",
       "metric": {
         "stars": 170,
-        "total": 10749
+        "total": 10759
       },
       "heat": 0.065,
-      "publishedAt": "2026-12-16T15:17:39.663Z"
+      "publishedAt": "2026-12-16T15:47:40.791Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -604,27 +620,10 @@
       "link": "",
       "metric": {
         "stars": 160,
-        "total": 70872
+        "total": 70892
       },
       "heat": 0.061,
-      "publishedAt": "2026-12-16T15:17:39.663Z"
-    },
-    {
-      "id": "hn:50906326",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "titleZh": "HarnessKG：大模型上下文工程的新型超图记忆架构",
-      "why": "研究人员提出通过超图结构增强大模型的长期记忆能力，优化上下文处理效率。",
-      "url": "https://news.ycombinator.com/item?id=50906326",
-      "link": "https://arxiv.org/abs/2612.19018",
-      "metric": {
-        "up": 57,
-        "comments": 3
-      },
-      "heat": 0.055,
-      "publishedAt": "2026-12-15T15:44:26.000Z"
+      "publishedAt": "2026-12-16T15:47:40.791Z"
     },
     {
       "id": "hn:50907830",
@@ -637,7 +636,7 @@
       "url": "https://news.ycombinator.com/item?id=50907830",
       "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "metric": {
-        "up": 45,
+        "up": 46,
         "comments": 9
       },
       "heat": 0.055,
@@ -654,7 +653,7 @@
       "url": "https://news.ycombinator.com/item?id=50914919",
       "link": "https://github.com/yazinsai/localgpt",
       "metric": {
-        "up": 32,
+        "up": 33,
         "comments": 12
       },
       "heat": 0.049,
@@ -675,22 +674,6 @@
       },
       "heat": 0.047,
       "publishedAt": "2026-12-16T05:34:19.000Z"
-    },
-    {
-      "id": "v2ex:1265296",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "ChatGPT 和 Codex 额度合并，有受益人吗？",
-      "titleZh": "ChatGPT与Codex额度合并引发社区热议",
-      "why": "用户讨论OpenAI调整额度策略的影响，对合并后的使用体验褒贬不一。",
-      "url": "https://www.v2ex.com/t/1265296",
-      "link": "",
-      "metric": {
-        "comments": 1
-      },
-      "heat": 0.009,
-      "publishedAt": "2026-12-16T14:12:59.000Z"
     }
   ],
   "homeCount": 5
