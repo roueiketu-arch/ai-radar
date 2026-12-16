@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:17:38.985Z",
+  "updatedAt": "2026-12-16T22:39:22.698Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=50917761",
       "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "metric": {
-        "up": 556,
+        "up": 557,
         "comments": 335
       },
       "heat": 1,
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2615,
-        "total": 17795
+        "total": 17815
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T22:17:38.985Z"
+      "publishedAt": "2026-12-16T22:39:22.698Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3224,
-        "trend": 2738
+        "likes": 3231,
+        "trend": 2742
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=50921547",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 587,
-        "comments": 279
+        "up": 596,
+        "comments": 284
       },
-      "heat": 0.934,
+      "heat": 0.949,
       "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
@@ -98,10 +98,10 @@
       "url": "https://news.ycombinator.com/item?id=50914441",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "metric": {
-        "up": 493,
+        "up": 496,
         "comments": 285
       },
-      "heat": 0.867,
+      "heat": 0.869,
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
@@ -116,27 +116,10 @@
       "link": "",
       "metric": {
         "stars": 2126,
-        "total": 108458
+        "total": 108477
       },
       "heat": 0.813,
-      "publishedAt": "2026-12-16T22:17:38.985Z"
-    },
-    {
-      "id": "hn:50921426",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
-      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
-      "url": "https://news.ycombinator.com/item?id=50921426",
-      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "metric": {
-        "up": 505,
-        "comments": 207
-      },
-      "heat": 0.75,
-      "publishedAt": "2026-12-16T15:54:59.000Z"
+      "publishedAt": "2026-12-16T22:39:22.698Z"
     },
     {
       "id": "hn:50921788",
@@ -149,11 +132,28 @@
       "url": "https://news.ycombinator.com/item?id=50921788",
       "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 355,
-        "comments": 282
+        "up": 363,
+        "comments": 284
       },
-      "heat": 0.75,
+      "heat": 0.759,
       "publishedAt": "2026-12-16T16:22:03.000Z"
+    },
+    {
+      "id": "hn:50921426",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
+      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
+      "url": "https://news.ycombinator.com/item?id=50921426",
+      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "metric": {
+        "up": 516,
+        "comments": 207
+      },
+      "heat": 0.758,
+      "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -166,8 +166,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10148,
-        "trend": 1610
+        "likes": 10155,
+        "trend": 1612
       },
       "heat": 0.588,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -183,10 +183,27 @@
       "url": "https://huggingface.co/papers/2612.11004",
       "link": "",
       "metric": {
-        "up": 39,
+        "up": 40,
         "comments": 1
       },
-      "heat": 0.57,
+      "heat": 0.584,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.24800",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "titleZh": "Sage Evolve：解决大模型训练中过拟合与基准测试饱和问题",
+      "why": "提出了一种双循环架构，通过动态能力观察而非静态基准测试来驱动模型自我进化。",
+      "url": "https://huggingface.co/papers/2612.24800",
+      "link": "",
+      "metric": {
+        "up": 35,
+        "comments": 3
+      },
+      "heat": 0.511,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -201,27 +218,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349509
+        "total": 349516
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-16T22:17:38.985Z"
-    },
-    {
-      "id": "hf:paper:2612.24800",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
-      "titleZh": "Sage Evolve：解决大模型训练中过拟合与基准测试饱和问题",
-      "why": "提出了一种双循环架构，通过动态能力观察而非静态基准测试来驱动模型自我进化。",
-      "url": "https://huggingface.co/papers/2612.24800",
-      "link": "",
-      "metric": {
-        "up": 33,
-        "comments": 3
-      },
-      "heat": 0.482,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
+      "publishedAt": "2026-12-16T22:39:22.698Z"
     },
     {
       "id": "hn:50921838",
@@ -235,9 +235,9 @@
       "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "metric": {
         "up": 182,
-        "comments": 173
+        "comments": 179
       },
-      "heat": 0.431,
+      "heat": 0.44,
       "publishedAt": "2026-12-16T16:24:50.000Z"
     },
     {
@@ -252,10 +252,10 @@
       "link": "",
       "metric": {
         "stars": 899,
-        "total": 71200
+        "total": 71207
       },
       "heat": 0.344,
-      "publishedAt": "2026-12-16T22:17:38.985Z"
+      "publishedAt": "2026-12-16T22:39:22.698Z"
     },
     {
       "id": "hn:50913660",
@@ -269,9 +269,9 @@
       "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "metric": {
         "up": 190,
-        "comments": 99
+        "comments": 100
       },
-      "heat": 0.316,
+      "heat": 0.318,
       "publishedAt": "2026-12-16T01:42:12.000Z"
     },
     {
@@ -285,11 +285,28 @@
       "url": "https://huggingface.co/papers/2612.23625",
       "link": "",
       "metric": {
-        "up": 20,
+        "up": 21,
         "comments": 1
       },
-      "heat": 0.292,
+      "heat": 0.306,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50922254",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "titleZh": "DeepSeek Flash 在编码基准测试中超越 Sonnet 和 GPT-6",
+      "why": "网友热议 DeepSeek Flash 模型在编程任务中的性能表现超越了主流竞品。",
+      "url": "https://news.ycombinator.com/item?id=50922254",
+      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "metric": {
+        "up": 194,
+        "comments": 80
+      },
+      "heat": 0.289,
+      "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
       "id": "hn:50913292",
@@ -303,44 +320,10 @@
       "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "metric": {
         "up": 93,
-        "comments": 129
+        "comments": 130
       },
-      "heat": 0.286,
+      "heat": 0.288,
       "publishedAt": "2026-12-16T01:02:34.000Z"
-    },
-    {
-      "id": "hn:50922254",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "titleZh": "DeepSeek Flash 在编码基准测试中超越 Sonnet 和 GPT-6",
-      "why": "网友热议 DeepSeek Flash 模型在编程任务中的性能表现超越了主流竞品。",
-      "url": "https://news.ycombinator.com/item?id=50922254",
-      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "metric": {
-        "up": 193,
-        "comments": 78
-      },
-      "heat": 0.285,
-      "publishedAt": "2026-12-16T16:53:55.000Z"
-    },
-    {
-      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "Ideogram-4.6-dev 发布",
-      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "link": "",
-      "metric": {
-        "likes": 1292,
-        "trend": 724
-      },
-      "heat": 0.264,
-      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -353,11 +336,28 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 959,
-        "trend": 723
+        "likes": 963,
+        "trend": 725
       },
       "heat": 0.264,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "link": "",
+      "metric": {
+        "likes": 1295,
+        "trend": 720
+      },
+      "heat": 0.263,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "v2ex:1265213",
@@ -387,10 +387,44 @@
       "link": "",
       "metric": {
         "stars": 621,
-        "total": 10014
+        "total": 10020
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-16T22:17:38.985Z"
+      "publishedAt": "2026-12-16T22:39:22.698Z"
+    },
+    {
+      "id": "hn:50925298",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "titleZh": "Google Gemini Live 与 Duplex 体验讨论",
+      "why": "网友热议 Gemini 语音功能的实时交互能力及其在实际应用中的表现。",
+      "url": "https://news.ycombinator.com/item?id=50925298",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "metric": {
+        "up": 157,
+        "comments": 60
+      },
+      "heat": 0.226,
+      "publishedAt": "2026-12-16T20:07:25.000Z"
+    },
+    {
+      "id": "hf:paper:2612.24999",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+      "titleZh": "灵巧手操作的层级策略学习综述",
+      "why": "探讨具身智能中灵巧手操作的核心技术与未来发展趋势。",
+      "url": "https://huggingface.co/papers/2612.24999",
+      "link": "",
+      "metric": {
+        "up": 14,
+        "comments": 1
+      },
+      "heat": 0.204,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "github:zaneris/passenger",
@@ -404,10 +438,10 @@
       "link": "",
       "metric": {
         "stars": 521,
-        "total": 1858
+        "total": 1862
       },
       "heat": 0.199,
-      "publishedAt": "2026-12-16T22:17:38.985Z"
+      "publishedAt": "2026-12-16T22:39:22.698Z"
     },
     {
       "id": "v2ex:1265240",
@@ -442,23 +476,6 @@
       "publishedAt": "2026-12-16T04:38:21.000Z"
     },
     {
-      "id": "hn:50925298",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "titleZh": "Google Gemini Live 与 Duplex 体验讨论",
-      "why": "网友热议 Gemini 语音功能的实时交互能力及其在实际应用中的表现。",
-      "url": "https://news.ycombinator.com/item?id=50925298",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "metric": {
-        "up": 143,
-        "comments": 48
-      },
-      "heat": 0.195,
-      "publishedAt": "2026-12-16T20:07:25.000Z"
-    },
-    {
       "id": "hn:50916885",
       "src": "hn",
       "source": "Hacker News",
@@ -469,28 +486,11 @@
       "url": "https://news.ycombinator.com/item?id=50916885",
       "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
       "metric": {
-        "up": 113,
+        "up": 114,
         "comments": 62
       },
-      "heat": 0.193,
+      "heat": 0.194,
       "publishedAt": "2026-12-16T09:15:56.000Z"
-    },
-    {
-      "id": "hf:paper:2612.24999",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-      "titleZh": "灵巧手操作的层级策略学习综述",
-      "why": "探讨具身智能中灵巧手操作的核心技术与未来发展趋势。",
-      "url": "https://huggingface.co/papers/2612.24999",
-      "link": "",
-      "metric": {
-        "up": 13,
-        "comments": 1
-      },
-      "heat": 0.19,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "v2ex:1265143",
@@ -519,10 +519,10 @@
       "url": "https://news.ycombinator.com/item?id=50922761",
       "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
       "metric": {
-        "up": 118,
-        "comments": 55
+        "up": 119,
+        "comments": 56
       },
-      "heat": 0.186,
+      "heat": 0.188,
       "publishedAt": "2026-12-16T17:29:10.000Z"
     },
     {
@@ -542,23 +542,6 @@
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
-      "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ukisai/Swift-Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "Swift-Qwen4-35B-A3B 模型",
-      "why": "基于 Qwen 架构构建的多模态语言模型。",
-      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 617,
-        "trend": 458
-      },
-      "heat": 0.167,
-      "publishedAt": "2026-12-07T18:55:29.000Z"
-    },
-    {
       "id": "hf:paper:2612.24835",
       "src": "hf",
       "source": "Hugging Face",
@@ -569,11 +552,28 @@
       "url": "https://huggingface.co/papers/2612.24835",
       "link": "",
       "metric": {
-        "up": 11,
+        "up": 12,
         "comments": 1
       },
-      "heat": 0.161,
+      "heat": 0.175,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ukisai/Swift-Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "Swift-Qwen4-35B-A3B 模型",
+      "why": "基于 Qwen 架构构建的多模态语言模型。",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 619,
+        "trend": 458
+      },
+      "heat": 0.167,
+      "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
       "id": "hf:paper:2612.24502",
@@ -603,10 +603,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1639,
-        "trend": 393
+        "likes": 1641,
+        "trend": 387
       },
-      "heat": 0.144,
+      "heat": 0.141,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -620,7 +620,7 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 556,
+        "likes": 557,
         "trend": 362
       },
       "heat": 0.132,
@@ -637,25 +637,25 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 490,
-        "trend": 335
+        "likes": 492,
+        "trend": 336
       },
-      "heat": 0.122,
+      "heat": 0.123,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
-      "id": "hf:paper:2612.24271",
+      "id": "hf:paper:2612.24625",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
-      "titleZh": "World-Action Models：改进机器人操作的视觉预测新方法",
-      "why": "研究者通过对齐语义或几何特征，解决世界模型在机器人控制中视觉干扰大的问题。",
-      "url": "https://huggingface.co/papers/2612.24271",
+      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+      "titleZh": "CertMem：提升AI智能体长期记忆的可靠性",
+      "why": "研究者提出新方法解决智能体在记忆冲突时的选择问题，提升长期交互稳定性。",
+      "url": "https://huggingface.co/papers/2612.24625",
       "link": "",
       "metric": {
         "up": 8,
-        "comments": 1
+        "comments": 2
       },
       "heat": 0.117,
       "publishedAt": "2026-12-14T19:00:00.000Z"
@@ -688,10 +688,10 @@
       "link": "",
       "metric": {
         "stars": 170,
-        "total": 10864
+        "total": 10868
       },
       "heat": 0.065,
-      "publishedAt": "2026-12-16T22:17:38.985Z"
+      "publishedAt": "2026-12-16T22:39:22.698Z"
     }
   ],
   "homeCount": 5
