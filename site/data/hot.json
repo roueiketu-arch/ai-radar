@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T07:17:42.218Z",
+  "updatedAt": "2026-12-16T07:47:40.179Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 15
+      "count": 14
     },
     "v2ex": {
       "ok": true,
-      "count": 18
+      "count": 17
     },
     "github": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=50905666",
       "link": "https://go.dev/blog/llm-era",
       "metric": {
-        "up": 400,
+        "up": 408,
         "comments": 139
       },
       "heat": 1,
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3193,
-        "total": 107355
+        "total": 107419
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T07:17:42.218Z"
+      "publishedAt": "2026-12-16T07:47:40.179Z"
     },
     {
       "id": "hf:paper:2612.22573",
@@ -64,28 +64,11 @@
       "url": "https://huggingface.co/papers/2612.22573",
       "link": "",
       "metric": {
-        "up": 65,
+        "up": 80,
         "comments": 1
       },
       "heat": 1,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
-      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 2965,
-        "trend": 2552
-      },
-      "heat": 0.982,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hn:50911359",
@@ -98,11 +81,45 @@
       "url": "https://news.ycombinator.com/item?id=50911359",
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "metric": {
-        "up": 188,
-        "comments": 233
+        "up": 199,
+        "comments": 241
       },
-      "heat": 0.965,
+      "heat": 0.993,
       "publishedAt": "2026-12-15T21:57:34.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
+      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 2978,
+        "trend": 2562
+      },
+      "heat": 0.801,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "hn:50906767",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "titleZh": "Anthropic 与 OpenAI SDK 导致 Go 二进制文件暴增 75M…",
+      "why": "开发者讨论 AI 开发工具包在 Go 语言中引发的体积膨胀问题。",
+      "url": "https://news.ycombinator.com/item?id=50906767",
+      "link": "https://jo3-l.dev/posts/chonky-sdk/",
+      "metric": {
+        "up": 207,
+        "comments": 114
+      },
+      "heat": 0.634,
+      "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
       "id": "hf:paper:2612.22951",
@@ -115,10 +132,10 @@
       "url": "https://huggingface.co/papers/2612.22951",
       "link": "",
       "metric": {
-        "up": 47,
+        "up": 50,
         "comments": 2
       },
-      "heat": 0.723,
+      "heat": 0.625,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -132,10 +149,10 @@
       "url": "https://huggingface.co/papers/2612.22396",
       "link": "",
       "metric": {
-        "up": 45,
+        "up": 46,
         "comments": 2
       },
-      "heat": 0.692,
+      "heat": 0.575,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -149,10 +166,10 @@
       "url": "https://huggingface.co/papers/2612.21728",
       "link": "",
       "metric": {
-        "up": 45,
+        "up": 46,
         "comments": 2
       },
-      "heat": 0.692,
+      "heat": 0.575,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -166,28 +183,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9998,
-        "trend": 1714
+        "likes": 10008,
+        "trend": 1709
       },
-      "heat": 0.659,
+      "heat": 0.534,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hn:50906767",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "titleZh": "Anthropic 与 OpenAI SDK 导致 Go 二进制文件暴增 75M…",
-      "why": "开发者讨论 AI 开发工具包在 Go 语言中引发的体积膨胀问题。",
-      "url": "https://news.ycombinator.com/item?id=50906767",
-      "link": "https://jo3-l.dev/posts/chonky-sdk/",
-      "metric": {
-        "up": 201,
-        "comments": 114
-      },
-      "heat": 0.633,
-      "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -201,10 +201,27 @@
       "link": "",
       "metric": {
         "stars": 1685,
-        "total": 16726
+        "total": 16789
       },
       "heat": 0.528,
-      "publishedAt": "2026-12-16T07:17:42.218Z"
+      "publishedAt": "2026-12-16T07:47:40.179Z"
+    },
+    {
+      "id": "hn:50914441",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "titleZh": "AI攻击工具正在加速暴露技术债",
+      "why": "讨论AI辅助开发工具引发的安全性与技术债务遗留问题。",
+      "url": "https://news.ycombinator.com/item?id=50914441",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "metric": {
+        "up": 158,
+        "comments": 98
+      },
+      "heat": 0.516,
+      "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
       "id": "hn:50906936",
@@ -220,7 +237,7 @@
         "up": 148,
         "comments": 102
       },
-      "heat": 0.519,
+      "heat": 0.513,
       "publishedAt": "2026-12-15T16:30:49.000Z"
     },
     {
@@ -237,7 +254,7 @@
         "up": 32,
         "comments": 1
       },
-      "heat": 0.492,
+      "heat": 0.4,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -254,25 +271,8 @@
         "up": 31,
         "comments": 1
       },
-      "heat": 0.477,
+      "heat": 0.388,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50914441",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "titleZh": "AI攻击工具正在加速暴露技术债",
-      "why": "讨论AI辅助开发工具引发的安全性与技术债务遗留问题。",
-      "url": "https://news.ycombinator.com/item?id=50914441",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "metric": {
-        "up": 139,
-        "comments": 90
-      },
-      "heat": 0.471,
-      "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
       "id": "hf:paper:2612.21257",
@@ -288,7 +288,7 @@
         "up": 26,
         "comments": 1
       },
-      "heat": 0.4,
+      "heat": 0.325,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -305,8 +305,76 @@
         "up": 25,
         "comments": 1
       },
-      "heat": 0.385,
+      "heat": 0.313,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "github:mksglu/context-mode",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "mksglu/context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "titleZh": "开源插件context-mode：极大减少AI编程代理的上下文占用",
+      "why": "针对AI编程代理的痛点提供优化方案，有效降低上下文开销。",
+      "url": "https://github.com/mksglu/context-mode",
+      "link": "",
+      "metric": {
+        "stars": 968,
+        "total": 41423
+      },
+      "heat": 0.303,
+      "publishedAt": "2026-12-16T07:47:40.179Z"
+    },
+    {
+      "id": "hn:50905922",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Browser in the Agent API",
+      "titleZh": "Perplexity推出Agent API，意在打造AI时代的浏览器",
+      "why": "网友讨论Perplexity如何通过API接口深度集成，改变用户与浏览器交互的模式。",
+      "url": "https://news.ycombinator.com/item?id=50905922",
+      "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "metric": {
+        "up": 91,
+        "comments": 57
+      },
+      "heat": 0.299,
+      "publishedAt": "2026-12-15T15:13:59.000Z"
+    },
+    {
+      "id": "github:mattpocock/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
+      "titleZh": "Skills：专为 AI Agent 设计的技能库",
+      "why": "开发者分享了一套为 AI 代理设计的工具集，旨在提升代理执行复杂工程任务的效率。",
+      "url": "https://github.com/mattpocock/skills",
+      "link": "",
+      "metric": {
+        "stars": 953,
+        "total": 348717
+      },
+      "heat": 0.298,
+      "publishedAt": "2026-12-16T07:47:40.179Z"
+    },
+    {
+      "id": "hn:50913660",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Way faster lossless compression with LLMs",
+      "titleZh": "利用 LLM 实现更快的无损压缩",
+      "why": "网友探讨利用大模型的预测能力，大幅提升数据压缩速度和效率。",
+      "url": "https://news.ycombinator.com/item?id=50913660",
+      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "metric": {
+        "up": 114,
+        "comments": 40
+      },
+      "heat": 0.283,
+      "publishedAt": "2026-12-16T01:42:12.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -319,10 +387,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1239,
-        "trend": 869
+        "likes": 1240,
+        "trend": 870
       },
-      "heat": 0.334,
+      "heat": 0.272,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -339,59 +407,25 @@
         "up": 20,
         "comments": 2
       },
-      "heat": 0.308,
+      "heat": 0.25,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
-      "id": "github:mksglu/context-mode",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mksglu/context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "titleZh": "开源插件context-mode：极大减少AI编程代理的上下文占用",
-      "why": "针对AI编程代理的痛点提供优化方案，有效降低上下文开销。",
-      "url": "https://github.com/mksglu/context-mode",
-      "link": "",
-      "metric": {
-        "stars": 968,
-        "total": 41405
-      },
-      "heat": 0.303,
-      "publishedAt": "2026-12-16T07:17:42.218Z"
-    },
-    {
-      "id": "hn:50905922",
+      "id": "hn:50913292",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Browser in the Agent API",
-      "titleZh": "Perplexity推出Agent API，意在打造AI时代的浏览器",
-      "why": "网友讨论Perplexity如何通过API接口深度集成，改变用户与浏览器交互的模式。",
-      "url": "https://news.ycombinator.com/item?id=50905922",
-      "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "titleZh": "AI 真的具备创造性吗？科学家通过“模拟宇宙”实验得出结论",
+      "why": "科学家通过让大模型处理虚构世界信息，探讨AI是否具备真正的创造性推理能力。",
+      "url": "https://news.ycombinator.com/item?id=50913292",
+      "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "metric": {
-        "up": 91,
-        "comments": 57
+        "up": 52,
+        "comments": 52
       },
-      "heat": 0.302,
-      "publishedAt": "2026-12-15T15:13:59.000Z"
-    },
-    {
-      "id": "github:mattpocock/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
-      "titleZh": "Skills：专为 AI Agent 设计的技能库",
-      "why": "开发者分享了一套为 AI 代理设计的工具集，旨在提升代理执行复杂工程任务的效率。",
-      "url": "https://github.com/mattpocock/skills",
-      "link": "",
-      "metric": {
-        "stars": 953,
-        "total": 348673
-      },
-      "heat": 0.298,
-      "publishedAt": "2026-12-16T07:17:42.218Z"
+      "heat": 0.227,
+      "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -404,28 +438,28 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 899,
-        "trend": 680
+        "likes": 901,
+        "trend": 682
       },
-      "heat": 0.262,
+      "heat": 0.213,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
-      "id": "hn:50913660",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Way faster lossless compression with LLMs",
-      "titleZh": "利用 LLM 实现更快的无损压缩",
-      "why": "网友探讨利用大模型的预测能力，大幅提升数据压缩速度和效率。",
-      "url": "https://news.ycombinator.com/item?id=50913660",
-      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "id": "github:nousresearch/hermes-agent",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NousResearch/hermes-agent：The agent that grows with you",
+      "titleZh": "NousResearch开源hermes-agent",
+      "why": "知名模型厂商发布的可持续成长AI代理框架。",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "link": "",
       "metric": {
-        "up": 107,
-        "comments": 35
+        "stars": 672,
+        "total": 273228
       },
-      "heat": 0.261,
-      "publishedAt": "2026-12-16T01:42:12.000Z"
+      "heat": 0.21,
+      "publishedAt": "2026-12-16T07:47:40.179Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -441,59 +475,8 @@
         "likes": 1610,
         "trend": 632
       },
-      "heat": 0.243,
+      "heat": 0.198,
       "publishedAt": "2026-12-08T01:40:01.000Z"
-    },
-    {
-      "id": "hn:50913292",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-      "titleZh": "AI 真的具备创造性吗？科学家通过“模拟宇宙”实验得出结论",
-      "why": "科学家通过让大模型处理虚构世界信息，探讨AI是否具备真正的创造性推理能力。",
-      "url": "https://news.ycombinator.com/item?id=50913292",
-      "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-      "metric": {
-        "up": 50,
-        "comments": 48
-      },
-      "heat": 0.215,
-      "publishedAt": "2026-12-16T01:02:34.000Z"
-    },
-    {
-      "id": "github:nousresearch/hermes-agent",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NousResearch/hermes-agent：The agent that grows with you",
-      "titleZh": "NousResearch开源hermes-agent",
-      "why": "知名模型厂商发布的可持续成长AI代理框架。",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "link": "",
-      "metric": {
-        "stars": 672,
-        "total": 273209
-      },
-      "heat": 0.21,
-      "publishedAt": "2026-12-16T07:17:42.218Z"
-    },
-    {
-      "id": "hf:paper:2612.24999",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-      "titleZh": "灵巧手操作的层级策略学习综述",
-      "why": "探讨具身智能中灵巧手操作的核心技术与未来发展趋势。",
-      "url": "https://huggingface.co/papers/2612.24999",
-      "link": "",
-      "metric": {
-        "up": 12,
-        "comments": 1
-      },
-      "heat": 0.185,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -507,10 +490,10 @@
       "link": "",
       "metric": {
         "stars": 588,
-        "total": 338753
+        "total": 338781
       },
       "heat": 0.184,
-      "publishedAt": "2026-12-16T07:17:42.218Z"
+      "publishedAt": "2026-12-16T07:47:40.179Z"
     },
     {
       "id": "hn:50903238",
@@ -526,8 +509,25 @@
         "up": 41,
         "comments": 31
       },
-      "heat": 0.152,
+      "heat": 0.15,
       "publishedAt": "2026-12-15T10:40:41.000Z"
+    },
+    {
+      "id": "hf:paper:2612.23625",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Finding scientific opportunities for artificial intelligence",
+      "titleZh": "新工具AI Science Navigator助力发现科研机会",
+      "why": "研究人员开发了AI Science Navigator，旨在通过分析文献自动发掘科研课题。",
+      "url": "https://huggingface.co/papers/2612.23625",
+      "link": "",
+      "metric": {
+        "up": 12,
+        "comments": 1
+      },
+      "heat": 0.15,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "v2ex:1265132",
@@ -540,9 +540,9 @@
       "url": "https://www.v2ex.com/t/1265132",
       "link": "",
       "metric": {
-        "comments": 13
+        "comments": 14
       },
-      "heat": 0.148,
+      "heat": 0.149,
       "publishedAt": "2026-12-16T04:38:21.000Z"
     },
     {
@@ -558,7 +558,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.148,
+      "heat": 0.138,
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
@@ -574,7 +574,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.114,
+      "heat": 0.106,
       "publishedAt": "2026-12-15T07:41:10.000Z"
     },
     {
@@ -588,7 +588,7 @@
       "url": "https://news.ycombinator.com/item?id=50906326",
       "link": "https://arxiv.org/abs/2612.19018",
       "metric": {
-        "up": 53,
+        "up": 54,
         "comments": 3
       },
       "heat": 0.087,
@@ -608,8 +608,41 @@
         "up": 43,
         "comments": 8
       },
-      "heat": 0.087,
+      "heat": 0.086,
       "publishedAt": "2026-12-15T17:29:55.000Z"
+    },
+    {
+      "id": "v2ex:1265143",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "DSH 配 DeepSeek V4.1 Flash 1214 我看评分挺高 有人用了吗 体验如何？",
+      "titleZh": "DeepSeek V4.1 Flash 搭配 DSH 体验如何？",
+      "why": "用户讨论 DeepSeek 最新模型的性能表现及测评反馈。",
+      "url": "https://www.v2ex.com/t/1265143",
+      "link": "",
+      "metric": {
+        "comments": 8
+      },
+      "heat": 0.085,
+      "publishedAt": "2026-12-16T05:42:30.000Z"
+    },
+    {
+      "id": "hn:50902486",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Evidence from Scaling Agents at Anthropic",
+      "titleZh": "Anthropic：探究AI智能体扩展规模的证据",
+      "why": "Anthropic分享了关于智能体规模化运行的最新研究发现与实践洞察。",
+      "url": "https://news.ycombinator.com/item?id=50902486",
+      "link": "https://www.anthropic.com/institute/scaling-agents",
+      "metric": {
+        "up": 34,
+        "comments": 9
+      },
+      "heat": 0.076,
+      "publishedAt": "2026-12-15T08:52:19.000Z"
     },
     {
       "id": "v2ex:1265008",
@@ -624,41 +657,8 @@
       "metric": {
         "comments": 7
       },
-      "heat": 0.08,
-      "publishedAt": "2026-12-15T14:27:46.000Z"
-    },
-    {
-      "id": "hn:50902486",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Evidence from Scaling Agents at Anthropic",
-      "titleZh": "Anthropic：探究AI智能体扩展规模的证据",
-      "why": "Anthropic分享了关于智能体规模化运行的最新研究发现与实践洞察。",
-      "url": "https://news.ycombinator.com/item?id=50902486",
-      "link": "https://www.anthropic.com/institute/scaling-agents",
-      "metric": {
-        "up": 34,
-        "comments": 8
-      },
       "heat": 0.074,
-      "publishedAt": "2026-12-15T08:52:19.000Z"
-    },
-    {
-      "id": "v2ex:1265143",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "DSH 配 DeepSeek V4.1 Flash 1214 我看评分挺高 有人用了吗 体验如何？",
-      "titleZh": "DeepSeek V4.1 Flash 搭配 DSH 体验如何？",
-      "why": "用户讨论 DeepSeek 最新模型的性能表现及测评反馈。",
-      "url": "https://www.v2ex.com/t/1265143",
-      "link": "",
-      "metric": {
-        "comments": 6
-      },
-      "heat": 0.068,
-      "publishedAt": "2026-12-16T05:42:30.000Z"
+      "publishedAt": "2026-12-15T14:27:46.000Z"
     },
     {
       "id": "v2ex:1265140",
@@ -673,7 +673,7 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.057,
+      "heat": 0.053,
       "publishedAt": "2026-12-16T05:34:19.000Z"
     },
     {
@@ -689,7 +689,7 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.057,
+      "heat": 0.053,
       "publishedAt": "2026-12-15T09:34:15.000Z"
     }
   ],
