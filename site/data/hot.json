@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:47:42.615Z",
+  "updatedAt": "2026-12-16T13:17:40.143Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 20
+      "count": 21
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50911359",
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "metric": {
-        "up": 296,
-        "comments": 332
+        "up": 303,
+        "comments": 338
       },
       "heat": 1,
       "publishedAt": "2026-12-15T21:57:34.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2615,
-        "total": 17232
+        "total": 17253
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T12:47:42.615Z"
+      "publishedAt": "2026-12-16T13:17:40.143Z"
     },
     {
       "id": "hf:paper:2612.22573",
@@ -64,7 +64,7 @@
       "url": "https://huggingface.co/papers/2612.22573",
       "link": "",
       "metric": {
-        "up": 151,
+        "up": 157,
         "comments": 1
       },
       "heat": 1,
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=50905666",
       "link": "https://go.dev/blog/llm-era",
       "metric": {
-        "up": 458,
-        "comments": 164
+        "up": 462,
+        "comments": 167
       },
-      "heat": 0.819,
+      "heat": 0.813,
       "publishedAt": "2026-12-15T14:53:47.000Z"
     },
     {
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 2126,
-        "total": 107849
+        "total": 107875
       },
       "heat": 0.813,
-      "publishedAt": "2026-12-16T12:47:42.615Z"
+      "publishedAt": "2026-12-16T13:17:40.143Z"
     },
     {
       "id": "hn:50914441",
@@ -115,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=50914441",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "metric": {
-        "up": 281,
-        "comments": 195
+        "up": 297,
+        "comments": 201
       },
-      "heat": 0.699,
+      "heat": 0.714,
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "url": "https://news.ycombinator.com/item?id=50917761",
       "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "metric": {
-        "up": 250,
-        "comments": 150
+        "up": 329,
+        "comments": 184
       },
-      "heat": 0.573,
+      "heat": 0.712,
       "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
@@ -150,10 +150,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349025
+        "total": 349059
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-16T12:47:42.615Z"
+      "publishedAt": "2026-12-16T13:17:40.143Z"
     },
     {
       "id": "hn:50906767",
@@ -166,28 +166,11 @@
       "url": "https://news.ycombinator.com/item?id=50906767",
       "link": "https://jo3-l.dev/posts/chonky-sdk/",
       "metric": {
-        "up": 231,
+        "up": 232,
         "comments": 121
       },
-      "heat": 0.493,
+      "heat": 0.484,
       "publishedAt": "2026-12-15T16:19:24.000Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
-      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 3072,
-        "trend": 2633
-      },
-      "heat": 0.436,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hf:paper:2612.22396",
@@ -200,11 +183,28 @@
       "url": "https://huggingface.co/papers/2612.22396",
       "link": "",
       "metric": {
-        "up": 63,
+        "up": 66,
         "comments": 2
       },
-      "heat": 0.417,
+      "heat": 0.42,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
+      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 3082,
+        "trend": 2637
+      },
+      "heat": 0.42,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hn:50906936",
@@ -217,10 +217,10 @@
       "url": "https://news.ycombinator.com/item?id=50906936",
       "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "metric": {
-        "up": 152,
-        "comments": 104
+        "up": 153,
+        "comments": 105
       },
-      "heat": 0.375,
+      "heat": 0.371,
       "publishedAt": "2026-12-15T16:30:49.000Z"
     },
     {
@@ -237,7 +237,7 @@
         "up": 54,
         "comments": 2
       },
-      "heat": 0.358,
+      "heat": 0.344,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -251,28 +251,11 @@
       "url": "https://news.ycombinator.com/item?id=50913660",
       "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "metric": {
-        "up": 153,
+        "up": 156,
         "comments": 76
       },
-      "heat": 0.318,
+      "heat": 0.315,
       "publishedAt": "2026-12-16T01:42:12.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 10051,
-        "trend": 1673
-      },
-      "heat": 0.277,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hn:50913292",
@@ -286,10 +269,44 @@
       "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "metric": {
         "up": 79,
-        "comments": 89
+        "comments": 93
       },
-      "heat": 0.268,
+      "heat": 0.271,
       "publishedAt": "2026-12-16T01:02:34.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 10056,
+        "trend": 1667
+      },
+      "heat": 0.265,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "github:openai/plugins",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "openai/plugins：OpenAI Plugins",
+      "titleZh": "OpenAI Plugins：OpenAI 官方插件协议库",
+      "why": "这是 OpenAI 早期开放的插件系统仓库，目前常被作为开发 AI 扩展能力的学习参考。",
+      "url": "https://github.com/openai/plugins",
+      "link": "",
+      "metric": {
+        "stars": 621,
+        "total": 9557
+      },
+      "heat": 0.237,
+      "publishedAt": "2026-12-16T13:17:40.143Z"
     },
     {
       "id": "hf:paper:2612.11004",
@@ -305,42 +322,8 @@
         "up": 36,
         "comments": 1
       },
-      "heat": 0.238,
+      "heat": 0.229,
       "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "github:openai/plugins",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "openai/plugins：OpenAI Plugins",
-      "titleZh": "OpenAI Plugins：OpenAI 官方插件协议库",
-      "why": "这是 OpenAI 早期开放的插件系统仓库，目前常被作为开发 AI 扩展能力的学习参考。",
-      "url": "https://github.com/openai/plugins",
-      "link": "",
-      "metric": {
-        "stars": 621,
-        "total": 9533
-      },
-      "heat": 0.237,
-      "publishedAt": "2026-12-16T12:47:42.615Z"
-    },
-    {
-      "id": "hf:paper:2612.22942",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-      "titleZh": "TAM：将3D点跟踪器改造为机器人操作策略",
-      "why": "该研究提出一种新方法，通过重用预训练视频扩散模型来实现通用的机器人动作规划。",
-      "url": "https://huggingface.co/papers/2612.22942",
-      "link": "",
-      "metric": {
-        "up": 33,
-        "comments": 1
-      },
-      "heat": 0.219,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hn:50905922",
@@ -356,7 +339,7 @@
         "up": 91,
         "comments": 58
       },
-      "heat": 0.216,
+      "heat": 0.211,
       "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
@@ -370,10 +353,27 @@
       "url": "https://huggingface.co/papers/2612.21257",
       "link": "",
       "metric": {
-        "up": 31,
+        "up": 33,
         "comments": 1
       },
-      "heat": 0.205,
+      "heat": 0.21,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.22942",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "titleZh": "TAM：将3D点跟踪器改造为机器人操作策略",
+      "why": "该研究提出一种新方法，通过重用预训练视频扩散模型来实现通用的机器人动作规划。",
+      "url": "https://huggingface.co/papers/2612.22942",
+      "link": "",
+      "metric": {
+        "up": 33,
+        "comments": 1
+      },
+      "heat": 0.21,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -404,10 +404,10 @@
       "link": "",
       "metric": {
         "stars": 521,
-        "total": 1683
+        "total": 1694
       },
       "heat": 0.199,
-      "publishedAt": "2026-12-16T12:47:42.615Z"
+      "publishedAt": "2026-12-16T13:17:40.143Z"
     },
     {
       "id": "v2ex:1265143",
@@ -436,11 +436,43 @@
       "url": "https://huggingface.co/papers/2612.24800",
       "link": "",
       "metric": {
-        "up": 29,
-        "comments": 1
+        "up": 30,
+        "comments": 2
       },
-      "heat": 0.192,
+      "heat": 0.191,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1265240",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "ChatGPT 可以认领 @dotmail.com 邮箱了",
+      "titleZh": "ChatGPT 旗下 Dot 支持注册个性化邮箱",
+      "why": "ChatGPT 的 Dot 功能现已向 Plus 用户开放自定义个性化邮箱注册。",
+      "url": "https://www.v2ex.com/t/1265240",
+      "link": "",
+      "metric": {
+        "comments": 18
+      },
+      "heat": 0.175,
+      "publishedAt": "2026-12-16T09:19:47.000Z"
+    },
+    {
+      "id": "v2ex:1265236",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "突然提示：Gemini 目前不支持你所在的地区",
+      "titleZh": "Gemini 提示当前地区不可用",
+      "why": "用户反馈 Gemini 出现地区访问限制，切换节点可解决问题。",
+      "url": "https://www.v2ex.com/t/1265236",
+      "link": "",
+      "metric": {
+        "comments": 18
+      },
+      "heat": 0.175,
+      "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
       "id": "v2ex:1265213",
@@ -459,38 +491,6 @@
       "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
-      "id": "v2ex:1265236",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "突然提示：Gemini 目前不支持你所在的地区",
-      "titleZh": "Gemini 提示当前地区不可用",
-      "why": "用户反馈 Gemini 出现地区访问限制，切换节点可解决问题。",
-      "url": "https://www.v2ex.com/t/1265236",
-      "link": "",
-      "metric": {
-        "comments": 17
-      },
-      "heat": 0.165,
-      "publishedAt": "2026-12-16T09:12:58.000Z"
-    },
-    {
-      "id": "v2ex:1265240",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "ChatGPT 可以认领 @dotmail.com 邮箱了",
-      "titleZh": "ChatGPT 旗下 Dot 支持注册个性化邮箱",
-      "why": "ChatGPT 的 Dot 功能现已向 Plus 用户开放自定义个性化邮箱注册。",
-      "url": "https://www.v2ex.com/t/1265240",
-      "link": "",
-      "metric": {
-        "comments": 15
-      },
-      "heat": 0.146,
-      "publishedAt": "2026-12-16T09:19:47.000Z"
-    },
-    {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
       "src": "hf",
       "source": "Hugging Face",
@@ -501,11 +501,28 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1250,
+        "likes": 1251,
         "trend": 877
       },
-      "heat": 0.145,
+      "heat": 0.14,
       "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "hn:50916885",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "titleZh": "DeepSeek Flash 在代码智能体评估中表现大幅提升",
+      "why": "该模型在最新编程能力测试中取得显著进步，引发开发者关注。",
+      "url": "https://news.ycombinator.com/item?id=50916885",
+      "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "metric": {
+        "up": 76,
+        "comments": 28
+      },
+      "heat": 0.135,
+      "publishedAt": "2026-12-16T09:15:56.000Z"
     },
     {
       "id": "hf:paper:2612.21970",
@@ -521,7 +538,7 @@
         "up": 20,
         "comments": 2
       },
-      "heat": 0.132,
+      "heat": 0.127,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -538,25 +555,8 @@
         "up": 19,
         "comments": 2
       },
-      "heat": 0.126,
+      "heat": 0.121,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50916885",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "titleZh": "DeepSeek Flash 在代码智能体评估中表现大幅提升",
-      "why": "该模型在最新编程能力测试中取得显著进步，引发开发者关注。",
-      "url": "https://news.ycombinator.com/item?id=50916885",
-      "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-      "metric": {
-        "up": 64,
-        "comments": 25
-      },
-      "heat": 0.119,
-      "publishedAt": "2026-12-16T09:15:56.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -569,10 +569,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 920,
-        "trend": 700
+        "likes": 921,
+        "trend": 701
       },
-      "heat": 0.116,
+      "heat": 0.112,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -589,7 +589,7 @@
         "up": 17,
         "comments": 1
       },
-      "heat": 0.113,
+      "heat": 0.108,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -609,23 +609,6 @@
       "publishedAt": "2026-12-15T07:41:10.000Z"
     },
     {
-      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
-      "titleZh": "Nanbeige4.3-3B 语言模型",
-      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "link": "",
-      "metric": {
-        "likes": 1618,
-        "trend": 555
-      },
-      "heat": 0.092,
-      "publishedAt": "2026-12-08T01:40:01.000Z"
-    },
-    {
       "id": "v2ex:1265008",
       "src": "v2ex",
       "source": "V2EX",
@@ -642,21 +625,21 @@
       "publishedAt": "2026-12-15T14:27:46.000Z"
     },
     {
-      "id": "hn:50906326",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "titleZh": "HarnessKG：大模型上下文工程的新型超图记忆架构",
-      "why": "研究人员提出通过超图结构增强大模型的长期记忆能力，优化上下文处理效率。",
-      "url": "https://news.ycombinator.com/item?id=50906326",
-      "link": "https://arxiv.org/abs/2612.19018",
+      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
+      "titleZh": "Nanbeige4.3-3B 语言模型",
+      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "link": "",
       "metric": {
-        "up": 56,
-        "comments": 3
+        "likes": 1619,
+        "trend": 549
       },
-      "heat": 0.065,
-      "publishedAt": "2026-12-15T15:44:26.000Z"
+      "heat": 0.087,
+      "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
       "id": "github:jamwithai/production-agentic-rag-course",
@@ -670,10 +653,27 @@
       "link": "",
       "metric": {
         "stars": 170,
-        "total": 10706
+        "total": 10712
       },
       "heat": 0.065,
-      "publishedAt": "2026-12-16T12:47:42.615Z"
+      "publishedAt": "2026-12-16T13:17:40.143Z"
+    },
+    {
+      "id": "hn:50906326",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "titleZh": "HarnessKG：大模型上下文工程的新型超图记忆架构",
+      "why": "研究人员提出通过超图结构增强大模型的长期记忆能力，优化上下文处理效率。",
+      "url": "https://news.ycombinator.com/item?id=50906326",
+      "link": "https://arxiv.org/abs/2612.19018",
+      "metric": {
+        "up": 56,
+        "comments": 3
+      },
+      "heat": 0.063,
+      "publishedAt": "2026-12-15T15:44:26.000Z"
     },
     {
       "id": "hn:50907830",
@@ -689,7 +689,7 @@
         "up": 45,
         "comments": 8
       },
-      "heat": 0.064,
+      "heat": 0.062,
       "publishedAt": "2026-12-15T17:29:55.000Z"
     }
   ],
