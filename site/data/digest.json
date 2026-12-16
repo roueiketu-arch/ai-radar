@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T06:17:53.469Z",
-  "rangeStart": "2026-12-09T06:17:39.373Z",
-  "rangeEnd": "2026-12-16T06:17:39.373Z",
+  "generatedAt": "2026-12-16T18:47:59.281Z",
+  "rangeStart": "2026-12-09T18:47:48.977Z",
+  "rangeEnd": "2026-12-16T18:47:48.977Z",
   "total": 60,
-  "intro": "近期 AI 领域进入密集更新期，Google 与 OpenAI 相继推出新一代旗舰模型及重磅功能，侧重提升多模态感知、自主代理操作能力及科研辅助性能，开发者生态与评估机制亦在同步进化。",
+  "intro": "本周AI领域巨头频繁出招：OpenAI发布GPT-6.3 Astra及桌面自动化Skydive；Google则全线发力，推出Gemini Decision 2、Lyria 4音乐模型及Agent开发全家桶，持续加码智能体生态。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,18 +15,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-11T19:00:00.000Z",
-      "why": "GPT-6.3 Astra 性能跃升，付费用户额度提升三倍，开发者 API 响应速度显著优化。"
-    },
-    {
-      "id": "deepmind-blog:ff2380d1c077",
-      "title": "Google 发布 Gemini Decision 2 模型",
-      "summary": "Google 推出 Gemini Decision 2 决策模型，在 Artificial Analysis 决策指数中达到顶尖水平。该模型支持文本、图像、音频、视频及 PDF 的原生多模态输入，提供更快的推理速度及 256K 上下文处理能力。现已在 Google AI Studio 和 Gemini for business 公测，定价保持每百万输入 Token 0.10 美元，输出 Token 免费。",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "vendor": "Google",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-15T09:55:26.000Z",
-      "why": "Gemini Decision 2 决策模型上线，支持长上下文与原生多模态，且输出免费，极具竞争力。"
+      "why": "GPT-6.3 Astra发布，多模态性能与响应速度显著提升，Plus用户额度更是直接翻了三倍。"
     },
     {
       "id": "openai-news:250fe17bbcbb",
@@ -37,7 +26,18 @@
       "category": "feature",
       "importance": 5,
       "publishedAt": "2026-12-14T18:00:00.000Z",
-      "why": "Skydive 功能赋予 ChatGPT 操作 Mac 能力，标志 AI 从对话向深度桌面自动化跨越。"
+      "why": "Skydive实现ChatGPT对Mac桌面的实时深度操控，交互速度大幅提升，开启AI自动化新范式。"
+    },
+    {
+      "id": "deepmind-blog:ff2380d1c077",
+      "title": "Google 发布 Gemini Decision 2 模型",
+      "summary": "Google 推出 Gemini Decision 2 决策模型，在 Artificial Analysis 决策指数中达到顶尖水平。该模型支持文本、图像、音频、视频及 PDF 的原生多模态输入，提供更快的推理速度及 256K 上下文处理能力。现已在 Google AI Studio 和 Gemini for business 公测，定价保持每百万输入 Token 0.10 美元，输出 Token 免费。",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "vendor": "Google",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "why": "Gemini Decision 2不仅是决策模型，且保持极具竞争力的定价，大幅降低了企业AI自动化的落地成本。"
     },
     {
       "id": "deepmind-blog:c89a305ded37",
@@ -48,18 +48,18 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-15T18:01:30.000Z",
-      "why": "Lyria 4 模型深度整合音乐生成与编辑功能，为内容创作领域带来新的 AI 交互范式。"
+      "why": "Lyria 4通过结构化规划让生成音乐更可控，是专业音频创作者与开发者构建AI音乐应用的强大工具。"
     },
     {
-      "id": "deepmind-blog:59e896b56ef6",
-      "title": "Google发布分子生物学模型AlphaFold Kinome",
-      "summary": "Google DeepMind联合EMBL-EBI推出了全新的分子生物学模型AlphaFold Kinome，该模型基于AlphaFold 3构建，可预测细胞信号转导激酶如何调控蛋白质。官方在AlphaFold数据库中发布了跨越六个物种的超1.5亿条激酶信号预测，帮助科学家深入理解细胞功能及癌症等疾病机制。",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "id": "google-dev-blog:0f9445ae2346",
+      "title": "Google发布ADK for Java 2.0",
+      "summary": "ADK for Java 2.0正式发布，引入基于图的工作流编排，支持强类型函数、工具节点以及人机协作流程。此次更新增强了Spring AI与Spring Boot的双向集成，并支持Gemini上下文缓存、MCP与A2A协议扩展，同时增加工作流图可视化功能。",
+      "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
       "vendor": "Google",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-10T13:59:25.000Z",
-      "why": "AlphaFold Kinome 揭示细胞激酶信号，AI 持续在复杂生物学研究中展现极高科研价值。"
+      "category": "feature",
+      "importance": 4,
+      "publishedAt": "2026-12-16T17:47:39.460Z",
+      "why": "ADK for Java 2.0引入图工作流编排，极大简化了企业级AI Agent的构建与复杂流程集成。"
     }
   ]
 }
