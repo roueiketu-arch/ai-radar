@@ -2,6 +2,21 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "deepmind-blog:486cd75f8f63",
+      "source": "deepmind-blog",
+      "sourceName": "Google DeepMind Blog",
+      "vendor": "Google",
+      "category": "model",
+      "title": "Google 发布网络安全专用模型 Gemini Titanium",
+      "summary": "Google 推出针对网络安全优化的前沿模型 Gemini Titanium，旨在应对 AI 驱动的复杂网络攻击。该模型目前已通过 Fairwind Beacon 层向经审批的合作伙伴开放，在 Chromium 代码库漏洞发现和自动化渗透测试场景中表现优异，发现漏洞的能力较同类模型显著提升。",
+      "originalTitle": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "publishedAt": "2026-12-16T16:00:35.000Z",
+      "importance": 4,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "claude-release-notes:December 16, 2026:9f1d12cfaaa1",
       "source": "claude-release-notes",
       "sourceName": "Claude 平台更新日志",
@@ -28,6 +43,21 @@
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
       "publishedAt": "2026-12-16T12:00:00.000Z",
       "importance": 2,
+      "community": false,
+      "dd": 1
+    },
+    {
+      "id": "anthropic-news:/news/model-hardware-standard-arm",
+      "source": "anthropic-news",
+      "sourceName": "Anthropic News",
+      "vendor": "Anthropic",
+      "category": "statement",
+      "title": "Anthropic 携手 Arm 扩展模型硬件标准 (MHS)",
+      "summary": "Anthropic 与 Arm 及 HHMI Janelia 合作，共同推广模型硬件标准 (MHS)，使 AI 代理能够通过统一接口安全地操控各类物理设备。该标准目前处于研究预览阶段，已获得 Infineon、NXP、Universal Robots 及 AWS 等厂商支持，旨在将 AI 的控制能力延伸至机器人、传感器及自动化生产线。",
+      "originalTitle": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "importance": 3,
       "community": false,
       "dd": 1
     },

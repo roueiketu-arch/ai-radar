@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "deepmind-blog:486cd75f8f63",
+      "source": "deepmind-blog",
+      "sourceName": "Google DeepMind Blog",
+      "vendor": "Google",
+      "category": "model",
+      "title": "Google 发布网络安全专用模型 Gemini Titanium",
+      "summary": "Google 推出针对网络安全优化的前沿模型 Gemini Titanium，旨在应对 AI 驱动的复杂网络攻击。该模型目前已通过 Fairwind Beacon 层向经审批的合作伙伴开放，在 Chromium 代码库漏洞发现和自动化渗透测试场景中表现优异，发现漏洞的能力较同类模型显著提升。",
+      "originalTitle": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "publishedAt": "2026-12-16T16:00:35.000Z",
+      "importance": 4,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "claude-release-notes:December 16, 2026:9f1d12cfaaa1",
       "source": "claude-release-notes",
       "sourceName": "Claude 平台更新日志",
@@ -27,6 +42,21 @@
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
       "publishedAt": "2026-12-16T12:00:00.000Z",
       "importance": 2,
+      "community": false,
+      "dd": 1
+    },
+    {
+      "id": "anthropic-news:/news/model-hardware-standard-arm",
+      "source": "anthropic-news",
+      "sourceName": "Anthropic News",
+      "vendor": "Anthropic",
+      "category": "statement",
+      "title": "Anthropic 携手 Arm 扩展模型硬件标准 (MHS)",
+      "summary": "Anthropic 与 Arm 及 HHMI Janelia 合作，共同推广模型硬件标准 (MHS)，使 AI 代理能够通过统一接口安全地操控各类物理设备。该标准目前处于研究预览阶段，已获得 Infineon、NXP、Universal Robots 及 AWS 等厂商支持，旨在将 AI 的控制能力延伸至机器人、传感器及自动化生产线。",
+      "originalTitle": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "importance": 3,
       "community": false,
       "dd": 1
     },
@@ -4648,65 +4678,11 @@
       "importance": 3,
       "community": false,
       "dd": 1
-    },
-    {
-      "id": "hf:MiniMaxAI/MiniMax-M3.1-Flash",
-      "source": "hf",
-      "sourceName": "Hugging Face 开源权重",
-      "vendor": "MiniMax",
-      "category": "model",
-      "title": "MiniMax开源M3.1 Flash多模态权重",
-      "summary": "MiniMax 在 Hugging Face 发布 MiniMax-M3.1-Flash 开源权重，类型为 image-text-to-text，支持文本、图像与视频输入，采用 MoE 架构，标签涵盖 agent、coding、多模态，需 transformers 与自定义代码加载，许可证为 other。可通过兼容端点部署使用。",
-      "originalTitle": "MiniMaxAI/MiniMax-M3.1-Flash（Hugging Face 开源权重）",
-      "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
-      "publishedAt": "2026-10-17T06:37:50.000Z",
-      "importance": 4,
-      "community": false,
-      "dd": 1,
-      "also": [
-        {
-          "source": "openrouter",
-          "sourceName": "OpenRouter 模型列表",
-          "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-          "originalTitle": "MiniMax: MiniMax M3.1 Flash（OpenRouter 上架）",
-          "publishedAt": "2026-10-19T03:12:49.000Z"
-        }
-      ],
-      "mergedIds": [
-        "openrouter:minimax/minimax-m3.1-flash"
-      ]
-    },
-    {
-      "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "source": "hf",
-      "sourceName": "Hugging Face 开源权重",
-      "vendor": "DeepSeek",
-      "category": "model",
-      "title": "DeepSeek开源V4.1-Flash-1017权重",
-      "summary": "DeepSeek 在 Hugging Face 开源 DeepSeek-V4.1-Flash-1017 权重，模型类型为 image-text-to-text，采用 deepseek_v41 架构，提供 8-bit/fp8 版本，MIT 许可证，支持在 Azure、Sagemaker 上部署，面向文本生成与多轮对话。",
-      "originalTitle": "deepseek-ai/DeepSeek-V4.1-Flash-1017（Hugging Face 开源权重）",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "publishedAt": "2026-10-17T02:40:38.000Z",
-      "importance": 4,
-      "community": false,
-      "dd": 1,
-      "also": [
-        {
-          "source": "openrouter",
-          "sourceName": "OpenRouter 模型列表",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-          "originalTitle": "DeepSeek: DeepSeek V4.1 Flash 1017（OpenRouter 上架）",
-          "publishedAt": "2026-10-17T08:27:04.000Z"
-        }
-      ],
-      "mergedIds": [
-        "openrouter:deepseek/deepseek-v4.1-flash-1017"
-      ]
     }
   ],
-  "updatedAt": "2026-12-16T00:47:40.339Z",
+  "updatedAt": "2026-12-16T16:17:41.182Z",
   "schema": 2,
-  "since": "2026-10-16T16:00:00.000Z",
+  "since": "2026-10-17T16:00:00.000Z",
   "days": 60,
-  "total": 1009
+  "total": 1011
 }
