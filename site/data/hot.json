@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T18:47:48.977Z",
+  "updatedAt": "2026-12-16T19:17:40.504Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 18
+      "count": 17
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 50
+      "count": 39
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=50917761",
       "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "metric": {
-        "up": 551,
+        "up": 552,
         "comments": 331
       },
       "heat": 1,
@@ -48,27 +48,27 @@
       "link": "",
       "metric": {
         "stars": 2615,
-        "total": 17594
+        "total": 17614
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T18:47:48.977Z"
+      "publishedAt": "2026-12-16T19:17:40.504Z"
     },
     {
-      "id": "hf:paper:2612.22573",
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "paper",
-      "title": "360°-JEPA: Latent Prediction Is All You Need",
-      "titleZh": "360°-JEPA：仅靠潜空间预测掌握全景几何",
-      "why": "该论文探索让预训练视觉编码器仅通过潜空间预测，即可处理复杂的 360 度全景几何关系。",
-      "url": "https://huggingface.co/papers/2612.22573",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
+      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "up": 216,
-        "comments": 1
+        "likes": 3173,
+        "trend": 2709
       },
       "heat": 1,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hn:50911359",
@@ -81,11 +81,28 @@
       "url": "https://news.ycombinator.com/item?id=50911359",
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "metric": {
-        "up": 362,
-        "comments": 418
+        "up": 364,
+        "comments": 421
       },
-      "heat": 0.988,
+      "heat": 0.993,
       "publishedAt": "2026-12-15T21:57:34.000Z"
+    },
+    {
+      "id": "hn:50914441",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "titleZh": "AI攻击工具正在加速暴露技术债",
+      "why": "讨论AI辅助开发工具引发的安全性与技术债务遗留问题。",
+      "url": "https://news.ycombinator.com/item?id=50914441",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "metric": {
+        "up": 453,
+        "comments": 267
+      },
+      "heat": 0.813,
+      "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
       "id": "github:heygen-com/hyperframes",
@@ -99,27 +116,10 @@
       "link": "",
       "metric": {
         "stars": 2126,
-        "total": 108278
+        "total": 108304
       },
       "heat": 0.813,
-      "publishedAt": "2026-12-16T18:47:48.977Z"
-    },
-    {
-      "id": "hn:50914441",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "titleZh": "AI攻击工具正在加速暴露技术债",
-      "why": "讨论AI辅助开发工具引发的安全性与技术债务遗留问题。",
-      "url": "https://news.ycombinator.com/item?id=50914441",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "metric": {
-        "up": 441,
-        "comments": 264
-      },
-      "heat": 0.799,
-      "publishedAt": "2026-12-16T03:26:39.000Z"
+      "publishedAt": "2026-12-16T19:17:40.504Z"
     },
     {
       "id": "hn:50921547",
@@ -132,28 +132,45 @@
       "url": "https://news.ycombinator.com/item?id=50921547",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 407,
-        "comments": 193
+        "up": 456,
+        "comments": 213
       },
-      "heat": 0.654,
+      "heat": 0.727,
       "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
-      "id": "github:mattpocock/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
-      "titleZh": "Skills：专为 AI Agent 设计的技能库",
-      "why": "开发者分享了一套为 AI 代理设计的工具集，旨在提升代理执行复杂工程任务的效率。",
-      "url": "https://github.com/mattpocock/skills",
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "stars": 1313,
-        "total": 349384
+        "likes": 10110,
+        "trend": 1626
       },
-      "heat": 0.502,
-      "publishedAt": "2026-12-16T18:47:48.977Z"
+      "heat": 0.6,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hf:paper:2612.11004",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "titleZh": "AV-DuplexBench：全双工音视频对话交互评估基准",
+      "why": "针对实时AI交互中音视频融合处理能力提出的新型评价基准。",
+      "url": "https://huggingface.co/papers/2612.11004",
+      "link": "",
+      "metric": {
+        "up": 37,
+        "comments": 1
+      },
+      "heat": 0.546,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "hn:50921426",
@@ -166,10 +183,10 @@
       "url": "https://news.ycombinator.com/item?id=50921426",
       "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "metric": {
-        "up": 331,
-        "comments": 113
+        "up": 374,
+        "comments": 130
       },
-      "heat": 0.459,
+      "heat": 0.522,
       "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
@@ -183,28 +200,45 @@
       "url": "https://news.ycombinator.com/item?id=50921788",
       "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 218,
-        "comments": 150
+        "up": 268,
+        "comments": 179
       },
-      "heat": 0.427,
+      "heat": 0.516,
       "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
-      "id": "hf:paper:2612.22396",
+      "id": "github:mattpocock/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
+      "titleZh": "Skills：专为 AI Agent 设计的技能库",
+      "why": "开发者分享了一套为 AI 代理设计的工具集，旨在提升代理执行复杂工程任务的效率。",
+      "url": "https://github.com/mattpocock/skills",
+      "link": "",
+      "metric": {
+        "stars": 1313,
+        "total": 349402
+      },
+      "heat": 0.502,
+      "publishedAt": "2026-12-16T19:17:40.504Z"
+    },
+    {
+      "id": "hf:paper:2612.24800",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-      "titleZh": "HiDream Video：专注物理规律与交互的视频生成模型",
-      "why": "该模型系列旨在提升视频生成的物理真实感与因果逻辑，是视频生成领域的最新进展。",
-      "url": "https://huggingface.co/papers/2612.22396",
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "titleZh": "Sage Evolve：解决大模型训练中过拟合与基准测试饱和问题",
+      "why": "提出了一种双循环架构，通过动态能力观察而非静态基准测试来驱动模型自我进化。",
+      "url": "https://huggingface.co/papers/2612.24800",
       "link": "",
       "metric": {
-        "up": 81,
+        "up": 32,
         "comments": 2
       },
-      "heat": 0.375,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "heat": 0.472,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -218,10 +252,10 @@
       "link": "",
       "metric": {
         "stars": 899,
-        "total": 71035
+        "total": 71054
       },
       "heat": 0.344,
-      "publishedAt": "2026-12-16T18:47:48.977Z"
+      "publishedAt": "2026-12-16T19:17:40.504Z"
     },
     {
       "id": "hn:50913660",
@@ -235,27 +269,44 @@
       "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "metric": {
         "up": 184,
-        "comments": 98
+        "comments": 99
       },
-      "heat": 0.313,
+      "heat": 0.315,
       "publishedAt": "2026-12-16T01:42:12.000Z"
     },
     {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "id": "hn:50921838",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "titleZh": "这款热水器内置两张 RTX 4090 显卡",
+      "why": "网友热议这款售价 799 美元的热水器，将加热功能与 AI 计算结合的设计极具争议。",
+      "url": "https://news.ycombinator.com/item?id=50921838",
+      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "metric": {
+        "up": 115,
+        "comments": 120
+      },
+      "heat": 0.292,
+      "publishedAt": "2026-12-16T16:24:50.000Z"
+    },
+    {
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
-      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 3167,
-        "trend": 2703
+        "likes": 1275,
+        "trend": 787
       },
-      "heat": 0.313,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
+      "heat": 0.291,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "hn:50913292",
@@ -268,28 +319,45 @@
       "url": "https://news.ycombinator.com/item?id=50913292",
       "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "metric": {
-        "up": 88,
-        "comments": 123
+        "up": 91,
+        "comments": 125
       },
-      "heat": 0.275,
+      "heat": 0.281,
       "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
-      "id": "hf:paper:2612.22951",
+      "id": "hf:paper:2612.23625",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-      "titleZh": "Just-in-Time Worlds：能实时演化的动态世界模型",
-      "why": "研究者提出一种能根据用户路径即时构建并动态演化场景的世界模型。",
-      "url": "https://huggingface.co/papers/2612.22951",
+      "title": "Finding scientific opportunities for artificial intelligence",
+      "titleZh": "新工具AI Science Navigator助力发现科研机会",
+      "why": "研究人员开发了AI Science Navigator，旨在通过分析文献自动发掘科研课题。",
+      "url": "https://huggingface.co/papers/2612.23625",
       "link": "",
       "metric": {
-        "up": 58,
-        "comments": 2
+        "up": 19,
+        "comments": 1
       },
-      "heat": 0.269,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "heat": 0.281,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 942,
+        "trend": 718
+      },
+      "heat": 0.265,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "v2ex:1265213",
@@ -308,23 +376,6 @@
       "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
-      "id": "hn:50921838",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "titleZh": "这款热水器内置两张 RTX 4090 显卡",
-      "why": "网友热议这款售价 799 美元的热水器，将加热功能与 AI 计算结合的设计极具争议。",
-      "url": "https://news.ycombinator.com/item?id=50921838",
-      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "metric": {
-        "up": 99,
-        "comments": 100
-      },
-      "heat": 0.246,
-      "publishedAt": "2026-12-16T16:24:50.000Z"
-    },
-    {
       "id": "github:openai/plugins",
       "src": "github",
       "source": "GitHub 趋势",
@@ -336,10 +387,10 @@
       "link": "",
       "metric": {
         "stars": 621,
-        "total": 9868
+        "total": 9886
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-16T18:47:48.977Z"
+      "publishedAt": "2026-12-16T19:17:40.504Z"
     },
     {
       "id": "github:zaneris/passenger",
@@ -353,10 +404,10 @@
       "link": "",
       "metric": {
         "stars": 521,
-        "total": 1808
+        "total": 1812
       },
       "heat": 0.199,
-      "publishedAt": "2026-12-16T18:47:48.977Z"
+      "publishedAt": "2026-12-16T19:17:40.504Z"
     },
     {
       "id": "v2ex:1265132",
@@ -373,6 +424,23 @@
       },
       "heat": 0.198,
       "publishedAt": "2026-12-16T04:38:21.000Z"
+    },
+    {
+      "id": "hf:paper:2612.24999",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+      "titleZh": "灵巧手操作的层级策略学习综述",
+      "why": "探讨具身智能中灵巧手操作的核心技术与未来发展趋势。",
+      "url": "https://huggingface.co/papers/2612.24999",
+      "link": "",
+      "metric": {
+        "up": 13,
+        "comments": 1
+      },
+      "heat": 0.192,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "v2ex:1265240",
@@ -407,23 +475,6 @@
       "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 10106,
-        "trend": 1631
-      },
-      "heat": 0.189,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
       "id": "hn:50916885",
       "src": "hn",
       "source": "Hacker News",
@@ -435,9 +486,9 @@
       "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
       "metric": {
         "up": 110,
-        "comments": 58
+        "comments": 59
       },
-      "heat": 0.186,
+      "heat": 0.188,
       "publishedAt": "2026-12-16T09:15:56.000Z"
     },
     {
@@ -457,55 +508,38 @@
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
-      "id": "hf:paper:2612.11004",
+      "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "paper",
-      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
-      "titleZh": "AV-DuplexBench：全双工音视频对话交互评估基准",
-      "why": "针对实时AI交互中音视频融合处理能力提出的新型评价基准。",
-      "url": "https://huggingface.co/papers/2612.11004",
+      "kind": "model",
+      "title": "ukisai/Swift-Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "Swift-Qwen4-35B-A3B 模型",
+      "why": "基于 Qwen 架构构建的多模态语言模型。",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "up": 37,
-        "comments": 1
+        "likes": 601,
+        "trend": 456
       },
-      "heat": 0.171,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
+      "heat": 0.168,
+      "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
-      "id": "hf:paper:2612.22942",
+      "id": "hf:paper:2612.24835",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-      "titleZh": "TAM：将3D点跟踪器改造为机器人操作策略",
-      "why": "该研究提出一种新方法，通过重用预训练视频扩散模型来实现通用的机器人动作规划。",
-      "url": "https://huggingface.co/papers/2612.22942",
+      "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+      "titleZh": "Anneal：基于单一世界模型的机器人动作控制框架",
+      "why": "通过单一模型从第一人称视频中提取手部动作和相机轨迹，解决机器人操纵训练难题。",
+      "url": "https://huggingface.co/papers/2612.24835",
       "link": "",
       "metric": {
-        "up": 35,
+        "up": 11,
         "comments": 1
       },
       "heat": 0.162,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.21257",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
-      "titleZh": "InnovatorVL-v2：面向科研与工业的多模态大模型",
-      "why": "基于Qwen3.5构建，通过强化数据筛选与指令合成提升科研理解能力。",
-      "url": "https://huggingface.co/papers/2612.21257",
-      "link": "",
-      "metric": {
-        "up": 34,
-        "comments": 1
-      },
-      "heat": 0.157,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "hn:50922761",
@@ -518,62 +552,96 @@
       "url": "https://news.ycombinator.com/item?id=50922761",
       "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
       "metric": {
-        "up": 104,
-        "comments": 38
+        "up": 106,
+        "comments": 43
       },
-      "heat": 0.148,
+      "heat": 0.158,
       "publishedAt": "2026-12-16T17:29:10.000Z"
     },
     {
-      "id": "hf:paper:2612.24800",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
-      "titleZh": "Sage Evolve：解决大模型训练中过拟合与基准测试饱和问题",
-      "why": "提出了一种双循环架构，通过动态能力观察而非静态基准测试来驱动模型自我进化。",
-      "url": "https://huggingface.co/papers/2612.24800",
-      "link": "",
-      "metric": {
-        "up": 31,
-        "comments": 2
-      },
-      "heat": 0.144,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "Ideogram-4.6-dev 发布",
-      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
+      "titleZh": "Nanbeige4.3-3B 语言模型",
+      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1273,
-        "trend": 803
+        "likes": 1626,
+        "trend": 429
       },
-      "heat": 0.093,
-      "publishedAt": "2026-12-01T19:10:20.000Z"
+      "heat": 0.158,
+      "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
-      "id": "hf:paper:2612.23625",
+      "id": "hf:paper:2612.24502",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "Finding scientific opportunities for artificial intelligence",
-      "titleZh": "新工具AI Science Navigator助力发现科研机会",
-      "why": "研究人员开发了AI Science Navigator，旨在通过分析文献自动发掘科研课题。",
-      "url": "https://huggingface.co/papers/2612.23625",
+      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+      "titleZh": "TileStream：面向离线与流式视频理解的编解码引导模型",
+      "why": "通过视频编解码技术减少Token消耗，提升长视频理解与交互效率。",
+      "url": "https://huggingface.co/papers/2612.24502",
       "link": "",
       "metric": {
-        "up": 19,
+        "up": 10,
         "comments": 1
       },
-      "heat": 0.088,
+      "heat": 0.148,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "SteelmanLabs/Dexter-1-0.8B（robotics）",
+      "titleZh": "机器人控制模型 Dexter-1-0.8B",
+      "why": "专注于机器人控制的轻量化模型，在 Hugging Face 上热度极高。",
+      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "link": "",
+      "metric": {
+        "likes": 543,
+        "trend": 360
+      },
+      "heat": 0.133,
+      "publishedAt": "2026-12-10T13:37:26.000Z"
+    },
+    {
+      "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "thinkingmachines/Inkling-2-Mini-Base（image-text-to-text）",
+      "titleZh": "Inkling-2-Mini-Base 多模态模型",
+      "why": "Thinking Machines 推出的轻量级图文处理模型。",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "link": "",
+      "metric": {
+        "likes": 473,
+        "trend": 333
+      },
+      "heat": 0.123,
+      "publishedAt": "2026-12-09T21:59:57.000Z"
+    },
+    {
+      "id": "hf:model:Lightricks/LTX-2.5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Lightricks/LTX-2.5（image-to-video）",
+      "titleZh": "LTX-2.5 视频生成模型爆火",
+      "why": "近期 Hugging Face 上最热门的视频生成模型，下载量极高。",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "link": "",
+      "metric": {
+        "likes": 15909,
+        "trend": 313
+      },
+      "heat": 0.116,
+      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "v2ex:1265008",
@@ -592,23 +660,6 @@
       "publishedAt": "2026-12-15T14:27:46.000Z"
     },
     {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 940,
-        "trend": 716
-      },
-      "heat": 0.083,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
       "id": "github:jamwithai/production-agentic-rag-course",
       "src": "github",
       "source": "GitHub 趋势",
@@ -620,61 +671,10 @@
       "link": "",
       "metric": {
         "stars": 170,
-        "total": 10817
+        "total": 10822
       },
       "heat": 0.065,
-      "publishedAt": "2026-12-16T18:47:48.977Z"
-    },
-    {
-      "id": "hf:paper:2612.24999",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-      "titleZh": "灵巧手操作的层级策略学习综述",
-      "why": "探讨具身智能中灵巧手操作的核心技术与未来发展趋势。",
-      "url": "https://huggingface.co/papers/2612.24999",
-      "link": "",
-      "metric": {
-        "up": 13,
-        "comments": 1
-      },
-      "heat": 0.06,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ukisai/Swift-Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "Swift-Qwen4-35B-A3B 模型",
-      "why": "基于 Qwen 架构构建的多模态语言模型。",
-      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 600,
-        "trend": 455
-      },
-      "heat": 0.053,
-      "publishedAt": "2026-12-07T18:55:29.000Z"
-    },
-    {
-      "id": "hf:paper:2612.24835",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
-      "titleZh": "Anneal：基于单一世界模型的机器人动作控制框架",
-      "why": "通过单一模型从第一人称视频中提取手部动作和相机轨迹，解决机器人操纵训练难题。",
-      "url": "https://huggingface.co/papers/2612.24835",
-      "link": "",
-      "metric": {
-        "up": 11,
-        "comments": 1
-      },
-      "heat": 0.051,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
+      "publishedAt": "2026-12-16T19:17:40.504Z"
     },
     {
       "id": "v2ex:1265140",
