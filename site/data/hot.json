@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T08:47:49.624Z",
+  "updatedAt": "2026-12-16T09:17:42.316Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 14
+      "count": 13
     },
     "v2ex": {
       "ok": true,
-      "count": 19
+      "count": 20
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50911359",
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "metric": {
-        "up": 217,
-        "comments": 265
+        "up": 230,
+        "comments": 272
       },
       "heat": 1,
       "publishedAt": "2026-12-15T21:57:34.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3193,
-        "total": 107517
+        "total": 107577
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T08:47:49.624Z"
+      "publishedAt": "2026-12-16T09:17:42.316Z"
     },
     {
       "id": "hf:paper:2612.22573",
@@ -64,7 +64,7 @@
       "url": "https://huggingface.co/papers/2612.22573",
       "link": "",
       "metric": {
-        "up": 108,
+        "up": 118,
         "comments": 1
       },
       "heat": 1,
@@ -81,45 +81,11 @@
       "url": "https://news.ycombinator.com/item?id=50905666",
       "link": "https://go.dev/blog/llm-era",
       "metric": {
-        "up": 419,
-        "comments": 148
+        "up": 427,
+        "comments": 150
       },
-      "heat": 0.957,
+      "heat": 0.939,
       "publishedAt": "2026-12-15T14:53:47.000Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
-      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 3005,
-        "trend": 2585
-      },
-      "heat": 0.598,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "hn:50906767",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "titleZh": "Anthropic 与 OpenAI SDK 导致 Go 二进制文件暴增 75M…",
-      "why": "开发者讨论 AI 开发工具包在 Go 语言中引发的体积膨胀问题。",
-      "url": "https://news.ycombinator.com/item?id=50906767",
-      "link": "https://jo3-l.dev/posts/chonky-sdk/",
-      "metric": {
-        "up": 210,
-        "comments": 116
-      },
-      "heat": 0.592,
-      "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
       "id": "hn:50914441",
@@ -132,11 +98,45 @@
       "url": "https://news.ycombinator.com/item?id=50914441",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "metric": {
-        "up": 187,
-        "comments": 115
+        "up": 201,
+        "comments": 125
       },
-      "heat": 0.558,
+      "heat": 0.583,
       "publishedAt": "2026-12-16T03:26:39.000Z"
+    },
+    {
+      "id": "hn:50906767",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "titleZh": "Anthropic 与 OpenAI SDK 导致 Go 二进制文件暴增 75M…",
+      "why": "开发者讨论 AI 开发工具包在 Go 语言中引发的体积膨胀问题。",
+      "url": "https://news.ycombinator.com/item?id=50906767",
+      "link": "https://jo3-l.dev/posts/chonky-sdk/",
+      "metric": {
+        "up": 215,
+        "comments": 116
+      },
+      "heat": 0.578,
+      "publishedAt": "2026-12-15T16:19:24.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
+      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 3011,
+        "trend": 2590
+      },
+      "heat": 0.549,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -150,10 +150,10 @@
       "link": "",
       "metric": {
         "stars": 1685,
-        "total": 16895
+        "total": 16942
       },
       "heat": 0.528,
-      "publishedAt": "2026-12-16T08:47:49.624Z"
+      "publishedAt": "2026-12-16T09:17:42.316Z"
     },
     {
       "id": "hn:50906936",
@@ -169,7 +169,7 @@
         "up": 150,
         "comments": 102
       },
-      "heat": 0.474,
+      "heat": 0.457,
       "publishedAt": "2026-12-15T16:30:49.000Z"
     },
     {
@@ -186,7 +186,7 @@
         "up": 51,
         "comments": 2
       },
-      "heat": 0.472,
+      "heat": 0.432,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -200,10 +200,10 @@
       "url": "https://huggingface.co/papers/2612.22396",
       "link": "",
       "metric": {
-        "up": 47,
+        "up": 48,
         "comments": 2
       },
-      "heat": 0.435,
+      "heat": 0.407,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -217,11 +217,62 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10015,
-        "trend": 1698
+        "likes": 10019,
+        "trend": 1694
       },
-      "heat": 0.393,
+      "heat": 0.359,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:50913660",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Way faster lossless compression with LLMs",
+      "titleZh": "利用 LLM 实现更快的无损压缩",
+      "why": "网友探讨利用大模型的预测能力，大幅提升数据压缩速度和效率。",
+      "url": "https://news.ycombinator.com/item?id=50913660",
+      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "metric": {
+        "up": 132,
+        "comments": 57
+      },
+      "heat": 0.318,
+      "publishedAt": "2026-12-16T01:42:12.000Z"
+    },
+    {
+      "id": "github:mksglu/context-mode",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "mksglu/context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "titleZh": "开源插件context-mode：极大减少AI编程代理的上下文占用",
+      "why": "针对AI编程代理的痛点提供优化方案，有效降低上下文开销。",
+      "url": "https://github.com/mksglu/context-mode",
+      "link": "",
+      "metric": {
+        "stars": 968,
+        "total": 41494
+      },
+      "heat": 0.303,
+      "publishedAt": "2026-12-16T09:17:42.316Z"
+    },
+    {
+      "id": "github:mattpocock/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
+      "titleZh": "Skills：专为 AI Agent 设计的技能库",
+      "why": "开发者分享了一套为 AI 代理设计的工具集，旨在提升代理执行复杂工程任务的效率。",
+      "url": "https://github.com/mattpocock/skills",
+      "link": "",
+      "metric": {
+        "stars": 953,
+        "total": 348823
+      },
+      "heat": 0.298,
+      "publishedAt": "2026-12-16T09:17:42.316Z"
     },
     {
       "id": "hf:paper:2612.11004",
@@ -237,59 +288,8 @@
         "up": 33,
         "comments": 1
       },
-      "heat": 0.306,
+      "heat": 0.28,
       "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50913660",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Way faster lossless compression with LLMs",
-      "titleZh": "利用 LLM 实现更快的无损压缩",
-      "why": "网友探讨利用大模型的预测能力，大幅提升数据压缩速度和效率。",
-      "url": "https://news.ycombinator.com/item?id=50913660",
-      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "metric": {
-        "up": 126,
-        "comments": 51
-      },
-      "heat": 0.305,
-      "publishedAt": "2026-12-16T01:42:12.000Z"
-    },
-    {
-      "id": "github:mksglu/context-mode",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mksglu/context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "titleZh": "开源插件context-mode：极大减少AI编程代理的上下文占用",
-      "why": "针对AI编程代理的痛点提供优化方案，有效降低上下文开销。",
-      "url": "https://github.com/mksglu/context-mode",
-      "link": "",
-      "metric": {
-        "stars": 968,
-        "total": 41470
-      },
-      "heat": 0.303,
-      "publishedAt": "2026-12-16T08:47:49.624Z"
-    },
-    {
-      "id": "github:mattpocock/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
-      "titleZh": "Skills：专为 AI Agent 设计的技能库",
-      "why": "开发者分享了一套为 AI 代理设计的工具集，旨在提升代理执行复杂工程任务的效率。",
-      "url": "https://github.com/mattpocock/skills",
-      "link": "",
-      "metric": {
-        "stars": 953,
-        "total": 348798
-      },
-      "heat": 0.298,
-      "publishedAt": "2026-12-16T08:47:49.624Z"
     },
     {
       "id": "hf:paper:2612.22942",
@@ -305,7 +305,7 @@
         "up": 32,
         "comments": 1
       },
-      "heat": 0.296,
+      "heat": 0.271,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -322,7 +322,7 @@
         "up": 91,
         "comments": 57
       },
-      "heat": 0.274,
+      "heat": 0.265,
       "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
@@ -336,11 +336,28 @@
       "url": "https://huggingface.co/papers/2612.21257",
       "link": "",
       "metric": {
-        "up": 29,
+        "up": 30,
         "comments": 1
       },
-      "heat": 0.269,
+      "heat": 0.254,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50913292",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "titleZh": "AI 真的具备创造性吗？科学家通过“模拟宇宙”实验得出结论",
+      "why": "科学家通过让大模型处理虚构世界信息，探讨AI是否具备真正的创造性推理能力。",
+      "url": "https://news.ycombinator.com/item?id=50913292",
+      "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "metric": {
+        "up": 66,
+        "comments": 59
+      },
+      "heat": 0.238,
+      "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
       "id": "hf:paper:2612.24800",
@@ -356,25 +373,8 @@
         "up": 25,
         "comments": 1
       },
-      "heat": 0.231,
+      "heat": 0.212,
       "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50913292",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-      "titleZh": "AI 真的具备创造性吗？科学家通过“模拟宇宙”实验得出结论",
-      "why": "科学家通过让大模型处理虚构世界信息，探讨AI是否具备真正的创造性推理能力。",
-      "url": "https://news.ycombinator.com/item?id=50913292",
-      "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-      "metric": {
-        "up": 60,
-        "comments": 56
-      },
-      "heat": 0.23,
-      "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -388,10 +388,10 @@
       "link": "",
       "metric": {
         "stars": 672,
-        "total": 273261
+        "total": 273284
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-16T08:47:49.624Z"
+      "publishedAt": "2026-12-16T09:17:42.316Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -404,11 +404,44 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1243,
-        "trend": 872
+        "likes": 1245,
+        "trend": 873
       },
-      "heat": 0.202,
+      "heat": 0.185,
       "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "github:obra/superpowers",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "obra/superpowers：An agentic skills framework & software development methodology that works.",
+      "titleZh": "Superpowers：智能体开发框架与方法论",
+      "why": "该项目提供了一套 AI Agent 开发框架，帮助开发者更规范地构建和管理智能体工作流。",
+      "url": "https://github.com/obra/superpowers",
+      "link": "",
+      "metric": {
+        "stars": 588,
+        "total": 338836
+      },
+      "heat": 0.184,
+      "publishedAt": "2026-12-16T09:17:42.316Z"
+    },
+    {
+      "id": "v2ex:1265132",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "今天 Plus 5 小时 6.3Astra 额度大概是 18 刀",
+      "titleZh": "实测 Gemini 1.5 Pro 的 API 成本",
+      "why": "网友分享使用 Gemini 1.5 Pro 进行长文本任务的实际 API 消费情况。",
+      "url": "https://www.v2ex.com/t/1265132",
+      "link": "",
+      "metric": {
+        "comments": 17
+      },
+      "heat": 0.172,
+      "publishedAt": "2026-12-16T04:38:21.000Z"
     },
     {
       "id": "hf:paper:2612.21970",
@@ -424,42 +457,8 @@
         "up": 20,
         "comments": 2
       },
-      "heat": 0.185,
+      "heat": 0.169,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "github:obra/superpowers",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "obra/superpowers：An agentic skills framework & software development methodology that works.",
-      "titleZh": "Superpowers：智能体开发框架与方法论",
-      "why": "该项目提供了一套 AI Agent 开发框架，帮助开发者更规范地构建和管理智能体工作流。",
-      "url": "https://github.com/obra/superpowers",
-      "link": "",
-      "metric": {
-        "stars": 588,
-        "total": 338819
-      },
-      "heat": 0.184,
-      "publishedAt": "2026-12-16T08:47:49.624Z"
-    },
-    {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 907,
-        "trend": 687
-      },
-      "heat": 0.159,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hf:paper:2612.21946",
@@ -472,11 +471,28 @@
       "url": "https://huggingface.co/papers/2612.21946",
       "link": "",
       "metric": {
-        "up": 17,
+        "up": 18,
         "comments": 2
       },
-      "heat": 0.157,
+      "heat": 0.153,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 909,
+        "trend": 689
+      },
+      "heat": 0.146,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hf:paper:2612.23625",
@@ -492,41 +508,8 @@
         "up": 16,
         "comments": 1
       },
-      "heat": 0.148,
+      "heat": 0.136,
       "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
-      "titleZh": "Nanbeige4.3-3B 语言模型",
-      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "link": "",
-      "metric": {
-        "likes": 1610,
-        "trend": 632
-      },
-      "heat": 0.146,
-      "publishedAt": "2026-12-08T01:40:01.000Z"
-    },
-    {
-      "id": "v2ex:1265132",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "今天 Plus 5 小时 6.3Astra 额度大概是 18 刀",
-      "titleZh": "实测 Gemini 1.5 Pro 的 API 成本",
-      "why": "网友分享使用 Gemini 1.5 Pro 进行长文本任务的实际 API 消费情况。",
-      "url": "https://www.v2ex.com/t/1265132",
-      "link": "",
-      "metric": {
-        "comments": 14
-      },
-      "heat": 0.144,
-      "publishedAt": "2026-12-16T04:38:21.000Z"
     },
     {
       "id": "hn:50903238",
@@ -542,8 +525,41 @@
         "up": 42,
         "comments": 31
       },
-      "heat": 0.139,
+      "heat": 0.134,
       "publishedAt": "2026-12-15T10:40:41.000Z"
+    },
+    {
+      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
+      "titleZh": "Nanbeige4.3-3B 语言模型",
+      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "link": "",
+      "metric": {
+        "likes": 1611,
+        "trend": 628
+      },
+      "heat": 0.133,
+      "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "v2ex:1265143",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "DSH 配 DeepSeek V4.1 Flash 1214 我看评分挺高 有人用了吗 体验如何？",
+      "titleZh": "DeepSeek V4.1 Flash 搭配 DSH 体验如何？",
+      "why": "用户讨论 DeepSeek 最新模型的性能表现及测评反馈。",
+      "url": "https://www.v2ex.com/t/1265143",
+      "link": "",
+      "metric": {
+        "comments": 13
+      },
+      "heat": 0.131,
+      "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
       "id": "v2ex:1264653",
@@ -558,7 +574,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.134,
+      "heat": 0.131,
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
@@ -574,24 +590,8 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.103,
+      "heat": 0.101,
       "publishedAt": "2026-12-15T07:41:10.000Z"
-    },
-    {
-      "id": "v2ex:1265143",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "DSH 配 DeepSeek V4.1 Flash 1214 我看评分挺高 有人用了吗 体验如何？",
-      "titleZh": "DeepSeek V4.1 Flash 搭配 DSH 体验如何？",
-      "why": "用户讨论 DeepSeek 最新模型的性能表现及测评反馈。",
-      "url": "https://www.v2ex.com/t/1265143",
-      "link": "",
-      "metric": {
-        "comments": 8
-      },
-      "heat": 0.082,
-      "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
       "id": "hn:50906326",
@@ -607,7 +607,7 @@
         "up": 54,
         "comments": 3
       },
-      "heat": 0.08,
+      "heat": 0.078,
       "publishedAt": "2026-12-15T15:44:26.000Z"
     },
     {
@@ -624,7 +624,7 @@
         "up": 44,
         "comments": 8
       },
-      "heat": 0.08,
+      "heat": 0.078,
       "publishedAt": "2026-12-15T17:29:55.000Z"
     },
     {
@@ -640,25 +640,8 @@
       "metric": {
         "comments": 7
       },
-      "heat": 0.072,
+      "heat": 0.071,
       "publishedAt": "2026-12-15T14:27:46.000Z"
-    },
-    {
-      "id": "hn:50902486",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Evidence from Scaling Agents at Anthropic",
-      "titleZh": "Anthropic：探究AI智能体扩展规模的证据",
-      "why": "Anthropic分享了关于智能体规模化运行的最新研究发现与实践洞察。",
-      "url": "https://news.ycombinator.com/item?id=50902486",
-      "link": "https://www.anthropic.com/institute/scaling-agents",
-      "metric": {
-        "up": 34,
-        "comments": 9
-      },
-      "heat": 0.07,
-      "publishedAt": "2026-12-15T08:52:19.000Z"
     },
     {
       "id": "v2ex:1264942",
@@ -673,7 +656,7 @@
       "metric": {
         "comments": 6
       },
-      "heat": 0.062,
+      "heat": 0.061,
       "publishedAt": "2026-12-15T09:34:15.000Z"
     },
     {
@@ -689,8 +672,24 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.052,
+      "heat": 0.051,
       "publishedAt": "2026-12-16T05:34:19.000Z"
+    },
+    {
+      "id": "v2ex:1265213",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "是不是没有必要再用 claude 了",
+      "titleZh": "Claude的领先优势减弱，你还在坚持使用吗？",
+      "why": "网友讨论Claude模型性能优势不再明显，是否值得继续订阅付费。",
+      "url": "https://www.v2ex.com/t/1265213",
+      "link": "",
+      "metric": {
+        "comments": 4
+      },
+      "heat": 0.04,
+      "publishedAt": "2026-12-16T08:15:12.000Z"
     }
   ],
   "homeCount": 5
