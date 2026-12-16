@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T17:47:56.302Z",
-  "rangeStart": "2026-12-08T17:47:42.030Z",
-  "rangeEnd": "2026-12-15T17:47:42.030Z",
+  "generatedAt": "2026-12-16T06:17:53.469Z",
+  "rangeStart": "2026-12-09T06:17:39.373Z",
+  "rangeEnd": "2026-12-16T06:17:39.373Z",
   "total": 60,
-  "intro": "本周AI圈迎来爆发，OpenAI发布GPT-6.3模型并引入Mac自动化功能，Google在科研与代理安全领域持续发力，Anthropic进一步完善企业级开发API。",
+  "intro": "近期 AI 领域进入密集更新期，Google 与 OpenAI 相继推出新一代旗舰模型及重磅功能，侧重提升多模态感知、自主代理操作能力及科研辅助性能，开发者生态与评估机制亦在同步进化。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,7 +15,18 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-11T19:00:00.000Z",
-      "why": "GPT-6.3 Astra大幅提升多模态性能与响应速度，付费用户额度翻倍，直接改善开发者与日常使用体验。"
+      "why": "GPT-6.3 Astra 性能跃升，付费用户额度提升三倍，开发者 API 响应速度显著优化。"
+    },
+    {
+      "id": "deepmind-blog:ff2380d1c077",
+      "title": "Google 发布 Gemini Decision 2 模型",
+      "summary": "Google 推出 Gemini Decision 2 决策模型，在 Artificial Analysis 决策指数中达到顶尖水平。该模型支持文本、图像、音频、视频及 PDF 的原生多模态输入，提供更快的推理速度及 256K 上下文处理能力。现已在 Google AI Studio 和 Gemini for business 公测，定价保持每百万输入 Token 0.10 美元，输出 Token 免费。",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "vendor": "Google",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "why": "Gemini Decision 2 决策模型上线，支持长上下文与原生多模态，且输出免费，极具竞争力。"
     },
     {
       "id": "openai-news:250fe17bbcbb",
@@ -26,7 +37,18 @@
       "category": "feature",
       "importance": 5,
       "publishedAt": "2026-12-14T18:00:00.000Z",
-      "why": "Skydive功能开启桌面自动化新时代，AI能直接操作Mac，极大拓展了工作流与任务自动化的边界。"
+      "why": "Skydive 功能赋予 ChatGPT 操作 Mac 能力，标志 AI 从对话向深度桌面自动化跨越。"
+    },
+    {
+      "id": "deepmind-blog:c89a305ded37",
+      "title": "Google发布音乐生成模型Lyria 4",
+      "summary": "Google推出新一代音乐生成模型Lyria 4，支持基于用户音频片段进行创作。该模型具备深度音乐理解能力，能够对歌曲进行结构化规划，并支持分段编辑、乐器替换及旋律调整，无需从零开始创作。目前已在Google Flow Music、Gemini API、Google AI Studio及Gemini应用中面向部分订阅用户开放。",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "vendor": "Google",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-15T18:01:30.000Z",
+      "why": "Lyria 4 模型深度整合音乐生成与编辑功能，为内容创作领域带来新的 AI 交互范式。"
     },
     {
       "id": "deepmind-blog:59e896b56ef6",
@@ -37,29 +59,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-10T13:59:25.000Z",
-      "why": "AlphaFold Kinome通过揭示激酶信号调控机制，为生命科学研究提供了关键的AI预测工具。"
-    },
-    {
-      "id": "claude-code-releases:e66b1a06064a",
-      "title": "Claude Code v2.1.345发布",
-      "summary": "Claude Code v2.1.345带来多项重磅更新。新增工作流恢复功能，支持全屏模式Shift键选中文本，并优化了模型自动切换机制（如遇到加密分析内容时自动降级模型）。此外，针对企业用户增加了Workforce Identity与Entra ID登录支持，并增强了MCP工具的稳定性和插件管理体验。",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
-      "vendor": "Anthropic",
-      "category": "feature",
-      "importance": 4,
-      "publishedAt": "2026-12-10T22:04:55.000Z",
-      "why": "Claude Code v2.1引入工作流恢复与企业认证，显著提升开发者在复杂项目中的AI协作效率。"
-    },
-    {
-      "id": "gemini-changelog:December 10, 2026:3601eea32576",
-      "title": "Gemini Transcribe 1上线，价格降37%",
-      "summary": "Google在Interactions API和generateContent API发布Gemini Transcribe 1，可作为gemini-3.5-transcribe的直接替代。支持最长8小时音频、词级时间戳、15分钟内8人说话人分离、1000词自定义词表和最多93种语言，付费层价格为每百万token音频输入1.25美元、文本输出7.5美元，较前代低37%。",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog",
-      "vendor": "Google",
-      "category": "model",
-      "importance": 4,
-      "publishedAt": "2026-12-10T12:00:00.000Z",
-      "why": "Gemini Transcribe 1语音转写模型大幅降价并支持多语言，降低了多模态应用开发成本。"
+      "why": "AlphaFold Kinome 揭示细胞激酶信号，AI 持续在复杂生物学研究中展现极高科研价值。"
     }
   ]
 }

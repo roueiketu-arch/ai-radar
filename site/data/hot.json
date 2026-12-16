@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:47:39.793Z",
+  "updatedAt": "2026-12-16T06:17:39.373Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 21
+      "count": 20
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50905666",
       "link": "https://go.dev/blog/llm-era",
       "metric": {
-        "up": 380,
-        "comments": 133
+        "up": 385,
+        "comments": 135
       },
       "heat": 1,
       "publishedAt": "2026-12-15T14:53:47.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3193,
-        "total": 107185
+        "total": 107236
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T05:47:39.793Z"
+      "publishedAt": "2026-12-16T06:17:39.373Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,11 +64,27 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2934,
-        "trend": 2529
+        "likes": 2951,
+        "trend": 2544
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "v2ex:1264816",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "让 6.3astra 尝试还原被打马赛克的内容，耗时 3 分钟",
+      "titleZh": "测试 Gemini 1.5 Pro 还原图片马赛克内容",
+      "why": "网友实测模型处理受损图片的能力，引发对 AI 视觉识别边界的讨论。",
+      "url": "https://www.v2ex.com/t/1264816",
+      "link": "",
+      "metric": {
+        "comments": 64
+      },
+      "heat": 0.97,
+      "publishedAt": "2026-12-15T04:56:22.000Z"
     },
     {
       "id": "hn:50911359",
@@ -81,28 +97,11 @@
       "url": "https://news.ycombinator.com/item?id=50911359",
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "metric": {
-        "up": 153,
-        "comments": 198
+        "up": 165,
+        "comments": 204
       },
-      "heat": 0.85,
+      "heat": 0.875,
       "publishedAt": "2026-12-15T21:57:34.000Z"
-    },
-    {
-      "id": "hf:paper:2612.21487",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
-      "titleZh": "新研究提出从错误尝试中提升大模型推理能力",
-      "why": "研究者探讨如何通过分析测试时推理产生的错误路径，优化模型的思维链效果。",
-      "url": "https://huggingface.co/papers/2612.21487",
-      "link": "",
-      "metric": {
-        "up": 47,
-        "comments": 4
-      },
-      "heat": 0.743,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -115,10 +114,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9984,
-        "trend": 1732
+        "likes": 9991,
+        "trend": 1730
       },
-      "heat": 0.685,
+      "heat": 0.68,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -135,7 +134,7 @@
         "up": 43,
         "comments": 2
       },
-      "heat": 0.68,
+      "heat": 0.676,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -149,10 +148,10 @@
       "url": "https://huggingface.co/papers/2612.22396",
       "link": "",
       "metric": {
-        "up": 40,
+        "up": 42,
         "comments": 2
       },
-      "heat": 0.633,
+      "heat": 0.66,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -166,27 +165,45 @@
       "url": "https://news.ycombinator.com/item?id=50906767",
       "link": "https://jo3-l.dev/posts/chonky-sdk/",
       "metric": {
-        "up": 186,
-        "comments": 111
+        "up": 194,
+        "comments": 113
       },
-      "heat": 0.632,
+      "heat": 0.641,
       "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
-      "id": "v2ex:1264816",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "让 6.3astra 尝试还原被打马赛克的内容，耗时 3 分钟",
-      "titleZh": "测试 Gemini 1.5 Pro 还原图片马赛克内容",
-      "why": "网友实测模型处理受损图片的能力，引发对 AI 视觉识别边界的讨论。",
-      "url": "https://www.v2ex.com/t/1264816",
+      "id": "hf:paper:2612.22573",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "titleZh": "360°-JEPA：仅靠潜空间预测掌握全景几何",
+      "why": "该论文探索让预训练视觉编码器仅通过潜空间预测，即可处理复杂的 360 度全景几何关系。",
+      "url": "https://huggingface.co/papers/2612.22573",
       "link": "",
       "metric": {
-        "comments": 63
+        "up": 38,
+        "comments": 1
       },
-      "heat": 0.543,
-      "publishedAt": "2026-12-15T04:56:22.000Z"
+      "heat": 0.597,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.22951",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "titleZh": "Just-in-Time Worlds：能实时演化的动态世界模型",
+      "why": "研究者提出一种能根据用户路径即时构建并动态演化场景的世界模型。",
+      "url": "https://huggingface.co/papers/2612.22951",
+      "link": "",
+      "metric": {
+        "up": 35,
+        "comments": 2
+      },
+      "heat": 0.55,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hn:50906936",
@@ -199,10 +216,10 @@
       "url": "https://news.ycombinator.com/item?id=50906936",
       "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "metric": {
-        "up": 146,
+        "up": 148,
         "comments": 102
       },
-      "heat": 0.542,
+      "heat": 0.537,
       "publishedAt": "2026-12-15T16:30:49.000Z"
     },
     {
@@ -217,10 +234,26 @@
       "link": "",
       "metric": {
         "stars": 1685,
-        "total": 16567
+        "total": 16621
       },
       "heat": 0.528,
-      "publishedAt": "2026-12-16T05:47:39.793Z"
+      "publishedAt": "2026-12-16T06:17:39.373Z"
+    },
+    {
+      "id": "v2ex:1264557",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "现在有什么相对安全的方式用 claude 吗",
+      "titleZh": "如何更安全地使用并订阅 Claude 服务？",
+      "why": "网友探讨如何避免 Claude 账号被封禁，并寻求更安全的订阅与充值方案。",
+      "url": "https://www.v2ex.com/t/1264557",
+      "link": "",
+      "metric": {
+        "comments": 34
+      },
+      "heat": 0.515,
+      "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
       "id": "hf:paper:2612.22942",
@@ -236,59 +269,8 @@
         "up": 31,
         "comments": 1
       },
-      "heat": 0.49,
+      "heat": 0.487,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.22951",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-      "titleZh": "Just-in-Time Worlds：能实时演化的动态世界模型",
-      "why": "研究者提出一种能根据用户路径即时构建并动态演化场景的世界模型。",
-      "url": "https://huggingface.co/papers/2612.22951",
-      "link": "",
-      "metric": {
-        "up": 30,
-        "comments": 1
-      },
-      "heat": 0.474,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.22573",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "360°-JEPA: Latent Prediction Is All You Need",
-      "titleZh": "360°-JEPA：仅靠潜空间预测掌握全景几何",
-      "why": "该论文探索让预训练视觉编码器仅通过潜空间预测，即可处理复杂的 360 度全景几何关系。",
-      "url": "https://huggingface.co/papers/2612.22573",
-      "link": "",
-      "metric": {
-        "up": 22,
-        "comments": 1
-      },
-      "heat": 0.348,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "Ideogram-4.6-dev 发布",
-      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "link": "",
-      "metric": {
-        "likes": 1232,
-        "trend": 865
-      },
-      "heat": 0.342,
-      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "hf:paper:2612.21257",
@@ -301,11 +283,79 @@
       "url": "https://huggingface.co/papers/2612.21257",
       "link": "",
       "metric": {
+        "up": 24,
+        "comments": 1
+      },
+      "heat": 0.377,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50914441",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "titleZh": "AI攻击工具正在加速暴露技术债",
+      "why": "讨论AI辅助开发工具引发的安全性与技术债务遗留问题。",
+      "url": "https://news.ycombinator.com/item?id=50914441",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "metric": {
+        "up": 108,
+        "comments": 66
+      },
+      "heat": 0.366,
+      "publishedAt": "2026-12-16T03:26:39.000Z"
+    },
+    {
+      "id": "hf:paper:2612.11004",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "titleZh": "AV-DuplexBench：全双工音视频对话交互评估基准",
+      "why": "针对实时AI交互中音视频融合处理能力提出的新型评价基准。",
+      "url": "https://huggingface.co/papers/2612.11004",
+      "link": "",
+      "metric": {
+        "up": 22,
+        "comments": 1
+      },
+      "heat": 0.346,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "link": "",
+      "metric": {
+        "likes": 1236,
+        "trend": 867
+      },
+      "heat": 0.341,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "hf:paper:2612.24800",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "titleZh": "Sage Evolve：解决大模型训练中过拟合与基准测试饱和问题",
+      "why": "提出了一种双循环架构，通过动态能力观察而非静态基准测试来驱动模型自我进化。",
+      "url": "https://huggingface.co/papers/2612.24800",
+      "link": "",
+      "metric": {
         "up": 21,
         "comments": 1
       },
-      "heat": 0.332,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "heat": 0.33,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "hn:50905922",
@@ -321,25 +371,8 @@
         "up": 91,
         "comments": 57
       },
-      "heat": 0.317,
+      "heat": 0.313,
       "publishedAt": "2026-12-15T15:13:59.000Z"
-    },
-    {
-      "id": "hn:50914441",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "titleZh": "AI攻击工具正在加速暴露技术债",
-      "why": "讨论AI辅助开发工具引发的安全性与技术债务遗留问题。",
-      "url": "https://news.ycombinator.com/item?id=50914441",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "metric": {
-        "up": 90,
-        "comments": 54
-      },
-      "heat": 0.307,
-      "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
       "id": "github:mksglu/context-mode",
@@ -353,27 +386,27 @@
       "link": "",
       "metric": {
         "stars": 968,
-        "total": 41355
+        "total": 41371
       },
       "heat": 0.303,
-      "publishedAt": "2026-12-16T05:47:39.793Z"
+      "publishedAt": "2026-12-16T06:17:39.373Z"
     },
     {
-      "id": "hf:paper:2612.11004",
+      "id": "hf:paper:2612.21970",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
-      "titleZh": "AV-DuplexBench：全双工音视频对话交互评估基准",
-      "why": "针对实时AI交互中音视频融合处理能力提出的新型评价基准。",
-      "url": "https://huggingface.co/papers/2612.11004",
+      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "titleZh": "ArtRL：用于智能体强化学习的在线自适应任务重写框架",
+      "why": "提出新范式解决强化学习中任务难度固定导致的训练瓶颈问题。",
+      "url": "https://huggingface.co/papers/2612.21970",
       "link": "",
       "metric": {
         "up": 19,
-        "comments": 1
+        "comments": 2
       },
-      "heat": 0.301,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
+      "heat": 0.299,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -387,43 +420,10 @@
       "link": "",
       "metric": {
         "stars": 953,
-        "total": 348572
+        "total": 348605
       },
       "heat": 0.298,
-      "publishedAt": "2026-12-16T05:47:39.793Z"
-    },
-    {
-      "id": "v2ex:1264557",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "现在有什么相对安全的方式用 claude 吗",
-      "titleZh": "如何更安全地使用并订阅 Claude 服务？",
-      "why": "网友探讨如何避免 Claude 账号被封禁，并寻求更安全的订阅与充值方案。",
-      "url": "https://www.v2ex.com/t/1264557",
-      "link": "",
-      "metric": {
-        "comments": 34
-      },
-      "heat": 0.293,
-      "publishedAt": "2026-12-14T06:51:18.000Z"
-    },
-    {
-      "id": "hf:paper:2612.21970",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-      "titleZh": "ArtRL：用于智能体强化学习的在线自适应任务重写框架",
-      "why": "提出新范式解决强化学习中任务难度固定导致的训练瓶颈问题。",
-      "url": "https://huggingface.co/papers/2612.21970",
-      "link": "",
-      "metric": {
-        "up": 18,
-        "comments": 2
-      },
-      "heat": 0.285,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "publishedAt": "2026-12-16T06:17:39.373Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -436,10 +436,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 895,
-        "trend": 677
+        "likes": 898,
+        "trend": 679
       },
-      "heat": 0.268,
+      "heat": 0.267,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -453,10 +453,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1607,
-        "trend": 631
+        "likes": 1610,
+        "trend": 632
       },
-      "heat": 0.25,
+      "heat": 0.248,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -470,10 +470,10 @@
       "url": "https://news.ycombinator.com/item?id=50913660",
       "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "metric": {
-        "up": 83,
-        "comments": 30
+        "up": 90,
+        "comments": 34
       },
-      "heat": 0.221,
+      "heat": 0.241,
       "publishedAt": "2026-12-16T01:42:12.000Z"
     },
     {
@@ -488,10 +488,10 @@
       "link": "",
       "metric": {
         "stars": 672,
-        "total": 273154
+        "total": 273175
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-16T05:47:39.793Z"
+      "publishedAt": "2026-12-16T06:17:39.373Z"
     },
     {
       "id": "hn:50913292",
@@ -505,10 +505,26 @@
       "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "metric": {
         "up": 46,
-        "comments": 42
+        "comments": 43
       },
-      "heat": 0.201,
+      "heat": 0.202,
       "publishedAt": "2026-12-16T01:02:34.000Z"
+    },
+    {
+      "id": "v2ex:1264653",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "DeepSeek V4.1 Flash 顶着 gpt6.3 的热搜发布了 1214",
+      "titleZh": "DeepSeek-V4.1-Flash-1214 正式发布",
+      "why": "DeepSeek 更新了模型版本，用户正在讨论新版本的实际体验和性能表现。",
+      "url": "https://www.v2ex.com/t/1264653",
+      "link": "",
+      "metric": {
+        "comments": 13
+      },
+      "heat": 0.197,
+      "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -522,10 +538,10 @@
       "link": "",
       "metric": {
         "stars": 588,
-        "total": 338690
+        "total": 338712
       },
       "heat": 0.184,
-      "publishedAt": "2026-12-16T05:47:39.793Z"
+      "publishedAt": "2026-12-16T06:17:39.373Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -538,8 +554,8 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 587,
-        "trend": 442
+        "likes": 590,
+        "trend": 445
       },
       "heat": 0.175,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -558,24 +574,40 @@
         "up": 41,
         "comments": 31
       },
-      "heat": 0.159,
+      "heat": 0.157,
       "publishedAt": "2026-12-15T10:40:41.000Z"
     },
     {
-      "id": "v2ex:1264653",
+      "id": "v2ex:1264886",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "DeepSeek V4.1 Flash 顶着 gpt6.3 的热搜发布了 1214",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 正式发布",
-      "why": "DeepSeek 更新了模型版本，用户正在讨论新版本的实际体验和性能表现。",
-      "url": "https://www.v2ex.com/t/1264653",
+      "title": "大家怎么看待 ChatGPT 最新版本自带的“模型提供商”",
+      "titleZh": "如何看待ChatGPT新增的“模型提供商”设置？",
+      "why": "网友讨论该功能是否意味着OpenAI正在识别并应对第三方中转服务。",
+      "url": "https://www.v2ex.com/t/1264886",
       "link": "",
       "metric": {
-        "comments": 13
+        "comments": 10
       },
-      "heat": 0.112,
-      "publishedAt": "2026-12-14T11:52:50.000Z"
+      "heat": 0.152,
+      "publishedAt": "2026-12-15T07:41:10.000Z"
+    },
+    {
+      "id": "v2ex:1265008",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Skydive 和我昨天做的「知了」功能类似啊，我去，我的还便宜。",
+      "titleZh": "开源桌面AI工具desktop-ai分享",
+      "why": "开发者分享其自研的桌面AI工具，因与竞品功能相似且性价比更高引发讨论。",
+      "url": "https://www.v2ex.com/t/1265008",
+      "link": "",
+      "metric": {
+        "comments": 6
+      },
+      "heat": 0.091,
+      "publishedAt": "2026-12-15T14:27:46.000Z"
     },
     {
       "id": "hn:50906326",
@@ -591,7 +623,7 @@
         "up": 53,
         "comments": 3
       },
-      "heat": 0.091,
+      "heat": 0.09,
       "publishedAt": "2026-12-15T15:44:26.000Z"
     },
     {
@@ -608,40 +640,8 @@
         "up": 43,
         "comments": 8
       },
-      "heat": 0.091,
+      "heat": 0.09,
       "publishedAt": "2026-12-15T17:29:55.000Z"
-    },
-    {
-      "id": "v2ex:1264886",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "大家怎么看待 ChatGPT 最新版本自带的“模型提供商”",
-      "titleZh": "如何看待ChatGPT新增的“模型提供商”设置？",
-      "why": "网友讨论该功能是否意味着OpenAI正在识别并应对第三方中转服务。",
-      "url": "https://www.v2ex.com/t/1264886",
-      "link": "",
-      "metric": {
-        "comments": 10
-      },
-      "heat": 0.086,
-      "publishedAt": "2026-12-15T07:41:10.000Z"
-    },
-    {
-      "id": "v2ex:1264770",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Codex 重置有什么限制吗？",
-      "titleZh": "Codex 用户讨论额度重置限制",
-      "why": "用户交流账号额度重置规则，反映当前额度消耗速度较快。",
-      "url": "https://www.v2ex.com/t/1264770",
-      "link": "",
-      "metric": {
-        "comments": 10
-      },
-      "heat": 0.086,
-      "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
       "id": "hn:50902486",
@@ -657,7 +657,7 @@
         "up": 34,
         "comments": 8
       },
-      "heat": 0.077,
+      "heat": 0.076,
       "publishedAt": "2026-12-15T08:52:19.000Z"
     },
     {
@@ -673,24 +673,24 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.043,
+      "heat": 0.076,
       "publishedAt": "2026-12-16T04:38:21.000Z"
     },
     {
-      "id": "v2ex:1265008",
+      "id": "v2ex:1264942",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "Skydive 和我昨天做的「知了」功能类似啊，我去，我的还便宜。",
-      "titleZh": "开源桌面AI工具desktop-ai分享",
-      "why": "开发者分享其自研的桌面AI工具，因与竞品功能相似且性价比更高引发讨论。",
-      "url": "https://www.v2ex.com/t/1265008",
+      "title": "之前我的 Plus 账号是一直没有 5 小时额度，今天一看发现出现了！",
+      "titleZh": "ChatGPT Plus 账号额度限制疑云",
+      "why": "用户反馈Plus账号额度恢复情况不一，猜测与地区设置或官方额度调整有关。",
+      "url": "https://www.v2ex.com/t/1264942",
       "link": "",
       "metric": {
         "comments": 5
       },
-      "heat": 0.043,
-      "publishedAt": "2026-12-15T14:27:46.000Z"
+      "heat": 0.076,
+      "publishedAt": "2026-12-15T09:34:15.000Z"
     }
   ],
   "homeCount": 5
