@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:17:41.182Z",
+  "updatedAt": "2026-12-16T16:47:39.760Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 50
+      "count": 51
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50917761",
       "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "metric": {
-        "up": 539,
-        "comments": 323
+        "up": 541,
+        "comments": 325
       },
       "heat": 1,
       "publishedAt": "2026-12-16T11:02:32.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2615,
-        "total": 17431
+        "total": 17468
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T16:17:41.182Z"
+      "publishedAt": "2026-12-16T16:47:39.760Z"
     },
     {
       "id": "hf:paper:2612.22573",
@@ -64,7 +64,7 @@
       "url": "https://huggingface.co/papers/2612.22573",
       "link": "",
       "metric": {
-        "up": 175,
+        "up": 196,
         "comments": 1
       },
       "heat": 1,
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=50911359",
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "metric": {
-        "up": 349,
-        "comments": 397
+        "up": 354,
+        "comments": 399
       },
-      "heat": 0.965,
+      "heat": 0.967,
       "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 2126,
-        "total": 108118
+        "total": 108164
       },
       "heat": 0.813,
-      "publishedAt": "2026-12-16T16:17:41.182Z"
+      "publishedAt": "2026-12-16T16:47:39.760Z"
     },
     {
       "id": "hn:50914441",
@@ -115,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=50914441",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "metric": {
-        "up": 389,
-        "comments": 242
+        "up": 401,
+        "comments": 246
       },
-      "heat": 0.737,
+      "heat": 0.75,
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349262
+        "total": 349296
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-16T16:17:41.182Z"
+      "publishedAt": "2026-12-16T16:47:39.760Z"
     },
     {
       "id": "hf:paper:2612.22396",
@@ -149,28 +149,28 @@
       "url": "https://huggingface.co/papers/2612.22396",
       "link": "",
       "metric": {
-        "up": 73,
+        "up": 74,
         "comments": 2
       },
-      "heat": 0.417,
+      "heat": 0.378,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
-      "id": "hn:50906767",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "titleZh": "Anthropic 与 OpenAI SDK 导致 Go 二进制文件暴增 75M…",
-      "why": "开发者讨论 AI 开发工具包在 Go 语言中引发的体积膨胀问题。",
-      "url": "https://news.ycombinator.com/item?id=50906767",
-      "link": "https://jo3-l.dev/posts/chonky-sdk/",
+      "id": "github:shanraisshan/claude-code-best-practice",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "shanraisshan/claude-code-best-practice：from vibe coding to agentic engineering - practice makes claude perfect",
+      "titleZh": "Claude Code最佳实践指南",
+      "why": "汇总了从简单提示词到智能体工程的演进方法，帮助用户更高效使用Claude进行开发。",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "link": "",
       "metric": {
-        "up": 242,
-        "comments": 123
+        "stars": 899,
+        "total": 70940
       },
-      "heat": 0.412,
-      "publishedAt": "2026-12-15T16:19:24.000Z"
+      "heat": 0.344,
+      "publishedAt": "2026-12-16T16:47:39.760Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -183,10 +183,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3127,
-        "trend": 2670
+        "likes": 3136,
+        "trend": 2679
       },
-      "heat": 0.381,
+      "heat": 0.342,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -201,7 +201,7 @@
       "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "metric": {
         "up": 182,
-        "comments": 96
+        "comments": 97
       },
       "heat": 0.316,
       "publishedAt": "2026-12-16T01:42:12.000Z"
@@ -217,28 +217,11 @@
       "url": "https://huggingface.co/papers/2612.22951",
       "link": "",
       "metric": {
-        "up": 55,
+        "up": 56,
         "comments": 2
       },
-      "heat": 0.314,
+      "heat": 0.286,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50906936",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-      "titleZh": "ChatGPT：Chat、Work 和 Codex 功能现已共享使用限额",
-      "why": "用户讨论OpenAI调整使用限额规则及其对日常工作流的影响。",
-      "url": "https://news.ycombinator.com/item?id=50906936",
-      "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "metric": {
-        "up": 155,
-        "comments": 108
-      },
-      "heat": 0.313,
-      "publishedAt": "2026-12-15T16:30:49.000Z"
     },
     {
       "id": "hn:50913292",
@@ -252,9 +235,9 @@
       "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "metric": {
         "up": 84,
-        "comments": 109
+        "comments": 112
       },
-      "heat": 0.255,
+      "heat": 0.259,
       "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
@@ -268,9 +251,9 @@
       "url": "https://www.v2ex.com/t/1265213",
       "link": "",
       "metric": {
-        "comments": 26
+        "comments": 27
       },
-      "heat": 0.245,
+      "heat": 0.255,
       "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
@@ -285,10 +268,27 @@
       "link": "",
       "metric": {
         "stars": 621,
-        "total": 9723
+        "total": 9760
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-16T16:17:41.182Z"
+      "publishedAt": "2026-12-16T16:47:39.760Z"
+    },
+    {
+      "id": "hn:50921547",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Titanium",
+      "titleZh": "Gemini Titanium新模型热议",
+      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
+      "url": "https://news.ycombinator.com/item?id=50921547",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "metric": {
+        "up": 141,
+        "comments": 67
+      },
+      "heat": 0.231,
+      "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -301,28 +301,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10079,
-        "trend": 1642
+        "likes": 10084,
+        "trend": 1640
       },
-      "heat": 0.235,
+      "heat": 0.209,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hf:paper:2612.11004",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
-      "titleZh": "AV-DuplexBench：全双工音视频对话交互评估基准",
-      "why": "针对实时AI交互中音视频融合处理能力提出的新型评价基准。",
-      "url": "https://huggingface.co/papers/2612.11004",
-      "link": "",
-      "metric": {
-        "up": 37,
-        "comments": 1
-      },
-      "heat": 0.211,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "github:zaneris/passenger",
@@ -336,10 +319,10 @@
       "link": "",
       "metric": {
         "stars": 521,
-        "total": 1768
+        "total": 1778
       },
       "heat": 0.199,
-      "publishedAt": "2026-12-16T16:17:41.182Z"
+      "publishedAt": "2026-12-16T16:47:39.760Z"
     },
     {
       "id": "v2ex:1265132",
@@ -358,21 +341,20 @@
       "publishedAt": "2026-12-16T04:38:21.000Z"
     },
     {
-      "id": "hf:paper:2612.22942",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-      "titleZh": "TAM：将3D点跟踪器改造为机器人操作策略",
-      "why": "该研究提出一种新方法，通过重用预训练视频扩散模型来实现通用的机器人动作规划。",
-      "url": "https://huggingface.co/papers/2612.22942",
+      "id": "v2ex:1265240",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "ChatGPT 可以认领 @dotmail.com 邮箱了",
+      "titleZh": "ChatGPT 旗下 Dot 支持注册个性化邮箱",
+      "why": "ChatGPT 的 Dot 功能现已向 Plus 用户开放自定义个性化邮箱注册。",
+      "url": "https://www.v2ex.com/t/1265240",
       "link": "",
       "metric": {
-        "up": 34,
-        "comments": 1
+        "comments": 20
       },
-      "heat": 0.194,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "heat": 0.189,
+      "publishedAt": "2026-12-16T09:19:47.000Z"
     },
     {
       "id": "v2ex:1265143",
@@ -391,37 +373,21 @@
       "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
-      "id": "hf:paper:2612.21257",
+      "id": "hf:paper:2612.11004",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
-      "titleZh": "InnovatorVL-v2：面向科研与工业的多模态大模型",
-      "why": "基于Qwen3.5构建，通过强化数据筛选与指令合成提升科研理解能力。",
-      "url": "https://huggingface.co/papers/2612.21257",
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "titleZh": "AV-DuplexBench：全双工音视频对话交互评估基准",
+      "why": "针对实时AI交互中音视频融合处理能力提出的新型评价基准。",
+      "url": "https://huggingface.co/papers/2612.11004",
       "link": "",
       "metric": {
-        "up": 33,
+        "up": 37,
         "comments": 1
       },
       "heat": 0.189,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1265240",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "ChatGPT 可以认领 @dotmail.com 邮箱了",
-      "titleZh": "ChatGPT 旗下 Dot 支持注册个性化邮箱",
-      "why": "ChatGPT 的 Dot 功能现已向 Plus 用户开放自定义个性化邮箱注册。",
-      "url": "https://www.v2ex.com/t/1265240",
-      "link": "",
-      "metric": {
-        "comments": 19
-      },
-      "heat": 0.179,
-      "publishedAt": "2026-12-16T09:19:47.000Z"
+      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "v2ex:1265236",
@@ -450,11 +416,45 @@
       "url": "https://news.ycombinator.com/item?id=50916885",
       "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
       "metric": {
-        "up": 101,
-        "comments": 52
+        "up": 104,
+        "comments": 54
+      },
+      "heat": 0.178,
+      "publishedAt": "2026-12-16T09:15:56.000Z"
+    },
+    {
+      "id": "hf:paper:2612.22942",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "titleZh": "TAM：将3D点跟踪器改造为机器人操作策略",
+      "why": "该研究提出一种新方法，通过重用预训练视频扩散模型来实现通用的机器人动作规划。",
+      "url": "https://huggingface.co/papers/2612.22942",
+      "link": "",
+      "metric": {
+        "up": 34,
+        "comments": 1
       },
       "heat": 0.173,
-      "publishedAt": "2026-12-16T09:15:56.000Z"
+      "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.21257",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+      "titleZh": "InnovatorVL-v2：面向科研与工业的多模态大模型",
+      "why": "基于Qwen3.5构建，通过强化数据筛选与指令合成提升科研理解能力。",
+      "url": "https://huggingface.co/papers/2612.21257",
+      "link": "",
+      "metric": {
+        "up": 33,
+        "comments": 1
+      },
+      "heat": 0.168,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.24800",
@@ -470,8 +470,25 @@
         "up": 30,
         "comments": 2
       },
-      "heat": 0.171,
+      "heat": 0.153,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50921426",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
+      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
+      "url": "https://news.ycombinator.com/item?id=50921426",
+      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "metric": {
+        "up": 116,
+        "comments": 26
+      },
+      "heat": 0.141,
+      "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -484,10 +501,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1263,
-        "trend": 886
+        "likes": 1264,
+        "trend": 887
       },
-      "heat": 0.127,
+      "heat": 0.113,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -504,7 +521,7 @@
         "up": 19,
         "comments": 1
       },
-      "heat": 0.109,
+      "heat": 0.097,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -521,7 +538,7 @@
         "up": 19,
         "comments": 2
       },
-      "heat": 0.109,
+      "heat": 0.097,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -535,10 +552,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 934,
-        "trend": 711
+        "likes": 935,
+        "trend": 712
       },
-      "heat": 0.102,
+      "heat": 0.091,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -568,28 +585,11 @@
       "url": "https://huggingface.co/papers/2612.24999",
       "link": "",
       "metric": {
-        "up": 12,
+        "up": 13,
         "comments": 1
       },
-      "heat": 0.069,
+      "heat": 0.066,
       "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
-      "titleZh": "Nanbeige4.3-3B 语言模型",
-      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "link": "",
-      "metric": {
-        "likes": 1623,
-        "trend": 478
-      },
-      "heat": 0.068,
-      "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
       "id": "github:jamwithai/production-agentic-rag-course",
@@ -603,27 +603,27 @@
       "link": "",
       "metric": {
         "stars": 170,
-        "total": 10772
+        "total": 10781
       },
       "heat": 0.065,
-      "publishedAt": "2026-12-16T16:17:41.182Z"
+      "publishedAt": "2026-12-16T16:47:39.760Z"
     },
     {
-      "id": "github:shanraisshan/claude-code-best-practice",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "shanraisshan/claude-code-best-practice：from vibe coding to agentic engineering - practice makes claude perfect",
-      "titleZh": "Claude Code最佳实践指南",
-      "why": "汇总了从简单提示词到智能体工程的演进方法，帮助用户更高效使用Claude进行开发。",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
+      "titleZh": "Nanbeige4.3-3B 语言模型",
+      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "stars": 160,
-        "total": 70919
+        "likes": 1623,
+        "trend": 467
       },
-      "heat": 0.061,
-      "publishedAt": "2026-12-16T16:17:41.182Z"
+      "heat": 0.06,
+      "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
       "id": "hn:50907830",
@@ -674,23 +674,6 @@
       },
       "heat": 0.047,
       "publishedAt": "2026-12-16T05:34:19.000Z"
-    },
-    {
-      "id": "hn:50921547",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Titanium",
-      "titleZh": "Gemini Titanium新模型热议",
-      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
-      "url": "https://news.ycombinator.com/item?id=50921547",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "metric": {
-        "up": 32,
-        "comments": 6
-      },
-      "heat": 0.037,
-      "publishedAt": "2026-12-16T16:03:28.000Z"
     }
   ],
   "homeCount": 5

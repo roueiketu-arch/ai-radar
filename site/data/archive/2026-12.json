@@ -47,6 +47,36 @@
       "dd": 1
     },
     {
+      "id": "claude-release-notes:December 16, 2026:3add567699fe",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude支持第三方应用接入账号登录",
+      "summary": "Anthropic推出了测试版的Claude账号登录支持，允许开发者在其连接器、应用或网站中集成Claude账号登录功能。用户可以通过Claude账号直接完成注册或登录，该功能旨在简化跨平台的身份验证体验。",
+      "originalTitle": "Signing in with Claude",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
+      "id": "claude-release-notes:December 16, 2026:5d262961e2cd",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude Console上线自助创建登录应用功能",
+      "summary": "开发者现可在Claude Console中自助创建用于Claude登录的应用，无需额外申请访问权限。该功能支持添加最多10名测试用户进行验证，测试完成后可提交发布审核。这一更新降低了集成Claude认证的开发门槛。",
+      "originalTitle": "Self-serve apps for signing in with Claude",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "anthropic-news:/news/model-hardware-standard-arm",
       "source": "anthropic-news",
       "sourceName": "Anthropic News",
