@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T02:47:41.197Z",
+  "updatedAt": "2026-12-16T03:17:41.697Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 12
+      "count": 13
     },
     "v2ex": {
       "ok": true,
-      "count": 20
+      "count": 18
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50905666",
       "link": "https://go.dev/blog/llm-era",
       "metric": {
-        "up": 341,
-        "comments": 117
+        "up": 351,
+        "comments": 118
       },
       "heat": 1,
       "publishedAt": "2026-12-15T14:53:47.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3193,
-        "total": 106921
+        "total": 106969
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T02:47:41.197Z"
+      "publishedAt": "2026-12-16T03:17:41.697Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2884,
-        "trend": 2496
+        "likes": 2896,
+        "trend": 2505
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,9 +81,9 @@
       "url": "https://www.v2ex.com/t/1264800",
       "link": "",
       "metric": {
-        "comments": 85
+        "comments": 86
       },
-      "heat": 0.99,
+      "heat": 0.981,
       "publishedAt": "2026-12-15T03:56:24.000Z"
     },
     {
@@ -100,7 +100,7 @@
         "up": 46,
         "comments": 4
       },
-      "heat": 0.737,
+      "heat": 0.735,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -114,11 +114,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9957,
-        "trend": 1757
+        "likes": 9960,
+        "trend": 1746
       },
-      "heat": 0.704,
+      "heat": 0.697,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:50911359",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI was cheap until we couldn't work without it",
+      "titleZh": "AI 成本上升：从廉价尝鲜到依赖后的价值博弈",
+      "why": "网友探讨AI服务从早期低价推广到如今因不可或缺而产生高昂依赖成本的现状。",
+      "url": "https://news.ycombinator.com/item?id=50911359",
+      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "metric": {
+        "up": 97,
+        "comments": 154
+      },
+      "heat": 0.69,
+      "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
       "id": "hf:paper:2612.21728",
@@ -134,25 +151,8 @@
         "up": 43,
         "comments": 2
       },
-      "heat": 0.689,
+      "heat": 0.687,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50911359",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI was cheap until we couldn't work without it",
-      "titleZh": "AI 成本上升：从廉价尝鲜到依赖后的价值博弈",
-      "why": "网友探讨AI服务从早期低价推广到如今因不可或缺而产生高昂依赖成本的现状。",
-      "url": "https://news.ycombinator.com/item?id=50911359",
-      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "metric": {
-        "up": 88,
-        "comments": 147
-      },
-      "heat": 0.664,
-      "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
       "id": "hn:50906767",
@@ -165,10 +165,10 @@
       "url": "https://news.ycombinator.com/item?id=50906767",
       "link": "https://jo3-l.dev/posts/chonky-sdk/",
       "metric": {
-        "up": 170,
-        "comments": 104
+        "up": 173,
+        "comments": 105
       },
-      "heat": 0.657,
+      "heat": 0.652,
       "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
@@ -182,11 +182,28 @@
       "url": "https://news.ycombinator.com/item?id=50906936",
       "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "metric": {
-        "up": 145,
+        "up": 146,
         "comments": 100
       },
-      "heat": 0.6,
+      "heat": 0.589,
       "publishedAt": "2026-12-15T16:30:49.000Z"
+    },
+    {
+      "id": "github:bittersecurity/decepticon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "BitterSecurity/Decepticon：Autonomous Hacking Agent for Red Team",
+      "titleZh": "Decepticon：红队自动渗透测试 AI Agent",
+      "why": "该项目通过 AI 代理实现自动化的漏洞扫描和渗透测试，引发安全社区关注。",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "link": "",
+      "metric": {
+        "stars": 1685,
+        "total": 16330
+      },
+      "heat": 0.528,
+      "publishedAt": "2026-12-16T03:17:41.697Z"
     },
     {
       "id": "hf:paper:2612.22396",
@@ -202,25 +219,8 @@
         "up": 33,
         "comments": 2
       },
-      "heat": 0.529,
+      "heat": 0.527,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "github:bittersecurity/decepticon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "BitterSecurity/Decepticon：Autonomous Hacking Agent for Red Team",
-      "titleZh": "Decepticon：红队自动渗透测试 AI Agent",
-      "why": "该项目通过 AI 代理实现自动化的漏洞扫描和渗透测试，引发安全社区关注。",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "link": "",
-      "metric": {
-        "stars": 1685,
-        "total": 16276
-      },
-      "heat": 0.528,
-      "publishedAt": "2026-12-16T02:47:41.197Z"
     },
     {
       "id": "hf:paper:2612.22942",
@@ -236,25 +236,8 @@
         "up": 30,
         "comments": 1
       },
-      "heat": 0.481,
+      "heat": 0.479,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50905922",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Browser in the Agent API",
-      "titleZh": "Perplexity推出Agent API，意在打造AI时代的浏览器",
-      "why": "网友讨论Perplexity如何通过API接口深度集成，改变用户与浏览器交互的模式。",
-      "url": "https://news.ycombinator.com/item?id=50905922",
-      "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-      "metric": {
-        "up": 91,
-        "comments": 55
-      },
-      "heat": 0.35,
-      "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -270,8 +253,25 @@
         "likes": 1224,
         "trend": 863
       },
-      "heat": 0.346,
+      "heat": 0.345,
       "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "hn:50905922",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Browser in the Agent API",
+      "titleZh": "Perplexity推出Agent API，意在打造AI时代的浏览器",
+      "why": "网友讨论Perplexity如何通过API接口深度集成，改变用户与浏览器交互的模式。",
+      "url": "https://news.ycombinator.com/item?id=50905922",
+      "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "metric": {
+        "up": 91,
+        "comments": 55
+      },
+      "heat": 0.342,
+      "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
       "id": "v2ex:1264557",
@@ -284,9 +284,9 @@
       "url": "https://www.v2ex.com/t/1264557",
       "link": "",
       "metric": {
-        "comments": 33
+        "comments": 34
       },
-      "heat": 0.327,
+      "heat": 0.33,
       "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
@@ -300,9 +300,9 @@
       "url": "https://www.v2ex.com/t/1264742",
       "link": "",
       "metric": {
-        "comments": 32
+        "comments": 33
       },
-      "heat": 0.317,
+      "heat": 0.32,
       "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
@@ -317,10 +317,10 @@
       "link": "",
       "metric": {
         "stars": 968,
-        "total": 41253
+        "total": 41281
       },
       "heat": 0.303,
-      "publishedAt": "2026-12-16T02:47:41.197Z"
+      "publishedAt": "2026-12-16T03:17:41.697Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -334,10 +334,10 @@
       "link": "",
       "metric": {
         "stars": 953,
-        "total": 348409
+        "total": 348434
       },
       "heat": 0.298,
-      "publishedAt": "2026-12-16T02:47:41.197Z"
+      "publishedAt": "2026-12-16T03:17:41.697Z"
     },
     {
       "id": "hf:paper:2612.21970",
@@ -353,7 +353,7 @@
         "up": 18,
         "comments": 2
       },
-      "heat": 0.288,
+      "heat": 0.287,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -367,8 +367,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 888,
-        "trend": 670
+        "likes": 889,
+        "trend": 671
       },
       "heat": 0.268,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -384,10 +384,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1603,
-        "trend": 628
+        "likes": 1604,
+        "trend": 629
       },
-      "heat": 0.252,
+      "heat": 0.251,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -402,10 +402,10 @@
       "link": "",
       "metric": {
         "stars": 672,
-        "total": 273071
+        "total": 273087
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-16T02:47:41.197Z"
+      "publishedAt": "2026-12-16T03:17:41.697Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -419,27 +419,10 @@
       "link": "",
       "metric": {
         "stars": 588,
-        "total": 338584
+        "total": 338601
       },
       "heat": 0.184,
-      "publishedAt": "2026-12-16T02:47:41.197Z"
-    },
-    {
-      "id": "hn:50903238",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
-      "titleZh": "AI时代程序员面试应该怎么考？",
-      "why": "开发者讨论在AI辅助编程普及下，如何重新设计面试考核流程以评估候选人真实水平。",
-      "url": "https://news.ycombinator.com/item?id=50903238",
-      "link": "",
-      "metric": {
-        "up": 41,
-        "comments": 31
-      },
-      "heat": 0.179,
-      "publishedAt": "2026-12-15T10:40:41.000Z"
+      "publishedAt": "2026-12-16T03:17:41.697Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -457,6 +440,40 @@
       },
       "heat": 0.176,
       "publishedAt": "2026-12-07T18:55:29.000Z"
+    },
+    {
+      "id": "hn:50903238",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+      "titleZh": "AI时代程序员面试应该怎么考？",
+      "why": "开发者讨论在AI辅助编程普及下，如何重新设计面试考核流程以评估候选人真实水平。",
+      "url": "https://news.ycombinator.com/item?id=50903238",
+      "link": "",
+      "metric": {
+        "up": 41,
+        "comments": 31
+      },
+      "heat": 0.175,
+      "publishedAt": "2026-12-15T10:40:41.000Z"
+    },
+    {
+      "id": "hn:50913292",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+      "titleZh": "AI 真的具备创造性吗？科学家通过“模拟宇宙”实验得出结论",
+      "why": "科学家通过让大模型处理虚构世界信息，探讨AI是否具备真正的创造性推理能力。",
+      "url": "https://news.ycombinator.com/item?id=50913292",
+      "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "metric": {
+        "up": 36,
+        "comments": 33
+      },
+      "heat": 0.174,
+      "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
       "id": "hf:paper:2612.21946",
@@ -489,8 +506,25 @@
         "likes": 506,
         "trend": 326
       },
-      "heat": 0.131,
+      "heat": 0.13,
       "publishedAt": "2026-12-10T13:37:26.000Z"
+    },
+    {
+      "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "thinkingmachines/Inkling-2-Mini-Base（image-text-to-text）",
+      "titleZh": "Inkling-2-Mini-Base 多模态模型",
+      "why": "Thinking Machines 推出的轻量级图文处理模型。",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "link": "",
+      "metric": {
+        "likes": 457,
+        "trend": 321
+      },
+      "heat": 0.128,
+      "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
       "id": "v2ex:1264653",
@@ -505,25 +539,8 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.129,
+      "heat": 0.126,
       "publishedAt": "2026-12-14T11:52:50.000Z"
-    },
-    {
-      "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "thinkingmachines/Inkling-2-Mini-Base（image-text-to-text）",
-      "titleZh": "Inkling-2-Mini-Base 多模态模型",
-      "why": "Thinking Machines 推出的轻量级图文处理模型。",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
-      "link": "",
-      "metric": {
-        "likes": 456,
-        "trend": 320
-      },
-      "heat": 0.128,
-      "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -536,10 +553,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15816,
-        "trend": 299
+        "likes": 15817,
+        "trend": 298
       },
-      "heat": 0.12,
+      "heat": 0.119,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -556,7 +573,7 @@
         "up": 53,
         "comments": 3
       },
-      "heat": 0.103,
+      "heat": 0.101,
       "publishedAt": "2026-12-15T15:44:26.000Z"
     },
     {
@@ -570,7 +587,7 @@
       "url": "https://news.ycombinator.com/item?id=50907830",
       "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "metric": {
-        "up": 42,
+        "up": 43,
         "comments": 8
       },
       "heat": 0.101,
@@ -589,7 +606,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.099,
+      "heat": 0.097,
       "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
@@ -605,7 +622,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.089,
+      "heat": 0.087,
       "publishedAt": "2026-12-15T07:41:10.000Z"
     },
     {
@@ -622,7 +639,7 @@
         "up": 34,
         "comments": 8
       },
-      "heat": 0.087,
+      "heat": 0.085,
       "publishedAt": "2026-12-15T08:52:19.000Z"
     },
     {
@@ -638,7 +655,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.04,
+      "heat": 0.039,
       "publishedAt": "2026-12-15T14:27:46.000Z"
     },
     {
@@ -654,7 +671,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.04,
+      "heat": 0.039,
       "publishedAt": "2026-12-15T09:34:15.000Z"
     },
     {
@@ -670,25 +687,8 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.04,
+      "heat": 0.039,
       "publishedAt": "2026-12-15T00:04:24.000Z"
-    },
-    {
-      "id": "github:openai/plugins",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "openai/plugins：OpenAI Plugins",
-      "titleZh": "OpenAI Plugins：OpenAI 官方插件协议库",
-      "why": "这是 OpenAI 早期开放的插件系统仓库，目前常被作为开发 AI 扩展能力的学习参考。",
-      "url": "https://github.com/openai/plugins",
-      "link": "",
-      "metric": {
-        "stars": 106,
-        "total": 9268
-      },
-      "heat": 0.033,
-      "publishedAt": "2026-12-16T02:47:41.197Z"
     }
   ],
   "homeCount": 5
