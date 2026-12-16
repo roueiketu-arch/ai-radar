@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T00:17:38.322Z",
+  "updatedAt": "2026-12-16T00:47:40.339Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 15
+      "count": 14
     },
     "v2ex": {
       "ok": true,
@@ -20,21 +20,21 @@
   },
   "items": [
     {
-      "id": "hn:50899404",
+      "id": "hn:50905666",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "titleZh": "GPT-6.3 Astra 在视频生成与 3D 建模方面表现卓越",
-      "why": "网友热议新模型在多模态生成任务中的强大处理能力。",
-      "url": "https://news.ycombinator.com/item?id=50899404",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "title": "Go Contributions in the LLM Era",
+      "titleZh": "LLM 时代下的 Go 语言贡献情况",
+      "why": "探讨AI工具普及后，开发者使用Go语言进行开源贡献和编程的变化。",
+      "url": "https://news.ycombinator.com/item?id=50905666",
+      "link": "https://go.dev/blog/llm-era",
       "metric": {
-        "up": 898,
-        "comments": 424
+        "up": 311,
+        "comments": 101
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T00:41:50.000Z"
+      "publishedAt": "2026-12-15T14:53:47.000Z"
     },
     {
       "id": "github:heygen-com/hyperframes",
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3193,
-        "total": 106696
+        "total": 106741
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T00:17:38.322Z"
+      "publishedAt": "2026-12-16T00:47:40.339Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2835,
-        "trend": 2473
+        "likes": 2846,
+        "trend": 2480
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -97,11 +97,45 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9924,
-        "trend": 1767
+        "likes": 9931,
+        "trend": 1768
       },
-      "heat": 0.715,
+      "heat": 0.713,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hf:paper:2612.21487",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "titleZh": "新研究提出从错误尝试中提升大模型推理能力",
+      "why": "研究者探讨如何通过分析测试时推理产生的错误路径，优化模型的思维链效果。",
+      "url": "https://huggingface.co/papers/2612.21487",
+      "link": "",
+      "metric": {
+        "up": 44,
+        "comments": 3
+      },
+      "heat": 0.71,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50906767",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "titleZh": "Anthropic 与 OpenAI SDK 导致 Go 二进制文件暴增 75M…",
+      "why": "开发者讨论 AI 开发工具包在 Go 语言中引发的体积膨胀问题。",
+      "url": "https://news.ycombinator.com/item?id=50906767",
+      "link": "https://jo3-l.dev/posts/chonky-sdk/",
+      "metric": {
+        "up": 160,
+        "comments": 100
+      },
+      "heat": 0.702,
+      "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
       "id": "hf:paper:2612.21728",
@@ -117,25 +151,25 @@
         "up": 43,
         "comments": 1
       },
-      "heat": 0.696,
+      "heat": 0.694,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
-      "id": "hf:paper:2612.21487",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
-      "titleZh": "新研究提出从错误尝试中提升大模型推理能力",
-      "why": "研究者探讨如何通过分析测试时推理产生的错误路径，优化模型的思维链效果。",
-      "url": "https://huggingface.co/papers/2612.21487",
-      "link": "",
+      "id": "hn:50906936",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "titleZh": "ChatGPT：Chat、Work 和 Codex 功能现已共享使用限额",
+      "why": "用户讨论OpenAI调整使用限额规则及其对日常工作流的影响。",
+      "url": "https://news.ycombinator.com/item?id=50906936",
+      "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "metric": {
-        "up": 43,
-        "comments": 3
+        "up": 143,
+        "comments": 99
       },
-      "heat": 0.696,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "heat": 0.665,
+      "publishedAt": "2026-12-15T16:30:49.000Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -149,10 +183,10 @@
       "link": "",
       "metric": {
         "stars": 1685,
-        "total": 15998
+        "total": 16051
       },
       "heat": 0.528,
-      "publishedAt": "2026-12-16T00:17:38.322Z"
+      "publishedAt": "2026-12-16T00:47:40.339Z"
     },
     {
       "id": "hf:paper:2612.22942",
@@ -165,11 +199,28 @@
       "url": "https://huggingface.co/papers/2612.22942",
       "link": "",
       "metric": {
-        "up": 28,
+        "up": 30,
         "comments": 1
       },
-      "heat": 0.453,
+      "heat": 0.484,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50899739",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "titleZh": "Nubank 将为 AI Agent 提供 MCP 服务器支持",
+      "why": "Nubank 成为首家通过 MCP 协议将银行数据接入 AI Agent 的金融机构，引发讨论。",
+      "url": "https://news.ycombinator.com/item?id=50899739",
+      "link": "https://nu-mcp.nubank.com.br/?lang=en",
+      "metric": {
+        "up": 125,
+        "comments": 60
+      },
+      "heat": 0.478,
+      "publishedAt": "2026-12-15T01:24:02.000Z"
     },
     {
       "id": "v2ex:1264816",
@@ -201,8 +252,42 @@
         "up": 27,
         "comments": 1
       },
-      "heat": 0.437,
+      "heat": 0.435,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50911359",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI was cheap until we couldn't work without it",
+      "titleZh": "AI 成本上升：从廉价尝鲜到依赖后的价值博弈",
+      "why": "网友探讨AI服务从早期低价推广到如今因不可或缺而产生高昂依赖成本的现状。",
+      "url": "https://news.ycombinator.com/item?id=50911359",
+      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "metric": {
+        "up": 44,
+        "comments": 78
+      },
+      "heat": 0.39,
+      "publishedAt": "2026-12-15T21:57:34.000Z"
+    },
+    {
+      "id": "hn:50905922",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Browser in the Agent API",
+      "titleZh": "Perplexity推出Agent API，意在打造AI时代的浏览器",
+      "why": "网友讨论Perplexity如何通过API接口深度集成，改变用户与浏览器交互的模式。",
+      "url": "https://news.ycombinator.com/item?id=50905922",
+      "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "metric": {
+        "up": 91,
+        "comments": 54
+      },
+      "heat": 0.388,
+      "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -215,10 +300,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1207,
+        "likes": 1209,
         "trend": 860
       },
-      "heat": 0.348,
+      "heat": 0.347,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -233,10 +318,10 @@
       "link": "",
       "metric": {
         "stars": 968,
-        "total": 41166
+        "total": 41185
       },
       "heat": 0.303,
-      "publishedAt": "2026-12-16T00:17:38.322Z"
+      "publishedAt": "2026-12-16T00:47:40.339Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -250,10 +335,10 @@
       "link": "",
       "metric": {
         "stars": 953,
-        "total": 348262
+        "total": 348289
       },
       "heat": 0.298,
-      "publishedAt": "2026-12-16T00:17:38.322Z"
+      "publishedAt": "2026-12-16T00:47:40.339Z"
     },
     {
       "id": "hf:paper:2612.21970",
@@ -269,25 +354,8 @@
         "up": 18,
         "comments": 1
       },
-      "heat": 0.291,
+      "heat": 0.29,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50905666",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Go Contributions in the LLM Era",
-      "titleZh": "LLM 时代下的 Go 语言贡献情况",
-      "why": "探讨AI工具普及后，开发者使用Go语言进行开源贡献和编程的变化。",
-      "url": "https://news.ycombinator.com/item?id=50905666",
-      "link": "https://go.dev/blog/llm-era",
-      "metric": {
-        "up": 295,
-        "comments": 96
-      },
-      "heat": 0.279,
-      "publishedAt": "2026-12-15T14:53:47.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -300,8 +368,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 863,
-        "trend": 667
+        "likes": 869,
+        "trend": 670
       },
       "heat": 0.27,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -317,10 +385,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1582,
-        "trend": 625
+        "likes": 1586,
+        "trend": 626
       },
-      "heat": 0.253,
+      "heat": 0.252,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -399,44 +467,27 @@
       "link": "",
       "metric": {
         "stars": 672,
-        "total": 273013
+        "total": 273025
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-16T00:17:38.322Z"
+      "publishedAt": "2026-12-16T00:47:40.339Z"
     },
     {
-      "id": "hn:50906767",
+      "id": "hn:50903238",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "titleZh": "Anthropic 与 OpenAI SDK 导致 Go 二进制文件暴增 75M…",
-      "why": "开发者讨论 AI 开发工具包在 Go 语言中引发的体积膨胀问题。",
-      "url": "https://news.ycombinator.com/item?id=50906767",
-      "link": "https://jo3-l.dev/posts/chonky-sdk/",
+      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+      "titleZh": "AI时代程序员面试应该怎么考？",
+      "why": "开发者讨论在AI辅助编程普及下，如何重新设计面试考核流程以评估候选人真实水平。",
+      "url": "https://news.ycombinator.com/item?id=50903238",
+      "link": "",
       "metric": {
-        "up": 157,
-        "comments": 96
+        "up": 37,
+        "comments": 30
       },
-      "heat": 0.2,
-      "publishedAt": "2026-12-15T16:19:24.000Z"
-    },
-    {
-      "id": "hn:50906936",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-      "titleZh": "ChatGPT：Chat、Work 和 Codex 功能现已共享使用限额",
-      "why": "用户讨论OpenAI调整使用限额规则及其对日常工作流的影响。",
-      "url": "https://news.ycombinator.com/item?id=50906936",
-      "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "metric": {
-        "up": 141,
-        "comments": 95
-      },
-      "heat": 0.19,
-      "publishedAt": "2026-12-15T16:30:49.000Z"
+      "heat": 0.189,
+      "publishedAt": "2026-12-15T10:40:41.000Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -450,10 +501,10 @@
       "link": "",
       "metric": {
         "stars": 588,
-        "total": 338500
+        "total": 338515
       },
       "heat": 0.184,
-      "publishedAt": "2026-12-16T00:17:38.322Z"
+      "publishedAt": "2026-12-16T00:47:40.339Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -466,7 +517,7 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 560,
+        "likes": 561,
         "trend": 436
       },
       "heat": 0.176,
@@ -486,25 +537,8 @@
         "up": 9,
         "comments": 1
       },
-      "heat": 0.146,
+      "heat": 0.145,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50899739",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "titleZh": "Nubank 将为 AI Agent 提供 MCP 服务器支持",
-      "why": "Nubank 成为首家通过 MCP 协议将银行数据接入 AI Agent 的金融机构，引发讨论。",
-      "url": "https://news.ycombinator.com/item?id=50899739",
-      "link": "https://nu-mcp.nubank.com.br/?lang=en",
-      "metric": {
-        "up": 124,
-        "comments": 59
-      },
-      "heat": 0.139,
-      "publishedAt": "2026-12-15T01:24:02.000Z"
     },
     {
       "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
@@ -517,7 +551,7 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 490,
+        "likes": 491,
         "trend": 324
       },
       "heat": 0.131,
@@ -534,7 +568,7 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 442,
+        "likes": 445,
         "trend": 320
       },
       "heat": 0.129,
@@ -551,45 +585,45 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1089,
-        "trend": 304
+        "likes": 1090,
+        "trend": 302
       },
-      "heat": 0.123,
+      "heat": 0.122,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
-      "id": "hn:50905922",
+      "id": "hn:50906326",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Browser in the Agent API",
-      "titleZh": "Perplexity推出Agent API，意在打造AI时代的浏览器",
-      "why": "网友讨论Perplexity如何通过API接口深度集成，改变用户与浏览器交互的模式。",
-      "url": "https://news.ycombinator.com/item?id=50905922",
-      "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "titleZh": "HarnessKG：大模型上下文工程的新型超图记忆架构",
+      "why": "研究人员提出通过超图结构增强大模型的长期记忆能力，优化上下文处理效率。",
+      "url": "https://news.ycombinator.com/item?id=50906326",
+      "link": "https://arxiv.org/abs/2612.19018",
       "metric": {
-        "up": 88,
-        "comments": 53
+        "up": 52,
+        "comments": 3
       },
-      "heat": 0.111,
-      "publishedAt": "2026-12-15T15:13:59.000Z"
+      "heat": 0.113,
+      "publishedAt": "2026-12-15T15:44:26.000Z"
     },
     {
-      "id": "hn:50911359",
+      "id": "hn:50907830",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "AI Was Cheap Until We Couldn't Work Without It",
-      "titleZh": "AI 成本上升：从廉价尝鲜到依赖后的价值博弈",
-      "why": "网友探讨AI服务从早期低价推广到如今因不可或缺而产生高昂依赖成本的现状。",
-      "url": "https://news.ycombinator.com/item?id=50911359",
-      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
+      "titleZh": "Claude 被用于虚假招聘活动的调查",
+      "why": "安全研究者发现 Claude 被攻击者利用，用于制造欺诈性招聘内容。",
+      "url": "https://news.ycombinator.com/item?id=50907830",
+      "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "metric": {
-        "up": 38,
-        "comments": 67
+        "up": 42,
+        "comments": 5
       },
-      "heat": 0.099,
-      "publishedAt": "2026-12-15T21:57:34.000Z"
+      "heat": 0.101,
+      "publishedAt": "2026-12-15T17:29:55.000Z"
     },
     {
       "id": "v2ex:1264653",
@@ -606,6 +640,23 @@
       },
       "heat": 0.098,
       "publishedAt": "2026-12-14T11:52:50.000Z"
+    },
+    {
+      "id": "hn:50902486",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Evidence from Scaling Agents at Anthropic",
+      "titleZh": "Anthropic：探究AI智能体扩展规模的证据",
+      "why": "Anthropic分享了关于智能体规模化运行的最新研究发现与实践洞察。",
+      "url": "https://news.ycombinator.com/item?id=50902486",
+      "link": "https://www.anthropic.com/institute/scaling-agents",
+      "metric": {
+        "up": 32,
+        "comments": 8
+      },
+      "heat": 0.094,
+      "publishedAt": "2026-12-15T08:52:19.000Z"
     },
     {
       "id": "v2ex:1264770",
@@ -638,57 +689,6 @@
       },
       "heat": 0.068,
       "publishedAt": "2026-12-15T07:41:10.000Z"
-    },
-    {
-      "id": "hn:50903238",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
-      "titleZh": "AI时代程序员面试应该怎么考？",
-      "why": "开发者讨论在AI辅助编程普及下，如何重新设计面试考核流程以评估候选人真实水平。",
-      "url": "https://news.ycombinator.com/item?id=50903238",
-      "link": "",
-      "metric": {
-        "up": 36,
-        "comments": 30
-      },
-      "heat": 0.055,
-      "publishedAt": "2026-12-15T10:40:41.000Z"
-    },
-    {
-      "id": "hn:50906326",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-      "titleZh": "HarnessKG：大模型上下文工程的新型超图记忆架构",
-      "why": "研究人员提出通过超图结构增强大模型的长期记忆能力，优化上下文处理效率。",
-      "url": "https://news.ycombinator.com/item?id=50906326",
-      "link": "https://arxiv.org/abs/2612.19018",
-      "metric": {
-        "up": 52,
-        "comments": 3
-      },
-      "heat": 0.033,
-      "publishedAt": "2026-12-15T15:44:26.000Z"
-    },
-    {
-      "id": "github:openai/plugins",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "openai/plugins：OpenAI Plugins",
-      "titleZh": "OpenAI Plugins：OpenAI 官方插件协议库",
-      "why": "这是 OpenAI 早期开放的插件系统仓库，目前常被作为开发 AI 扩展能力的学习参考。",
-      "url": "https://github.com/openai/plugins",
-      "link": "",
-      "metric": {
-        "stars": 106,
-        "total": 9188
-      },
-      "heat": 0.033,
-      "publishedAt": "2026-12-16T00:17:38.322Z"
     }
   ],
   "homeCount": 5
