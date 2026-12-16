@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "claude-code-releases:ec8b4b9ef15f",
+      "source": "claude-code-releases",
+      "sourceName": "Claude Code Releases",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude Code v2.1.349 发布",
+      "summary": "本次更新新增支持订阅 MCP 服务器事件、内置 Claude Platform 插件以辅助查阅 API 文档，并增加环境变量 CLAUDE_CODE_WEB_SEARCH_MODEL 以指定网页搜索模型。上述功能面向 Pro、Max 和 Ultra 用户开放。此外，该版本修复了 Bash 命令处理、Bedrock 和 Google Cloud 平台的消息传递、Shell 别名解析以及 Unicode 转义等多个关键问题。",
+      "originalTitle": "Claude Code v2.1.349",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "publishedAt": "2026-12-16T18:15:07.000Z",
+      "importance": 2,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "google-dev-blog:0f9445ae2346",
       "source": "google-dev-blog",
       "sourceName": "Google Developers Blog",
@@ -117,6 +132,21 @@
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
       "publishedAt": "2026-12-16T12:00:00.000Z",
       "importance": 2,
+      "community": false,
+      "dd": 1
+    },
+    {
+      "id": "claude-release-notes:December 16, 2026:034a93b6dfd1",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "model",
+      "title": "Claude Rust SDK 公测上线",
+      "summary": "Anthropic 正式推出 Rust SDK 公测版。开发者可通过 cargo add anthropic 安装，支持类型化请求与响应、流式传输、结构化输出及 OpenTelemetry 追踪。该 SDK 兼容 Amazon Bedrock、Google Cloud 及 Microsoft Foundry 等主流平台，旨在提升 Rust 环境下调用 Claude API 的开发效率。",
+      "originalTitle": "Rust SDK",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "importance": 3,
       "community": false,
       "dd": 1
     },
@@ -4755,9 +4785,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-16T17:47:39.460Z",
+  "updatedAt": "2026-12-16T18:17:39.354Z",
   "schema": 2,
   "since": "2026-10-17T16:00:00.000Z",
   "days": 60,
-  "total": 1016
+  "total": 1018
 }
