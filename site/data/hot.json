@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:47:40.374Z",
+  "updatedAt": "2026-12-16T11:17:40.403Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,11 +7,11 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 20
+      "count": 21
     },
     "github": {
       "ok": true,
-      "count": 8
+      "count": 7
     },
     "hf": {
       "ok": true,
@@ -30,28 +30,28 @@
       "url": "https://news.ycombinator.com/item?id=50911359",
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "metric": {
-        "up": 254,
-        "comments": 290
+        "up": 264,
+        "comments": 299
       },
       "heat": 1,
       "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
-      "id": "github:heygen-com/hyperframes",
+      "id": "github:bittersecurity/decepticon",
       "src": "github",
       "source": "GitHub 趋势",
       "kind": "repo",
-      "title": "heygen-com/hyperframes：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "titleZh": "HeyGen开源AI视频编辑器Hyperframes",
-      "why": "HeyGen发布的开源工具，支持通过代码生成或编辑视频。",
-      "url": "https://github.com/heygen-com/hyperframes",
+      "title": "BitterSecurity/Decepticon：Autonomous Hacking Agent for Red Team",
+      "titleZh": "Decepticon：红队自动渗透测试 AI Agent",
+      "why": "该项目通过 AI 代理实现自动化的漏洞扫描和渗透测试，引发安全社区关注。",
+      "url": "https://github.com/BitterSecurity/Decepticon",
       "link": "",
       "metric": {
-        "stars": 3193,
-        "total": 107716
+        "stars": 2615,
+        "total": 17134
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T10:47:40.374Z"
+      "publishedAt": "2026-12-16T11:17:40.403Z"
     },
     {
       "id": "hf:paper:2612.22573",
@@ -81,11 +81,28 @@
       "url": "https://news.ycombinator.com/item?id=50905666",
       "link": "https://go.dev/blog/llm-era",
       "metric": {
-        "up": 442,
-        "comments": 159
+        "up": 447,
+        "comments": 162
       },
-      "heat": 0.911,
+      "heat": 0.894,
       "publishedAt": "2026-12-15T14:53:47.000Z"
+    },
+    {
+      "id": "github:heygen-com/hyperframes",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "heygen-com/hyperframes：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "titleZh": "HeyGen开源AI视频编辑器Hyperframes",
+      "why": "HeyGen发布的开源工具，支持通过代码生成或编辑视频。",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "link": "",
+      "metric": {
+        "stars": 2126,
+        "total": 107754
+      },
+      "heat": 0.813,
+      "publishedAt": "2026-12-16T11:17:40.403Z"
     },
     {
       "id": "hn:50914441",
@@ -98,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=50914441",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "metric": {
-        "up": 239,
-        "comments": 157
+        "up": 247,
+        "comments": 166
       },
-      "heat": 0.663,
+      "heat": 0.672,
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
@@ -115,28 +132,11 @@
       "url": "https://news.ycombinator.com/item?id=50906767",
       "link": "https://jo3-l.dev/posts/chonky-sdk/",
       "metric": {
-        "up": 222,
-        "comments": 116
+        "up": 225,
+        "comments": 118
       },
-      "heat": 0.544,
+      "heat": 0.535,
       "publishedAt": "2026-12-15T16:19:24.000Z"
-    },
-    {
-      "id": "github:bittersecurity/decepticon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "BitterSecurity/Decepticon：Autonomous Hacking Agent for Red Team",
-      "titleZh": "Decepticon：红队自动渗透测试 AI Agent",
-      "why": "该项目通过 AI 代理实现自动化的漏洞扫描和渗透测试，引发安全社区关注。",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "link": "",
-      "metric": {
-        "stars": 1685,
-        "total": 17091
-      },
-      "heat": 0.528,
-      "publishedAt": "2026-12-16T10:47:40.374Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -149,28 +149,28 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3034,
-        "trend": 2607
+        "likes": 3047,
+        "trend": 2617
       },
-      "heat": 0.509,
+      "heat": 0.511,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
-      "id": "hn:50906936",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-      "titleZh": "ChatGPT：Chat、Work 和 Codex 功能现已共享使用限额",
-      "why": "用户讨论OpenAI调整使用限额规则及其对日常工作流的影响。",
-      "url": "https://news.ycombinator.com/item?id=50906936",
-      "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "id": "github:mattpocock/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
+      "titleZh": "Skills：专为 AI Agent 设计的技能库",
+      "why": "开发者分享了一套为 AI 代理设计的工具集，旨在提升代理执行复杂工程任务的效率。",
+      "url": "https://github.com/mattpocock/skills",
+      "link": "",
       "metric": {
-        "up": 150,
-        "comments": 103
+        "stars": 1313,
+        "total": 348935
       },
-      "heat": 0.427,
-      "publishedAt": "2026-12-15T16:30:49.000Z"
+      "heat": 0.502,
+      "publishedAt": "2026-12-16T11:17:40.403Z"
     },
     {
       "id": "hf:paper:2612.22396",
@@ -183,10 +183,10 @@
       "url": "https://huggingface.co/papers/2612.22396",
       "link": "",
       "metric": {
-        "up": 54,
+        "up": 57,
         "comments": 2
       },
-      "heat": 0.422,
+      "heat": 0.445,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -200,11 +200,28 @@
       "url": "https://huggingface.co/papers/2612.22951",
       "link": "",
       "metric": {
-        "up": 52,
+        "up": 54,
         "comments": 2
       },
-      "heat": 0.406,
+      "heat": 0.422,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50906936",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "titleZh": "ChatGPT：Chat、Work 和 Codex 功能现已共享使用限额",
+      "why": "用户讨论OpenAI调整使用限额规则及其对日常工作流的影响。",
+      "url": "https://news.ycombinator.com/item?id=50906936",
+      "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "metric": {
+        "up": 151,
+        "comments": 103
+      },
+      "heat": 0.414,
+      "publishedAt": "2026-12-15T16:30:49.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -217,10 +234,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10032,
-        "trend": 1687
+        "likes": 10038,
+        "trend": 1690
       },
-      "heat": 0.329,
+      "heat": 0.33,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -234,45 +251,11 @@
       "url": "https://news.ycombinator.com/item?id=50913660",
       "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "metric": {
-        "up": 136,
-        "comments": 68
+        "up": 140,
+        "comments": 70
       },
-      "heat": 0.326,
+      "heat": 0.325,
       "publishedAt": "2026-12-16T01:42:12.000Z"
-    },
-    {
-      "id": "github:mksglu/context-mode",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mksglu/context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "titleZh": "开源插件context-mode：极大减少AI编程代理的上下文占用",
-      "why": "针对AI编程代理的痛点提供优化方案，有效降低上下文开销。",
-      "url": "https://github.com/mksglu/context-mode",
-      "link": "",
-      "metric": {
-        "stars": 968,
-        "total": 41533
-      },
-      "heat": 0.303,
-      "publishedAt": "2026-12-16T10:47:40.374Z"
-    },
-    {
-      "id": "github:mattpocock/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
-      "titleZh": "Skills：专为 AI Agent 设计的技能库",
-      "why": "开发者分享了一套为 AI 代理设计的工具集，旨在提升代理执行复杂工程任务的效率。",
-      "url": "https://github.com/mattpocock/skills",
-      "link": "",
-      "metric": {
-        "stars": 953,
-        "total": 348908
-      },
-      "heat": 0.298,
-      "publishedAt": "2026-12-16T10:47:40.374Z"
     },
     {
       "id": "hn:50913292",
@@ -285,10 +268,10 @@
       "url": "https://news.ycombinator.com/item?id=50913292",
       "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "metric": {
-        "up": 73,
-        "comments": 77
+        "up": 75,
+        "comments": 83
       },
-      "heat": 0.272,
+      "heat": 0.28,
       "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
@@ -319,10 +302,10 @@
       "url": "https://huggingface.co/papers/2612.22942",
       "link": "",
       "metric": {
-        "up": 32,
+        "up": 33,
         "comments": 1
       },
-      "heat": 0.25,
+      "heat": 0.258,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -339,8 +322,25 @@
         "up": 91,
         "comments": 57
       },
-      "heat": 0.246,
+      "heat": 0.238,
       "publishedAt": "2026-12-15T15:13:59.000Z"
+    },
+    {
+      "id": "github:openai/plugins",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "openai/plugins：OpenAI Plugins",
+      "titleZh": "OpenAI Plugins：OpenAI 官方插件协议库",
+      "why": "这是 OpenAI 早期开放的插件系统仓库，目前常被作为开发 AI 扩展能力的学习参考。",
+      "url": "https://github.com/openai/plugins",
+      "link": "",
+      "metric": {
+        "stars": 621,
+        "total": 9462
+      },
+      "heat": 0.237,
+      "publishedAt": "2026-12-16T11:17:40.403Z"
     },
     {
       "id": "hf:paper:2612.21257",
@@ -377,23 +377,6 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
-      "id": "github:nousresearch/hermes-agent",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NousResearch/hermes-agent：The agent that grows with you",
-      "titleZh": "NousResearch开源hermes-agent",
-      "why": "知名模型厂商发布的可持续成长AI代理框架。",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "link": "",
-      "metric": {
-        "stars": 672,
-        "total": 273341
-      },
-      "heat": 0.21,
-      "publishedAt": "2026-12-16T10:47:40.374Z"
-    },
-    {
       "id": "v2ex:1265132",
       "src": "v2ex",
       "source": "V2EX",
@@ -408,6 +391,23 @@
       },
       "heat": 0.208,
       "publishedAt": "2026-12-16T04:38:21.000Z"
+    },
+    {
+      "id": "github:zaneris/passenger",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Zaneris/passenger：An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "titleZh": "Passenger：集成MCP服务器的开源C#开发环境",
+      "why": "这款跨平台IDE内置了MCP服务器，为编码智能体提供了更好的交互支持。",
+      "url": "https://github.com/Zaneris/passenger",
+      "link": "",
+      "metric": {
+        "stars": 521,
+        "total": 1652
+      },
+      "heat": 0.199,
+      "publishedAt": "2026-12-16T11:17:40.403Z"
     },
     {
       "id": "v2ex:1265143",
@@ -426,23 +426,6 @@
       "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
-      "id": "github:obra/superpowers",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "obra/superpowers：An agentic skills framework & software development methodology that works.",
-      "titleZh": "Superpowers：智能体开发框架与方法论",
-      "why": "该项目提供了一套 AI Agent 开发框架，帮助开发者更规范地构建和管理智能体工作流。",
-      "url": "https://github.com/obra/superpowers",
-      "link": "",
-      "metric": {
-        "stars": 588,
-        "total": 338890
-      },
-      "heat": 0.184,
-      "publishedAt": "2026-12-16T10:47:40.374Z"
-    },
-    {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
       "src": "hf",
       "source": "Hugging Face",
@@ -453,8 +436,8 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1246,
-        "trend": 874
+        "likes": 1248,
+        "trend": 875
       },
       "heat": 0.171,
       "publishedAt": "2026-12-01T19:10:20.000Z"
@@ -470,9 +453,9 @@
       "url": "https://www.v2ex.com/t/1265236",
       "link": "",
       "metric": {
-        "comments": 16
+        "comments": 17
       },
-      "heat": 0.158,
+      "heat": 0.168,
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
@@ -520,10 +503,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 913,
-        "trend": 693
+        "likes": 915,
+        "trend": 695
       },
-      "heat": 0.135,
+      "heat": 0.136,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -570,11 +553,27 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1613,
-        "trend": 600
+        "likes": 1615,
+        "trend": 582
       },
-      "heat": 0.117,
+      "heat": 0.114,
       "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "v2ex:1265240",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "ChatGPT 可以认领 @dotmail.com 邮箱了",
+      "titleZh": "ChatGPT 旗下 Dot 支持注册个性化邮箱",
+      "why": "ChatGPT 的 Dot 功能现已向 Plus 用户开放自定义个性化邮箱注册。",
+      "url": "https://www.v2ex.com/t/1265240",
+      "link": "",
+      "metric": {
+        "comments": 10
+      },
+      "heat": 0.099,
+      "publishedAt": "2026-12-16T09:19:47.000Z"
     },
     {
       "id": "v2ex:1265008",
@@ -622,7 +621,7 @@
         "up": 55,
         "comments": 3
       },
-      "heat": 0.073,
+      "heat": 0.071,
       "publishedAt": "2026-12-15T15:44:26.000Z"
     },
     {
@@ -639,24 +638,42 @@
         "up": 44,
         "comments": 8
       },
-      "heat": 0.072,
+      "heat": 0.07,
       "publishedAt": "2026-12-15T17:29:55.000Z"
     },
     {
-      "id": "v2ex:1265240",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "ChatGPT 可以认领 @dotmail.com 邮箱了",
-      "titleZh": "ChatGPT 旗下 Dot 支持注册个性化邮箱",
-      "why": "ChatGPT 的 Dot 功能现已向 Plus 用户开放自定义个性化邮箱注册。",
-      "url": "https://www.v2ex.com/t/1265240",
+      "id": "github:jamwithai/production-agentic-rag-course",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "jamwithai/production-agentic-rag-course",
+      "titleZh": "生产级智能体RAG实战课程开源项目",
+      "why": "该项目整理了开发生产环境Agentic RAG应用的核心技术和实战指南。",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
       "link": "",
       "metric": {
-        "comments": 7
+        "stars": 170,
+        "total": 10679
       },
-      "heat": 0.069,
-      "publishedAt": "2026-12-16T09:19:47.000Z"
+      "heat": 0.065,
+      "publishedAt": "2026-12-16T11:17:40.403Z"
+    },
+    {
+      "id": "github:shanraisshan/claude-code-best-practice",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "shanraisshan/claude-code-best-practice：from vibe coding to agentic engineering - practice makes claude perfect",
+      "titleZh": "Claude Code最佳实践指南",
+      "why": "汇总了从简单提示词到智能体工程的演进方法，帮助用户更高效使用Claude进行开发。",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "link": "",
+      "metric": {
+        "stars": 160,
+        "total": 70641
+      },
+      "heat": 0.061,
+      "publishedAt": "2026-12-16T11:17:40.403Z"
     },
     {
       "id": "v2ex:1264942",
@@ -673,22 +690,6 @@
       },
       "heat": 0.059,
       "publishedAt": "2026-12-15T09:34:15.000Z"
-    },
-    {
-      "id": "v2ex:1265140",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT 的 100 刀的 pro 订阅，额度是 plus 20 美元的多少倍啊？",
-      "titleZh": "探讨 GPT Pro 与 Plus 的额度差异",
-      "why": "网友讨论 GPT 不同订阅层级之间的使用额度差距。",
-      "url": "https://www.v2ex.com/t/1265140",
-      "link": "",
-      "metric": {
-        "comments": 5
-      },
-      "heat": 0.05,
-      "publishedAt": "2026-12-16T05:34:19.000Z"
     }
   ],
   "homeCount": 5
