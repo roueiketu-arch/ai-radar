@@ -2,6 +2,21 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "google-dev-blog:0f9445ae2346",
+      "source": "google-dev-blog",
+      "sourceName": "Google Developers Blog",
+      "vendor": "Google",
+      "category": "feature",
+      "title": "Google发布ADK for Java 2.0",
+      "summary": "ADK for Java 2.0正式发布，引入基于图的工作流编排，支持强类型函数、工具节点以及人机协作流程。此次更新增强了Spring AI与Spring Boot的双向集成，并支持Gemini上下文缓存、MCP与A2A协议扩展，同时增加工作流图可视化功能。",
+      "originalTitle": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
+      "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+      "publishedAt": "2026-12-16T17:47:39.460Z",
+      "importance": 4,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "deepmind-blog:486cd75f8f63",
       "source": "deepmind-blog",
       "sourceName": "Google DeepMind Blog",
@@ -73,6 +88,36 @@
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
       "publishedAt": "2026-12-16T12:00:00.000Z",
       "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
+      "id": "claude-release-notes:December 16, 2026:276c11011258",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude OpenTelemetry导出功能结束测试",
+      "summary": "Claude API的OpenTelemetry导出功能正式结束测试阶段。现在调用该功能不再需要特定的beta标头，官方已提供相应的迁移指南供开发者参考。",
+      "originalTitle": "OpenTelemetry export is out of beta",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
+      "id": "claude-release-notes:December 16, 2026:2fef66dc2f26",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude Compliance API优化遥测日志记录",
+      "summary": "Claude Compliance API活动摘要功能更新，现在对于遥测目的地创建和更新的记录，仅保留URL中的协议、主机名和端口信息。该项改进旨在提升记录信息的简洁性，此前记录的完整URL保持不变。",
+      "originalTitle": "Activity Feed records only the origin of telemetry destination URLs",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "importance": 2,
       "community": false,
       "dd": 1
     },
