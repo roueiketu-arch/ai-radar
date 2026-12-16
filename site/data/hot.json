@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:17:37.381Z",
+  "updatedAt": "2026-12-16T04:47:43.691Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 38
+      "count": 41
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50905666",
       "link": "https://go.dev/blog/llm-era",
       "metric": {
-        "up": 360,
-        "comments": 123
+        "up": 368,
+        "comments": 126
       },
       "heat": 1,
       "publishedAt": "2026-12-15T14:53:47.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3193,
-        "total": 107071
+        "total": 107102
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T04:17:37.381Z"
+      "publishedAt": "2026-12-16T04:47:43.691Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2916,
-        "trend": 2520
+        "likes": 2922,
+        "trend": 2523
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=50911359",
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "metric": {
-        "up": 127,
-        "comments": 173
+        "up": 138,
+        "comments": 183
       },
-      "heat": 0.781,
+      "heat": 0.813,
       "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
@@ -101,7 +101,7 @@
         "up": 46,
         "comments": 4
       },
-      "heat": 0.73,
+      "heat": 0.729,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -115,10 +115,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9969,
-        "trend": 1742
+        "likes": 9974,
+        "trend": 1740
       },
-      "heat": 0.691,
+      "heat": 0.69,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -135,7 +135,7 @@
         "up": 43,
         "comments": 2
       },
-      "heat": 0.683,
+      "heat": 0.682,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -149,11 +149,28 @@
       "url": "https://news.ycombinator.com/item?id=50906767",
       "link": "https://jo3-l.dev/posts/chonky-sdk/",
       "metric": {
-        "up": 175,
-        "comments": 106
+        "up": 177,
+        "comments": 107
       },
-      "heat": 0.639,
+      "heat": 0.631,
       "publishedAt": "2026-12-15T16:19:24.000Z"
+    },
+    {
+      "id": "hf:paper:2612.22396",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "titleZh": "HiDream Video：专注物理规律与交互的视频生成模型",
+      "why": "该模型系列旨在提升视频生成的物理真实感与因果逻辑，是视频生成领域的最新进展。",
+      "url": "https://huggingface.co/papers/2612.22396",
+      "link": "",
+      "metric": {
+        "up": 36,
+        "comments": 2
+      },
+      "heat": 0.571,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hn:50906936",
@@ -169,25 +186,8 @@
         "up": 146,
         "comments": 102
       },
-      "heat": 0.578,
+      "heat": 0.565,
       "publishedAt": "2026-12-15T16:30:49.000Z"
-    },
-    {
-      "id": "hf:paper:2612.22396",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-      "titleZh": "HiDream Video：专注物理规律与交互的视频生成模型",
-      "why": "该模型系列旨在提升视频生成的物理真实感与因果逻辑，是视频生成领域的最新进展。",
-      "url": "https://huggingface.co/papers/2612.22396",
-      "link": "",
-      "metric": {
-        "up": 35,
-        "comments": 2
-      },
-      "heat": 0.556,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -201,10 +201,10 @@
       "link": "",
       "metric": {
         "stars": 1685,
-        "total": 16435
+        "total": 16471
       },
       "heat": 0.528,
-      "publishedAt": "2026-12-16T04:17:37.381Z"
+      "publishedAt": "2026-12-16T04:47:43.691Z"
     },
     {
       "id": "hf:paper:2612.22942",
@@ -220,7 +220,7 @@
         "up": 31,
         "comments": 1
       },
-      "heat": 0.492,
+      "heat": 0.491,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -234,10 +234,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1226,
+        "likes": 1228,
         "trend": 864
       },
-      "heat": 0.343,
+      "heat": 0.342,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -252,9 +252,9 @@
       "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
       "metric": {
         "up": 91,
-        "comments": 56
+        "comments": 57
       },
-      "heat": 0.335,
+      "heat": 0.331,
       "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
@@ -270,8 +270,42 @@
       "metric": {
         "comments": 34
       },
-      "heat": 0.312,
+      "heat": 0.306,
       "publishedAt": "2026-12-14T06:51:18.000Z"
+    },
+    {
+      "id": "github:mksglu/context-mode",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "mksglu/context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "titleZh": "开源插件context-mode：极大减少AI编程代理的上下文占用",
+      "why": "针对AI编程代理的痛点提供优化方案，有效降低上下文开销。",
+      "url": "https://github.com/mksglu/context-mode",
+      "link": "",
+      "metric": {
+        "stars": 968,
+        "total": 41329
+      },
+      "heat": 0.303,
+      "publishedAt": "2026-12-16T04:47:43.691Z"
+    },
+    {
+      "id": "github:mattpocock/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
+      "titleZh": "Skills：专为 AI Agent 设计的技能库",
+      "why": "开发者分享了一套为 AI 代理设计的工具集，旨在提升代理执行复杂工程任务的效率。",
+      "url": "https://github.com/mattpocock/skills",
+      "link": "",
+      "metric": {
+        "stars": 953,
+        "total": 348519
+      },
+      "heat": 0.298,
+      "publishedAt": "2026-12-16T04:47:43.691Z"
     },
     {
       "id": "v2ex:1264742",
@@ -286,42 +320,25 @@
       "metric": {
         "comments": 33
       },
-      "heat": 0.303,
+      "heat": 0.297,
       "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
-      "id": "github:mksglu/context-mode",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mksglu/context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "titleZh": "开源插件context-mode：极大减少AI编程代理的上下文占用",
-      "why": "针对AI编程代理的痛点提供优化方案，有效降低上下文开销。",
-      "url": "https://github.com/mksglu/context-mode",
+      "id": "hf:paper:2612.21257",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+      "titleZh": "InnovatorVL-v2：面向科研与工业的多模态大模型",
+      "why": "基于Qwen3.5构建，通过强化数据筛选与指令合成提升科研理解能力。",
+      "url": "https://huggingface.co/papers/2612.21257",
       "link": "",
       "metric": {
-        "stars": 968,
-        "total": 41323
+        "up": 18,
+        "comments": 1
       },
-      "heat": 0.303,
-      "publishedAt": "2026-12-16T04:17:37.381Z"
-    },
-    {
-      "id": "github:mattpocock/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
-      "titleZh": "Skills：专为 AI Agent 设计的技能库",
-      "why": "开发者分享了一套为 AI 代理设计的工具集，旨在提升代理执行复杂工程任务的效率。",
-      "url": "https://github.com/mattpocock/skills",
-      "link": "",
-      "metric": {
-        "stars": 953,
-        "total": 348496
-      },
-      "heat": 0.298,
-      "publishedAt": "2026-12-16T04:17:37.381Z"
+      "heat": 0.285,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.21970",
@@ -337,24 +354,7 @@
         "up": 18,
         "comments": 2
       },
-      "heat": 0.286,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.21257",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
-      "titleZh": "InnovatorVL-v2：面向科研与工业的多模态大模型",
-      "why": "基于Qwen3.5构建，通过强化数据筛选与指令合成提升科研理解能力。",
-      "url": "https://huggingface.co/papers/2612.21257",
-      "link": "",
-      "metric": {
-        "up": 17,
-        "comments": 1
-      },
-      "heat": 0.27,
+      "heat": 0.285,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -368,8 +368,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 890,
-        "trend": 672
+        "likes": 892,
+        "trend": 674
       },
       "heat": 0.267,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -392,21 +392,21 @@
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
-      "id": "hn:50913292",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
-      "titleZh": "AI 真的具备创造性吗？科学家通过“模拟宇宙”实验得出结论",
-      "why": "科学家通过让大模型处理虚构世界信息，探讨AI是否具备真正的创造性推理能力。",
-      "url": "https://news.ycombinator.com/item?id=50913292",
-      "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "id": "hf:paper:2612.11004",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "titleZh": "AV-DuplexBench：全双工音视频对话交互评估基准",
+      "why": "针对实时AI交互中音视频融合处理能力提出的新型评价基准。",
+      "url": "https://huggingface.co/papers/2612.11004",
+      "link": "",
       "metric": {
-        "up": 44,
-        "comments": 42
+        "up": 14,
+        "comments": 1
       },
-      "heat": 0.211,
-      "publishedAt": "2026-12-16T01:02:34.000Z"
+      "heat": 0.222,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -420,10 +420,27 @@
       "link": "",
       "metric": {
         "stars": 672,
-        "total": 273115
+        "total": 273130
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-16T04:17:37.381Z"
+      "publishedAt": "2026-12-16T04:47:43.691Z"
+    },
+    {
+      "id": "hn:50913292",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+      "titleZh": "AI 真的具备创造性吗？科学家通过“模拟宇宙”实验得出结论",
+      "why": "科学家通过让大模型处理虚构世界信息，探讨AI是否具备真正的创造性推理能力。",
+      "url": "https://news.ycombinator.com/item?id=50913292",
+      "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "metric": {
+        "up": 44,
+        "comments": 42
+      },
+      "heat": 0.206,
+      "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -437,10 +454,10 @@
       "link": "",
       "metric": {
         "stars": 588,
-        "total": 338636
+        "total": 338660
       },
       "heat": 0.184,
-      "publishedAt": "2026-12-16T04:17:37.381Z"
+      "publishedAt": "2026-12-16T04:47:43.691Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -460,6 +477,40 @@
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
+      "id": "hf:paper:2612.21946",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+      "titleZh": "SWE-Quant：量化金融领域的代码智能体评测基准",
+      "why": "研究者发布新基准，专门测试代码智能体处理量化金融任务时的准确性。",
+      "url": "https://huggingface.co/papers/2612.21946",
+      "link": "",
+      "metric": {
+        "up": 11,
+        "comments": 2
+      },
+      "heat": 0.174,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50914441",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "titleZh": "AI攻击工具正在加速暴露技术债",
+      "why": "讨论AI辅助开发工具引发的安全性与技术债务遗留问题。",
+      "url": "https://news.ycombinator.com/item?id=50914441",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "metric": {
+        "up": 51,
+        "comments": 27
+      },
+      "heat": 0.169,
+      "publishedAt": "2026-12-16T03:26:39.000Z"
+    },
+    {
       "id": "hn:50903238",
       "src": "hn",
       "source": "Hacker News",
@@ -473,42 +524,25 @@
         "up": 41,
         "comments": 31
       },
-      "heat": 0.17,
+      "heat": 0.166,
       "publishedAt": "2026-12-15T10:40:41.000Z"
     },
     {
-      "id": "hf:paper:2612.11004",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
-      "titleZh": "AV-DuplexBench：全双工音视频对话交互评估基准",
-      "why": "针对实时AI交互中音视频融合处理能力提出的新型评价基准。",
-      "url": "https://huggingface.co/papers/2612.11004",
-      "link": "",
+      "id": "hn:50913660",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Way faster lossless compression with LLMs",
+      "titleZh": "利用 LLM 实现更快的无损压缩",
+      "why": "网友探讨利用大模型的预测能力，大幅提升数据压缩速度和效率。",
+      "url": "https://news.ycombinator.com/item?id=50913660",
+      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "metric": {
-        "up": 10,
-        "comments": 1
+        "up": 61,
+        "comments": 19
       },
-      "heat": 0.159,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.21946",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
-      "titleZh": "SWE-Quant：量化金融领域的代码智能体评测基准",
-      "why": "研究者发布新基准，专门测试代码智能体处理量化金融任务时的准确性。",
-      "url": "https://huggingface.co/papers/2612.21946",
-      "link": "",
-      "metric": {
-        "up": 9,
-        "comments": 2
-      },
-      "heat": 0.143,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "heat": 0.16,
+      "publishedAt": "2026-12-16T01:42:12.000Z"
     },
     {
       "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
@@ -528,23 +562,6 @@
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
-      "id": "hn:50913660",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Way faster lossless compression with LLMs",
-      "titleZh": "利用 LLM 实现更快的无损压缩",
-      "why": "网友探讨利用大模型的预测能力，大幅提升数据压缩速度和效率。",
-      "url": "https://news.ycombinator.com/item?id=50913660",
-      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "metric": {
-        "up": 46,
-        "comments": 13
-      },
-      "heat": 0.119,
-      "publishedAt": "2026-12-16T01:42:12.000Z"
-    },
-    {
       "id": "v2ex:1264653",
       "src": "v2ex",
       "source": "V2EX",
@@ -557,7 +574,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.119,
+      "heat": 0.117,
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
@@ -574,7 +591,7 @@
         "up": 53,
         "comments": 3
       },
-      "heat": 0.097,
+      "heat": 0.095,
       "publishedAt": "2026-12-15T15:44:26.000Z"
     },
     {
@@ -591,25 +608,8 @@
         "up": 43,
         "comments": 8
       },
-      "heat": 0.097,
+      "heat": 0.095,
       "publishedAt": "2026-12-15T17:29:55.000Z"
-    },
-    {
-      "id": "hn:50914441",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "titleZh": "AI攻击工具正在加速暴露技术债",
-      "why": "讨论AI辅助开发工具引发的安全性与技术债务遗留问题。",
-      "url": "https://news.ycombinator.com/item?id=50914441",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "metric": {
-        "up": 38,
-        "comments": 9
-      },
-      "heat": 0.092,
-      "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
       "id": "v2ex:1264886",
@@ -624,7 +624,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.092,
+      "heat": 0.09,
       "publishedAt": "2026-12-15T07:41:10.000Z"
     },
     {
@@ -640,7 +640,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.092,
+      "heat": 0.09,
       "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
@@ -657,8 +657,24 @@
         "up": 34,
         "comments": 8
       },
-      "heat": 0.083,
+      "heat": 0.081,
       "publishedAt": "2026-12-15T08:52:19.000Z"
+    },
+    {
+      "id": "v2ex:1265008",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Skydive 和我昨天做的「知了」功能类似啊，我去，我的还便宜。",
+      "titleZh": "开源桌面AI工具desktop-ai分享",
+      "why": "开发者分享其自研的桌面AI工具，因与竞品功能相似且性价比更高引发讨论。",
+      "url": "https://www.v2ex.com/t/1265008",
+      "link": "",
+      "metric": {
+        "comments": 5
+      },
+      "heat": 0.045,
+      "publishedAt": "2026-12-15T14:27:46.000Z"
     },
     {
       "id": "v2ex:1264942",
@@ -673,24 +689,8 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.046,
+      "heat": 0.045,
       "publishedAt": "2026-12-15T09:34:15.000Z"
-    },
-    {
-      "id": "v2ex:1265008",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Skydive 和我昨天做的「知了」功能类似啊，我去，我的还便宜。",
-      "titleZh": "开源桌面AI工具desktop-ai分享",
-      "why": "开发者分享其自研的桌面AI工具，因与竞品功能相似且性价比更高引发讨论。",
-      "url": "https://www.v2ex.com/t/1265008",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.037,
-      "publishedAt": "2026-12-15T14:27:46.000Z"
     }
   ],
   "homeCount": 5
