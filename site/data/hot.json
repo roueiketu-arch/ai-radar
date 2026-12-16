@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T03:17:41.697Z",
+  "updatedAt": "2026-12-16T03:46:27.383Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 13
+      "count": 14
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 36
+      "count": 37
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50905666",
       "link": "https://go.dev/blog/llm-era",
       "metric": {
-        "up": 351,
-        "comments": 118
+        "up": 355,
+        "comments": 121
       },
       "heat": 1,
       "publishedAt": "2026-12-15T14:53:47.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3193,
-        "total": 106969
+        "total": 107018
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T03:17:41.697Z"
+      "publishedAt": "2026-12-16T03:46:27.383Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2896,
-        "trend": 2505
+        "likes": 2906,
+        "trend": 2511
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,27 @@
       "url": "https://www.v2ex.com/t/1264800",
       "link": "",
       "metric": {
-        "comments": 86
+        "comments": 87
       },
-      "heat": 0.981,
+      "heat": 0.971,
       "publishedAt": "2026-12-15T03:56:24.000Z"
+    },
+    {
+      "id": "hn:50911359",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI was cheap until we couldn't work without it",
+      "titleZh": "AI 成本上升：从廉价尝鲜到依赖后的价值博弈",
+      "why": "网友探讨AI服务从早期低价推广到如今因不可或缺而产生高昂依赖成本的现状。",
+      "url": "https://news.ycombinator.com/item?id=50911359",
+      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "metric": {
+        "up": 116,
+        "comments": 165
+      },
+      "heat": 0.747,
+      "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
       "id": "hf:paper:2612.21487",
@@ -100,7 +117,7 @@
         "up": 46,
         "comments": 4
       },
-      "heat": 0.735,
+      "heat": 0.733,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -114,28 +131,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9960,
-        "trend": 1746
+        "likes": 9966,
+        "trend": 1744
       },
-      "heat": 0.697,
+      "heat": 0.695,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hn:50911359",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI was cheap until we couldn't work without it",
-      "titleZh": "AI 成本上升：从廉价尝鲜到依赖后的价值博弈",
-      "why": "网友探讨AI服务从早期低价推广到如今因不可或缺而产生高昂依赖成本的现状。",
-      "url": "https://news.ycombinator.com/item?id=50911359",
-      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "metric": {
-        "up": 97,
-        "comments": 154
-      },
-      "heat": 0.69,
-      "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
       "id": "hf:paper:2612.21728",
@@ -151,7 +151,7 @@
         "up": 43,
         "comments": 2
       },
-      "heat": 0.687,
+      "heat": 0.685,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -165,10 +165,10 @@
       "url": "https://news.ycombinator.com/item?id=50906767",
       "link": "https://jo3-l.dev/posts/chonky-sdk/",
       "metric": {
-        "up": 173,
+        "up": 175,
         "comments": 105
       },
-      "heat": 0.652,
+      "heat": 0.645,
       "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
@@ -183,10 +183,27 @@
       "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "metric": {
         "up": 146,
-        "comments": 100
+        "comments": 102
       },
-      "heat": 0.589,
+      "heat": 0.586,
       "publishedAt": "2026-12-15T16:30:49.000Z"
+    },
+    {
+      "id": "hf:paper:2612.22396",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "titleZh": "HiDream Video：专注物理规律与交互的视频生成模型",
+      "why": "该模型系列旨在提升视频生成的物理真实感与因果逻辑，是视频生成领域的最新进展。",
+      "url": "https://huggingface.co/papers/2612.22396",
+      "link": "",
+      "metric": {
+        "up": 34,
+        "comments": 2
+      },
+      "heat": 0.542,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -200,27 +217,10 @@
       "link": "",
       "metric": {
         "stars": 1685,
-        "total": 16330
+        "total": 16370
       },
       "heat": 0.528,
-      "publishedAt": "2026-12-16T03:17:41.697Z"
-    },
-    {
-      "id": "hf:paper:2612.22396",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-      "titleZh": "HiDream Video：专注物理规律与交互的视频生成模型",
-      "why": "该模型系列旨在提升视频生成的物理真实感与因果逻辑，是视频生成领域的最新进展。",
-      "url": "https://huggingface.co/papers/2612.22396",
-      "link": "",
-      "metric": {
-        "up": 33,
-        "comments": 2
-      },
-      "heat": 0.527,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "publishedAt": "2026-12-16T03:46:27.383Z"
     },
     {
       "id": "hf:paper:2612.22942",
@@ -233,10 +233,10 @@
       "url": "https://huggingface.co/papers/2612.22942",
       "link": "",
       "metric": {
-        "up": 30,
+        "up": 31,
         "comments": 1
       },
-      "heat": 0.479,
+      "heat": 0.494,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -250,10 +250,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1224,
+        "likes": 1225,
         "trend": 863
       },
-      "heat": 0.345,
+      "heat": 0.344,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -270,7 +270,7 @@
         "up": 91,
         "comments": 55
       },
-      "heat": 0.342,
+      "heat": 0.337,
       "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
@@ -286,7 +286,7 @@
       "metric": {
         "comments": 34
       },
-      "heat": 0.33,
+      "heat": 0.324,
       "publishedAt": "2026-12-14T06:51:18.000Z"
     },
     {
@@ -302,7 +302,7 @@
       "metric": {
         "comments": 33
       },
-      "heat": 0.32,
+      "heat": 0.314,
       "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
@@ -317,10 +317,10 @@
       "link": "",
       "metric": {
         "stars": 968,
-        "total": 41281
+        "total": 41308
       },
       "heat": 0.303,
-      "publishedAt": "2026-12-16T03:17:41.697Z"
+      "publishedAt": "2026-12-16T03:46:27.383Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -334,10 +334,10 @@
       "link": "",
       "metric": {
         "stars": 953,
-        "total": 348434
+        "total": 348466
       },
       "heat": 0.298,
-      "publishedAt": "2026-12-16T03:17:41.697Z"
+      "publishedAt": "2026-12-16T03:46:27.383Z"
     },
     {
       "id": "hf:paper:2612.21970",
@@ -367,8 +367,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 889,
-        "trend": 671
+        "likes": 890,
+        "trend": 672
       },
       "heat": 0.268,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -387,7 +387,7 @@
         "likes": 1604,
         "trend": 629
       },
-      "heat": 0.251,
+      "heat": 0.25,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -402,10 +402,27 @@
       "link": "",
       "metric": {
         "stars": 672,
-        "total": 273087
+        "total": 273100
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-16T03:17:41.697Z"
+      "publishedAt": "2026-12-16T03:46:27.383Z"
+    },
+    {
+      "id": "hn:50913292",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+      "titleZh": "AI 真的具备创造性吗？科学家通过“模拟宇宙”实验得出结论",
+      "why": "科学家通过让大模型处理虚构世界信息，探讨AI是否具备真正的创造性推理能力。",
+      "url": "https://news.ycombinator.com/item?id=50913292",
+      "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "metric": {
+        "up": 42,
+        "comments": 35
+      },
+      "heat": 0.188,
+      "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -419,10 +436,10 @@
       "link": "",
       "metric": {
         "stars": 588,
-        "total": 338601
+        "total": 338619
       },
       "heat": 0.184,
-      "publishedAt": "2026-12-16T03:17:41.697Z"
+      "publishedAt": "2026-12-16T03:46:27.383Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -438,7 +455,7 @@
         "likes": 582,
         "trend": 440
       },
-      "heat": 0.176,
+      "heat": 0.175,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -455,25 +472,8 @@
         "up": 41,
         "comments": 31
       },
-      "heat": 0.175,
+      "heat": 0.173,
       "publishedAt": "2026-12-15T10:40:41.000Z"
-    },
-    {
-      "id": "hn:50913292",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
-      "titleZh": "AI 真的具备创造性吗？科学家通过“模拟宇宙”实验得出结论",
-      "why": "科学家通过让大模型处理虚构世界信息，探讨AI是否具备真正的创造性推理能力。",
-      "url": "https://news.ycombinator.com/item?id=50913292",
-      "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-      "metric": {
-        "up": 36,
-        "comments": 33
-      },
-      "heat": 0.174,
-      "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
       "id": "hf:paper:2612.21946",
@@ -489,7 +489,7 @@
         "up": 9,
         "comments": 2
       },
-      "heat": 0.144,
+      "heat": 0.143,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -539,7 +539,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.126,
+      "heat": 0.124,
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
@@ -553,7 +553,7 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15817,
+        "likes": 15818,
         "trend": 298
       },
       "heat": 0.119,
@@ -573,7 +573,7 @@
         "up": 53,
         "comments": 3
       },
-      "heat": 0.101,
+      "heat": 0.099,
       "publishedAt": "2026-12-15T15:44:26.000Z"
     },
     {
@@ -590,8 +590,24 @@
         "up": 43,
         "comments": 8
       },
-      "heat": 0.101,
+      "heat": 0.099,
       "publishedAt": "2026-12-15T17:29:55.000Z"
+    },
+    {
+      "id": "v2ex:1264886",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "大家怎么看待 ChatGPT 最新版本自带的“模型提供商”",
+      "titleZh": "如何看待ChatGPT新增的“模型提供商”设置？",
+      "why": "网友讨论该功能是否意味着OpenAI正在识别并应对第三方中转服务。",
+      "url": "https://www.v2ex.com/t/1264886",
+      "link": "",
+      "metric": {
+        "comments": 10
+      },
+      "heat": 0.095,
+      "publishedAt": "2026-12-15T07:41:10.000Z"
     },
     {
       "id": "v2ex:1264770",
@@ -606,24 +622,8 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.097,
+      "heat": 0.095,
       "publishedAt": "2026-12-15T03:03:09.000Z"
-    },
-    {
-      "id": "v2ex:1264886",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "大家怎么看待 ChatGPT 最新版本自带的“模型提供商”",
-      "titleZh": "如何看待ChatGPT新增的“模型提供商”设置？",
-      "why": "网友讨论该功能是否意味着OpenAI正在识别并应对第三方中转服务。",
-      "url": "https://www.v2ex.com/t/1264886",
-      "link": "",
-      "metric": {
-        "comments": 9
-      },
-      "heat": 0.087,
-      "publishedAt": "2026-12-15T07:41:10.000Z"
     },
     {
       "id": "hn:50902486",
@@ -639,8 +639,41 @@
         "up": 34,
         "comments": 8
       },
-      "heat": 0.085,
+      "heat": 0.084,
       "publishedAt": "2026-12-15T08:52:19.000Z"
+    },
+    {
+      "id": "hn:50913660",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Way faster lossless compression with LLMs",
+      "titleZh": "利用 LLM 实现更快的无损压缩",
+      "why": "网友探讨利用大模型的预测能力，大幅提升数据压缩速度和效率。",
+      "url": "https://news.ycombinator.com/item?id=50913660",
+      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "metric": {
+        "up": 33,
+        "comments": 7
+      },
+      "heat": 0.079,
+      "publishedAt": "2026-12-16T01:42:12.000Z"
+    },
+    {
+      "id": "v2ex:1264942",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "之前我的 Plus 账号是一直没有 5 小时额度，今天一看发现出现了！",
+      "titleZh": "ChatGPT Plus 账号额度限制疑云",
+      "why": "用户反馈Plus账号额度恢复情况不一，猜测与地区设置或官方额度调整有关。",
+      "url": "https://www.v2ex.com/t/1264942",
+      "link": "",
+      "metric": {
+        "comments": 5
+      },
+      "heat": 0.048,
+      "publishedAt": "2026-12-15T09:34:15.000Z"
     },
     {
       "id": "v2ex:1265008",
@@ -655,40 +688,8 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.039,
+      "heat": 0.038,
       "publishedAt": "2026-12-15T14:27:46.000Z"
-    },
-    {
-      "id": "v2ex:1264942",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "之前我的 Plus 账号是一直没有 5 小时额度，今天一看发现出现了！",
-      "titleZh": "ChatGPT Plus 账号额度限制疑云",
-      "why": "用户反馈Plus账号额度恢复情况不一，猜测与地区设置或官方额度调整有关。",
-      "url": "https://www.v2ex.com/t/1264942",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.039,
-      "publishedAt": "2026-12-15T09:34:15.000Z"
-    },
-    {
-      "id": "v2ex:1264712",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "一直提示 Selected model is at capacity. Please try a different model.",
-      "titleZh": "模型频繁提示容量不足无法使用",
-      "why": "用户反馈近期调用模型时持续报错，显示服务器容量已满，导致无法正常使用。",
-      "url": "https://www.v2ex.com/t/1264712",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.039,
-      "publishedAt": "2026-12-15T00:04:24.000Z"
     }
   ],
   "homeCount": 5
