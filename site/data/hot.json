@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:47:40.339Z",
+  "updatedAt": "2026-12-16T01:17:41.118Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50905666",
       "link": "https://go.dev/blog/llm-era",
       "metric": {
-        "up": 311,
-        "comments": 101
+        "up": 323,
+        "comments": 109
       },
       "heat": 1,
       "publishedAt": "2026-12-15T14:53:47.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3193,
-        "total": 106741
+        "total": 106776
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T00:47:40.339Z"
+      "publishedAt": "2026-12-16T01:17:41.118Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2846,
-        "trend": 2480
+        "likes": 2855,
+        "trend": 2484
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -83,25 +83,8 @@
       "metric": {
         "comments": 84
       },
-      "heat": 0.75,
+      "heat": 0.744,
       "publishedAt": "2026-12-15T03:56:24.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 9931,
-        "trend": 1768
-      },
-      "heat": 0.713,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hf:paper:2612.21487",
@@ -114,28 +97,28 @@
       "url": "https://huggingface.co/papers/2612.21487",
       "link": "",
       "metric": {
-        "up": 44,
-        "comments": 3
+        "up": 45,
+        "comments": 4
       },
-      "heat": 0.71,
+      "heat": 0.725,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
-      "id": "hn:50906767",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "titleZh": "Anthropic 与 OpenAI SDK 导致 Go 二进制文件暴增 75M…",
-      "why": "开发者讨论 AI 开发工具包在 Go 语言中引发的体积膨胀问题。",
-      "url": "https://news.ycombinator.com/item?id=50906767",
-      "link": "https://jo3-l.dev/posts/chonky-sdk/",
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
       "metric": {
-        "up": 160,
-        "comments": 100
+        "likes": 9935,
+        "trend": 1768
       },
-      "heat": 0.702,
-      "publishedAt": "2026-12-15T16:19:24.000Z"
+      "heat": 0.712,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hf:paper:2612.21728",
@@ -149,10 +132,27 @@
       "link": "",
       "metric": {
         "up": 43,
-        "comments": 1
+        "comments": 2
       },
-      "heat": 0.694,
+      "heat": 0.692,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50906767",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "titleZh": "Anthropic 与 OpenAI SDK 导致 Go 二进制文件暴增 75M…",
+      "why": "开发者讨论 AI 开发工具包在 Go 语言中引发的体积膨胀问题。",
+      "url": "https://news.ycombinator.com/item?id=50906767",
+      "link": "https://jo3-l.dev/posts/chonky-sdk/",
+      "metric": {
+        "up": 165,
+        "comments": 100
+      },
+      "heat": 0.675,
+      "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
       "id": "hn:50906936",
@@ -168,7 +168,7 @@
         "up": 143,
         "comments": 99
       },
-      "heat": 0.665,
+      "heat": 0.63,
       "publishedAt": "2026-12-15T16:30:49.000Z"
     },
     {
@@ -183,10 +183,10 @@
       "link": "",
       "metric": {
         "stars": 1685,
-        "total": 16051
+        "total": 16092
       },
       "heat": 0.528,
-      "publishedAt": "2026-12-16T00:47:40.339Z"
+      "publishedAt": "2026-12-16T01:17:41.118Z"
     },
     {
       "id": "hf:paper:2612.22942",
@@ -202,8 +202,25 @@
         "up": 30,
         "comments": 1
       },
-      "heat": 0.484,
+      "heat": 0.483,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50911359",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI was cheap until we couldn't work without it",
+      "titleZh": "AI 成本上升：从廉价尝鲜到依赖后的价值博弈",
+      "why": "网友探讨AI服务从早期低价推广到如今因不可或缺而产生高昂依赖成本的现状。",
+      "url": "https://news.ycombinator.com/item?id=50911359",
+      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "metric": {
+        "up": 53,
+        "comments": 101
+      },
+      "heat": 0.471,
+      "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
       "id": "hn:50899739",
@@ -219,24 +236,8 @@
         "up": 125,
         "comments": 60
       },
-      "heat": 0.478,
+      "heat": 0.453,
       "publishedAt": "2026-12-15T01:24:02.000Z"
-    },
-    {
-      "id": "v2ex:1264816",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "让 6.3astra 尝试还原被打马赛克的内容，耗时 3 分钟",
-      "titleZh": "测试 Gemini 1.5 Pro 还原图片马赛克内容",
-      "why": "网友实测模型处理受损图片的能力，引发对 AI 视觉识别边界的讨论。",
-      "url": "https://www.v2ex.com/t/1264816",
-      "link": "",
-      "metric": {
-        "comments": 59
-      },
-      "heat": 0.447,
-      "publishedAt": "2026-12-15T04:56:22.000Z"
     },
     {
       "id": "hf:paper:2612.22396",
@@ -250,27 +251,10 @@
       "link": "",
       "metric": {
         "up": 27,
-        "comments": 1
+        "comments": 2
       },
       "heat": 0.435,
       "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50911359",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI was cheap until we couldn't work without it",
-      "titleZh": "AI 成本上升：从廉价尝鲜到依赖后的价值博弈",
-      "why": "网友探讨AI服务从早期低价推广到如今因不可或缺而产生高昂依赖成本的现状。",
-      "url": "https://news.ycombinator.com/item?id=50911359",
-      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "metric": {
-        "up": 44,
-        "comments": 78
-      },
-      "heat": 0.39,
-      "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
       "id": "hn:50905922",
@@ -284,9 +268,9 @@
       "link": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
       "metric": {
         "up": 91,
-        "comments": 54
+        "comments": 55
       },
-      "heat": 0.388,
+      "heat": 0.372,
       "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
@@ -300,8 +284,8 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1209,
-        "trend": 860
+        "likes": 1211,
+        "trend": 861
       },
       "heat": 0.347,
       "publishedAt": "2026-12-01T19:10:20.000Z"
@@ -318,10 +302,10 @@
       "link": "",
       "metric": {
         "stars": 968,
-        "total": 41185
+        "total": 41197
       },
       "heat": 0.303,
-      "publishedAt": "2026-12-16T00:47:40.339Z"
+      "publishedAt": "2026-12-16T01:17:41.118Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -335,10 +319,10 @@
       "link": "",
       "metric": {
         "stars": 953,
-        "total": 348289
+        "total": 348323
       },
       "heat": 0.298,
-      "publishedAt": "2026-12-16T00:47:40.339Z"
+      "publishedAt": "2026-12-16T01:17:41.118Z"
     },
     {
       "id": "hf:paper:2612.21970",
@@ -352,7 +336,7 @@
       "link": "",
       "metric": {
         "up": 18,
-        "comments": 1
+        "comments": 2
       },
       "heat": 0.29,
       "publishedAt": "2026-12-13T19:00:00.000Z"
@@ -368,11 +352,28 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 869,
+        "likes": 872,
         "trend": 670
       },
       "heat": 0.27,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hn:50913048",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Protect Open Models. Protect Free Speech. Protect American Innovation",
+      "titleZh": "开源模型保护倡议：呼吁捍卫自由与创新",
+      "why": "科技界人士呼吁保护开源大模型，以促进技术创新与言论自由。",
+      "url": "https://news.ycombinator.com/item?id=50913048",
+      "link": "https://openintelligence.foundation/protect-open-models/",
+      "metric": {
+        "up": 119,
+        "comments": 9
+      },
+      "heat": 0.253,
+      "publishedAt": "2026-12-16T00:36:57.000Z"
     },
     {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
@@ -385,7 +386,7 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1586,
+        "likes": 1590,
         "trend": 626
       },
       "heat": 0.252,
@@ -404,8 +405,24 @@
       "metric": {
         "comments": 33
       },
-      "heat": 0.25,
+      "heat": 0.248,
       "publishedAt": "2026-12-14T06:51:18.000Z"
+    },
+    {
+      "id": "v2ex:1264711",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有没有人的 codex 重置了呀",
+      "titleZh": "Codex 使用额度疑似出现异常重置",
+      "why": "用户反馈额度在未到重置周期时自动恢复满额，推测可能存在系统Bug。",
+      "url": "https://www.v2ex.com/t/1264711",
+      "link": "",
+      "metric": {
+        "comments": 32
+      },
+      "heat": 0.241,
+      "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
       "id": "v2ex:1264742",
@@ -420,24 +437,8 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.235,
+      "heat": 0.233,
       "publishedAt": "2026-12-15T01:55:41.000Z"
-    },
-    {
-      "id": "v2ex:1264711",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有没有人的 codex 重置了呀",
-      "titleZh": "Codex 使用额度疑似出现异常重置",
-      "why": "用户反馈额度在未到重置周期时自动恢复满额，推测可能存在系统Bug。",
-      "url": "https://www.v2ex.com/t/1264711",
-      "link": "",
-      "metric": {
-        "comments": 31
-      },
-      "heat": 0.235,
-      "publishedAt": "2026-12-14T23:49:23.000Z"
     },
     {
       "id": "v2ex:1264420",
@@ -452,7 +453,7 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.227,
+      "heat": 0.226,
       "publishedAt": "2026-12-14T01:57:42.000Z"
     },
     {
@@ -467,10 +468,27 @@
       "link": "",
       "metric": {
         "stars": 672,
-        "total": 273025
+        "total": 273034
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-16T00:47:40.339Z"
+      "publishedAt": "2026-12-16T01:17:41.118Z"
+    },
+    {
+      "id": "github:obra/superpowers",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "obra/superpowers：An agentic skills framework & software development methodology that works.",
+      "titleZh": "Superpowers：智能体开发框架与方法论",
+      "why": "该项目提供了一套 AI Agent 开发框架，帮助开发者更规范地构建和管理智能体工作流。",
+      "url": "https://github.com/obra/superpowers",
+      "link": "",
+      "metric": {
+        "stars": 588,
+        "total": 338531
+      },
+      "heat": 0.184,
+      "publishedAt": "2026-12-16T01:17:41.118Z"
     },
     {
       "id": "hn:50903238",
@@ -486,25 +504,8 @@
         "up": 37,
         "comments": 30
       },
-      "heat": 0.189,
+      "heat": 0.179,
       "publishedAt": "2026-12-15T10:40:41.000Z"
-    },
-    {
-      "id": "github:obra/superpowers",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "obra/superpowers：An agentic skills framework & software development methodology that works.",
-      "titleZh": "Superpowers：智能体开发框架与方法论",
-      "why": "该项目提供了一套 AI Agent 开发框架，帮助开发者更规范地构建和管理智能体工作流。",
-      "url": "https://github.com/obra/superpowers",
-      "link": "",
-      "metric": {
-        "stars": 588,
-        "total": 338515
-      },
-      "heat": 0.184,
-      "publishedAt": "2026-12-16T00:47:40.339Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -517,8 +518,8 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 561,
-        "trend": 436
+        "likes": 565,
+        "trend": 437
       },
       "heat": 0.176,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -535,7 +536,7 @@
       "link": "",
       "metric": {
         "up": 9,
-        "comments": 1
+        "comments": 2
       },
       "heat": 0.145,
       "publishedAt": "2026-12-13T19:00:00.000Z"
@@ -551,10 +552,10 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 491,
+        "likes": 493,
         "trend": 324
       },
-      "heat": 0.131,
+      "heat": 0.13,
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
@@ -568,7 +569,7 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 445,
+        "likes": 448,
         "trend": 320
       },
       "heat": 0.129,
@@ -585,10 +586,10 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
       "link": "",
       "metric": {
-        "likes": 1090,
-        "trend": 302
+        "likes": 1095,
+        "trend": 299
       },
-      "heat": 0.122,
+      "heat": 0.12,
       "publishedAt": "2026-12-04T16:26:20.000Z"
     },
     {
@@ -605,7 +606,7 @@
         "up": 52,
         "comments": 3
       },
-      "heat": 0.113,
+      "heat": 0.107,
       "publishedAt": "2026-12-15T15:44:26.000Z"
     },
     {
@@ -620,9 +621,9 @@
       "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "metric": {
         "up": 42,
-        "comments": 5
+        "comments": 8
       },
-      "heat": 0.101,
+      "heat": 0.107,
       "publishedAt": "2026-12-15T17:29:55.000Z"
     },
     {
@@ -655,7 +656,7 @@
         "up": 32,
         "comments": 8
       },
-      "heat": 0.094,
+      "heat": 0.089,
       "publishedAt": "2026-12-15T08:52:19.000Z"
     },
     {
@@ -671,7 +672,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.076,
+      "heat": 0.075,
       "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
