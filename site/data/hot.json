@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T14:17:39.511Z",
+  "updatedAt": "2026-12-16T14:47:39.525Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 14
+      "count": 15
     },
     "v2ex": {
       "ok": true,
@@ -20,21 +20,21 @@
   },
   "items": [
     {
-      "id": "hn:50911359",
+      "id": "hn:50917761",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "AI was cheap until we couldn't work without it",
-      "titleZh": "AI 成本上升：从廉价尝鲜到依赖后的价值博弈",
-      "why": "网友探讨AI服务从早期低价推广到如今因不可或缺而产生高昂依赖成本的现状。",
-      "url": "https://news.ycombinator.com/item?id=50911359",
-      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "titleZh": "十年过去，AI 在解析完整 CT 报告时准确率仍不理想",
+      "why": "研究显示AI在处理复杂的医疗影像报告时仍难以完全取代医生。",
+      "url": "https://news.ycombinator.com/item?id=50917761",
+      "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "metric": {
-        "up": 320,
-        "comments": 364
+        "up": 525,
+        "comments": 293
       },
       "heat": 1,
-      "publishedAt": "2026-12-15T21:57:34.000Z"
+      "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2615,
-        "total": 17323
+        "total": 17348
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T14:17:39.511Z"
+      "publishedAt": "2026-12-16T14:47:39.525Z"
     },
     {
       "id": "hf:paper:2612.22573",
@@ -64,28 +64,28 @@
       "url": "https://huggingface.co/papers/2612.22573",
       "link": "",
       "metric": {
-        "up": 164,
+        "up": 169,
         "comments": 1
       },
       "heat": 1,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
-      "id": "hn:50917761",
+      "id": "hn:50911359",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "titleZh": "十年过去，AI 在解析完整 CT 报告时准确率仍不理想",
-      "why": "研究显示AI在处理复杂的医疗影像报告时仍难以完全取代医生。",
-      "url": "https://news.ycombinator.com/item?id=50917761",
-      "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "title": "AI was cheap until we couldn't work without it",
+      "titleZh": "AI 成本上升：从廉价尝鲜到依赖后的价值博弈",
+      "why": "网友探讨AI服务从早期低价推广到如今因不可或缺而产生高昂依赖成本的现状。",
+      "url": "https://news.ycombinator.com/item?id=50911359",
+      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "metric": {
-        "up": 478,
-        "comments": 258
+        "up": 328,
+        "comments": 372
       },
-      "heat": 0.948,
-      "publishedAt": "2026-12-16T11:02:32.000Z"
+      "heat": 0.965,
+      "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
       "id": "github:heygen-com/hyperframes",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 2126,
-        "total": 107956
+        "total": 108004
       },
       "heat": 0.813,
-      "publishedAt": "2026-12-16T14:17:39.511Z"
+      "publishedAt": "2026-12-16T14:47:39.525Z"
     },
     {
       "id": "hn:50905666",
@@ -115,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=50905666",
       "link": "https://go.dev/blog/llm-era",
       "metric": {
-        "up": 471,
-        "comments": 169
+        "up": 480,
+        "comments": 170
       },
-      "heat": 0.772,
+      "heat": 0.738,
       "publishedAt": "2026-12-15T14:53:47.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "url": "https://news.ycombinator.com/item?id=50914441",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "metric": {
-        "up": 324,
-        "comments": 211
+        "up": 340,
+        "comments": 217
       },
-      "heat": 0.712,
+      "heat": 0.697,
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
@@ -150,10 +150,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349131
+        "total": 349163
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-16T14:17:39.511Z"
+      "publishedAt": "2026-12-16T14:47:39.525Z"
     },
     {
       "id": "hn:50906767",
@@ -166,10 +166,10 @@
       "url": "https://news.ycombinator.com/item?id=50906767",
       "link": "https://jo3-l.dev/posts/chonky-sdk/",
       "metric": {
-        "up": 235,
-        "comments": 122
+        "up": 236,
+        "comments": 123
       },
-      "heat": 0.457,
+      "heat": 0.434,
       "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
@@ -183,10 +183,10 @@
       "url": "https://huggingface.co/papers/2612.22396",
       "link": "",
       "metric": {
-        "up": 67,
+        "up": 71,
         "comments": 2
       },
-      "heat": 0.409,
+      "heat": 0.42,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -200,10 +200,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3100,
-        "trend": 2652
+        "likes": 3104,
+        "trend": 2654
       },
-      "heat": 0.404,
+      "heat": 0.393,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -220,7 +220,7 @@
         "up": 153,
         "comments": 106
       },
-      "heat": 0.348,
+      "heat": 0.329,
       "publishedAt": "2026-12-15T16:30:49.000Z"
     },
     {
@@ -237,7 +237,7 @@
         "up": 54,
         "comments": 2
       },
-      "heat": 0.329,
+      "heat": 0.32,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -251,10 +251,10 @@
       "url": "https://news.ycombinator.com/item?id=50913660",
       "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "metric": {
-        "up": 161,
-        "comments": 82
+        "up": 166,
+        "comments": 85
       },
-      "heat": 0.31,
+      "heat": 0.302,
       "publishedAt": "2026-12-16T01:42:12.000Z"
     },
     {
@@ -268,10 +268,10 @@
       "url": "https://news.ycombinator.com/item?id=50913292",
       "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "metric": {
-        "up": 80,
-        "comments": 96
+        "up": 81,
+        "comments": 100
       },
-      "heat": 0.26,
+      "heat": 0.253,
       "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
@@ -285,10 +285,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10065,
-        "trend": 1655
+        "likes": 10071,
+        "trend": 1653
       },
-      "heat": 0.252,
+      "heat": 0.245,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -303,10 +303,26 @@
       "link": "",
       "metric": {
         "stars": 621,
-        "total": 9608
+        "total": 9637
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-16T14:17:39.511Z"
+      "publishedAt": "2026-12-16T14:47:39.525Z"
+    },
+    {
+      "id": "v2ex:1265213",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "是不是没有必要再用 claude 了",
+      "titleZh": "Claude的领先优势减弱，你还在坚持使用吗？",
+      "why": "网友讨论Claude模型性能优势不再明显，是否值得继续订阅付费。",
+      "url": "https://www.v2ex.com/t/1265213",
+      "link": "",
+      "metric": {
+        "comments": 23
+      },
+      "heat": 0.219,
+      "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
       "id": "hf:paper:2612.11004",
@@ -322,8 +338,25 @@
         "up": 36,
         "comments": 1
       },
-      "heat": 0.22,
+      "heat": 0.213,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.22942",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "titleZh": "TAM：将3D点跟踪器改造为机器人操作策略",
+      "why": "该研究提出一种新方法，通过重用预训练视频扩散模型来实现通用的机器人动作规划。",
+      "url": "https://huggingface.co/papers/2612.22942",
+      "link": "",
+      "metric": {
+        "up": 34,
+        "comments": 1
+      },
+      "heat": 0.201,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "v2ex:1265132",
@@ -338,24 +371,25 @@
       "metric": {
         "comments": 21
       },
-      "heat": 0.202,
+      "heat": 0.2,
       "publishedAt": "2026-12-16T04:38:21.000Z"
     },
     {
-      "id": "v2ex:1265213",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "是不是没有必要再用 claude 了",
-      "titleZh": "Claude的领先优势减弱，你还在坚持使用吗？",
-      "why": "网友讨论Claude模型性能优势不再明显，是否值得继续订阅付费。",
-      "url": "https://www.v2ex.com/t/1265213",
+      "id": "github:zaneris/passenger",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Zaneris/passenger：An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "titleZh": "Passenger：集成MCP服务器的开源C#开发环境",
+      "why": "这款跨平台IDE内置了MCP服务器，为编码智能体提供了更好的交互支持。",
+      "url": "https://github.com/Zaneris/passenger",
       "link": "",
       "metric": {
-        "comments": 21
+        "stars": 521,
+        "total": 1731
       },
-      "heat": 0.202,
-      "publishedAt": "2026-12-16T08:15:12.000Z"
+      "heat": 0.199,
+      "publishedAt": "2026-12-16T14:47:39.525Z"
     },
     {
       "id": "hf:paper:2612.21257",
@@ -371,25 +405,24 @@
         "up": 33,
         "comments": 1
       },
-      "heat": 0.201,
+      "heat": 0.195,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
-      "id": "hf:paper:2612.22942",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-      "titleZh": "TAM：将3D点跟踪器改造为机器人操作策略",
-      "why": "该研究提出一种新方法，通过重用预训练视频扩散模型来实现通用的机器人动作规划。",
-      "url": "https://huggingface.co/papers/2612.22942",
+      "id": "v2ex:1265143",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "DSH 配 DeepSeek V4.1 Flash 1214 我看评分挺高 有人用了吗 体验如何？",
+      "titleZh": "DeepSeek V4.1 Flash 搭配 DSH 体验如何？",
+      "why": "用户讨论 DeepSeek 最新模型的性能表现及测评反馈。",
+      "url": "https://www.v2ex.com/t/1265143",
       "link": "",
       "metric": {
-        "up": 33,
-        "comments": 1
+        "comments": 20
       },
-      "heat": 0.201,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "heat": 0.19,
+      "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
       "id": "hn:50905922",
@@ -405,41 +438,8 @@
         "up": 94,
         "comments": 58
       },
-      "heat": 0.2,
+      "heat": 0.189,
       "publishedAt": "2026-12-15T15:13:59.000Z"
-    },
-    {
-      "id": "github:zaneris/passenger",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Zaneris/passenger：An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "titleZh": "Passenger：集成MCP服务器的开源C#开发环境",
-      "why": "这款跨平台IDE内置了MCP服务器，为编码智能体提供了更好的交互支持。",
-      "url": "https://github.com/Zaneris/passenger",
-      "link": "",
-      "metric": {
-        "stars": 521,
-        "total": 1718
-      },
-      "heat": 0.199,
-      "publishedAt": "2026-12-16T14:17:39.511Z"
-    },
-    {
-      "id": "v2ex:1265143",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "DSH 配 DeepSeek V4.1 Flash 1214 我看评分挺高 有人用了吗 体验如何？",
-      "titleZh": "DeepSeek V4.1 Flash 搭配 DSH 体验如何？",
-      "why": "用户讨论 DeepSeek 最新模型的性能表现及测评反馈。",
-      "url": "https://www.v2ex.com/t/1265143",
-      "link": "",
-      "metric": {
-        "comments": 20
-      },
-      "heat": 0.192,
-      "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
       "id": "v2ex:1265240",
@@ -454,8 +454,24 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.183,
+      "heat": 0.181,
       "publishedAt": "2026-12-16T09:19:47.000Z"
+    },
+    {
+      "id": "v2ex:1265236",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "突然提示：Gemini 目前不支持你所在的地区",
+      "titleZh": "Gemini 提示当前地区不可用",
+      "why": "用户反馈 Gemini 出现地区访问限制，切换节点可解决问题。",
+      "url": "https://www.v2ex.com/t/1265236",
+      "link": "",
+      "metric": {
+        "comments": 19
+      },
+      "heat": 0.181,
+      "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
       "id": "hf:paper:2612.24800",
@@ -471,24 +487,8 @@
         "up": 30,
         "comments": 2
       },
-      "heat": 0.183,
+      "heat": 0.178,
       "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1265236",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "突然提示：Gemini 目前不支持你所在的地区",
-      "titleZh": "Gemini 提示当前地区不可用",
-      "why": "用户反馈 Gemini 出现地区访问限制，切换节点可解决问题。",
-      "url": "https://www.v2ex.com/t/1265236",
-      "link": "",
-      "metric": {
-        "comments": 18
-      },
-      "heat": 0.173,
-      "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
       "id": "hn:50916885",
@@ -501,10 +501,10 @@
       "url": "https://news.ycombinator.com/item?id=50916885",
       "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
       "metric": {
-        "up": 88,
-        "comments": 34
+        "up": 91,
+        "comments": 45
       },
-      "heat": 0.149,
+      "heat": 0.163,
       "publishedAt": "2026-12-16T09:15:56.000Z"
     },
     {
@@ -518,28 +518,11 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1256,
-        "trend": 881
+        "likes": 1259,
+        "trend": 883
       },
-      "heat": 0.134,
+      "heat": 0.131,
       "publishedAt": "2026-12-01T19:10:20.000Z"
-    },
-    {
-      "id": "hf:paper:2612.21970",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-      "titleZh": "ArtRL：用于智能体强化学习的在线自适应任务重写框架",
-      "why": "提出新范式解决强化学习中任务难度固定导致的训练瓶颈问题。",
-      "url": "https://huggingface.co/papers/2612.21970",
-      "link": "",
-      "metric": {
-        "up": 20,
-        "comments": 2
-      },
-      "heat": 0.122,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.21946",
@@ -555,7 +538,7 @@
         "up": 19,
         "comments": 2
       },
-      "heat": 0.116,
+      "heat": 0.112,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -572,7 +555,7 @@
         "up": 18,
         "comments": 1
       },
-      "heat": 0.11,
+      "heat": 0.107,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -586,10 +569,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 925,
-        "trend": 705
+        "likes": 929,
+        "trend": 707
       },
-      "heat": 0.107,
+      "heat": 0.105,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -605,7 +588,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.087,
+      "heat": 0.086,
       "publishedAt": "2026-12-15T14:27:46.000Z"
     },
     {
@@ -619,11 +602,28 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1620,
-        "trend": 531
+        "likes": 1622,
+        "trend": 509
       },
-      "heat": 0.081,
+      "heat": 0.075,
       "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "hf:paper:2612.24999",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+      "titleZh": "灵巧手操作的层级策略学习综述",
+      "why": "探讨具身智能中灵巧手操作的核心技术与未来发展趋势。",
+      "url": "https://huggingface.co/papers/2612.24999",
+      "link": "",
+      "metric": {
+        "up": 12,
+        "comments": 1
+      },
+      "heat": 0.071,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "github:jamwithai/production-agentic-rag-course",
@@ -637,10 +637,10 @@
       "link": "",
       "metric": {
         "stars": 170,
-        "total": 10732
+        "total": 10741
       },
       "heat": 0.065,
-      "publishedAt": "2026-12-16T14:17:39.511Z"
+      "publishedAt": "2026-12-16T14:47:39.525Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -654,10 +654,10 @@
       "link": "",
       "metric": {
         "stars": 160,
-        "total": 70819
+        "total": 70847
       },
       "heat": 0.061,
-      "publishedAt": "2026-12-16T14:17:39.511Z"
+      "publishedAt": "2026-12-16T14:47:39.525Z"
     },
     {
       "id": "hn:50906326",
@@ -673,7 +673,7 @@
         "up": 57,
         "comments": 3
       },
-      "heat": 0.06,
+      "heat": 0.057,
       "publishedAt": "2026-12-15T15:44:26.000Z"
     },
     {
@@ -688,9 +688,9 @@
       "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "metric": {
         "up": 45,
-        "comments": 8
+        "comments": 9
       },
-      "heat": 0.058,
+      "heat": 0.057,
       "publishedAt": "2026-12-15T17:29:55.000Z"
     }
   ],
