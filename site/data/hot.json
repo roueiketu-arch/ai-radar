@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T19:17:40.504Z",
+  "updatedAt": "2026-12-16T19:47:44.895Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 17
+      "count": 18
     },
     "v2ex": {
       "ok": true,
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2615,
-        "total": 17614
+        "total": 17639
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T19:17:40.504Z"
+      "publishedAt": "2026-12-16T19:47:44.895Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3173,
-        "trend": 2709
+        "likes": 3182,
+        "trend": 2714
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=50911359",
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "metric": {
-        "up": 364,
-        "comments": 421
+        "up": 367,
+        "comments": 422
       },
-      "heat": 0.993,
+      "heat": 0.998,
       "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
@@ -98,10 +98,10 @@
       "url": "https://news.ycombinator.com/item?id=50914441",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "metric": {
-        "up": 453,
-        "comments": 267
+        "up": 461,
+        "comments": 269
       },
-      "heat": 0.813,
+      "heat": 0.823,
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 2126,
-        "total": 108304
+        "total": 108326
       },
       "heat": 0.813,
-      "publishedAt": "2026-12-16T19:17:40.504Z"
+      "publishedAt": "2026-12-16T19:47:44.895Z"
     },
     {
       "id": "hn:50921547",
@@ -132,10 +132,10 @@
       "url": "https://news.ycombinator.com/item?id=50921547",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 456,
-        "comments": 213
+        "up": 496,
+        "comments": 232
       },
-      "heat": 0.727,
+      "heat": 0.791,
       "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
@@ -149,11 +149,45 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10110,
-        "trend": 1626
+        "likes": 10114,
+        "trend": 1623
       },
-      "heat": 0.6,
+      "heat": 0.598,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:50921788",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "titleZh": "Allstate 遭 AI 工具持续自动化攻击",
+      "why": "讨论大规模自动化 AI 工具如何被用于针对保险公司的潜在欺诈与攻击。",
+      "url": "https://news.ycombinator.com/item?id=50921788",
+      "link": "https://www.allstate.com/serviceupdate",
+      "metric": {
+        "up": 291,
+        "comments": 210
+      },
+      "heat": 0.586,
+      "publishedAt": "2026-12-16T16:22:03.000Z"
+    },
+    {
+      "id": "hn:50921426",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
+      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
+      "url": "https://news.ycombinator.com/item?id=50921426",
+      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "metric": {
+        "up": 399,
+        "comments": 152
+      },
+      "heat": 0.579,
+      "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
       "id": "hf:paper:2612.11004",
@@ -169,42 +203,8 @@
         "up": 37,
         "comments": 1
       },
-      "heat": 0.546,
+      "heat": 0.545,
       "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50921426",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
-      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
-      "url": "https://news.ycombinator.com/item?id=50921426",
-      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "metric": {
-        "up": 374,
-        "comments": 130
-      },
-      "heat": 0.522,
-      "publishedAt": "2026-12-16T15:54:59.000Z"
-    },
-    {
-      "id": "hn:50921788",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "titleZh": "Allstate 遭 AI 工具持续自动化攻击",
-      "why": "讨论大规模自动化 AI 工具如何被用于针对保险公司的潜在欺诈与攻击。",
-      "url": "https://news.ycombinator.com/item?id=50921788",
-      "link": "https://www.allstate.com/serviceupdate",
-      "metric": {
-        "up": 268,
-        "comments": 179
-      },
-      "heat": 0.516,
-      "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -218,10 +218,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349402
+        "total": 349419
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-16T19:17:40.504Z"
+      "publishedAt": "2026-12-16T19:47:44.895Z"
     },
     {
       "id": "hf:paper:2612.24800",
@@ -252,27 +252,10 @@
       "link": "",
       "metric": {
         "stars": 899,
-        "total": 71054
+        "total": 71075
       },
       "heat": 0.344,
-      "publishedAt": "2026-12-16T19:17:40.504Z"
-    },
-    {
-      "id": "hn:50913660",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Way faster lossless compression with LLMs",
-      "titleZh": "利用 LLM 实现更快的无损压缩",
-      "why": "网友探讨利用大模型的预测能力，大幅提升数据压缩速度和效率。",
-      "url": "https://news.ycombinator.com/item?id=50913660",
-      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "metric": {
-        "up": 184,
-        "comments": 99
-      },
-      "heat": 0.315,
-      "publishedAt": "2026-12-16T01:42:12.000Z"
+      "publishedAt": "2026-12-16T19:47:44.895Z"
     },
     {
       "id": "hn:50921838",
@@ -285,11 +268,28 @@
       "url": "https://news.ycombinator.com/item?id=50921838",
       "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "metric": {
-        "up": 115,
-        "comments": 120
+        "up": 128,
+        "comments": 136
       },
-      "heat": 0.292,
+      "heat": 0.329,
       "publishedAt": "2026-12-16T16:24:50.000Z"
+    },
+    {
+      "id": "hn:50913660",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Way faster lossless compression with LLMs",
+      "titleZh": "利用 LLM 实现更快的无损压缩",
+      "why": "网友探讨利用大模型的预测能力，大幅提升数据压缩速度和效率。",
+      "url": "https://news.ycombinator.com/item?id=50913660",
+      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "metric": {
+        "up": 186,
+        "comments": 99
+      },
+      "heat": 0.316,
+      "publishedAt": "2026-12-16T01:42:12.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -302,10 +302,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1275,
-        "trend": 787
+        "likes": 1276,
+        "trend": 775
       },
-      "heat": 0.291,
+      "heat": 0.286,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -319,10 +319,10 @@
       "url": "https://news.ycombinator.com/item?id=50913292",
       "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "metric": {
-        "up": 91,
+        "up": 92,
         "comments": 125
       },
-      "heat": 0.281,
+      "heat": 0.282,
       "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
@@ -339,7 +339,7 @@
         "up": 19,
         "comments": 1
       },
-      "heat": 0.281,
+      "heat": 0.28,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -353,8 +353,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 942,
-        "trend": 718
+        "likes": 943,
+        "trend": 719
       },
       "heat": 0.265,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -387,10 +387,10 @@
       "link": "",
       "metric": {
         "stars": 621,
-        "total": 9886
+        "total": 9907
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-16T19:17:40.504Z"
+      "publishedAt": "2026-12-16T19:47:44.895Z"
     },
     {
       "id": "github:zaneris/passenger",
@@ -404,10 +404,10 @@
       "link": "",
       "metric": {
         "stars": 521,
-        "total": 1812
+        "total": 1817
       },
       "heat": 0.199,
-      "publishedAt": "2026-12-16T19:17:40.504Z"
+      "publishedAt": "2026-12-16T19:47:44.895Z"
     },
     {
       "id": "v2ex:1265132",
@@ -443,6 +443,23 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
+      "id": "hn:50916885",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "titleZh": "DeepSeek Flash 在代码智能体评估中表现大幅提升",
+      "why": "该模型在最新编程能力测试中取得显著进步，引发开发者关注。",
+      "url": "https://news.ycombinator.com/item?id=50916885",
+      "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "metric": {
+        "up": 112,
+        "comments": 59
+      },
+      "heat": 0.189,
+      "publishedAt": "2026-12-16T09:15:56.000Z"
+    },
+    {
       "id": "v2ex:1265240",
       "src": "v2ex",
       "source": "V2EX",
@@ -475,21 +492,21 @@
       "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
-      "id": "hn:50916885",
+      "id": "hn:50922254",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "titleZh": "DeepSeek Flash 在代码智能体评估中表现大幅提升",
-      "why": "该模型在最新编程能力测试中取得显著进步，引发开发者关注。",
-      "url": "https://news.ycombinator.com/item?id=50916885",
-      "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "titleZh": "DeepSeek Flash 在编码基准测试中超越 Sonnet 和 GPT-6",
+      "why": "网友热议 DeepSeek Flash 模型在编程任务中的性能表现超越了主流竞品。",
+      "url": "https://news.ycombinator.com/item?id=50922254",
+      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
       "metric": {
-        "up": 110,
-        "comments": 59
+        "up": 132,
+        "comments": 44
       },
-      "heat": 0.188,
-      "publishedAt": "2026-12-16T09:15:56.000Z"
+      "heat": 0.181,
+      "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
       "id": "v2ex:1265236",
@@ -542,23 +559,6 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
-      "id": "hn:50922761",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Why I believe Anthropic is not trustworthy",
-      "titleZh": "为什么说 Anthropic 在信任度上存在风险？",
-      "why": "网友发起讨论质疑 Anthropic 的产品透明度及商业策略，引发社区热议。",
-      "url": "https://news.ycombinator.com/item?id=50922761",
-      "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
-      "metric": {
-        "up": 106,
-        "comments": 43
-      },
-      "heat": 0.158,
-      "publishedAt": "2026-12-16T17:29:10.000Z"
-    },
-    {
       "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
       "src": "hf",
       "source": "Hugging Face",
@@ -569,10 +569,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1626,
-        "trend": 429
+        "likes": 1628,
+        "trend": 426
       },
-      "heat": 0.158,
+      "heat": 0.157,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -589,7 +589,7 @@
         "up": 10,
         "comments": 1
       },
-      "heat": 0.148,
+      "heat": 0.147,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -620,8 +620,8 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 473,
-        "trend": 333
+        "likes": 474,
+        "trend": 334
       },
       "heat": 0.123,
       "publishedAt": "2026-12-09T21:59:57.000Z"
@@ -637,10 +637,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15909,
-        "trend": 313
+        "likes": 15912,
+        "trend": 312
       },
-      "heat": 0.116,
+      "heat": 0.115,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -671,10 +671,10 @@
       "link": "",
       "metric": {
         "stars": 170,
-        "total": 10822
+        "total": 10830
       },
       "heat": 0.065,
-      "publishedAt": "2026-12-16T19:17:40.504Z"
+      "publishedAt": "2026-12-16T19:47:44.895Z"
     },
     {
       "id": "v2ex:1265140",
