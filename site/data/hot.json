@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:17:42.410Z",
+  "updatedAt": "2026-12-16T02:47:41.197Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50905666",
       "link": "https://go.dev/blog/llm-era",
       "metric": {
-        "up": 336,
-        "comments": 114
+        "up": 341,
+        "comments": 117
       },
       "heat": 1,
       "publishedAt": "2026-12-15T14:53:47.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3193,
-        "total": 106864
+        "total": 106921
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T02:17:42.410Z"
+      "publishedAt": "2026-12-16T02:47:41.197Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2873,
-        "trend": 2492
+        "likes": 2884,
+        "trend": 2496
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -100,7 +100,7 @@
         "up": 46,
         "comments": 4
       },
-      "heat": 0.738,
+      "heat": 0.737,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -114,10 +114,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9947,
-        "trend": 1758
+        "likes": 9957,
+        "trend": 1757
       },
-      "heat": 0.705,
+      "heat": 0.704,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -134,8 +134,25 @@
         "up": 43,
         "comments": 2
       },
-      "heat": 0.69,
+      "heat": 0.689,
       "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50911359",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI was cheap until we couldn't work without it",
+      "titleZh": "AI 成本上升：从廉价尝鲜到依赖后的价值博弈",
+      "why": "网友探讨AI服务从早期低价推广到如今因不可或缺而产生高昂依赖成本的现状。",
+      "url": "https://news.ycombinator.com/item?id=50911359",
+      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "metric": {
+        "up": 88,
+        "comments": 147
+      },
+      "heat": 0.664,
+      "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
       "id": "hn:50906767",
@@ -148,10 +165,10 @@
       "url": "https://news.ycombinator.com/item?id=50906767",
       "link": "https://jo3-l.dev/posts/chonky-sdk/",
       "metric": {
-        "up": 169,
-        "comments": 103
+        "up": 170,
+        "comments": 104
       },
-      "heat": 0.665,
+      "heat": 0.657,
       "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
@@ -165,28 +182,28 @@
       "url": "https://news.ycombinator.com/item?id=50906936",
       "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "metric": {
-        "up": 144,
+        "up": 145,
         "comments": 100
       },
-      "heat": 0.61,
+      "heat": 0.6,
       "publishedAt": "2026-12-15T16:30:49.000Z"
     },
     {
-      "id": "hn:50911359",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI was cheap until we couldn't work without it",
-      "titleZh": "AI 成本上升：从廉价尝鲜到依赖后的价值博弈",
-      "why": "网友探讨AI服务从早期低价推广到如今因不可或缺而产生高昂依赖成本的现状。",
-      "url": "https://news.ycombinator.com/item?id=50911359",
-      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "id": "hf:paper:2612.22396",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "titleZh": "HiDream Video：专注物理规律与交互的视频生成模型",
+      "why": "该模型系列旨在提升视频生成的物理真实感与因果逻辑，是视频生成领域的最新进展。",
+      "url": "https://huggingface.co/papers/2612.22396",
+      "link": "",
       "metric": {
-        "up": 78,
-        "comments": 130
+        "up": 33,
+        "comments": 2
       },
-      "heat": 0.599,
-      "publishedAt": "2026-12-15T21:57:34.000Z"
+      "heat": 0.529,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -200,27 +217,10 @@
       "link": "",
       "metric": {
         "stars": 1685,
-        "total": 16225
+        "total": 16276
       },
       "heat": 0.528,
-      "publishedAt": "2026-12-16T02:17:42.410Z"
-    },
-    {
-      "id": "hf:paper:2612.22396",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-      "titleZh": "HiDream Video：专注物理规律与交互的视频生成模型",
-      "why": "该模型系列旨在提升视频生成的物理真实感与因果逻辑，是视频生成领域的最新进展。",
-      "url": "https://huggingface.co/papers/2612.22396",
-      "link": "",
-      "metric": {
-        "up": 30,
-        "comments": 2
-      },
-      "heat": 0.482,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "publishedAt": "2026-12-16T02:47:41.197Z"
     },
     {
       "id": "hf:paper:2612.22942",
@@ -236,7 +236,7 @@
         "up": 30,
         "comments": 1
       },
-      "heat": 0.482,
+      "heat": 0.481,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -253,7 +253,7 @@
         "up": 91,
         "comments": 55
       },
-      "heat": 0.356,
+      "heat": 0.35,
       "publishedAt": "2026-12-15T15:13:59.000Z"
     },
     {
@@ -267,8 +267,8 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1219,
-        "trend": 862
+        "likes": 1224,
+        "trend": 863
       },
       "heat": 0.346,
       "publishedAt": "2026-12-01T19:10:20.000Z"
@@ -300,9 +300,9 @@
       "url": "https://www.v2ex.com/t/1264742",
       "link": "",
       "metric": {
-        "comments": 31
+        "comments": 32
       },
-      "heat": 0.307,
+      "heat": 0.317,
       "publishedAt": "2026-12-15T01:55:41.000Z"
     },
     {
@@ -317,10 +317,10 @@
       "link": "",
       "metric": {
         "stars": 968,
-        "total": 41230
+        "total": 41253
       },
       "heat": 0.303,
-      "publishedAt": "2026-12-16T02:17:42.410Z"
+      "publishedAt": "2026-12-16T02:47:41.197Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -334,10 +334,10 @@
       "link": "",
       "metric": {
         "stars": 953,
-        "total": 348386
+        "total": 348409
       },
       "heat": 0.298,
-      "publishedAt": "2026-12-16T02:17:42.410Z"
+      "publishedAt": "2026-12-16T02:47:41.197Z"
     },
     {
       "id": "hf:paper:2612.21970",
@@ -353,7 +353,7 @@
         "up": 18,
         "comments": 2
       },
-      "heat": 0.289,
+      "heat": 0.288,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -367,10 +367,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 883,
+        "likes": 888,
         "trend": 670
       },
-      "heat": 0.269,
+      "heat": 0.268,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -384,8 +384,8 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1596,
-        "trend": 627
+        "likes": 1603,
+        "trend": 628
       },
       "heat": 0.252,
       "publishedAt": "2026-12-08T01:40:01.000Z"
@@ -402,10 +402,10 @@
       "link": "",
       "metric": {
         "stars": 672,
-        "total": 273060
+        "total": 273071
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-16T02:17:42.410Z"
+      "publishedAt": "2026-12-16T02:47:41.197Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -419,10 +419,10 @@
       "link": "",
       "metric": {
         "stars": 588,
-        "total": 338569
+        "total": 338584
       },
       "heat": 0.184,
-      "publishedAt": "2026-12-16T02:17:42.410Z"
+      "publishedAt": "2026-12-16T02:47:41.197Z"
     },
     {
       "id": "hn:50903238",
@@ -435,10 +435,10 @@
       "url": "https://news.ycombinator.com/item?id=50903238",
       "link": "",
       "metric": {
-        "up": 38,
+        "up": 41,
         "comments": 31
       },
-      "heat": 0.177,
+      "heat": 0.179,
       "publishedAt": "2026-12-15T10:40:41.000Z"
     },
     {
@@ -452,8 +452,8 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 570,
-        "trend": 439
+        "likes": 582,
+        "trend": 440
       },
       "heat": 0.176,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -486,10 +486,10 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 499,
-        "trend": 325
+        "likes": 506,
+        "trend": 326
       },
-      "heat": 0.13,
+      "heat": 0.131,
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
@@ -519,7 +519,7 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 451,
+        "likes": 456,
         "trend": 320
       },
       "heat": 0.128,
@@ -536,8 +536,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15811,
-        "trend": 298
+        "likes": 15816,
+        "trend": 299
       },
       "heat": 0.12,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -556,7 +556,7 @@
         "up": 53,
         "comments": 3
       },
-      "heat": 0.105,
+      "heat": 0.103,
       "publishedAt": "2026-12-15T15:44:26.000Z"
     },
     {
@@ -573,7 +573,7 @@
         "up": 42,
         "comments": 8
       },
-      "heat": 0.103,
+      "heat": 0.101,
       "publishedAt": "2026-12-15T17:29:55.000Z"
     },
     {
@@ -593,23 +593,6 @@
       "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
-      "id": "hn:50902486",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Evidence from Scaling Agents at Anthropic",
-      "titleZh": "Anthropic：探究AI智能体扩展规模的证据",
-      "why": "Anthropic分享了关于智能体规模化运行的最新研究发现与实践洞察。",
-      "url": "https://news.ycombinator.com/item?id=50902486",
-      "link": "https://www.anthropic.com/institute/scaling-agents",
-      "metric": {
-        "up": 34,
-        "comments": 8
-      },
-      "heat": 0.089,
-      "publishedAt": "2026-12-15T08:52:19.000Z"
-    },
-    {
       "id": "v2ex:1264886",
       "src": "v2ex",
       "source": "V2EX",
@@ -624,6 +607,23 @@
       },
       "heat": 0.089,
       "publishedAt": "2026-12-15T07:41:10.000Z"
+    },
+    {
+      "id": "hn:50902486",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Evidence from Scaling Agents at Anthropic",
+      "titleZh": "Anthropic：探究AI智能体扩展规模的证据",
+      "why": "Anthropic分享了关于智能体规模化运行的最新研究发现与实践洞察。",
+      "url": "https://news.ycombinator.com/item?id=50902486",
+      "link": "https://www.anthropic.com/institute/scaling-agents",
+      "metric": {
+        "up": 34,
+        "comments": 8
+      },
+      "heat": 0.087,
+      "publishedAt": "2026-12-15T08:52:19.000Z"
     },
     {
       "id": "v2ex:1265008",
@@ -685,10 +685,10 @@
       "link": "",
       "metric": {
         "stars": 106,
-        "total": 9251
+        "total": 9268
       },
       "heat": 0.033,
-      "publishedAt": "2026-12-16T02:17:42.410Z"
+      "publishedAt": "2026-12-16T02:47:41.197Z"
     }
   ],
   "homeCount": 5
