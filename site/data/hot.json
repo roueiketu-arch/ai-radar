@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T21:47:39.951Z",
+  "updatedAt": "2026-12-16T22:17:38.985Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 21
+      "count": 19
     },
     "v2ex": {
       "ok": true,
-      "count": 22
+      "count": 23
     },
     "github": {
       "ok": true,
@@ -19,57 +19,6 @@
     }
   },
   "items": [
-    {
-      "id": "hn:50911359",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI was cheap until we couldn't work without it",
-      "titleZh": "AI 成本上升：从廉价尝鲜到依赖后的价值博弈",
-      "why": "网友探讨AI服务从早期低价推广到如今因不可或缺而产生高昂依赖成本的现状。",
-      "url": "https://news.ycombinator.com/item?id=50911359",
-      "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "metric": {
-        "up": 378,
-        "comments": 427
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-15T21:57:34.000Z"
-    },
-    {
-      "id": "github:bittersecurity/decepticon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "BitterSecurity/Decepticon：Autonomous Hacking Agent for Red Team",
-      "titleZh": "Decepticon：红队自动渗透测试 AI Agent",
-      "why": "该项目通过 AI 代理实现自动化的漏洞扫描和渗透测试，引发安全社区关注。",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "link": "",
-      "metric": {
-        "stars": 2615,
-        "total": 17766
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-16T21:47:39.951Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
-      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 3214,
-        "trend": 2734
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
     {
       "id": "hn:50917761",
       "src": "hn",
@@ -84,8 +33,42 @@
         "up": 556,
         "comments": 335
       },
-      "heat": 0.995,
+      "heat": 1,
       "publishedAt": "2026-12-16T11:02:32.000Z"
+    },
+    {
+      "id": "github:bittersecurity/decepticon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "BitterSecurity/Decepticon：Autonomous Hacking Agent for Red Team",
+      "titleZh": "Decepticon：红队自动渗透测试 AI Agent",
+      "why": "该项目通过 AI 代理实现自动化的漏洞扫描和渗透测试，引发安全社区关注。",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "link": "",
+      "metric": {
+        "stars": 2615,
+        "total": 17795
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-16T22:17:38.985Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
+      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 3224,
+        "trend": 2738
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hn:50921547",
@@ -98,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=50921547",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 572,
-        "comments": 268
+        "up": 587,
+        "comments": 279
       },
-      "heat": 0.899,
+      "heat": 0.934,
       "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
@@ -115,10 +98,10 @@
       "url": "https://news.ycombinator.com/item?id=50914441",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "metric": {
-        "up": 491,
-        "comments": 280
+        "up": 493,
+        "comments": 285
       },
-      "heat": 0.853,
+      "heat": 0.867,
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
@@ -133,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 2126,
-        "total": 108426
+        "total": 108458
       },
       "heat": 0.813,
-      "publishedAt": "2026-12-16T21:47:39.951Z"
+      "publishedAt": "2026-12-16T22:17:38.985Z"
     },
     {
       "id": "hn:50921426",
@@ -149,10 +132,10 @@
       "url": "https://news.ycombinator.com/item?id=50921426",
       "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "metric": {
-        "up": 488,
-        "comments": 202
+        "up": 505,
+        "comments": 207
       },
-      "heat": 0.724,
+      "heat": 0.75,
       "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
@@ -166,10 +149,10 @@
       "url": "https://news.ycombinator.com/item?id=50921788",
       "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 340,
-        "comments": 271
+        "up": 355,
+        "comments": 282
       },
-      "heat": 0.716,
+      "heat": 0.75,
       "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
@@ -183,10 +166,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10140,
+        "likes": 10148,
         "trend": 1610
       },
-      "heat": 0.589,
+      "heat": 0.588,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -203,7 +186,7 @@
         "up": 39,
         "comments": 1
       },
-      "heat": 0.571,
+      "heat": 0.57,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -218,10 +201,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349496
+        "total": 349509
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-16T21:47:39.951Z"
+      "publishedAt": "2026-12-16T22:17:38.985Z"
     },
     {
       "id": "hf:paper:2612.24800",
@@ -237,7 +220,7 @@
         "up": 33,
         "comments": 3
       },
-      "heat": 0.483,
+      "heat": 0.482,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -251,10 +234,10 @@
       "url": "https://news.ycombinator.com/item?id=50921838",
       "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "metric": {
-        "up": 179,
-        "comments": 167
+        "up": 182,
+        "comments": 173
       },
-      "heat": 0.416,
+      "heat": 0.431,
       "publishedAt": "2026-12-16T16:24:50.000Z"
     },
     {
@@ -269,10 +252,10 @@
       "link": "",
       "metric": {
         "stars": 899,
-        "total": 71177
+        "total": 71200
       },
       "heat": 0.344,
-      "publishedAt": "2026-12-16T21:47:39.951Z"
+      "publishedAt": "2026-12-16T22:17:38.985Z"
     },
     {
       "id": "hn:50913660",
@@ -288,7 +271,7 @@
         "up": 190,
         "comments": 99
       },
-      "heat": 0.315,
+      "heat": 0.316,
       "publishedAt": "2026-12-16T01:42:12.000Z"
     },
     {
@@ -305,7 +288,7 @@
         "up": 20,
         "comments": 1
       },
-      "heat": 0.293,
+      "heat": 0.292,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -320,9 +303,9 @@
       "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "metric": {
         "up": 93,
-        "comments": 126
+        "comments": 129
       },
-      "heat": 0.28,
+      "heat": 0.286,
       "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
@@ -336,10 +319,10 @@
       "url": "https://news.ycombinator.com/item?id=50922254",
       "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
       "metric": {
-        "up": 191,
-        "comments": 76
+        "up": 193,
+        "comments": 78
       },
-      "heat": 0.278,
+      "heat": 0.285,
       "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
@@ -353,10 +336,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1289,
-        "trend": 730
+        "likes": 1292,
+        "trend": 724
       },
-      "heat": 0.267,
+      "heat": 0.264,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -370,8 +353,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 954,
-        "trend": 722
+        "likes": 959,
+        "trend": 723
       },
       "heat": 0.264,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -404,10 +387,10 @@
       "link": "",
       "metric": {
         "stars": 621,
-        "total": 9990
+        "total": 10014
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-16T21:47:39.951Z"
+      "publishedAt": "2026-12-16T22:17:38.985Z"
     },
     {
       "id": "github:zaneris/passenger",
@@ -421,10 +404,10 @@
       "link": "",
       "metric": {
         "stars": 521,
-        "total": 1853
+        "total": 1858
       },
       "heat": 0.199,
-      "publishedAt": "2026-12-16T21:47:39.951Z"
+      "publishedAt": "2026-12-16T22:17:38.985Z"
     },
     {
       "id": "v2ex:1265240",
@@ -459,6 +442,40 @@
       "publishedAt": "2026-12-16T04:38:21.000Z"
     },
     {
+      "id": "hn:50925298",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "titleZh": "Google Gemini Live 与 Duplex 体验讨论",
+      "why": "网友热议 Gemini 语音功能的实时交互能力及其在实际应用中的表现。",
+      "url": "https://news.ycombinator.com/item?id=50925298",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "metric": {
+        "up": 143,
+        "comments": 48
+      },
+      "heat": 0.195,
+      "publishedAt": "2026-12-16T20:07:25.000Z"
+    },
+    {
+      "id": "hn:50916885",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "titleZh": "DeepSeek Flash 在代码智能体评估中表现大幅提升",
+      "why": "该模型在最新编程能力测试中取得显著进步，引发开发者关注。",
+      "url": "https://news.ycombinator.com/item?id=50916885",
+      "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "metric": {
+        "up": 113,
+        "comments": 62
+      },
+      "heat": 0.193,
+      "publishedAt": "2026-12-16T09:15:56.000Z"
+    },
+    {
       "id": "hf:paper:2612.24999",
       "src": "hf",
       "source": "Hugging Face",
@@ -476,23 +493,6 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
-      "id": "hn:50916885",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "titleZh": "DeepSeek Flash 在代码智能体评估中表现大幅提升",
-      "why": "该模型在最新编程能力测试中取得显著进步，引发开发者关注。",
-      "url": "https://news.ycombinator.com/item?id=50916885",
-      "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-      "metric": {
-        "up": 113,
-        "comments": 60
-      },
-      "heat": 0.189,
-      "publishedAt": "2026-12-16T09:15:56.000Z"
-    },
-    {
       "id": "v2ex:1265143",
       "src": "v2ex",
       "source": "V2EX",
@@ -507,6 +507,23 @@
       },
       "heat": 0.189,
       "publishedAt": "2026-12-16T05:42:30.000Z"
+    },
+    {
+      "id": "hn:50922761",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Why I believe Anthropic is not trustworthy",
+      "titleZh": "为什么说 Anthropic 在信任度上存在风险？",
+      "why": "网友发起讨论质疑 Anthropic 的产品透明度及商业策略，引发社区热议。",
+      "url": "https://news.ycombinator.com/item?id=50922761",
+      "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "metric": {
+        "up": 118,
+        "comments": 55
+      },
+      "heat": 0.186,
+      "publishedAt": "2026-12-16T17:29:10.000Z"
     },
     {
       "id": "v2ex:1265236",
@@ -535,8 +552,8 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 612,
-        "trend": 457
+        "likes": 617,
+        "trend": 458
       },
       "heat": 0.167,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -559,23 +576,6 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
-      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
-      "titleZh": "Nanbeige4.3-3B 语言模型",
-      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "link": "",
-      "metric": {
-        "likes": 1635,
-        "trend": 401
-      },
-      "heat": 0.147,
-      "publishedAt": "2026-12-08T01:40:01.000Z"
-    },
-    {
       "id": "hf:paper:2612.24502",
       "src": "hf",
       "source": "Hugging Face",
@@ -593,6 +593,23 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
+      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
+      "titleZh": "Nanbeige4.3-3B 语言模型",
+      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "link": "",
+      "metric": {
+        "likes": 1639,
+        "trend": 393
+      },
+      "heat": 0.144,
+      "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
       "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
       "src": "hf",
       "source": "Hugging Face",
@@ -603,7 +620,7 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 554,
+        "likes": 556,
         "trend": 362
       },
       "heat": 0.132,
@@ -620,10 +637,10 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 487,
+        "likes": 490,
         "trend": 335
       },
-      "heat": 0.123,
+      "heat": 0.122,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -671,26 +688,10 @@
       "link": "",
       "metric": {
         "stars": 170,
-        "total": 10856
+        "total": 10864
       },
       "heat": 0.065,
-      "publishedAt": "2026-12-16T21:47:39.951Z"
-    },
-    {
-      "id": "v2ex:1265140",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT 的 100 刀的 pro 订阅，额度是 plus 20 美元的多少倍啊？",
-      "titleZh": "探讨 GPT Pro 与 Plus 的额度差异",
-      "why": "网友讨论 GPT 不同订阅层级之间的使用额度差距。",
-      "url": "https://www.v2ex.com/t/1265140",
-      "link": "",
-      "metric": {
-        "comments": 5
-      },
-      "heat": 0.047,
-      "publishedAt": "2026-12-16T05:34:19.000Z"
+      "publishedAt": "2026-12-16T22:17:38.985Z"
     }
   ],
   "homeCount": 5
