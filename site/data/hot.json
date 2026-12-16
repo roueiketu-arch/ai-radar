@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:47:43.691Z",
+  "updatedAt": "2026-12-16T05:17:39.257Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 18
+      "count": 19
     },
     "github": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 41
+      "count": 42
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50905666",
       "link": "https://go.dev/blog/llm-era",
       "metric": {
-        "up": 368,
-        "comments": 126
+        "up": 374,
+        "comments": 128
       },
       "heat": 1,
       "publishedAt": "2026-12-15T14:53:47.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 3193,
-        "total": 107102
+        "total": 107140
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T04:47:43.691Z"
+      "publishedAt": "2026-12-16T05:17:39.257Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 2922,
-        "trend": 2523
+        "likes": 2926,
+        "trend": 2525
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=50911359",
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "metric": {
-        "up": 138,
-        "comments": 183
+        "up": 149,
+        "comments": 192
       },
-      "heat": 0.813,
+      "heat": 0.846,
       "publishedAt": "2026-12-15T21:57:34.000Z"
     },
     {
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/papers/2612.21487",
       "link": "",
       "metric": {
-        "up": 46,
+        "up": 47,
         "comments": 4
       },
-      "heat": 0.729,
+      "heat": 0.745,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -115,10 +115,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 9974,
-        "trend": 1740
+        "likes": 9977,
+        "trend": 1732
       },
-      "heat": 0.69,
+      "heat": 0.686,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -135,7 +135,7 @@
         "up": 43,
         "comments": 2
       },
-      "heat": 0.682,
+      "heat": 0.681,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -149,10 +149,10 @@
       "url": "https://news.ycombinator.com/item?id=50906767",
       "link": "https://jo3-l.dev/posts/chonky-sdk/",
       "metric": {
-        "up": 177,
-        "comments": 107
+        "up": 183,
+        "comments": 110
       },
-      "heat": 0.631,
+      "heat": 0.64,
       "publishedAt": "2026-12-15T16:19:24.000Z"
     },
     {
@@ -166,10 +166,10 @@
       "url": "https://huggingface.co/papers/2612.22396",
       "link": "",
       "metric": {
-        "up": 36,
+        "up": 39,
         "comments": 2
       },
-      "heat": 0.571,
+      "heat": 0.618,
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
@@ -186,8 +186,24 @@
         "up": 146,
         "comments": 102
       },
-      "heat": 0.565,
+      "heat": 0.556,
       "publishedAt": "2026-12-15T16:30:49.000Z"
+    },
+    {
+      "id": "v2ex:1264816",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "让 6.3astra 尝试还原被打马赛克的内容，耗时 3 分钟",
+      "titleZh": "测试 Gemini 1.5 Pro 还原图片马赛克内容",
+      "why": "网友实测模型处理受损图片的能力，引发对 AI 视觉识别边界的讨论。",
+      "url": "https://www.v2ex.com/t/1264816",
+      "link": "",
+      "metric": {
+        "comments": 63
+      },
+      "heat": 0.553,
+      "publishedAt": "2026-12-15T04:56:22.000Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -201,10 +217,10 @@
       "link": "",
       "metric": {
         "stars": 1685,
-        "total": 16471
+        "total": 16515
       },
       "heat": 0.528,
-      "publishedAt": "2026-12-16T04:47:43.691Z"
+      "publishedAt": "2026-12-16T05:17:39.257Z"
     },
     {
       "id": "hf:paper:2612.22942",
@@ -224,6 +240,23 @@
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
+      "id": "hf:paper:2612.22951",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "titleZh": "Just-in-Time Worlds：能实时演化的动态世界模型",
+      "why": "研究者提出一种能根据用户路径即时构建并动态演化场景的世界模型。",
+      "url": "https://huggingface.co/papers/2612.22951",
+      "link": "",
+      "metric": {
+        "up": 22,
+        "comments": 1
+      },
+      "heat": 0.349,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
       "src": "hf",
       "source": "Hugging Face",
@@ -234,7 +267,7 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1228,
+        "likes": 1229,
         "trend": 864
       },
       "heat": 0.342,
@@ -254,8 +287,42 @@
         "up": 91,
         "comments": 57
       },
-      "heat": 0.331,
+      "heat": 0.325,
       "publishedAt": "2026-12-15T15:13:59.000Z"
+    },
+    {
+      "id": "hf:paper:2612.21257",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+      "titleZh": "InnovatorVL-v2：面向科研与工业的多模态大模型",
+      "why": "基于Qwen3.5构建，通过强化数据筛选与指令合成提升科研理解能力。",
+      "url": "https://huggingface.co/papers/2612.21257",
+      "link": "",
+      "metric": {
+        "up": 20,
+        "comments": 1
+      },
+      "heat": 0.317,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "id": "github:mksglu/context-mode",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "mksglu/context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "titleZh": "开源插件context-mode：极大减少AI编程代理的上下文占用",
+      "why": "针对AI编程代理的痛点提供优化方案，有效降低上下文开销。",
+      "url": "https://github.com/mksglu/context-mode",
+      "link": "",
+      "metric": {
+        "stars": 968,
+        "total": 41342
+      },
+      "heat": 0.303,
+      "publishedAt": "2026-12-16T05:17:39.257Z"
     },
     {
       "id": "v2ex:1264557",
@@ -270,25 +337,8 @@
       "metric": {
         "comments": 34
       },
-      "heat": 0.306,
+      "heat": 0.298,
       "publishedAt": "2026-12-14T06:51:18.000Z"
-    },
-    {
-      "id": "github:mksglu/context-mode",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mksglu/context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "titleZh": "开源插件context-mode：极大减少AI编程代理的上下文占用",
-      "why": "针对AI编程代理的痛点提供优化方案，有效降低上下文开销。",
-      "url": "https://github.com/mksglu/context-mode",
-      "link": "",
-      "metric": {
-        "stars": 968,
-        "total": 41329
-      },
-      "heat": 0.303,
-      "publishedAt": "2026-12-16T04:47:43.691Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -302,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 953,
-        "total": 348519
+        "total": 348548
       },
       "heat": 0.298,
-      "publishedAt": "2026-12-16T04:47:43.691Z"
+      "publishedAt": "2026-12-16T05:17:39.257Z"
     },
     {
       "id": "v2ex:1264742",
@@ -320,25 +370,8 @@
       "metric": {
         "comments": 33
       },
-      "heat": 0.297,
+      "heat": 0.289,
       "publishedAt": "2026-12-15T01:55:41.000Z"
-    },
-    {
-      "id": "hf:paper:2612.21257",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
-      "titleZh": "InnovatorVL-v2：面向科研与工业的多模态大模型",
-      "why": "基于Qwen3.5构建，通过强化数据筛选与指令合成提升科研理解能力。",
-      "url": "https://huggingface.co/papers/2612.21257",
-      "link": "",
-      "metric": {
-        "up": 18,
-        "comments": 1
-      },
-      "heat": 0.285,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.21970",
@@ -392,6 +425,23 @@
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
+      "id": "hn:50914441",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "titleZh": "AI攻击工具正在加速暴露技术债",
+      "why": "讨论AI辅助开发工具引发的安全性与技术债务遗留问题。",
+      "url": "https://news.ycombinator.com/item?id=50914441",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "metric": {
+        "up": 71,
+        "comments": 42
+      },
+      "heat": 0.246,
+      "publishedAt": "2026-12-16T03:26:39.000Z"
+    },
+    {
       "id": "hf:paper:2612.11004",
       "src": "hf",
       "source": "Hugging Face",
@@ -420,10 +470,27 @@
       "link": "",
       "metric": {
         "stars": 672,
-        "total": 273130
+        "total": 273140
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-16T04:47:43.691Z"
+      "publishedAt": "2026-12-16T05:17:39.257Z"
+    },
+    {
+      "id": "hf:paper:2612.22573",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "titleZh": "360°-JEPA：仅靠潜空间预测掌握全景几何",
+      "why": "该论文探索让预训练视觉编码器仅通过潜空间预测，即可处理复杂的 360 度全景几何关系。",
+      "url": "https://huggingface.co/papers/2612.22573",
+      "link": "",
+      "metric": {
+        "up": 13,
+        "comments": 1
+      },
+      "heat": 0.206,
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "id": "hn:50913292",
@@ -436,11 +503,28 @@
       "url": "https://news.ycombinator.com/item?id=50913292",
       "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "metric": {
-        "up": 44,
+        "up": 45,
         "comments": 42
       },
-      "heat": 0.206,
+      "heat": 0.205,
       "publishedAt": "2026-12-16T01:02:34.000Z"
+    },
+    {
+      "id": "hn:50913660",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Way faster lossless compression with LLMs",
+      "titleZh": "利用 LLM 实现更快的无损压缩",
+      "why": "网友探讨利用大模型的预测能力，大幅提升数据压缩速度和效率。",
+      "url": "https://news.ycombinator.com/item?id=50913660",
+      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "metric": {
+        "up": 72,
+        "comments": 23
+      },
+      "heat": 0.187,
+      "publishedAt": "2026-12-16T01:42:12.000Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -454,10 +538,10 @@
       "link": "",
       "metric": {
         "stars": 588,
-        "total": 338660
+        "total": 338676
       },
       "heat": 0.184,
-      "publishedAt": "2026-12-16T04:47:43.691Z"
+      "publishedAt": "2026-12-16T05:17:39.257Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -470,45 +554,11 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 583,
-        "trend": 441
+        "likes": 585,
+        "trend": 442
       },
       "heat": 0.175,
       "publishedAt": "2026-12-07T18:55:29.000Z"
-    },
-    {
-      "id": "hf:paper:2612.21946",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
-      "titleZh": "SWE-Quant：量化金融领域的代码智能体评测基准",
-      "why": "研究者发布新基准，专门测试代码智能体处理量化金融任务时的准确性。",
-      "url": "https://huggingface.co/papers/2612.21946",
-      "link": "",
-      "metric": {
-        "up": 11,
-        "comments": 2
-      },
-      "heat": 0.174,
-      "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50914441",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "titleZh": "AI攻击工具正在加速暴露技术债",
-      "why": "讨论AI辅助开发工具引发的安全性与技术债务遗留问题。",
-      "url": "https://news.ycombinator.com/item?id=50914441",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "metric": {
-        "up": 51,
-        "comments": 27
-      },
-      "heat": 0.169,
-      "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
       "id": "hn:50903238",
@@ -524,42 +574,8 @@
         "up": 41,
         "comments": 31
       },
-      "heat": 0.166,
+      "heat": 0.163,
       "publishedAt": "2026-12-15T10:40:41.000Z"
-    },
-    {
-      "id": "hn:50913660",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Way faster lossless compression with LLMs",
-      "titleZh": "利用 LLM 实现更快的无损压缩",
-      "why": "网友探讨利用大模型的预测能力，大幅提升数据压缩速度和效率。",
-      "url": "https://news.ycombinator.com/item?id=50913660",
-      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "metric": {
-        "up": 61,
-        "comments": 19
-      },
-      "heat": 0.16,
-      "publishedAt": "2026-12-16T01:42:12.000Z"
-    },
-    {
-      "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "SteelmanLabs/Dexter-1-0.8B（robotics）",
-      "titleZh": "机器人控制模型 Dexter-1-0.8B",
-      "why": "专注于机器人控制的轻量化模型，在 Hugging Face 上热度极高。",
-      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-      "link": "",
-      "metric": {
-        "likes": 506,
-        "trend": 326
-      },
-      "heat": 0.129,
-      "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
       "id": "v2ex:1264653",
@@ -574,7 +590,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.117,
+      "heat": 0.114,
       "publishedAt": "2026-12-14T11:52:50.000Z"
     },
     {
@@ -591,7 +607,7 @@
         "up": 53,
         "comments": 3
       },
-      "heat": 0.095,
+      "heat": 0.094,
       "publishedAt": "2026-12-15T15:44:26.000Z"
     },
     {
@@ -608,7 +624,7 @@
         "up": 43,
         "comments": 8
       },
-      "heat": 0.095,
+      "heat": 0.094,
       "publishedAt": "2026-12-15T17:29:55.000Z"
     },
     {
@@ -624,7 +640,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.09,
+      "heat": 0.088,
       "publishedAt": "2026-12-15T07:41:10.000Z"
     },
     {
@@ -640,7 +656,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.09,
+      "heat": 0.088,
       "publishedAt": "2026-12-15T03:03:09.000Z"
     },
     {
@@ -657,7 +673,7 @@
         "up": 34,
         "comments": 8
       },
-      "heat": 0.081,
+      "heat": 0.079,
       "publishedAt": "2026-12-15T08:52:19.000Z"
     },
     {
@@ -673,24 +689,8 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.045,
+      "heat": 0.044,
       "publishedAt": "2026-12-15T14:27:46.000Z"
-    },
-    {
-      "id": "v2ex:1264942",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "之前我的 Plus 账号是一直没有 5 小时额度，今天一看发现出现了！",
-      "titleZh": "ChatGPT Plus 账号额度限制疑云",
-      "why": "用户反馈Plus账号额度恢复情况不一，猜测与地区设置或官方额度调整有关。",
-      "url": "https://www.v2ex.com/t/1264942",
-      "link": "",
-      "metric": {
-        "comments": 5
-      },
-      "heat": 0.045,
-      "publishedAt": "2026-12-15T09:34:15.000Z"
     }
   ],
   "homeCount": 5
