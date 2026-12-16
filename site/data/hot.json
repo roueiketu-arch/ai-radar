@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T20:17:38.557Z",
+  "updatedAt": "2026-12-16T20:47:39.173Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 19
+      "count": 21
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 39
+      "count": 40
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=50917761",
       "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "metric": {
-        "up": 554,
+        "up": 555,
         "comments": 331
       },
       "heat": 1,
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2615,
-        "total": 17664
+        "total": 17694
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T20:17:38.557Z"
+      "publishedAt": "2026-12-16T20:47:39.173Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3191,
-        "trend": 2721
+        "likes": 3196,
+        "trend": 2725
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -82,27 +82,10 @@
       "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
       "metric": {
         "up": 370,
-        "comments": 422
+        "comments": 423
       },
-      "heat": 0.998,
+      "heat": 0.999,
       "publishedAt": "2026-12-15T21:57:34.000Z"
-    },
-    {
-      "id": "hn:50914441",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "titleZh": "AI攻击工具正在加速暴露技术债",
-      "why": "讨论AI辅助开发工具引发的安全性与技术债务遗留问题。",
-      "url": "https://news.ycombinator.com/item?id=50914441",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "metric": {
-        "up": 473,
-        "comments": 271
-      },
-      "heat": 0.835,
-      "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
       "id": "hn:50921547",
@@ -115,11 +98,28 @@
       "url": "https://news.ycombinator.com/item?id=50921547",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 527,
-        "comments": 242
+        "up": 542,
+        "comments": 247
       },
-      "heat": 0.831,
+      "heat": 0.851,
       "publishedAt": "2026-12-16T16:03:28.000Z"
+    },
+    {
+      "id": "hn:50914441",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "titleZh": "AI攻击工具正在加速暴露技术债",
+      "why": "讨论AI辅助开发工具引发的安全性与技术债务遗留问题。",
+      "url": "https://news.ycombinator.com/item?id=50914441",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "metric": {
+        "up": 480,
+        "comments": 275
+      },
+      "heat": 0.846,
+      "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
       "id": "github:heygen-com/hyperframes",
@@ -133,27 +133,10 @@
       "link": "",
       "metric": {
         "stars": 2126,
-        "total": 108350
+        "total": 108378
       },
       "heat": 0.813,
-      "publishedAt": "2026-12-16T20:17:38.557Z"
-    },
-    {
-      "id": "hn:50921426",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
-      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
-      "url": "https://news.ycombinator.com/item?id=50921426",
-      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "metric": {
-        "up": 423,
-        "comments": 170
-      },
-      "heat": 0.627,
-      "publishedAt": "2026-12-16T15:54:59.000Z"
+      "publishedAt": "2026-12-16T20:47:39.173Z"
     },
     {
       "id": "hn:50921788",
@@ -166,11 +149,28 @@
       "url": "https://news.ycombinator.com/item?id=50921788",
       "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 306,
-        "comments": 219
+        "up": 320,
+        "comments": 245
       },
-      "heat": 0.612,
+      "heat": 0.666,
       "publishedAt": "2026-12-16T16:22:03.000Z"
+    },
+    {
+      "id": "hn:50921426",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
+      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
+      "url": "https://news.ycombinator.com/item?id=50921426",
+      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "metric": {
+        "up": 447,
+        "comments": 180
+      },
+      "heat": 0.663,
+      "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -183,10 +183,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10120,
-        "trend": 1623
+        "likes": 10127,
+        "trend": 1618
       },
-      "heat": 0.596,
+      "heat": 0.594,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -203,7 +203,7 @@
         "up": 37,
         "comments": 1
       },
-      "heat": 0.544,
+      "heat": 0.543,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -218,10 +218,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349438
+        "total": 349467
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-16T20:17:38.557Z"
+      "publishedAt": "2026-12-16T20:47:39.173Z"
     },
     {
       "id": "hf:paper:2612.24800",
@@ -251,10 +251,10 @@
       "url": "https://news.ycombinator.com/item?id=50921838",
       "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "metric": {
-        "up": 144,
-        "comments": 145
+        "up": 159,
+        "comments": 155
       },
-      "heat": 0.357,
+      "heat": 0.385,
       "publishedAt": "2026-12-16T16:24:50.000Z"
     },
     {
@@ -269,10 +269,10 @@
       "link": "",
       "metric": {
         "stars": 899,
-        "total": 71103
+        "total": 71132
       },
       "heat": 0.344,
-      "publishedAt": "2026-12-16T20:17:38.557Z"
+      "publishedAt": "2026-12-16T20:47:39.173Z"
     },
     {
       "id": "hn:50913660",
@@ -285,28 +285,11 @@
       "url": "https://news.ycombinator.com/item?id=50913660",
       "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "metric": {
-        "up": 187,
+        "up": 189,
         "comments": 99
       },
-      "heat": 0.317,
+      "heat": 0.318,
       "publishedAt": "2026-12-16T01:42:12.000Z"
-    },
-    {
-      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "Ideogram-4.6-dev 发布",
-      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "link": "",
-      "metric": {
-        "likes": 1280,
-        "trend": 766
-      },
-      "heat": 0.282,
-      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "hn:50913292",
@@ -320,9 +303,9 @@
       "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
       "metric": {
         "up": 92,
-        "comments": 125
+        "comments": 126
       },
-      "heat": 0.281,
+      "heat": 0.283,
       "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
@@ -343,6 +326,23 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "link": "",
+      "metric": {
+        "likes": 1286,
+        "trend": 755
+      },
+      "heat": 0.277,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
       "src": "hf",
       "source": "Hugging Face",
@@ -353,8 +353,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 947,
-        "trend": 721
+        "likes": 950,
+        "trend": 722
       },
       "heat": 0.265,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -387,10 +387,10 @@
       "link": "",
       "metric": {
         "stars": 621,
-        "total": 9927
+        "total": 9954
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-16T20:17:38.557Z"
+      "publishedAt": "2026-12-16T20:47:39.173Z"
     },
     {
       "id": "hn:50922254",
@@ -403,10 +403,10 @@
       "url": "https://news.ycombinator.com/item?id=50922254",
       "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
       "metric": {
-        "up": 157,
-        "comments": 52
+        "up": 170,
+        "comments": 58
       },
-      "heat": 0.215,
+      "heat": 0.235,
       "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
@@ -421,10 +421,10 @@
       "link": "",
       "metric": {
         "stars": 521,
-        "total": 1822
+        "total": 1829
       },
       "heat": 0.199,
-      "publishedAt": "2026-12-16T20:17:38.557Z"
+      "publishedAt": "2026-12-16T20:47:39.173Z"
     },
     {
       "id": "v2ex:1265240",
@@ -535,8 +535,8 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 603,
-        "trend": 456
+        "likes": 605,
+        "trend": 457
       },
       "heat": 0.168,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -555,7 +555,7 @@
         "up": 11,
         "comments": 1
       },
-      "heat": 0.162,
+      "heat": 0.161,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -569,10 +569,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1630,
-        "trend": 420
+        "likes": 1633,
+        "trend": 415
       },
-      "heat": 0.154,
+      "heat": 0.152,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -603,8 +603,8 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 545,
-        "trend": 360
+        "likes": 547,
+        "trend": 361
       },
       "heat": 0.132,
       "publishedAt": "2026-12-10T13:37:26.000Z"
@@ -620,7 +620,7 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 477,
+        "likes": 480,
         "trend": 335
       },
       "heat": 0.123,
@@ -637,7 +637,7 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 15920,
+        "likes": 15924,
         "trend": 314
       },
       "heat": 0.115,
@@ -671,10 +671,10 @@
       "link": "",
       "metric": {
         "stars": 170,
-        "total": 10834
+        "total": 10842
       },
       "heat": 0.065,
-      "publishedAt": "2026-12-16T20:17:38.557Z"
+      "publishedAt": "2026-12-16T20:47:39.173Z"
     },
     {
       "id": "v2ex:1265140",
