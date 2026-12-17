@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T04:17:38.593Z",
+  "updatedAt": "2026-12-17T04:47:40.764Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 19
+      "count": 18
     },
     "v2ex": {
       "ok": true,
-      "count": 23
+      "count": 24
     },
     "github": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 46
+      "count": 47
     }
   },
   "items": [
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 2614,
-        "total": 18159
+        "total": 18180
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T04:17:38.593Z"
+      "publishedAt": "2026-12-17T04:47:40.764Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -47,8 +47,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3315,
-        "trend": 2791
+        "likes": 3321,
+        "trend": 2797
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -64,9 +64,9 @@
       "url": "https://www.v2ex.com/t/1265152",
       "link": "",
       "metric": {
-        "comments": 79
+        "comments": 81
       },
-      "heat": 0.87,
+      "heat": 0.889,
       "publishedAt": "2026-12-16T06:02:47.000Z"
     },
     {
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 2118,
-        "total": 108834
+        "total": 108860
       },
       "heat": 0.81,
-      "publishedAt": "2026-12-17T04:17:38.593Z"
+      "publishedAt": "2026-12-17T04:47:40.764Z"
     },
     {
       "id": "hf:paper:2612.11004",
@@ -100,25 +100,8 @@
         "up": 41,
         "comments": 2
       },
-      "heat": 0.588,
+      "heat": 0.586,
       "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50921547",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Titanium",
-      "titleZh": "Gemini Titanium新模型热议",
-      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
-      "url": "https://news.ycombinator.com/item?id=50921547",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "metric": {
-        "up": 662,
-        "comments": 308
-      },
-      "heat": 0.571,
-      "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -131,11 +114,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10204,
-        "trend": 1580
+        "likes": 10209,
+        "trend": 1578
       },
-      "heat": 0.566,
+      "heat": 0.564,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:50921547",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Titanium",
+      "titleZh": "Gemini Titanium新模型热议",
+      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
+      "url": "https://news.ycombinator.com/item?id=50921547",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "metric": {
+        "up": 667,
+        "comments": 310
+      },
+      "heat": 0.554,
+      "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
       "id": "hn:50917761",
@@ -149,9 +149,9 @@
       "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "metric": {
         "up": 561,
-        "comments": 340
+        "comments": 341
       },
-      "heat": 0.554,
+      "heat": 0.535,
       "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
@@ -184,25 +184,8 @@
         "up": 36,
         "comments": 4
       },
-      "heat": 0.516,
+      "heat": 0.515,
       "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50921788",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "titleZh": "Allstate 遭 AI 工具持续自动化攻击",
-      "why": "讨论大规模自动化 AI 工具如何被用于针对保险公司的潜在欺诈与攻击。",
-      "url": "https://news.ycombinator.com/item?id=50921788",
-      "link": "https://www.allstate.com/serviceupdate",
-      "metric": {
-        "up": 453,
-        "comments": 343
-      },
-      "heat": 0.509,
-      "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -216,10 +199,27 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349834
+        "total": 349862
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-17T04:17:38.593Z"
+      "publishedAt": "2026-12-17T04:47:40.764Z"
+    },
+    {
+      "id": "hn:50921788",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "titleZh": "Allstate 遭 AI 工具持续自动化攻击",
+      "why": "讨论大规模自动化 AI 工具如何被用于针对保险公司的潜在欺诈与攻击。",
+      "url": "https://news.ycombinator.com/item?id=50921788",
+      "link": "https://www.allstate.com/serviceupdate",
+      "metric": {
+        "up": 458,
+        "comments": 347
+      },
+      "heat": 0.496,
+      "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
       "id": "hn:50921426",
@@ -232,10 +232,10 @@
       "url": "https://news.ycombinator.com/item?id=50921426",
       "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "metric": {
-        "up": 572,
+        "up": 576,
         "comments": 226
       },
-      "heat": 0.457,
+      "heat": 0.442,
       "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
@@ -254,6 +254,22 @@
       },
       "heat": 0.315,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1265240",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "ChatGPT 可以认领 @dotmail.com 邮箱了",
+      "titleZh": "ChatGPT 旗下 Dot 支持注册个性化邮箱",
+      "why": "ChatGPT 的 Dot 功能现已向 Plus 用户开放自定义个性化邮箱注册。",
+      "url": "https://www.v2ex.com/t/1265240",
+      "link": "",
+      "metric": {
+        "comments": 32
+      },
+      "heat": 0.296,
+      "publishedAt": "2026-12-16T09:19:47.000Z"
     },
     {
       "id": "v2ex:1265213",
@@ -283,26 +299,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 71524
+        "total": 71538
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-17T04:17:38.593Z"
-    },
-    {
-      "id": "v2ex:1265240",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "ChatGPT 可以认领 @dotmail.com 邮箱了",
-      "titleZh": "ChatGPT 旗下 Dot 支持注册个性化邮箱",
-      "why": "ChatGPT 的 Dot 功能现已向 Plus 用户开放自定义个性化邮箱注册。",
-      "url": "https://www.v2ex.com/t/1265240",
-      "link": "",
-      "metric": {
-        "comments": 31
-      },
-      "heat": 0.287,
-      "publishedAt": "2026-12-16T09:19:47.000Z"
+      "publishedAt": "2026-12-17T04:47:40.764Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -315,10 +315,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 993,
-        "trend": 736
+        "likes": 994,
+        "trend": 737
       },
-      "heat": 0.264,
+      "heat": 0.263,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -333,9 +333,9 @@
       "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "metric": {
         "up": 201,
-        "comments": 192
+        "comments": 197
       },
-      "heat": 0.261,
+      "heat": 0.256,
       "publishedAt": "2026-12-16T16:24:50.000Z"
     },
     {
@@ -350,27 +350,10 @@
       "link": "",
       "metric": {
         "stars": 620,
-        "total": 10309
+        "total": 10330
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-17T04:17:38.593Z"
-    },
-    {
-      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "Ideogram-4.6-dev 发布",
-      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "link": "",
-      "metric": {
-        "likes": 1316,
-        "trend": 641
-      },
-      "heat": 0.23,
-      "publishedAt": "2026-12-01T19:10:20.000Z"
+      "publishedAt": "2026-12-17T04:47:40.764Z"
     },
     {
       "id": "hf:paper:2612.24999",
@@ -390,6 +373,23 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "link": "",
+      "metric": {
+        "likes": 1316,
+        "trend": 639
+      },
+      "heat": 0.228,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
       "id": "hn:50925298",
       "src": "hn",
       "source": "Hacker News",
@@ -400,27 +400,11 @@
       "url": "https://news.ycombinator.com/item?id=50925298",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "metric": {
-        "up": 260,
+        "up": 264,
         "comments": 103
       },
-      "heat": 0.208,
+      "heat": 0.202,
       "publishedAt": "2026-12-16T20:07:25.000Z"
-    },
-    {
-      "id": "v2ex:1265132",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "今天 Plus 5 小时 6.3Astra 额度大概是 18 刀",
-      "titleZh": "实测 Gemini 1.5 Pro 的 API 成本",
-      "why": "网友分享使用 Gemini 1.5 Pro 进行长文本任务的实际 API 消费情况。",
-      "url": "https://www.v2ex.com/t/1265132",
-      "link": "",
-      "metric": {
-        "comments": 22
-      },
-      "heat": 0.204,
-      "publishedAt": "2026-12-16T04:38:21.000Z"
     },
     {
       "id": "github:zaneris/passenger",
@@ -434,10 +418,27 @@
       "link": "",
       "metric": {
         "stars": 523,
-        "total": 1940
+        "total": 1947
       },
       "heat": 0.2,
-      "publishedAt": "2026-12-17T04:17:38.593Z"
+      "publishedAt": "2026-12-17T04:47:40.764Z"
+    },
+    {
+      "id": "hf:paper:2612.26190",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+      "titleZh": "VideoFoundry：视频数据收集与标注的自动演进代理引擎",
+      "why": "利用智能体自动处理视频标注，解决大模型训练中数据获取昂贵且耗时的难题。",
+      "url": "https://huggingface.co/papers/2612.26190",
+      "link": "",
+      "metric": {
+        "up": 14,
+        "comments": 2
+      },
+      "heat": 0.2,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.24835",
@@ -500,9 +501,9 @@
       "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
       "metric": {
         "up": 214,
-        "comments": 88
+        "comments": 89
       },
-      "heat": 0.174,
+      "heat": 0.169,
       "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
@@ -523,23 +524,6 @@
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
-      "id": "hf:paper:2612.26190",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
-      "titleZh": "VideoFoundry：视频数据收集与标注的自动演进代理引擎",
-      "why": "利用智能体自动处理视频标注，解决大模型训练中数据获取昂贵且耗时的难题。",
-      "url": "https://huggingface.co/papers/2612.26190",
-      "link": "",
-      "metric": {
-        "up": 10,
-        "comments": 1
-      },
-      "heat": 0.143,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
-    },
-    {
       "id": "hf:paper:2612.26079",
       "src": "hf",
       "source": "Hugging Face",
@@ -550,10 +534,10 @@
       "url": "https://huggingface.co/papers/2612.26079",
       "link": "",
       "metric": {
-        "up": 10,
+        "up": 11,
         "comments": 1
       },
-      "heat": 0.143,
+      "heat": 0.157,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -591,18 +575,18 @@
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
-      "id": "hf:paper:2612.24625",
+      "id": "hf:paper:2612.24998",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
-      "titleZh": "CertMem：提升AI智能体长期记忆的可靠性",
-      "why": "研究者提出新方法解决智能体在记忆冲突时的选择问题，提升长期交互稳定性。",
-      "url": "https://huggingface.co/papers/2612.24625",
+      "title": "Grounding Dexterous World Action Models in Physical Representations",
+      "titleZh": "探索动作模型与物理表达的结合，提升机器人灵巧手操作",
+      "why": "论文提出一种新模型，解决了现有动作模型在复杂灵巧手任务中难以精准对齐物理动作的问题。",
+      "url": "https://huggingface.co/papers/2612.24998",
       "link": "",
       "metric": {
         "up": 9,
-        "comments": 5
+        "comments": 1
       },
       "heat": 0.129,
       "publishedAt": "2026-12-14T19:00:00.000Z"
@@ -618,10 +602,10 @@
       "url": "https://news.ycombinator.com/item?id=50927560",
       "link": "https://wisdomtable.ai/",
       "metric": {
-        "up": 181,
-        "comments": 43
+        "up": 194,
+        "comments": 45
       },
-      "heat": 0.119,
+      "heat": 0.122,
       "publishedAt": "2026-12-16T23:02:25.000Z"
     },
     {
@@ -638,7 +622,7 @@
         "up": 127,
         "comments": 59
       },
-      "heat": 0.109,
+      "heat": 0.105,
       "publishedAt": "2026-12-16T17:29:10.000Z"
     },
     {
@@ -655,7 +639,7 @@
         "up": 115,
         "comments": 63
       },
-      "heat": 0.108,
+      "heat": 0.104,
       "publishedAt": "2026-12-16T09:15:56.000Z"
     },
     {
@@ -686,10 +670,26 @@
       "link": "",
       "metric": {
         "stars": 173,
-        "total": 10986
+        "total": 10996
       },
       "heat": 0.066,
-      "publishedAt": "2026-12-17T04:17:38.593Z"
+      "publishedAt": "2026-12-17T04:47:40.764Z"
+    },
+    {
+      "id": "v2ex:1265140",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT 的 100 刀的 pro 订阅，额度是 plus 20 美元的多少倍啊？",
+      "titleZh": "探讨 GPT Pro 与 Plus 的额度差异",
+      "why": "网友讨论 GPT 不同订阅层级之间的使用额度差距。",
+      "url": "https://www.v2ex.com/t/1265140",
+      "link": "",
+      "metric": {
+        "comments": 7
+      },
+      "heat": 0.065,
+      "publishedAt": "2026-12-16T05:34:19.000Z"
     }
   ],
   "homeCount": 5
