@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T01:17:46.155Z",
+  "updatedAt": "2026-12-17T01:47:39.589Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 21
+      "count": 20
     },
     "v2ex": {
       "ok": true,
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 2614,
-        "total": 17966
+        "total": 18007
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T01:17:46.155Z"
+      "publishedAt": "2026-12-17T01:47:39.589Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -47,11 +47,44 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3279,
-        "trend": 2767
+        "likes": 3289,
+        "trend": 2771
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "github:heygen-com/hyperframes",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "heygen-com/hyperframes：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "titleZh": "HeyGen开源AI视频编辑器Hyperframes",
+      "why": "HeyGen发布的开源工具，支持通过代码生成或编辑视频。",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "link": "",
+      "metric": {
+        "stars": 2118,
+        "total": 108637
+      },
+      "heat": 0.81,
+      "publishedAt": "2026-12-17T01:47:39.589Z"
+    },
+    {
+      "id": "v2ex:1265152",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "花了 199 刀开通 Google AI Ultra，五天后账号登不上了，连取消续费都成了问题",
+      "titleZh": "购买美区 Google AI 账号被封及申诉困境",
+      "why": "网友反映购买的 Google AI Premium 账号被封，且因账号归属问题导致申诉无门。",
+      "url": "https://www.v2ex.com/t/1265152",
+      "link": "",
+      "metric": {
+        "comments": 66
+      },
+      "heat": 0.779,
+      "publishedAt": "2026-12-16T06:02:47.000Z"
     },
     {
       "id": "hn:50921547",
@@ -64,10 +97,10 @@
       "url": "https://news.ycombinator.com/item?id=50921547",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 631,
+        "up": 638,
         "comments": 301
       },
-      "heat": 0.956,
+      "heat": 0.761,
       "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
@@ -81,10 +114,10 @@
       "url": "https://news.ycombinator.com/item?id=50917761",
       "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "metric": {
-        "up": 559,
+        "up": 560,
         "comments": 336
       },
-      "heat": 0.954,
+      "heat": 0.756,
       "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
@@ -101,7 +134,7 @@
         "up": 500,
         "comments": 288
       },
-      "heat": 0.834,
+      "heat": 0.661,
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
@@ -115,28 +148,27 @@
       "url": "https://news.ycombinator.com/item?id=50921788",
       "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 416,
-        "comments": 320
+        "up": 419,
+        "comments": 324
       },
-      "heat": 0.819,
+      "heat": 0.655,
       "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
-      "id": "github:heygen-com/hyperframes",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "heygen-com/hyperframes：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "titleZh": "HeyGen开源AI视频编辑器Hyperframes",
-      "why": "HeyGen发布的开源工具，支持通过代码生成或编辑视频。",
-      "url": "https://github.com/heygen-com/hyperframes",
+      "id": "v2ex:1265068",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "UnimeType: AI 免切换输入法， 彻底解决中英切换问题",
+      "titleZh": "UnimeType：利用AI实现免切换的中英输入法",
+      "why": "开发者利用AI将拼音直接转换为中文，彻底解决了多场景下的输入法切换痛点。",
+      "url": "https://www.v2ex.com/t/1265068",
       "link": "",
       "metric": {
-        "stars": 2118,
-        "total": 108596
+        "comments": 51
       },
-      "heat": 0.81,
-      "publishedAt": "2026-12-17T01:17:46.155Z"
+      "heat": 0.635,
+      "publishedAt": "2026-12-16T02:03:24.000Z"
     },
     {
       "id": "hn:50921426",
@@ -149,27 +181,11 @@
       "url": "https://news.ycombinator.com/item?id=50921426",
       "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "metric": {
-        "up": 557,
-        "comments": 222
+        "up": 558,
+        "comments": 223
       },
-      "heat": 0.776,
+      "heat": 0.616,
       "publishedAt": "2026-12-16T15:54:59.000Z"
-    },
-    {
-      "id": "v2ex:1265152",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "花了 199 刀开通 Google AI Ultra，五天后账号登不上了，连取消续费都成了问题",
-      "titleZh": "购买美区 Google AI 账号被封及申诉困境",
-      "why": "网友反映购买的 Google AI Premium 账号被封，且因账号归属问题导致申诉无门。",
-      "url": "https://www.v2ex.com/t/1265152",
-      "link": "",
-      "metric": {
-        "comments": 64
-      },
-      "heat": 0.731,
-      "publishedAt": "2026-12-16T06:02:47.000Z"
     },
     {
       "id": "hf:paper:2612.11004",
@@ -185,7 +201,7 @@
         "up": 41,
         "comments": 2
       },
-      "heat": 0.593,
+      "heat": 0.592,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -199,10 +215,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10172,
-        "trend": 1590
+        "likes": 10179,
+        "trend": 1588
       },
-      "heat": 0.575,
+      "heat": 0.573,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -216,10 +232,10 @@
       "url": "https://huggingface.co/papers/2612.24800",
       "link": "",
       "metric": {
-        "up": 35,
+        "up": 36,
         "comments": 4
       },
-      "heat": 0.506,
+      "heat": 0.52,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -234,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349627
+        "total": 349657
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-17T01:17:46.155Z"
+      "publishedAt": "2026-12-17T01:47:39.589Z"
     },
     {
       "id": "hn:50921838",
@@ -250,10 +266,10 @@
       "url": "https://news.ycombinator.com/item?id=50921838",
       "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "metric": {
-        "up": 197,
-        "comments": 186
+        "up": 198,
+        "comments": 187
       },
-      "heat": 0.441,
+      "heat": 0.351,
       "publishedAt": "2026-12-16T16:24:50.000Z"
     },
     {
@@ -274,55 +290,36 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
-      "id": "hn:50925298",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1265213",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "titleZh": "Google Gemini Live 与 Duplex 体验讨论",
-      "why": "网友热议 Gemini 语音功能的实时交互能力及其在实际应用中的表现。",
-      "url": "https://news.ycombinator.com/item?id=50925298",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "title": "是不是没有必要再用 claude 了",
+      "titleZh": "Claude的领先优势减弱，你还在坚持使用吗？",
+      "why": "网友讨论Claude模型性能优势不再明显，是否值得继续订阅付费。",
+      "url": "https://www.v2ex.com/t/1265213",
+      "link": "",
       "metric": {
-        "up": 220,
-        "comments": 91
+        "comments": 31
       },
-      "heat": 0.312,
-      "publishedAt": "2026-12-16T20:07:25.000Z"
+      "heat": 0.298,
+      "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
-      "id": "hn:50913660",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1265332",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Way faster lossless compression with LLMs",
-      "titleZh": "利用 LLM 实现更快的无损压缩",
-      "why": "网友探讨利用大模型的预测能力，大幅提升数据压缩速度和效率。",
-      "url": "https://news.ycombinator.com/item?id=50913660",
-      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "title": "chatgpt 的 plus 用户今早重置了",
+      "titleZh": "ChatGPT Plus 用户额度重置",
+      "why": "用户反馈 ChatGPT Plus 账号额度在今早出现重置情况。",
+      "url": "https://www.v2ex.com/t/1265332",
+      "link": "",
       "metric": {
-        "up": 191,
-        "comments": 101
+        "comments": 30
       },
-      "heat": 0.305,
-      "publishedAt": "2026-12-16T01:42:12.000Z"
-    },
-    {
-      "id": "hn:50922254",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "titleZh": "DeepSeek Flash 在编码基准测试中超越 Sonnet 和 GPT-6",
-      "why": "网友热议 DeepSeek Flash 模型在编程任务中的性能表现超越了主流竞品。",
-      "url": "https://news.ycombinator.com/item?id=50922254",
-      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "metric": {
-        "up": 211,
-        "comments": 86
-      },
-      "heat": 0.297,
-      "publishedAt": "2026-12-16T16:53:55.000Z"
+      "heat": 0.288,
+      "publishedAt": "2026-12-17T00:37:36.000Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -336,26 +333,26 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 71325
+        "total": 71357
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-17T01:17:46.155Z"
+      "publishedAt": "2026-12-17T01:47:39.589Z"
     },
     {
-      "id": "v2ex:1265213",
+      "id": "v2ex:1265240",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "是不是没有必要再用 claude 了",
-      "titleZh": "Claude的领先优势减弱，你还在坚持使用吗？",
-      "why": "网友讨论Claude模型性能优势不再明显，是否值得继续订阅付费。",
-      "url": "https://www.v2ex.com/t/1265213",
+      "title": "ChatGPT 可以认领 @dotmail.com 邮箱了",
+      "titleZh": "ChatGPT 旗下 Dot 支持注册个性化邮箱",
+      "why": "ChatGPT 的 Dot 功能现已向 Plus 用户开放自定义个性化邮箱注册。",
+      "url": "https://www.v2ex.com/t/1265240",
       "link": "",
       "metric": {
-        "comments": 29
+        "comments": 28
       },
       "heat": 0.269,
-      "publishedAt": "2026-12-16T08:15:12.000Z"
+      "publishedAt": "2026-12-16T09:19:47.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -368,11 +365,28 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 987,
+        "likes": 988,
         "trend": 731
       },
       "heat": 0.264,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hn:50925298",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "titleZh": "Google Gemini Live 与 Duplex 体验讨论",
+      "why": "网友热议 Gemini 语音功能的实时交互能力及其在实际应用中的表现。",
+      "url": "https://news.ycombinator.com/item?id=50925298",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "metric": {
+        "up": 227,
+        "comments": 92
+      },
+      "heat": 0.252,
+      "publishedAt": "2026-12-16T20:07:25.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -385,10 +399,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1309,
-        "trend": 679
+        "likes": 1312,
+        "trend": 674
       },
-      "heat": 0.245,
+      "heat": 0.243,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -403,26 +417,43 @@
       "link": "",
       "metric": {
         "stars": 620,
-        "total": 10107
+        "total": 10145
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-17T01:17:46.155Z"
+      "publishedAt": "2026-12-17T01:47:39.589Z"
     },
     {
-      "id": "v2ex:1265240",
+      "id": "hn:50922254",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "titleZh": "DeepSeek Flash 在编码基准测试中超越 Sonnet 和 GPT-6",
+      "why": "网友热议 DeepSeek Flash 模型在编程任务中的性能表现超越了主流竞品。",
+      "url": "https://news.ycombinator.com/item?id=50922254",
+      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "metric": {
+        "up": 212,
+        "comments": 86
+      },
+      "heat": 0.236,
+      "publishedAt": "2026-12-16T16:53:55.000Z"
+    },
+    {
+      "id": "v2ex:1265132",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "ChatGPT 可以认领 @dotmail.com 邮箱了",
-      "titleZh": "ChatGPT 旗下 Dot 支持注册个性化邮箱",
-      "why": "ChatGPT 的 Dot 功能现已向 Plus 用户开放自定义个性化邮箱注册。",
-      "url": "https://www.v2ex.com/t/1265240",
+      "title": "今天 Plus 5 小时 6.3Astra 额度大概是 18 刀",
+      "titleZh": "实测 Gemini 1.5 Pro 的 API 成本",
+      "why": "网友分享使用 Gemini 1.5 Pro 进行长文本任务的实际 API 消费情况。",
+      "url": "https://www.v2ex.com/t/1265132",
       "link": "",
       "metric": {
-        "comments": 24
+        "comments": 21
       },
-      "heat": 0.222,
-      "publishedAt": "2026-12-16T09:19:47.000Z"
+      "heat": 0.202,
+      "publishedAt": "2026-12-16T04:38:21.000Z"
     },
     {
       "id": "hf:paper:2612.24999",
@@ -453,43 +484,10 @@
       "link": "",
       "metric": {
         "stars": 523,
-        "total": 1900
+        "total": 1910
       },
       "heat": 0.2,
-      "publishedAt": "2026-12-17T01:17:46.155Z"
-    },
-    {
-      "id": "v2ex:1265132",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "今天 Plus 5 小时 6.3Astra 额度大概是 18 刀",
-      "titleZh": "实测 Gemini 1.5 Pro 的 API 成本",
-      "why": "网友分享使用 Gemini 1.5 Pro 进行长文本任务的实际 API 消费情况。",
-      "url": "https://www.v2ex.com/t/1265132",
-      "link": "",
-      "metric": {
-        "comments": 21
-      },
-      "heat": 0.194,
-      "publishedAt": "2026-12-16T04:38:21.000Z"
-    },
-    {
-      "id": "hn:50916885",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "titleZh": "DeepSeek Flash 在代码智能体评估中表现大幅提升",
-      "why": "该模型在最新编程能力测试中取得显著进步，引发开发者关注。",
-      "url": "https://news.ycombinator.com/item?id=50916885",
-      "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-      "metric": {
-        "up": 114,
-        "comments": 63
-      },
-      "heat": 0.186,
-      "publishedAt": "2026-12-16T09:15:56.000Z"
+      "publishedAt": "2026-12-17T01:47:39.589Z"
     },
     {
       "id": "v2ex:1265143",
@@ -504,24 +502,8 @@
       "metric": {
         "comments": 20
       },
-      "heat": 0.185,
+      "heat": 0.192,
       "publishedAt": "2026-12-16T05:42:30.000Z"
-    },
-    {
-      "id": "v2ex:1265332",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "chatgpt 的 plus 用户今早重置了",
-      "titleZh": "ChatGPT Plus 用户额度重置",
-      "why": "用户反馈 ChatGPT Plus 账号额度在今早出现重置情况。",
-      "url": "https://www.v2ex.com/t/1265332",
-      "link": "",
-      "metric": {
-        "comments": 19
-      },
-      "heat": 0.176,
-      "publishedAt": "2026-12-17T00:37:36.000Z"
     },
     {
       "id": "v2ex:1265236",
@@ -536,7 +518,7 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.176,
+      "heat": 0.183,
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
@@ -567,11 +549,45 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 634,
+        "likes": 635,
         "trend": 461
       },
-      "heat": 0.167,
+      "heat": 0.166,
       "publishedAt": "2026-12-07T18:55:29.000Z"
+    },
+    {
+      "id": "hn:50916885",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "titleZh": "DeepSeek Flash 在代码智能体评估中表现大幅提升",
+      "why": "该模型在最新编程能力测试中取得显著进步，引发开发者关注。",
+      "url": "https://news.ycombinator.com/item?id=50916885",
+      "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "metric": {
+        "up": 114,
+        "comments": 63
+      },
+      "heat": 0.147,
+      "publishedAt": "2026-12-16T09:15:56.000Z"
+    },
+    {
+      "id": "hn:50922761",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Why I believe Anthropic is not trustworthy",
+      "titleZh": "为什么说 Anthropic 在信任度上存在风险？",
+      "why": "网友发起讨论质疑 Anthropic 的产品透明度及商业策略，引发社区热议。",
+      "url": "https://news.ycombinator.com/item?id=50922761",
+      "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "metric": {
+        "up": 125,
+        "comments": 57
+      },
+      "heat": 0.147,
+      "publishedAt": "2026-12-16T17:29:10.000Z"
     },
     {
       "id": "hf:paper:2612.24502",
@@ -587,7 +603,7 @@
         "up": 10,
         "comments": 2
       },
-      "heat": 0.145,
+      "heat": 0.144,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -601,10 +617,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1659,
-        "trend": 372
+        "likes": 1661,
+        "trend": 366
       },
-      "heat": 0.134,
+      "heat": 0.132,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -618,7 +634,7 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 571,
+        "likes": 573,
         "trend": 365
       },
       "heat": 0.132,
@@ -652,7 +668,7 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 503,
+        "likes": 505,
         "trend": 336
       },
       "heat": 0.121,
@@ -670,26 +686,10 @@
       "link": "",
       "metric": {
         "stars": 173,
-        "total": 10904
+        "total": 10919
       },
       "heat": 0.066,
-      "publishedAt": "2026-12-17T01:17:46.155Z"
-    },
-    {
-      "id": "v2ex:1265140",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT 的 100 刀的 pro 订阅，额度是 plus 20 美元的多少倍啊？",
-      "titleZh": "探讨 GPT Pro 与 Plus 的额度差异",
-      "why": "网友讨论 GPT 不同订阅层级之间的使用额度差距。",
-      "url": "https://www.v2ex.com/t/1265140",
-      "link": "",
-      "metric": {
-        "comments": 5
-      },
-      "heat": 0.046,
-      "publishedAt": "2026-12-16T05:34:19.000Z"
+      "publishedAt": "2026-12-17T01:47:39.589Z"
     }
   ],
   "homeCount": 5
