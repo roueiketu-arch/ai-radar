@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:17:40.253Z",
+  "updatedAt": "2026-12-17T06:47:47.416Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 23
+      "count": 22
     },
     "github": {
       "ok": true,
@@ -15,10 +15,26 @@
     },
     "hf": {
       "ok": true,
-      "count": 52
+      "count": 51
     }
   },
   "items": [
+    {
+      "id": "v2ex:1265332",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "chatgpt 的 plus 用户今早重置了",
+      "titleZh": "ChatGPT Plus 用户额度重置",
+      "why": "用户反馈 ChatGPT Plus 账号额度在今早出现重置情况。",
+      "url": "https://www.v2ex.com/t/1265332",
+      "link": "",
+      "metric": {
+        "comments": 61
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-17T00:37:36.000Z"
+    },
     {
       "id": "github:bittersecurity/decepticon",
       "src": "github",
@@ -31,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 2614,
-        "total": 18252
+        "total": 18283
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T06:17:40.253Z"
+      "publishedAt": "2026-12-17T06:47:47.416Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -47,27 +63,11 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3351,
-        "trend": 2817
+        "likes": 3358,
+        "trend": 2823
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "v2ex:1265332",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "chatgpt 的 plus 用户今早重置了",
-      "titleZh": "ChatGPT Plus 用户额度重置",
-      "why": "用户反馈 ChatGPT Plus 账号额度在今早出现重置情况。",
-      "url": "https://www.v2ex.com/t/1265332",
-      "link": "",
-      "metric": {
-        "comments": 60
-      },
-      "heat": 0.882,
-      "publishedAt": "2026-12-17T00:37:36.000Z"
     },
     {
       "id": "github:heygen-com/hyperframes",
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 2118,
-        "total": 108976
+        "total": 109025
       },
       "heat": 0.81,
-      "publishedAt": "2026-12-17T06:17:40.253Z"
+      "publishedAt": "2026-12-17T06:47:47.416Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -97,28 +97,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10220,
-        "trend": 1573
+        "likes": 10223,
+        "trend": 1572
       },
-      "heat": 0.558,
+      "heat": 0.557,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hn:50921547",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Titanium",
-      "titleZh": "Gemini Titanium新模型热议",
-      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
-      "url": "https://news.ycombinator.com/item?id=50921547",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "metric": {
-        "up": 672,
-        "comments": 311
-      },
-      "heat": 0.503,
-      "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -132,61 +115,27 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349932
+        "total": 349968
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-17T06:17:40.253Z"
+      "publishedAt": "2026-12-17T06:47:47.416Z"
     },
     {
-      "id": "hn:50917761",
+      "id": "hn:50921547",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "titleZh": "十年过去，AI 在解析完整 CT 报告时准确率仍不理想",
-      "why": "研究显示AI在处理复杂的医疗影像报告时仍难以完全取代医生。",
-      "url": "https://news.ycombinator.com/item?id=50917761",
-      "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "title": "Gemini Titanium",
+      "titleZh": "Gemini Titanium新模型热议",
+      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
+      "url": "https://news.ycombinator.com/item?id=50921547",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 564,
-        "comments": 343
+        "up": 676,
+        "comments": 312
       },
       "heat": 0.486,
-      "publishedAt": "2026-12-16T11:02:32.000Z"
-    },
-    {
-      "id": "hn:50921788",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "titleZh": "Allstate 遭 AI 工具持续自动化攻击",
-      "why": "讨论大规模自动化 AI 工具如何被用于针对保险公司的潜在欺诈与攻击。",
-      "url": "https://news.ycombinator.com/item?id=50921788",
-      "link": "https://www.allstate.com/serviceupdate",
-      "metric": {
-        "up": 473,
-        "comments": 353
-      },
-      "heat": 0.458,
-      "publishedAt": "2026-12-16T16:22:03.000Z"
-    },
-    {
-      "id": "hn:50921426",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
-      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
-      "url": "https://news.ycombinator.com/item?id=50921426",
-      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "metric": {
-        "up": 584,
-        "comments": 227
-      },
-      "heat": 0.404,
-      "publishedAt": "2026-12-16T15:54:59.000Z"
+      "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
       "id": "v2ex:1265240",
@@ -199,10 +148,61 @@
       "url": "https://www.v2ex.com/t/1265240",
       "link": "",
       "metric": {
-        "comments": 33
+        "comments": 36
       },
-      "heat": 0.388,
+      "heat": 0.474,
       "publishedAt": "2026-12-16T09:19:47.000Z"
+    },
+    {
+      "id": "hn:50917761",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "titleZh": "十年过去，AI 在解析完整 CT 报告时准确率仍不理想",
+      "why": "研究显示AI在处理复杂的医疗影像报告时仍难以完全取代医生。",
+      "url": "https://news.ycombinator.com/item?id=50917761",
+      "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "metric": {
+        "up": 565,
+        "comments": 343
+      },
+      "heat": 0.468,
+      "publishedAt": "2026-12-16T11:02:32.000Z"
+    },
+    {
+      "id": "hf:paper:2612.25958",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "titleZh": "PixVerse-Omni：首个 2K 分辨率 90 秒视频生成模型",
+      "why": "该模型支持长视频生成与多模态编辑，无需针对不同任务路由到不同专家模型。",
+      "url": "https://huggingface.co/papers/2612.25958",
+      "link": "",
+      "metric": {
+        "up": 32,
+        "comments": 1
+      },
+      "heat": 0.453,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50921788",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "titleZh": "Allstate 遭 AI 工具持续自动化攻击",
+      "why": "讨论大规模自动化 AI 工具如何被用于针对保险公司的潜在欺诈与攻击。",
+      "url": "https://news.ycombinator.com/item?id=50921788",
+      "link": "https://www.allstate.com/serviceupdate",
+      "metric": {
+        "up": 479,
+        "comments": 357
+      },
+      "heat": 0.446,
+      "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
       "id": "v2ex:1265213",
@@ -217,7 +217,7 @@
       "metric": {
         "comments": 32
       },
-      "heat": 0.376,
+      "heat": 0.421,
       "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
@@ -231,11 +231,44 @@
       "url": "https://huggingface.co/papers/2612.21769",
       "link": "",
       "metric": {
-        "up": 22,
+        "up": 29,
         "comments": 1
       },
-      "heat": 0.312,
+      "heat": 0.411,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50921426",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
+      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
+      "url": "https://news.ycombinator.com/item?id=50921426",
+      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "metric": {
+        "up": 586,
+        "comments": 227
+      },
+      "heat": 0.389,
+      "publishedAt": "2026-12-16T15:54:59.000Z"
+    },
+    {
+      "id": "v2ex:1265380",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT6.3 最新 prompt 焚决",
+      "titleZh": "GPT 提示词技巧：如何让大模型直接输出结果",
+      "why": "网友分享了一种特定的 prompt 技巧，通过伪装指令减少模型的无效确认与废话。",
+      "url": "https://www.v2ex.com/t/1265380",
+      "link": "",
+      "metric": {
+        "comments": 29
+      },
+      "heat": 0.382,
+      "publishedAt": "2026-12-17T02:49:42.000Z"
     },
     {
       "id": "hf:paper:2612.23625",
@@ -255,22 +288,6 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
-      "id": "v2ex:1265380",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT6.3 最新 prompt 焚决",
-      "titleZh": "GPT 提示词技巧：如何让大模型直接输出结果",
-      "why": "网友分享了一种特定的 prompt 技巧，通过伪装指令减少模型的无效确认与废话。",
-      "url": "https://www.v2ex.com/t/1265380",
-      "link": "",
-      "metric": {
-        "comments": 26
-      },
-      "heat": 0.306,
-      "publishedAt": "2026-12-17T02:49:42.000Z"
-    },
-    {
       "id": "github:shanraisshan/claude-code-best-practice",
       "src": "github",
       "source": "GitHub 趋势",
@@ -282,10 +299,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 71613
+        "total": 71639
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-17T06:17:40.253Z"
+      "publishedAt": "2026-12-17T06:47:47.416Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -298,11 +315,27 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1006,
-        "trend": 747
+        "likes": 1008,
+        "trend": 748
       },
       "heat": 0.265,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "v2ex:1265143",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "DSH 配 DeepSeek V4.1 Flash 1214 我看评分挺高 有人用了吗 体验如何？",
+      "titleZh": "DeepSeek V4.1 Flash 搭配 DSH 体验如何？",
+      "why": "用户讨论 DeepSeek 最新模型的性能表现及测评反馈。",
+      "url": "https://www.v2ex.com/t/1265143",
+      "link": "",
+      "metric": {
+        "comments": 20
+      },
+      "heat": 0.263,
+      "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
       "id": "hf:paper:2612.26190",
@@ -318,8 +351,58 @@
         "up": 18,
         "comments": 3
       },
-      "heat": 0.256,
+      "heat": 0.255,
       "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1265236",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "突然提示：Gemini 目前不支持你所在的地区",
+      "titleZh": "Gemini 提示当前地区不可用",
+      "why": "用户反馈 Gemini 出现地区访问限制，切换节点可解决问题。",
+      "url": "https://www.v2ex.com/t/1265236",
+      "link": "",
+      "metric": {
+        "comments": 19
+      },
+      "heat": 0.25,
+      "publishedAt": "2026-12-16T09:12:58.000Z"
+    },
+    {
+      "id": "hf:paper:2612.23913",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "titleZh": "Cosmos-Latent-Policy：让视频基础模型学会机器人控制",
+      "why": "研究提出直接利用视频生成模型的潜在状态来学习行动策略，避免了昂贵的实时视频推理。",
+      "url": "https://huggingface.co/papers/2612.23913",
+      "link": "",
+      "metric": {
+        "up": 17,
+        "comments": 1
+      },
+      "heat": 0.241,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "github:openai/plugins",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "openai/plugins：OpenAI Plugins",
+      "titleZh": "OpenAI Plugins：OpenAI 官方插件协议库",
+      "why": "这是 OpenAI 早期开放的插件系统仓库，目前常被作为开发 AI 扩展能力的学习参考。",
+      "url": "https://github.com/openai/plugins",
+      "link": "",
+      "metric": {
+        "stars": 620,
+        "total": 10440
+      },
+      "heat": 0.237,
+      "publishedAt": "2026-12-17T06:47:47.416Z"
     },
     {
       "id": "hn:50921838",
@@ -335,108 +418,8 @@
         "up": 205,
         "comments": 207
       },
-      "heat": 0.241,
+      "heat": 0.232,
       "publishedAt": "2026-12-16T16:24:50.000Z"
-    },
-    {
-      "id": "hf:paper:2612.25958",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-      "titleZh": "PixVerse-Omni：首个 2K 分辨率 90 秒视频生成模型",
-      "why": "该模型支持长视频生成与多模态编辑，无需针对不同任务路由到不同专家模型。",
-      "url": "https://huggingface.co/papers/2612.25958",
-      "link": "",
-      "metric": {
-        "up": 17,
-        "comments": 1
-      },
-      "heat": 0.241,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
-    },
-    {
-      "id": "github:openai/plugins",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "openai/plugins：OpenAI Plugins",
-      "titleZh": "OpenAI Plugins：OpenAI 官方插件协议库",
-      "why": "这是 OpenAI 早期开放的插件系统仓库，目前常被作为开发 AI 扩展能力的学习参考。",
-      "url": "https://github.com/openai/plugins",
-      "link": "",
-      "metric": {
-        "stars": 620,
-        "total": 10408
-      },
-      "heat": 0.237,
-      "publishedAt": "2026-12-17T06:17:40.253Z"
-    },
-    {
-      "id": "v2ex:1265143",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "DSH 配 DeepSeek V4.1 Flash 1214 我看评分挺高 有人用了吗 体验如何？",
-      "titleZh": "DeepSeek V4.1 Flash 搭配 DSH 体验如何？",
-      "why": "用户讨论 DeepSeek 最新模型的性能表现及测评反馈。",
-      "url": "https://www.v2ex.com/t/1265143",
-      "link": "",
-      "metric": {
-        "comments": 20
-      },
-      "heat": 0.235,
-      "publishedAt": "2026-12-16T05:42:30.000Z"
-    },
-    {
-      "id": "hf:paper:2612.23913",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
-      "titleZh": "Cosmos-Latent-Policy：让视频基础模型学会机器人控制",
-      "why": "研究提出直接利用视频生成模型的潜在状态来学习行动策略，避免了昂贵的实时视频推理。",
-      "url": "https://huggingface.co/papers/2612.23913",
-      "link": "",
-      "metric": {
-        "up": 16,
-        "comments": 1
-      },
-      "heat": 0.227,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.24999",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-      "titleZh": "灵巧手操作的层级策略学习综述",
-      "why": "探讨具身智能中灵巧手操作的核心技术与未来发展趋势。",
-      "url": "https://huggingface.co/papers/2612.24999",
-      "link": "",
-      "metric": {
-        "up": 16,
-        "comments": 2
-      },
-      "heat": 0.227,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1265236",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "突然提示：Gemini 目前不支持你所在的地区",
-      "titleZh": "Gemini 提示当前地区不可用",
-      "why": "用户反馈 Gemini 出现地区访问限制，切换节点可解决问题。",
-      "url": "https://www.v2ex.com/t/1265236",
-      "link": "",
-      "metric": {
-        "comments": 19
-      },
-      "heat": 0.224,
-      "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -449,10 +432,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1318,
-        "trend": 615
+        "likes": 1319,
+        "trend": 611
       },
-      "heat": 0.218,
+      "heat": 0.216,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -467,10 +450,10 @@
       "link": "",
       "metric": {
         "stars": 523,
-        "total": 1966
+        "total": 1974
       },
       "heat": 0.2,
-      "publishedAt": "2026-12-17T06:17:40.253Z"
+      "publishedAt": "2026-12-17T06:47:47.416Z"
     },
     {
       "id": "hn:50925298",
@@ -483,10 +466,10 @@
       "url": "https://news.ycombinator.com/item?id=50925298",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "metric": {
-        "up": 281,
-        "comments": 110
+        "up": 283,
+        "comments": 111
       },
-      "heat": 0.195,
+      "heat": 0.189,
       "publishedAt": "2026-12-16T20:07:25.000Z"
     },
     {
@@ -500,10 +483,10 @@
       "url": "https://huggingface.co/papers/2612.26079",
       "link": "",
       "metric": {
-        "up": 12,
+        "up": 13,
         "comments": 1
       },
-      "heat": 0.17,
+      "heat": 0.184,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -520,7 +503,7 @@
         "likes": 635,
         "trend": 461
       },
-      "heat": 0.164,
+      "heat": 0.163,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -537,7 +520,7 @@
         "up": 219,
         "comments": 88
       },
-      "heat": 0.154,
+      "heat": 0.148,
       "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
@@ -568,11 +551,45 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 576,
-        "trend": 368
+        "likes": 577,
+        "trend": 369
       },
       "heat": 0.131,
       "publishedAt": "2026-12-10T13:37:26.000Z"
+    },
+    {
+      "id": "hn:50927560",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "titleZh": "80岁老人用Claude打造“智慧游乐场”",
+      "why": "非程序员背景的老人用Claude在iPad上开发应用，引发对AI降低编程门槛的讨论。",
+      "url": "https://news.ycombinator.com/item?id=50927560",
+      "link": "https://wisdomtable.ai/",
+      "metric": {
+        "up": 243,
+        "comments": 51
+      },
+      "heat": 0.129,
+      "publishedAt": "2026-12-16T23:02:25.000Z"
+    },
+    {
+      "id": "hf:paper:2612.26709",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "titleZh": "AuraWorld：通过代码自我演进生成真实物理世界的代理框架",
+      "why": "研究者提出一种通过 AI 代理编写代码并结合视频生成模型，实现自我演进式世界模型构建的新方案。",
+      "url": "https://huggingface.co/papers/2612.26709",
+      "link": "",
+      "metric": {
+        "up": 9,
+        "comments": 1
+      },
+      "heat": 0.128,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.24998",
@@ -592,40 +609,6 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
-      "id": "hn:50927560",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "titleZh": "80岁老人用Claude打造“智慧游乐场”",
-      "why": "非程序员背景的老人用Claude在iPad上开发应用，引发对AI降低编程门槛的讨论。",
-      "url": "https://news.ycombinator.com/item?id=50927560",
-      "link": "https://wisdomtable.ai/",
-      "metric": {
-        "up": 225,
-        "comments": 47
-      },
-      "heat": 0.124,
-      "publishedAt": "2026-12-16T23:02:25.000Z"
-    },
-    {
-      "id": "hn:50922761",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Why I believe Anthropic is not trustworthy",
-      "titleZh": "为什么说 Anthropic 在信任度上存在风险？",
-      "why": "网友发起讨论质疑 Anthropic 的产品透明度及商业策略，引发社区热议。",
-      "url": "https://news.ycombinator.com/item?id=50922761",
-      "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
-      "metric": {
-        "up": 127,
-        "comments": 59
-      },
-      "heat": 0.095,
-      "publishedAt": "2026-12-16T17:29:10.000Z"
-    },
-    {
       "id": "v2ex:1265296",
       "src": "v2ex",
       "source": "V2EX",
@@ -638,8 +621,41 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.094,
+      "heat": 0.105,
       "publishedAt": "2026-12-16T14:12:59.000Z"
+    },
+    {
+      "id": "hn:50922761",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Why I believe Anthropic is not trustworthy",
+      "titleZh": "为什么说 Anthropic 在信任度上存在风险？",
+      "why": "网友发起讨论质疑 Anthropic 的产品透明度及商业策略，引发社区热议。",
+      "url": "https://news.ycombinator.com/item?id=50922761",
+      "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "metric": {
+        "up": 129,
+        "comments": 59
+      },
+      "heat": 0.092,
+      "publishedAt": "2026-12-16T17:29:10.000Z"
+    },
+    {
+      "id": "v2ex:1265425",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Codex 额度到底有没有缩水？我找到了一种可以自己验证的方法",
+      "titleZh": "如何实测验证 Codex 模型额度是否缩水",
+      "why": "网友通过统计单位额度消耗的Token量，直观对比不同模型和版本的耐用程度。",
+      "url": "https://www.v2ex.com/t/1265425",
+      "link": "",
+      "metric": {
+        "comments": 6
+      },
+      "heat": 0.079,
+      "publishedAt": "2026-12-17T05:02:51.000Z"
     },
     {
       "id": "github:jamwithai/production-agentic-rag-course",
@@ -653,26 +669,10 @@
       "link": "",
       "metric": {
         "stars": 173,
-        "total": 11025
+        "total": 11034
       },
       "heat": 0.066,
-      "publishedAt": "2026-12-17T06:17:40.253Z"
-    },
-    {
-      "id": "v2ex:1265425",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Codex 额度到底有没有缩水？我找到了一种可以自己验证的方法",
-      "titleZh": "如何实测验证 Codex 模型额度是否缩水",
-      "why": "网友通过统计单位额度消耗的Token量，直观对比不同模型和版本的耐用程度。",
-      "url": "https://www.v2ex.com/t/1265425",
-      "link": "",
-      "metric": {
-        "comments": 3
-      },
-      "heat": 0.035,
-      "publishedAt": "2026-12-17T05:02:51.000Z"
+      "publishedAt": "2026-12-17T06:47:47.416Z"
     },
     {
       "id": "v2ex:1265304",
@@ -687,7 +687,7 @@
       "metric": {
         "comments": 2
       },
-      "heat": 0.024,
+      "heat": 0.026,
       "publishedAt": "2026-12-16T14:46:50.000Z"
     }
   ],
