@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T20:17:39.148Z",
+  "updatedAt": "2026-12-17T20:47:44.251Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 15
+      "count": 14
     },
     "v2ex": {
       "ok": true,
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1432,
-        "total": 19006
+        "total": 19025
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T20:17:39.148Z"
+      "publishedAt": "2026-12-17T20:47:44.251Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3532,
-        "trend": 2947
+        "likes": 3540,
+        "trend": 2951
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 1341,
-        "total": 350698
+        "total": 350715
       },
       "heat": 0.936,
-      "publishedAt": "2026-12-17T20:17:39.148Z"
+      "publishedAt": "2026-12-17T20:47:44.251Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1270,
-        "total": 72338
+        "total": 72357
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-17T20:17:39.148Z"
+      "publishedAt": "2026-12-17T20:47:44.251Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1238,
-        "total": 11092
+        "total": 11109
       },
       "heat": 0.865,
-      "publishedAt": "2026-12-17T20:17:39.148Z"
+      "publishedAt": "2026-12-17T20:47:44.251Z"
     },
     {
       "id": "v2ex:1265454",
@@ -150,7 +150,7 @@
         "up": 53,
         "comments": 1
       },
-      "heat": 0.719,
+      "heat": 0.718,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -197,10 +197,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10359,
-        "trend": 1498
+        "likes": 10366,
+        "trend": 1492
       },
-      "heat": 0.508,
+      "heat": 0.506,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -232,26 +232,26 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 339699
+        "total": 339715
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-17T20:17:39.148Z"
+      "publishedAt": "2026-12-17T20:47:44.251Z"
     },
     {
       "id": "hn:50933107",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
       "titleZh": "Claude Opus 5.5 针对华为 GPU 咨询触发安全拦截",
       "why": "用户询问如何利用华为 Atlas 显卡运行本地模型时，被模型判定为违反安全策略。",
       "url": "https://news.ycombinator.com/item?id=50933107",
       "link": "",
       "metric": {
-        "up": 627,
-        "comments": 298
+        "up": 636,
+        "comments": 299
       },
-      "heat": 0.366,
+      "heat": 0.368,
       "publishedAt": "2026-12-17T09:18:12.000Z"
     },
     {
@@ -298,10 +298,10 @@
       "link": "",
       "metric": {
         "stars": 388,
-        "total": 2132
+        "total": 2136
       },
       "heat": 0.271,
-      "publishedAt": "2026-12-17T20:17:39.148Z"
+      "publishedAt": "2026-12-17T20:47:44.251Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -314,8 +314,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1061,
-        "trend": 796
+        "likes": 1066,
+        "trend": 798
       },
       "heat": 0.27,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -354,6 +354,23 @@
       "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
+      "id": "hn:50940325",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Mistral 5 Nano and Flash",
+      "titleZh": "Mistral 发布 Nano 和 Flash 小模型系列",
+      "why": "网友热议 Mistral 新发布的小参数模型在性能与效率上的表现。",
+      "url": "https://news.ycombinator.com/item?id=50940325",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "metric": {
+        "up": 423,
+        "comments": 163
+      },
+      "heat": 0.223,
+      "publishedAt": "2026-12-17T18:33:57.000Z"
+    },
+    {
       "id": "hn:50927560",
       "src": "hn",
       "source": "Hacker News",
@@ -364,10 +381,10 @@
       "url": "https://news.ycombinator.com/item?id=50927560",
       "link": "https://wisdomtable.ai/",
       "metric": {
-        "up": 465,
-        "comments": 134
+        "up": 468,
+        "comments": 136
       },
-      "heat": 0.219,
+      "heat": 0.221,
       "publishedAt": "2026-12-16T23:02:25.000Z"
     },
     {
@@ -404,6 +421,40 @@
       "publishedAt": "2026-12-17T08:47:33.000Z"
     },
     {
+      "id": "hn:50938539",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "titleZh": "因疑似违规使用 Gemini，谷歌封禁整个 GCP 项目",
+      "why": "用户反馈因触犯 Gemini 使用条款导致 GCP 项目被强制停用，引发争议。",
+      "url": "https://news.ycombinator.com/item?id=50938539",
+      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "metric": {
+        "up": 348,
+        "comments": 168
+      },
+      "heat": 0.204,
+      "publishedAt": "2026-12-17T16:45:43.000Z"
+    },
+    {
+      "id": "hn:50938868",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude Conjectures",
+      "titleZh": "Claude Conjectures：深度探讨 Claude 的能力边界",
+      "why": "网友们围绕 Claude 模型的潜在能力与逻辑推演展开热烈讨论。",
+      "url": "https://news.ycombinator.com/item?id=50938868",
+      "link": "https://www.anthropic.com/conjectures",
+      "metric": {
+        "up": 322,
+        "comments": 170
+      },
+      "heat": 0.197,
+      "publishedAt": "2026-12-17T17:05:34.000Z"
+    },
+    {
       "id": "v2ex:1265236",
       "src": "v2ex",
       "source": "V2EX",
@@ -420,38 +471,21 @@
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
-      "id": "hn:50938539",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "titleZh": "因疑似违规使用 Gemini，谷歌封禁整个 GCP 项目",
-      "why": "用户反馈因触犯 Gemini 使用条款导致 GCP 项目被强制停用，引发争议。",
-      "url": "https://news.ycombinator.com/item?id=50938539",
-      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "id": "hf:paper:2612.27220",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "titleZh": "DeFormer：突破传统限制的音乐源分离模型",
+      "why": "该模型通过潜在空间技术，超越了传统仅能分离人声、鼓、贝斯等四类轨道的限制。",
+      "url": "https://huggingface.co/papers/2612.27220",
+      "link": "",
       "metric": {
-        "up": 336,
-        "comments": 158
+        "up": 13,
+        "comments": 1
       },
-      "heat": 0.195,
-      "publishedAt": "2026-12-17T16:45:43.000Z"
-    },
-    {
-      "id": "hn:50940325",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Mistral 5 Nano and Flash",
-      "titleZh": "Mistral 发布 Nano 和 Flash 小模型系列",
-      "why": "网友热议 Mistral 新发布的小参数模型在性能与效率上的表现。",
-      "url": "https://news.ycombinator.com/item?id=50940325",
-      "link": "https://mistral.ai/news/mistral-5/",
-      "metric": {
-        "up": 329,
-        "comments": 145
-      },
-      "heat": 0.185,
-      "publishedAt": "2026-12-17T18:33:57.000Z"
+      "heat": 0.176,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.26249",
@@ -471,21 +505,21 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
-      "id": "hn:50938868",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude Conjectures",
-      "titleZh": "Claude Conjectures：深度探讨 Claude 的能力边界",
-      "why": "网友们围绕 Claude 模型的潜在能力与逻辑推演展开热烈讨论。",
-      "url": "https://news.ycombinator.com/item?id=50938868",
-      "link": "https://www.anthropic.com/conjectures",
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
+      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
       "metric": {
-        "up": 288,
-        "comments": 148
+        "likes": 532,
+        "trend": 516
       },
       "heat": 0.175,
-      "publishedAt": "2026-12-17T17:05:34.000Z"
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "github:google-gemini/gemini-skills",
@@ -499,27 +533,10 @@
       "link": "",
       "metric": {
         "stars": 242,
-        "total": 5871
+        "total": 5878
       },
       "heat": 0.169,
-      "publishedAt": "2026-12-17T20:17:39.148Z"
-    },
-    {
-      "id": "hf:paper:2612.27220",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "titleZh": "DeFormer：突破传统限制的音乐源分离模型",
-      "why": "该模型通过潜在空间技术，超越了传统仅能分离人声、鼓、贝斯等四类轨道的限制。",
-      "url": "https://huggingface.co/papers/2612.27220",
-      "link": "",
-      "metric": {
-        "up": 12,
-        "comments": 1
-      },
-      "heat": 0.163,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
+      "publishedAt": "2026-12-17T20:47:44.251Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -532,28 +549,11 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 656,
+        "likes": 659,
         "trend": 475
       },
       "heat": 0.161,
       "publishedAt": "2026-12-07T18:55:29.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
-      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 486,
-        "trend": 474
-      },
-      "heat": 0.161,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "v2ex:1265502",
@@ -582,10 +582,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1339,
-        "trend": 447
+        "likes": 1341,
+        "trend": 443
       },
-      "heat": 0.152,
+      "heat": 0.15,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -599,28 +599,11 @@
       "url": "https://huggingface.co/papers/2612.27215",
       "link": "",
       "metric": {
-        "up": 10,
+        "up": 11,
         "comments": 1
       },
-      "heat": 0.136,
+      "heat": 0.149,
       "publishedAt": "2026-12-15T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "SteelmanLabs/Dexter-1-0.8B（robotics）",
-      "titleZh": "机器人控制模型 Dexter-1-0.8B",
-      "why": "专注于机器人控制的轻量化模型，在 Hugging Face 上热度极高。",
-      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-      "link": "",
-      "metric": {
-        "likes": 603,
-        "trend": 385
-      },
-      "heat": 0.131,
-      "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
       "id": "hn:50935626",
@@ -633,11 +616,28 @@
       "url": "https://news.ycombinator.com/item?id=50935626",
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "metric": {
-        "up": 69,
-        "comments": 183
+        "up": 76,
+        "comments": 201
       },
-      "heat": 0.13,
+      "heat": 0.143,
       "publishedAt": "2026-12-17T13:40:46.000Z"
+    },
+    {
+      "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "SteelmanLabs/Dexter-1-0.8B（robotics）",
+      "titleZh": "机器人控制模型 Dexter-1-0.8B",
+      "why": "专注于机器人控制的轻量化模型，在 Hugging Face 上热度极高。",
+      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "link": "",
+      "metric": {
+        "likes": 604,
+        "trend": 381
+      },
+      "heat": 0.129,
+      "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
       "id": "v2ex:1265530",
