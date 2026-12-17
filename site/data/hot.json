@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T08:18:00.142Z",
+  "updatedAt": "2026-12-17T08:47:42.504Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 22
+      "count": 21
     },
     "github": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://www.v2ex.com/t/1265332",
       "link": "",
       "metric": {
-        "comments": 67
+        "comments": 69
       },
       "heat": 1,
       "publishedAt": "2026-12-17T00:37:36.000Z"
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 2614,
-        "total": 18380
+        "total": 18417
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T08:18:00.142Z"
+      "publishedAt": "2026-12-17T08:47:42.504Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3377,
-        "trend": 2839
+        "likes": 3384,
+        "trend": 2844
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 2118,
-        "total": 109163
+        "total": 109203
       },
       "heat": 0.81,
-      "publishedAt": "2026-12-17T08:18:00.142Z"
+      "publishedAt": "2026-12-17T08:47:42.504Z"
     },
     {
       "id": "hf:paper:2612.25958",
@@ -100,7 +100,7 @@
         "up": 40,
         "comments": 1
       },
-      "heat": 0.564,
+      "heat": 0.563,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -114,10 +114,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10236,
-        "trend": 1565
+        "likes": 10245,
+        "trend": 1564
       },
-      "heat": 0.551,
+      "heat": 0.55,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 350058
+        "total": 350086
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-17T08:18:00.142Z"
+      "publishedAt": "2026-12-17T08:47:42.504Z"
     },
     {
       "id": "hn:50921547",
@@ -148,11 +148,44 @@
       "url": "https://news.ycombinator.com/item?id=50921547",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 698,
+        "up": 701,
         "comments": 315
       },
-      "heat": 0.473,
+      "heat": 0.469,
       "publishedAt": "2026-12-16T16:03:28.000Z"
+    },
+    {
+      "id": "hf:paper:2612.21769",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+      "titleZh": "新型向量量化算法 Pull-Push VQ",
+      "why": "提出一种无需辅助损失即可优化代码本的方法，提升了图像生成模型 Tokenizer 的效率。",
+      "url": "https://huggingface.co/papers/2612.21769",
+      "link": "",
+      "metric": {
+        "up": 33,
+        "comments": 1
+      },
+      "heat": 0.464,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1265380",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT6.3 最新 prompt 焚决",
+      "titleZh": "GPT 提示词技巧：如何让大模型直接输出结果",
+      "why": "网友分享了一种特定的 prompt 技巧，通过伪装指令减少模型的无效确认与废话。",
+      "url": "https://www.v2ex.com/t/1265380",
+      "link": "",
+      "metric": {
+        "comments": 38
+      },
+      "heat": 0.452,
+      "publishedAt": "2026-12-17T02:49:42.000Z"
     },
     {
       "id": "v2ex:1265240",
@@ -167,25 +200,8 @@
       "metric": {
         "comments": 38
       },
-      "heat": 0.463,
+      "heat": 0.452,
       "publishedAt": "2026-12-16T09:19:47.000Z"
-    },
-    {
-      "id": "hf:paper:2612.21769",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
-      "titleZh": "新型向量量化算法 Pull-Push VQ",
-      "why": "提出一种无需辅助损失即可优化代码本的方法，提升了图像生成模型 Tokenizer 的效率。",
-      "url": "https://huggingface.co/papers/2612.21769",
-      "link": "",
-      "metric": {
-        "up": 32,
-        "comments": 1
-      },
-      "heat": 0.451,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "hn:50917761",
@@ -201,7 +217,7 @@
         "up": 566,
         "comments": 343
       },
-      "heat": 0.446,
+      "heat": 0.441,
       "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
@@ -215,27 +231,11 @@
       "url": "https://news.ycombinator.com/item?id=50921788",
       "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 492,
-        "comments": 359
+        "up": 493,
+        "comments": 363
       },
-      "heat": 0.431,
+      "heat": 0.43,
       "publishedAt": "2026-12-16T16:22:03.000Z"
-    },
-    {
-      "id": "v2ex:1265380",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT6.3 最新 prompt 焚决",
-      "titleZh": "GPT 提示词技巧：如何让大模型直接输出结果",
-      "why": "网友分享了一种特定的 prompt 技巧，通过伪装指令减少模型的无效确认与废话。",
-      "url": "https://www.v2ex.com/t/1265380",
-      "link": "",
-      "metric": {
-        "comments": 35
-      },
-      "heat": 0.427,
-      "publishedAt": "2026-12-17T02:49:42.000Z"
     },
     {
       "id": "v2ex:1265213",
@@ -250,25 +250,8 @@
       "metric": {
         "comments": 33
       },
-      "heat": 0.402,
+      "heat": 0.393,
       "publishedAt": "2026-12-16T08:15:12.000Z"
-    },
-    {
-      "id": "hn:50921426",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
-      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
-      "url": "https://news.ycombinator.com/item?id=50921426",
-      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "metric": {
-        "up": 594,
-        "comments": 229
-      },
-      "heat": 0.375,
-      "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
       "id": "hf:paper:2612.23913",
@@ -281,11 +264,45 @@
       "url": "https://huggingface.co/papers/2612.23913",
       "link": "",
       "metric": {
-        "up": 26,
+        "up": 27,
         "comments": 1
       },
-      "heat": 0.366,
+      "heat": 0.38,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50921426",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
+      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
+      "url": "https://news.ycombinator.com/item?id=50921426",
+      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "metric": {
+        "up": 596,
+        "comments": 229
+      },
+      "heat": 0.372,
+      "publishedAt": "2026-12-16T15:54:59.000Z"
+    },
+    {
+      "id": "hf:paper:2612.26075",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "titleZh": "新研究探讨流式视频理解中历史记忆的有效性",
+      "why": "研究指出仅利用近期帧的模型表现可媲美复杂记忆系统，引发对视频理解架构的探讨。",
+      "url": "https://huggingface.co/papers/2612.26075",
+      "link": "",
+      "metric": {
+        "up": 26,
+        "comments": 2
+      },
+      "heat": 0.366,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.23625",
@@ -301,7 +318,7 @@
         "up": 23,
         "comments": 2
       },
-      "heat": 0.324,
+      "heat": 0.323,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -316,10 +333,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 71720
+        "total": 71747
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-17T08:18:00.142Z"
+      "publishedAt": "2026-12-17T08:47:42.504Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -332,8 +349,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1016,
-        "trend": 755
+        "likes": 1017,
+        "trend": 756
       },
       "heat": 0.266,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -352,7 +369,7 @@
         "up": 18,
         "comments": 3
       },
-      "heat": 0.254,
+      "heat": 0.253,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -366,27 +383,10 @@
       "url": "https://www.v2ex.com/t/1265143",
       "link": "",
       "metric": {
-        "comments": 20
+        "comments": 21
       },
-      "heat": 0.244,
+      "heat": 0.25,
       "publishedAt": "2026-12-16T05:42:30.000Z"
-    },
-    {
-      "id": "hf:paper:2612.26075",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
-      "titleZh": "新研究探讨流式视频理解中历史记忆的有效性",
-      "why": "研究指出仅利用近期帧的模型表现可媲美复杂记忆系统，引发对视频理解架构的探讨。",
-      "url": "https://huggingface.co/papers/2612.26075",
-      "link": "",
-      "metric": {
-        "up": 17,
-        "comments": 2
-      },
-      "heat": 0.24,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "github:openai/plugins",
@@ -400,10 +400,10 @@
       "link": "",
       "metric": {
         "stars": 620,
-        "total": 10520
+        "total": 10545
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-17T08:18:00.142Z"
+      "publishedAt": "2026-12-17T08:47:42.504Z"
     },
     {
       "id": "v2ex:1265236",
@@ -418,7 +418,7 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.232,
+      "heat": 0.226,
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
@@ -433,9 +433,9 @@
       "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "metric": {
         "up": 207,
-        "comments": 208
+        "comments": 210
       },
-      "heat": 0.222,
+      "heat": 0.221,
       "publishedAt": "2026-12-16T16:24:50.000Z"
     },
     {
@@ -450,9 +450,9 @@
       "link": "",
       "metric": {
         "likes": 1322,
-        "trend": 594
+        "trend": 582
       },
-      "heat": 0.209,
+      "heat": 0.205,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -467,10 +467,10 @@
       "link": "",
       "metric": {
         "stars": 523,
-        "total": 1999
+        "total": 2001
       },
       "heat": 0.2,
-      "publishedAt": "2026-12-17T08:18:00.142Z"
+      "publishedAt": "2026-12-17T08:47:42.504Z"
     },
     {
       "id": "hn:50925298",
@@ -483,11 +483,28 @@
       "url": "https://news.ycombinator.com/item?id=50925298",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "metric": {
-        "up": 297,
-        "comments": 116
+        "up": 299,
+        "comments": 118
       },
-      "heat": 0.188,
+      "heat": 0.189,
       "publishedAt": "2026-12-16T20:07:25.000Z"
+    },
+    {
+      "id": "hf:paper:2612.26709",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "titleZh": "AuraWorld：通过代码自我演进生成真实物理世界的代理框架",
+      "why": "研究者提出一种通过 AI 代理编写代码并结合视频生成模型，实现自我演进式世界模型构建的新方案。",
+      "url": "https://huggingface.co/papers/2612.26709",
+      "link": "",
+      "metric": {
+        "up": 13,
+        "comments": 1
+      },
+      "heat": 0.183,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.26079",
@@ -517,45 +534,11 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 635,
-        "trend": 461
+        "likes": 636,
+        "trend": 462
       },
       "heat": 0.162,
       "publishedAt": "2026-12-07T18:55:29.000Z"
-    },
-    {
-      "id": "hf:paper:2612.26709",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-      "titleZh": "AuraWorld：通过代码自我演进生成真实物理世界的代理框架",
-      "why": "研究者提出一种通过 AI 代理编写代码并结合视频生成模型，实现自我演进式世界模型构建的新方案。",
-      "url": "https://huggingface.co/papers/2612.26709",
-      "link": "",
-      "metric": {
-        "up": 11,
-        "comments": 1
-      },
-      "heat": 0.155,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50922254",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "titleZh": "DeepSeek Flash 在编码基准测试中超越 Sonnet 和 GPT-6",
-      "why": "网友热议 DeepSeek Flash 模型在编程任务中的性能表现超越了主流竞品。",
-      "url": "https://news.ycombinator.com/item?id=50922254",
-      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "metric": {
-        "up": 220,
-        "comments": 88
-      },
-      "heat": 0.141,
-      "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
       "id": "hf:paper:2612.24502",
@@ -575,6 +558,23 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
+      "id": "hn:50922254",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "titleZh": "DeepSeek Flash 在编码基准测试中超越 Sonnet 和 GPT-6",
+      "why": "网友热议 DeepSeek Flash 模型在编程任务中的性能表现超越了主流竞品。",
+      "url": "https://news.ycombinator.com/item?id=50922254",
+      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "metric": {
+        "up": 221,
+        "comments": 88
+      },
+      "heat": 0.14,
+      "publishedAt": "2026-12-16T16:53:55.000Z"
+    },
+    {
       "id": "hn:50927560",
       "src": "hn",
       "source": "Hacker News",
@@ -585,10 +585,10 @@
       "url": "https://news.ycombinator.com/item?id=50927560",
       "link": "https://wisdomtable.ai/",
       "metric": {
-        "up": 266,
-        "comments": 58
+        "up": 273,
+        "comments": 60
       },
-      "heat": 0.136,
+      "heat": 0.139,
       "publishedAt": "2026-12-16T23:02:25.000Z"
     },
     {
@@ -602,10 +602,10 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 581,
-        "trend": 373
+        "likes": 582,
+        "trend": 374
       },
-      "heat": 0.131,
+      "heat": 0.132,
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
@@ -621,7 +621,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.11,
+      "heat": 0.107,
       "publishedAt": "2026-12-16T14:12:59.000Z"
     },
     {
@@ -637,7 +637,7 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.098,
+      "heat": 0.095,
       "publishedAt": "2026-12-17T05:02:51.000Z"
     },
     {
@@ -654,8 +654,24 @@
         "up": 133,
         "comments": 60
       },
-      "heat": 0.09,
+      "heat": 0.089,
       "publishedAt": "2026-12-16T17:29:10.000Z"
+    },
+    {
+      "id": "v2ex:1265493",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "大家体验 skydive 了吗，这么逆天但是站里好像没人聊",
+      "titleZh": "AI 自动化工具 Skydive 体验反馈",
+      "why": "网友称其操作电脑速度极其丝滑，响应能力远超普通浏览器自动化工具。",
+      "url": "https://www.v2ex.com/t/1265493",
+      "link": "",
+      "metric": {
+        "comments": 7
+      },
+      "heat": 0.083,
+      "publishedAt": "2026-12-17T08:23:47.000Z"
     },
     {
       "id": "github:jamwithai/production-agentic-rag-course",
@@ -669,26 +685,10 @@
       "link": "",
       "metric": {
         "stars": 173,
-        "total": 11064
+        "total": 11071
       },
       "heat": 0.066,
-      "publishedAt": "2026-12-17T08:18:00.142Z"
-    },
-    {
-      "id": "v2ex:1265417",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "ChatGPT Chat 模式需要消耗额度以后是真的不爽。",
-      "titleZh": "ChatGPT普通对话模式开始消耗额度引发用户不满",
-      "why": "用户反馈原先可免费使用的对话模式现在需占用订阅额度，影响日常使用习惯。",
-      "url": "https://www.v2ex.com/t/1265417",
-      "link": "",
-      "metric": {
-        "comments": 3
-      },
-      "heat": 0.037,
-      "publishedAt": "2026-12-17T04:27:28.000Z"
+      "publishedAt": "2026-12-17T08:47:42.504Z"
     }
   ],
   "homeCount": 5
