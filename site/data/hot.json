@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T22:47:44.568Z",
+  "updatedAt": "2026-12-17T23:17:44.359Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 16
+      "count": 15
     },
     "v2ex": {
       "ok": true,
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1432,
-        "total": 19100
+        "total": 19120
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T22:47:44.568Z"
+      "publishedAt": "2026-12-17T23:17:44.359Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3569,
-        "trend": 2969
+        "likes": 3574,
+        "trend": 2972
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 1341,
-        "total": 350786
+        "total": 350799
       },
       "heat": 0.936,
-      "publishedAt": "2026-12-17T22:47:44.568Z"
+      "publishedAt": "2026-12-17T23:17:44.359Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1270,
-        "total": 72437
+        "total": 72454
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-17T22:47:44.568Z"
+      "publishedAt": "2026-12-17T23:17:44.359Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1238,
-        "total": 11180
+        "total": 11195
       },
       "heat": 0.865,
-      "publishedAt": "2026-12-17T22:47:44.568Z"
+      "publishedAt": "2026-12-17T23:17:44.359Z"
     },
     {
       "id": "v2ex:1265454",
@@ -150,7 +150,7 @@
         "up": 54,
         "comments": 1
       },
-      "heat": 0.728,
+      "heat": 0.727,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -197,10 +197,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10404,
-        "trend": 1487
+        "likes": 10412,
+        "trend": 1483
       },
-      "heat": 0.501,
+      "heat": 0.499,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -217,7 +217,7 @@
         "up": 33,
         "comments": 1
       },
-      "heat": 0.445,
+      "heat": 0.444,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -232,10 +232,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 339755
+        "total": 339763
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-17T22:47:44.568Z"
+      "publishedAt": "2026-12-17T23:17:44.359Z"
     },
     {
       "id": "hn:50933107",
@@ -248,11 +248,28 @@
       "url": "https://news.ycombinator.com/item?id=50933107",
       "link": "",
       "metric": {
-        "up": 672,
-        "comments": 312
+        "up": 678,
+        "comments": 316
       },
-      "heat": 0.383,
+      "heat": 0.386,
       "publishedAt": "2026-12-17T09:18:12.000Z"
+    },
+    {
+      "id": "hn:50940325",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Mistral 5 Nano and Flash",
+      "titleZh": "Mistral 发布 Nano 和 Flash 小模型系列",
+      "why": "网友热议 Mistral 新发布的小参数模型在性能与效率上的表现。",
+      "url": "https://news.ycombinator.com/item?id=50940325",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "metric": {
+        "up": 775,
+        "comments": 216
+      },
+      "heat": 0.356,
+      "publishedAt": "2026-12-17T18:33:57.000Z"
     },
     {
       "id": "v2ex:1265213",
@@ -269,23 +286,6 @@
       },
       "heat": 0.351,
       "publishedAt": "2026-12-16T08:15:12.000Z"
-    },
-    {
-      "id": "hn:50940325",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Mistral 5 Nano and Flash",
-      "titleZh": "Mistral 发布 Nano 和 Flash 小模型系列",
-      "why": "网友热议 Mistral 新发布的小参数模型在性能与效率上的表现。",
-      "url": "https://news.ycombinator.com/item?id=50940325",
-      "link": "https://mistral.ai/news/mistral-5/",
-      "metric": {
-        "up": 718,
-        "comments": 209
-      },
-      "heat": 0.336,
-      "publishedAt": "2026-12-17T18:33:57.000Z"
     },
     {
       "id": "v2ex:1265493",
@@ -315,10 +315,10 @@
       "link": "",
       "metric": {
         "stars": 388,
-        "total": 2146
+        "total": 2148
       },
       "heat": 0.271,
-      "publishedAt": "2026-12-17T22:47:44.568Z"
+      "publishedAt": "2026-12-17T23:17:44.359Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -331,7 +331,7 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1076,
+        "likes": 1077,
         "trend": 801
       },
       "heat": 0.27,
@@ -348,10 +348,10 @@
       "url": "https://news.ycombinator.com/item?id=50938868",
       "link": "https://www.anthropic.com/conjectures",
       "metric": {
-        "up": 407,
-        "comments": 233
+        "up": 422,
+        "comments": 241
       },
-      "heat": 0.258,
+      "heat": 0.267,
       "publishedAt": "2026-12-17T17:05:34.000Z"
     },
     {
@@ -368,7 +368,7 @@
         "up": 18,
         "comments": 3
       },
-      "heat": 0.243,
+      "heat": 0.242,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -388,23 +388,6 @@
       "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
-      "id": "hn:50927560",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "titleZh": "80岁老人用Claude打造“智慧游乐场”",
-      "why": "非程序员背景的老人用Claude在iPad上开发应用，引发对AI降低编程门槛的讨论。",
-      "url": "https://news.ycombinator.com/item?id=50927560",
-      "link": "https://wisdomtable.ai/",
-      "metric": {
-        "up": 474,
-        "comments": 140
-      },
-      "heat": 0.223,
-      "publishedAt": "2026-12-16T23:02:25.000Z"
-    },
-    {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "src": "hf",
       "source": "Hugging Face",
@@ -415,10 +398,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 686,
-        "trend": 653
+        "likes": 703,
+        "trend": 670
       },
-      "heat": 0.22,
+      "heat": 0.225,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -432,10 +415,10 @@
       "url": "https://news.ycombinator.com/item?id=50938539",
       "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
       "metric": {
-        "up": 375,
-        "comments": 179
+        "up": 380,
+        "comments": 181
       },
-      "heat": 0.217,
+      "heat": 0.219,
       "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
@@ -452,7 +435,7 @@
         "up": 16,
         "comments": 1
       },
-      "heat": 0.216,
+      "heat": 0.215,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -501,7 +484,7 @@
         "up": 14,
         "comments": 1
       },
-      "heat": 0.189,
+      "heat": 0.188,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -518,8 +501,25 @@
         "up": 14,
         "comments": 1
       },
-      "heat": 0.189,
+      "heat": 0.188,
       "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50935626",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "titleZh": "如果AI取代了人类所有工作，大家每天该做什么？",
+      "why": "AI对就业市场的潜在冲击引发了关于人类未来生活与意义的深入讨论。",
+      "url": "https://news.ycombinator.com/item?id=50935626",
+      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "metric": {
+        "up": 97,
+        "comments": 251
+      },
+      "heat": 0.177,
+      "publishedAt": "2026-12-17T13:40:46.000Z"
     },
     {
       "id": "hf:paper:2612.26249",
@@ -539,23 +539,6 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
-      "id": "hn:50935626",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "titleZh": "如果AI取代了人类所有工作，大家每天该做什么？",
-      "why": "AI对就业市场的潜在冲击引发了关于人类未来生活与意义的深入讨论。",
-      "url": "https://news.ycombinator.com/item?id=50935626",
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "metric": {
-        "up": 93,
-        "comments": 244
-      },
-      "heat": 0.172,
-      "publishedAt": "2026-12-17T13:40:46.000Z"
-    },
-    {
       "id": "github:google-gemini/gemini-skills",
       "src": "github",
       "source": "GitHub 趋势",
@@ -567,10 +550,10 @@
       "link": "",
       "metric": {
         "stars": 242,
-        "total": 5912
+        "total": 5924
       },
       "heat": 0.169,
-      "publishedAt": "2026-12-17T22:47:44.568Z"
+      "publishedAt": "2026-12-17T23:17:44.359Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -583,10 +566,10 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 672,
+        "likes": 676,
         "trend": 477
       },
-      "heat": 0.161,
+      "heat": 0.16,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -616,10 +599,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1348,
-        "trend": 425
+        "likes": 1351,
+        "trend": 420
       },
-      "heat": 0.143,
+      "heat": 0.141,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -639,21 +622,38 @@
       "publishedAt": "2026-12-17T10:35:00.000Z"
     },
     {
-      "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
+      "id": "hf:paper:2612.25282",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "model",
-      "title": "SteelmanLabs/Dexter-1-0.8B（robotics）",
-      "titleZh": "机器人控制模型 Dexter-1-0.8B",
-      "why": "专注于机器人控制的轻量化模型，在 Hugging Face 上热度极高。",
-      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "kind": "paper",
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "titleZh": "RoVeRSI：实现 AI 代理在数据流中的递归自我改进",
+      "why": "研究提出一种新机制，让 AI 代理能利用反馈自动优化自身配置，减少人工干预。",
+      "url": "https://huggingface.co/papers/2612.25282",
       "link": "",
       "metric": {
-        "likes": 621,
-        "trend": 363
+        "up": 9,
+        "comments": 1
       },
-      "heat": 0.122,
-      "publishedAt": "2026-12-10T13:37:26.000Z"
+      "heat": 0.121,
+      "publishedAt": "2026-12-15T13:31:32.000Z"
+    },
+    {
+      "id": "hn:50943084",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI companies said the quiet part out loud",
+      "titleZh": "AI 公司公开讨论行业内幕",
+      "why": "网友热议 AI 企业逐渐公开其发展背后的真实意图与行业隐秘规则。",
+      "url": "https://news.ycombinator.com/item?id=50943084",
+      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "metric": {
+        "up": 113,
+        "comments": 119
+      },
+      "heat": 0.104,
+      "publishedAt": "2026-12-17T21:33:07.000Z"
     },
     {
       "id": "v2ex:1265425",
@@ -682,10 +682,10 @@
       "url": "https://news.ycombinator.com/item?id=50937919",
       "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
       "metric": {
-        "up": 305,
+        "up": 306,
         "comments": 9
       },
-      "heat": 0.095,
+      "heat": 0.096,
       "publishedAt": "2026-12-17T16:05:10.000Z"
     }
   ],
