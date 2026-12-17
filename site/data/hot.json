@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:17:40.471Z",
+  "updatedAt": "2026-12-17T19:47:38.823Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 45
+      "count": 46
     }
   },
   "items": [
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1432,
-        "total": 18964
+        "total": 18982
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T19:17:40.471Z"
+      "publishedAt": "2026-12-17T19:47:38.823Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3522,
-        "trend": 2941
+        "likes": 3527,
+        "trend": 2946
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 1341,
-        "total": 350664
+        "total": 350682
       },
       "heat": 0.936,
-      "publishedAt": "2026-12-17T19:17:40.471Z"
+      "publishedAt": "2026-12-17T19:47:38.823Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1270,
-        "total": 72296
+        "total": 72323
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-17T19:17:40.471Z"
+      "publishedAt": "2026-12-17T19:47:38.823Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1238,
-        "total": 11064
+        "total": 11080
       },
       "heat": 0.865,
-      "publishedAt": "2026-12-17T19:17:40.471Z"
+      "publishedAt": "2026-12-17T19:47:38.823Z"
     },
     {
       "id": "v2ex:1265454",
@@ -150,7 +150,7 @@
         "up": 53,
         "comments": 1
       },
-      "heat": 0.721,
+      "heat": 0.72,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -183,7 +183,7 @@
         "up": 41,
         "comments": 2
       },
-      "heat": 0.558,
+      "heat": 0.557,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -197,10 +197,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10352,
-        "trend": 1509
+        "likes": 10354,
+        "trend": 1502
       },
-      "heat": 0.513,
+      "heat": 0.51,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -217,7 +217,7 @@
         "up": 32,
         "comments": 1
       },
-      "heat": 0.435,
+      "heat": 0.434,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -232,10 +232,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 339667
+        "total": 339686
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-17T19:17:40.471Z"
+      "publishedAt": "2026-12-17T19:47:38.823Z"
     },
     {
       "id": "hn:50933107",
@@ -248,10 +248,10 @@
       "url": "https://news.ycombinator.com/item?id=50933107",
       "link": "",
       "metric": {
-        "up": 602,
-        "comments": 293
+        "up": 617,
+        "comments": 296
       },
-      "heat": 0.357,
+      "heat": 0.362,
       "publishedAt": "2026-12-17T09:18:12.000Z"
     },
     {
@@ -298,10 +298,10 @@
       "link": "",
       "metric": {
         "stars": 388,
-        "total": 2118
+        "total": 2125
       },
       "heat": 0.271,
-      "publishedAt": "2026-12-17T19:17:40.471Z"
+      "publishedAt": "2026-12-17T19:47:38.823Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -314,10 +314,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1056,
-        "trend": 792
+        "likes": 1059,
+        "trend": 794
       },
-      "heat": 0.269,
+      "heat": 0.27,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -334,7 +334,7 @@
         "up": 18,
         "comments": 3
       },
-      "heat": 0.245,
+      "heat": 0.244,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -354,6 +354,23 @@
       "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
+      "id": "hn:50927560",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "titleZh": "80岁老人用Claude打造“智慧游乐场”",
+      "why": "非程序员背景的老人用Claude在iPad上开发应用，引发对AI降低编程门槛的讨论。",
+      "url": "https://news.ycombinator.com/item?id=50927560",
+      "link": "https://wisdomtable.ai/",
+      "metric": {
+        "up": 463,
+        "comments": 131
+      },
+      "heat": 0.217,
+      "publishedAt": "2026-12-16T23:02:25.000Z"
+    },
+    {
       "id": "hf:paper:2612.26079",
       "src": "hf",
       "source": "Hugging Face",
@@ -367,25 +384,8 @@
         "up": 16,
         "comments": 1
       },
-      "heat": 0.218,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50927560",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "titleZh": "80岁老人用Claude打造“智慧游乐场”",
-      "why": "非程序员背景的老人用Claude在iPad上开发应用，引发对AI降低编程门槛的讨论。",
-      "url": "https://news.ycombinator.com/item?id=50927560",
-      "link": "https://wisdomtable.ai/",
-      "metric": {
-        "up": 459,
-        "comments": 131
-      },
       "heat": 0.217,
-      "publishedAt": "2026-12-16T23:02:25.000Z"
+      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "v2ex:1265503",
@@ -433,8 +433,25 @@
         "up": 353,
         "comments": 139
       },
-      "heat": 0.19,
+      "heat": 0.189,
       "publishedAt": "2026-12-16T20:07:25.000Z"
+    },
+    {
+      "id": "hn:50938539",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "titleZh": "因疑似违规使用 Gemini，谷歌封禁整个 GCP 项目",
+      "why": "用户反馈因触犯 Gemini 使用条款导致 GCP 项目被强制停用，引发争议。",
+      "url": "https://news.ycombinator.com/item?id=50938539",
+      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "metric": {
+        "up": 312,
+        "comments": 149
+      },
+      "heat": 0.183,
+      "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
       "id": "hf:paper:2612.26249",
@@ -454,23 +471,6 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
-      "id": "hn:50938539",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "titleZh": "因疑似违规使用 Gemini，谷歌封禁整个 GCP 项目",
-      "why": "用户反馈因触犯 Gemini 使用条款导致 GCP 项目被强制停用，引发争议。",
-      "url": "https://news.ycombinator.com/item?id=50938539",
-      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "metric": {
-        "up": 285,
-        "comments": 140
-      },
-      "heat": 0.17,
-      "publishedAt": "2026-12-17T16:45:43.000Z"
-    },
-    {
       "id": "github:google-gemini/gemini-skills",
       "src": "github",
       "source": "GitHub 趋势",
@@ -482,10 +482,10 @@
       "link": "",
       "metric": {
         "stars": 242,
-        "total": 5853
+        "total": 5866
       },
       "heat": 0.169,
-      "publishedAt": "2026-12-17T19:17:40.471Z"
+      "publishedAt": "2026-12-17T19:47:38.823Z"
     },
     {
       "id": "hf:paper:2612.27220",
@@ -515,8 +515,8 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 648,
-        "trend": 474
+        "likes": 652,
+        "trend": 475
       },
       "heat": 0.161,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -538,6 +538,23 @@
       "publishedAt": "2026-12-17T08:46:30.000Z"
     },
     {
+      "id": "hn:50938868",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude Conjectures",
+      "titleZh": "Claude Conjectures：深度探讨 Claude 的能力边界",
+      "why": "网友们围绕 Claude 模型的潜在能力与逻辑推演展开热烈讨论。",
+      "url": "https://news.ycombinator.com/item?id=50938868",
+      "link": "https://www.anthropic.com/conjectures",
+      "metric": {
+        "up": 257,
+        "comments": 127
+      },
+      "heat": 0.153,
+      "publishedAt": "2026-12-17T17:05:34.000Z"
+    },
+    {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
       "src": "hf",
       "source": "Hugging Face",
@@ -548,11 +565,28 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1333,
-        "trend": 455
+        "likes": 1337,
+        "trend": 451
       },
-      "heat": 0.155,
+      "heat": 0.153,
       "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "hn:50940325",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Mistral 5 Nano and Flash",
+      "titleZh": "Mistral 发布 Nano 和 Flash 小模型系列",
+      "why": "网友热议 Mistral 新发布的小参数模型在性能与效率上的表现。",
+      "url": "https://news.ycombinator.com/item?id=50940325",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "metric": {
+        "up": 238,
+        "comments": 126
+      },
+      "heat": 0.147,
+      "publishedAt": "2026-12-17T18:33:57.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -565,10 +599,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 398,
-        "trend": 392
+        "likes": 441,
+        "trend": 433
       },
-      "heat": 0.133,
+      "heat": 0.147,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -582,10 +616,10 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 598,
-        "trend": 388
+        "likes": 600,
+        "trend": 386
       },
-      "heat": 0.132,
+      "heat": 0.131,
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
@@ -605,23 +639,6 @@
       "publishedAt": "2026-12-17T10:35:00.000Z"
     },
     {
-      "id": "hn:50938868",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude Conjectures",
-      "titleZh": "Claude Conjectures：深度探讨 Claude 的能力边界",
-      "why": "网友们围绕 Claude 模型的潜在能力与逻辑推演展开热烈讨论。",
-      "url": "https://news.ycombinator.com/item?id=50938868",
-      "link": "https://www.anthropic.com/conjectures",
-      "metric": {
-        "up": 215,
-        "comments": 97
-      },
-      "heat": 0.123,
-      "publishedAt": "2026-12-17T17:05:34.000Z"
-    },
-    {
       "id": "hf:paper:2612.27215",
       "src": "hf",
       "source": "Hugging Face",
@@ -639,21 +656,21 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
-      "id": "hn:50940325",
+      "id": "hn:50935626",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Mistral 5 Nano and Flash",
-      "titleZh": "Mistral 发布 Nano 和 Flash 小模型系列",
-      "why": "网友热议 Mistral 新发布的小参数模型在性能与效率上的表现。",
-      "url": "https://news.ycombinator.com/item?id=50940325",
-      "link": "https://mistral.ai/news/mistral-5/",
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "titleZh": "如果AI取代了人类所有工作，大家每天该做什么？",
+      "why": "AI对就业市场的潜在冲击引发了关于人类未来生活与意义的深入讨论。",
+      "url": "https://news.ycombinator.com/item?id=50935626",
+      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "metric": {
-        "up": 139,
-        "comments": 112
+        "up": 67,
+        "comments": 152
       },
-      "heat": 0.109,
-      "publishedAt": "2026-12-17T18:33:57.000Z"
+      "heat": 0.111,
+      "publishedAt": "2026-12-17T13:40:46.000Z"
     },
     {
       "id": "v2ex:1265425",
@@ -670,23 +687,6 @@
       },
       "heat": 0.103,
       "publishedAt": "2026-12-17T05:02:51.000Z"
-    },
-    {
-      "id": "hn:50937919",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Mistral 5 Flash and Nano",
-      "titleZh": "Mistral 发布 5 Flash 和 Nano 系列小模型",
-      "why": "社区热议 Mistral 新模型在轻量化部署上的性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50937919",
-      "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "metric": {
-        "up": 301,
-        "comments": 9
-      },
-      "heat": 0.096,
-      "publishedAt": "2026-12-17T16:05:10.000Z"
     }
   ],
   "homeCount": 5

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T07:18:18.994Z",
-  "rangeStart": "2026-12-10T07:17:59.925Z",
-  "rangeEnd": "2026-12-17T07:17:59.925Z",
-  "total": 60,
-  "intro": "近期 AI 领域迎来爆发式更新：OpenAI 发布旗舰模型 GPT-6.3 Astra，Google 则在 Gemini Live 系列、音乐生成及决策模型领域全面出击，AI Agent 的开发工具与安全治理标准也日趋成熟。",
+  "generatedAt": "2026-12-17T19:47:42.993Z",
+  "rangeStart": "2026-12-10T19:47:38.823Z",
+  "rangeEnd": "2026-12-17T19:47:38.823Z",
+  "total": 54,
+  "intro": "近期 AI 行业迎来集中爆发，OpenAI 发布旗舰模型 GPT-6.3 Astra 与桌面自动化功能，Google 则通过 Gemini Live 1、Lyria 4 及决策模型全方位出击，Mistral 也推出了 Mistral 5 系列高效能开放模型。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,18 +15,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-11T19:00:00.000Z",
-      "why": "GPT-6.3 Astra 性能提升且成本更低，显著增强了感知能力，对开发者和重度用户至关重要。"
-    },
-    {
-      "id": "deepmind-blog:1b0d3f6ab7d7",
-      "title": "Google发布Gemini Live 1与Gemini Live Duplex 1",
-      "summary": "Google推出两款实时音视频对话模型。Gemini Live Duplex 1支持全双工交互，可同时进行看、听、说，实现自然无缝沟通；Gemini Live 1则侧重全球化部署，支持70+语言和2000+声音，具备更强的多步工具调用能力。两者即日起可在Google AI Studio及Live Interactions API中使用，Gemini Live 1已在移动端Gemini App上线，并针对长会话提供95%的缓存折扣。",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "vendor": "Google",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-16T20:03:38.000Z",
-      "why": "Gemini Live 1 引入全双工交互与缓存折扣，大幅降低了实时语音应用的构建门槛与使用成本。"
+      "why": "旗舰模型 GPT-6.3 Astra 在编码与感知能力上实现突破，显著提升了开发者效率与额度体验。"
     },
     {
       "id": "openai-news:250fe17bbcbb",
@@ -37,7 +26,29 @@
       "category": "feature",
       "importance": 5,
       "publishedAt": "2026-12-14T18:00:00.000Z",
-      "why": "Skydive 开启 Mac 桌面自动化时代，AI 操作电脑速度提升 10 倍，重塑了桌面端人机协作方式。"
+      "why": "Skydive 极大提升了桌面端自动化操作速度，改变了 AI 直接调用本地工具和软件的交互模式。"
+    },
+    {
+      "id": "deepmind-blog:1b0d3f6ab7d7",
+      "title": "Google发布Gemini Live 1与Gemini Live Duplex 1",
+      "summary": "Google推出两款实时音视频对话模型。Gemini Live Duplex 1支持全双工交互，可同时进行看、听、说，实现自然无缝沟通；Gemini Live 1则侧重全球化部署，支持70+语言和2000+声音，具备更强的多步工具调用能力。两者即日起可在Google AI Studio及Live Interactions API中使用，Gemini Live 1已在移动端Gemini App上线，并针对长会话提供95%的缓存折扣。",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "vendor": "Google",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "why": "Gemini Live 双工实时对话模型降低了多模态交互延迟，且长会话的高额缓存折扣对开发者极具吸引力。"
+    },
+    {
+      "id": "mistral-news:ec20de4376ee",
+      "title": "Mistral 5 系列模型 Nano 与 Flash 发布",
+      "summary": "Mistral 推出 Mistral 5 系列高效能开放模型 Nano（95B 参数，7B 活跃）与 Flash（422B 参数，24B 活跃）。该系列由 Mistral 与 NVIDIA 合作开发，在网络防御和恶意任务拒绝率上表现出色。现已开放预览，用户可通过 Hugging Face、OpenRouter 或 Mistral 平台获取，并公布了相应的 API 使用定价。",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "vendor": "Mistral",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-17T12:00:06.000Z",
+      "why": "Mistral 5 系列 Nano 与 Flash 模型不仅高性能，还通过网络防御特性补充了开源模型在安全领域的生态。"
     },
     {
       "id": "deepmind-blog:ff2380d1c077",
@@ -48,18 +59,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-15T09:55:26.000Z",
-      "why": "Gemini Decision 2 具备顶级决策能力且输出 Token 免费，性价比极高，适合高频推理场景。"
-    },
-    {
-      "id": "deepmind-blog:c89a305ded37",
-      "title": "Google发布音乐生成模型Lyria 4",
-      "summary": "Google推出新一代音乐生成模型Lyria 4，支持基于用户音频片段进行创作。该模型具备深度音乐理解能力，能够对歌曲进行结构化规划，并支持分段编辑、乐器替换及旋律调整，无需从零开始创作。目前已在Google Flow Music、Gemini API、Google AI Studio及Gemini应用中面向部分订阅用户开放。",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "vendor": "Google",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-15T18:01:30.000Z",
-      "why": "Lyria 4 模型将音乐生成从“一键生成”推向“精细化编辑”，为创作者提供更强的创作把控力。"
+      "why": "Gemini Decision 2 模型在决策任务上表现领先，极具竞争力的定价结构将推动开发者转向多模态决策应用。"
     }
   ]
 }
