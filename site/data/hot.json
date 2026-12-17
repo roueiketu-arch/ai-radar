@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:17:42.275Z",
+  "updatedAt": "2026-12-17T02:47:42.063Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 25
+      "count": 23
     },
     "github": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 41
+      "count": 42
     }
   },
   "items": [
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 2614,
-        "total": 18037
+        "total": 18073
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T02:17:42.275Z"
+      "publishedAt": "2026-12-17T02:47:42.063Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -47,11 +47,27 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3294,
-        "trend": 2776
+        "likes": 3297,
+        "trend": 2778
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "v2ex:1265152",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "花了 199 刀开通 Google AI Ultra，五天后账号登不上了，连取消续费都成了问题",
+      "titleZh": "购买美区 Google AI 账号被封及申诉困境",
+      "why": "网友反映购买的 Google AI Premium 账号被封，且因账号归属问题导致申诉无门。",
+      "url": "https://www.v2ex.com/t/1265152",
+      "link": "",
+      "metric": {
+        "comments": 71
+      },
+      "heat": 0.811,
+      "publishedAt": "2026-12-16T06:02:47.000Z"
     },
     {
       "id": "github:heygen-com/hyperframes",
@@ -65,26 +81,10 @@
       "link": "",
       "metric": {
         "stars": 2118,
-        "total": 108681
+        "total": 108721
       },
       "heat": 0.81,
-      "publishedAt": "2026-12-17T02:17:42.275Z"
-    },
-    {
-      "id": "v2ex:1265152",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "花了 199 刀开通 Google AI Ultra，五天后账号登不上了，连取消续费都成了问题",
-      "titleZh": "购买美区 Google AI 账号被封及申诉困境",
-      "why": "网友反映购买的 Google AI Premium 账号被封，且因账号归属问题导致申诉无门。",
-      "url": "https://www.v2ex.com/t/1265152",
-      "link": "",
-      "metric": {
-        "comments": 67
-      },
-      "heat": 0.781,
-      "publishedAt": "2026-12-16T06:02:47.000Z"
+      "publishedAt": "2026-12-17T02:47:42.063Z"
     },
     {
       "id": "hn:50921547",
@@ -97,10 +97,10 @@
       "url": "https://news.ycombinator.com/item?id=50921547",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 642,
-        "comments": 304
+        "up": 647,
+        "comments": 306
       },
-      "heat": 0.686,
+      "heat": 0.651,
       "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
@@ -115,44 +115,26 @@
       "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "metric": {
         "up": 560,
-        "comments": 338
+        "comments": 339
       },
-      "heat": 0.679,
+      "heat": 0.64,
       "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
-      "id": "hn:50921788",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1265332",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "titleZh": "Allstate 遭 AI 工具持续自动化攻击",
-      "why": "讨论大规模自动化 AI 工具如何被用于针对保险公司的潜在欺诈与攻击。",
-      "url": "https://news.ycombinator.com/item?id=50921788",
-      "link": "https://www.allstate.com/serviceupdate",
+      "title": "chatgpt 的 plus 用户今早重置了",
+      "titleZh": "ChatGPT Plus 用户额度重置",
+      "why": "用户反馈 ChatGPT Plus 账号额度在今早出现重置情况。",
+      "url": "https://www.v2ex.com/t/1265332",
+      "link": "",
       "metric": {
-        "up": 426,
-        "comments": 329
+        "comments": 48
       },
-      "heat": 0.595,
-      "publishedAt": "2026-12-16T16:22:03.000Z"
-    },
-    {
-      "id": "hn:50914441",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "titleZh": "AI攻击工具正在加速暴露技术债",
-      "why": "讨论AI辅助开发工具引发的安全性与技术债务遗留问题。",
-      "url": "https://news.ycombinator.com/item?id=50914441",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "metric": {
-        "up": 500,
-        "comments": 288
-      },
-      "heat": 0.591,
-      "publishedAt": "2026-12-16T03:26:39.000Z"
+      "heat": 0.594,
+      "publishedAt": "2026-12-17T00:37:36.000Z"
     },
     {
       "id": "hf:paper:2612.11004",
@@ -168,7 +150,7 @@
         "up": 41,
         "comments": 2
       },
-      "heat": 0.591,
+      "heat": 0.59,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -182,27 +164,45 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10184,
-        "trend": 1585
+        "likes": 10186,
+        "trend": 1581
       },
-      "heat": 0.571,
+      "heat": 0.569,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
-      "id": "v2ex:1265079",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:50921788",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "各位巨佬，可以推荐一下目前比较好用的编程模型嘛？",
-      "titleZh": "求推荐写代码更聪明省心的 AI 模型",
-      "why": "开发者反馈现有模型在小程序编程中逻辑不足且漏洞多，寻求更精准的代码辅助模型。",
-      "url": "https://www.v2ex.com/t/1265079",
-      "link": "",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "titleZh": "Allstate 遭 AI 工具持续自动化攻击",
+      "why": "讨论大规模自动化 AI 工具如何被用于针对保险公司的潜在欺诈与攻击。",
+      "url": "https://news.ycombinator.com/item?id=50921788",
+      "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "comments": 44
+        "up": 432,
+        "comments": 333
       },
-      "heat": 0.562,
-      "publishedAt": "2026-12-16T02:30:35.000Z"
+      "heat": 0.568,
+      "publishedAt": "2026-12-16T16:22:03.000Z"
+    },
+    {
+      "id": "hn:50914441",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "titleZh": "AI攻击工具正在加速暴露技术债",
+      "why": "讨论AI辅助开发工具引发的安全性与技术债务遗留问题。",
+      "url": "https://news.ycombinator.com/item?id=50914441",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "metric": {
+        "up": 501,
+        "comments": 288
+      },
+      "heat": 0.557,
+      "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
       "id": "hn:50921426",
@@ -215,10 +215,10 @@
       "url": "https://news.ycombinator.com/item?id=50921426",
       "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "metric": {
-        "up": 559,
+        "up": 564,
         "comments": 225
       },
-      "heat": 0.554,
+      "heat": 0.524,
       "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
@@ -235,7 +235,7 @@
         "up": 36,
         "comments": 4
       },
-      "heat": 0.519,
+      "heat": 0.518,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -250,26 +250,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349695
+        "total": 349731
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-17T02:17:42.275Z"
-    },
-    {
-      "id": "v2ex:1265332",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "chatgpt 的 plus 用户今早重置了",
-      "titleZh": "ChatGPT Plus 用户额度重置",
-      "why": "用户反馈 ChatGPT Plus 账号额度在今早出现重置情况。",
-      "url": "https://www.v2ex.com/t/1265332",
-      "link": "",
-      "metric": {
-        "comments": 39
-      },
-      "heat": 0.371,
-      "publishedAt": "2026-12-17T00:37:36.000Z"
+      "publishedAt": "2026-12-17T02:47:42.063Z"
     },
     {
       "id": "hf:paper:2612.23625",
@@ -289,6 +273,22 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
+      "id": "v2ex:1265213",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "是不是没有必要再用 claude 了",
+      "titleZh": "Claude的领先优势减弱，你还在坚持使用吗？",
+      "why": "网友讨论Claude模型性能优势不再明显，是否值得继续订阅付费。",
+      "url": "https://www.v2ex.com/t/1265213",
+      "link": "",
+      "metric": {
+        "comments": 32
+      },
+      "heat": 0.302,
+      "publishedAt": "2026-12-16T08:15:12.000Z"
+    },
+    {
       "id": "hn:50921838",
       "src": "hn",
       "source": "Hacker News",
@@ -302,24 +302,8 @@
         "up": 198,
         "comments": 189
       },
-      "heat": 0.316,
+      "heat": 0.298,
       "publishedAt": "2026-12-16T16:24:50.000Z"
-    },
-    {
-      "id": "v2ex:1265213",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "是不是没有必要再用 claude 了",
-      "titleZh": "Claude的领先优势减弱，你还在坚持使用吗？",
-      "why": "网友讨论Claude模型性能优势不再明显，是否值得继续订阅付费。",
-      "url": "https://www.v2ex.com/t/1265213",
-      "link": "",
-      "metric": {
-        "comments": 31
-      },
-      "heat": 0.295,
-      "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -333,10 +317,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 71391
+        "total": 71427
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-17T02:17:42.275Z"
+      "publishedAt": "2026-12-17T02:47:42.063Z"
     },
     {
       "id": "v2ex:1265240",
@@ -351,7 +335,7 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.286,
+      "heat": 0.283,
       "publishedAt": "2026-12-16T09:19:47.000Z"
     },
     {
@@ -383,9 +367,9 @@
       "link": "",
       "metric": {
         "likes": 1312,
-        "trend": 668
+        "trend": 660
       },
-      "heat": 0.241,
+      "heat": 0.238,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -400,10 +384,10 @@
       "link": "",
       "metric": {
         "stars": 620,
-        "total": 10181
+        "total": 10215
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-17T02:17:42.275Z"
+      "publishedAt": "2026-12-17T02:47:42.063Z"
     },
     {
       "id": "hn:50925298",
@@ -416,28 +400,11 @@
       "url": "https://news.ycombinator.com/item?id=50925298",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "metric": {
-        "up": 234,
-        "comments": 96
+        "up": 238,
+        "comments": 97
       },
-      "heat": 0.234,
+      "heat": 0.223,
       "publishedAt": "2026-12-16T20:07:25.000Z"
-    },
-    {
-      "id": "hn:50922254",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "titleZh": "DeepSeek Flash 在编码基准测试中超越 Sonnet 和 GPT-6",
-      "why": "网友热议 DeepSeek Flash 模型在编程任务中的性能表现超越了主流竞品。",
-      "url": "https://news.ycombinator.com/item?id=50922254",
-      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "metric": {
-        "up": 212,
-        "comments": 86
-      },
-      "heat": 0.211,
-      "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
       "id": "hf:paper:2612.24999",
@@ -457,20 +424,21 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
-      "id": "v2ex:1265132",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:50922254",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "今天 Plus 5 小时 6.3Astra 额度大概是 18 刀",
-      "titleZh": "实测 Gemini 1.5 Pro 的 API 成本",
-      "why": "网友分享使用 Gemini 1.5 Pro 进行长文本任务的实际 API 消费情况。",
-      "url": "https://www.v2ex.com/t/1265132",
-      "link": "",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "titleZh": "DeepSeek Flash 在编码基准测试中超越 Sonnet 和 GPT-6",
+      "why": "网友热议 DeepSeek Flash 模型在编程任务中的性能表现超越了主流竞品。",
+      "url": "https://news.ycombinator.com/item?id=50922254",
+      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
       "metric": {
-        "comments": 21
+        "up": 212,
+        "comments": 87
       },
       "heat": 0.2,
-      "publishedAt": "2026-12-16T04:38:21.000Z"
+      "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
       "id": "github:zaneris/passenger",
@@ -484,10 +452,26 @@
       "link": "",
       "metric": {
         "stars": 523,
-        "total": 1914
+        "total": 1921
       },
       "heat": 0.2,
-      "publishedAt": "2026-12-17T02:17:42.275Z"
+      "publishedAt": "2026-12-17T02:47:42.063Z"
+    },
+    {
+      "id": "v2ex:1265132",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "今天 Plus 5 小时 6.3Astra 额度大概是 18 刀",
+      "titleZh": "实测 Gemini 1.5 Pro 的 API 成本",
+      "why": "网友分享使用 Gemini 1.5 Pro 进行长文本任务的实际 API 消费情况。",
+      "url": "https://www.v2ex.com/t/1265132",
+      "link": "",
+      "metric": {
+        "comments": 21
+      },
+      "heat": 0.198,
+      "publishedAt": "2026-12-16T04:38:21.000Z"
     },
     {
       "id": "v2ex:1265143",
@@ -502,7 +486,7 @@
       "metric": {
         "comments": 20
       },
-      "heat": 0.19,
+      "heat": 0.189,
       "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
@@ -518,7 +502,7 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.181,
+      "heat": 0.179,
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
@@ -573,23 +557,6 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
-      "id": "hn:50916885",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "titleZh": "DeepSeek Flash 在代码智能体评估中表现大幅提升",
-      "why": "该模型在最新编程能力测试中取得显著进步，引发开发者关注。",
-      "url": "https://news.ycombinator.com/item?id=50916885",
-      "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-      "metric": {
-        "up": 114,
-        "comments": 63
-      },
-      "heat": 0.132,
-      "publishedAt": "2026-12-16T09:15:56.000Z"
-    },
-    {
       "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
       "src": "hf",
       "source": "Hugging Face",
@@ -607,40 +574,6 @@
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
-      "id": "hn:50922761",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Why I believe Anthropic is not trustworthy",
-      "titleZh": "为什么说 Anthropic 在信任度上存在风险？",
-      "why": "网友发起讨论质疑 Anthropic 的产品透明度及商业策略，引发社区热议。",
-      "url": "https://news.ycombinator.com/item?id=50922761",
-      "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
-      "metric": {
-        "up": 125,
-        "comments": 57
-      },
-      "heat": 0.131,
-      "publishedAt": "2026-12-16T17:29:10.000Z"
-    },
-    {
-      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
-      "titleZh": "Nanbeige4.3-3B 语言模型",
-      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "link": "",
-      "metric": {
-        "likes": 1661,
-        "trend": 362
-      },
-      "heat": 0.13,
-      "publishedAt": "2026-12-08T01:40:01.000Z"
-    },
-    {
       "id": "hf:paper:2612.24625",
       "src": "hf",
       "source": "Hugging Face",
@@ -656,6 +589,57 @@
       },
       "heat": 0.13,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
+      "titleZh": "Nanbeige4.3-3B 语言模型",
+      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "link": "",
+      "metric": {
+        "likes": 1661,
+        "trend": 358
+      },
+      "heat": 0.129,
+      "publishedAt": "2026-12-08T01:40:01.000Z"
+    },
+    {
+      "id": "hn:50922761",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Why I believe Anthropic is not trustworthy",
+      "titleZh": "为什么说 Anthropic 在信任度上存在风险？",
+      "why": "网友发起讨论质疑 Anthropic 的产品透明度及商业策略，引发社区热议。",
+      "url": "https://news.ycombinator.com/item?id=50922761",
+      "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "metric": {
+        "up": 125,
+        "comments": 58
+      },
+      "heat": 0.125,
+      "publishedAt": "2026-12-16T17:29:10.000Z"
+    },
+    {
+      "id": "hn:50916885",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "titleZh": "DeepSeek Flash 在代码智能体评估中表现大幅提升",
+      "why": "该模型在最新编程能力测试中取得显著进步，引发开发者关注。",
+      "url": "https://news.ycombinator.com/item?id=50916885",
+      "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "metric": {
+        "up": 115,
+        "comments": 63
+      },
+      "heat": 0.125,
+      "publishedAt": "2026-12-16T09:15:56.000Z"
     },
     {
       "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
@@ -686,10 +670,26 @@
       "link": "",
       "metric": {
         "stars": 173,
-        "total": 10933
+        "total": 10950
       },
       "heat": 0.066,
-      "publishedAt": "2026-12-17T02:17:42.275Z"
+      "publishedAt": "2026-12-17T02:47:42.063Z"
+    },
+    {
+      "id": "v2ex:1265296",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "ChatGPT 和 Codex 额度合并，有受益人吗？",
+      "titleZh": "ChatGPT与Codex额度合并引发社区热议",
+      "why": "用户讨论OpenAI调整额度策略的影响，对合并后的使用体验褒贬不一。",
+      "url": "https://www.v2ex.com/t/1265296",
+      "link": "",
+      "metric": {
+        "comments": 5
+      },
+      "heat": 0.047,
+      "publishedAt": "2026-12-16T14:12:59.000Z"
     }
   ],
   "homeCount": 5
