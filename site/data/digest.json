@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T18:47:59.281Z",
-  "rangeStart": "2026-12-09T18:47:48.977Z",
-  "rangeEnd": "2026-12-16T18:47:48.977Z",
+  "generatedAt": "2026-12-17T07:18:18.994Z",
+  "rangeStart": "2026-12-10T07:17:59.925Z",
+  "rangeEnd": "2026-12-17T07:17:59.925Z",
   "total": 60,
-  "intro": "本周AI领域巨头频繁出招：OpenAI发布GPT-6.3 Astra及桌面自动化Skydive；Google则全线发力，推出Gemini Decision 2、Lyria 4音乐模型及Agent开发全家桶，持续加码智能体生态。",
+  "intro": "近期 AI 领域迎来爆发式更新：OpenAI 发布旗舰模型 GPT-6.3 Astra，Google 则在 Gemini Live 系列、音乐生成及决策模型领域全面出击，AI Agent 的开发工具与安全治理标准也日趋成熟。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,7 +15,18 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-11T19:00:00.000Z",
-      "why": "GPT-6.3 Astra发布，多模态性能与响应速度显著提升，Plus用户额度更是直接翻了三倍。"
+      "why": "GPT-6.3 Astra 性能提升且成本更低，显著增强了感知能力，对开发者和重度用户至关重要。"
+    },
+    {
+      "id": "deepmind-blog:1b0d3f6ab7d7",
+      "title": "Google发布Gemini Live 1与Gemini Live Duplex 1",
+      "summary": "Google推出两款实时音视频对话模型。Gemini Live Duplex 1支持全双工交互，可同时进行看、听、说，实现自然无缝沟通；Gemini Live 1则侧重全球化部署，支持70+语言和2000+声音，具备更强的多步工具调用能力。两者即日起可在Google AI Studio及Live Interactions API中使用，Gemini Live 1已在移动端Gemini App上线，并针对长会话提供95%的缓存折扣。",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "vendor": "Google",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "why": "Gemini Live 1 引入全双工交互与缓存折扣，大幅降低了实时语音应用的构建门槛与使用成本。"
     },
     {
       "id": "openai-news:250fe17bbcbb",
@@ -26,7 +37,7 @@
       "category": "feature",
       "importance": 5,
       "publishedAt": "2026-12-14T18:00:00.000Z",
-      "why": "Skydive实现ChatGPT对Mac桌面的实时深度操控，交互速度大幅提升，开启AI自动化新范式。"
+      "why": "Skydive 开启 Mac 桌面自动化时代，AI 操作电脑速度提升 10 倍，重塑了桌面端人机协作方式。"
     },
     {
       "id": "deepmind-blog:ff2380d1c077",
@@ -37,7 +48,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-15T09:55:26.000Z",
-      "why": "Gemini Decision 2不仅是决策模型，且保持极具竞争力的定价，大幅降低了企业AI自动化的落地成本。"
+      "why": "Gemini Decision 2 具备顶级决策能力且输出 Token 免费，性价比极高，适合高频推理场景。"
     },
     {
       "id": "deepmind-blog:c89a305ded37",
@@ -48,18 +59,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-15T18:01:30.000Z",
-      "why": "Lyria 4通过结构化规划让生成音乐更可控，是专业音频创作者与开发者构建AI音乐应用的强大工具。"
-    },
-    {
-      "id": "google-dev-blog:0f9445ae2346",
-      "title": "Google发布ADK for Java 2.0",
-      "summary": "ADK for Java 2.0正式发布，引入基于图的工作流编排，支持强类型函数、工具节点以及人机协作流程。此次更新增强了Spring AI与Spring Boot的双向集成，并支持Gemini上下文缓存、MCP与A2A协议扩展，同时增加工作流图可视化功能。",
-      "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
-      "vendor": "Google",
-      "category": "feature",
-      "importance": 4,
-      "publishedAt": "2026-12-16T17:47:39.460Z",
-      "why": "ADK for Java 2.0引入图工作流编排，极大简化了企业级AI Agent的构建与复杂流程集成。"
+      "why": "Lyria 4 模型将音乐生成从“一键生成”推向“精细化编辑”，为创作者提供更强的创作把控力。"
     }
   ]
 }

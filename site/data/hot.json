@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T06:47:47.416Z",
+  "updatedAt": "2026-12-17T07:17:59.925Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 19
+      "count": 20
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 51
+      "count": 52
     }
   },
   "items": [
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 2614,
-        "total": 18283
+        "total": 18311
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T06:47:47.416Z"
+      "publishedAt": "2026-12-17T07:17:59.925Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3358,
-        "trend": 2823
+        "likes": 3367,
+        "trend": 2830
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 2118,
-        "total": 109025
+        "total": 109085
       },
       "heat": 0.81,
-      "publishedAt": "2026-12-17T06:47:47.416Z"
+      "publishedAt": "2026-12-17T07:17:59.925Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -97,11 +97,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10223,
-        "trend": 1572
+        "likes": 10228,
+        "trend": 1566
       },
-      "heat": 0.557,
+      "heat": 0.553,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hf:paper:2612.25958",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "titleZh": "PixVerse-Omni：首个 2K 分辨率 90 秒视频生成模型",
+      "why": "该模型支持长视频生成与多模态编辑，无需针对不同任务路由到不同专家模型。",
+      "url": "https://huggingface.co/papers/2612.25958",
+      "link": "",
+      "metric": {
+        "up": 38,
+        "comments": 1
+      },
+      "heat": 0.537,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -115,27 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349968
+        "total": 349996
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-17T06:47:47.416Z"
-    },
-    {
-      "id": "hn:50921547",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Titanium",
-      "titleZh": "Gemini Titanium新模型热议",
-      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
-      "url": "https://news.ycombinator.com/item?id=50921547",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "metric": {
-        "up": 676,
-        "comments": 312
-      },
-      "heat": 0.486,
-      "publishedAt": "2026-12-16T16:03:28.000Z"
+      "publishedAt": "2026-12-17T07:17:59.925Z"
     },
     {
       "id": "v2ex:1265240",
@@ -148,10 +148,27 @@
       "url": "https://www.v2ex.com/t/1265240",
       "link": "",
       "metric": {
-        "comments": 36
+        "comments": 38
       },
-      "heat": 0.474,
+      "heat": 0.5,
       "publishedAt": "2026-12-16T09:19:47.000Z"
+    },
+    {
+      "id": "hn:50921547",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Titanium",
+      "titleZh": "Gemini Titanium新模型热议",
+      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
+      "url": "https://news.ycombinator.com/item?id=50921547",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "metric": {
+        "up": 684,
+        "comments": 313
+      },
+      "heat": 0.481,
+      "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
       "id": "hn:50917761",
@@ -167,25 +184,8 @@
         "up": 565,
         "comments": 343
       },
-      "heat": 0.468,
+      "heat": 0.459,
       "publishedAt": "2026-12-16T11:02:32.000Z"
-    },
-    {
-      "id": "hf:paper:2612.25958",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-      "titleZh": "PixVerse-Omni：首个 2K 分辨率 90 秒视频生成模型",
-      "why": "该模型支持长视频生成与多模态编辑，无需针对不同任务路由到不同专家模型。",
-      "url": "https://huggingface.co/papers/2612.25958",
-      "link": "",
-      "metric": {
-        "up": 32,
-        "comments": 1
-      },
-      "heat": 0.453,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "hn:50921788",
@@ -198,27 +198,11 @@
       "url": "https://news.ycombinator.com/item?id=50921788",
       "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 479,
-        "comments": 357
+        "up": 486,
+        "comments": 359
       },
-      "heat": 0.446,
+      "heat": 0.442,
       "publishedAt": "2026-12-16T16:22:03.000Z"
-    },
-    {
-      "id": "v2ex:1265213",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "是不是没有必要再用 claude 了",
-      "titleZh": "Claude的领先优势减弱，你还在坚持使用吗？",
-      "why": "网友讨论Claude模型性能优势不再明显，是否值得继续订阅付费。",
-      "url": "https://www.v2ex.com/t/1265213",
-      "link": "",
-      "metric": {
-        "comments": 32
-      },
-      "heat": 0.421,
-      "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
       "id": "hf:paper:2612.21769",
@@ -231,28 +215,27 @@
       "url": "https://huggingface.co/papers/2612.21769",
       "link": "",
       "metric": {
-        "up": 29,
+        "up": 31,
         "comments": 1
       },
-      "heat": 0.411,
+      "heat": 0.438,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
-      "id": "hn:50921426",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1265213",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
-      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
-      "url": "https://news.ycombinator.com/item?id=50921426",
-      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "title": "是不是没有必要再用 claude 了",
+      "titleZh": "Claude的领先优势减弱，你还在坚持使用吗？",
+      "why": "网友讨论Claude模型性能优势不再明显，是否值得继续订阅付费。",
+      "url": "https://www.v2ex.com/t/1265213",
+      "link": "",
       "metric": {
-        "up": 586,
-        "comments": 227
+        "comments": 33
       },
-      "heat": 0.389,
-      "publishedAt": "2026-12-16T15:54:59.000Z"
+      "heat": 0.434,
+      "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
       "id": "v2ex:1265380",
@@ -265,10 +248,27 @@
       "url": "https://www.v2ex.com/t/1265380",
       "link": "",
       "metric": {
-        "comments": 29
+        "comments": 32
       },
-      "heat": 0.382,
+      "heat": 0.421,
       "publishedAt": "2026-12-17T02:49:42.000Z"
+    },
+    {
+      "id": "hn:50921426",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
+      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
+      "url": "https://news.ycombinator.com/item?id=50921426",
+      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "metric": {
+        "up": 589,
+        "comments": 228
+      },
+      "heat": 0.383,
+      "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
       "id": "hf:paper:2612.23625",
@@ -281,10 +281,27 @@
       "url": "https://huggingface.co/papers/2612.23625",
       "link": "",
       "metric": {
-        "up": 22,
+        "up": 23,
         "comments": 2
       },
-      "heat": 0.312,
+      "heat": 0.325,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.23913",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "titleZh": "Cosmos-Latent-Policy：让视频基础模型学会机器人控制",
+      "why": "研究提出直接利用视频生成模型的潜在状态来学习行动策略，避免了昂贵的实时视频推理。",
+      "url": "https://huggingface.co/papers/2612.23913",
+      "link": "",
+      "metric": {
+        "up": 21,
+        "comments": 1
+      },
+      "heat": 0.297,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -299,10 +316,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 71639
+        "total": 71662
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-17T06:47:47.416Z"
+      "publishedAt": "2026-12-17T07:17:59.925Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -315,8 +332,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1008,
-        "trend": 748
+        "likes": 1011,
+        "trend": 750
       },
       "heat": 0.265,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -351,7 +368,7 @@
         "up": 18,
         "comments": 3
       },
-      "heat": 0.255,
+      "heat": 0.254,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -371,23 +388,6 @@
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
-      "id": "hf:paper:2612.23913",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
-      "titleZh": "Cosmos-Latent-Policy：让视频基础模型学会机器人控制",
-      "why": "研究提出直接利用视频生成模型的潜在状态来学习行动策略，避免了昂贵的实时视频推理。",
-      "url": "https://huggingface.co/papers/2612.23913",
-      "link": "",
-      "metric": {
-        "up": 17,
-        "comments": 1
-      },
-      "heat": 0.241,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
       "id": "github:openai/plugins",
       "src": "github",
       "source": "GitHub 趋势",
@@ -399,10 +399,10 @@
       "link": "",
       "metric": {
         "stars": 620,
-        "total": 10440
+        "total": 10461
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-17T06:47:47.416Z"
+      "publishedAt": "2026-12-17T07:17:59.925Z"
     },
     {
       "id": "hn:50921838",
@@ -415,10 +415,10 @@
       "url": "https://news.ycombinator.com/item?id=50921838",
       "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "metric": {
-        "up": 205,
+        "up": 206,
         "comments": 207
       },
-      "heat": 0.232,
+      "heat": 0.227,
       "publishedAt": "2026-12-16T16:24:50.000Z"
     },
     {
@@ -432,10 +432,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1319,
-        "trend": 611
+        "likes": 1321,
+        "trend": 609
       },
-      "heat": 0.216,
+      "heat": 0.215,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -450,10 +450,10 @@
       "link": "",
       "metric": {
         "stars": 523,
-        "total": 1974
+        "total": 1983
       },
       "heat": 0.2,
-      "publishedAt": "2026-12-17T06:47:47.416Z"
+      "publishedAt": "2026-12-17T07:17:59.925Z"
     },
     {
       "id": "hn:50925298",
@@ -466,10 +466,10 @@
       "url": "https://news.ycombinator.com/item?id=50925298",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "metric": {
-        "up": 283,
+        "up": 287,
         "comments": 111
       },
-      "heat": 0.189,
+      "heat": 0.187,
       "publishedAt": "2026-12-16T20:07:25.000Z"
     },
     {
@@ -520,8 +520,25 @@
         "up": 219,
         "comments": 88
       },
-      "heat": 0.148,
+      "heat": 0.145,
       "publishedAt": "2026-12-16T16:53:55.000Z"
+    },
+    {
+      "id": "hf:paper:2612.26709",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "titleZh": "AuraWorld：通过代码自我演进生成真实物理世界的代理框架",
+      "why": "研究者提出一种通过 AI 代理编写代码并结合视频生成模型，实现自我演进式世界模型构建的新方案。",
+      "url": "https://huggingface.co/papers/2612.26709",
+      "link": "",
+      "metric": {
+        "up": 10,
+        "comments": 1
+      },
+      "heat": 0.141,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.24502",
@@ -537,25 +554,8 @@
         "up": 10,
         "comments": 2
       },
-      "heat": 0.142,
+      "heat": 0.141,
       "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "SteelmanLabs/Dexter-1-0.8B（robotics）",
-      "titleZh": "机器人控制模型 Dexter-1-0.8B",
-      "why": "专注于机器人控制的轻量化模型，在 Hugging Face 上热度极高。",
-      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-      "link": "",
-      "metric": {
-        "likes": 577,
-        "trend": 369
-      },
-      "heat": 0.131,
-      "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
       "id": "hn:50927560",
@@ -568,28 +568,28 @@
       "url": "https://news.ycombinator.com/item?id=50927560",
       "link": "https://wisdomtable.ai/",
       "metric": {
-        "up": 243,
-        "comments": 51
+        "up": 253,
+        "comments": 54
       },
-      "heat": 0.129,
+      "heat": 0.132,
       "publishedAt": "2026-12-16T23:02:25.000Z"
     },
     {
-      "id": "hf:paper:2612.26709",
+      "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "paper",
-      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-      "titleZh": "AuraWorld：通过代码自我演进生成真实物理世界的代理框架",
-      "why": "研究者提出一种通过 AI 代理编写代码并结合视频生成模型，实现自我演进式世界模型构建的新方案。",
-      "url": "https://huggingface.co/papers/2612.26709",
+      "kind": "model",
+      "title": "SteelmanLabs/Dexter-1-0.8B（robotics）",
+      "titleZh": "机器人控制模型 Dexter-1-0.8B",
+      "why": "专注于机器人控制的轻量化模型，在 Hugging Face 上热度极高。",
+      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "up": 9,
-        "comments": 1
+        "likes": 579,
+        "trend": 371
       },
-      "heat": 0.128,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
+      "heat": 0.131,
+      "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
       "id": "hf:paper:2612.24998",
@@ -605,7 +605,7 @@
         "up": 9,
         "comments": 1
       },
-      "heat": 0.128,
+      "heat": 0.127,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -619,27 +619,10 @@
       "url": "https://www.v2ex.com/t/1265296",
       "link": "",
       "metric": {
-        "comments": 8
+        "comments": 9
       },
-      "heat": 0.105,
+      "heat": 0.118,
       "publishedAt": "2026-12-16T14:12:59.000Z"
-    },
-    {
-      "id": "hn:50922761",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Why I believe Anthropic is not trustworthy",
-      "titleZh": "为什么说 Anthropic 在信任度上存在风险？",
-      "why": "网友发起讨论质疑 Anthropic 的产品透明度及商业策略，引发社区热议。",
-      "url": "https://news.ycombinator.com/item?id=50922761",
-      "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
-      "metric": {
-        "up": 129,
-        "comments": 59
-      },
-      "heat": 0.092,
-      "publishedAt": "2026-12-16T17:29:10.000Z"
     },
     {
       "id": "v2ex:1265425",
@@ -652,10 +635,27 @@
       "url": "https://www.v2ex.com/t/1265425",
       "link": "",
       "metric": {
-        "comments": 6
+        "comments": 8
       },
-      "heat": 0.079,
+      "heat": 0.105,
       "publishedAt": "2026-12-17T05:02:51.000Z"
+    },
+    {
+      "id": "hn:50922761",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Why I believe Anthropic is not trustworthy",
+      "titleZh": "为什么说 Anthropic 在信任度上存在风险？",
+      "why": "网友发起讨论质疑 Anthropic 的产品透明度及商业策略，引发社区热议。",
+      "url": "https://news.ycombinator.com/item?id=50922761",
+      "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "metric": {
+        "up": 131,
+        "comments": 59
+      },
+      "heat": 0.091,
+      "publishedAt": "2026-12-16T17:29:10.000Z"
     },
     {
       "id": "github:jamwithai/production-agentic-rag-course",
@@ -669,10 +669,10 @@
       "link": "",
       "metric": {
         "stars": 173,
-        "total": 11034
+        "total": 11048
       },
       "heat": 0.066,
-      "publishedAt": "2026-12-17T06:47:47.416Z"
+      "publishedAt": "2026-12-17T07:17:59.925Z"
     },
     {
       "id": "v2ex:1265304",
