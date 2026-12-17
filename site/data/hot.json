@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:47:48.092Z",
+  "updatedAt": "2026-12-17T04:17:38.593Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 44
+      "count": 46
     }
   },
   "items": [
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 2614,
-        "total": 18136
+        "total": 18159
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T03:47:48.092Z"
+      "publishedAt": "2026-12-17T04:17:38.593Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -47,8 +47,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3312,
-        "trend": 2790
+        "likes": 3315,
+        "trend": 2791
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,43 +81,10 @@
       "link": "",
       "metric": {
         "stars": 2118,
-        "total": 108806
+        "total": 108834
       },
       "heat": 0.81,
-      "publishedAt": "2026-12-17T03:47:48.092Z"
-    },
-    {
-      "id": "v2ex:1265332",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "chatgpt 的 plus 用户今早重置了",
-      "titleZh": "ChatGPT Plus 用户额度重置",
-      "why": "用户反馈 ChatGPT Plus 账号额度在今早出现重置情况。",
-      "url": "https://www.v2ex.com/t/1265332",
-      "link": "",
-      "metric": {
-        "comments": 56
-      },
-      "heat": 0.657,
-      "publishedAt": "2026-12-17T00:37:36.000Z"
-    },
-    {
-      "id": "hn:50921547",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Titanium",
-      "titleZh": "Gemini Titanium新模型热议",
-      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
-      "url": "https://news.ycombinator.com/item?id=50921547",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "metric": {
-        "up": 657,
-        "comments": 307
-      },
-      "heat": 0.593,
-      "publishedAt": "2026-12-16T16:03:28.000Z"
+      "publishedAt": "2026-12-17T04:17:38.593Z"
     },
     {
       "id": "hf:paper:2612.11004",
@@ -137,21 +104,21 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
-      "id": "hn:50917761",
+      "id": "hn:50921547",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "titleZh": "十年过去，AI 在解析完整 CT 报告时准确率仍不理想",
-      "why": "研究显示AI在处理复杂的医疗影像报告时仍难以完全取代医生。",
-      "url": "https://news.ycombinator.com/item?id=50917761",
-      "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "title": "Gemini Titanium",
+      "titleZh": "Gemini Titanium新模型热议",
+      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
+      "url": "https://news.ycombinator.com/item?id=50921547",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 561,
-        "comments": 339
+        "up": 662,
+        "comments": 308
       },
-      "heat": 0.578,
-      "publishedAt": "2026-12-16T11:02:32.000Z"
+      "heat": 0.571,
+      "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -164,28 +131,44 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10197,
-        "trend": 1582
+        "likes": 10204,
+        "trend": 1580
       },
-      "heat": 0.567,
+      "heat": 0.566,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
-      "id": "hn:50921788",
+      "id": "hn:50917761",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "titleZh": "Allstate 遭 AI 工具持续自动化攻击",
-      "why": "讨论大规模自动化 AI 工具如何被用于针对保险公司的潜在欺诈与攻击。",
-      "url": "https://news.ycombinator.com/item?id=50921788",
-      "link": "https://www.allstate.com/serviceupdate",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "titleZh": "十年过去，AI 在解析完整 CT 报告时准确率仍不理想",
+      "why": "研究显示AI在处理复杂的医疗影像报告时仍难以完全取代医生。",
+      "url": "https://news.ycombinator.com/item?id=50917761",
+      "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "metric": {
-        "up": 445,
-        "comments": 342
+        "up": 561,
+        "comments": 340
       },
-      "heat": 0.527,
-      "publishedAt": "2026-12-16T16:22:03.000Z"
+      "heat": 0.554,
+      "publishedAt": "2026-12-16T11:02:32.000Z"
+    },
+    {
+      "id": "v2ex:1265332",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "chatgpt 的 plus 用户今早重置了",
+      "titleZh": "ChatGPT Plus 用户额度重置",
+      "why": "用户反馈 ChatGPT Plus 账号额度在今早出现重置情况。",
+      "url": "https://www.v2ex.com/t/1265332",
+      "link": "",
+      "metric": {
+        "comments": 57
+      },
+      "heat": 0.528,
+      "publishedAt": "2026-12-17T00:37:36.000Z"
     },
     {
       "id": "hf:paper:2612.24800",
@@ -205,6 +188,23 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
+      "id": "hn:50921788",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "titleZh": "Allstate 遭 AI 工具持续自动化攻击",
+      "why": "讨论大规模自动化 AI 工具如何被用于针对保险公司的潜在欺诈与攻击。",
+      "url": "https://news.ycombinator.com/item?id=50921788",
+      "link": "https://www.allstate.com/serviceupdate",
+      "metric": {
+        "up": 453,
+        "comments": 343
+      },
+      "heat": 0.509,
+      "publishedAt": "2026-12-16T16:22:03.000Z"
+    },
+    {
       "id": "github:mattpocock/skills",
       "src": "github",
       "source": "GitHub 趋势",
@@ -216,10 +216,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349811
+        "total": 349834
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-17T03:47:48.092Z"
+      "publishedAt": "2026-12-17T04:17:38.593Z"
     },
     {
       "id": "hn:50921426",
@@ -232,10 +232,10 @@
       "url": "https://news.ycombinator.com/item?id=50921426",
       "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "metric": {
-        "up": 569,
+        "up": 572,
         "comments": 226
       },
-      "heat": 0.477,
+      "heat": 0.457,
       "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
@@ -283,10 +283,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 71497
+        "total": 71524
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-17T03:47:48.092Z"
+      "publishedAt": "2026-12-17T04:17:38.593Z"
     },
     {
       "id": "v2ex:1265240",
@@ -299,27 +299,10 @@
       "url": "https://www.v2ex.com/t/1265240",
       "link": "",
       "metric": {
-        "comments": 30
+        "comments": 31
       },
-      "heat": 0.278,
+      "heat": 0.287,
       "publishedAt": "2026-12-16T09:19:47.000Z"
-    },
-    {
-      "id": "hn:50921838",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "titleZh": "这款热水器内置两张 RTX 4090 显卡",
-      "why": "网友热议这款售价 799 美元的热水器，将加热功能与 AI 计算结合的设计极具争议。",
-      "url": "https://news.ycombinator.com/item?id=50921838",
-      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "metric": {
-        "up": 199,
-        "comments": 192
-      },
-      "heat": 0.272,
-      "publishedAt": "2026-12-16T16:24:50.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -332,11 +315,28 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 991,
-        "trend": 734
+        "likes": 993,
+        "trend": 736
       },
-      "heat": 0.263,
+      "heat": 0.264,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hn:50921838",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "titleZh": "这款热水器内置两张 RTX 4090 显卡",
+      "why": "网友热议这款售价 799 美元的热水器，将加热功能与 AI 计算结合的设计极具争议。",
+      "url": "https://news.ycombinator.com/item?id=50921838",
+      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "metric": {
+        "up": 201,
+        "comments": 192
+      },
+      "heat": 0.261,
+      "publishedAt": "2026-12-16T16:24:50.000Z"
     },
     {
       "id": "github:openai/plugins",
@@ -350,10 +350,10 @@
       "link": "",
       "metric": {
         "stars": 620,
-        "total": 10281
+        "total": 10309
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-17T03:47:48.092Z"
+      "publishedAt": "2026-12-17T04:17:38.593Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -366,10 +366,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1314,
-        "trend": 650
+        "likes": 1316,
+        "trend": 641
       },
-      "heat": 0.233,
+      "heat": 0.23,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -400,11 +400,27 @@
       "url": "https://news.ycombinator.com/item?id=50925298",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "metric": {
-        "up": 250,
-        "comments": 102
+        "up": 260,
+        "comments": 103
       },
-      "heat": 0.212,
+      "heat": 0.208,
       "publishedAt": "2026-12-16T20:07:25.000Z"
+    },
+    {
+      "id": "v2ex:1265132",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "今天 Plus 5 小时 6.3Astra 额度大概是 18 刀",
+      "titleZh": "实测 Gemini 1.5 Pro 的 API 成本",
+      "why": "网友分享使用 Gemini 1.5 Pro 进行长文本任务的实际 API 消费情况。",
+      "url": "https://www.v2ex.com/t/1265132",
+      "link": "",
+      "metric": {
+        "comments": 22
+      },
+      "heat": 0.204,
+      "publishedAt": "2026-12-16T04:38:21.000Z"
     },
     {
       "id": "github:zaneris/passenger",
@@ -418,26 +434,10 @@
       "link": "",
       "metric": {
         "stars": 523,
-        "total": 1935
+        "total": 1940
       },
       "heat": 0.2,
-      "publishedAt": "2026-12-17T03:47:48.092Z"
-    },
-    {
-      "id": "v2ex:1265132",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "今天 Plus 5 小时 6.3Astra 额度大概是 18 刀",
-      "titleZh": "实测 Gemini 1.5 Pro 的 API 成本",
-      "why": "网友分享使用 Gemini 1.5 Pro 进行长文本任务的实际 API 消费情况。",
-      "url": "https://www.v2ex.com/t/1265132",
-      "link": "",
-      "metric": {
-        "comments": 21
-      },
-      "heat": 0.194,
-      "publishedAt": "2026-12-16T04:38:21.000Z"
+      "publishedAt": "2026-12-17T04:17:38.593Z"
     },
     {
       "id": "hf:paper:2612.24835",
@@ -473,23 +473,6 @@
       "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
-      "id": "hn:50922254",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "titleZh": "DeepSeek Flash 在编码基准测试中超越 Sonnet 和 GPT-6",
-      "why": "网友热议 DeepSeek Flash 模型在编程任务中的性能表现超越了主流竞品。",
-      "url": "https://news.ycombinator.com/item?id=50922254",
-      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "metric": {
-        "up": 214,
-        "comments": 88
-      },
-      "heat": 0.182,
-      "publishedAt": "2026-12-16T16:53:55.000Z"
-    },
-    {
       "id": "v2ex:1265236",
       "src": "v2ex",
       "source": "V2EX",
@@ -504,6 +487,23 @@
       },
       "heat": 0.176,
       "publishedAt": "2026-12-16T09:12:58.000Z"
+    },
+    {
+      "id": "hn:50922254",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "titleZh": "DeepSeek Flash 在编码基准测试中超越 Sonnet 和 GPT-6",
+      "why": "网友热议 DeepSeek Flash 模型在编程任务中的性能表现超越了主流竞品。",
+      "url": "https://news.ycombinator.com/item?id=50922254",
+      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "metric": {
+        "up": 214,
+        "comments": 88
+      },
+      "heat": 0.174,
+      "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -521,6 +521,40 @@
       },
       "heat": 0.165,
       "publishedAt": "2026-12-07T18:55:29.000Z"
+    },
+    {
+      "id": "hf:paper:2612.26190",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+      "titleZh": "VideoFoundry：视频数据收集与标注的自动演进代理引擎",
+      "why": "利用智能体自动处理视频标注，解决大模型训练中数据获取昂贵且耗时的难题。",
+      "url": "https://huggingface.co/papers/2612.26190",
+      "link": "",
+      "metric": {
+        "up": 10,
+        "comments": 1
+      },
+      "heat": 0.143,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.26079",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+      "titleZh": "Toy Challenge：评估视觉智能体的基础物理交互能力",
+      "why": "研究指出当前视觉模型虽擅长数学代码，但在基础物理交互能力上仍远落后于人类。",
+      "url": "https://huggingface.co/papers/2612.26079",
+      "link": "",
+      "metric": {
+        "up": 10,
+        "comments": 1
+      },
+      "heat": 0.143,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.24502",
@@ -574,38 +608,21 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
-      "id": "hf:model:Nanbeige/Nanbeige4.3-3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Nanbeige/Nanbeige4.3-3B（text-generation）",
-      "titleZh": "Nanbeige4.3-3B 语言模型",
-      "why": "近期 Hugging Face 上的热门轻量级文本生成模型。",
-      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-      "link": "",
+      "id": "hn:50927560",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "titleZh": "80岁老人用Claude打造“智慧游乐场”",
+      "why": "非程序员背景的老人用Claude在iPad上开发应用，引发对AI降低编程门槛的讨论。",
+      "url": "https://news.ycombinator.com/item?id=50927560",
+      "link": "https://wisdomtable.ai/",
       "metric": {
-        "likes": 1662,
-        "trend": 354
+        "up": 181,
+        "comments": 43
       },
-      "heat": 0.127,
-      "publishedAt": "2026-12-08T01:40:01.000Z"
-    },
-    {
-      "id": "hf:model:thinkingmachines/Inkling-2-Mini-Base",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "thinkingmachines/Inkling-2-Mini-Base（image-text-to-text）",
-      "titleZh": "Inkling-2-Mini-Base 多模态模型",
-      "why": "Thinking Machines 推出的轻量级图文处理模型。",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
-      "link": "",
-      "metric": {
-        "likes": 505,
-        "trend": 336
-      },
-      "heat": 0.12,
-      "publishedAt": "2026-12-09T21:59:57.000Z"
+      "heat": 0.119,
+      "publishedAt": "2026-12-16T23:02:25.000Z"
     },
     {
       "id": "hn:50922761",
@@ -618,10 +635,10 @@
       "url": "https://news.ycombinator.com/item?id=50922761",
       "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
       "metric": {
-        "up": 126,
-        "comments": 58
+        "up": 127,
+        "comments": 59
       },
-      "heat": 0.113,
+      "heat": 0.109,
       "publishedAt": "2026-12-16T17:29:10.000Z"
     },
     {
@@ -638,25 +655,24 @@
         "up": 115,
         "comments": 63
       },
-      "heat": 0.113,
+      "heat": 0.108,
       "publishedAt": "2026-12-16T09:15:56.000Z"
     },
     {
-      "id": "hn:50927560",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1265296",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "titleZh": "80岁老人用Claude打造“智慧游乐场”",
-      "why": "非程序员背景的老人用Claude在iPad上开发应用，引发对AI降低编程门槛的讨论。",
-      "url": "https://news.ycombinator.com/item?id=50927560",
-      "link": "https://wisdomtable.ai/",
+      "title": "ChatGPT 和 Codex 额度合并，有受益人吗？",
+      "titleZh": "ChatGPT与Codex额度合并引发社区热议",
+      "why": "用户讨论OpenAI调整额度策略的影响，对合并后的使用体验褒贬不一。",
+      "url": "https://www.v2ex.com/t/1265296",
+      "link": "",
       "metric": {
-        "up": 162,
-        "comments": 35
+        "comments": 8
       },
-      "heat": 0.108,
-      "publishedAt": "2026-12-16T23:02:25.000Z"
+      "heat": 0.074,
+      "publishedAt": "2026-12-16T14:12:59.000Z"
     },
     {
       "id": "github:jamwithai/production-agentic-rag-course",
@@ -670,26 +686,10 @@
       "link": "",
       "metric": {
         "stars": 173,
-        "total": 10980
+        "total": 10986
       },
       "heat": 0.066,
-      "publishedAt": "2026-12-17T03:47:48.092Z"
-    },
-    {
-      "id": "v2ex:1265296",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "ChatGPT 和 Codex 额度合并，有受益人吗？",
-      "titleZh": "ChatGPT与Codex额度合并引发社区热议",
-      "why": "用户讨论OpenAI调整额度策略的影响，对合并后的使用体验褒贬不一。",
-      "url": "https://www.v2ex.com/t/1265296",
-      "link": "",
-      "metric": {
-        "comments": 7
-      },
-      "heat": 0.065,
-      "publishedAt": "2026-12-16T14:12:59.000Z"
+      "publishedAt": "2026-12-17T04:17:38.593Z"
     }
   ],
   "homeCount": 5
