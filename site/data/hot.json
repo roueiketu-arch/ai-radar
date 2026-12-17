@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T18:17:47.207Z",
+  "updatedAt": "2026-12-17T18:47:41.042Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 14
+      "count": 17
     },
     "v2ex": {
       "ok": true,
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1432,
-        "total": 18909
+        "total": 18942
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T18:17:47.207Z"
+      "publishedAt": "2026-12-17T18:47:41.042Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3512,
-        "trend": 2934
+        "likes": 3517,
+        "trend": 2939
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 1341,
-        "total": 350621
+        "total": 350643
       },
       "heat": 0.936,
-      "publishedAt": "2026-12-17T18:17:47.207Z"
+      "publishedAt": "2026-12-17T18:47:41.042Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1270,
-        "total": 72253
+        "total": 72270
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-17T18:17:47.207Z"
+      "publishedAt": "2026-12-17T18:47:41.042Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1238,
-        "total": 11030
+        "total": 11042
       },
       "heat": 0.865,
-      "publishedAt": "2026-12-17T18:17:47.207Z"
+      "publishedAt": "2026-12-17T18:47:41.042Z"
     },
     {
       "id": "v2ex:1265454",
@@ -150,7 +150,7 @@
         "up": 53,
         "comments": 1
       },
-      "heat": 0.723,
+      "heat": 0.721,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -183,7 +183,7 @@
         "up": 41,
         "comments": 2
       },
-      "heat": 0.559,
+      "heat": 0.558,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -200,7 +200,7 @@
         "up": 38,
         "comments": 1
       },
-      "heat": 0.518,
+      "heat": 0.517,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -214,10 +214,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10342,
+        "likes": 10350,
         "trend": 1515
       },
-      "heat": 0.516,
+      "heat": 0.515,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -251,7 +251,7 @@
         "up": 31,
         "comments": 1
       },
-      "heat": 0.423,
+      "heat": 0.422,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -266,10 +266,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 339643
+        "total": 339655
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-17T18:17:47.207Z"
+      "publishedAt": "2026-12-17T18:47:41.042Z"
     },
     {
       "id": "v2ex:1265213",
@@ -298,10 +298,10 @@
       "url": "https://news.ycombinator.com/item?id=50933107",
       "link": "",
       "metric": {
-        "up": 563,
-        "comments": 278
+        "up": 582,
+        "comments": 287
       },
-      "heat": 0.338,
+      "heat": 0.349,
       "publishedAt": "2026-12-17T09:18:12.000Z"
     },
     {
@@ -332,10 +332,10 @@
       "link": "",
       "metric": {
         "stars": 388,
-        "total": 2106
+        "total": 2113
       },
       "heat": 0.271,
-      "publishedAt": "2026-12-17T18:17:47.207Z"
+      "publishedAt": "2026-12-17T18:47:41.042Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -348,8 +348,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1051,
-        "trend": 787
+        "likes": 1052,
+        "trend": 788
       },
       "heat": 0.268,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -370,6 +370,23 @@
       },
       "heat": 0.245,
       "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.25636",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+      "titleZh": "Apriel Agent Preview：高效的企业级智能体训练方案",
+      "why": "基于 Gemma 打造，展示了如何在有限算力预算下提升智能体的企业应用性能。",
+      "url": "https://huggingface.co/papers/2612.25636",
+      "link": "",
+      "metric": {
+        "up": 17,
+        "comments": 1
+      },
+      "heat": 0.231,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "v2ex:1265143",
@@ -415,10 +432,10 @@
       "url": "https://news.ycombinator.com/item?id=50927560",
       "link": "https://wisdomtable.ai/",
       "metric": {
-        "up": 451,
-        "comments": 130
+        "up": 454,
+        "comments": 131
       },
-      "heat": 0.215,
+      "heat": 0.216,
       "publishedAt": "2026-12-16T23:02:25.000Z"
     },
     {
@@ -464,28 +481,11 @@
       "url": "https://news.ycombinator.com/item?id=50925298",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "metric": {
-        "up": 352,
+        "up": 353,
         "comments": 139
       },
-      "heat": 0.191,
+      "heat": 0.19,
       "publishedAt": "2026-12-16T20:07:25.000Z"
-    },
-    {
-      "id": "hf:paper:2612.25636",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
-      "titleZh": "Apriel Agent Preview：高效的企业级智能体训练方案",
-      "why": "基于 Gemma 打造，展示了如何在有限算力预算下提升智能体的企业应用性能。",
-      "url": "https://huggingface.co/papers/2612.25636",
-      "link": "",
-      "metric": {
-        "up": 14,
-        "comments": 1
-      },
-      "heat": 0.191,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.26249",
@@ -516,10 +516,10 @@
       "link": "",
       "metric": {
         "stars": 242,
-        "total": 5832
+        "total": 5839
       },
       "heat": 0.169,
-      "publishedAt": "2026-12-17T18:17:47.207Z"
+      "publishedAt": "2026-12-17T18:47:41.042Z"
     },
     {
       "id": "hf:paper:2612.27220",
@@ -535,7 +535,7 @@
         "up": 12,
         "comments": 1
       },
-      "heat": 0.164,
+      "heat": 0.163,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -566,10 +566,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1332,
-        "trend": 464
+        "likes": 1333,
+        "trend": 461
       },
-      "heat": 0.158,
+      "heat": 0.157,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -589,21 +589,21 @@
       "publishedAt": "2026-12-17T08:46:30.000Z"
     },
     {
-      "id": "hn:50937919",
+      "id": "hn:50938539",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Mistral 5 Flash and Nano",
-      "titleZh": "Mistral 发布 5 Flash 和 Nano 系列小模型",
-      "why": "社区热议 Mistral 新模型在轻量化部署上的性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50937919",
-      "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "titleZh": "因疑似违规使用 Gemini，谷歌封禁整个 GCP 项目",
+      "why": "用户反馈因触犯 Gemini 使用条款导致 GCP 项目被强制停用，引发争议。",
+      "url": "https://news.ycombinator.com/item?id=50938539",
+      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
       "metric": {
-        "up": 264,
-        "comments": 84
+        "up": 239,
+        "comments": 110
       },
-      "heat": 0.131,
-      "publishedAt": "2026-12-17T16:05:10.000Z"
+      "heat": 0.139,
+      "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
       "id": "v2ex:1265530",
@@ -638,38 +638,21 @@
       "publishedAt": "2026-12-17T05:02:51.000Z"
     },
     {
-      "id": "hn:50938539",
+      "id": "hn:50937919",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "titleZh": "因疑似违规使用 Gemini，谷歌封禁整个 GCP 项目",
-      "why": "用户反馈因触犯 Gemini 使用条款导致 GCP 项目被强制停用，引发争议。",
-      "url": "https://news.ycombinator.com/item?id=50938539",
-      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "title": "Mistral 5 Flash and Nano",
+      "titleZh": "Mistral 发布 5 Flash 和 Nano 系列小模型",
+      "why": "社区热议 Mistral 新模型在轻量化部署上的性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50937919",
+      "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
       "metric": {
-        "up": 143,
-        "comments": 64
+        "up": 299,
+        "comments": 9
       },
-      "heat": 0.082,
-      "publishedAt": "2026-12-17T16:45:43.000Z"
-    },
-    {
-      "id": "hn:50935626",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "titleZh": "如果AI取代了人类所有工作，大家每天该做什么？",
-      "why": "AI对就业市场的潜在冲击引发了关于人类未来生活与意义的深入讨论。",
-      "url": "https://news.ycombinator.com/item?id=50935626",
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "metric": {
-        "up": 38,
-        "comments": 86
-      },
-      "heat": 0.064,
-      "publishedAt": "2026-12-17T13:40:46.000Z"
+      "heat": 0.096,
+      "publishedAt": "2026-12-17T16:05:10.000Z"
     },
     {
       "id": "hn:50938868",
@@ -682,11 +665,28 @@
       "url": "https://news.ycombinator.com/item?id=50938868",
       "link": "https://www.anthropic.com/conjectures",
       "metric": {
-        "up": 116,
-        "comments": 44
+        "up": 168,
+        "comments": 71
       },
-      "heat": 0.062,
+      "heat": 0.094,
       "publishedAt": "2026-12-17T17:05:34.000Z"
+    },
+    {
+      "id": "hn:50935626",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "titleZh": "如果AI取代了人类所有工作，大家每天该做什么？",
+      "why": "AI对就业市场的潜在冲击引发了关于人类未来生活与意义的深入讨论。",
+      "url": "https://news.ycombinator.com/item?id=50935626",
+      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "metric": {
+        "up": 39,
+        "comments": 89
+      },
+      "heat": 0.065,
+      "publishedAt": "2026-12-17T13:40:46.000Z"
     }
   ],
   "homeCount": 5

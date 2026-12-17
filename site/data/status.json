@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:17:47.207Z",
+  "updatedAt": "2026-12-17T18:47:41.042Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
@@ -73,14 +73,14 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-17T18:17:47.207Z"
+      "fetchedAt": "2026-12-17T18:47:41.042Z"
     },
     "Google": {
       "name": "Google（Gemini）",
       "page": "https://aistudio.google.com/status",
       "items": [],
       "filtered": true,
-      "fetchedAt": "2026-12-17T18:17:47.207Z"
+      "fetchedAt": "2026-12-17T18:47:41.042Z"
     },
     "OpenAI": {
       "name": "OpenAI 状态页",
@@ -89,8 +89,8 @@
         {
           "title": "Elevated errors with ChatGPT conversations",
           "url": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
-          "publishedAt": "2026-12-17T17:08:10.000Z",
-          "resolved": false
+          "publishedAt": "2026-12-17T18:25:41.000Z",
+          "resolved": true
         },
         {
           "title": "Some private plugin skills may not load in ChatGPT",
@@ -238,7 +238,7 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-17T18:17:47.207Z"
+      "fetchedAt": "2026-12-17T18:47:41.042Z"
     }
   }
 }
