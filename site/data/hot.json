@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T03:17:38.699Z",
+  "updatedAt": "2026-12-17T03:47:48.092Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 20
+      "count": 19
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 43
+      "count": 44
     }
   },
   "items": [
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 2614,
-        "total": 18104
+        "total": 18136
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T03:17:38.699Z"
+      "publishedAt": "2026-12-17T03:47:48.092Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -47,8 +47,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3306,
-        "trend": 2786
+        "likes": 3312,
+        "trend": 2790
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -64,9 +64,9 @@
       "url": "https://www.v2ex.com/t/1265152",
       "link": "",
       "metric": {
-        "comments": 76
+        "comments": 79
       },
-      "heat": 0.85,
+      "heat": 0.87,
       "publishedAt": "2026-12-16T06:02:47.000Z"
     },
     {
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 2118,
-        "total": 108760
+        "total": 108806
       },
       "heat": 0.81,
-      "publishedAt": "2026-12-17T03:17:38.699Z"
+      "publishedAt": "2026-12-17T03:47:48.092Z"
     },
     {
       "id": "v2ex:1265332",
@@ -97,9 +97,9 @@
       "url": "https://www.v2ex.com/t/1265332",
       "link": "",
       "metric": {
-        "comments": 54
+        "comments": 56
       },
-      "heat": 0.645,
+      "heat": 0.657,
       "publishedAt": "2026-12-17T00:37:36.000Z"
     },
     {
@@ -113,28 +113,11 @@
       "url": "https://news.ycombinator.com/item?id=50921547",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 651,
+        "up": 657,
         "comments": 307
       },
-      "heat": 0.623,
+      "heat": 0.593,
       "publishedAt": "2026-12-16T16:03:28.000Z"
-    },
-    {
-      "id": "hn:50917761",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "titleZh": "十年过去，AI 在解析完整 CT 报告时准确率仍不理想",
-      "why": "研究显示AI在处理复杂的医疗影像报告时仍难以完全取代医生。",
-      "url": "https://news.ycombinator.com/item?id=50917761",
-      "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "metric": {
-        "up": 560,
-        "comments": 339
-      },
-      "heat": 0.61,
-      "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
       "id": "hf:paper:2612.11004",
@@ -150,8 +133,25 @@
         "up": 41,
         "comments": 2
       },
-      "heat": 0.589,
+      "heat": 0.588,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50917761",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "titleZh": "十年过去，AI 在解析完整 CT 报告时准确率仍不理想",
+      "why": "研究显示AI在处理复杂的医疗影像报告时仍难以完全取代医生。",
+      "url": "https://news.ycombinator.com/item?id=50917761",
+      "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "metric": {
+        "up": 561,
+        "comments": 339
+      },
+      "heat": 0.578,
+      "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -164,8 +164,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10193,
-        "trend": 1581
+        "likes": 10197,
+        "trend": 1582
       },
       "heat": 0.567,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -181,28 +181,11 @@
       "url": "https://news.ycombinator.com/item?id=50921788",
       "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 436,
-        "comments": 336
+        "up": 445,
+        "comments": 342
       },
-      "heat": 0.546,
+      "heat": 0.527,
       "publishedAt": "2026-12-16T16:22:03.000Z"
-    },
-    {
-      "id": "hn:50914441",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "titleZh": "AI攻击工具正在加速暴露技术债",
-      "why": "讨论AI辅助开发工具引发的安全性与技术债务遗留问题。",
-      "url": "https://news.ycombinator.com/item?id=50914441",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "metric": {
-        "up": 502,
-        "comments": 288
-      },
-      "heat": 0.531,
-      "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
       "id": "hf:paper:2612.24800",
@@ -218,25 +201,8 @@
         "up": 36,
         "comments": 4
       },
-      "heat": 0.517,
+      "heat": 0.516,
       "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50921426",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
-      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
-      "url": "https://news.ycombinator.com/item?id=50921426",
-      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "metric": {
-        "up": 568,
-        "comments": 226
-      },
-      "heat": 0.502,
-      "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -250,10 +216,27 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349773
+        "total": 349811
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-17T03:17:38.699Z"
+      "publishedAt": "2026-12-17T03:47:48.092Z"
+    },
+    {
+      "id": "hn:50921426",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
+      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
+      "url": "https://news.ycombinator.com/item?id=50921426",
+      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "metric": {
+        "up": 569,
+        "comments": 226
+      },
+      "heat": 0.477,
+      "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
       "id": "hf:paper:2612.23625",
@@ -269,7 +252,7 @@
         "up": 22,
         "comments": 2
       },
-      "heat": 0.316,
+      "heat": 0.315,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -285,7 +268,7 @@
       "metric": {
         "comments": 32
       },
-      "heat": 0.299,
+      "heat": 0.296,
       "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
@@ -300,27 +283,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 71466
+        "total": 71497
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-17T03:17:38.699Z"
-    },
-    {
-      "id": "hn:50921838",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "titleZh": "这款热水器内置两张 RTX 4090 显卡",
-      "why": "网友热议这款售价 799 美元的热水器，将加热功能与 AI 计算结合的设计极具争议。",
-      "url": "https://news.ycombinator.com/item?id=50921838",
-      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "metric": {
-        "up": 198,
-        "comments": 191
-      },
-      "heat": 0.286,
-      "publishedAt": "2026-12-16T16:24:50.000Z"
+      "publishedAt": "2026-12-17T03:47:48.092Z"
     },
     {
       "id": "v2ex:1265240",
@@ -335,8 +301,25 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.28,
+      "heat": 0.278,
       "publishedAt": "2026-12-16T09:19:47.000Z"
+    },
+    {
+      "id": "hn:50921838",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "titleZh": "这款热水器内置两张 RTX 4090 显卡",
+      "why": "网友热议这款售价 799 美元的热水器，将加热功能与 AI 计算结合的设计极具争议。",
+      "url": "https://news.ycombinator.com/item?id=50921838",
+      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "metric": {
+        "up": 199,
+        "comments": 192
+      },
+      "heat": 0.272,
+      "publishedAt": "2026-12-16T16:24:50.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -349,8 +332,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 989,
-        "trend": 732
+        "likes": 991,
+        "trend": 734
       },
       "heat": 0.263,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -367,10 +350,10 @@
       "link": "",
       "metric": {
         "stars": 620,
-        "total": 10251
+        "total": 10281
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-17T03:17:38.699Z"
+      "publishedAt": "2026-12-17T03:47:48.092Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -384,9 +367,9 @@
       "link": "",
       "metric": {
         "likes": 1314,
-        "trend": 658
+        "trend": 650
       },
-      "heat": 0.236,
+      "heat": 0.233,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -403,7 +386,7 @@
         "up": 16,
         "comments": 2
       },
-      "heat": 0.23,
+      "heat": 0.229,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -417,10 +400,10 @@
       "url": "https://news.ycombinator.com/item?id=50925298",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "metric": {
-        "up": 243,
-        "comments": 99
+        "up": 250,
+        "comments": 102
       },
-      "heat": 0.217,
+      "heat": 0.212,
       "publishedAt": "2026-12-16T20:07:25.000Z"
     },
     {
@@ -435,10 +418,10 @@
       "link": "",
       "metric": {
         "stars": 523,
-        "total": 1929
+        "total": 1935
       },
       "heat": 0.2,
-      "publishedAt": "2026-12-17T03:17:38.699Z"
+      "publishedAt": "2026-12-17T03:47:48.092Z"
     },
     {
       "id": "v2ex:1265132",
@@ -453,25 +436,25 @@
       "metric": {
         "comments": 21
       },
-      "heat": 0.196,
+      "heat": 0.194,
       "publishedAt": "2026-12-16T04:38:21.000Z"
     },
     {
-      "id": "hn:50922254",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "titleZh": "DeepSeek Flash 在编码基准测试中超越 Sonnet 和 GPT-6",
-      "why": "网友热议 DeepSeek Flash 模型在编程任务中的性能表现超越了主流竞品。",
-      "url": "https://news.ycombinator.com/item?id=50922254",
-      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "id": "hf:paper:2612.24835",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+      "titleZh": "Anneal：基于单一世界模型的机器人动作控制框架",
+      "why": "通过单一模型从第一人称视频中提取手部动作和相机轨迹，解决机器人操纵训练难题。",
+      "url": "https://huggingface.co/papers/2612.24835",
+      "link": "",
       "metric": {
-        "up": 213,
-        "comments": 88
+        "up": 13,
+        "comments": 2
       },
-      "heat": 0.192,
-      "publishedAt": "2026-12-16T16:53:55.000Z"
+      "heat": 0.186,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "v2ex:1265143",
@@ -486,8 +469,25 @@
       "metric": {
         "comments": 20
       },
-      "heat": 0.187,
+      "heat": 0.185,
       "publishedAt": "2026-12-16T05:42:30.000Z"
+    },
+    {
+      "id": "hn:50922254",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "titleZh": "DeepSeek Flash 在编码基准测试中超越 Sonnet 和 GPT-6",
+      "why": "网友热议 DeepSeek Flash 模型在编程任务中的性能表现超越了主流竞品。",
+      "url": "https://news.ycombinator.com/item?id=50922254",
+      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "metric": {
+        "up": 214,
+        "comments": 88
+      },
+      "heat": 0.182,
+      "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
       "id": "v2ex:1265236",
@@ -502,25 +502,8 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.178,
+      "heat": 0.176,
       "publishedAt": "2026-12-16T09:12:58.000Z"
-    },
-    {
-      "id": "hf:paper:2612.24835",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
-      "titleZh": "Anneal：基于单一世界模型的机器人动作控制框架",
-      "why": "通过单一模型从第一人称视频中提取手部动作和相机轨迹，解决机器人操纵训练难题。",
-      "url": "https://huggingface.co/papers/2612.24835",
-      "link": "",
-      "metric": {
-        "up": 12,
-        "comments": 2
-      },
-      "heat": 0.172,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -553,7 +536,7 @@
         "up": 10,
         "comments": 2
       },
-      "heat": 0.144,
+      "heat": 0.143,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -602,9 +585,9 @@
       "link": "",
       "metric": {
         "likes": 1662,
-        "trend": 356
+        "trend": 354
       },
-      "heat": 0.128,
+      "heat": 0.127,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -621,7 +604,7 @@
         "likes": 505,
         "trend": 336
       },
-      "heat": 0.121,
+      "heat": 0.12,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -638,7 +621,7 @@
         "up": 126,
         "comments": 58
       },
-      "heat": 0.119,
+      "heat": 0.113,
       "publishedAt": "2026-12-16T17:29:10.000Z"
     },
     {
@@ -655,8 +638,25 @@
         "up": 115,
         "comments": 63
       },
-      "heat": 0.119,
+      "heat": 0.113,
       "publishedAt": "2026-12-16T09:15:56.000Z"
+    },
+    {
+      "id": "hn:50927560",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "titleZh": "80岁老人用Claude打造“智慧游乐场”",
+      "why": "非程序员背景的老人用Claude在iPad上开发应用，引发对AI降低编程门槛的讨论。",
+      "url": "https://news.ycombinator.com/item?id=50927560",
+      "link": "https://wisdomtable.ai/",
+      "metric": {
+        "up": 162,
+        "comments": 35
+      },
+      "heat": 0.108,
+      "publishedAt": "2026-12-16T23:02:25.000Z"
     },
     {
       "id": "github:jamwithai/production-agentic-rag-course",
@@ -670,10 +670,10 @@
       "link": "",
       "metric": {
         "stars": 173,
-        "total": 10964
+        "total": 10980
       },
       "heat": 0.066,
-      "publishedAt": "2026-12-17T03:17:38.699Z"
+      "publishedAt": "2026-12-17T03:47:48.092Z"
     },
     {
       "id": "v2ex:1265296",
@@ -686,9 +686,9 @@
       "url": "https://www.v2ex.com/t/1265296",
       "link": "",
       "metric": {
-        "comments": 6
+        "comments": 7
       },
-      "heat": 0.056,
+      "heat": 0.065,
       "publishedAt": "2026-12-16T14:12:59.000Z"
     }
   ],
