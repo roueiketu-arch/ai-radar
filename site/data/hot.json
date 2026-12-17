@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T16:47:45.974Z",
+  "updatedAt": "2026-12-17T17:17:40.490Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 17
+      "count": 15
     },
     "v2ex": {
       "ok": true,
-      "count": 23
+      "count": 24
     },
     "github": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 51
+      "count": 52
     }
   },
   "items": [
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1432,
-        "total": 18829
+        "total": 18865
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T16:47:45.974Z"
+      "publishedAt": "2026-12-17T17:17:40.490Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3486,
-        "trend": 2917
+        "likes": 3490,
+        "trend": 2920
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 1341,
-        "total": 350542
+        "total": 350568
       },
       "heat": 0.936,
-      "publishedAt": "2026-12-17T16:47:45.974Z"
+      "publishedAt": "2026-12-17T17:17:40.490Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1270,
-        "total": 72190
+        "total": 72211
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-17T16:47:45.974Z"
+      "publishedAt": "2026-12-17T17:17:40.490Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1238,
-        "total": 10963
+        "total": 10985
       },
       "heat": 0.865,
-      "publishedAt": "2026-12-17T16:47:45.974Z"
+      "publishedAt": "2026-12-17T17:17:40.490Z"
     },
     {
       "id": "v2ex:1265454",
@@ -131,9 +131,9 @@
       "url": "https://www.v2ex.com/t/1265454",
       "link": "",
       "metric": {
-        "comments": 61
+        "comments": 62
       },
-      "heat": 0.784,
+      "heat": 0.794,
       "publishedAt": "2026-12-17T06:36:18.000Z"
     },
     {
@@ -150,7 +150,7 @@
         "up": 53,
         "comments": 1
       },
-      "heat": 0.727,
+      "heat": 0.726,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -164,9 +164,9 @@
       "url": "https://www.v2ex.com/t/1265380",
       "link": "",
       "metric": {
-        "comments": 51
+        "comments": 52
       },
-      "heat": 0.68,
+      "heat": 0.691,
       "publishedAt": "2026-12-17T02:49:42.000Z"
     },
     {
@@ -187,23 +187,6 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 10321,
-        "trend": 1513
-      },
-      "heat": 0.519,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
       "id": "hf:paper:2612.21769",
       "src": "hf",
       "source": "Hugging Face",
@@ -214,11 +197,28 @@
       "url": "https://huggingface.co/papers/2612.21769",
       "link": "",
       "metric": {
-        "up": 37,
+        "up": 38,
         "comments": 1
       },
-      "heat": 0.507,
+      "heat": 0.521,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 10328,
+        "trend": 1513
+      },
+      "heat": 0.518,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hf:paper:2612.26709",
@@ -234,7 +234,7 @@
         "up": 32,
         "comments": 1
       },
-      "heat": 0.439,
+      "heat": 0.438,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -266,10 +266,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 339601
+        "total": 339616
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-17T16:47:45.974Z"
+      "publishedAt": "2026-12-17T17:17:40.490Z"
     },
     {
       "id": "v2ex:1265213",
@@ -298,10 +298,10 @@
       "url": "https://news.ycombinator.com/item?id=50933107",
       "link": "",
       "metric": {
-        "up": 524,
-        "comments": 251
+        "up": 541,
+        "comments": 266
       },
-      "heat": 0.315,
+      "heat": 0.328,
       "publishedAt": "2026-12-17T09:18:12.000Z"
     },
     {
@@ -316,10 +316,10 @@
       "link": "",
       "metric": {
         "stars": 388,
-        "total": 2090
+        "total": 2098
       },
       "heat": 0.271,
-      "publishedAt": "2026-12-17T16:47:45.974Z"
+      "publishedAt": "2026-12-17T17:17:40.490Z"
     },
     {
       "id": "v2ex:1265493",
@@ -348,10 +348,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1042,
-        "trend": 779
+        "likes": 1046,
+        "trend": 783
       },
-      "heat": 0.267,
+      "heat": 0.268,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -398,10 +398,10 @@
       "url": "https://news.ycombinator.com/item?id=50927560",
       "link": "https://wisdomtable.ai/",
       "metric": {
-        "up": 433,
-        "comments": 122
+        "up": 444,
+        "comments": 124
       },
-      "heat": 0.208,
+      "heat": 0.211,
       "publishedAt": "2026-12-16T23:02:25.000Z"
     },
     {
@@ -434,7 +434,7 @@
         "up": 15,
         "comments": 1
       },
-      "heat": 0.206,
+      "heat": 0.205,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -467,8 +467,25 @@
         "up": 352,
         "comments": 137
       },
-      "heat": 0.192,
+      "heat": 0.191,
       "publishedAt": "2026-12-16T20:07:25.000Z"
+    },
+    {
+      "id": "hf:paper:2612.26249",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+      "titleZh": "Lorikeet：全景摄影、感知与编辑的统一多模态模型",
+      "why": "研究者推出 Lorikeet 模型，旨在直接处理全景图像，解决传统拼接方案中的几何畸变问题。",
+      "url": "https://huggingface.co/papers/2612.26249",
+      "link": "",
+      "metric": {
+        "up": 13,
+        "comments": 1
+      },
+      "heat": 0.178,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "github:google-gemini/gemini-skills",
@@ -482,26 +499,26 @@
       "link": "",
       "metric": {
         "stars": 242,
-        "total": 5794
+        "total": 5815
       },
       "heat": 0.169,
-      "publishedAt": "2026-12-17T16:47:45.974Z"
+      "publishedAt": "2026-12-17T17:17:40.490Z"
     },
     {
-      "id": "hf:paper:2612.26249",
+      "id": "hf:paper:2612.27220",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
-      "titleZh": "Lorikeet：全景摄影、感知与编辑的统一多模态模型",
-      "why": "研究者推出 Lorikeet 模型，旨在直接处理全景图像，解决传统拼接方案中的几何畸变问题。",
-      "url": "https://huggingface.co/papers/2612.26249",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "titleZh": "DeFormer：突破传统限制的音乐源分离模型",
+      "why": "该模型通过潜在空间技术，超越了传统仅能分离人声、鼓、贝斯等四类轨道的限制。",
+      "url": "https://huggingface.co/papers/2612.27220",
       "link": "",
       "metric": {
         "up": 12,
         "comments": 1
       },
-      "heat": 0.165,
+      "heat": 0.164,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -515,8 +532,8 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1329,
-        "trend": 474
+        "likes": 1330,
+        "trend": 472
       },
       "heat": 0.162,
       "publishedAt": "2026-12-01T19:10:20.000Z"
@@ -572,40 +589,6 @@
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
-      "id": "hn:50922254",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "titleZh": "DeepSeek Flash 在编码基准测试中超越 Sonnet 和 GPT-6",
-      "why": "网友热议 DeepSeek Flash 模型在编程任务中的性能表现超越了主流竞品。",
-      "url": "https://news.ycombinator.com/item?id=50922254",
-      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "metric": {
-        "up": 232,
-        "comments": 96
-      },
-      "heat": 0.13,
-      "publishedAt": "2026-12-16T16:53:55.000Z"
-    },
-    {
-      "id": "hf:paper:2612.27220",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "titleZh": "DeFormer：突破传统限制的音乐源分离模型",
-      "why": "该模型通过潜在空间技术，超越了传统仅能分离人声、鼓、贝斯等四类轨道的限制。",
-      "url": "https://huggingface.co/papers/2612.27220",
-      "link": "",
-      "metric": {
-        "up": 9,
-        "comments": 1
-      },
-      "heat": 0.123,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
-    },
-    {
       "id": "v2ex:1265530",
       "src": "v2ex",
       "source": "V2EX",
@@ -651,8 +634,25 @@
         "up": 135,
         "comments": 61
       },
-      "heat": 0.079,
+      "heat": 0.078,
       "publishedAt": "2026-12-16T17:29:10.000Z"
+    },
+    {
+      "id": "hn:50937919",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Mistral 5 Flash and Nano",
+      "titleZh": "Mistral 发布 5 Flash 和 Nano 系列小模型",
+      "why": "社区热议 Mistral 新模型在轻量化部署上的性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50937919",
+      "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "metric": {
+        "up": 147,
+        "comments": 44
+      },
+      "heat": 0.072,
+      "publishedAt": "2026-12-17T16:05:10.000Z"
     },
     {
       "id": "hn:50935626",
@@ -665,10 +665,10 @@
       "url": "https://news.ycombinator.com/item?id=50935626",
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "metric": {
-        "up": 35,
-        "comments": 76
+        "up": 36,
+        "comments": 80
       },
-      "heat": 0.057,
+      "heat": 0.06,
       "publishedAt": "2026-12-17T13:40:46.000Z"
     },
     {

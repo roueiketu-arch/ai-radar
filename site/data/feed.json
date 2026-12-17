@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "status:011b9f3bed47",
+      "source": "status-openai",
+      "sourceName": "OpenAI 状态页",
+      "vendor": "OpenAI",
+      "category": "status",
+      "title": "ChatGPT 对话出现错误增加",
+      "summary": "OpenAI 官方状态页显示，ChatGPT 目前出现了错误率上升的问题。该故障正在处理中，可能影响部分用户的对话功能正常使用。",
+      "originalTitle": "Elevated errors with ChatGPT conversations",
+      "url": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+      "publishedAt": "2026-12-17T17:08:10.000Z",
+      "importance": 2,
+      "community": false
+    },
+    {
       "id": "google-dev-blog:eefcfcb858ef",
       "source": "google-dev-blog",
       "sourceName": "Google Developers Blog",
@@ -102,6 +116,21 @@
       "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
       "publishedAt": "2026-12-16T17:47:39.460Z",
       "importance": 4,
+      "community": false,
+      "dd": 1
+    },
+    {
+      "id": "google-ai-blog:68b223ca4c39",
+      "source": "google-ai-blog",
+      "sourceName": "Google AI Blog",
+      "vendor": "Google",
+      "category": "model",
+      "title": "发布生物医学专用模型 EmbeddingGemma",
+      "summary": "Google DeepMind 发布了开源、轻量化的 EmbeddingGemma for Biomedicine 模型。该模型专门针对生物医学领域设计，可将医学图像、临床文本和单细胞基因数据映射到统一空间，支持本地部署，助力隐私友好的医疗 AI 开发与 RAG 工作流。",
+      "originalTitle": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "importance": 3,
       "community": false,
       "dd": 1
     },
@@ -4860,9 +4889,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-17T16:17:44.645Z",
+  "updatedAt": "2026-12-17T17:17:40.490Z",
   "schema": 2,
   "since": "2026-10-18T16:00:00.000Z",
   "days": 60,
-  "total": 1024
+  "total": 1026
 }
