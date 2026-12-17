@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T00:47:43.082Z",
+  "updatedAt": "2026-12-17T01:17:46.155Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 22
+      "count": 21
     },
     "v2ex": {
       "ok": true,
-      "count": 23
+      "count": 24
     },
     "github": {
       "ok": true,
@@ -20,23 +20,6 @@
   },
   "items": [
     {
-      "id": "hn:50917761",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "titleZh": "十年过去，AI 在解析完整 CT 报告时准确率仍不理想",
-      "why": "研究显示AI在处理复杂的医疗影像报告时仍难以完全取代医生。",
-      "url": "https://news.ycombinator.com/item?id=50917761",
-      "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "metric": {
-        "up": 559,
-        "comments": 336
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-16T11:02:32.000Z"
-    },
-    {
       "id": "github:bittersecurity/decepticon",
       "src": "github",
       "source": "GitHub 趋势",
@@ -48,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 2614,
-        "total": 17938
+        "total": 17966
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T00:47:43.082Z"
+      "publishedAt": "2026-12-17T01:17:46.155Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +47,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3267,
-        "trend": 2760
+        "likes": 3279,
+        "trend": 2767
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,11 +64,28 @@
       "url": "https://news.ycombinator.com/item?id=50921547",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 629,
-        "comments": 300
+        "up": 631,
+        "comments": 301
       },
-      "heat": 0.998,
+      "heat": 0.956,
       "publishedAt": "2026-12-16T16:03:28.000Z"
+    },
+    {
+      "id": "hn:50917761",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "titleZh": "十年过去，AI 在解析完整 CT 报告时准确率仍不理想",
+      "why": "研究显示AI在处理复杂的医疗影像报告时仍难以完全取代医生。",
+      "url": "https://news.ycombinator.com/item?id=50917761",
+      "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "metric": {
+        "up": 559,
+        "comments": 336
+      },
+      "heat": 0.954,
+      "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
       "id": "hn:50914441",
@@ -101,7 +101,7 @@
         "up": 500,
         "comments": 288
       },
-      "heat": 0.874,
+      "heat": 0.834,
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
@@ -115,28 +115,11 @@
       "url": "https://news.ycombinator.com/item?id=50921788",
       "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 413,
-        "comments": 314
+        "up": 416,
+        "comments": 320
       },
-      "heat": 0.846,
+      "heat": 0.819,
       "publishedAt": "2026-12-16T16:22:03.000Z"
-    },
-    {
-      "id": "hn:50921426",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
-      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
-      "url": "https://news.ycombinator.com/item?id=50921426",
-      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "metric": {
-        "up": 553,
-        "comments": 222
-      },
-      "heat": 0.81,
-      "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
       "id": "github:heygen-com/hyperframes",
@@ -150,10 +133,43 @@
       "link": "",
       "metric": {
         "stars": 2118,
-        "total": 108561
+        "total": 108596
       },
       "heat": 0.81,
-      "publishedAt": "2026-12-17T00:47:43.082Z"
+      "publishedAt": "2026-12-17T01:17:46.155Z"
+    },
+    {
+      "id": "hn:50921426",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
+      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
+      "url": "https://news.ycombinator.com/item?id=50921426",
+      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "metric": {
+        "up": 557,
+        "comments": 222
+      },
+      "heat": 0.776,
+      "publishedAt": "2026-12-16T15:54:59.000Z"
+    },
+    {
+      "id": "v2ex:1265152",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "花了 199 刀开通 Google AI Ultra，五天后账号登不上了，连取消续费都成了问题",
+      "titleZh": "购买美区 Google AI 账号被封及申诉困境",
+      "why": "网友反映购买的 Google AI Premium 账号被封，且因账号归属问题导致申诉无门。",
+      "url": "https://www.v2ex.com/t/1265152",
+      "link": "",
+      "metric": {
+        "comments": 64
+      },
+      "heat": 0.731,
+      "publishedAt": "2026-12-16T06:02:47.000Z"
     },
     {
       "id": "hf:paper:2612.11004",
@@ -167,9 +183,9 @@
       "link": "",
       "metric": {
         "up": 41,
-        "comments": 1
+        "comments": 2
       },
-      "heat": 0.594,
+      "heat": 0.593,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -183,10 +199,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10170,
+        "likes": 10172,
         "trend": 1590
       },
-      "heat": 0.576,
+      "heat": 0.575,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -201,9 +217,9 @@
       "link": "",
       "metric": {
         "up": 35,
-        "comments": 3
+        "comments": 4
       },
-      "heat": 0.507,
+      "heat": 0.506,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -218,10 +234,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349598
+        "total": 349627
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-17T00:47:43.082Z"
+      "publishedAt": "2026-12-17T01:17:46.155Z"
     },
     {
       "id": "hn:50921838",
@@ -234,11 +250,45 @@
       "url": "https://news.ycombinator.com/item?id=50921838",
       "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "metric": {
-        "up": 193,
-        "comments": 184
+        "up": 197,
+        "comments": 186
       },
-      "heat": 0.456,
+      "heat": 0.441,
       "publishedAt": "2026-12-16T16:24:50.000Z"
+    },
+    {
+      "id": "hf:paper:2612.23625",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Finding scientific opportunities for artificial intelligence",
+      "titleZh": "新工具AI Science Navigator助力发现科研机会",
+      "why": "研究人员开发了AI Science Navigator，旨在通过分析文献自动发掘科研课题。",
+      "url": "https://huggingface.co/papers/2612.23625",
+      "link": "",
+      "metric": {
+        "up": 22,
+        "comments": 2
+      },
+      "heat": 0.318,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50925298",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "titleZh": "Google Gemini Live 与 Duplex 体验讨论",
+      "why": "网友热议 Gemini 语音功能的实时交互能力及其在实际应用中的表现。",
+      "url": "https://news.ycombinator.com/item?id=50925298",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "metric": {
+        "up": 220,
+        "comments": 91
+      },
+      "heat": 0.312,
+      "publishedAt": "2026-12-16T20:07:25.000Z"
     },
     {
       "id": "hn:50913660",
@@ -254,42 +304,8 @@
         "up": 191,
         "comments": 101
       },
-      "heat": 0.319,
+      "heat": 0.305,
       "publishedAt": "2026-12-16T01:42:12.000Z"
-    },
-    {
-      "id": "hf:paper:2612.23625",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Finding scientific opportunities for artificial intelligence",
-      "titleZh": "新工具AI Science Navigator助力发现科研机会",
-      "why": "研究人员开发了AI Science Navigator，旨在通过分析文献自动发掘科研课题。",
-      "url": "https://huggingface.co/papers/2612.23625",
-      "link": "",
-      "metric": {
-        "up": 22,
-        "comments": 1
-      },
-      "heat": 0.319,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50925298",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "titleZh": "Google Gemini Live 与 Duplex 体验讨论",
-      "why": "网友热议 Gemini 语音功能的实时交互能力及其在实际应用中的表现。",
-      "url": "https://news.ycombinator.com/item?id=50925298",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "metric": {
-        "up": 215,
-        "comments": 88
-      },
-      "heat": 0.318,
-      "publishedAt": "2026-12-16T20:07:25.000Z"
     },
     {
       "id": "hn:50922254",
@@ -302,28 +318,11 @@
       "url": "https://news.ycombinator.com/item?id=50922254",
       "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
       "metric": {
-        "up": 209,
+        "up": 211,
         "comments": 86
       },
-      "heat": 0.31,
+      "heat": 0.297,
       "publishedAt": "2026-12-16T16:53:55.000Z"
-    },
-    {
-      "id": "hn:50913292",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-      "titleZh": "AI 真的具备创造性吗？科学家通过“模拟宇宙”实验得出结论",
-      "why": "科学家通过让大模型处理虚构世界信息，探讨AI是否具备真正的创造性推理能力。",
-      "url": "https://news.ycombinator.com/item?id=50913292",
-      "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-      "metric": {
-        "up": 96,
-        "comments": 134
-      },
-      "heat": 0.296,
-      "publishedAt": "2026-12-16T01:02:34.000Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -337,27 +336,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 71287
+        "total": 71325
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-17T00:47:43.082Z"
-    },
-    {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 984,
-        "trend": 730
-      },
-      "heat": 0.264,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
+      "publishedAt": "2026-12-17T01:17:46.155Z"
     },
     {
       "id": "v2ex:1265213",
@@ -370,10 +352,27 @@
       "url": "https://www.v2ex.com/t/1265213",
       "link": "",
       "metric": {
-        "comments": 27
+        "comments": 29
       },
-      "heat": 0.252,
+      "heat": 0.269,
       "publishedAt": "2026-12-16T08:15:12.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 987,
+        "trend": 731
+      },
+      "heat": 0.264,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -386,10 +385,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1307,
-        "trend": 687
+        "likes": 1309,
+        "trend": 679
       },
-      "heat": 0.249,
+      "heat": 0.245,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -404,10 +403,10 @@
       "link": "",
       "metric": {
         "stars": 620,
-        "total": 10085
+        "total": 10107
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-17T00:47:43.082Z"
+      "publishedAt": "2026-12-17T01:17:46.155Z"
     },
     {
       "id": "v2ex:1265240",
@@ -420,9 +419,9 @@
       "url": "https://www.v2ex.com/t/1265240",
       "link": "",
       "metric": {
-        "comments": 22
+        "comments": 24
       },
-      "heat": 0.206,
+      "heat": 0.222,
       "publishedAt": "2026-12-16T09:19:47.000Z"
     },
     {
@@ -437,9 +436,9 @@
       "link": "",
       "metric": {
         "up": 14,
-        "comments": 1
+        "comments": 2
       },
-      "heat": 0.203,
+      "heat": 0.202,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -454,10 +453,10 @@
       "link": "",
       "metric": {
         "stars": 523,
-        "total": 1891
+        "total": 1900
       },
       "heat": 0.2,
-      "publishedAt": "2026-12-17T00:47:43.082Z"
+      "publishedAt": "2026-12-17T01:17:46.155Z"
     },
     {
       "id": "v2ex:1265132",
@@ -472,8 +471,25 @@
       "metric": {
         "comments": 21
       },
-      "heat": 0.196,
+      "heat": 0.194,
       "publishedAt": "2026-12-16T04:38:21.000Z"
+    },
+    {
+      "id": "hn:50916885",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "titleZh": "DeepSeek Flash 在代码智能体评估中表现大幅提升",
+      "why": "该模型在最新编程能力测试中取得显著进步，引发开发者关注。",
+      "url": "https://news.ycombinator.com/item?id=50916885",
+      "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "metric": {
+        "up": 114,
+        "comments": 63
+      },
+      "heat": 0.186,
+      "publishedAt": "2026-12-16T09:15:56.000Z"
     },
     {
       "id": "v2ex:1265143",
@@ -488,8 +504,24 @@
       "metric": {
         "comments": 20
       },
-      "heat": 0.187,
+      "heat": 0.185,
       "publishedAt": "2026-12-16T05:42:30.000Z"
+    },
+    {
+      "id": "v2ex:1265332",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "chatgpt 的 plus 用户今早重置了",
+      "titleZh": "ChatGPT Plus 用户额度重置",
+      "why": "用户反馈 ChatGPT Plus 账号额度在今早出现重置情况。",
+      "url": "https://www.v2ex.com/t/1265332",
+      "link": "",
+      "metric": {
+        "comments": 19
+      },
+      "heat": 0.176,
+      "publishedAt": "2026-12-17T00:37:36.000Z"
     },
     {
       "id": "v2ex:1265236",
@@ -504,7 +536,7 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.178,
+      "heat": 0.176,
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
@@ -519,9 +551,9 @@
       "link": "",
       "metric": {
         "up": 12,
-        "comments": 1
+        "comments": 2
       },
-      "heat": 0.174,
+      "heat": 0.173,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -535,8 +567,8 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 629,
-        "trend": 460
+        "likes": 634,
+        "trend": 461
       },
       "heat": 0.167,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -553,7 +585,7 @@
       "link": "",
       "metric": {
         "up": 10,
-        "comments": 1
+        "comments": 2
       },
       "heat": 0.145,
       "publishedAt": "2026-12-14T19:00:00.000Z"
@@ -569,10 +601,10 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1655,
-        "trend": 374
+        "likes": 1659,
+        "trend": 372
       },
-      "heat": 0.136,
+      "heat": 0.134,
       "publishedAt": "2026-12-08T01:40:01.000Z"
     },
     {
@@ -586,8 +618,8 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 566,
-        "trend": 364
+        "likes": 571,
+        "trend": 365
       },
       "heat": 0.132,
       "publishedAt": "2026-12-10T13:37:26.000Z"
@@ -604,7 +636,7 @@
       "link": "",
       "metric": {
         "up": 9,
-        "comments": 3
+        "comments": 4
       },
       "heat": 0.13,
       "publishedAt": "2026-12-14T19:00:00.000Z"
@@ -623,7 +655,7 @@
         "likes": 503,
         "trend": 336
       },
-      "heat": 0.122,
+      "heat": 0.121,
       "publishedAt": "2026-12-09T21:59:57.000Z"
     },
     {
@@ -638,10 +670,10 @@
       "link": "",
       "metric": {
         "stars": 173,
-        "total": 10893
+        "total": 10904
       },
       "heat": 0.066,
-      "publishedAt": "2026-12-17T00:47:43.082Z"
+      "publishedAt": "2026-12-17T01:17:46.155Z"
     },
     {
       "id": "v2ex:1265140",
@@ -656,24 +688,8 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.047,
+      "heat": 0.046,
       "publishedAt": "2026-12-16T05:34:19.000Z"
-    },
-    {
-      "id": "v2ex:1265296",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "ChatGPT 和 Codex 额度合并，有受益人吗？",
-      "titleZh": "ChatGPT与Codex额度合并引发社区热议",
-      "why": "用户讨论OpenAI调整额度策略的影响，对合并后的使用体验褒贬不一。",
-      "url": "https://www.v2ex.com/t/1265296",
-      "link": "",
-      "metric": {
-        "comments": 2
-      },
-      "heat": 0.019,
-      "publishedAt": "2026-12-16T14:12:59.000Z"
     }
   ],
   "homeCount": 5
