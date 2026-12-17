@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:47:44.357Z",
+  "updatedAt": "2026-12-17T08:18:00.142Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://www.v2ex.com/t/1265332",
       "link": "",
       "metric": {
-        "comments": 65
+        "comments": 67
       },
       "heat": 1,
       "publishedAt": "2026-12-17T00:37:36.000Z"
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 2614,
-        "total": 18337
+        "total": 18380
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T07:47:44.357Z"
+      "publishedAt": "2026-12-17T08:18:00.142Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3372,
-        "trend": 2834
+        "likes": 3377,
+        "trend": 2839
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,27 +81,10 @@
       "link": "",
       "metric": {
         "stars": 2118,
-        "total": 109120
+        "total": 109163
       },
       "heat": 0.81,
-      "publishedAt": "2026-12-17T07:47:44.357Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 10231,
-        "trend": 1565
-      },
-      "heat": 0.552,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
+      "publishedAt": "2026-12-17T08:18:00.142Z"
     },
     {
       "id": "hf:paper:2612.25958",
@@ -114,11 +97,28 @@
       "url": "https://huggingface.co/papers/2612.25958",
       "link": "",
       "metric": {
-        "up": 38,
+        "up": 40,
         "comments": 1
       },
-      "heat": 0.536,
+      "heat": 0.564,
       "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 10236,
+        "trend": 1565
+      },
+      "heat": 0.551,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 350024
+        "total": 350058
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-17T07:47:44.357Z"
+      "publishedAt": "2026-12-17T08:18:00.142Z"
     },
     {
       "id": "hn:50921547",
@@ -148,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=50921547",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 692,
-        "comments": 314
+        "up": 698,
+        "comments": 315
       },
-      "heat": 0.477,
+      "heat": 0.473,
       "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
@@ -167,25 +167,8 @@
       "metric": {
         "comments": 38
       },
-      "heat": 0.475,
+      "heat": 0.463,
       "publishedAt": "2026-12-16T09:19:47.000Z"
-    },
-    {
-      "id": "hn:50917761",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "titleZh": "十年过去，AI 在解析完整 CT 报告时准确率仍不理想",
-      "why": "研究显示AI在处理复杂的医疗影像报告时仍难以完全取代医生。",
-      "url": "https://news.ycombinator.com/item?id=50917761",
-      "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "metric": {
-        "up": 566,
-        "comments": 343
-      },
-      "heat": 0.453,
-      "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
       "id": "hf:paper:2612.21769",
@@ -201,8 +184,25 @@
         "up": 32,
         "comments": 1
       },
-      "heat": 0.452,
+      "heat": 0.451,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50917761",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "titleZh": "十年过去，AI 在解析完整 CT 报告时准确率仍不理想",
+      "why": "研究显示AI在处理复杂的医疗影像报告时仍难以完全取代医生。",
+      "url": "https://news.ycombinator.com/item?id=50917761",
+      "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "metric": {
+        "up": 566,
+        "comments": 343
+      },
+      "heat": 0.446,
+      "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
       "id": "hn:50921788",
@@ -215,10 +215,10 @@
       "url": "https://news.ycombinator.com/item?id=50921788",
       "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 489,
+        "up": 492,
         "comments": 359
       },
-      "heat": 0.437,
+      "heat": 0.431,
       "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
@@ -232,9 +232,9 @@
       "url": "https://www.v2ex.com/t/1265380",
       "link": "",
       "metric": {
-        "comments": 34
+        "comments": 35
       },
-      "heat": 0.425,
+      "heat": 0.427,
       "publishedAt": "2026-12-17T02:49:42.000Z"
     },
     {
@@ -250,7 +250,7 @@
       "metric": {
         "comments": 33
       },
-      "heat": 0.413,
+      "heat": 0.402,
       "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
@@ -264,10 +264,10 @@
       "url": "https://news.ycombinator.com/item?id=50921426",
       "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "metric": {
-        "up": 593,
-        "comments": 228
+        "up": 594,
+        "comments": 229
       },
-      "heat": 0.379,
+      "heat": 0.375,
       "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
@@ -281,10 +281,10 @@
       "url": "https://huggingface.co/papers/2612.23913",
       "link": "",
       "metric": {
-        "up": 25,
+        "up": 26,
         "comments": 1
       },
-      "heat": 0.353,
+      "heat": 0.366,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -301,7 +301,7 @@
         "up": 23,
         "comments": 2
       },
-      "heat": 0.325,
+      "heat": 0.324,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -316,10 +316,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 71690
+        "total": 71720
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-17T07:47:44.357Z"
+      "publishedAt": "2026-12-17T08:18:00.142Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -332,8 +332,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1014,
-        "trend": 753
+        "likes": 1016,
+        "trend": 755
       },
       "heat": 0.266,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -368,8 +368,42 @@
       "metric": {
         "comments": 20
       },
-      "heat": 0.25,
+      "heat": 0.244,
       "publishedAt": "2026-12-16T05:42:30.000Z"
+    },
+    {
+      "id": "hf:paper:2612.26075",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "titleZh": "新研究探讨流式视频理解中历史记忆的有效性",
+      "why": "研究指出仅利用近期帧的模型表现可媲美复杂记忆系统，引发对视频理解架构的探讨。",
+      "url": "https://huggingface.co/papers/2612.26075",
+      "link": "",
+      "metric": {
+        "up": 17,
+        "comments": 2
+      },
+      "heat": 0.24,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "id": "github:openai/plugins",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "openai/plugins：OpenAI Plugins",
+      "titleZh": "OpenAI Plugins：OpenAI 官方插件协议库",
+      "why": "这是 OpenAI 早期开放的插件系统仓库，目前常被作为开发 AI 扩展能力的学习参考。",
+      "url": "https://github.com/openai/plugins",
+      "link": "",
+      "metric": {
+        "stars": 620,
+        "total": 10520
+      },
+      "heat": 0.237,
+      "publishedAt": "2026-12-17T08:18:00.142Z"
     },
     {
       "id": "v2ex:1265236",
@@ -384,25 +418,8 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.238,
+      "heat": 0.232,
       "publishedAt": "2026-12-16T09:12:58.000Z"
-    },
-    {
-      "id": "github:openai/plugins",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "openai/plugins：OpenAI Plugins",
-      "titleZh": "OpenAI Plugins：OpenAI 官方插件协议库",
-      "why": "这是 OpenAI 早期开放的插件系统仓库，目前常被作为开发 AI 扩展能力的学习参考。",
-      "url": "https://github.com/openai/plugins",
-      "link": "",
-      "metric": {
-        "stars": 620,
-        "total": 10487
-      },
-      "heat": 0.237,
-      "publishedAt": "2026-12-17T07:47:44.357Z"
     },
     {
       "id": "hn:50921838",
@@ -416,27 +433,10 @@
       "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "metric": {
         "up": 207,
-        "comments": 207
+        "comments": 208
       },
-      "heat": 0.225,
+      "heat": 0.222,
       "publishedAt": "2026-12-16T16:24:50.000Z"
-    },
-    {
-      "id": "hf:paper:2612.26075",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
-      "titleZh": "新研究探讨流式视频理解中历史记忆的有效性",
-      "why": "研究指出仅利用近期帧的模型表现可媲美复杂记忆系统，引发对视频理解架构的探讨。",
-      "url": "https://huggingface.co/papers/2612.26075",
-      "link": "",
-      "metric": {
-        "up": 15,
-        "comments": 2
-      },
-      "heat": 0.212,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -449,10 +449,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1321,
-        "trend": 598
+        "likes": 1322,
+        "trend": 594
       },
-      "heat": 0.211,
+      "heat": 0.209,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -467,10 +467,10 @@
       "link": "",
       "metric": {
         "stars": 523,
-        "total": 1989
+        "total": 1999
       },
       "heat": 0.2,
-      "publishedAt": "2026-12-17T07:47:44.357Z"
+      "publishedAt": "2026-12-17T08:18:00.142Z"
     },
     {
       "id": "hn:50925298",
@@ -483,10 +483,10 @@
       "url": "https://news.ycombinator.com/item?id=50925298",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "metric": {
-        "up": 294,
-        "comments": 115
+        "up": 297,
+        "comments": 116
       },
-      "heat": 0.19,
+      "heat": 0.188,
       "publishedAt": "2026-12-16T20:07:25.000Z"
     },
     {
@@ -520,8 +520,25 @@
         "likes": 635,
         "trend": 461
       },
-      "heat": 0.163,
+      "heat": 0.162,
       "publishedAt": "2026-12-07T18:55:29.000Z"
+    },
+    {
+      "id": "hf:paper:2612.26709",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "titleZh": "AuraWorld：通过代码自我演进生成真实物理世界的代理框架",
+      "why": "研究者提出一种通过 AI 代理编写代码并结合视频生成模型，实现自我演进式世界模型构建的新方案。",
+      "url": "https://huggingface.co/papers/2612.26709",
+      "link": "",
+      "metric": {
+        "up": 11,
+        "comments": 1
+      },
+      "heat": 0.155,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "hn:50922254",
@@ -537,25 +554,8 @@
         "up": 220,
         "comments": 88
       },
-      "heat": 0.143,
-      "publishedAt": "2026-12-16T16:53:55.000Z"
-    },
-    {
-      "id": "hf:paper:2612.26709",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-      "titleZh": "AuraWorld：通过代码自我演进生成真实物理世界的代理框架",
-      "why": "研究者提出一种通过 AI 代理编写代码并结合视频生成模型，实现自我演进式世界模型构建的新方案。",
-      "url": "https://huggingface.co/papers/2612.26709",
-      "link": "",
-      "metric": {
-        "up": 10,
-        "comments": 1
-      },
       "heat": 0.141,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
+      "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
       "id": "hf:paper:2612.24502",
@@ -585,10 +585,10 @@
       "url": "https://news.ycombinator.com/item?id=50927560",
       "link": "https://wisdomtable.ai/",
       "metric": {
-        "up": 259,
-        "comments": 57
+        "up": 266,
+        "comments": 58
       },
-      "heat": 0.135,
+      "heat": 0.136,
       "publishedAt": "2026-12-16T23:02:25.000Z"
     },
     {
@@ -602,8 +602,8 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 580,
-        "trend": 372
+        "likes": 581,
+        "trend": 373
       },
       "heat": 0.131,
       "publishedAt": "2026-12-10T13:37:26.000Z"
@@ -621,7 +621,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.113,
+      "heat": 0.11,
       "publishedAt": "2026-12-16T14:12:59.000Z"
     },
     {
@@ -637,7 +637,7 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.1,
+      "heat": 0.098,
       "publishedAt": "2026-12-17T05:02:51.000Z"
     },
     {
@@ -651,8 +651,8 @@
       "url": "https://news.ycombinator.com/item?id=50922761",
       "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
       "metric": {
-        "up": 132,
-        "comments": 59
+        "up": 133,
+        "comments": 60
       },
       "heat": 0.09,
       "publishedAt": "2026-12-16T17:29:10.000Z"
@@ -669,10 +669,10 @@
       "link": "",
       "metric": {
         "stars": 173,
-        "total": 11056
+        "total": 11064
       },
       "heat": 0.066,
-      "publishedAt": "2026-12-17T07:47:44.357Z"
+      "publishedAt": "2026-12-17T08:18:00.142Z"
     },
     {
       "id": "v2ex:1265417",
@@ -687,7 +687,7 @@
       "metric": {
         "comments": 3
       },
-      "heat": 0.038,
+      "heat": 0.037,
       "publishedAt": "2026-12-17T04:27:28.000Z"
     }
   ],
