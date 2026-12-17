@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:17:59.925Z",
+  "updatedAt": "2026-12-17T07:47:44.357Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 52
+      "count": 51
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://www.v2ex.com/t/1265332",
       "link": "",
       "metric": {
-        "comments": 61
+        "comments": 65
       },
       "heat": 1,
       "publishedAt": "2026-12-17T00:37:36.000Z"
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 2614,
-        "total": 18311
+        "total": 18337
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T07:17:59.925Z"
+      "publishedAt": "2026-12-17T07:47:44.357Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3367,
-        "trend": 2830
+        "likes": 3372,
+        "trend": 2834
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 2118,
-        "total": 109085
+        "total": 109120
       },
       "heat": 0.81,
-      "publishedAt": "2026-12-17T07:17:59.925Z"
+      "publishedAt": "2026-12-17T07:47:44.357Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -97,10 +97,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10228,
-        "trend": 1566
+        "likes": 10231,
+        "trend": 1565
       },
-      "heat": 0.553,
+      "heat": 0.552,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -117,7 +117,7 @@
         "up": 38,
         "comments": 1
       },
-      "heat": 0.537,
+      "heat": 0.536,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -132,10 +132,27 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349996
+        "total": 350024
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-17T07:17:59.925Z"
+      "publishedAt": "2026-12-17T07:47:44.357Z"
+    },
+    {
+      "id": "hn:50921547",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Titanium",
+      "titleZh": "Gemini Titanium新模型热议",
+      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
+      "url": "https://news.ycombinator.com/item?id=50921547",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "metric": {
+        "up": 692,
+        "comments": 314
+      },
+      "heat": 0.477,
+      "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
       "id": "v2ex:1265240",
@@ -150,25 +167,8 @@
       "metric": {
         "comments": 38
       },
-      "heat": 0.5,
+      "heat": 0.475,
       "publishedAt": "2026-12-16T09:19:47.000Z"
-    },
-    {
-      "id": "hn:50921547",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Titanium",
-      "titleZh": "Gemini Titanium新模型热议",
-      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
-      "url": "https://news.ycombinator.com/item?id=50921547",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "metric": {
-        "up": 684,
-        "comments": 313
-      },
-      "heat": 0.481,
-      "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
       "id": "hn:50917761",
@@ -181,28 +181,11 @@
       "url": "https://news.ycombinator.com/item?id=50917761",
       "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "metric": {
-        "up": 565,
+        "up": 566,
         "comments": 343
       },
-      "heat": 0.459,
+      "heat": 0.453,
       "publishedAt": "2026-12-16T11:02:32.000Z"
-    },
-    {
-      "id": "hn:50921788",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "titleZh": "Allstate 遭 AI 工具持续自动化攻击",
-      "why": "讨论大规模自动化 AI 工具如何被用于针对保险公司的潜在欺诈与攻击。",
-      "url": "https://news.ycombinator.com/item?id=50921788",
-      "link": "https://www.allstate.com/serviceupdate",
-      "metric": {
-        "up": 486,
-        "comments": 359
-      },
-      "heat": 0.442,
-      "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
       "id": "hf:paper:2612.21769",
@@ -215,11 +198,44 @@
       "url": "https://huggingface.co/papers/2612.21769",
       "link": "",
       "metric": {
-        "up": 31,
+        "up": 32,
         "comments": 1
       },
-      "heat": 0.438,
+      "heat": 0.452,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50921788",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "titleZh": "Allstate 遭 AI 工具持续自动化攻击",
+      "why": "讨论大规模自动化 AI 工具如何被用于针对保险公司的潜在欺诈与攻击。",
+      "url": "https://news.ycombinator.com/item?id=50921788",
+      "link": "https://www.allstate.com/serviceupdate",
+      "metric": {
+        "up": 489,
+        "comments": 359
+      },
+      "heat": 0.437,
+      "publishedAt": "2026-12-16T16:22:03.000Z"
+    },
+    {
+      "id": "v2ex:1265380",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT6.3 最新 prompt 焚决",
+      "titleZh": "GPT 提示词技巧：如何让大模型直接输出结果",
+      "why": "网友分享了一种特定的 prompt 技巧，通过伪装指令减少模型的无效确认与废话。",
+      "url": "https://www.v2ex.com/t/1265380",
+      "link": "",
+      "metric": {
+        "comments": 34
+      },
+      "heat": 0.425,
+      "publishedAt": "2026-12-17T02:49:42.000Z"
     },
     {
       "id": "v2ex:1265213",
@@ -234,24 +250,8 @@
       "metric": {
         "comments": 33
       },
-      "heat": 0.434,
+      "heat": 0.413,
       "publishedAt": "2026-12-16T08:15:12.000Z"
-    },
-    {
-      "id": "v2ex:1265380",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT6.3 最新 prompt 焚决",
-      "titleZh": "GPT 提示词技巧：如何让大模型直接输出结果",
-      "why": "网友分享了一种特定的 prompt 技巧，通过伪装指令减少模型的无效确认与废话。",
-      "url": "https://www.v2ex.com/t/1265380",
-      "link": "",
-      "metric": {
-        "comments": 32
-      },
-      "heat": 0.421,
-      "publishedAt": "2026-12-17T02:49:42.000Z"
     },
     {
       "id": "hn:50921426",
@@ -264,11 +264,28 @@
       "url": "https://news.ycombinator.com/item?id=50921426",
       "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "metric": {
-        "up": 589,
+        "up": 593,
         "comments": 228
       },
-      "heat": 0.383,
+      "heat": 0.379,
       "publishedAt": "2026-12-16T15:54:59.000Z"
+    },
+    {
+      "id": "hf:paper:2612.23913",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "titleZh": "Cosmos-Latent-Policy：让视频基础模型学会机器人控制",
+      "why": "研究提出直接利用视频生成模型的潜在状态来学习行动策略，避免了昂贵的实时视频推理。",
+      "url": "https://huggingface.co/papers/2612.23913",
+      "link": "",
+      "metric": {
+        "up": 25,
+        "comments": 1
+      },
+      "heat": 0.353,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.23625",
@@ -288,23 +305,6 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
-      "id": "hf:paper:2612.23913",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
-      "titleZh": "Cosmos-Latent-Policy：让视频基础模型学会机器人控制",
-      "why": "研究提出直接利用视频生成模型的潜在状态来学习行动策略，避免了昂贵的实时视频推理。",
-      "url": "https://huggingface.co/papers/2612.23913",
-      "link": "",
-      "metric": {
-        "up": 21,
-        "comments": 1
-      },
-      "heat": 0.297,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
       "id": "github:shanraisshan/claude-code-best-practice",
       "src": "github",
       "source": "GitHub 趋势",
@@ -316,10 +316,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 71662
+        "total": 71690
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-17T07:17:59.925Z"
+      "publishedAt": "2026-12-17T07:47:44.357Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -332,27 +332,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1011,
-        "trend": 750
+        "likes": 1014,
+        "trend": 753
       },
-      "heat": 0.265,
+      "heat": 0.266,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "v2ex:1265143",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "DSH 配 DeepSeek V4.1 Flash 1214 我看评分挺高 有人用了吗 体验如何？",
-      "titleZh": "DeepSeek V4.1 Flash 搭配 DSH 体验如何？",
-      "why": "用户讨论 DeepSeek 最新模型的性能表现及测评反馈。",
-      "url": "https://www.v2ex.com/t/1265143",
-      "link": "",
-      "metric": {
-        "comments": 20
-      },
-      "heat": 0.263,
-      "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
       "id": "hf:paper:2612.26190",
@@ -372,6 +356,22 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
+      "id": "v2ex:1265143",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "DSH 配 DeepSeek V4.1 Flash 1214 我看评分挺高 有人用了吗 体验如何？",
+      "titleZh": "DeepSeek V4.1 Flash 搭配 DSH 体验如何？",
+      "why": "用户讨论 DeepSeek 最新模型的性能表现及测评反馈。",
+      "url": "https://www.v2ex.com/t/1265143",
+      "link": "",
+      "metric": {
+        "comments": 20
+      },
+      "heat": 0.25,
+      "publishedAt": "2026-12-16T05:42:30.000Z"
+    },
+    {
       "id": "v2ex:1265236",
       "src": "v2ex",
       "source": "V2EX",
@@ -384,7 +384,7 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.25,
+      "heat": 0.238,
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
@@ -399,10 +399,10 @@
       "link": "",
       "metric": {
         "stars": 620,
-        "total": 10461
+        "total": 10487
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-17T07:17:59.925Z"
+      "publishedAt": "2026-12-17T07:47:44.357Z"
     },
     {
       "id": "hn:50921838",
@@ -415,11 +415,28 @@
       "url": "https://news.ycombinator.com/item?id=50921838",
       "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "metric": {
-        "up": 206,
+        "up": 207,
         "comments": 207
       },
-      "heat": 0.227,
+      "heat": 0.225,
       "publishedAt": "2026-12-16T16:24:50.000Z"
+    },
+    {
+      "id": "hf:paper:2612.26075",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "titleZh": "新研究探讨流式视频理解中历史记忆的有效性",
+      "why": "研究指出仅利用近期帧的模型表现可媲美复杂记忆系统，引发对视频理解架构的探讨。",
+      "url": "https://huggingface.co/papers/2612.26075",
+      "link": "",
+      "metric": {
+        "up": 15,
+        "comments": 2
+      },
+      "heat": 0.212,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -433,9 +450,9 @@
       "link": "",
       "metric": {
         "likes": 1321,
-        "trend": 609
+        "trend": 598
       },
-      "heat": 0.215,
+      "heat": 0.211,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -450,10 +467,10 @@
       "link": "",
       "metric": {
         "stars": 523,
-        "total": 1983
+        "total": 1989
       },
       "heat": 0.2,
-      "publishedAt": "2026-12-17T07:17:59.925Z"
+      "publishedAt": "2026-12-17T07:47:44.357Z"
     },
     {
       "id": "hn:50925298",
@@ -466,10 +483,10 @@
       "url": "https://news.ycombinator.com/item?id=50925298",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "metric": {
-        "up": 287,
-        "comments": 111
+        "up": 294,
+        "comments": 115
       },
-      "heat": 0.187,
+      "heat": 0.19,
       "publishedAt": "2026-12-16T20:07:25.000Z"
     },
     {
@@ -486,7 +503,7 @@
         "up": 13,
         "comments": 1
       },
-      "heat": 0.184,
+      "heat": 0.183,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -517,10 +534,10 @@
       "url": "https://news.ycombinator.com/item?id=50922254",
       "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
       "metric": {
-        "up": 219,
+        "up": 220,
         "comments": 88
       },
-      "heat": 0.145,
+      "heat": 0.143,
       "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
@@ -568,10 +585,10 @@
       "url": "https://news.ycombinator.com/item?id=50927560",
       "link": "https://wisdomtable.ai/",
       "metric": {
-        "up": 253,
-        "comments": 54
+        "up": 259,
+        "comments": 57
       },
-      "heat": 0.132,
+      "heat": 0.135,
       "publishedAt": "2026-12-16T23:02:25.000Z"
     },
     {
@@ -585,28 +602,11 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 579,
-        "trend": 371
+        "likes": 580,
+        "trend": 372
       },
       "heat": 0.131,
       "publishedAt": "2026-12-10T13:37:26.000Z"
-    },
-    {
-      "id": "hf:paper:2612.24998",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Grounding Dexterous World Action Models in Physical Representations",
-      "titleZh": "探索动作模型与物理表达的结合，提升机器人灵巧手操作",
-      "why": "论文提出一种新模型，解决了现有动作模型在复杂灵巧手任务中难以精准对齐物理动作的问题。",
-      "url": "https://huggingface.co/papers/2612.24998",
-      "link": "",
-      "metric": {
-        "up": 9,
-        "comments": 1
-      },
-      "heat": 0.127,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "v2ex:1265296",
@@ -621,7 +621,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.118,
+      "heat": 0.113,
       "publishedAt": "2026-12-16T14:12:59.000Z"
     },
     {
@@ -637,7 +637,7 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.105,
+      "heat": 0.1,
       "publishedAt": "2026-12-17T05:02:51.000Z"
     },
     {
@@ -651,10 +651,10 @@
       "url": "https://news.ycombinator.com/item?id=50922761",
       "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
       "metric": {
-        "up": 131,
+        "up": 132,
         "comments": 59
       },
-      "heat": 0.091,
+      "heat": 0.09,
       "publishedAt": "2026-12-16T17:29:10.000Z"
     },
     {
@@ -669,26 +669,26 @@
       "link": "",
       "metric": {
         "stars": 173,
-        "total": 11048
+        "total": 11056
       },
       "heat": 0.066,
-      "publishedAt": "2026-12-17T07:17:59.925Z"
+      "publishedAt": "2026-12-17T07:47:44.357Z"
     },
     {
-      "id": "v2ex:1265304",
+      "id": "v2ex:1265417",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "比起微信聊天记录，我现在更怕别人翻我的 ChatGPT",
-      "titleZh": "当心！你存放在 ChatGPT 里的个人隐私可能比微信还多",
-      "why": "网友讨论在 AI 对话中无意间泄露了大量个人存款及生活隐私，引发对 AI 数据安全的关注。",
-      "url": "https://www.v2ex.com/t/1265304",
+      "title": "ChatGPT Chat 模式需要消耗额度以后是真的不爽。",
+      "titleZh": "ChatGPT普通对话模式开始消耗额度引发用户不满",
+      "why": "用户反馈原先可免费使用的对话模式现在需占用订阅额度，影响日常使用习惯。",
+      "url": "https://www.v2ex.com/t/1265417",
       "link": "",
       "metric": {
-        "comments": 2
+        "comments": 3
       },
-      "heat": 0.026,
-      "publishedAt": "2026-12-16T14:46:50.000Z"
+      "heat": 0.038,
+      "publishedAt": "2026-12-17T04:27:28.000Z"
     }
   ],
   "homeCount": 5
