@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:17:43.379Z",
+  "updatedAt": "2026-12-17T14:47:39.620Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1432,
-        "total": 18700
+        "total": 18723
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T14:17:43.379Z"
+      "publishedAt": "2026-12-17T14:47:39.620Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3456,
-        "trend": 2894
+        "likes": 3461,
+        "trend": 2898
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 1341,
-        "total": 350401
+        "total": 350435
       },
       "heat": 0.936,
-      "publishedAt": "2026-12-17T14:17:43.379Z"
+      "publishedAt": "2026-12-17T14:47:39.620Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1270,
-        "total": 72049
+        "total": 72069
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-17T14:17:43.379Z"
+      "publishedAt": "2026-12-17T14:47:39.620Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1238,
-        "total": 10814
+        "total": 10844
       },
       "heat": 0.865,
-      "publishedAt": "2026-12-17T14:17:43.379Z"
+      "publishedAt": "2026-12-17T14:47:39.620Z"
     },
     {
       "id": "v2ex:1265454",
@@ -150,24 +150,8 @@
         "up": 53,
         "comments": 1
       },
-      "heat": 0.733,
+      "heat": 0.732,
       "publishedAt": "2026-12-15T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1265380",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT6.3 最新 prompt 焚决",
-      "titleZh": "GPT 提示词技巧：如何让大模型直接输出结果",
-      "why": "网友分享了一种特定的 prompt 技巧，通过伪装指令减少模型的无效确认与废话。",
-      "url": "https://www.v2ex.com/t/1265380",
-      "link": "",
-      "metric": {
-        "comments": 49
-      },
-      "heat": 0.674,
-      "publishedAt": "2026-12-17T02:49:42.000Z"
     },
     {
       "id": "hf:paper:2612.26075",
@@ -183,7 +167,7 @@
         "up": 40,
         "comments": 2
       },
-      "heat": 0.553,
+      "heat": 0.552,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -197,11 +181,27 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10296,
-        "trend": 1537
+        "likes": 10302,
+        "trend": 1532
       },
-      "heat": 0.531,
+      "heat": 0.529,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "v2ex:1265380",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT6.3 最新 prompt 焚决",
+      "titleZh": "GPT 提示词技巧：如何让大模型直接输出结果",
+      "why": "网友分享了一种特定的 prompt 技巧，通过伪装指令减少模型的无效确认与废话。",
+      "url": "https://www.v2ex.com/t/1265380",
+      "link": "",
+      "metric": {
+        "comments": 49
+      },
+      "heat": 0.516,
+      "publishedAt": "2026-12-17T02:49:42.000Z"
     },
     {
       "id": "hf:paper:2612.21769",
@@ -248,10 +248,10 @@
       "url": "https://news.ycombinator.com/item?id=50921547",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 725,
+        "up": 727,
         "comments": 330
       },
-      "heat": 0.436,
+      "heat": 0.434,
       "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
@@ -265,10 +265,10 @@
       "url": "https://news.ycombinator.com/item?id=50921788",
       "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 527,
+        "up": 534,
         "comments": 387
       },
-      "heat": 0.41,
+      "heat": 0.409,
       "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
@@ -283,10 +283,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 339526
+        "total": 339545
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-17T14:17:43.379Z"
+      "publishedAt": "2026-12-17T14:47:39.620Z"
     },
     {
       "id": "hf:paper:2612.23913",
@@ -302,7 +302,7 @@
         "up": 29,
         "comments": 1
       },
-      "heat": 0.401,
+      "heat": 0.4,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -333,7 +333,7 @@
       "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "metric": {
         "up": 606,
-        "comments": 239
+        "comments": 242
       },
       "heat": 0.341,
       "publishedAt": "2026-12-16T15:54:59.000Z"
@@ -350,10 +350,10 @@
       "link": "",
       "metric": {
         "stars": 388,
-        "total": 2063
+        "total": 2074
       },
       "heat": 0.271,
-      "publishedAt": "2026-12-17T14:17:43.379Z"
+      "publishedAt": "2026-12-17T14:47:39.620Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -369,7 +369,7 @@
         "likes": 1037,
         "trend": 775
       },
-      "heat": 0.268,
+      "heat": 0.267,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -402,8 +402,25 @@
         "up": 18,
         "comments": 3
       },
-      "heat": 0.249,
+      "heat": 0.248,
       "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50933107",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "titleZh": "Claude Opus 5.5 针对华为 GPU 咨询触发安全拦截",
+      "why": "用户询问如何利用华为 Atlas 显卡运行本地模型时，被模型判定为违反安全策略。",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "link": "",
+      "metric": {
+        "up": 398,
+        "comments": 176
+      },
+      "heat": 0.235,
+      "publishedAt": "2026-12-17T09:18:12.000Z"
     },
     {
       "id": "v2ex:1265143",
@@ -420,23 +437,6 @@
       },
       "heat": 0.232,
       "publishedAt": "2026-12-16T05:42:30.000Z"
-    },
-    {
-      "id": "hn:50933107",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "titleZh": "Claude Opus 5.5 针对华为 GPU 咨询触发安全拦截",
-      "why": "用户询问如何利用华为 Atlas 显卡运行本地模型时，被模型判定为违反安全策略。",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "link": "",
-      "metric": {
-        "up": 368,
-        "comments": 155
-      },
-      "heat": 0.213,
-      "publishedAt": "2026-12-17T09:18:12.000Z"
     },
     {
       "id": "v2ex:1265503",
@@ -483,7 +483,7 @@
       "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "metric": {
         "up": 216,
-        "comments": 213
+        "comments": 215
       },
       "heat": 0.202,
       "publishedAt": "2026-12-16T16:24:50.000Z"
@@ -505,23 +505,6 @@
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
-      "id": "hn:50925298",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "titleZh": "Google Gemini Live 与 Duplex 体验讨论",
-      "why": "网友热议 Gemini 语音功能的实时交互能力及其在实际应用中的表现。",
-      "url": "https://news.ycombinator.com/item?id=50925298",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "metric": {
-        "up": 336,
-        "comments": 129
-      },
-      "heat": 0.187,
-      "publishedAt": "2026-12-16T20:07:25.000Z"
-    },
-    {
       "id": "hn:50927560",
       "src": "hn",
       "source": "Hacker News",
@@ -532,11 +515,28 @@
       "url": "https://news.ycombinator.com/item?id=50927560",
       "link": "https://wisdomtable.ai/",
       "metric": {
-        "up": 374,
-        "comments": 107
+        "up": 382,
+        "comments": 110
       },
-      "heat": 0.185,
+      "heat": 0.188,
       "publishedAt": "2026-12-16T23:02:25.000Z"
+    },
+    {
+      "id": "hn:50925298",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "titleZh": "Google Gemini Live 与 Duplex 体验讨论",
+      "why": "网友热议 Gemini 语音功能的实时交互能力及其在实际应用中的表现。",
+      "url": "https://news.ycombinator.com/item?id=50925298",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "metric": {
+        "up": 340,
+        "comments": 130
+      },
+      "heat": 0.188,
+      "publishedAt": "2026-12-16T20:07:25.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -549,10 +549,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1326,
-        "trend": 494
+        "likes": 1328,
+        "trend": 493
       },
-      "heat": 0.171,
+      "heat": 0.17,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -567,10 +567,10 @@
       "link": "",
       "metric": {
         "stars": 242,
-        "total": 5719
+        "total": 5739
       },
       "heat": 0.169,
-      "publishedAt": "2026-12-17T14:17:43.379Z"
+      "publishedAt": "2026-12-17T14:47:39.620Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -623,23 +623,6 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
-      "id": "hn:50922254",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "titleZh": "DeepSeek Flash 在编码基准测试中超越 Sonnet 和 GPT-6",
-      "why": "网友热议 DeepSeek Flash 模型在编程任务中的性能表现超越了主流竞品。",
-      "url": "https://news.ycombinator.com/item?id=50922254",
-      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "metric": {
-        "up": 229,
-        "comments": 95
-      },
-      "heat": 0.132,
-      "publishedAt": "2026-12-16T16:53:55.000Z"
-    },
-    {
       "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
       "src": "hf",
       "source": "Hugging Face",
@@ -650,28 +633,45 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 589,
-        "trend": 381
+        "likes": 590,
+        "trend": 382
       },
       "heat": 0.132,
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
-      "id": "hf:paper:2612.24998",
+      "id": "hn:50922254",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "titleZh": "DeepSeek Flash 在编码基准测试中超越 Sonnet 和 GPT-6",
+      "why": "网友热议 DeepSeek Flash 模型在编程任务中的性能表现超越了主流竞品。",
+      "url": "https://news.ycombinator.com/item?id=50922254",
+      "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "metric": {
+        "up": 230,
+        "comments": 95
+      },
+      "heat": 0.131,
+      "publishedAt": "2026-12-16T16:53:55.000Z"
+    },
+    {
+      "id": "hf:paper:2612.27220",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "Grounding Dexterous World Action Models in Physical Representations",
-      "titleZh": "探索动作模型与物理表达的结合，提升机器人灵巧手操作",
-      "why": "论文提出一种新模型，解决了现有动作模型在复杂灵巧手任务中难以精准对齐物理动作的问题。",
-      "url": "https://huggingface.co/papers/2612.24998",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "titleZh": "DeFormer：突破传统限制的音乐源分离模型",
+      "why": "该模型通过潜在空间技术，超越了传统仅能分离人声、鼓、贝斯等四类轨道的限制。",
+      "url": "https://huggingface.co/papers/2612.27220",
       "link": "",
       "metric": {
         "up": 9,
         "comments": 1
       },
       "heat": 0.124,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
+      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "v2ex:1265425",
