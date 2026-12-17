@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:47:50.280Z",
+  "updatedAt": "2026-12-17T12:17:38.755Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1432,
-        "total": 18564
+        "total": 18592
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T11:47:50.280Z"
+      "publishedAt": "2026-12-17T12:17:38.755Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3416,
-        "trend": 2864
+        "likes": 3424,
+        "trend": 2869
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 1341,
-        "total": 350257
+        "total": 350288
       },
       "heat": 0.936,
-      "publishedAt": "2026-12-17T11:47:50.280Z"
+      "publishedAt": "2026-12-17T12:17:38.755Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1270,
-        "total": 71913
+        "total": 71939
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-17T11:47:50.280Z"
+      "publishedAt": "2026-12-17T12:17:38.755Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,26 @@
       "link": "",
       "metric": {
         "stars": 1238,
-        "total": 10694
+        "total": 10717
       },
       "heat": 0.865,
-      "publishedAt": "2026-12-17T11:47:50.280Z"
+      "publishedAt": "2026-12-17T12:17:38.755Z"
+    },
+    {
+      "id": "v2ex:1265454",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "全民 AI 时代，为什么大厂反而裁员少了？",
+      "titleZh": "大厂AI时代裁员现象讨论",
+      "why": "网友探讨在大模型浪潮下，为何互联网大厂近期裁员规模有所减少。",
+      "url": "https://www.v2ex.com/t/1265454",
+      "link": "",
+      "metric": {
+        "comments": 55
+      },
+      "heat": 0.769,
+      "publishedAt": "2026-12-17T06:36:18.000Z"
     },
     {
       "id": "hf:paper:2612.25958",
@@ -134,41 +150,8 @@
         "up": 52,
         "comments": 1
       },
-      "heat": 0.726,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1265454",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "全民 AI 时代，为什么大厂反而裁员少了？",
-      "titleZh": "大厂AI时代裁员现象讨论",
-      "why": "网友探讨在大模型浪潮下，为何互联网大厂近期裁员规模有所减少。",
-      "url": "https://www.v2ex.com/t/1265454",
-      "link": "",
-      "metric": {
-        "comments": 51
-      },
       "heat": 0.725,
-      "publishedAt": "2026-12-17T06:36:18.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 10280,
-        "trend": 1549
-      },
-      "heat": 0.541,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
+      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.26075",
@@ -181,11 +164,28 @@
       "url": "https://huggingface.co/papers/2612.26075",
       "link": "",
       "metric": {
-        "up": 37,
+        "up": 39,
         "comments": 2
       },
-      "heat": 0.517,
+      "heat": 0.544,
       "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 10283,
+        "trend": 1546
+      },
+      "heat": 0.539,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "v2ex:1265380",
@@ -217,7 +217,7 @@
         "up": 36,
         "comments": 1
       },
-      "heat": 0.503,
+      "heat": 0.502,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -231,10 +231,10 @@
       "url": "https://news.ycombinator.com/item?id=50921547",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 711,
-        "comments": 327
+        "up": 713,
+        "comments": 328
       },
-      "heat": 0.449,
+      "heat": 0.447,
       "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
@@ -248,10 +248,10 @@
       "url": "https://huggingface.co/papers/2612.26709",
       "link": "",
       "metric": {
-        "up": 30,
+        "up": 31,
         "comments": 1
       },
-      "heat": 0.419,
+      "heat": 0.432,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -265,10 +265,10 @@
       "url": "https://news.ycombinator.com/item?id=50921788",
       "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 509,
-        "comments": 377
+        "up": 510,
+        "comments": 380
       },
-      "heat": 0.416,
+      "heat": 0.414,
       "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
@@ -285,7 +285,7 @@
         "up": 29,
         "comments": 1
       },
-      "heat": 0.405,
+      "heat": 0.404,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -300,10 +300,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 339449
+        "total": 339459
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-17T11:47:50.280Z"
+      "publishedAt": "2026-12-17T12:17:38.755Z"
     },
     {
       "id": "v2ex:1265213",
@@ -335,7 +335,7 @@
         "up": 600,
         "comments": 235
       },
-      "heat": 0.352,
+      "heat": 0.349,
       "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
@@ -350,10 +350,10 @@
       "link": "",
       "metric": {
         "stars": 388,
-        "total": 2040
+        "total": 2045
       },
       "heat": 0.271,
-      "publishedAt": "2026-12-17T11:47:50.280Z"
+      "publishedAt": "2026-12-17T12:17:38.755Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -366,11 +366,27 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1031,
-        "trend": 769
+        "likes": 1033,
+        "trend": 771
       },
       "heat": 0.269,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "v2ex:1265493",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "大家体验 skydive 了吗，这么逆天但是站里好像没人聊",
+      "titleZh": "AI 自动化工具 Skydive 体验反馈",
+      "why": "网友称其操作电脑速度极其丝滑，响应能力远超普通浏览器自动化工具。",
+      "url": "https://www.v2ex.com/t/1265493",
+      "link": "",
+      "metric": {
+        "comments": 23
+      },
+      "heat": 0.253,
+      "publishedAt": "2026-12-17T08:23:47.000Z"
     },
     {
       "id": "hf:paper:2612.26190",
@@ -406,22 +422,6 @@
       "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
-      "id": "v2ex:1265493",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "大家体验 skydive 了吗，这么逆天但是站里好像没人聊",
-      "titleZh": "AI 自动化工具 Skydive 体验反馈",
-      "why": "网友称其操作电脑速度极其丝滑，响应能力远超普通浏览器自动化工具。",
-      "url": "https://www.v2ex.com/t/1265493",
-      "link": "",
-      "metric": {
-        "comments": 20
-      },
-      "heat": 0.22,
-      "publishedAt": "2026-12-17T08:23:47.000Z"
-    },
-    {
       "id": "hn:50921838",
       "src": "hn",
       "source": "Hacker News",
@@ -433,9 +433,9 @@
       "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "metric": {
         "up": 214,
-        "comments": 212
+        "comments": 213
       },
-      "heat": 0.21,
+      "heat": 0.209,
       "publishedAt": "2026-12-16T16:24:50.000Z"
     },
     {
@@ -482,10 +482,10 @@
       "url": "https://news.ycombinator.com/item?id=50925298",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "metric": {
-        "up": 324,
+        "up": 326,
         "comments": 121
       },
-      "heat": 0.186,
+      "heat": 0.185,
       "publishedAt": "2026-12-16T20:07:25.000Z"
     },
     {
@@ -500,9 +500,9 @@
       "link": "",
       "metric": {
         "likes": 1325,
-        "trend": 523
+        "trend": 521
       },
-      "heat": 0.183,
+      "heat": 0.182,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -533,10 +533,10 @@
       "link": "",
       "metric": {
         "stars": 242,
-        "total": 5631
+        "total": 5644
       },
       "heat": 0.169,
-      "publishedAt": "2026-12-17T11:47:50.280Z"
+      "publishedAt": "2026-12-17T12:17:38.755Z"
     },
     {
       "id": "hn:50927560",
@@ -549,28 +549,11 @@
       "url": "https://news.ycombinator.com/item?id=50927560",
       "link": "https://wisdomtable.ai/",
       "metric": {
-        "up": 331,
-        "comments": 84
+        "up": 339,
+        "comments": 88
       },
-      "heat": 0.164,
+      "heat": 0.168,
       "publishedAt": "2026-12-16T23:02:25.000Z"
-    },
-    {
-      "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ukisai/Swift-Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "Swift-Qwen4-35B-A3B 模型",
-      "why": "基于 Qwen 架构构建的多模态语言模型。",
-      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 637,
-        "trend": 463
-      },
-      "heat": 0.162,
-      "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
       "id": "v2ex:1265502",
@@ -583,10 +566,27 @@
       "url": "https://www.v2ex.com/t/1265502",
       "link": "",
       "metric": {
-        "comments": 14
+        "comments": 15
       },
-      "heat": 0.154,
+      "heat": 0.165,
       "publishedAt": "2026-12-17T08:46:30.000Z"
+    },
+    {
+      "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ukisai/Swift-Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "Swift-Qwen4-35B-A3B 模型",
+      "why": "基于 Qwen 架构构建的多模态语言模型。",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 639,
+        "trend": 465
+      },
+      "heat": 0.162,
+      "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
       "id": "hf:paper:2612.26249",
@@ -602,7 +602,7 @@
         "up": 11,
         "comments": 1
       },
-      "heat": 0.154,
+      "heat": 0.153,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -619,7 +619,7 @@
         "up": 10,
         "comments": 2
       },
-      "heat": 0.14,
+      "heat": 0.139,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -636,7 +636,7 @@
         "up": 228,
         "comments": 92
       },
-      "heat": 0.136,
+      "heat": 0.134,
       "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
@@ -650,11 +650,28 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 585,
-        "trend": 377
+        "likes": 586,
+        "trend": 378
       },
       "heat": 0.132,
       "publishedAt": "2026-12-10T13:37:26.000Z"
+    },
+    {
+      "id": "hn:50933107",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "titleZh": "Claude Opus 5.5 针对华为 GPU 咨询触发安全拦截",
+      "why": "用户询问如何利用华为 Atlas 显卡运行本地模型时，被模型判定为违反安全策略。",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "link": "",
+      "metric": {
+        "up": 187,
+        "comments": 87
+      },
+      "heat": 0.118,
+      "publishedAt": "2026-12-17T09:18:12.000Z"
     },
     {
       "id": "v2ex:1265425",
@@ -671,23 +688,6 @@
       },
       "heat": 0.11,
       "publishedAt": "2026-12-17T05:02:51.000Z"
-    },
-    {
-      "id": "hn:50933107",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "titleZh": "Claude Opus 5.5 针对华为 GPU 咨询触发安全拦截",
-      "why": "用户询问如何利用华为 Atlas 显卡运行本地模型时，被模型判定为违反安全策略。",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "link": "",
-      "metric": {
-        "up": 145,
-        "comments": 61
-      },
-      "heat": 0.088,
-      "publishedAt": "2026-12-17T09:18:12.000Z"
     }
   ],
   "homeCount": 5
