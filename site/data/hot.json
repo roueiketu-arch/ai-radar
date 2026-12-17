@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T20:49:54.306Z",
+  "updatedAt": "2026-12-17T21:17:44.959Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 14
+      "count": 15
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 46
+      "count": 47
     }
   },
   "items": [
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1432,
-        "total": 19030
+        "total": 19046
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T20:49:54.306Z"
+      "publishedAt": "2026-12-17T21:17:44.959Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3540,
-        "trend": 2951
+        "likes": 3547,
+        "trend": 2955
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 1341,
-        "total": 350718
+        "total": 350738
       },
       "heat": 0.936,
-      "publishedAt": "2026-12-17T20:49:54.306Z"
+      "publishedAt": "2026-12-17T21:17:44.959Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1270,
-        "total": 72361
+        "total": 72379
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-17T20:49:54.306Z"
+      "publishedAt": "2026-12-17T21:17:44.959Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1238,
-        "total": 11110
+        "total": 11125
       },
       "heat": 0.865,
-      "publishedAt": "2026-12-17T20:49:54.306Z"
+      "publishedAt": "2026-12-17T21:17:44.959Z"
     },
     {
       "id": "v2ex:1265454",
@@ -150,7 +150,7 @@
         "up": 53,
         "comments": 1
       },
-      "heat": 0.718,
+      "heat": 0.717,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -183,7 +183,7 @@
         "up": 41,
         "comments": 2
       },
-      "heat": 0.556,
+      "heat": 0.555,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -197,8 +197,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10367,
-        "trend": 1492
+        "likes": 10378,
+        "trend": 1494
       },
       "heat": 0.506,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -217,7 +217,7 @@
         "up": 32,
         "comments": 1
       },
-      "heat": 0.434,
+      "heat": 0.433,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -232,10 +232,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 339717
+        "total": 339731
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-17T20:49:54.306Z"
+      "publishedAt": "2026-12-17T21:17:44.959Z"
     },
     {
       "id": "hn:50933107",
@@ -248,10 +248,10 @@
       "url": "https://news.ycombinator.com/item?id=50933107",
       "link": "",
       "metric": {
-        "up": 637,
-        "comments": 299
+        "up": 644,
+        "comments": 305
       },
-      "heat": 0.368,
+      "heat": 0.373,
       "publishedAt": "2026-12-17T09:18:12.000Z"
     },
     {
@@ -298,10 +298,10 @@
       "link": "",
       "metric": {
         "stars": 388,
-        "total": 2137
+        "total": 2138
       },
       "heat": 0.271,
-      "publishedAt": "2026-12-17T20:49:54.306Z"
+      "publishedAt": "2026-12-17T21:17:44.959Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -314,11 +314,28 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1066,
+        "likes": 1068,
         "trend": 798
       },
       "heat": 0.27,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hn:50940325",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Mistral 5 Nano and Flash",
+      "titleZh": "Mistral 发布 Nano 和 Flash 小模型系列",
+      "why": "网友热议 Mistral 新发布的小参数模型在性能与效率上的表现。",
+      "url": "https://news.ycombinator.com/item?id=50940325",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "metric": {
+        "up": 493,
+        "comments": 171
+      },
+      "heat": 0.249,
+      "publishedAt": "2026-12-17T18:33:57.000Z"
     },
     {
       "id": "hf:paper:2612.26190",
@@ -354,23 +371,6 @@
       "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
-      "id": "hn:50940325",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Mistral 5 Nano and Flash",
-      "titleZh": "Mistral 发布 Nano 和 Flash 小模型系列",
-      "why": "网友热议 Mistral 新发布的小参数模型在性能与效率上的表现。",
-      "url": "https://news.ycombinator.com/item?id=50940325",
-      "link": "https://mistral.ai/news/mistral-5/",
-      "metric": {
-        "up": 429,
-        "comments": 164
-      },
-      "heat": 0.226,
-      "publishedAt": "2026-12-17T18:33:57.000Z"
-    },
-    {
       "id": "hn:50927560",
       "src": "hn",
       "source": "Hacker News",
@@ -381,11 +381,28 @@
       "url": "https://news.ycombinator.com/item?id=50927560",
       "link": "https://wisdomtable.ai/",
       "metric": {
-        "up": 468,
-        "comments": 136
+        "up": 470,
+        "comments": 137
       },
       "heat": 0.221,
       "publishedAt": "2026-12-16T23:02:25.000Z"
+    },
+    {
+      "id": "hn:50938868",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude Conjectures",
+      "titleZh": "Claude Conjectures：深度探讨 Claude 的能力边界",
+      "why": "网友们围绕 Claude 模型的潜在能力与逻辑推演展开热烈讨论。",
+      "url": "https://news.ycombinator.com/item?id=50938868",
+      "link": "https://www.anthropic.com/conjectures",
+      "metric": {
+        "up": 351,
+        "comments": 192
+      },
+      "heat": 0.219,
+      "publishedAt": "2026-12-17T17:05:34.000Z"
     },
     {
       "id": "hf:paper:2612.26079",
@@ -405,6 +422,23 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
+      "id": "hn:50938539",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "titleZh": "因疑似违规使用 Gemini，谷歌封禁整个 GCP 项目",
+      "why": "用户反馈因触犯 Gemini 使用条款导致 GCP 项目被强制停用，引发争议。",
+      "url": "https://news.ycombinator.com/item?id=50938539",
+      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "metric": {
+        "up": 362,
+        "comments": 172
+      },
+      "heat": 0.21,
+      "publishedAt": "2026-12-17T16:45:43.000Z"
+    },
+    {
       "id": "v2ex:1265503",
       "src": "v2ex",
       "source": "V2EX",
@@ -419,40 +453,6 @@
       },
       "heat": 0.206,
       "publishedAt": "2026-12-17T08:47:33.000Z"
-    },
-    {
-      "id": "hn:50938539",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "titleZh": "因疑似违规使用 Gemini，谷歌封禁整个 GCP 项目",
-      "why": "用户反馈因触犯 Gemini 使用条款导致 GCP 项目被强制停用，引发争议。",
-      "url": "https://news.ycombinator.com/item?id=50938539",
-      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "metric": {
-        "up": 351,
-        "comments": 169
-      },
-      "heat": 0.205,
-      "publishedAt": "2026-12-17T16:45:43.000Z"
-    },
-    {
-      "id": "hn:50938868",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude Conjectures",
-      "titleZh": "Claude Conjectures：深度探讨 Claude 的能力边界",
-      "why": "网友们围绕 Claude 模型的潜在能力与逻辑推演展开热烈讨论。",
-      "url": "https://news.ycombinator.com/item?id=50938868",
-      "link": "https://www.anthropic.com/conjectures",
-      "metric": {
-        "up": 323,
-        "comments": 173
-      },
-      "heat": 0.199,
-      "publishedAt": "2026-12-17T17:05:34.000Z"
     },
     {
       "id": "v2ex:1265236",
@@ -481,10 +481,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 540,
-        "trend": 523
+        "likes": 582,
+        "trend": 560
       },
-      "heat": 0.177,
+      "heat": 0.19,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -522,6 +522,23 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
+      "id": "hf:paper:2612.27215",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "titleZh": "解决视频生成中的视觉漂移：因果并行解码蒸馏法",
+      "why": "学术界提出新方法提升自回归视频生成模型的质量，有效缓解长序列生成的视觉漂移问题。",
+      "url": "https://huggingface.co/papers/2612.27215",
+      "link": "",
+      "metric": {
+        "up": 13,
+        "comments": 1
+      },
+      "heat": 0.176,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
       "id": "github:google-gemini/gemini-skills",
       "src": "github",
       "source": "GitHub 趋势",
@@ -533,10 +550,10 @@
       "link": "",
       "metric": {
         "stars": 242,
-        "total": 5879
+        "total": 5887
       },
       "heat": 0.169,
-      "publishedAt": "2026-12-17T20:49:54.306Z"
+      "publishedAt": "2026-12-17T21:17:44.959Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -549,8 +566,8 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 659,
-        "trend": 475
+        "likes": 665,
+        "trend": 476
       },
       "heat": 0.161,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -572,40 +589,6 @@
       "publishedAt": "2026-12-17T08:46:30.000Z"
     },
     {
-      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "Ideogram-4.6-dev 发布",
-      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "link": "",
-      "metric": {
-        "likes": 1341,
-        "trend": 443
-      },
-      "heat": 0.15,
-      "publishedAt": "2026-12-01T19:10:20.000Z"
-    },
-    {
-      "id": "hf:paper:2612.27215",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-      "titleZh": "解决视频生成中的视觉漂移：因果并行解码蒸馏法",
-      "why": "学术界提出新方法提升自回归视频生成模型的质量，有效缓解长序列生成的视觉漂移问题。",
-      "url": "https://huggingface.co/papers/2612.27215",
-      "link": "",
-      "metric": {
-        "up": 11,
-        "comments": 1
-      },
-      "heat": 0.149,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
-    },
-    {
       "id": "hn:50935626",
       "src": "hn",
       "source": "Hacker News",
@@ -616,11 +599,28 @@
       "url": "https://news.ycombinator.com/item?id=50935626",
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "metric": {
-        "up": 77,
-        "comments": 204
+        "up": 83,
+        "comments": 208
       },
-      "heat": 0.145,
+      "heat": 0.149,
       "publishedAt": "2026-12-17T13:40:46.000Z"
+    },
+    {
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "link": "",
+      "metric": {
+        "likes": 1342,
+        "trend": 440
+      },
+      "heat": 0.149,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
       "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
@@ -633,10 +633,10 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 604,
-        "trend": 381
+        "likes": 608,
+        "trend": 377
       },
-      "heat": 0.129,
+      "heat": 0.128,
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
@@ -682,7 +682,7 @@
       "url": "https://news.ycombinator.com/item?id=50937919",
       "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
       "metric": {
-        "up": 303,
+        "up": 304,
         "comments": 9
       },
       "heat": 0.096,
