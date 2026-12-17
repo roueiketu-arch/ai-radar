@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:17:38.637Z",
+  "updatedAt": "2026-12-17T11:47:50.280Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://www.v2ex.com/t/1265332",
       "link": "",
       "metric": {
-        "comments": 75
+        "comments": 76
       },
       "heat": 1,
       "publishedAt": "2026-12-17T00:37:36.000Z"
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1432,
-        "total": 18543
+        "total": 18564
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T11:17:38.637Z"
+      "publishedAt": "2026-12-17T11:47:50.280Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3408,
-        "trend": 2858
+        "likes": 3416,
+        "trend": 2864
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 1341,
-        "total": 350223
+        "total": 350257
       },
       "heat": 0.936,
-      "publishedAt": "2026-12-17T11:17:38.637Z"
+      "publishedAt": "2026-12-17T11:47:50.280Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1270,
-        "total": 71889
+        "total": 71913
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-17T11:17:38.637Z"
+      "publishedAt": "2026-12-17T11:47:50.280Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,26 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1238,
-        "total": 10670
+        "total": 10694
       },
       "heat": 0.865,
-      "publishedAt": "2026-12-17T11:17:38.637Z"
-    },
-    {
-      "id": "v2ex:1265454",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "全民 AI 时代，为什么大厂反而裁员少了？",
-      "titleZh": "大厂AI时代裁员现象讨论",
-      "why": "网友探讨在大模型浪潮下，为何互联网大厂近期裁员规模有所减少。",
-      "url": "https://www.v2ex.com/t/1265454",
-      "link": "",
-      "metric": {
-        "comments": 48
-      },
-      "heat": 0.7,
-      "publishedAt": "2026-12-17T06:36:18.000Z"
+      "publishedAt": "2026-12-17T11:47:50.280Z"
     },
     {
       "id": "hf:paper:2612.25958",
@@ -147,11 +131,27 @@
       "url": "https://huggingface.co/papers/2612.25958",
       "link": "",
       "metric": {
-        "up": 46,
+        "up": 52,
         "comments": 1
       },
-      "heat": 0.644,
+      "heat": 0.726,
       "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1265454",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "全民 AI 时代，为什么大厂反而裁员少了？",
+      "titleZh": "大厂AI时代裁员现象讨论",
+      "why": "网友探讨在大模型浪潮下，为何互联网大厂近期裁员规模有所减少。",
+      "url": "https://www.v2ex.com/t/1265454",
+      "link": "",
+      "metric": {
+        "comments": 51
+      },
+      "heat": 0.725,
+      "publishedAt": "2026-12-17T06:36:18.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -164,11 +164,44 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10276,
-        "trend": 1551
+        "likes": 10280,
+        "trend": 1549
       },
-      "heat": 0.543,
+      "heat": 0.541,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hf:paper:2612.26075",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "titleZh": "新研究探讨流式视频理解中历史记忆的有效性",
+      "why": "研究指出仅利用近期帧的模型表现可媲美复杂记忆系统，引发对视频理解架构的探讨。",
+      "url": "https://huggingface.co/papers/2612.26075",
+      "link": "",
+      "metric": {
+        "up": 37,
+        "comments": 2
+      },
+      "heat": 0.517,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1265380",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT6.3 最新 prompt 焚决",
+      "titleZh": "GPT 提示词技巧：如何让大模型直接输出结果",
+      "why": "网友分享了一种特定的 prompt 技巧，通过伪装指令减少模型的无效确认与废话。",
+      "url": "https://www.v2ex.com/t/1265380",
+      "link": "",
+      "metric": {
+        "comments": 47
+      },
+      "heat": 0.516,
+      "publishedAt": "2026-12-17T02:49:42.000Z"
     },
     {
       "id": "hf:paper:2612.21769",
@@ -184,41 +217,8 @@
         "up": 36,
         "comments": 1
       },
-      "heat": 0.504,
+      "heat": 0.503,
       "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1265380",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT6.3 最新 prompt 焚决",
-      "titleZh": "GPT 提示词技巧：如何让大模型直接输出结果",
-      "why": "网友分享了一种特定的 prompt 技巧，通过伪装指令减少模型的无效确认与废话。",
-      "url": "https://www.v2ex.com/t/1265380",
-      "link": "",
-      "metric": {
-        "comments": 45
-      },
-      "heat": 0.5,
-      "publishedAt": "2026-12-17T02:49:42.000Z"
-    },
-    {
-      "id": "hf:paper:2612.26075",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
-      "titleZh": "新研究探讨流式视频理解中历史记忆的有效性",
-      "why": "研究指出仅利用近期帧的模型表现可媲美复杂记忆系统，引发对视频理解架构的探讨。",
-      "url": "https://huggingface.co/papers/2612.26075",
-      "link": "",
-      "metric": {
-        "up": 34,
-        "comments": 2
-      },
-      "heat": 0.476,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "hn:50921547",
@@ -231,11 +231,28 @@
       "url": "https://news.ycombinator.com/item?id=50921547",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 710,
-        "comments": 326
+        "up": 711,
+        "comments": 327
       },
-      "heat": 0.452,
+      "heat": 0.449,
       "publishedAt": "2026-12-16T16:03:28.000Z"
+    },
+    {
+      "id": "hf:paper:2612.26709",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "titleZh": "AuraWorld：通过代码自我演进生成真实物理世界的代理框架",
+      "why": "研究者提出一种通过 AI 代理编写代码并结合视频生成模型，实现自我演进式世界模型构建的新方案。",
+      "url": "https://huggingface.co/papers/2612.26709",
+      "link": "",
+      "metric": {
+        "up": 30,
+        "comments": 1
+      },
+      "heat": 0.419,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "hn:50921788",
@@ -248,10 +265,10 @@
       "url": "https://news.ycombinator.com/item?id=50921788",
       "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 506,
-        "comments": 376
+        "up": 509,
+        "comments": 377
       },
-      "heat": 0.418,
+      "heat": 0.416,
       "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
@@ -268,7 +285,7 @@
         "up": 29,
         "comments": 1
       },
-      "heat": 0.406,
+      "heat": 0.405,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -283,27 +300,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 339438
+        "total": 339449
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-17T11:17:38.637Z"
-    },
-    {
-      "id": "hf:paper:2612.26709",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-      "titleZh": "AuraWorld：通过代码自我演进生成真实物理世界的代理框架",
-      "why": "研究者提出一种通过 AI 代理编写代码并结合视频生成模型，实现自我演进式世界模型构建的新方案。",
-      "url": "https://huggingface.co/papers/2612.26709",
-      "link": "",
-      "metric": {
-        "up": 28,
-        "comments": 1
-      },
-      "heat": 0.392,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
+      "publishedAt": "2026-12-17T11:47:50.280Z"
     },
     {
       "id": "v2ex:1265213",
@@ -318,7 +318,7 @@
       "metric": {
         "comments": 33
       },
-      "heat": 0.367,
+      "heat": 0.363,
       "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
@@ -332,10 +332,10 @@
       "url": "https://news.ycombinator.com/item?id=50921426",
       "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "metric": {
-        "up": 599,
+        "up": 600,
         "comments": 235
       },
-      "heat": 0.355,
+      "heat": 0.352,
       "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
@@ -350,10 +350,10 @@
       "link": "",
       "metric": {
         "stars": 388,
-        "total": 2038
+        "total": 2040
       },
       "heat": 0.271,
-      "publishedAt": "2026-12-17T11:17:38.637Z"
+      "publishedAt": "2026-12-17T11:47:50.280Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -366,10 +366,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1027,
-        "trend": 765
+        "likes": 1031,
+        "trend": 769
       },
-      "heat": 0.268,
+      "heat": 0.269,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -386,7 +386,7 @@
         "up": 18,
         "comments": 3
       },
-      "heat": 0.252,
+      "heat": 0.251,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -402,7 +402,7 @@
       "metric": {
         "comments": 22
       },
-      "heat": 0.244,
+      "heat": 0.242,
       "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
@@ -418,7 +418,7 @@
       "metric": {
         "comments": 20
       },
-      "heat": 0.222,
+      "heat": 0.22,
       "publishedAt": "2026-12-17T08:23:47.000Z"
     },
     {
@@ -432,10 +432,10 @@
       "url": "https://news.ycombinator.com/item?id=50921838",
       "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "metric": {
-        "up": 213,
+        "up": 214,
         "comments": 212
       },
-      "heat": 0.212,
+      "heat": 0.21,
       "publishedAt": "2026-12-16T16:24:50.000Z"
     },
     {
@@ -451,7 +451,7 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.211,
+      "heat": 0.209,
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
@@ -468,7 +468,7 @@
         "up": 15,
         "comments": 1
       },
-      "heat": 0.21,
+      "heat": 0.209,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -482,10 +482,10 @@
       "url": "https://news.ycombinator.com/item?id=50925298",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "metric": {
-        "up": 323,
+        "up": 324,
         "comments": 121
       },
-      "heat": 0.188,
+      "heat": 0.186,
       "publishedAt": "2026-12-16T20:07:25.000Z"
     },
     {
@@ -500,9 +500,9 @@
       "link": "",
       "metric": {
         "likes": 1325,
-        "trend": 532
+        "trend": 523
       },
-      "heat": 0.186,
+      "heat": 0.183,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -518,7 +518,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.178,
+      "heat": 0.176,
       "publishedAt": "2026-12-17T08:47:33.000Z"
     },
     {
@@ -533,10 +533,27 @@
       "link": "",
       "metric": {
         "stars": 242,
-        "total": 5609
+        "total": 5631
       },
       "heat": 0.169,
-      "publishedAt": "2026-12-17T11:17:38.637Z"
+      "publishedAt": "2026-12-17T11:47:50.280Z"
+    },
+    {
+      "id": "hn:50927560",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "titleZh": "80岁老人用Claude打造“智慧游乐场”",
+      "why": "非程序员背景的老人用Claude在iPad上开发应用，引发对AI降低编程门槛的讨论。",
+      "url": "https://news.ycombinator.com/item?id=50927560",
+      "link": "https://wisdomtable.ai/",
+      "metric": {
+        "up": 331,
+        "comments": 84
+      },
+      "heat": 0.164,
+      "publishedAt": "2026-12-16T23:02:25.000Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -556,23 +573,6 @@
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
-      "id": "hn:50927560",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "titleZh": "80岁老人用Claude打造“智慧游乐场”",
-      "why": "非程序员背景的老人用Claude在iPad上开发应用，引发对AI降低编程门槛的讨论。",
-      "url": "https://news.ycombinator.com/item?id=50927560",
-      "link": "https://wisdomtable.ai/",
-      "metric": {
-        "up": 319,
-        "comments": 81
-      },
-      "heat": 0.16,
-      "publishedAt": "2026-12-16T23:02:25.000Z"
-    },
-    {
       "id": "v2ex:1265502",
       "src": "v2ex",
       "source": "V2EX",
@@ -585,7 +585,7 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.156,
+      "heat": 0.154,
       "publishedAt": "2026-12-17T08:46:30.000Z"
     },
     {
@@ -599,10 +599,10 @@
       "url": "https://huggingface.co/papers/2612.26249",
       "link": "",
       "metric": {
-        "up": 10,
+        "up": 11,
         "comments": 1
       },
-      "heat": 0.14,
+      "heat": 0.154,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -636,7 +636,7 @@
         "up": 228,
         "comments": 92
       },
-      "heat": 0.137,
+      "heat": 0.136,
       "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
@@ -650,8 +650,8 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 584,
-        "trend": 376
+        "likes": 585,
+        "trend": 377
       },
       "heat": 0.132,
       "publishedAt": "2026-12-10T13:37:26.000Z"
@@ -669,25 +669,25 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.111,
+      "heat": 0.11,
       "publishedAt": "2026-12-17T05:02:51.000Z"
     },
     {
-      "id": "hn:50922761",
+      "id": "hn:50933107",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Why I believe Anthropic is not trustworthy",
-      "titleZh": "为什么说 Anthropic 在信任度上存在风险？",
-      "why": "网友发起讨论质疑 Anthropic 的产品透明度及商业策略，引发社区热议。",
-      "url": "https://news.ycombinator.com/item?id=50922761",
-      "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "titleZh": "Claude Opus 5.5 针对华为 GPU 咨询触发安全拦截",
+      "why": "用户询问如何利用华为 Atlas 显卡运行本地模型时，被模型判定为违反安全策略。",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "link": "",
       "metric": {
-        "up": 134,
-        "comments": 60
+        "up": 145,
+        "comments": 61
       },
-      "heat": 0.084,
-      "publishedAt": "2026-12-16T17:29:10.000Z"
+      "heat": 0.088,
+      "publishedAt": "2026-12-17T09:18:12.000Z"
     }
   ],
   "homeCount": 5
