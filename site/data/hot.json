@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:17:38.755Z",
+  "updatedAt": "2026-12-17T12:47:43.737Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://www.v2ex.com/t/1265332",
       "link": "",
       "metric": {
-        "comments": 76
+        "comments": 77
       },
       "heat": 1,
       "publishedAt": "2026-12-17T00:37:36.000Z"
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1432,
-        "total": 18592
+        "total": 18615
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T12:17:38.755Z"
+      "publishedAt": "2026-12-17T12:47:43.737Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3424,
-        "trend": 2869
+        "likes": 3432,
+        "trend": 2872
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 1341,
-        "total": 350288
+        "total": 350314
       },
       "heat": 0.936,
-      "publishedAt": "2026-12-17T12:17:38.755Z"
+      "publishedAt": "2026-12-17T12:47:43.737Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1270,
-        "total": 71939
+        "total": 71972
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-17T12:17:38.755Z"
+      "publishedAt": "2026-12-17T12:47:43.737Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1238,
-        "total": 10717
+        "total": 10741
       },
       "heat": 0.865,
-      "publishedAt": "2026-12-17T12:17:38.755Z"
+      "publishedAt": "2026-12-17T12:47:43.737Z"
     },
     {
       "id": "v2ex:1265454",
@@ -131,9 +131,9 @@
       "url": "https://www.v2ex.com/t/1265454",
       "link": "",
       "metric": {
-        "comments": 55
+        "comments": 58
       },
-      "heat": 0.769,
+      "heat": 0.793,
       "publishedAt": "2026-12-17T06:36:18.000Z"
     },
     {
@@ -150,8 +150,24 @@
         "up": 52,
         "comments": 1
       },
-      "heat": 0.725,
+      "heat": 0.724,
       "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1265380",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT6.3 最新 prompt 焚决",
+      "titleZh": "GPT 提示词技巧：如何让大模型直接输出结果",
+      "why": "网友分享了一种特定的 prompt 技巧，通过伪装指令减少模型的无效确认与废话。",
+      "url": "https://www.v2ex.com/t/1265380",
+      "link": "",
+      "metric": {
+        "comments": 49
+      },
+      "heat": 0.696,
+      "publishedAt": "2026-12-17T02:49:42.000Z"
     },
     {
       "id": "hf:paper:2612.26075",
@@ -164,10 +180,10 @@
       "url": "https://huggingface.co/papers/2612.26075",
       "link": "",
       "metric": {
-        "up": 39,
+        "up": 40,
         "comments": 2
       },
-      "heat": 0.544,
+      "heat": 0.557,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -181,27 +197,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10283,
-        "trend": 1546
+        "likes": 10287,
+        "trend": 1547
       },
       "heat": 0.539,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "v2ex:1265380",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT6.3 最新 prompt 焚决",
-      "titleZh": "GPT 提示词技巧：如何让大模型直接输出结果",
-      "why": "网友分享了一种特定的 prompt 技巧，通过伪装指令减少模型的无效确认与废话。",
-      "url": "https://www.v2ex.com/t/1265380",
-      "link": "",
-      "metric": {
-        "comments": 47
-      },
-      "heat": 0.516,
-      "publishedAt": "2026-12-17T02:49:42.000Z"
     },
     {
       "id": "hf:paper:2612.21769",
@@ -217,25 +217,8 @@
         "up": 36,
         "comments": 1
       },
-      "heat": 0.502,
+      "heat": 0.501,
       "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50921547",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Titanium",
-      "titleZh": "Gemini Titanium新模型热议",
-      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
-      "url": "https://news.ycombinator.com/item?id=50921547",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "metric": {
-        "up": 713,
-        "comments": 328
-      },
-      "heat": 0.447,
-      "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
       "id": "hf:paper:2612.26709",
@@ -248,11 +231,28 @@
       "url": "https://huggingface.co/papers/2612.26709",
       "link": "",
       "metric": {
-        "up": 31,
+        "up": 32,
         "comments": 1
       },
-      "heat": 0.432,
+      "heat": 0.446,
       "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50921547",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Titanium",
+      "titleZh": "Gemini Titanium新模型热议",
+      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
+      "url": "https://news.ycombinator.com/item?id=50921547",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "metric": {
+        "up": 716,
+        "comments": 328
+      },
+      "heat": 0.444,
+      "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
       "id": "hn:50921788",
@@ -265,8 +265,8 @@
       "url": "https://news.ycombinator.com/item?id=50921788",
       "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 510,
-        "comments": 380
+        "up": 513,
+        "comments": 383
       },
       "heat": 0.414,
       "publishedAt": "2026-12-16T16:22:03.000Z"
@@ -300,10 +300,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 339459
+        "total": 339478
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-17T12:17:38.755Z"
+      "publishedAt": "2026-12-17T12:47:43.737Z"
     },
     {
       "id": "v2ex:1265213",
@@ -318,7 +318,7 @@
       "metric": {
         "comments": 33
       },
-      "heat": 0.363,
+      "heat": 0.359,
       "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
@@ -332,10 +332,10 @@
       "url": "https://news.ycombinator.com/item?id=50921426",
       "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "metric": {
-        "up": 600,
+        "up": 601,
         "comments": 235
       },
-      "heat": 0.349,
+      "heat": 0.347,
       "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
@@ -350,10 +350,10 @@
       "link": "",
       "metric": {
         "stars": 388,
-        "total": 2045
+        "total": 2054
       },
       "heat": 0.271,
-      "publishedAt": "2026-12-17T12:17:38.755Z"
+      "publishedAt": "2026-12-17T12:47:43.737Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -366,27 +366,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1033,
-        "trend": 771
+        "likes": 1034,
+        "trend": 772
       },
       "heat": 0.269,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "v2ex:1265493",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "大家体验 skydive 了吗，这么逆天但是站里好像没人聊",
-      "titleZh": "AI 自动化工具 Skydive 体验反馈",
-      "why": "网友称其操作电脑速度极其丝滑，响应能力远超普通浏览器自动化工具。",
-      "url": "https://www.v2ex.com/t/1265493",
-      "link": "",
-      "metric": {
-        "comments": 23
-      },
-      "heat": 0.253,
-      "publishedAt": "2026-12-17T08:23:47.000Z"
     },
     {
       "id": "hf:paper:2612.26190",
@@ -406,6 +390,22 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
+      "id": "v2ex:1265493",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "大家体验 skydive 了吗，这么逆天但是站里好像没人聊",
+      "titleZh": "AI 自动化工具 Skydive 体验反馈",
+      "why": "网友称其操作电脑速度极其丝滑，响应能力远超普通浏览器自动化工具。",
+      "url": "https://www.v2ex.com/t/1265493",
+      "link": "",
+      "metric": {
+        "comments": 23
+      },
+      "heat": 0.25,
+      "publishedAt": "2026-12-17T08:23:47.000Z"
+    },
+    {
       "id": "v2ex:1265143",
       "src": "v2ex",
       "source": "V2EX",
@@ -418,41 +418,8 @@
       "metric": {
         "comments": 22
       },
-      "heat": 0.242,
+      "heat": 0.239,
       "publishedAt": "2026-12-16T05:42:30.000Z"
-    },
-    {
-      "id": "hn:50921838",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "titleZh": "这款热水器内置两张 RTX 4090 显卡",
-      "why": "网友热议这款售价 799 美元的热水器，将加热功能与 AI 计算结合的设计极具争议。",
-      "url": "https://news.ycombinator.com/item?id=50921838",
-      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "metric": {
-        "up": 214,
-        "comments": 213
-      },
-      "heat": 0.209,
-      "publishedAt": "2026-12-16T16:24:50.000Z"
-    },
-    {
-      "id": "v2ex:1265236",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "突然提示：Gemini 目前不支持你所在的地区",
-      "titleZh": "Gemini 提示当前地区不可用",
-      "why": "用户反馈 Gemini 出现地区访问限制，切换节点可解决问题。",
-      "url": "https://www.v2ex.com/t/1265236",
-      "link": "",
-      "metric": {
-        "comments": 19
-      },
-      "heat": 0.209,
-      "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
       "id": "hf:paper:2612.26079",
@@ -472,6 +439,39 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
+      "id": "hn:50921838",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "titleZh": "这款热水器内置两张 RTX 4090 显卡",
+      "why": "网友热议这款售价 799 美元的热水器，将加热功能与 AI 计算结合的设计极具争议。",
+      "url": "https://news.ycombinator.com/item?id=50921838",
+      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "metric": {
+        "up": 214,
+        "comments": 213
+      },
+      "heat": 0.207,
+      "publishedAt": "2026-12-16T16:24:50.000Z"
+    },
+    {
+      "id": "v2ex:1265236",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "突然提示：Gemini 目前不支持你所在的地区",
+      "titleZh": "Gemini 提示当前地区不可用",
+      "why": "用户反馈 Gemini 出现地区访问限制，切换节点可解决问题。",
+      "url": "https://www.v2ex.com/t/1265236",
+      "link": "",
+      "metric": {
+        "comments": 19
+      },
+      "heat": 0.207,
+      "publishedAt": "2026-12-16T09:12:58.000Z"
+    },
+    {
       "id": "hn:50925298",
       "src": "hn",
       "source": "Hacker News",
@@ -482,11 +482,27 @@
       "url": "https://news.ycombinator.com/item?id=50925298",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "metric": {
-        "up": 326,
+        "up": 330,
         "comments": 121
       },
       "heat": 0.185,
       "publishedAt": "2026-12-16T20:07:25.000Z"
+    },
+    {
+      "id": "v2ex:1265503",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "ChatGPT 怎么感觉没有我想象中的那么好？还是我使用方式不对？",
+      "titleZh": "ChatGPT 写代码效果不理想？可能是 Prompt 约束不足",
+      "why": "网友反馈在使用 ChatGPT 开发项目时代码质量不佳，引发关于如何优化 AI 编码引导的讨论。",
+      "url": "https://www.v2ex.com/t/1265503",
+      "link": "",
+      "metric": {
+        "comments": 17
+      },
+      "heat": 0.185,
+      "publishedAt": "2026-12-17T08:47:33.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -500,26 +516,27 @@
       "link": "",
       "metric": {
         "likes": 1325,
-        "trend": 521
+        "trend": 511
       },
-      "heat": 0.182,
+      "heat": 0.178,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
-      "id": "v2ex:1265503",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:50927560",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "ChatGPT 怎么感觉没有我想象中的那么好？还是我使用方式不对？",
-      "titleZh": "ChatGPT 写代码效果不理想？可能是 Prompt 约束不足",
-      "why": "网友反馈在使用 ChatGPT 开发项目时代码质量不佳，引发关于如何优化 AI 编码引导的讨论。",
-      "url": "https://www.v2ex.com/t/1265503",
-      "link": "",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "titleZh": "80岁老人用Claude打造“智慧游乐场”",
+      "why": "非程序员背景的老人用Claude在iPad上开发应用，引发对AI降低编程门槛的讨论。",
+      "url": "https://news.ycombinator.com/item?id=50927560",
+      "link": "https://wisdomtable.ai/",
       "metric": {
-        "comments": 16
+        "up": 345,
+        "comments": 91
       },
-      "heat": 0.176,
-      "publishedAt": "2026-12-17T08:47:33.000Z"
+      "heat": 0.171,
+      "publishedAt": "2026-12-16T23:02:25.000Z"
     },
     {
       "id": "github:google-gemini/gemini-skills",
@@ -533,27 +550,10 @@
       "link": "",
       "metric": {
         "stars": 242,
-        "total": 5644
+        "total": 5665
       },
       "heat": 0.169,
-      "publishedAt": "2026-12-17T12:17:38.755Z"
-    },
-    {
-      "id": "hn:50927560",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "titleZh": "80岁老人用Claude打造“智慧游乐场”",
-      "why": "非程序员背景的老人用Claude在iPad上开发应用，引发对AI降低编程门槛的讨论。",
-      "url": "https://news.ycombinator.com/item?id=50927560",
-      "link": "https://wisdomtable.ai/",
-      "metric": {
-        "up": 339,
-        "comments": 88
-      },
-      "heat": 0.168,
-      "publishedAt": "2026-12-16T23:02:25.000Z"
+      "publishedAt": "2026-12-17T12:47:43.737Z"
     },
     {
       "id": "v2ex:1265502",
@@ -568,7 +568,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.165,
+      "heat": 0.163,
       "publishedAt": "2026-12-17T08:46:30.000Z"
     },
     {
@@ -606,21 +606,21 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
-      "id": "hf:paper:2612.24502",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
-      "titleZh": "TileStream：面向离线与流式视频理解的编解码引导模型",
-      "why": "通过视频编解码技术减少Token消耗，提升长视频理解与交互效率。",
-      "url": "https://huggingface.co/papers/2612.24502",
+      "id": "hn:50933107",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "titleZh": "Claude Opus 5.5 针对华为 GPU 咨询触发安全拦截",
+      "why": "用户询问如何利用华为 Atlas 显卡运行本地模型时，被模型判定为违反安全策略。",
+      "url": "https://news.ycombinator.com/item?id=50933107",
       "link": "",
       "metric": {
-        "up": 10,
-        "comments": 2
+        "up": 231,
+        "comments": 99
       },
       "heat": 0.139,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
+      "publishedAt": "2026-12-17T09:18:12.000Z"
     },
     {
       "id": "hn:50922254",
@@ -634,7 +634,7 @@
       "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
       "metric": {
         "up": 228,
-        "comments": 92
+        "comments": 93
       },
       "heat": 0.134,
       "publishedAt": "2026-12-16T16:53:55.000Z"
@@ -657,21 +657,21 @@
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
-      "id": "hn:50933107",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "titleZh": "Claude Opus 5.5 针对华为 GPU 咨询触发安全拦截",
-      "why": "用户询问如何利用华为 Atlas 显卡运行本地模型时，被模型判定为违反安全策略。",
-      "url": "https://news.ycombinator.com/item?id=50933107",
+      "id": "hf:paper:2612.24998",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Grounding Dexterous World Action Models in Physical Representations",
+      "titleZh": "探索动作模型与物理表达的结合，提升机器人灵巧手操作",
+      "why": "论文提出一种新模型，解决了现有动作模型在复杂灵巧手任务中难以精准对齐物理动作的问题。",
+      "url": "https://huggingface.co/papers/2612.24998",
       "link": "",
       "metric": {
-        "up": 187,
-        "comments": 87
+        "up": 9,
+        "comments": 1
       },
-      "heat": 0.118,
-      "publishedAt": "2026-12-17T09:18:12.000Z"
+      "heat": 0.125,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "v2ex:1265425",
@@ -686,7 +686,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.11,
+      "heat": 0.109,
       "publishedAt": "2026-12-17T05:02:51.000Z"
     }
   ],
