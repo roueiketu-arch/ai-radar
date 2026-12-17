@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:18:07.934Z",
+  "updatedAt": "2026-12-17T00:47:43.082Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -31,7 +31,7 @@
       "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "metric": {
         "up": 559,
-        "comments": 335
+        "comments": 336
       },
       "heat": 1,
       "publishedAt": "2026-12-16T11:02:32.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2614,
-        "total": 17906
+        "total": 17938
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T00:18:07.934Z"
+      "publishedAt": "2026-12-17T00:47:43.082Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3259,
-        "trend": 2756
+        "likes": 3267,
+        "trend": 2760
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=50921547",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 623,
-        "comments": 297
+        "up": 629,
+        "comments": 300
       },
-      "heat": 0.99,
+      "heat": 0.998,
       "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
@@ -101,7 +101,7 @@
         "up": 500,
         "comments": 288
       },
-      "heat": 0.876,
+      "heat": 0.874,
       "publishedAt": "2026-12-16T03:26:39.000Z"
     },
     {
@@ -115,11 +115,28 @@
       "url": "https://news.ycombinator.com/item?id=50921788",
       "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 402,
-        "comments": 310
+        "up": 413,
+        "comments": 314
       },
-      "heat": 0.832,
+      "heat": 0.846,
       "publishedAt": "2026-12-16T16:22:03.000Z"
+    },
+    {
+      "id": "hn:50921426",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
+      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
+      "url": "https://news.ycombinator.com/item?id=50921426",
+      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "metric": {
+        "up": 553,
+        "comments": 222
+      },
+      "heat": 0.81,
+      "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
       "id": "github:heygen-com/hyperframes",
@@ -133,27 +150,10 @@
       "link": "",
       "metric": {
         "stars": 2118,
-        "total": 108539
+        "total": 108561
       },
       "heat": 0.81,
-      "publishedAt": "2026-12-17T00:18:07.934Z"
-    },
-    {
-      "id": "hn:50921426",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
-      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
-      "url": "https://news.ycombinator.com/item?id=50921426",
-      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "metric": {
-        "up": 550,
-        "comments": 220
-      },
-      "heat": 0.806,
-      "publishedAt": "2026-12-16T15:54:59.000Z"
+      "publishedAt": "2026-12-17T00:47:43.082Z"
     },
     {
       "id": "hf:paper:2612.11004",
@@ -169,7 +169,7 @@
         "up": 41,
         "comments": 1
       },
-      "heat": 0.595,
+      "heat": 0.594,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -183,10 +183,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10166,
-        "trend": 1596
+        "likes": 10170,
+        "trend": 1590
       },
-      "heat": 0.579,
+      "heat": 0.576,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -203,7 +203,7 @@
         "up": 35,
         "comments": 3
       },
-      "heat": 0.508,
+      "heat": 0.507,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -218,10 +218,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 349566
+        "total": 349598
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-17T00:18:07.934Z"
+      "publishedAt": "2026-12-17T00:47:43.082Z"
     },
     {
       "id": "hn:50921838",
@@ -234,10 +234,10 @@
       "url": "https://news.ycombinator.com/item?id=50921838",
       "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "metric": {
-        "up": 191,
-        "comments": 182
+        "up": 193,
+        "comments": 184
       },
-      "heat": 0.452,
+      "heat": 0.456,
       "publishedAt": "2026-12-16T16:24:50.000Z"
     },
     {
@@ -251,7 +251,7 @@
       "url": "https://news.ycombinator.com/item?id=50913660",
       "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
       "metric": {
-        "up": 190,
+        "up": 191,
         "comments": 101
       },
       "heat": 0.319,
@@ -285,10 +285,10 @@
       "url": "https://news.ycombinator.com/item?id=50925298",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "metric": {
-        "up": 210,
-        "comments": 84
+        "up": 215,
+        "comments": 88
       },
-      "heat": 0.308,
+      "heat": 0.318,
       "publishedAt": "2026-12-16T20:07:25.000Z"
     },
     {
@@ -302,10 +302,10 @@
       "url": "https://news.ycombinator.com/item?id=50922254",
       "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
       "metric": {
-        "up": 207,
-        "comments": 84
+        "up": 209,
+        "comments": 86
       },
-      "heat": 0.305,
+      "heat": 0.31,
       "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
@@ -337,10 +337,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 71264
+        "total": 71287
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-17T00:18:07.934Z"
+      "publishedAt": "2026-12-17T00:47:43.082Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -353,10 +353,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 979,
+        "likes": 984,
         "trend": 730
       },
-      "heat": 0.265,
+      "heat": 0.264,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -372,7 +372,7 @@
       "metric": {
         "comments": 27
       },
-      "heat": 0.255,
+      "heat": 0.252,
       "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
@@ -386,10 +386,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1304,
-        "trend": 690
+        "likes": 1307,
+        "trend": 687
       },
-      "heat": 0.25,
+      "heat": 0.249,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -404,10 +404,10 @@
       "link": "",
       "metric": {
         "stars": 620,
-        "total": 10075
+        "total": 10085
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-17T00:18:07.934Z"
+      "publishedAt": "2026-12-17T00:47:43.082Z"
     },
     {
       "id": "v2ex:1265240",
@@ -422,7 +422,7 @@
       "metric": {
         "comments": 22
       },
-      "heat": 0.208,
+      "heat": 0.206,
       "publishedAt": "2026-12-16T09:19:47.000Z"
     },
     {
@@ -454,10 +454,10 @@
       "link": "",
       "metric": {
         "stars": 523,
-        "total": 1885
+        "total": 1891
       },
       "heat": 0.2,
-      "publishedAt": "2026-12-17T00:18:07.934Z"
+      "publishedAt": "2026-12-17T00:47:43.082Z"
     },
     {
       "id": "v2ex:1265132",
@@ -472,7 +472,7 @@
       "metric": {
         "comments": 21
       },
-      "heat": 0.198,
+      "heat": 0.196,
       "publishedAt": "2026-12-16T04:38:21.000Z"
     },
     {
@@ -488,7 +488,7 @@
       "metric": {
         "comments": 20
       },
-      "heat": 0.189,
+      "heat": 0.187,
       "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
@@ -504,7 +504,7 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.179,
+      "heat": 0.178,
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
@@ -535,8 +535,8 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 626,
-        "trend": 459
+        "likes": 629,
+        "trend": 460
       },
       "heat": 0.167,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -569,8 +569,8 @@
       "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "link": "",
       "metric": {
-        "likes": 1653,
-        "trend": 376
+        "likes": 1655,
+        "trend": 374
       },
       "heat": 0.136,
       "publishedAt": "2026-12-08T01:40:01.000Z"
@@ -586,8 +586,8 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 561,
-        "trend": 363
+        "likes": 566,
+        "trend": 364
       },
       "heat": 0.132,
       "publishedAt": "2026-12-10T13:37:26.000Z"
@@ -606,7 +606,7 @@
         "up": 9,
         "comments": 3
       },
-      "heat": 0.131,
+      "heat": 0.13,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -620,27 +620,11 @@
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
       "link": "",
       "metric": {
-        "likes": 501,
+        "likes": 503,
         "trend": 336
       },
       "heat": 0.122,
       "publishedAt": "2026-12-09T21:59:57.000Z"
-    },
-    {
-      "id": "v2ex:1265008",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Skydive 和我昨天做的「知了」功能类似啊，我去，我的还便宜。",
-      "titleZh": "开源桌面AI工具desktop-ai分享",
-      "why": "开发者分享其自研的桌面AI工具，因与竞品功能相似且性价比更高引发讨论。",
-      "url": "https://www.v2ex.com/t/1265008",
-      "link": "",
-      "metric": {
-        "comments": 9
-      },
-      "heat": 0.085,
-      "publishedAt": "2026-12-15T14:27:46.000Z"
     },
     {
       "id": "github:jamwithai/production-agentic-rag-course",
@@ -654,10 +638,10 @@
       "link": "",
       "metric": {
         "stars": 173,
-        "total": 10884
+        "total": 10893
       },
       "heat": 0.066,
-      "publishedAt": "2026-12-17T00:18:07.934Z"
+      "publishedAt": "2026-12-17T00:47:43.082Z"
     },
     {
       "id": "v2ex:1265140",
@@ -674,6 +658,22 @@
       },
       "heat": 0.047,
       "publishedAt": "2026-12-16T05:34:19.000Z"
+    },
+    {
+      "id": "v2ex:1265296",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "ChatGPT 和 Codex 额度合并，有受益人吗？",
+      "titleZh": "ChatGPT与Codex额度合并引发社区热议",
+      "why": "用户讨论OpenAI调整额度策略的影响，对合并后的使用体验褒贬不一。",
+      "url": "https://www.v2ex.com/t/1265296",
+      "link": "",
+      "metric": {
+        "comments": 2
+      },
+      "heat": 0.019,
+      "publishedAt": "2026-12-16T14:12:59.000Z"
     }
   ],
   "homeCount": 5
