@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T23:17:44.359Z",
+  "updatedAt": "2026-12-17T23:48:05.357Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 15
+      "count": 14
     },
     "v2ex": {
       "ok": true,
@@ -19,6 +19,23 @@
     }
   },
   "items": [
+    {
+      "id": "hn:50933107",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+      "titleZh": "Claude Opus 5.5 针对华为 GPU 咨询触发安全拦截",
+      "why": "用户询问如何利用华为 Atlas 显卡运行本地模型时，被模型判定为违反安全策略。",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "link": "",
+      "metric": {
+        "up": 691,
+        "comments": 320
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-17T09:18:12.000Z"
+    },
     {
       "id": "v2ex:1265332",
       "src": "v2ex",
@@ -47,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1432,
-        "total": 19120
+        "total": 19143
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T23:17:44.359Z"
+      "publishedAt": "2026-12-17T23:48:05.357Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,11 +80,28 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3574,
-        "trend": 2972
+        "likes": 3583,
+        "trend": 2977
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "hn:50940325",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Mistral 5 Nano and Flash",
+      "titleZh": "Mistral 发布 Nano 和 Flash 小模型系列",
+      "why": "网友热议 Mistral 新发布的小参数模型在性能与效率上的表现。",
+      "url": "https://news.ycombinator.com/item?id=50940325",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "metric": {
+        "up": 828,
+        "comments": 224
+      },
+      "heat": 0.959,
+      "publishedAt": "2026-12-17T18:33:57.000Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -81,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1341,
-        "total": 350799
+        "total": 350820
       },
       "heat": 0.936,
-      "publishedAt": "2026-12-17T23:17:44.359Z"
+      "publishedAt": "2026-12-17T23:48:05.357Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -98,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1270,
-        "total": 72454
+        "total": 72473
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-17T23:17:44.359Z"
+      "publishedAt": "2026-12-17T23:48:05.357Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +149,10 @@
       "link": "",
       "metric": {
         "stars": 1238,
-        "total": 11195
+        "total": 11206
       },
       "heat": 0.865,
-      "publishedAt": "2026-12-17T23:17:44.359Z"
+      "publishedAt": "2026-12-17T23:48:05.357Z"
     },
     {
       "id": "v2ex:1265454",
@@ -150,7 +184,7 @@
         "up": 54,
         "comments": 1
       },
-      "heat": 0.727,
+      "heat": 0.726,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -170,6 +204,40 @@
       "publishedAt": "2026-12-17T02:49:42.000Z"
     },
     {
+      "id": "hn:50938868",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude Conjectures",
+      "titleZh": "Claude Conjectures：深度探讨 Claude 的能力边界",
+      "why": "网友们围绕 Claude 模型的潜在能力与逻辑推演展开热烈讨论。",
+      "url": "https://news.ycombinator.com/item?id=50938868",
+      "link": "https://www.anthropic.com/conjectures",
+      "metric": {
+        "up": 435,
+        "comments": 246
+      },
+      "heat": 0.696,
+      "publishedAt": "2026-12-17T17:05:34.000Z"
+    },
+    {
+      "id": "hn:50938539",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "titleZh": "因疑似违规使用 Gemini，谷歌封禁整个 GCP 项目",
+      "why": "用户反馈因触犯 Gemini 使用条款导致 GCP 项目被强制停用，引发争议。",
+      "url": "https://news.ycombinator.com/item?id=50938539",
+      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "metric": {
+        "up": 384,
+        "comments": 182
+      },
+      "heat": 0.562,
+      "publishedAt": "2026-12-17T16:45:43.000Z"
+    },
+    {
       "id": "hf:paper:2612.26075",
       "src": "hf",
       "source": "Hugging Face",
@@ -183,7 +251,7 @@
         "up": 41,
         "comments": 2
       },
-      "heat": 0.552,
+      "heat": 0.551,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -197,11 +265,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10412,
-        "trend": 1483
+        "likes": 10418,
+        "trend": 1480
       },
-      "heat": 0.499,
+      "heat": 0.497,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:50935626",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "titleZh": "如果AI取代了人类所有工作，大家每天该做什么？",
+      "why": "AI对就业市场的潜在冲击引发了关于人类未来生活与意义的深入讨论。",
+      "url": "https://news.ycombinator.com/item?id=50935626",
+      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "metric": {
+        "up": 101,
+        "comments": 264
+      },
+      "heat": 0.473,
+      "publishedAt": "2026-12-17T13:40:46.000Z"
     },
     {
       "id": "hf:paper:2612.26709",
@@ -217,7 +302,7 @@
         "up": 33,
         "comments": 1
       },
-      "heat": 0.444,
+      "heat": 0.443,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -232,44 +317,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 339763
+        "total": 339769
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-17T23:17:44.359Z"
-    },
-    {
-      "id": "hn:50933107",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "titleZh": "Claude Opus 5.5 针对华为 GPU 咨询触发安全拦截",
-      "why": "用户询问如何利用华为 Atlas 显卡运行本地模型时，被模型判定为违反安全策略。",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "link": "",
-      "metric": {
-        "up": 678,
-        "comments": 316
-      },
-      "heat": 0.386,
-      "publishedAt": "2026-12-17T09:18:12.000Z"
-    },
-    {
-      "id": "hn:50940325",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Mistral 5 Nano and Flash",
-      "titleZh": "Mistral 发布 Nano 和 Flash 小模型系列",
-      "why": "网友热议 Mistral 新发布的小参数模型在性能与效率上的表现。",
-      "url": "https://news.ycombinator.com/item?id=50940325",
-      "link": "https://mistral.ai/news/mistral-5/",
-      "metric": {
-        "up": 775,
-        "comments": 216
-      },
-      "heat": 0.356,
-      "publishedAt": "2026-12-17T18:33:57.000Z"
+      "publishedAt": "2026-12-17T23:48:05.357Z"
     },
     {
       "id": "v2ex:1265213",
@@ -304,6 +355,23 @@
       "publishedAt": "2026-12-17T08:23:47.000Z"
     },
     {
+      "id": "hn:50943084",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI companies said the quiet part out loud",
+      "titleZh": "AI 公司公开讨论行业内幕",
+      "why": "网友热议 AI 企业逐渐公开其发展背后的真实意图与行业隐秘规则。",
+      "url": "https://news.ycombinator.com/item?id=50943084",
+      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "metric": {
+        "up": 116,
+        "comments": 129
+      },
+      "heat": 0.281,
+      "publishedAt": "2026-12-17T21:33:07.000Z"
+    },
+    {
       "id": "github:zaneris/passenger",
       "src": "github",
       "source": "GitHub 趋势",
@@ -315,10 +383,10 @@
       "link": "",
       "metric": {
         "stars": 388,
-        "total": 2148
+        "total": 2150
       },
       "heat": 0.271,
-      "publishedAt": "2026-12-17T23:17:44.359Z"
+      "publishedAt": "2026-12-17T23:48:05.357Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -331,28 +399,28 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1077,
+        "likes": 1081,
         "trend": 801
       },
-      "heat": 0.27,
+      "heat": 0.269,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
-      "id": "hn:50938868",
+      "id": "hn:50937919",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Claude Conjectures",
-      "titleZh": "Claude Conjectures：深度探讨 Claude 的能力边界",
-      "why": "网友们围绕 Claude 模型的潜在能力与逻辑推演展开热烈讨论。",
-      "url": "https://news.ycombinator.com/item?id=50938868",
-      "link": "https://www.anthropic.com/conjectures",
+      "title": "Mistral 5 Flash and Nano",
+      "titleZh": "Mistral 发布 5 Flash 和 Nano 系列小模型",
+      "why": "社区热议 Mistral 新模型在轻量化部署上的性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50937919",
+      "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
       "metric": {
-        "up": 422,
-        "comments": 241
+        "up": 307,
+        "comments": 9
       },
-      "heat": 0.267,
-      "publishedAt": "2026-12-17T17:05:34.000Z"
+      "heat": 0.244,
+      "publishedAt": "2026-12-17T16:05:10.000Z"
     },
     {
       "id": "hf:paper:2612.26190",
@@ -372,6 +440,23 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
+      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 728,
+        "trend": 693
+      },
+      "heat": 0.233,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
       "id": "v2ex:1265143",
       "src": "v2ex",
       "source": "V2EX",
@@ -386,40 +471,6 @@
       },
       "heat": 0.227,
       "publishedAt": "2026-12-16T05:42:30.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
-      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 703,
-        "trend": 670
-      },
-      "heat": 0.225,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hn:50938539",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "titleZh": "因疑似违规使用 Gemini，谷歌封禁整个 GCP 项目",
-      "why": "用户反馈因触犯 Gemini 使用条款导致 GCP 项目被强制停用，引发争议。",
-      "url": "https://news.ycombinator.com/item?id=50938539",
-      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "metric": {
-        "up": 380,
-        "comments": 181
-      },
-      "heat": 0.219,
-      "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
       "id": "hf:paper:2612.26079",
@@ -488,6 +539,23 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
+      "id": "hf:paper:2612.26249",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+      "titleZh": "Lorikeet：全景摄影、感知与编辑的统一多模态模型",
+      "why": "研究者推出 Lorikeet 模型，旨在直接处理全景图像，解决传统拼接方案中的几何畸变问题。",
+      "url": "https://huggingface.co/papers/2612.26249",
+      "link": "",
+      "metric": {
+        "up": 14,
+        "comments": 1
+      },
+      "heat": 0.188,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
       "id": "hf:paper:2612.27215",
       "src": "hf",
       "source": "Hugging Face",
@@ -505,40 +573,6 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
-      "id": "hn:50935626",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "titleZh": "如果AI取代了人类所有工作，大家每天该做什么？",
-      "why": "AI对就业市场的潜在冲击引发了关于人类未来生活与意义的深入讨论。",
-      "url": "https://news.ycombinator.com/item?id=50935626",
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "metric": {
-        "up": 97,
-        "comments": 251
-      },
-      "heat": 0.177,
-      "publishedAt": "2026-12-17T13:40:46.000Z"
-    },
-    {
-      "id": "hf:paper:2612.26249",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
-      "titleZh": "Lorikeet：全景摄影、感知与编辑的统一多模态模型",
-      "why": "研究者推出 Lorikeet 模型，旨在直接处理全景图像，解决传统拼接方案中的几何畸变问题。",
-      "url": "https://huggingface.co/papers/2612.26249",
-      "link": "",
-      "metric": {
-        "up": 13,
-        "comments": 1
-      },
-      "heat": 0.175,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
-    },
-    {
       "id": "github:google-gemini/gemini-skills",
       "src": "github",
       "source": "GitHub 趋势",
@@ -550,10 +584,10 @@
       "link": "",
       "metric": {
         "stars": 242,
-        "total": 5924
+        "total": 5934
       },
       "heat": 0.169,
-      "publishedAt": "2026-12-17T23:17:44.359Z"
+      "publishedAt": "2026-12-17T23:48:05.357Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -566,7 +600,7 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 676,
+        "likes": 679,
         "trend": 477
       },
       "heat": 0.16,
@@ -589,6 +623,23 @@
       "publishedAt": "2026-12-17T08:46:30.000Z"
     },
     {
+      "id": "hf:paper:2612.25282",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "titleZh": "RoVeRSI：实现 AI 代理在数据流中的递归自我改进",
+      "why": "研究提出一种新机制，让 AI 代理能利用反馈自动优化自身配置，减少人工干预。",
+      "url": "https://huggingface.co/papers/2612.25282",
+      "link": "",
+      "metric": {
+        "up": 11,
+        "comments": 1
+      },
+      "heat": 0.148,
+      "publishedAt": "2026-12-15T13:31:32.000Z"
+    },
+    {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
       "src": "hf",
       "source": "Hugging Face",
@@ -599,11 +650,28 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1351,
-        "trend": 420
+        "likes": 1353,
+        "trend": 416
       },
-      "heat": 0.141,
+      "heat": 0.14,
       "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "hn:50937281",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "New Mistral Model",
+      "titleZh": "Mistral AI 发布全新模型",
+      "why": "网友正围绕新发布模型的架构特性与适用场景进行讨论。",
+      "url": "https://news.ycombinator.com/item?id=50937281",
+      "link": "https://twitter.com/MistralAI/status/2133584867233268201",
+      "metric": {
+        "up": 128,
+        "comments": 26
+      },
+      "heat": 0.135,
+      "publishedAt": "2026-12-17T15:30:01.000Z"
     },
     {
       "id": "v2ex:1265530",
@@ -620,73 +688,6 @@
       },
       "heat": 0.124,
       "publishedAt": "2026-12-17T10:35:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.25282",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-      "titleZh": "RoVeRSI：实现 AI 代理在数据流中的递归自我改进",
-      "why": "研究提出一种新机制，让 AI 代理能利用反馈自动优化自身配置，减少人工干预。",
-      "url": "https://huggingface.co/papers/2612.25282",
-      "link": "",
-      "metric": {
-        "up": 9,
-        "comments": 1
-      },
-      "heat": 0.121,
-      "publishedAt": "2026-12-15T13:31:32.000Z"
-    },
-    {
-      "id": "hn:50943084",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI companies said the quiet part out loud",
-      "titleZh": "AI 公司公开讨论行业内幕",
-      "why": "网友热议 AI 企业逐渐公开其发展背后的真实意图与行业隐秘规则。",
-      "url": "https://news.ycombinator.com/item?id=50943084",
-      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "metric": {
-        "up": 113,
-        "comments": 119
-      },
-      "heat": 0.104,
-      "publishedAt": "2026-12-17T21:33:07.000Z"
-    },
-    {
-      "id": "v2ex:1265425",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Codex 额度到底有没有缩水？我找到了一种可以自己验证的方法",
-      "titleZh": "如何实测验证 Codex 模型额度是否缩水",
-      "why": "网友通过统计单位额度消耗的Token量，直观对比不同模型和版本的耐用程度。",
-      "url": "https://www.v2ex.com/t/1265425",
-      "link": "",
-      "metric": {
-        "comments": 10
-      },
-      "heat": 0.103,
-      "publishedAt": "2026-12-17T05:02:51.000Z"
-    },
-    {
-      "id": "hn:50937919",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Mistral 5 Flash and Nano",
-      "titleZh": "Mistral 发布 5 Flash 和 Nano 系列小模型",
-      "why": "社区热议 Mistral 新模型在轻量化部署上的性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50937919",
-      "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "metric": {
-        "up": 306,
-        "comments": 9
-      },
-      "heat": 0.096,
-      "publishedAt": "2026-12-17T16:05:10.000Z"
     }
   ],
   "homeCount": 5
