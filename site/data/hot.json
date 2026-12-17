@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T16:17:44.645Z",
+  "updatedAt": "2026-12-17T16:39:56.197Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 18
+      "count": 17
     },
     "v2ex": {
       "ok": true,
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1432,
-        "total": 18797
+        "total": 18819
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T16:17:44.645Z"
+      "publishedAt": "2026-12-17T16:39:56.197Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3478,
-        "trend": 2910
+        "likes": 3485,
+        "trend": 2916
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 1341,
-        "total": 350514
+        "total": 350537
       },
       "heat": 0.936,
-      "publishedAt": "2026-12-17T16:17:44.645Z"
+      "publishedAt": "2026-12-17T16:39:56.197Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1270,
-        "total": 72163
+        "total": 72182
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-17T16:17:44.645Z"
+      "publishedAt": "2026-12-17T16:39:56.197Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1238,
-        "total": 10937
+        "total": 10954
       },
       "heat": 0.865,
-      "publishedAt": "2026-12-17T16:17:44.645Z"
+      "publishedAt": "2026-12-17T16:39:56.197Z"
     },
     {
       "id": "v2ex:1265454",
@@ -150,7 +150,7 @@
         "up": 53,
         "comments": 1
       },
-      "heat": 0.729,
+      "heat": 0.727,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -183,7 +183,7 @@
         "up": 40,
         "comments": 2
       },
-      "heat": 0.55,
+      "heat": 0.549,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -197,10 +197,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10317,
-        "trend": 1522
+        "likes": 10319,
+        "trend": 1515
       },
-      "heat": 0.523,
+      "heat": 0.52,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -217,7 +217,7 @@
         "up": 37,
         "comments": 1
       },
-      "heat": 0.509,
+      "heat": 0.508,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -234,25 +234,25 @@
         "up": 32,
         "comments": 1
       },
-      "heat": 0.44,
+      "heat": 0.439,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
-      "id": "hn:50921788",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "titleZh": "Allstate 遭 AI 工具持续自动化攻击",
-      "why": "讨论大规模自动化 AI 工具如何被用于针对保险公司的潜在欺诈与攻击。",
-      "url": "https://news.ycombinator.com/item?id=50921788",
-      "link": "https://www.allstate.com/serviceupdate",
+      "id": "hf:paper:2612.23913",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "titleZh": "Cosmos-Latent-Policy：让视频基础模型学会机器人控制",
+      "why": "研究提出直接利用视频生成模型的潜在状态来学习行动策略，避免了昂贵的实时视频推理。",
+      "url": "https://huggingface.co/papers/2612.23913",
+      "link": "",
       "metric": {
-        "up": 541,
-        "comments": 392
+        "up": 30,
+        "comments": 1
       },
-      "heat": 0.408,
-      "publishedAt": "2026-12-16T16:22:03.000Z"
+      "heat": 0.412,
+      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -266,27 +266,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 339585
+        "total": 339599
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-17T16:17:44.645Z"
-    },
-    {
-      "id": "hf:paper:2612.23913",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
-      "titleZh": "Cosmos-Latent-Policy：让视频基础模型学会机器人控制",
-      "why": "研究提出直接利用视频生成模型的潜在状态来学习行动策略，避免了昂贵的实时视频推理。",
-      "url": "https://huggingface.co/papers/2612.23913",
-      "link": "",
-      "metric": {
-        "up": 29,
-        "comments": 1
-      },
-      "heat": 0.399,
-      "publishedAt": "2026-12-14T19:00:00.000Z"
+      "publishedAt": "2026-12-17T16:39:56.197Z"
     },
     {
       "id": "v2ex:1265213",
@@ -315,10 +298,10 @@
       "url": "https://news.ycombinator.com/item?id=50933107",
       "link": "",
       "metric": {
-        "up": 507,
-        "comments": 236
+        "up": 520,
+        "comments": 247
       },
-      "heat": 0.301,
+      "heat": 0.311,
       "publishedAt": "2026-12-17T09:18:12.000Z"
     },
     {
@@ -333,10 +316,10 @@
       "link": "",
       "metric": {
         "stars": 388,
-        "total": 2085
+        "total": 2089
       },
       "heat": 0.271,
-      "publishedAt": "2026-12-17T16:17:44.645Z"
+      "publishedAt": "2026-12-17T16:39:56.197Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -352,7 +335,7 @@
         "likes": 1042,
         "trend": 779
       },
-      "heat": 0.268,
+      "heat": 0.267,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -448,28 +431,11 @@
       "url": "https://news.ycombinator.com/item?id=50927560",
       "link": "https://wisdomtable.ai/",
       "metric": {
-        "up": 420,
-        "comments": 118
+        "up": 429,
+        "comments": 120
       },
-      "heat": 0.202,
+      "heat": 0.205,
       "publishedAt": "2026-12-16T23:02:25.000Z"
-    },
-    {
-      "id": "hn:50921838",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "titleZh": "这款热水器内置两张 RTX 4090 显卡",
-      "why": "网友热议这款售价 799 美元的热水器，将加热功能与 AI 计算结合的设计极具争议。",
-      "url": "https://news.ycombinator.com/item?id=50921838",
-      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "metric": {
-        "up": 218,
-        "comments": 219
-      },
-      "heat": 0.202,
-      "publishedAt": "2026-12-16T16:24:50.000Z"
     },
     {
       "id": "v2ex:1265236",
@@ -499,9 +465,9 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "metric": {
         "up": 351,
-        "comments": 135
+        "comments": 137
       },
-      "heat": 0.191,
+      "heat": 0.192,
       "publishedAt": "2026-12-16T20:07:25.000Z"
     },
     {
@@ -516,27 +482,10 @@
       "link": "",
       "metric": {
         "stars": 242,
-        "total": 5783
+        "total": 5793
       },
       "heat": 0.169,
-      "publishedAt": "2026-12-17T16:17:44.645Z"
-    },
-    {
-      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
-      "titleZh": "Ideogram-4.6-dev 发布",
-      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "link": "",
-      "metric": {
-        "likes": 1329,
-        "trend": 480
-      },
-      "heat": 0.165,
-      "publishedAt": "2026-12-01T19:10:20.000Z"
+      "publishedAt": "2026-12-17T16:39:56.197Z"
     },
     {
       "id": "hf:paper:2612.26249",
@@ -556,6 +505,23 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "link": "",
+      "metric": {
+        "likes": 1329,
+        "trend": 478
+      },
+      "heat": 0.164,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
       "src": "hf",
       "source": "Hugging Face",
@@ -566,8 +532,8 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 644,
-        "trend": 470
+        "likes": 645,
+        "trend": 471
       },
       "heat": 0.162,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -599,8 +565,8 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 593,
-        "trend": 385
+        "likes": 595,
+        "trend": 386
       },
       "heat": 0.132,
       "publishedAt": "2026-12-10T13:37:26.000Z"
@@ -619,7 +585,7 @@
         "up": 232,
         "comments": 96
       },
-      "heat": 0.131,
+      "heat": 0.13,
       "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
@@ -636,7 +602,7 @@
         "up": 9,
         "comments": 1
       },
-      "heat": 0.124,
+      "heat": 0.123,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -687,6 +653,40 @@
       },
       "heat": 0.079,
       "publishedAt": "2026-12-16T17:29:10.000Z"
+    },
+    {
+      "id": "hn:50935626",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "titleZh": "如果AI取代了人类所有工作，大家每天该做什么？",
+      "why": "AI对就业市场的潜在冲击引发了关于人类未来生活与意义的深入讨论。",
+      "url": "https://news.ycombinator.com/item?id=50935626",
+      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "metric": {
+        "up": 35,
+        "comments": 75
+      },
+      "heat": 0.057,
+      "publishedAt": "2026-12-17T13:40:46.000Z"
+    },
+    {
+      "id": "hn:50923471",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "titleZh": "Anthropic发布Undercurrents经济报告",
+      "why": "Anthropic通过大模型分析经济趋势，引起行业对AI辅助宏观经济研究的探讨。",
+      "url": "https://news.ycombinator.com/item?id=50923471",
+      "link": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "metric": {
+        "up": 47,
+        "comments": 66
+      },
+      "heat": 0.055,
+      "publishedAt": "2026-12-16T18:13:35.000Z"
     }
   ],
   "homeCount": 5
