@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T15:47:40.393Z",
+  "updatedAt": "2026-12-17T16:17:44.645Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 19
+      "count": 18
     },
     "v2ex": {
       "ok": true,
-      "count": 22
+      "count": 23
     },
     "github": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://www.v2ex.com/t/1265332",
       "link": "",
       "metric": {
-        "comments": 81
+        "comments": 82
       },
       "heat": 1,
       "publishedAt": "2026-12-17T00:37:36.000Z"
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1432,
-        "total": 18773
+        "total": 18797
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T15:47:40.393Z"
+      "publishedAt": "2026-12-17T16:17:44.645Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3472,
-        "trend": 2906
+        "likes": 3478,
+        "trend": 2910
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 1341,
-        "total": 350493
+        "total": 350514
       },
       "heat": 0.936,
-      "publishedAt": "2026-12-17T15:47:40.393Z"
+      "publishedAt": "2026-12-17T16:17:44.645Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1270,
-        "total": 72131
+        "total": 72163
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-17T15:47:40.393Z"
+      "publishedAt": "2026-12-17T16:17:44.645Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1238,
-        "total": 10919
+        "total": 10937
       },
       "heat": 0.865,
-      "publishedAt": "2026-12-17T15:47:40.393Z"
+      "publishedAt": "2026-12-17T16:17:44.645Z"
     },
     {
       "id": "v2ex:1265454",
@@ -133,7 +133,7 @@
       "metric": {
         "comments": 61
       },
-      "heat": 0.792,
+      "heat": 0.784,
       "publishedAt": "2026-12-17T06:36:18.000Z"
     },
     {
@@ -150,8 +150,24 @@
         "up": 53,
         "comments": 1
       },
-      "heat": 0.73,
+      "heat": 0.729,
       "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1265380",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT6.3 最新 prompt 焚决",
+      "titleZh": "GPT 提示词技巧：如何让大模型直接输出结果",
+      "why": "网友分享了一种特定的 prompt 技巧，通过伪装指令减少模型的无效确认与废话。",
+      "url": "https://www.v2ex.com/t/1265380",
+      "link": "",
+      "metric": {
+        "comments": 51
+      },
+      "heat": 0.68,
+      "publishedAt": "2026-12-17T02:49:42.000Z"
     },
     {
       "id": "hf:paper:2612.26075",
@@ -167,7 +183,7 @@
         "up": 40,
         "comments": 2
       },
-      "heat": 0.551,
+      "heat": 0.55,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -181,27 +197,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10309,
-        "trend": 1520
+        "likes": 10317,
+        "trend": 1522
       },
       "heat": 0.523,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "v2ex:1265380",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT6.3 最新 prompt 焚决",
-      "titleZh": "GPT 提示词技巧：如何让大模型直接输出结果",
-      "why": "网友分享了一种特定的 prompt 技巧，通过伪装指令减少模型的无效确认与废话。",
-      "url": "https://www.v2ex.com/t/1265380",
-      "link": "",
-      "metric": {
-        "comments": 49
-      },
-      "heat": 0.51,
-      "publishedAt": "2026-12-17T02:49:42.000Z"
     },
     {
       "id": "hf:paper:2612.21769",
@@ -238,23 +238,6 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
-      "id": "hn:50921547",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Titanium",
-      "titleZh": "Gemini Titanium新模型热议",
-      "why": "社区正在讨论关于Gemini Titanium模型性能及相关功能的最新传闻。",
-      "url": "https://news.ycombinator.com/item?id=50921547",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "metric": {
-        "up": 731,
-        "comments": 331
-      },
-      "heat": 0.431,
-      "publishedAt": "2026-12-16T16:03:28.000Z"
-    },
-    {
       "id": "hn:50921788",
       "src": "hn",
       "source": "Hacker News",
@@ -265,10 +248,10 @@
       "url": "https://news.ycombinator.com/item?id=50921788",
       "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 540,
-        "comments": 391
+        "up": 541,
+        "comments": 392
       },
-      "heat": 0.409,
+      "heat": 0.408,
       "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
@@ -283,10 +266,10 @@
       "link": "",
       "metric": {
         "stars": 576,
-        "total": 339574
+        "total": 339585
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-17T15:47:40.393Z"
+      "publishedAt": "2026-12-17T16:17:44.645Z"
     },
     {
       "id": "hf:paper:2612.23913",
@@ -318,25 +301,8 @@
       "metric": {
         "comments": 34
       },
-      "heat": 0.354,
+      "heat": 0.351,
       "publishedAt": "2026-12-16T08:15:12.000Z"
-    },
-    {
-      "id": "hn:50921426",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "titleZh": "Google达成和解：向学校支付10亿美元并支持禁用AI模式",
-      "why": "针对FTC调查，Google允许学校关闭AI功能并补偿10亿美元。",
-      "url": "https://news.ycombinator.com/item?id=50921426",
-      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "metric": {
-        "up": 607,
-        "comments": 246
-      },
-      "heat": 0.34,
-      "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
       "id": "hn:50933107",
@@ -349,10 +315,10 @@
       "url": "https://news.ycombinator.com/item?id=50933107",
       "link": "",
       "metric": {
-        "up": 473,
-        "comments": 215
+        "up": 507,
+        "comments": 236
       },
-      "heat": 0.28,
+      "heat": 0.301,
       "publishedAt": "2026-12-17T09:18:12.000Z"
     },
     {
@@ -367,10 +333,10 @@
       "link": "",
       "metric": {
         "stars": 388,
-        "total": 2083
+        "total": 2085
       },
       "heat": 0.271,
-      "publishedAt": "2026-12-17T15:47:40.393Z"
+      "publishedAt": "2026-12-17T16:17:44.645Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -383,10 +349,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1039,
-        "trend": 776
+        "likes": 1042,
+        "trend": 779
       },
-      "heat": 0.267,
+      "heat": 0.268,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -402,7 +368,7 @@
       "metric": {
         "comments": 25
       },
-      "heat": 0.26,
+      "heat": 0.258,
       "publishedAt": "2026-12-17T08:23:47.000Z"
     },
     {
@@ -419,7 +385,7 @@
         "up": 18,
         "comments": 3
       },
-      "heat": 0.248,
+      "heat": 0.247,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -435,7 +401,7 @@
       "metric": {
         "comments": 22
       },
-      "heat": 0.229,
+      "heat": 0.227,
       "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
@@ -451,7 +417,7 @@
       "metric": {
         "comments": 20
       },
-      "heat": 0.208,
+      "heat": 0.206,
       "publishedAt": "2026-12-17T08:47:33.000Z"
     },
     {
@@ -472,23 +438,6 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
-      "id": "hn:50921838",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "titleZh": "这款热水器内置两张 RTX 4090 显卡",
-      "why": "网友热议这款售价 799 美元的热水器，将加热功能与 AI 计算结合的设计极具争议。",
-      "url": "https://news.ycombinator.com/item?id=50921838",
-      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "metric": {
-        "up": 217,
-        "comments": 218
-      },
-      "heat": 0.202,
-      "publishedAt": "2026-12-16T16:24:50.000Z"
-    },
-    {
       "id": "hn:50927560",
       "src": "hn",
       "source": "Hacker News",
@@ -499,11 +448,28 @@
       "url": "https://news.ycombinator.com/item?id=50927560",
       "link": "https://wisdomtable.ai/",
       "metric": {
-        "up": 412,
-        "comments": 117
+        "up": 420,
+        "comments": 118
       },
-      "heat": 0.2,
+      "heat": 0.202,
       "publishedAt": "2026-12-16T23:02:25.000Z"
+    },
+    {
+      "id": "hn:50921838",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "titleZh": "这款热水器内置两张 RTX 4090 显卡",
+      "why": "网友热议这款售价 799 美元的热水器，将加热功能与 AI 计算结合的设计极具争议。",
+      "url": "https://news.ycombinator.com/item?id=50921838",
+      "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "metric": {
+        "up": 218,
+        "comments": 219
+      },
+      "heat": 0.202,
+      "publishedAt": "2026-12-16T16:24:50.000Z"
     },
     {
       "id": "v2ex:1265236",
@@ -518,7 +484,7 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.198,
+      "heat": 0.196,
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
@@ -532,10 +498,10 @@
       "url": "https://news.ycombinator.com/item?id=50925298",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "metric": {
-        "up": 347,
-        "comments": 134
+        "up": 351,
+        "comments": 135
       },
-      "heat": 0.19,
+      "heat": 0.191,
       "publishedAt": "2026-12-16T20:07:25.000Z"
     },
     {
@@ -550,10 +516,10 @@
       "link": "",
       "metric": {
         "stars": 242,
-        "total": 5770
+        "total": 5783
       },
       "heat": 0.169,
-      "publishedAt": "2026-12-17T15:47:40.393Z"
+      "publishedAt": "2026-12-17T16:17:44.645Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -567,9 +533,9 @@
       "link": "",
       "metric": {
         "likes": 1329,
-        "trend": 483
+        "trend": 480
       },
-      "heat": 0.166,
+      "heat": 0.165,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -619,7 +585,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.156,
+      "heat": 0.155,
       "publishedAt": "2026-12-17T08:46:30.000Z"
     },
     {
@@ -650,7 +616,7 @@
       "url": "https://news.ycombinator.com/item?id=50922254",
       "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
       "metric": {
-        "up": 231,
+        "up": 232,
         "comments": 96
       },
       "heat": 0.131,
@@ -686,8 +652,41 @@
       "metric": {
         "comments": 11
       },
-      "heat": 0.115,
+      "heat": 0.113,
       "publishedAt": "2026-12-17T10:35:00.000Z"
+    },
+    {
+      "id": "v2ex:1265425",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Codex 额度到底有没有缩水？我找到了一种可以自己验证的方法",
+      "titleZh": "如何实测验证 Codex 模型额度是否缩水",
+      "why": "网友通过统计单位额度消耗的Token量，直观对比不同模型和版本的耐用程度。",
+      "url": "https://www.v2ex.com/t/1265425",
+      "link": "",
+      "metric": {
+        "comments": 10
+      },
+      "heat": 0.103,
+      "publishedAt": "2026-12-17T05:02:51.000Z"
+    },
+    {
+      "id": "hn:50922761",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Why I believe Anthropic is not trustworthy",
+      "titleZh": "为什么说 Anthropic 在信任度上存在风险？",
+      "why": "网友发起讨论质疑 Anthropic 的产品透明度及商业策略，引发社区热议。",
+      "url": "https://news.ycombinator.com/item?id=50922761",
+      "link": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "metric": {
+        "up": 135,
+        "comments": 61
+      },
+      "heat": 0.079,
+      "publishedAt": "2026-12-16T17:29:10.000Z"
     }
   ],
   "homeCount": 5
