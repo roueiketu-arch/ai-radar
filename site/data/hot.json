@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T10:17:44.493Z",
+  "updatedAt": "2026-12-17T10:47:39.058Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 19
+      "count": 20
     },
     "v2ex": {
       "ok": true,
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 2614,
-        "total": 18484
+        "total": 18505
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T10:17:44.493Z"
+      "publishedAt": "2026-12-17T10:47:39.058Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3399,
-        "trend": 2853
+        "likes": 3404,
+        "trend": 2856
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 2118,
-        "total": 109312
+        "total": 109334
       },
       "heat": 0.81,
-      "publishedAt": "2026-12-17T10:17:44.493Z"
+      "publishedAt": "2026-12-17T10:47:39.058Z"
     },
     {
       "id": "v2ex:1265454",
@@ -97,9 +97,9 @@
       "url": "https://www.v2ex.com/t/1265454",
       "link": "",
       "metric": {
-        "comments": 45
+        "comments": 46
       },
-      "heat": 0.667,
+      "heat": 0.678,
       "publishedAt": "2026-12-17T06:36:18.000Z"
     },
     {
@@ -116,7 +116,7 @@
         "up": 45,
         "comments": 1
       },
-      "heat": 0.631,
+      "heat": 0.63,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -130,10 +130,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10261,
-        "trend": 1559
+        "likes": 10269,
+        "trend": 1557
       },
-      "heat": 0.546,
+      "heat": 0.545,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 1313,
-        "total": 350171
+        "total": 350198
       },
       "heat": 0.502,
-      "publishedAt": "2026-12-17T10:17:44.493Z"
+      "publishedAt": "2026-12-17T10:47:39.058Z"
     },
     {
       "id": "v2ex:1265380",
@@ -180,10 +180,10 @@
       "url": "https://huggingface.co/papers/2612.21769",
       "link": "",
       "metric": {
-        "up": 34,
+        "up": 35,
         "comments": 1
       },
-      "heat": 0.477,
+      "heat": 0.49,
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
@@ -200,7 +200,7 @@
         "up": 34,
         "comments": 2
       },
-      "heat": 0.477,
+      "heat": 0.476,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -214,10 +214,10 @@
       "url": "https://news.ycombinator.com/item?id=50921547",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "metric": {
-        "up": 709,
-        "comments": 322
+        "up": 710,
+        "comments": 323
       },
-      "heat": 0.46,
+      "heat": 0.455,
       "publishedAt": "2026-12-16T16:03:28.000Z"
     },
     {
@@ -231,10 +231,10 @@
       "url": "https://news.ycombinator.com/item?id=50917761",
       "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
       "metric": {
-        "up": 568,
+        "up": 569,
         "comments": 343
       },
-      "heat": 0.426,
+      "heat": 0.421,
       "publishedAt": "2026-12-16T11:02:32.000Z"
     },
     {
@@ -248,10 +248,10 @@
       "url": "https://news.ycombinator.com/item?id=50921788",
       "link": "https://www.allstate.com/serviceupdate",
       "metric": {
-        "up": 503,
-        "comments": 368
+        "up": 504,
+        "comments": 374
       },
-      "heat": 0.421,
+      "heat": 0.42,
       "publishedAt": "2026-12-16T16:22:03.000Z"
     },
     {
@@ -268,8 +268,25 @@
         "up": 29,
         "comments": 1
       },
-      "heat": 0.407,
+      "heat": 0.406,
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.26709",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "titleZh": "AuraWorld：通过代码自我演进生成真实物理世界的代理框架",
+      "why": "研究者提出一种通过 AI 代理编写代码并结合视频生成模型，实现自我演进式世界模型构建的新方案。",
+      "url": "https://huggingface.co/papers/2612.26709",
+      "link": "",
+      "metric": {
+        "up": 27,
+        "comments": 1
+      },
+      "heat": 0.378,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "v2ex:1265213",
@@ -298,10 +315,10 @@
       "url": "https://news.ycombinator.com/item?id=50921426",
       "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "metric": {
-        "up": 598,
-        "comments": 230
+        "up": 599,
+        "comments": 233
       },
-      "heat": 0.359,
+      "heat": 0.358,
       "publishedAt": "2026-12-16T15:54:59.000Z"
     },
     {
@@ -316,10 +333,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 71832
+        "total": 71857
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-17T10:17:44.493Z"
+      "publishedAt": "2026-12-17T10:47:39.058Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -332,10 +349,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1025,
-        "trend": 763
+        "likes": 1026,
+        "trend": 764
       },
-      "heat": 0.267,
+      "heat": 0.268,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -383,27 +400,10 @@
       "link": "",
       "metric": {
         "stars": 620,
-        "total": 10627
+        "total": 10648
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-17T10:17:44.493Z"
-    },
-    {
-      "id": "hf:paper:2612.26709",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-      "titleZh": "AuraWorld：通过代码自我演进生成真实物理世界的代理框架",
-      "why": "研究者提出一种通过 AI 代理编写代码并结合视频生成模型，实现自我演进式世界模型构建的新方案。",
-      "url": "https://huggingface.co/papers/2612.26709",
-      "link": "",
-      "metric": {
-        "up": 16,
-        "comments": 1
-      },
-      "heat": 0.224,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
+      "publishedAt": "2026-12-17T10:47:39.058Z"
     },
     {
       "id": "hn:50921838",
@@ -416,10 +416,10 @@
       "url": "https://news.ycombinator.com/item?id=50921838",
       "link": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
       "metric": {
-        "up": 209,
+        "up": 210,
         "comments": 212
       },
-      "heat": 0.215,
+      "heat": 0.213,
       "publishedAt": "2026-12-16T16:24:50.000Z"
     },
     {
@@ -466,10 +466,10 @@
       "link": "",
       "metric": {
         "stars": 523,
-        "total": 2026
+        "total": 2030
       },
       "heat": 0.2,
-      "publishedAt": "2026-12-17T10:17:44.493Z"
+      "publishedAt": "2026-12-17T10:47:39.058Z"
     },
     {
       "id": "hf:paper:2612.26079",
@@ -500,9 +500,9 @@
       "link": "",
       "metric": {
         "likes": 1324,
-        "trend": 550
+        "trend": 540
       },
-      "heat": 0.193,
+      "heat": 0.189,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -516,10 +516,10 @@
       "url": "https://news.ycombinator.com/item?id=50925298",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "metric": {
-        "up": 315,
-        "comments": 118
+        "up": 322,
+        "comments": 119
       },
-      "heat": 0.187,
+      "heat": 0.188,
       "publishedAt": "2026-12-16T20:07:25.000Z"
     },
     {
@@ -550,10 +550,10 @@
       "url": "https://news.ycombinator.com/item?id=50927560",
       "link": "https://wisdomtable.ai/",
       "metric": {
-        "up": 305,
-        "comments": 74
+        "up": 312,
+        "comments": 78
       },
-      "heat": 0.154,
+      "heat": 0.157,
       "publishedAt": "2026-12-16T23:02:25.000Z"
     },
     {
@@ -567,9 +567,9 @@
       "url": "https://www.v2ex.com/t/1265503",
       "link": "",
       "metric": {
-        "comments": 13
+        "comments": 14
       },
-      "heat": 0.144,
+      "heat": 0.156,
       "publishedAt": "2026-12-17T08:47:33.000Z"
     },
     {
@@ -617,10 +617,10 @@
       "url": "https://news.ycombinator.com/item?id=50922254",
       "link": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
       "metric": {
-        "up": 227,
+        "up": 228,
         "comments": 91
       },
-      "heat": 0.139,
+      "heat": 0.138,
       "publishedAt": "2026-12-16T16:53:55.000Z"
     },
     {
@@ -657,6 +657,22 @@
       "publishedAt": "2026-12-17T05:02:51.000Z"
     },
     {
+      "id": "v2ex:1265502",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "佬们，chatgpt 的 100 刀订阅和 gemini 的 100 刀订阅",
+      "titleZh": "ChatGPT与Gemini高阶订阅对比：该选哪一个？",
+      "why": "用户在讨论高价订阅方案间的模型能力差距及额度性价比，引发对两家产品的实际选择困惑。",
+      "url": "https://www.v2ex.com/t/1265502",
+      "link": "",
+      "metric": {
+        "comments": 9
+      },
+      "heat": 0.1,
+      "publishedAt": "2026-12-17T08:46:30.000Z"
+    },
+    {
       "id": "hn:50922761",
       "src": "hn",
       "source": "Hacker News",
@@ -670,24 +686,8 @@
         "up": 134,
         "comments": 60
       },
-      "heat": 0.086,
+      "heat": 0.085,
       "publishedAt": "2026-12-16T17:29:10.000Z"
-    },
-    {
-      "id": "v2ex:1265502",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "佬们，chatgpt 的 100 刀订阅和 gemini 的 100 刀订阅",
-      "titleZh": "ChatGPT与Gemini高阶订阅对比：该选哪一个？",
-      "why": "用户在讨论高价订阅方案间的模型能力差距及额度性价比，引发对两家产品的实际选择困惑。",
-      "url": "https://www.v2ex.com/t/1265502",
-      "link": "",
-      "metric": {
-        "comments": 7
-      },
-      "heat": 0.078,
-      "publishedAt": "2026-12-17T08:46:30.000Z"
     }
   ],
   "homeCount": 5
