@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T12:17:43.407Z",
+  "updatedAt": "2026-12-18T12:47:43.168Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 16
+      "count": 15
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50940325",
       "link": "https://mistral.ai/news/mistral-5/",
       "metric": {
-        "up": 1440,
-        "comments": 354
+        "up": 1457,
+        "comments": 358
       },
       "heat": 1,
       "publishedAt": "2026-12-17T18:33:57.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1242,
-        "total": 351469
+        "total": 351511
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T12:17:43.407Z"
+      "publishedAt": "2026-12-18T12:47:43.168Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3733,
-        "trend": 3075
+        "likes": 3673,
+        "trend": 3054
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1179,
-        "total": 73079
+        "total": 73095
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T12:17:43.407Z"
+      "publishedAt": "2026-12-18T12:47:43.168Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1117,
-        "total": 11789
+        "total": 11799
       },
       "heat": 0.899,
-      "publishedAt": "2026-12-18T12:17:43.407Z"
+      "publishedAt": "2026-12-18T12:47:43.168Z"
     },
     {
       "id": "hf:paper:2612.29238",
@@ -134,7 +134,7 @@
         "up": 51,
         "comments": 1
       },
-      "heat": 0.663,
+      "heat": 0.668,
       "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
@@ -149,10 +149,10 @@
       "link": "",
       "metric": {
         "stars": 812,
-        "total": 3324
+        "total": 3356
       },
       "heat": 0.654,
-      "publishedAt": "2026-12-18T12:17:43.407Z"
+      "publishedAt": "2026-12-18T12:47:43.168Z"
     },
     {
       "id": "hn:50938868",
@@ -165,8 +165,8 @@
       "url": "https://news.ycombinator.com/item?id=50938868",
       "link": "https://www.anthropic.com/conjectures",
       "metric": {
-        "up": 611,
-        "comments": 360
+        "up": 616,
+        "comments": 366
       },
       "heat": 0.62,
       "publishedAt": "2026-12-17T17:05:34.000Z"
@@ -183,27 +183,10 @@
       "link": "",
       "metric": {
         "stars": 715,
-        "total": 340132
+        "total": 340147
       },
       "heat": 0.576,
-      "publishedAt": "2026-12-18T12:17:43.407Z"
-    },
-    {
-      "id": "github:google-gemini/gemini-skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "google-gemini/gemini-skills：Skills for the Gemini API, SDK and model/agent interactions",
-      "titleZh": "Google开源Gemini开发技能库",
-      "why": "该仓库汇总了Gemini API和SDK的实用开发技巧，旨在辅助开发者构建智能Agent。",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "link": "",
-      "metric": {
-        "stars": 711,
-        "total": 6332
-      },
-      "heat": 0.572,
-      "publishedAt": "2026-12-18T12:17:43.407Z"
+      "publishedAt": "2026-12-18T12:47:43.168Z"
     },
     {
       "id": "hf:paper:2612.27404",
@@ -219,8 +202,25 @@
         "up": 44,
         "comments": 2
       },
-      "heat": 0.572,
+      "heat": 0.576,
       "publishedAt": "2026-12-16T14:04:53.000Z"
+    },
+    {
+      "id": "github:google-gemini/gemini-skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "google-gemini/gemini-skills：Skills for the Gemini API, SDK and model/agent interactions",
+      "titleZh": "Google开源Gemini开发技能库",
+      "why": "该仓库汇总了Gemini API和SDK的实用开发技巧，旨在辅助开发者构建智能Agent。",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "link": "",
+      "metric": {
+        "stars": 711,
+        "total": 6343
+      },
+      "heat": 0.572,
+      "publishedAt": "2026-12-18T12:47:43.168Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -233,10 +233,10 @@
       "url": "https://huggingface.co/papers/2612.29160",
       "link": "",
       "metric": {
-        "up": 39,
+        "up": 41,
         "comments": 1
       },
-      "heat": 0.507,
+      "heat": 0.537,
       "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
@@ -250,10 +250,10 @@
       "url": "https://huggingface.co/papers/2612.29132",
       "link": "",
       "metric": {
-        "up": 38,
+        "up": 39,
         "comments": 1
       },
-      "heat": 0.494,
+      "heat": 0.511,
       "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
@@ -270,7 +270,7 @@
         "up": 37,
         "comments": 2
       },
-      "heat": 0.481,
+      "heat": 0.485,
       "publishedAt": "2026-12-17T11:26:37.000Z"
     },
     {
@@ -284,10 +284,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10537,
-        "trend": 1389
+        "likes": 10444,
+        "trend": 1368
       },
-      "heat": 0.452,
+      "heat": 0.448,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -302,9 +302,9 @@
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "metric": {
         "up": 147,
-        "comments": 390
+        "comments": 397
       },
-      "heat": 0.432,
+      "heat": 0.433,
       "publishedAt": "2026-12-17T13:40:46.000Z"
     },
     {
@@ -318,10 +318,10 @@
       "url": "https://news.ycombinator.com/item?id=50938539",
       "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
       "metric": {
-        "up": 441,
+        "up": 442,
         "comments": 192
       },
-      "heat": 0.384,
+      "heat": 0.38,
       "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
@@ -335,10 +335,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1187,
-        "trend": 1109
+        "likes": 1201,
+        "trend": 1123
       },
-      "heat": 0.361,
+      "heat": 0.368,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -355,7 +355,7 @@
         "up": 23,
         "comments": 1
       },
-      "heat": 0.299,
+      "heat": 0.301,
       "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
@@ -369,10 +369,10 @@
       "url": "https://huggingface.co/papers/2612.29408",
       "link": "",
       "metric": {
-        "up": 22,
+        "up": 23,
         "comments": 1
       },
-      "heat": 0.286,
+      "heat": 0.301,
       "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
@@ -386,10 +386,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1092,
-        "trend": 831
+        "likes": 1091,
+        "trend": 832
       },
-      "heat": 0.27,
+      "heat": 0.272,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -403,9 +403,9 @@
       "url": "https://www.v2ex.com/t/1265635",
       "link": "",
       "metric": {
-        "comments": 19
+        "comments": 20
       },
-      "heat": 0.253,
+      "heat": 0.267,
       "publishedAt": "2026-12-18T02:45:01.000Z"
     },
     {
@@ -420,7 +420,7 @@
       "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
       "metric": {
         "up": 137,
-        "comments": 193
+        "comments": 195
       },
       "heat": 0.243,
       "publishedAt": "2026-12-17T21:33:07.000Z"
@@ -439,7 +439,7 @@
         "up": 18,
         "comments": 2
       },
-      "heat": 0.234,
+      "heat": 0.236,
       "publishedAt": "2026-12-17T08:00:36.000Z"
     },
     {
@@ -453,11 +453,28 @@
       "url": "https://huggingface.co/papers/2612.26210",
       "link": "",
       "metric": {
-        "up": 15,
+        "up": 16,
         "comments": 1
       },
-      "heat": 0.195,
+      "heat": 0.21,
       "publishedAt": "2026-12-16T04:25:33.000Z"
+    },
+    {
+      "id": "hf:paper:2612.29130",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+      "titleZh": "StereoGraft：让视频模型无需训练即可生成立体3D视频",
+      "why": "该方法可将现有视频模型转为立体视频生成器，无需额外训练，受到学术界关注。",
+      "url": "https://huggingface.co/papers/2612.29130",
+      "link": "",
+      "metric": {
+        "up": 14,
+        "comments": 1
+      },
+      "heat": 0.183,
+      "publishedAt": "2026-12-17T11:53:57.000Z"
     },
     {
       "id": "hf:paper:2612.25928",
@@ -473,25 +490,8 @@
         "up": 14,
         "comments": 1
       },
-      "heat": 0.182,
+      "heat": 0.183,
       "publishedAt": "2026-12-16T00:24:25.000Z"
-    },
-    {
-      "id": "hf:paper:2612.29130",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
-      "titleZh": "StereoGraft：让视频模型无需训练即可生成立体3D视频",
-      "why": "该方法可将现有视频模型转为立体视频生成器，无需额外训练，受到学术界关注。",
-      "url": "https://huggingface.co/papers/2612.29130",
-      "link": "",
-      "metric": {
-        "up": 13,
-        "comments": 1
-      },
-      "heat": 0.169,
-      "publishedAt": "2026-12-17T11:53:57.000Z"
     },
     {
       "id": "hn:50937919",
@@ -507,8 +507,25 @@
         "up": 309,
         "comments": 9
       },
-      "heat": 0.152,
+      "heat": 0.15,
       "publishedAt": "2026-12-17T16:05:10.000Z"
+    },
+    {
+      "id": "hn:50948647",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "titleZh": "AI 评测基准的可信度争议",
+      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
+      "url": "https://news.ycombinator.com/item?id=50948647",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "metric": {
+        "up": 153,
+        "comments": 55
+      },
+      "heat": 0.121,
+      "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
       "id": "v2ex:1265727",
@@ -538,27 +555,10 @@
       "link": "",
       "metric": {
         "stars": 137,
-        "total": 3799
+        "total": 3809
       },
       "heat": 0.11,
-      "publishedAt": "2026-12-18T12:17:43.407Z"
-    },
-    {
-      "id": "hn:50948647",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "titleZh": "AI 评测基准的可信度争议",
-      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
-      "url": "https://news.ycombinator.com/item?id=50948647",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
-      "metric": {
-        "up": 119,
-        "comments": 42
-      },
-      "heat": 0.095,
-      "publishedAt": "2026-12-18T08:44:07.000Z"
+      "publishedAt": "2026-12-18T12:47:43.168Z"
     },
     {
       "id": "hn:50937281",
@@ -574,7 +574,7 @@
         "up": 134,
         "comments": 26
       },
-      "heat": 0.087,
+      "heat": 0.086,
       "publishedAt": "2026-12-17T15:30:01.000Z"
     },
     {
@@ -588,8 +588,8 @@
       "url": "https://news.ycombinator.com/item?id=50948271",
       "link": "https://arxiv.org/abs/2612.28743",
       "metric": {
-        "up": 50,
-        "comments": 49
+        "up": 51,
+        "comments": 50
       },
       "heat": 0.069,
       "publishedAt": "2026-12-18T07:55:04.000Z"
@@ -605,10 +605,10 @@
       "url": "https://news.ycombinator.com/item?id=50946994",
       "link": "https://www.gr.inc/releases/relic",
       "metric": {
-        "up": 72,
+        "up": 78,
         "comments": 30
       },
-      "heat": 0.061,
+      "heat": 0.064,
       "publishedAt": "2026-12-18T04:32:10.000Z"
     },
     {
