@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:57:40.804Z",
+  "updatedAt": "2026-12-18T06:17:39.377Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50940325",
       "link": "https://mistral.ai/news/mistral-5/",
       "metric": {
-        "up": 1164,
-        "comments": 314
+        "up": 1183,
+        "comments": 316
       },
       "heat": 1,
       "publishedAt": "2026-12-17T18:33:57.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1419,
-        "total": 19395
+        "total": 19408
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T05:57:40.804Z"
+      "publishedAt": "2026-12-18T06:17:39.377Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3659,
-        "trend": 3020
+        "likes": 3664,
+        "trend": 3022
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1347,
-        "total": 351134
+        "total": 351148
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T05:57:40.804Z"
+      "publishedAt": "2026-12-18T06:17:39.377Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1265,
-        "total": 72781
+        "total": 72791
       },
       "heat": 0.891,
-      "publishedAt": "2026-12-18T05:57:40.804Z"
+      "publishedAt": "2026-12-18T06:17:39.377Z"
     },
     {
       "id": "github:openai/plugins",
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1248,
-        "total": 11512
+        "total": 11530
       },
       "heat": 0.879,
-      "publishedAt": "2026-12-18T05:57:40.804Z"
+      "publishedAt": "2026-12-18T06:17:39.377Z"
     },
     {
       "id": "hn:50933107",
@@ -148,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=50933107",
       "link": "",
       "metric": {
-        "up": 727,
-        "comments": 334
+        "up": 728,
+        "comments": 335
       },
-      "heat": 0.778,
+      "heat": 0.77,
       "publishedAt": "2026-12-17T09:18:12.000Z"
     },
     {
@@ -168,7 +168,7 @@
         "up": 56,
         "comments": 2
       },
-      "heat": 0.742,
+      "heat": 0.741,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -182,10 +182,10 @@
       "url": "https://news.ycombinator.com/item?id=50938868",
       "link": "https://www.anthropic.com/conjectures",
       "metric": {
-        "up": 550,
-        "comments": 323
+        "up": 553,
+        "comments": 325
       },
-      "heat": 0.667,
+      "heat": 0.663,
       "publishedAt": "2026-12-17T17:05:34.000Z"
     },
     {
@@ -199,27 +199,10 @@
       "url": "https://www.v2ex.com/t/1265602",
       "link": "",
       "metric": {
-        "comments": 39
+        "comments": 42
       },
-      "heat": 0.614,
+      "heat": 0.648,
       "publishedAt": "2026-12-18T01:34:13.000Z"
-    },
-    {
-      "id": "hf:paper:2612.26075",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
-      "titleZh": "新研究探讨流式视频理解中历史记忆的有效性",
-      "why": "研究指出仅利用近期帧的模型表现可媲美复杂记忆系统，引发对视频理解架构的探讨。",
-      "url": "https://huggingface.co/papers/2612.26075",
-      "link": "",
-      "metric": {
-        "up": 42,
-        "comments": 3
-      },
-      "heat": 0.556,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -232,28 +215,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10482,
-        "trend": 1438
+        "likes": 10485,
+        "trend": 1430
       },
-      "heat": 0.476,
+      "heat": 0.473,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hf:paper:2612.26709",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-      "titleZh": "AuraWorld：通过代码自我演进生成真实物理世界的代理框架",
-      "why": "研究者提出一种通过 AI 代理编写代码并结合视频生成模型，实现自我演进式世界模型构建的新方案。",
-      "url": "https://huggingface.co/papers/2612.26709",
-      "link": "",
-      "metric": {
-        "up": 35,
-        "comments": 2
-      },
-      "heat": 0.464,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "hn:50938539",
@@ -266,10 +232,10 @@
       "url": "https://news.ycombinator.com/item?id=50938539",
       "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
       "metric": {
-        "up": 423,
+        "up": 424,
         "comments": 188
       },
-      "heat": 0.446,
+      "heat": 0.441,
       "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
@@ -283,10 +249,10 @@
       "url": "https://news.ycombinator.com/item?id=50935626",
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "metric": {
-        "up": 121,
-        "comments": 334
+        "up": 124,
+        "comments": 338
       },
-      "heat": 0.44,
+      "heat": 0.441,
       "publishedAt": "2026-12-17T13:40:46.000Z"
     },
     {
@@ -300,10 +266,10 @@
       "url": "https://huggingface.co/papers/2612.27404",
       "link": "",
       "metric": {
-        "up": 32,
+        "up": 33,
         "comments": 1
       },
-      "heat": 0.424,
+      "heat": 0.437,
       "publishedAt": "2026-12-16T14:04:53.000Z"
     },
     {
@@ -318,10 +284,10 @@
       "link": "",
       "metric": {
         "stars": 571,
-        "total": 339932
+        "total": 339945
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-18T05:57:40.804Z"
+      "publishedAt": "2026-12-18T06:17:39.377Z"
     },
     {
       "id": "v2ex:1265213",
@@ -340,6 +306,23 @@
       "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
+      "id": "hf:paper:2612.29072",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "titleZh": "PEAR-Go：一种更高效的机器人控制模型训练方法",
+      "why": "针对机器人控制模型训练成本高的问题，提出新的反馈机制以优化训练效率。",
+      "url": "https://huggingface.co/papers/2612.29072",
+      "link": "",
+      "metric": {
+        "up": 25,
+        "comments": 1
+      },
+      "heat": 0.331,
+      "publishedAt": "2026-12-17T11:26:37.000Z"
+    },
+    {
       "id": "v2ex:1265604",
       "src": "v2ex",
       "source": "V2EX",
@@ -354,23 +337,6 @@
       },
       "heat": 0.33,
       "publishedAt": "2026-12-18T01:41:37.000Z"
-    },
-    {
-      "id": "hf:paper:2612.29072",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "PEAR-Go: Learning to Use Robots Efficiently",
-      "titleZh": "PEAR-Go：一种更高效的机器人控制模型训练方法",
-      "why": "针对机器人控制模型训练成本高的问题，提出新的反馈机制以优化训练效率。",
-      "url": "https://huggingface.co/papers/2612.29072",
-      "link": "",
-      "metric": {
-        "up": 24,
-        "comments": 1
-      },
-      "heat": 0.318,
-      "publishedAt": "2026-12-17T11:26:37.000Z"
     },
     {
       "id": "v2ex:1265530",
@@ -399,11 +365,45 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 972,
-        "trend": 911
+        "likes": 983,
+        "trend": 921
       },
-      "heat": 0.302,
+      "heat": 0.305,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "github:zaneris/passenger",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Zaneris/passenger：A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "titleZh": "Passenger：集成MCP服务器的开源C#开发环境",
+      "why": "这款跨平台IDE内置了MCP服务器，为编码智能体提供了更好的交互支持。",
+      "url": "https://github.com/Zaneris/passenger",
+      "link": "",
+      "metric": {
+        "stars": 386,
+        "total": 2212
+      },
+      "heat": 0.272,
+      "publishedAt": "2026-12-18T06:17:39.377Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 1103,
+        "trend": 815
+      },
+      "heat": 0.27,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hn:50943084",
@@ -419,42 +419,25 @@
         "up": 131,
         "comments": 178
       },
-      "heat": 0.272,
+      "heat": 0.268,
       "publishedAt": "2026-12-17T21:33:07.000Z"
     },
     {
-      "id": "github:zaneris/passenger",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Zaneris/passenger：A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "titleZh": "Passenger：集成MCP服务器的开源C#开发环境",
-      "why": "这款跨平台IDE内置了MCP服务器，为编码智能体提供了更好的交互支持。",
-      "url": "https://github.com/Zaneris/passenger",
-      "link": "",
-      "metric": {
-        "stars": 386,
-        "total": 2209
-      },
-      "heat": 0.272,
-      "publishedAt": "2026-12-18T05:57:40.804Z"
-    },
-    {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "id": "hf:paper:2612.29238",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "kind": "paper",
+      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "titleZh": "WorldAtlas：面向世界模型构建的统一大规模基准测试",
+      "why": "研究人员提出了统一基准，旨在解决当前视频与世界模型生成任务评估标准不一致的问题。",
+      "url": "https://huggingface.co/papers/2612.29238",
       "link": "",
       "metric": {
-        "likes": 1102,
-        "trend": 814
+        "up": 18,
+        "comments": 1
       },
-      "heat": 0.27,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
+      "heat": 0.238,
+      "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
       "id": "v2ex:1265236",
@@ -518,10 +501,10 @@
       "link": "",
       "metric": {
         "stars": 265,
-        "total": 6152
+        "total": 6163
       },
       "heat": 0.187,
-      "publishedAt": "2026-12-18T05:57:40.804Z"
+      "publishedAt": "2026-12-18T06:17:39.377Z"
     },
     {
       "id": "hf:paper:2612.26249",
@@ -538,7 +521,7 @@
         "comments": 2
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
+      "publishedAt": "2026-12-16T04:52:04.000Z"
     },
     {
       "id": "hn:50937919",
@@ -554,7 +537,7 @@
         "up": 307,
         "comments": 9
       },
-      "heat": 0.181,
+      "heat": 0.179,
       "publishedAt": "2026-12-17T16:05:10.000Z"
     },
     {
@@ -585,27 +568,44 @@
       "url": "https://www.v2ex.com/t/1265617",
       "link": "",
       "metric": {
-        "comments": 13
+        "comments": 14
       },
-      "heat": 0.148,
+      "heat": 0.159,
       "publishedAt": "2026-12-18T02:11:33.000Z"
     },
     {
-      "id": "hf:paper:2612.24235",
+      "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ideogram-ai/Ideogram-4.6-dev（image-to-image）",
+      "titleZh": "Ideogram-4.6-dev 发布",
+      "why": "备受关注的图像生成模型，支持强大的图生图功能。",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "link": "",
+      "metric": {
+        "likes": 1365,
+        "trend": 380
+      },
+      "heat": 0.126,
+      "publishedAt": "2026-12-01T19:10:20.000Z"
+    },
+    {
+      "id": "hf:paper:2612.26425",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
-      "titleZh": "ARISE：机器人操作的动作自演练方法",
-      "why": "该论文提出一种通过自进化技能树演练机器人动作的方法，以解决具身智能中的执行瓶颈。",
-      "url": "https://huggingface.co/papers/2612.24235",
+      "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+      "titleZh": "学术探讨：世界模型作为机器人策略评估器的局限性",
+      "why": "研究指出当前世界模型在评估机器人策略时存在相关性误区，呼吁重新审视其可靠性。",
+      "url": "https://huggingface.co/papers/2612.26425",
       "link": "",
       "metric": {
-        "up": 11,
+        "up": 9,
         "comments": 1
       },
-      "heat": 0.146,
-      "publishedAt": "2026-12-15T06:04:56.000Z"
+      "heat": 0.119,
+      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "v2ex:1265635",
@@ -637,7 +637,7 @@
         "up": 131,
         "comments": 26
       },
-      "heat": 0.102,
+      "heat": 0.101,
       "publishedAt": "2026-12-17T15:30:01.000Z"
     },
     {
@@ -654,7 +654,7 @@
         "up": 82,
         "comments": 10
       },
-      "heat": 0.057,
+      "heat": 0.056,
       "publishedAt": "2026-12-17T17:56:25.000Z"
     },
     {
@@ -687,7 +687,7 @@
         "up": 57,
         "comments": 7
       },
-      "heat": 0.04,
+      "heat": 0.039,
       "publishedAt": "2026-12-17T22:30:17.000Z"
     }
   ],
