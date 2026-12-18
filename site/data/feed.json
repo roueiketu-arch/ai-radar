@@ -59,6 +59,21 @@
       "dd": 1
     },
     {
+      "id": "claude-release-notes:December 18, 2026:e83060951c20",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude API与服务升级TLS证书至P-384密钥",
+      "summary": "Claude API、Console及claude.ai正在将TLS证书更换为P-384密钥。大多数用户无需操作，但若客户端或代理使用不支持P-384的TLS 1.2，建议升级至TLS 1.3或启用P-384支持。未来Claude API将强制要求使用TLS 1.3，请及时检查相关配置。",
+      "originalTitle": "TLS certificates are changing to P-384 keys",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "importance": 2,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "openai-news:3aeade938fba",
       "source": "openai-news",
       "sourceName": "OpenAI News",
@@ -70,6 +85,21 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "publishedAt": "2026-12-18T08:00:00.000Z",
       "importance": 5,
+      "community": false,
+      "dd": 1
+    },
+    {
+      "id": "openai-news:d7e1ba763c15",
+      "source": "openai-news",
+      "sourceName": "OpenAI News",
+      "vendor": "OpenAI",
+      "category": "feature",
+      "title": "OpenAI推出Intelligent UI以革新ChatGPT交互",
+      "summary": "OpenAI引入了Intelligent UI系统，使ChatGPT能为不同回答生成定制化的交互式界面。该系统通过服务器端编译器、客户端运行时及平台原生渲染器实现，旨在打破纯文本或Markdown的限制，为绘图、交互式工具及动态内容提供更丰富的展示格式。",
+      "originalTitle": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "importance": 3,
       "community": false,
       "dd": 1
     },
@@ -5047,9 +5077,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-18T17:17:44.637Z",
+  "updatedAt": "2026-12-18T17:47:43.771Z",
   "schema": 2,
   "since": "2026-10-19T16:00:00.000Z",
   "days": 60,
-  "total": 1037
+  "total": 1039
 }

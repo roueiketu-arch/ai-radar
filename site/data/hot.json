@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T17:17:44.637Z",
+  "updatedAt": "2026-12-18T17:47:43.771Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 13
+      "count": 14
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50940325",
       "link": "https://mistral.ai/news/mistral-5/",
       "metric": {
-        "up": 1574,
-        "comments": 373
+        "up": 1588,
+        "comments": 376
       },
       "heat": 1,
       "publishedAt": "2026-12-17T18:33:57.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1265602",
       "link": "",
       "metric": {
-        "comments": 69
+        "comments": 70
       },
       "heat": 1,
       "publishedAt": "2026-12-18T01:34:13.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1242,
-        "total": 351799
+        "total": 351823
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T17:17:44.637Z"
+      "publishedAt": "2026-12-18T17:47:43.771Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3731,
-        "trend": 3097
+        "likes": 3738,
+        "trend": 3102
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1179,
-        "total": 73274
+        "total": 73294
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T17:17:44.637Z"
+      "publishedAt": "2026-12-18T17:47:43.771Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1117,
-        "total": 11887
+        "total": 11894
       },
       "heat": 0.899,
-      "publishedAt": "2026-12-18T17:17:44.637Z"
+      "publishedAt": "2026-12-18T17:47:43.771Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -131,10 +131,10 @@
       "url": "https://huggingface.co/papers/2612.29160",
       "link": "",
       "metric": {
-        "up": 57,
+        "up": 58,
         "comments": 1
       },
-      "heat": 0.736,
+      "heat": 0.748,
       "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
@@ -151,7 +151,7 @@
         "up": 56,
         "comments": 1
       },
-      "heat": 0.723,
+      "heat": 0.722,
       "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
@@ -166,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 768,
-        "total": 3661
+        "total": 3675
       },
       "heat": 0.618,
-      "publishedAt": "2026-12-18T17:17:44.637Z"
+      "publishedAt": "2026-12-18T17:47:43.771Z"
     },
     {
       "id": "hf:paper:2612.27404",
@@ -185,7 +185,7 @@
         "up": 46,
         "comments": 2
       },
-      "heat": 0.594,
+      "heat": 0.593,
       "publishedAt": "2026-12-16T14:04:53.000Z"
     },
     {
@@ -200,10 +200,10 @@
       "link": "",
       "metric": {
         "stars": 715,
-        "total": 340278
+        "total": 340293
       },
       "heat": 0.576,
-      "publishedAt": "2026-12-18T17:17:44.637Z"
+      "publishedAt": "2026-12-18T17:47:43.771Z"
     },
     {
       "id": "github:google-gemini/gemini-skills",
@@ -217,10 +217,27 @@
       "link": "",
       "metric": {
         "stars": 711,
-        "total": 6464
+        "total": 6477
       },
       "heat": 0.572,
-      "publishedAt": "2026-12-18T17:17:44.637Z"
+      "publishedAt": "2026-12-18T17:47:43.771Z"
+    },
+    {
+      "id": "hf:paper:2612.28817",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "titleZh": "ARC-AGI-3D：评估AI智能体在3D环境下的任务执行能力",
+      "why": "研究者推出新的3D基准测试，旨在衡量AI在抽象目标下与物理环境的交互能力。",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "link": "",
+      "metric": {
+        "up": 44,
+        "comments": 1
+      },
+      "heat": 0.567,
+      "publishedAt": "2026-12-17T09:40:56.000Z"
     },
     {
       "id": "hf:paper:2612.29132",
@@ -236,25 +253,8 @@
         "up": 44,
         "comments": 1
       },
-      "heat": 0.568,
+      "heat": 0.567,
       "publishedAt": "2026-12-17T11:56:37.000Z"
-    },
-    {
-      "id": "hf:paper:2612.28817",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-      "titleZh": "ARC-AGI-3D：评估AI智能体在3D环境下的任务执行能力",
-      "why": "研究者推出新的3D基准测试，旨在衡量AI在抽象目标下与物理环境的交互能力。",
-      "url": "https://huggingface.co/papers/2612.28817",
-      "link": "",
-      "metric": {
-        "up": 42,
-        "comments": 1
-      },
-      "heat": 0.542,
-      "publishedAt": "2026-12-17T09:40:56.000Z"
     },
     {
       "id": "hf:paper:2612.29072",
@@ -270,7 +270,7 @@
         "up": 39,
         "comments": 2
       },
-      "heat": 0.504,
+      "heat": 0.503,
       "publishedAt": "2026-12-17T11:26:37.000Z"
     },
     {
@@ -287,7 +287,7 @@
         "up": 37,
         "comments": 1
       },
-      "heat": 0.478,
+      "heat": 0.477,
       "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
@@ -304,7 +304,7 @@
         "up": 36,
         "comments": 2
       },
-      "heat": 0.465,
+      "heat": 0.464,
       "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
@@ -318,10 +318,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10493,
-        "trend": 1325
+        "likes": 10501,
+        "trend": 1314
       },
-      "heat": 0.428,
+      "heat": 0.424,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -335,28 +335,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1314,
-        "trend": 1226
+        "likes": 1327,
+        "trend": 1238
       },
-      "heat": 0.396,
+      "heat": 0.399,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 1104,
-        "trend": 842
-      },
-      "heat": 0.272,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hf:paper:2612.28590",
@@ -386,11 +369,45 @@
       "url": "https://news.ycombinator.com/item?id=50948647",
       "link": "https://hamel.dev/blog/posts/benchmarks/",
       "metric": {
-        "up": 330,
-        "comments": 139
+        "up": 345,
+        "comments": 141
       },
-      "heat": 0.262,
+      "heat": 0.268,
       "publishedAt": "2026-12-18T08:44:07.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 1107,
+        "trend": 830
+      },
+      "heat": 0.268,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hn:50953587",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Helium",
+      "titleZh": "Google Gemini Helium 新模型讨论",
+      "why": "社区正在探讨这一新模型的技术特性与性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50953587",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "metric": {
+        "up": 219,
+        "comments": 170
+      },
+      "heat": 0.239,
+      "publishedAt": "2026-12-18T16:33:12.000Z"
     },
     {
       "id": "v2ex:1265635",
@@ -405,7 +422,7 @@
       "metric": {
         "comments": 20
       },
-      "heat": 0.238,
+      "heat": 0.235,
       "publishedAt": "2026-12-18T02:45:01.000Z"
     },
     {
@@ -422,7 +439,7 @@
         "up": 140,
         "comments": 204
       },
-      "heat": 0.236,
+      "heat": 0.234,
       "publishedAt": "2026-12-17T21:33:07.000Z"
     },
     {
@@ -439,7 +456,7 @@
         "up": 17,
         "comments": 1
       },
-      "heat": 0.22,
+      "heat": 0.219,
       "publishedAt": "2026-12-16T04:25:33.000Z"
     },
     {
@@ -456,25 +473,25 @@
         "up": 16,
         "comments": 1
       },
-      "heat": 0.207,
+      "heat": 0.206,
       "publishedAt": "2026-12-17T11:11:43.000Z"
     },
     {
-      "id": "hn:50953587",
+      "id": "hn:50953208",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Gemini Helium",
-      "titleZh": "Google Gemini Helium 新模型讨论",
-      "why": "社区正在探讨这一新模型的技术特性与性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50953587",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "titleZh": "GPT-Live-1.2 支持全双工视频通话",
+      "why": "网友热议其支持全双工实时视频交互的功能表现。",
+      "url": "https://news.ycombinator.com/item?id=50953208",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
       "metric": {
-        "up": 159,
-        "comments": 119
+        "up": 181,
+        "comments": 62
       },
-      "heat": 0.171,
-      "publishedAt": "2026-12-18T16:33:12.000Z"
+      "heat": 0.13,
+      "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
       "id": "v2ex:1265727",
@@ -489,25 +506,8 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.119,
+      "heat": 0.118,
       "publishedAt": "2026-12-18T07:36:02.000Z"
-    },
-    {
-      "id": "hn:50953208",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "titleZh": "GPT-Live-1.2 支持全双工视频通话",
-      "why": "网友热议其支持全双工实时视频交互的功能表现。",
-      "url": "https://news.ycombinator.com/item?id=50953208",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "metric": {
-        "up": 152,
-        "comments": 42
-      },
-      "heat": 0.102,
-      "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
       "id": "hn:50946994",
@@ -520,10 +520,10 @@
       "url": "https://news.ycombinator.com/item?id=50946994",
       "link": "https://www.gr.inc/releases/relic",
       "metric": {
-        "up": 121,
-        "comments": 50
+        "up": 124,
+        "comments": 51
       },
-      "heat": 0.095,
+      "heat": 0.097,
       "publishedAt": "2026-12-18T04:32:10.000Z"
     },
     {
@@ -538,10 +538,10 @@
       "link": "",
       "metric": {
         "stars": 112,
-        "total": 3862
+        "total": 3868
       },
       "heat": 0.09,
-      "publishedAt": "2026-12-18T17:17:44.637Z"
+      "publishedAt": "2026-12-18T17:47:43.771Z"
     },
     {
       "id": "v2ex:1265791",
@@ -556,7 +556,7 @@
       "metric": {
         "comments": 7
       },
-      "heat": 0.083,
+      "heat": 0.082,
       "publishedAt": "2026-12-18T10:41:54.000Z"
     },
     {
@@ -573,7 +573,7 @@
         "up": 59,
         "comments": 55
       },
-      "heat": 0.073,
+      "heat": 0.072,
       "publishedAt": "2026-12-18T07:55:04.000Z"
     },
     {
@@ -587,10 +587,10 @@
       "url": "https://news.ycombinator.com/item?id=50949205",
       "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
       "metric": {
-        "up": 55,
-        "comments": 32
+        "up": 59,
+        "comments": 34
       },
-      "heat": 0.051,
+      "heat": 0.054,
       "publishedAt": "2026-12-18T09:50:47.000Z"
     },
     {
@@ -606,7 +606,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.048,
+      "heat": 0.047,
       "publishedAt": "2026-12-18T04:30:18.000Z"
     },
     {
@@ -622,7 +622,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.048,
+      "heat": 0.047,
       "publishedAt": "2026-12-18T04:13:44.000Z"
     },
     {
@@ -638,7 +638,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.048,
+      "heat": 0.047,
       "publishedAt": "2026-12-18T03:31:07.000Z"
     },
     {
@@ -654,7 +654,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.048,
+      "heat": 0.047,
       "publishedAt": "2026-12-18T07:52:54.000Z"
     },
     {
@@ -670,7 +670,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.048,
+      "heat": 0.047,
       "publishedAt": "2026-12-18T09:15:40.000Z"
     },
     {
@@ -686,7 +686,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.048,
+      "heat": 0.047,
       "publishedAt": "2026-12-18T03:31:14.000Z"
     }
   ],
