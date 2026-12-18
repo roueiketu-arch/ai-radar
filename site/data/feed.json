@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "status:f920f992d02a",
+      "source": "status-openai",
+      "sourceName": "OpenAI 状态页",
+      "vendor": "OpenAI",
+      "category": "status",
+      "title": "ChatGPT Work 对话出现高错误率",
+      "summary": "OpenAI 官方状态页显示，ChatGPT Work 功能曾出现对话错误率升高的问题。该故障已得到解决，目前服务已恢复正常运行。",
+      "originalTitle": "Elevated errors with ChatGPT Work conversations",
+      "url": "https://status.openai.com/incidents/01MA3JF2R6SXKN7GE5E1319J6Q",
+      "publishedAt": "2026-12-18T03:28:23.000Z",
+      "importance": 2,
+      "community": false
+    },
+    {
       "id": "status:aa971d83d6eb",
       "source": "status-openai",
       "sourceName": "OpenAI 状态页",
@@ -4960,9 +4974,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-18T00:17:53.789Z",
+  "updatedAt": "2026-12-18T03:47:40.528Z",
   "schema": 2,
   "since": "2026-10-18T16:00:00.000Z",
   "days": 60,
-  "total": 1030
+  "total": 1031
 }
