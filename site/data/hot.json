@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T17:47:43.771Z",
+  "updatedAt": "2026-12-18T18:10:17.162Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 14
+      "count": 13
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 63
+      "count": 64
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=50940325",
       "link": "https://mistral.ai/news/mistral-5/",
       "metric": {
-        "up": 1588,
+        "up": 1595,
         "comments": 376
       },
       "heat": 1,
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1242,
-        "total": 351823
+        "total": 351844
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T17:47:43.771Z"
+      "publishedAt": "2026-12-18T18:10:17.162Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3738,
-        "trend": 3102
+        "likes": 3741,
+        "trend": 3101
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1179,
-        "total": 73294
+        "total": 73309
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T17:47:43.771Z"
+      "publishedAt": "2026-12-18T18:10:17.162Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1117,
-        "total": 11894
+        "total": 11900
       },
       "heat": 0.899,
-      "publishedAt": "2026-12-18T17:47:43.771Z"
+      "publishedAt": "2026-12-18T18:10:17.162Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -155,6 +155,23 @@
       "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
+      "id": "hf:paper:2612.28817",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "titleZh": "ARC-AGI-3D：评估AI智能体在3D环境下的任务执行能力",
+      "why": "研究者推出新的3D基准测试，旨在衡量AI在抽象目标下与物理环境的交互能力。",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "link": "",
+      "metric": {
+        "up": 49,
+        "comments": 1
+      },
+      "heat": 0.632,
+      "publishedAt": "2026-12-17T09:40:56.000Z"
+    },
+    {
       "id": "github:leonxlnx/cinetic",
       "src": "github",
       "source": "GitHub 趋势",
@@ -166,10 +183,10 @@
       "link": "",
       "metric": {
         "stars": 768,
-        "total": 3675
+        "total": 3691
       },
       "heat": 0.618,
-      "publishedAt": "2026-12-18T17:47:43.771Z"
+      "publishedAt": "2026-12-18T18:10:17.162Z"
     },
     {
       "id": "hf:paper:2612.27404",
@@ -200,10 +217,10 @@
       "link": "",
       "metric": {
         "stars": 715,
-        "total": 340293
+        "total": 340302
       },
       "heat": 0.576,
-      "publishedAt": "2026-12-18T17:47:43.771Z"
+      "publishedAt": "2026-12-18T18:10:17.162Z"
     },
     {
       "id": "github:google-gemini/gemini-skills",
@@ -217,27 +234,10 @@
       "link": "",
       "metric": {
         "stars": 711,
-        "total": 6477
+        "total": 6481
       },
       "heat": 0.572,
-      "publishedAt": "2026-12-18T17:47:43.771Z"
-    },
-    {
-      "id": "hf:paper:2612.28817",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-      "titleZh": "ARC-AGI-3D：评估AI智能体在3D环境下的任务执行能力",
-      "why": "研究者推出新的3D基准测试，旨在衡量AI在抽象目标下与物理环境的交互能力。",
-      "url": "https://huggingface.co/papers/2612.28817",
-      "link": "",
-      "metric": {
-        "up": 44,
-        "comments": 1
-      },
-      "heat": 0.567,
-      "publishedAt": "2026-12-17T09:40:56.000Z"
+      "publishedAt": "2026-12-18T18:10:17.162Z"
     },
     {
       "id": "hf:paper:2612.29132",
@@ -253,7 +253,7 @@
         "up": 44,
         "comments": 1
       },
-      "heat": 0.567,
+      "heat": 0.568,
       "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
@@ -318,10 +318,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10501,
-        "trend": 1314
+        "likes": 10504,
+        "trend": 1310
       },
-      "heat": 0.424,
+      "heat": 0.422,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -335,11 +335,45 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1327,
-        "trend": 1238
+        "likes": 1333,
+        "trend": 1244
       },
-      "heat": 0.399,
+      "heat": 0.401,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hn:50953587",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Helium",
+      "titleZh": "Google Gemini Helium 新模型讨论",
+      "why": "社区正在探讨这一新模型的技术特性与性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50953587",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "metric": {
+        "up": 258,
+        "comments": 214
+      },
+      "heat": 0.292,
+      "publishedAt": "2026-12-18T16:33:12.000Z"
+    },
+    {
+      "id": "hn:50948647",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "titleZh": "AI 评测基准的可信度争议",
+      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
+      "url": "https://news.ycombinator.com/item?id=50948647",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "metric": {
+        "up": 357,
+        "comments": 141
+      },
+      "heat": 0.272,
+      "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
       "id": "hf:paper:2612.28590",
@@ -359,23 +393,6 @@
       "publishedAt": "2026-12-17T08:00:36.000Z"
     },
     {
-      "id": "hn:50948647",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "titleZh": "AI 评测基准的可信度争议",
-      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
-      "url": "https://news.ycombinator.com/item?id=50948647",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
-      "metric": {
-        "up": 345,
-        "comments": 141
-      },
-      "heat": 0.268,
-      "publishedAt": "2026-12-18T08:44:07.000Z"
-    },
-    {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
       "src": "hf",
       "source": "Hugging Face",
@@ -386,28 +403,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1107,
-        "trend": 830
+        "likes": 1110,
+        "trend": 819
       },
-      "heat": 0.268,
+      "heat": 0.264,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "hn:50953587",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Helium",
-      "titleZh": "Google Gemini Helium 新模型讨论",
-      "why": "社区正在探讨这一新模型的技术特性与性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50953587",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "metric": {
-        "up": 219,
-        "comments": 170
-      },
-      "heat": 0.239,
-      "publishedAt": "2026-12-18T16:33:12.000Z"
     },
     {
       "id": "v2ex:1265635",
@@ -439,7 +439,7 @@
         "up": 140,
         "comments": 204
       },
-      "heat": 0.234,
+      "heat": 0.233,
       "publishedAt": "2026-12-17T21:33:07.000Z"
     },
     {
@@ -460,21 +460,21 @@
       "publishedAt": "2026-12-16T04:25:33.000Z"
     },
     {
-      "id": "hf:paper:2612.29037",
+      "id": "hf:paper:2612.29130",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
-      "titleZh": "DirectAct：无需去噪即可直接预测动作的机器人模型方法",
-      "why": "研究提出一种新方法，通过直接预测动作块取代繁琐的去噪过程，提升机器人控制效率。",
-      "url": "https://huggingface.co/papers/2612.29037",
+      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+      "titleZh": "StereoGraft：让视频模型无需训练即可生成立体3D视频",
+      "why": "该方法可将现有视频模型转为立体视频生成器，无需额外训练，受到学术界关注。",
+      "url": "https://huggingface.co/papers/2612.29130",
       "link": "",
       "metric": {
         "up": 16,
         "comments": 1
       },
       "heat": 0.206,
-      "publishedAt": "2026-12-17T11:11:43.000Z"
+      "publishedAt": "2026-12-17T11:53:57.000Z"
     },
     {
       "id": "hn:50953208",
@@ -487,10 +487,10 @@
       "url": "https://news.ycombinator.com/item?id=50953208",
       "link": "https://openai.com/index/introducing-gpt-live-1-2/",
       "metric": {
-        "up": 181,
-        "comments": 62
+        "up": 209,
+        "comments": 68
       },
-      "heat": 0.13,
+      "heat": 0.147,
       "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
@@ -520,7 +520,7 @@
       "url": "https://news.ycombinator.com/item?id=50946994",
       "link": "https://www.gr.inc/releases/relic",
       "metric": {
-        "up": 124,
+        "up": 125,
         "comments": 51
       },
       "heat": 0.097,
@@ -538,10 +538,10 @@
       "link": "",
       "metric": {
         "stars": 112,
-        "total": 3868
+        "total": 3877
       },
       "heat": 0.09,
-      "publishedAt": "2026-12-18T17:47:43.771Z"
+      "publishedAt": "2026-12-18T18:10:17.162Z"
     },
     {
       "id": "v2ex:1265791",
@@ -588,9 +588,9 @@
       "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
       "metric": {
         "up": 59,
-        "comments": 34
+        "comments": 35
       },
-      "heat": 0.054,
+      "heat": 0.055,
       "publishedAt": "2026-12-18T09:50:47.000Z"
     },
     {
