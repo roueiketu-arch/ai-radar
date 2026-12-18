@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:17:45.319Z",
+  "updatedAt": "2026-12-18T15:47:39.330Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 24
+      "count": 23
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50940325",
       "link": "https://mistral.ai/news/mistral-5/",
       "metric": {
-        "up": 1527,
-        "comments": 366
+        "up": 1535,
+        "comments": 368
       },
       "heat": 1,
       "publishedAt": "2026-12-17T18:33:57.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1242,
-        "total": 351681
+        "total": 351715
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T15:17:45.319Z"
+      "publishedAt": "2026-12-18T15:47:39.330Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3717,
-        "trend": 3087
+        "likes": 3720,
+        "trend": 3090
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1179,
-        "total": 73201
+        "total": 73219
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T15:17:45.319Z"
+      "publishedAt": "2026-12-18T15:47:39.330Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,27 @@
       "link": "",
       "metric": {
         "stars": 1117,
-        "total": 11844
+        "total": 11857
       },
       "heat": 0.899,
-      "publishedAt": "2026-12-18T15:17:45.319Z"
+      "publishedAt": "2026-12-18T15:47:39.330Z"
+    },
+    {
+      "id": "hf:paper:2612.29238",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "titleZh": "WorldAtlas：面向世界模型构建的统一大规模基准测试",
+      "why": "研究人员提出了统一基准，旨在解决当前视频与世界模型生成任务评估标准不一致的问题。",
+      "url": "https://huggingface.co/papers/2612.29238",
+      "link": "",
+      "metric": {
+        "up": 56,
+        "comments": 1
+      },
+      "heat": 0.725,
+      "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -134,25 +151,8 @@
         "up": 56,
         "comments": 1
       },
-      "heat": 0.726,
+      "heat": 0.725,
       "publishedAt": "2026-12-17T12:08:15.000Z"
-    },
-    {
-      "id": "hf:paper:2612.29238",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-      "titleZh": "WorldAtlas：面向世界模型构建的统一大规模基准测试",
-      "why": "研究人员提出了统一基准，旨在解决当前视频与世界模型生成任务评估标准不一致的问题。",
-      "url": "https://huggingface.co/papers/2612.29238",
-      "link": "",
-      "metric": {
-        "up": 55,
-        "comments": 1
-      },
-      "heat": 0.713,
-      "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
       "id": "hn:50938868",
@@ -165,10 +165,10 @@
       "url": "https://news.ycombinator.com/item?id=50938868",
       "link": "https://www.anthropic.com/conjectures",
       "metric": {
-        "up": 639,
-        "comments": 381
+        "up": 642,
+        "comments": 384
       },
-      "heat": 0.62,
+      "heat": 0.621,
       "publishedAt": "2026-12-17T17:05:34.000Z"
     },
     {
@@ -183,10 +183,10 @@
       "link": "",
       "metric": {
         "stars": 768,
-        "total": 3528
+        "total": 3562
       },
       "heat": 0.618,
-      "publishedAt": "2026-12-18T15:17:45.319Z"
+      "publishedAt": "2026-12-18T15:47:39.330Z"
     },
     {
       "id": "hf:paper:2612.27404",
@@ -217,10 +217,10 @@
       "link": "",
       "metric": {
         "stars": 715,
-        "total": 340216
+        "total": 340234
       },
       "heat": 0.576,
-      "publishedAt": "2026-12-18T15:17:45.319Z"
+      "publishedAt": "2026-12-18T15:47:39.330Z"
     },
     {
       "id": "github:google-gemini/gemini-skills",
@@ -234,10 +234,10 @@
       "link": "",
       "metric": {
         "stars": 711,
-        "total": 6408
+        "total": 6420
       },
       "heat": 0.572,
-      "publishedAt": "2026-12-18T15:17:45.319Z"
+      "publishedAt": "2026-12-18T15:47:39.330Z"
     },
     {
       "id": "hf:paper:2612.29132",
@@ -291,23 +291,6 @@
       "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 10470,
-        "trend": 1346
-      },
-      "heat": 0.436,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
       "id": "hf:paper:2612.29408",
       "src": "hf",
       "source": "Hugging Face",
@@ -318,11 +301,45 @@
       "url": "https://huggingface.co/papers/2612.29408",
       "link": "",
       "metric": {
-        "up": 32,
+        "up": 34,
         "comments": 2
       },
-      "heat": 0.415,
+      "heat": 0.44,
       "publishedAt": "2026-12-17T13:54:49.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 10478,
+        "trend": 1339
+      },
+      "heat": 0.433,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hf:paper:2612.28817",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "titleZh": "ARC-AGI-3D：评估AI智能体在3D环境下的任务执行能力",
+      "why": "研究者推出新的3D基准测试，旨在衡量AI在抽象目标下与物理环境的交互能力。",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "link": "",
+      "metric": {
+        "up": 31,
+        "comments": 1
+      },
+      "heat": 0.401,
+      "publishedAt": "2026-12-17T09:40:56.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -335,10 +352,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1271,
-        "trend": 1188
+        "likes": 1283,
+        "trend": 1200
       },
-      "heat": 0.385,
+      "heat": 0.388,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -355,25 +372,25 @@
         "up": 448,
         "comments": 195
       },
-      "heat": 0.371,
+      "heat": 0.369,
       "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
-      "id": "hf:paper:2612.28817",
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "paper",
-      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-      "titleZh": "ARC-AGI-3D：评估AI智能体在3D环境下的任务执行能力",
-      "why": "研究者推出新的3D基准测试，旨在衡量AI在抽象目标下与物理环境的交互能力。",
-      "url": "https://huggingface.co/papers/2612.28817",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "up": 28,
-        "comments": 1
+        "likes": 1099,
+        "trend": 840
       },
-      "heat": 0.363,
-      "publishedAt": "2026-12-17T09:40:56.000Z"
+      "heat": 0.272,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hf:paper:2612.28590",
@@ -391,23 +408,6 @@
       },
       "heat": 0.272,
       "publishedAt": "2026-12-17T08:00:36.000Z"
-    },
-    {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 1098,
-        "trend": 839
-      },
-      "heat": 0.272,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "v2ex:1265635",
@@ -437,10 +437,27 @@
       "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
       "metric": {
         "up": 139,
-        "comments": 200
+        "comments": 201
       },
-      "heat": 0.239,
+      "heat": 0.238,
       "publishedAt": "2026-12-17T21:33:07.000Z"
+    },
+    {
+      "id": "hn:50948647",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "titleZh": "AI 评测基准的可信度争议",
+      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
+      "url": "https://news.ycombinator.com/item?id=50948647",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "metric": {
+        "up": 275,
+        "comments": 113
+      },
+      "heat": 0.221,
+      "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
       "id": "hf:paper:2612.26210",
@@ -477,23 +494,6 @@
       "publishedAt": "2026-12-17T11:11:43.000Z"
     },
     {
-      "id": "hn:50948647",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "titleZh": "AI 评测基准的可信度争议",
-      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
-      "url": "https://news.ycombinator.com/item?id=50948647",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
-      "metric": {
-        "up": 256,
-        "comments": 100
-      },
-      "heat": 0.202,
-      "publishedAt": "2026-12-18T08:44:07.000Z"
-    },
-    {
       "id": "hn:50937919",
       "src": "hn",
       "source": "Hacker News",
@@ -507,7 +507,7 @@
         "up": 309,
         "comments": 9
       },
-      "heat": 0.145,
+      "heat": 0.144,
       "publishedAt": "2026-12-17T16:05:10.000Z"
     },
     {
@@ -538,27 +538,10 @@
       "link": "",
       "metric": {
         "stars": 137,
-        "total": 3840
+        "total": 3847
       },
       "heat": 0.11,
-      "publishedAt": "2026-12-18T15:17:45.319Z"
-    },
-    {
-      "id": "hn:50937281",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "New Mistral Model",
-      "titleZh": "Mistral AI 发布全新模型",
-      "why": "网友正围绕新发布模型的架构特性与适用场景进行讨论。",
-      "url": "https://news.ycombinator.com/item?id=50937281",
-      "link": "https://twitter.com/MistralAI/status/2133584867233268201",
-      "metric": {
-        "up": 134,
-        "comments": 26
-      },
-      "heat": 0.082,
-      "publishedAt": "2026-12-17T15:30:01.000Z"
+      "publishedAt": "2026-12-18T15:47:39.330Z"
     },
     {
       "id": "hn:50946994",
@@ -571,11 +554,27 @@
       "url": "https://news.ycombinator.com/item?id=50946994",
       "link": "https://www.gr.inc/releases/relic",
       "metric": {
-        "up": 104,
-        "comments": 39
+        "up": 112,
+        "comments": 41
       },
-      "heat": 0.081,
+      "heat": 0.085,
       "publishedAt": "2026-12-18T04:32:10.000Z"
+    },
+    {
+      "id": "v2ex:1265791",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "6.3 Astra 是真的让我觉得 AGI 临近了",
+      "titleZh": "Google Astra 演示引发关于 AGI 的热议",
+      "why": "网友认为 Astra 在多模态融合与现实问题解决能力上表现惊人，展现了 AGI 的潜质。",
+      "url": "https://www.v2ex.com/t/1265791",
+      "link": "",
+      "metric": {
+        "comments": 7
+      },
+      "heat": 0.085,
+      "publishedAt": "2026-12-18T10:41:54.000Z"
     },
     {
       "id": "hn:50948271",
@@ -593,22 +592,6 @@
       },
       "heat": 0.072,
       "publishedAt": "2026-12-18T07:55:04.000Z"
-    },
-    {
-      "id": "v2ex:1265791",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "6.3 Astra 是真的让我觉得 AGI 临近了",
-      "titleZh": "Google Astra 演示引发关于 AGI 的热议",
-      "why": "网友认为 Astra 在多模态融合与现实问题解决能力上表现惊人，展现了 AGI 的潜质。",
-      "url": "https://www.v2ex.com/t/1265791",
-      "link": "",
-      "metric": {
-        "comments": 5
-      },
-      "heat": 0.061,
-      "publishedAt": "2026-12-18T10:41:54.000Z"
     },
     {
       "id": "v2ex:1265673",
@@ -689,6 +672,22 @@
       },
       "heat": 0.049,
       "publishedAt": "2026-12-18T09:15:40.000Z"
+    },
+    {
+      "id": "v2ex:1265654",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "ds 模型推理还得用 vllm",
+      "titleZh": "大模型推理引擎选型建议：vLLM 与 SGLang 实测",
+      "why": "开发者分享了使用 vLLM 替换 SGLang 后，在推理速度与吞吐量上的显著提升。",
+      "url": "https://www.v2ex.com/t/1265654",
+      "link": "",
+      "metric": {
+        "comments": 4
+      },
+      "heat": 0.049,
+      "publishedAt": "2026-12-18T03:31:14.000Z"
     }
   ],
   "homeCount": 5
