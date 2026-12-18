@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:47:43.305Z",
+  "updatedAt": "2026-12-18T11:17:43.917Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
@@ -61,14 +61,14 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-18T10:47:43.305Z"
+      "fetchedAt": "2026-12-18T11:17:43.917Z"
     },
     "Google": {
       "name": "Google（Gemini）",
       "page": "https://aistudio.google.com/status",
       "items": [],
       "filtered": true,
-      "fetchedAt": "2026-12-18T10:47:43.305Z"
+      "fetchedAt": "2026-12-18T11:17:43.917Z"
     },
     "OpenAI": {
       "name": "OpenAI 状态页",
@@ -77,8 +77,8 @@
         {
           "title": "Issue creating new support requests",
           "url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP",
-          "publishedAt": "2026-12-18T04:06:59.000Z",
-          "resolved": false
+          "publishedAt": "2026-12-18T11:08:05.000Z",
+          "resolved": true
         },
         {
           "title": "Elevated errors with ChatGPT Work conversations",
@@ -238,7 +238,7 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-18T10:47:43.305Z"
+      "fetchedAt": "2026-12-18T11:17:43.917Z"
     }
   }
 }
