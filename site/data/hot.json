@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:07:07.150Z",
+  "updatedAt": "2026-12-18T22:17:42.915Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 25
+      "count": 24
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50953587",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 508,
-        "comments": 429
+        "up": 516,
+        "comments": 431
       },
       "heat": 1,
       "publishedAt": "2026-12-18T16:33:12.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1242,
-        "total": 351972
+        "total": 351975
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T22:07:07.150Z"
+      "publishedAt": "2026-12-18T22:17:42.915Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,7 +80,7 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3786,
+        "likes": 3787,
         "trend": 3121
       },
       "heat": 1,
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1179,
-        "total": 73470
+        "total": 73475
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T22:07:07.150Z"
+      "publishedAt": "2026-12-18T22:17:42.915Z"
     },
     {
       "id": "github:openai/plugins",
@@ -118,7 +118,7 @@
         "total": 11961
       },
       "heat": 0.899,
-      "publishedAt": "2026-12-18T22:07:07.150Z"
+      "publishedAt": "2026-12-18T22:17:42.915Z"
     },
     {
       "id": "hf:paper:2612.28817",
@@ -183,10 +183,10 @@
       "link": "",
       "metric": {
         "stars": 768,
-        "total": 3908
+        "total": 3915
       },
       "heat": 0.618,
-      "publishedAt": "2026-12-18T22:07:07.150Z"
+      "publishedAt": "2026-12-18T22:17:42.915Z"
     },
     {
       "id": "hf:paper:2612.29132",
@@ -217,10 +217,10 @@
       "link": "",
       "metric": {
         "stars": 715,
-        "total": 340402
+        "total": 340403
       },
       "heat": 0.576,
-      "publishedAt": "2026-12-18T22:07:07.150Z"
+      "publishedAt": "2026-12-18T22:17:42.915Z"
     },
     {
       "id": "github:google-gemini/gemini-skills",
@@ -234,10 +234,10 @@
       "link": "",
       "metric": {
         "stars": 711,
-        "total": 6539
+        "total": 6541
       },
       "heat": 0.572,
-      "publishedAt": "2026-12-18T22:07:07.150Z"
+      "publishedAt": "2026-12-18T22:17:42.915Z"
     },
     {
       "id": "hn:50948647",
@@ -250,10 +250,10 @@
       "url": "https://news.ycombinator.com/item?id=50948647",
       "link": "https://hamel.dev/blog/posts/benchmarks/",
       "metric": {
-        "up": 432,
+        "up": 436,
         "comments": 165
       },
-      "heat": 0.558,
+      "heat": 0.556,
       "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
@@ -272,6 +272,23 @@
       },
       "heat": 0.513,
       "publishedAt": "2026-12-17T11:26:37.000Z"
+    },
+    {
+      "id": "hn:50953208",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "titleZh": "GPT-Live-1.2 支持全双工视频通话",
+      "why": "网友热议其支持全双工实时视频交互的功能表现。",
+      "url": "https://news.ycombinator.com/item?id=50953208",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "metric": {
+        "up": 349,
+        "comments": 162
+      },
+      "heat": 0.488,
+      "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
       "id": "hf:paper:2612.29005",
@@ -308,23 +325,6 @@
       "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
-      "id": "hn:50953208",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "titleZh": "GPT-Live-1.2 支持全双工视频通话",
-      "why": "网友热议其支持全双工实时视频交互的功能表现。",
-      "url": "https://news.ycombinator.com/item?id=50953208",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "metric": {
-        "up": 348,
-        "comments": 158
-      },
-      "heat": 0.486,
-      "publishedAt": "2026-12-18T16:04:39.000Z"
-    },
-    {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "src": "hf",
       "source": "Hugging Face",
@@ -335,10 +335,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1416,
-        "trend": 1312
+        "likes": 1419,
+        "trend": 1315
       },
-      "heat": 0.42,
+      "heat": 0.421,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -352,8 +352,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10551,
-        "trend": 1267
+        "likes": 10553,
+        "trend": 1266
       },
       "heat": 0.406,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -369,10 +369,10 @@
       "url": "https://news.ycombinator.com/item?id=50956920",
       "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "metric": {
-        "up": 123,
-        "comments": 163
+        "up": 126,
+        "comments": 166
       },
-      "heat": 0.329,
+      "heat": 0.332,
       "publishedAt": "2026-12-18T20:30:37.000Z"
     },
     {
@@ -386,10 +386,10 @@
       "url": "https://news.ycombinator.com/item?id=50954030",
       "link": "",
       "metric": {
-        "up": 100,
-        "comments": 154
+        "up": 104,
+        "comments": 158
       },
-      "heat": 0.299,
+      "heat": 0.305,
       "publishedAt": "2026-12-18T16:59:32.000Z"
     },
     {
@@ -438,7 +438,7 @@
       "link": "",
       "metric": {
         "likes": 1126,
-        "trend": 747
+        "trend": 745
       },
       "heat": 0.239,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -491,7 +491,7 @@
         "up": 135,
         "comments": 60
       },
-      "heat": 0.187,
+      "heat": 0.185,
       "publishedAt": "2026-12-18T04:32:10.000Z"
     },
     {
@@ -505,10 +505,10 @@
       "url": "https://news.ycombinator.com/item?id=50956530",
       "link": "https://github.com/V3sr/chonk.cpp",
       "metric": {
-        "up": 112,
-        "comments": 38
+        "up": 119,
+        "comments": 43
       },
-      "heat": 0.138,
+      "heat": 0.149,
       "publishedAt": "2026-12-18T19:57:18.000Z"
     },
     {
@@ -522,7 +522,7 @@
       "url": "https://news.ycombinator.com/item?id=50955160",
       "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
       "metric": {
-        "up": 87,
+        "up": 89,
         "comments": 50
       },
       "heat": 0.137,
@@ -542,7 +542,7 @@
         "up": 60,
         "comments": 58
       },
-      "heat": 0.129,
+      "heat": 0.128,
       "publishedAt": "2026-12-18T07:55:04.000Z"
     },
     {
@@ -609,7 +609,7 @@
         "total": 3964
       },
       "heat": 0.09,
-      "publishedAt": "2026-12-18T22:07:07.150Z"
+      "publishedAt": "2026-12-18T22:17:42.915Z"
     },
     {
       "id": "hn:50951473",
@@ -659,7 +659,7 @@
         "up": 82,
         "comments": 19
       },
-      "heat": 0.088,
+      "heat": 0.087,
       "publishedAt": "2026-12-18T16:24:46.000Z"
     },
     {
