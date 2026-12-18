@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:55:36.932Z",
+  "updatedAt": "2026-12-18T13:17:42.585Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 60
+      "count": 61
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=50940325",
       "link": "https://mistral.ai/news/mistral-5/",
       "metric": {
-        "up": 1459,
+        "up": 1463,
         "comments": 360
       },
       "heat": 1,
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1242,
-        "total": 351522
+        "total": 351541
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T12:55:36.932Z"
+      "publishedAt": "2026-12-18T13:17:42.585Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3677,
-        "trend": 3057
+        "likes": 3688,
+        "trend": 3064
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1179,
-        "total": 73100
+        "total": 73112
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T12:55:36.932Z"
+      "publishedAt": "2026-12-18T13:17:42.585Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,27 @@
       "link": "",
       "metric": {
         "stars": 1117,
-        "total": 11801
+        "total": 11806
       },
       "heat": 0.899,
-      "publishedAt": "2026-12-18T12:55:36.932Z"
+      "publishedAt": "2026-12-18T13:17:42.585Z"
+    },
+    {
+      "id": "hf:paper:2612.29160",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "titleZh": "ESPA：让消费级设备本地运行万亿参数模型",
+      "why": "论文提出一种优化方法，通过内存层级分配权重，解决移动设备运行大模型的算力瓶颈。",
+      "url": "https://huggingface.co/papers/2612.29160",
+      "link": "",
+      "metric": {
+        "up": 54,
+        "comments": 1
+      },
+      "heat": 0.705,
+      "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
       "id": "hf:paper:2612.29238",
@@ -134,25 +151,8 @@
         "up": 51,
         "comments": 1
       },
-      "heat": 0.667,
+      "heat": 0.666,
       "publishedAt": "2026-12-17T12:43:42.000Z"
-    },
-    {
-      "id": "hf:paper:2612.29160",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-      "titleZh": "ESPA：让消费级设备本地运行万亿参数模型",
-      "why": "论文提出一种优化方法，通过内存层级分配权重，解决移动设备运行大模型的算力瓶颈。",
-      "url": "https://huggingface.co/papers/2612.29160",
-      "link": "",
-      "metric": {
-        "up": 51,
-        "comments": 1
-      },
-      "heat": 0.667,
-      "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -166,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 812,
-        "total": 3368
+        "total": 3388
       },
       "heat": 0.654,
-      "publishedAt": "2026-12-18T12:55:36.932Z"
+      "publishedAt": "2026-12-18T13:17:42.585Z"
     },
     {
       "id": "hn:50938868",
@@ -182,10 +182,10 @@
       "url": "https://news.ycombinator.com/item?id=50938868",
       "link": "https://www.anthropic.com/conjectures",
       "metric": {
-        "up": 616,
-        "comments": 367
+        "up": 622,
+        "comments": 371
       },
-      "heat": 0.62,
+      "heat": 0.625,
       "publishedAt": "2026-12-17T17:05:34.000Z"
     },
     {
@@ -200,10 +200,10 @@
       "link": "",
       "metric": {
         "stars": 715,
-        "total": 340151
+        "total": 340158
       },
       "heat": 0.576,
-      "publishedAt": "2026-12-18T12:55:36.932Z"
+      "publishedAt": "2026-12-18T13:17:42.585Z"
     },
     {
       "id": "hf:paper:2612.27404",
@@ -219,7 +219,7 @@
         "up": 44,
         "comments": 2
       },
-      "heat": 0.576,
+      "heat": 0.574,
       "publishedAt": "2026-12-16T14:04:53.000Z"
     },
     {
@@ -234,10 +234,10 @@
       "link": "",
       "metric": {
         "stars": 711,
-        "total": 6345
+        "total": 6352
       },
       "heat": 0.572,
-      "publishedAt": "2026-12-18T12:55:36.932Z"
+      "publishedAt": "2026-12-18T13:17:42.585Z"
     },
     {
       "id": "hf:paper:2612.29132",
@@ -253,7 +253,7 @@
         "up": 39,
         "comments": 1
       },
-      "heat": 0.51,
+      "heat": 0.509,
       "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
@@ -270,7 +270,7 @@
         "up": 37,
         "comments": 2
       },
-      "heat": 0.484,
+      "heat": 0.483,
       "publishedAt": "2026-12-17T11:26:37.000Z"
     },
     {
@@ -284,10 +284,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10448,
-        "trend": 1367
+        "likes": 10453,
+        "trend": 1366
       },
-      "heat": 0.447,
+      "heat": 0.446,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -302,7 +302,7 @@
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "metric": {
         "up": 147,
-        "comments": 400
+        "comments": 401
       },
       "heat": 0.435,
       "publishedAt": "2026-12-17T13:40:46.000Z"
@@ -321,7 +321,7 @@
         "up": 442,
         "comments": 192
       },
-      "heat": 0.379,
+      "heat": 0.378,
       "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
@@ -335,11 +335,28 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1206,
-        "trend": 1128
+        "likes": 1221,
+        "trend": 1142
       },
-      "heat": 0.369,
+      "heat": 0.373,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hf:paper:2612.29408",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+      "titleZh": "AutoCV-Bench：评估前沿模型自主解决 CV 任务的能力",
+      "why": "研究探讨了让大模型从预测器转向自主构建可部署的计算机视觉系统。",
+      "url": "https://huggingface.co/papers/2612.29408",
+      "link": "",
+      "metric": {
+        "up": 24,
+        "comments": 1
+      },
+      "heat": 0.313,
+      "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
       "id": "hf:paper:2612.29005",
@@ -355,25 +372,25 @@
         "up": 23,
         "comments": 1
       },
-      "heat": 0.301,
+      "heat": 0.3,
       "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
-      "id": "hf:paper:2612.29408",
+      "id": "hf:paper:2612.28590",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-      "titleZh": "AutoCV-Bench：评估前沿模型自主解决 CV 任务的能力",
-      "why": "研究探讨了让大模型从预测器转向自主构建可部署的计算机视觉系统。",
-      "url": "https://huggingface.co/papers/2612.29408",
+      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+      "titleZh": "RoboForcing：具身智能的动作条件视频世界模型",
+      "why": "该论文提出一种通过动作条件生成视频的新模型，旨在提升具身AI对物理世界的交互模拟能力。",
+      "url": "https://huggingface.co/papers/2612.28590",
       "link": "",
       "metric": {
-        "up": 23,
-        "comments": 1
+        "up": 21,
+        "comments": 2
       },
-      "heat": 0.301,
-      "publishedAt": "2026-12-17T13:54:49.000Z"
+      "heat": 0.274,
+      "publishedAt": "2026-12-17T08:00:36.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -386,8 +403,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1091,
-        "trend": 832
+        "likes": 1092,
+        "trend": 833
       },
       "heat": 0.272,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -422,25 +439,8 @@
         "up": 137,
         "comments": 195
       },
-      "heat": 0.242,
+      "heat": 0.241,
       "publishedAt": "2026-12-17T21:33:07.000Z"
-    },
-    {
-      "id": "hf:paper:2612.28590",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-      "titleZh": "RoboForcing：具身智能的动作条件视频世界模型",
-      "why": "该论文提出一种通过动作条件生成视频的新模型，旨在提升具身AI对物理世界的交互模拟能力。",
-      "url": "https://huggingface.co/papers/2612.28590",
-      "link": "",
-      "metric": {
-        "up": 18,
-        "comments": 2
-      },
-      "heat": 0.236,
-      "publishedAt": "2026-12-17T08:00:36.000Z"
     },
     {
       "id": "hf:paper:2612.26210",
@@ -521,10 +521,10 @@
       "url": "https://news.ycombinator.com/item?id=50948647",
       "link": "https://hamel.dev/blog/posts/benchmarks/",
       "metric": {
-        "up": 164,
-        "comments": 60
+        "up": 167,
+        "comments": 65
       },
-      "heat": 0.13,
+      "heat": 0.136,
       "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
@@ -555,10 +555,10 @@
       "link": "",
       "metric": {
         "stars": 137,
-        "total": 3810
+        "total": 3814
       },
       "heat": 0.11,
-      "publishedAt": "2026-12-18T12:55:36.932Z"
+      "publishedAt": "2026-12-18T13:17:42.585Z"
     },
     {
       "id": "hn:50937281",
@@ -588,7 +588,7 @@
       "url": "https://news.ycombinator.com/item?id=50948271",
       "link": "https://arxiv.org/abs/2612.28743",
       "metric": {
-        "up": 52,
+        "up": 53,
         "comments": 51
       },
       "heat": 0.071,
@@ -605,10 +605,10 @@
       "url": "https://news.ycombinator.com/item?id=50946994",
       "link": "https://www.gr.inc/releases/relic",
       "metric": {
-        "up": 80,
-        "comments": 32
+        "up": 82,
+        "comments": 34
       },
-      "heat": 0.066,
+      "heat": 0.069,
       "publishedAt": "2026-12-18T04:32:10.000Z"
     },
     {
