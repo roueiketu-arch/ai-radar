@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T16:17:44.131Z",
+  "updatedAt": "2026-12-18T16:47:44.798Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 13
+      "count": 15
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50940325",
       "link": "https://mistral.ai/news/mistral-5/",
       "metric": {
-        "up": 1548,
-        "comments": 369
+        "up": 1564,
+        "comments": 371
       },
       "heat": 1,
       "publishedAt": "2026-12-17T18:33:57.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1265602",
       "link": "",
       "metric": {
-        "comments": 68
+        "comments": 69
       },
       "heat": 1,
       "publishedAt": "2026-12-18T01:34:13.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1242,
-        "total": 351752
+        "total": 351781
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T16:17:44.131Z"
+      "publishedAt": "2026-12-18T16:47:44.798Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3722,
-        "trend": 3092
+        "likes": 3729,
+        "trend": 3095
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1179,
-        "total": 73238
+        "total": 73255
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T16:17:44.131Z"
+      "publishedAt": "2026-12-18T16:47:44.798Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,27 @@
       "link": "",
       "metric": {
         "stars": 1117,
-        "total": 11867
+        "total": 11876
       },
       "heat": 0.899,
-      "publishedAt": "2026-12-18T16:17:44.131Z"
+      "publishedAt": "2026-12-18T16:47:44.798Z"
+    },
+    {
+      "id": "hf:paper:2612.29160",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "titleZh": "ESPA：让消费级设备本地运行万亿参数模型",
+      "why": "论文提出一种优化方法，通过内存层级分配权重，解决移动设备运行大模型的算力瓶颈。",
+      "url": "https://huggingface.co/papers/2612.29160",
+      "link": "",
+      "metric": {
+        "up": 57,
+        "comments": 1
+      },
+      "heat": 0.737,
+      "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
       "id": "hf:paper:2612.29238",
@@ -138,23 +155,6 @@
       "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
-      "id": "hf:paper:2612.29160",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-      "titleZh": "ESPA：让消费级设备本地运行万亿参数模型",
-      "why": "论文提出一种优化方法，通过内存层级分配权重，解决移动设备运行大模型的算力瓶颈。",
-      "url": "https://huggingface.co/papers/2612.29160",
-      "link": "",
-      "metric": {
-        "up": 56,
-        "comments": 1
-      },
-      "heat": 0.724,
-      "publishedAt": "2026-12-17T12:08:15.000Z"
-    },
-    {
       "id": "hn:50938868",
       "src": "hn",
       "source": "Hacker News",
@@ -165,10 +165,10 @@
       "url": "https://news.ycombinator.com/item?id=50938868",
       "link": "https://www.anthropic.com/conjectures",
       "metric": {
-        "up": 647,
-        "comments": 386
+        "up": 651,
+        "comments": 387
       },
-      "heat": 0.621,
+      "heat": 0.618,
       "publishedAt": "2026-12-17T17:05:34.000Z"
     },
     {
@@ -183,10 +183,10 @@
       "link": "",
       "metric": {
         "stars": 768,
-        "total": 3596
+        "total": 3627
       },
       "heat": 0.618,
-      "publishedAt": "2026-12-18T16:17:44.131Z"
+      "publishedAt": "2026-12-18T16:47:44.798Z"
     },
     {
       "id": "hf:paper:2612.27404",
@@ -199,10 +199,10 @@
       "url": "https://huggingface.co/papers/2612.27404",
       "link": "",
       "metric": {
-        "up": 45,
+        "up": 46,
         "comments": 2
       },
-      "heat": 0.582,
+      "heat": 0.595,
       "publishedAt": "2026-12-16T14:04:53.000Z"
     },
     {
@@ -217,10 +217,10 @@
       "link": "",
       "metric": {
         "stars": 715,
-        "total": 340250
+        "total": 340262
       },
       "heat": 0.576,
-      "publishedAt": "2026-12-18T16:17:44.131Z"
+      "publishedAt": "2026-12-18T16:47:44.798Z"
     },
     {
       "id": "github:google-gemini/gemini-skills",
@@ -234,10 +234,10 @@
       "link": "",
       "metric": {
         "stars": 711,
-        "total": 6434
+        "total": 6450
       },
       "heat": 0.572,
-      "publishedAt": "2026-12-18T16:17:44.131Z"
+      "publishedAt": "2026-12-18T16:47:44.798Z"
     },
     {
       "id": "hf:paper:2612.29132",
@@ -267,11 +267,28 @@
       "url": "https://huggingface.co/papers/2612.29072",
       "link": "",
       "metric": {
-        "up": 38,
+        "up": 39,
         "comments": 2
       },
-      "heat": 0.492,
+      "heat": 0.504,
       "publishedAt": "2026-12-17T11:26:37.000Z"
+    },
+    {
+      "id": "hf:paper:2612.28817",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "titleZh": "ARC-AGI-3D：评估AI智能体在3D环境下的任务执行能力",
+      "why": "研究者推出新的3D基准测试，旨在衡量AI在抽象目标下与物理环境的交互能力。",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "link": "",
+      "metric": {
+        "up": 38,
+        "comments": 1
+      },
+      "heat": 0.491,
+      "publishedAt": "2026-12-17T09:40:56.000Z"
     },
     {
       "id": "hf:paper:2612.29005",
@@ -287,25 +304,8 @@
         "up": 37,
         "comments": 1
       },
-      "heat": 0.479,
+      "heat": 0.478,
       "publishedAt": "2026-12-17T10:58:28.000Z"
-    },
-    {
-      "id": "hf:paper:2612.28817",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-      "titleZh": "ARC-AGI-3D：评估AI智能体在3D环境下的任务执行能力",
-      "why": "研究者推出新的3D基准测试，旨在衡量AI在抽象目标下与物理环境的交互能力。",
-      "url": "https://huggingface.co/papers/2612.28817",
-      "link": "",
-      "metric": {
-        "up": 35,
-        "comments": 1
-      },
-      "heat": 0.453,
-      "publishedAt": "2026-12-17T09:40:56.000Z"
     },
     {
       "id": "hf:paper:2612.29408",
@@ -321,7 +321,7 @@
         "up": 35,
         "comments": 2
       },
-      "heat": 0.453,
+      "heat": 0.452,
       "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
@@ -335,10 +335,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10484,
-        "trend": 1334
+        "likes": 10491,
+        "trend": 1326
       },
-      "heat": 0.431,
+      "heat": 0.428,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -352,28 +352,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1299,
-        "trend": 1216
+        "likes": 1309,
+        "trend": 1224
       },
-      "heat": 0.393,
+      "heat": 0.395,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hn:50938539",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "titleZh": "因疑似违规使用 Gemini，谷歌封禁整个 GCP 项目",
-      "why": "用户反馈因触犯 Gemini 使用条款导致 GCP 项目被强制停用，引发争议。",
-      "url": "https://news.ycombinator.com/item?id=50938539",
-      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "metric": {
-        "up": 450,
-        "comments": 195
-      },
-      "heat": 0.367,
-      "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -386,8 +369,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1101,
-        "trend": 841
+        "likes": 1103,
+        "trend": 843
       },
       "heat": 0.272,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -406,8 +389,42 @@
         "up": 21,
         "comments": 2
       },
-      "heat": 0.272,
+      "heat": 0.271,
       "publishedAt": "2026-12-17T08:00:36.000Z"
+    },
+    {
+      "id": "hn:50948647",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "titleZh": "AI 评测基准的可信度争议",
+      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
+      "url": "https://news.ycombinator.com/item?id=50948647",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "metric": {
+        "up": 319,
+        "comments": 132
+      },
+      "heat": 0.253,
+      "publishedAt": "2026-12-18T08:44:07.000Z"
+    },
+    {
+      "id": "hn:50943084",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI companies said the quiet part out loud",
+      "titleZh": "AI 公司公开讨论行业内幕",
+      "why": "网友热议 AI 企业逐渐公开其发展背后的真实意图与行业隐秘规则。",
+      "url": "https://news.ycombinator.com/item?id=50943084",
+      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "metric": {
+        "up": 140,
+        "comments": 204
+      },
+      "heat": 0.238,
+      "publishedAt": "2026-12-17T21:33:07.000Z"
     },
     {
       "id": "v2ex:1265635",
@@ -422,42 +439,8 @@
       "metric": {
         "comments": 20
       },
-      "heat": 0.241,
-      "publishedAt": "2026-12-18T02:45:01.000Z"
-    },
-    {
-      "id": "hn:50943084",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI companies said the quiet part out loud",
-      "titleZh": "AI 公司公开讨论行业内幕",
-      "why": "网友热议 AI 企业逐渐公开其发展背后的真实意图与行业隐秘规则。",
-      "url": "https://news.ycombinator.com/item?id=50943084",
-      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "metric": {
-        "up": 140,
-        "comments": 203
-      },
-      "heat": 0.239,
-      "publishedAt": "2026-12-17T21:33:07.000Z"
-    },
-    {
-      "id": "hn:50948647",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "titleZh": "AI 评测基准的可信度争议",
-      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
-      "url": "https://news.ycombinator.com/item?id=50948647",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
-      "metric": {
-        "up": 293,
-        "comments": 125
-      },
       "heat": 0.238,
-      "publishedAt": "2026-12-18T08:44:07.000Z"
+      "publishedAt": "2026-12-18T02:45:01.000Z"
     },
     {
       "id": "hf:paper:2612.26210",
@@ -506,25 +489,8 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.12,
+      "heat": 0.119,
       "publishedAt": "2026-12-18T07:36:02.000Z"
-    },
-    {
-      "id": "github:unitycatalog/unitycatalog",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "unitycatalog/unitycatalog：Open, Multi-modal Catalog for Data & AI",
-      "titleZh": "Unity Catalog：开源的多模态数据与 AI 目录系统",
-      "why": "为数据和 AI 模型提供统一的开源管理平台，受到开发者关注。",
-      "url": "https://github.com/unitycatalog/unitycatalog",
-      "link": "",
-      "metric": {
-        "stars": 137,
-        "total": 3854
-      },
-      "heat": 0.11,
-      "publishedAt": "2026-12-18T16:17:44.131Z"
     },
     {
       "id": "hn:50946994",
@@ -537,11 +503,28 @@
       "url": "https://news.ycombinator.com/item?id=50946994",
       "link": "https://www.gr.inc/releases/relic",
       "metric": {
-        "up": 117,
-        "comments": 47
+        "up": 120,
+        "comments": 50
       },
-      "heat": 0.092,
+      "heat": 0.095,
       "publishedAt": "2026-12-18T04:32:10.000Z"
+    },
+    {
+      "id": "github:unitycatalog/unitycatalog",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "unitycatalog/unitycatalog：Open, Multi-modal Catalog for Data & AI",
+      "titleZh": "Unity Catalog：开源的多模态数据与 AI 目录系统",
+      "why": "为数据和 AI 模型提供统一的开源管理平台，受到开发者关注。",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "link": "",
+      "metric": {
+        "stars": 112,
+        "total": 3857
+      },
+      "heat": 0.09,
+      "publishedAt": "2026-12-18T16:47:44.798Z"
     },
     {
       "id": "v2ex:1265791",
@@ -556,7 +539,7 @@
       "metric": {
         "comments": 7
       },
-      "heat": 0.084,
+      "heat": 0.083,
       "publishedAt": "2026-12-18T10:41:54.000Z"
     },
     {
@@ -570,11 +553,45 @@
       "url": "https://news.ycombinator.com/item?id=50948271",
       "link": "https://arxiv.org/abs/2612.28743",
       "metric": {
-        "up": 58,
+        "up": 59,
         "comments": 55
       },
       "heat": 0.073,
       "publishedAt": "2026-12-18T07:55:04.000Z"
+    },
+    {
+      "id": "hn:50953208",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "titleZh": "GPT-Live-1.2 支持全双工视频通话",
+      "why": "网友热议其支持全双工实时视频交互的功能表现。",
+      "url": "https://news.ycombinator.com/item?id=50953208",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "metric": {
+        "up": 108,
+        "comments": 22
+      },
+      "heat": 0.066,
+      "publishedAt": "2026-12-18T16:04:39.000Z"
+    },
+    {
+      "id": "hn:50953587",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Helium",
+      "titleZh": "Google Gemini Helium 新模型讨论",
+      "why": "社区正在探讨这一新模型的技术特性与性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50953587",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "metric": {
+        "up": 63,
+        "comments": 31
+      },
+      "heat": 0.054,
+      "publishedAt": "2026-12-18T16:33:12.000Z"
     },
     {
       "id": "hn:50949205",
@@ -587,10 +604,10 @@
       "url": "https://news.ycombinator.com/item?id=50949205",
       "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
       "metric": {
-        "up": 47,
-        "comments": 31
+        "up": 52,
+        "comments": 32
       },
-      "heat": 0.048,
+      "heat": 0.05,
       "publishedAt": "2026-12-18T09:50:47.000Z"
     },
     {
@@ -672,22 +689,6 @@
       },
       "heat": 0.048,
       "publishedAt": "2026-12-18T09:15:40.000Z"
-    },
-    {
-      "id": "v2ex:1265654",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "ds 模型推理还得用 vllm",
-      "titleZh": "大模型推理引擎选型建议：vLLM 与 SGLang 实测",
-      "why": "开发者分享了使用 vLLM 替换 SGLang 后，在推理速度与吞吐量上的显著提升。",
-      "url": "https://www.v2ex.com/t/1265654",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.048,
-      "publishedAt": "2026-12-18T03:31:14.000Z"
     }
   ],
   "homeCount": 5

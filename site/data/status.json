@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T16:17:44.131Z",
+  "updatedAt": "2026-12-18T16:47:44.798Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
@@ -61,19 +61,25 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-18T16:17:44.131Z"
+      "fetchedAt": "2026-12-18T16:47:44.798Z"
     },
     "Google": {
       "name": "Google（Gemini）",
       "page": "https://aistudio.google.com/status",
       "items": [],
       "filtered": true,
-      "fetchedAt": "2026-12-18T16:17:44.131Z"
+      "fetchedAt": "2026-12-18T16:47:44.798Z"
     },
     "OpenAI": {
       "name": "OpenAI 状态页",
       "page": "https://status.openai.com",
       "items": [
+        {
+          "title": "Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)",
+          "url": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9",
+          "publishedAt": "2026-12-18T16:21:52.000Z",
+          "resolved": false
+        },
         {
           "title": "Issue creating new support requests",
           "url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP",
@@ -232,7 +238,7 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-18T16:17:44.131Z"
+      "fetchedAt": "2026-12-18T16:47:44.798Z"
     }
   }
 }

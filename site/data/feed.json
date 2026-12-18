@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "status:837943f181df",
+      "source": "status-openai",
+      "sourceName": "OpenAI 状态页",
+      "vendor": "OpenAI",
+      "category": "status",
+      "title": "ChatGPT 全版本出现服务故障",
+      "summary": "ChatGPT 的 Plus、Pro、Business 和 Team 等多个订阅版本在近期出现错误率升高的问题。目前官方正在调查并处理该故障，建议用户关注官方状态页以获取最新进展。",
+      "originalTitle": "Elevated errors across ChatGPT plans (Plus, Pro, Buiness, Team)",
+      "url": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9",
+      "publishedAt": "2026-12-18T16:21:52.000Z",
+      "importance": 2,
+      "community": false
+    },
+    {
       "id": "status:067e37d4c578",
       "source": "status-claude",
       "sourceName": "Claude 状态页",
@@ -1822,6 +1836,21 @@
         "google-ai-blog:6beea8712156",
         "openrouter:google/gemini-nano-banana-3"
       ]
+    },
+    {
+      "id": "deepmind-blog:d0e0c3863b68",
+      "source": "deepmind-blog",
+      "sourceName": "Google DeepMind Blog",
+      "vendor": "Google",
+      "category": "model",
+      "title": "Google 发布高性能模型 Gemini Helium",
+      "summary": "Google 推出 Gemini Helium 模型，主打高速、高效与高性价比，旨在处理复杂多步任务与大规模工作流。该模型支持 100 万 token 上下文窗口，相比前代 Hydrogen 在同级任务中输出 token 使用减少 40% 以上，并显著降低了编码任务的延迟与成本。现已在 Gemini API、Google AI Studio 及 Gemini 应用中上线，API 定价为输入 1.50 美元/百万 token，输出 7.50 美元/百万 token。",
+      "originalTitle": "Introducing Gemini Helium",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "importance": 5,
+      "community": false,
+      "dd": 1
     },
     {
       "id": "claude-release-notes:December 8, 2026:3e0bf4038128",
@@ -5003,9 +5032,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-18T16:17:44.131Z",
+  "updatedAt": "2026-12-18T16:47:44.798Z",
   "schema": 2,
   "since": "2026-10-19T16:00:00.000Z",
   "days": 60,
-  "total": 1034
+  "total": 1036
 }
