@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:47:43.168Z",
+  "updatedAt": "2026-12-18T12:55:36.932Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50940325",
       "link": "https://mistral.ai/news/mistral-5/",
       "metric": {
-        "up": 1457,
-        "comments": 358
+        "up": 1459,
+        "comments": 360
       },
       "heat": 1,
       "publishedAt": "2026-12-17T18:33:57.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1242,
-        "total": 351511
+        "total": 351522
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T12:47:43.168Z"
+      "publishedAt": "2026-12-18T12:55:36.932Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3673,
-        "trend": 3054
+        "likes": 3677,
+        "trend": 3057
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1179,
-        "total": 73095
+        "total": 73100
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T12:47:43.168Z"
+      "publishedAt": "2026-12-18T12:55:36.932Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1117,
-        "total": 11799
+        "total": 11801
       },
       "heat": 0.899,
-      "publishedAt": "2026-12-18T12:47:43.168Z"
+      "publishedAt": "2026-12-18T12:55:36.932Z"
     },
     {
       "id": "hf:paper:2612.29238",
@@ -134,8 +134,25 @@
         "up": 51,
         "comments": 1
       },
-      "heat": 0.668,
+      "heat": 0.667,
       "publishedAt": "2026-12-17T12:43:42.000Z"
+    },
+    {
+      "id": "hf:paper:2612.29160",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "titleZh": "ESPA：让消费级设备本地运行万亿参数模型",
+      "why": "论文提出一种优化方法，通过内存层级分配权重，解决移动设备运行大模型的算力瓶颈。",
+      "url": "https://huggingface.co/papers/2612.29160",
+      "link": "",
+      "metric": {
+        "up": 51,
+        "comments": 1
+      },
+      "heat": 0.667,
+      "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -149,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 812,
-        "total": 3356
+        "total": 3368
       },
       "heat": 0.654,
-      "publishedAt": "2026-12-18T12:47:43.168Z"
+      "publishedAt": "2026-12-18T12:55:36.932Z"
     },
     {
       "id": "hn:50938868",
@@ -166,7 +183,7 @@
       "link": "https://www.anthropic.com/conjectures",
       "metric": {
         "up": 616,
-        "comments": 366
+        "comments": 367
       },
       "heat": 0.62,
       "publishedAt": "2026-12-17T17:05:34.000Z"
@@ -183,10 +200,10 @@
       "link": "",
       "metric": {
         "stars": 715,
-        "total": 340147
+        "total": 340151
       },
       "heat": 0.576,
-      "publishedAt": "2026-12-18T12:47:43.168Z"
+      "publishedAt": "2026-12-18T12:55:36.932Z"
     },
     {
       "id": "hf:paper:2612.27404",
@@ -217,27 +234,10 @@
       "link": "",
       "metric": {
         "stars": 711,
-        "total": 6343
+        "total": 6345
       },
       "heat": 0.572,
-      "publishedAt": "2026-12-18T12:47:43.168Z"
-    },
-    {
-      "id": "hf:paper:2612.29160",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-      "titleZh": "ESPA：让消费级设备本地运行万亿参数模型",
-      "why": "论文提出一种优化方法，通过内存层级分配权重，解决移动设备运行大模型的算力瓶颈。",
-      "url": "https://huggingface.co/papers/2612.29160",
-      "link": "",
-      "metric": {
-        "up": 41,
-        "comments": 1
-      },
-      "heat": 0.537,
-      "publishedAt": "2026-12-17T12:08:15.000Z"
+      "publishedAt": "2026-12-18T12:55:36.932Z"
     },
     {
       "id": "hf:paper:2612.29132",
@@ -253,7 +253,7 @@
         "up": 39,
         "comments": 1
       },
-      "heat": 0.511,
+      "heat": 0.51,
       "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
@@ -270,7 +270,7 @@
         "up": 37,
         "comments": 2
       },
-      "heat": 0.485,
+      "heat": 0.484,
       "publishedAt": "2026-12-17T11:26:37.000Z"
     },
     {
@@ -284,10 +284,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10444,
-        "trend": 1368
+        "likes": 10448,
+        "trend": 1367
       },
-      "heat": 0.448,
+      "heat": 0.447,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -302,9 +302,9 @@
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "metric": {
         "up": 147,
-        "comments": 397
+        "comments": 400
       },
-      "heat": 0.433,
+      "heat": 0.435,
       "publishedAt": "2026-12-17T13:40:46.000Z"
     },
     {
@@ -321,7 +321,7 @@
         "up": 442,
         "comments": 192
       },
-      "heat": 0.38,
+      "heat": 0.379,
       "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
@@ -335,10 +335,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1201,
-        "trend": 1123
+        "likes": 1206,
+        "trend": 1128
       },
-      "heat": 0.368,
+      "heat": 0.369,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -422,7 +422,7 @@
         "up": 137,
         "comments": 195
       },
-      "heat": 0.243,
+      "heat": 0.242,
       "publishedAt": "2026-12-17T21:33:07.000Z"
     },
     {
@@ -456,7 +456,7 @@
         "up": 16,
         "comments": 1
       },
-      "heat": 0.21,
+      "heat": 0.209,
       "publishedAt": "2026-12-16T04:25:33.000Z"
     },
     {
@@ -521,10 +521,10 @@
       "url": "https://news.ycombinator.com/item?id=50948647",
       "link": "https://hamel.dev/blog/posts/benchmarks/",
       "metric": {
-        "up": 153,
-        "comments": 55
+        "up": 164,
+        "comments": 60
       },
-      "heat": 0.121,
+      "heat": 0.13,
       "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
@@ -555,10 +555,10 @@
       "link": "",
       "metric": {
         "stars": 137,
-        "total": 3809
+        "total": 3810
       },
       "heat": 0.11,
-      "publishedAt": "2026-12-18T12:47:43.168Z"
+      "publishedAt": "2026-12-18T12:55:36.932Z"
     },
     {
       "id": "hn:50937281",
@@ -574,7 +574,7 @@
         "up": 134,
         "comments": 26
       },
-      "heat": 0.086,
+      "heat": 0.085,
       "publishedAt": "2026-12-17T15:30:01.000Z"
     },
     {
@@ -588,10 +588,10 @@
       "url": "https://news.ycombinator.com/item?id=50948271",
       "link": "https://arxiv.org/abs/2612.28743",
       "metric": {
-        "up": 51,
-        "comments": 50
+        "up": 52,
+        "comments": 51
       },
-      "heat": 0.069,
+      "heat": 0.071,
       "publishedAt": "2026-12-18T07:55:04.000Z"
     },
     {
@@ -605,10 +605,10 @@
       "url": "https://news.ycombinator.com/item?id=50946994",
       "link": "https://www.gr.inc/releases/relic",
       "metric": {
-        "up": 78,
-        "comments": 30
+        "up": 80,
+        "comments": 32
       },
-      "heat": 0.064,
+      "heat": 0.066,
       "publishedAt": "2026-12-18T04:32:10.000Z"
     },
     {
