@@ -149,6 +149,21 @@
       "dd": 1
     },
     {
+      "id": "claude-release-notes:December 18, 2026:e2f48eda39d7",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude API 插件更新机制优化",
+      "summary": "Anthropic 更新了组织所属插件的同步机制，Git 同步更新现在可等待内容扫描完成，期间成员仍可使用旧版本。此变更正逐步向各组织推送。开发者需同步更新相关 Plugins API 代码，以适配新的版本管理逻辑。",
+      "originalTitle": "Git-synced plugin updates can wait for their content scan",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "importance": 2,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "openai-news:3aeade938fba",
       "source": "openai-news",
       "sourceName": "OpenAI News",
