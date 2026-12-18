@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "google-dev-blog:622e0c850c2c",
+      "source": "google-dev-blog",
+      "sourceName": "Google Developers Blog",
+      "vendor": "Google",
+      "category": "statement",
+      "title": "Google分享Gemma 4优化案例，通过强化学习显著降低延迟",
+      "summary": "Google发布研究分享，通过强化学习GRPO方法微调Gemma 4 31B模型，用于BigQuery对话分析任务。利用Cloud TPU v6e和Tunix工具，成功将思考令牌数量减少44.4%，多轮对话延迟降低26.4%，同时提升了执行准确率。该架构方案可供开发者参考，用于优化自身的工具使用类AI Agent。",
+      "originalTitle": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+      "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+      "publishedAt": "2026-12-18T18:18:05.313Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "openrouter:google/gemini-helium",
       "source": "openrouter",
       "sourceName": "OpenRouter 模型列表",
@@ -5077,9 +5092,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-18T17:47:43.771Z",
+  "updatedAt": "2026-12-18T18:18:05.313Z",
   "schema": 2,
   "since": "2026-10-19T16:00:00.000Z",
   "days": 60,
-  "total": 1039
+  "total": 1040
 }
