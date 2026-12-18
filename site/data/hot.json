@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T09:47:44.337Z",
+  "updatedAt": "2026-12-18T10:17:42.807Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 14
+      "count": 15
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 59
+      "count": 60
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50940325",
       "link": "https://mistral.ai/news/mistral-5/",
       "metric": {
-        "up": 1356,
-        "comments": 338
+        "up": 1371,
+        "comments": 343
       },
       "heat": 1,
       "publishedAt": "2026-12-17T18:33:57.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1419,
-        "total": 19570
+        "total": 19587
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T09:47:44.337Z"
+      "publishedAt": "2026-12-18T10:17:42.807Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3705,
-        "trend": 3049
+        "likes": 3713,
+        "trend": 3056
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1347,
-        "total": 351356
+        "total": 351375
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T09:47:44.337Z"
+      "publishedAt": "2026-12-18T10:17:42.807Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1265,
-        "total": 72973
+        "total": 72999
       },
       "heat": 0.891,
-      "publishedAt": "2026-12-18T09:47:44.337Z"
+      "publishedAt": "2026-12-18T10:17:42.807Z"
     },
     {
       "id": "github:openai/plugins",
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1248,
-        "total": 11718
+        "total": 11738
       },
       "heat": 0.879,
-      "publishedAt": "2026-12-18T09:47:44.337Z"
+      "publishedAt": "2026-12-18T10:17:42.807Z"
     },
     {
       "id": "hf:paper:2612.29238",
@@ -151,7 +151,7 @@
         "up": 49,
         "comments": 1
       },
-      "heat": 0.643,
+      "heat": 0.641,
       "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
@@ -165,10 +165,10 @@
       "url": "https://news.ycombinator.com/item?id=50938868",
       "link": "https://www.anthropic.com/conjectures",
       "metric": {
-        "up": 592,
-        "comments": 350
+        "up": 594,
+        "comments": 353
       },
-      "heat": 0.636,
+      "heat": 0.632,
       "publishedAt": "2026-12-17T17:05:34.000Z"
     },
     {
@@ -182,10 +182,10 @@
       "url": "https://huggingface.co/papers/2612.27404",
       "link": "",
       "metric": {
-        "up": 43,
+        "up": 44,
         "comments": 2
       },
-      "heat": 0.564,
+      "heat": 0.576,
       "publishedAt": "2026-12-16T14:04:53.000Z"
     },
     {
@@ -218,7 +218,7 @@
         "up": 35,
         "comments": 2
       },
-      "heat": 0.459,
+      "heat": 0.458,
       "publishedAt": "2026-12-17T11:26:37.000Z"
     },
     {
@@ -232,10 +232,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10520,
-        "trend": 1399
+        "likes": 10523,
+        "trend": 1398
       },
-      "heat": 0.459,
+      "heat": 0.457,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -250,27 +250,10 @@
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "metric": {
         "up": 137,
-        "comments": 363
+        "comments": 365
       },
-      "heat": 0.425,
+      "heat": 0.421,
       "publishedAt": "2026-12-17T13:40:46.000Z"
-    },
-    {
-      "id": "hn:50938539",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "titleZh": "因疑似违规使用 Gemini，谷歌封禁整个 GCP 项目",
-      "why": "用户反馈因触犯 Gemini 使用条款导致 GCP 项目被强制停用，引发争议。",
-      "url": "https://news.ycombinator.com/item?id=50938539",
-      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "metric": {
-        "up": 438,
-        "comments": 191
-      },
-      "heat": 0.404,
-      "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -284,10 +267,27 @@
       "link": "",
       "metric": {
         "stars": 571,
-        "total": 340058
+        "total": 340068
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-18T09:47:44.337Z"
+      "publishedAt": "2026-12-18T10:17:42.807Z"
+    },
+    {
+      "id": "hn:50938539",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "titleZh": "因疑似违规使用 Gemini，谷歌封禁整个 GCP 项目",
+      "why": "用户反馈因触犯 Gemini 使用条款导致 GCP 项目被强制停用，引发争议。",
+      "url": "https://news.ycombinator.com/item?id=50938539",
+      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "metric": {
+        "up": 439,
+        "comments": 191
+      },
+      "heat": 0.399,
+      "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -300,10 +300,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1115,
-        "trend": 1042
+        "likes": 1130,
+        "trend": 1056
       },
-      "heat": 0.342,
+      "heat": 0.346,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -317,10 +317,10 @@
       "url": "https://huggingface.co/papers/2612.29160",
       "link": "",
       "metric": {
-        "up": 22,
+        "up": 23,
         "comments": 1
       },
-      "heat": 0.289,
+      "heat": 0.301,
       "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
@@ -337,7 +337,7 @@
         "up": 21,
         "comments": 1
       },
-      "heat": 0.276,
+      "heat": 0.275,
       "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
@@ -352,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 386,
-        "total": 2260
+        "total": 2265
       },
       "heat": 0.272,
-      "publishedAt": "2026-12-18T09:47:44.337Z"
+      "publishedAt": "2026-12-18T10:17:42.807Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -368,28 +368,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1114,
-        "trend": 825
+        "likes": 1115,
+        "trend": 826
       },
-      "heat": 0.271,
+      "heat": 0.27,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "hn:50943084",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI companies said the quiet part out loud",
-      "titleZh": "AI 公司公开讨论行业内幕",
-      "why": "网友热议 AI 企业逐渐公开其发展背后的真实意图与行业隐秘规则。",
-      "url": "https://news.ycombinator.com/item?id=50943084",
-      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "metric": {
-        "up": 134,
-        "comments": 185
-      },
-      "heat": 0.248,
-      "publishedAt": "2026-12-17T21:33:07.000Z"
     },
     {
       "id": "v2ex:1265635",
@@ -406,6 +389,40 @@
       },
       "heat": 0.246,
       "publishedAt": "2026-12-18T02:45:01.000Z"
+    },
+    {
+      "id": "hn:50943084",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI companies said the quiet part out loud",
+      "titleZh": "AI 公司公开讨论行业内幕",
+      "why": "网友热议 AI 企业逐渐公开其发展背后的真实意图与行业隐秘规则。",
+      "url": "https://news.ycombinator.com/item?id=50943084",
+      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "metric": {
+        "up": 134,
+        "comments": 185
+      },
+      "heat": 0.245,
+      "publishedAt": "2026-12-17T21:33:07.000Z"
+    },
+    {
+      "id": "hf:paper:2612.29005",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "titleZh": "SubtleLens：通过非语言信号提升AI交互感知能力",
+      "why": "研究提出AI如何捕捉对话中的细微非语言特征，以改善人机交互体验。",
+      "url": "https://huggingface.co/papers/2612.29005",
+      "link": "",
+      "metric": {
+        "up": 17,
+        "comments": 1
+      },
+      "heat": 0.223,
+      "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
       "id": "hf:paper:2612.28590",
@@ -441,23 +458,6 @@
       "publishedAt": "2026-12-18T02:11:33.000Z"
     },
     {
-      "id": "hf:paper:2612.29005",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
-      "titleZh": "SubtleLens：通过非语言信号提升AI交互感知能力",
-      "why": "研究提出AI如何捕捉对话中的细微非语言特征，以改善人机交互体验。",
-      "url": "https://huggingface.co/papers/2612.29005",
-      "link": "",
-      "metric": {
-        "up": 16,
-        "comments": 1
-      },
-      "heat": 0.21,
-      "publishedAt": "2026-12-17T10:58:28.000Z"
-    },
-    {
       "id": "hf:paper:2612.25282",
       "src": "hf",
       "source": "Hugging Face",
@@ -471,7 +471,7 @@
         "up": 16,
         "comments": 2
       },
-      "heat": 0.21,
+      "heat": 0.209,
       "publishedAt": "2026-12-15T13:31:32.000Z"
     },
     {
@@ -486,10 +486,10 @@
       "link": "",
       "metric": {
         "stars": 265,
-        "total": 6273
+        "total": 6284
       },
       "heat": 0.187,
-      "publishedAt": "2026-12-18T09:47:44.337Z"
+      "publishedAt": "2026-12-18T10:17:42.807Z"
     },
     {
       "id": "hf:paper:2612.29037",
@@ -505,25 +505,8 @@
         "up": 14,
         "comments": 1
       },
-      "heat": 0.184,
+      "heat": 0.183,
       "publishedAt": "2026-12-17T11:11:43.000Z"
-    },
-    {
-      "id": "hn:50937919",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Mistral 5 Flash and Nano",
-      "titleZh": "Mistral 发布 5 Flash 和 Nano 系列小模型",
-      "why": "社区热议 Mistral 新模型在轻量化部署上的性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50937919",
-      "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "metric": {
-        "up": 307,
-        "comments": 9
-      },
-      "heat": 0.16,
-      "publishedAt": "2026-12-17T16:05:10.000Z"
     },
     {
       "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
@@ -536,11 +519,28 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 701,
-        "trend": 485
+        "likes": 702,
+        "trend": 486
       },
       "heat": 0.159,
       "publishedAt": "2026-12-07T18:55:29.000Z"
+    },
+    {
+      "id": "hn:50937919",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Mistral 5 Flash and Nano",
+      "titleZh": "Mistral 发布 5 Flash 和 Nano 系列小模型",
+      "why": "社区热议 Mistral 新模型在轻量化部署上的性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50937919",
+      "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "metric": {
+        "up": 308,
+        "comments": 9
+      },
+      "heat": 0.158,
+      "publishedAt": "2026-12-17T16:05:10.000Z"
     },
     {
       "id": "v2ex:1265727",
@@ -572,7 +572,7 @@
         "up": 134,
         "comments": 26
       },
-      "heat": 0.092,
+      "heat": 0.09,
       "publishedAt": "2026-12-17T15:30:01.000Z"
     },
     {
@@ -608,6 +608,22 @@
       "publishedAt": "2026-12-18T04:13:44.000Z"
     },
     {
+      "id": "v2ex:1265653",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "我发现 AI 的一个问题是：无法分清楚主次详略",
+      "titleZh": "网友热议：为何AI生成的文档和UI设计往往抓不住重点",
+      "why": "用户探讨AI在处理复杂任务时逻辑主次不分、输出冗余的问题，引发了对AI能力局限性的广泛讨论。",
+      "url": "https://www.v2ex.com/t/1265653",
+      "link": "",
+      "metric": {
+        "comments": 4
+      },
+      "heat": 0.058,
+      "publishedAt": "2026-12-18T03:31:07.000Z"
+    },
+    {
       "id": "v2ex:1265735",
       "src": "v2ex",
       "source": "V2EX",
@@ -624,20 +640,21 @@
       "publishedAt": "2026-12-18T07:52:54.000Z"
     },
     {
-      "id": "v2ex:1265757",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:50946994",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "deepseek 炸了，何意谓？",
-      "titleZh": "DeepSeek 服务疑似出现大规模中断",
-      "why": "用户反馈 DeepSeek 服务无法正常访问，引发对服务器稳定性的讨论。",
-      "url": "https://www.v2ex.com/t/1265757",
-      "link": "",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "titleZh": "Relic-Y2K：知识截止于1999年的复古风AI模型",
+      "why": "网友热议这款完全基于1999年前数据训练的模型，旨在提供独特的千禧年前夕知识视角。",
+      "url": "https://news.ycombinator.com/item?id=50946994",
+      "link": "https://www.gr.inc/releases/relic",
       "metric": {
-        "comments": 4
+        "up": 58,
+        "comments": 24
       },
-      "heat": 0.058,
-      "publishedAt": "2026-12-18T09:15:40.000Z"
+      "heat": 0.052,
+      "publishedAt": "2026-12-18T04:32:10.000Z"
     },
     {
       "id": "hn:50939643",
@@ -653,25 +670,8 @@
         "up": 83,
         "comments": 10
       },
-      "heat": 0.051,
+      "heat": 0.05,
       "publishedAt": "2026-12-17T17:56:25.000Z"
-    },
-    {
-      "id": "hn:50946994",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "titleZh": "Relic-Y2K：知识截止于1999年的复古风AI模型",
-      "why": "网友热议这款完全基于1999年前数据训练的模型，旨在提供独特的千禧年前夕知识视角。",
-      "url": "https://news.ycombinator.com/item?id=50946994",
-      "link": "https://www.gr.inc/releases/relic",
-      "metric": {
-        "up": 55,
-        "comments": 24
-      },
-      "heat": 0.051,
-      "publishedAt": "2026-12-18T04:32:10.000Z"
     },
     {
       "id": "hn:50943885",
