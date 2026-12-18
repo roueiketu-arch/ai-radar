@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T19:17:42.458Z",
+  "updatedAt": "2026-12-18T19:47:45.370Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 14
+      "count": 15
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50953587",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 353,
-        "comments": 306
+        "up": 390,
+        "comments": 333
       },
       "heat": 1,
       "publishedAt": "2026-12-18T16:33:12.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1242,
-        "total": 351886
+        "total": 351903
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T19:17:42.458Z"
+      "publishedAt": "2026-12-18T19:47:45.370Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3748,
-        "trend": 3105
+        "likes": 3754,
+        "trend": 3107
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1179,
-        "total": 73357
+        "total": 73368
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T19:17:42.458Z"
+      "publishedAt": "2026-12-18T19:47:45.370Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,27 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1117,
-        "total": 11918
+        "total": 11925
       },
       "heat": 0.899,
-      "publishedAt": "2026-12-18T19:17:42.458Z"
-    },
-    {
-      "id": "hf:paper:2612.29160",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-      "titleZh": "ESPA：让消费级设备本地运行万亿参数模型",
-      "why": "论文提出一种优化方法，通过内存层级分配权重，解决移动设备运行大模型的算力瓶颈。",
-      "url": "https://huggingface.co/papers/2612.29160",
-      "link": "",
-      "metric": {
-        "up": 59,
-        "comments": 1
-      },
-      "heat": 0.76,
-      "publishedAt": "2026-12-17T12:08:15.000Z"
+      "publishedAt": "2026-12-18T19:47:45.370Z"
     },
     {
       "id": "hf:paper:2612.28817",
@@ -148,11 +131,28 @@
       "url": "https://huggingface.co/papers/2612.28817",
       "link": "",
       "metric": {
-        "up": 56,
+        "up": 63,
         "comments": 1
       },
-      "heat": 0.721,
+      "heat": 0.811,
       "publishedAt": "2026-12-17T09:40:56.000Z"
+    },
+    {
+      "id": "hf:paper:2612.29160",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "titleZh": "ESPA：让消费级设备本地运行万亿参数模型",
+      "why": "论文提出一种优化方法，通过内存层级分配权重，解决移动设备运行大模型的算力瓶颈。",
+      "url": "https://huggingface.co/papers/2612.29160",
+      "link": "",
+      "metric": {
+        "up": 60,
+        "comments": 1
+      },
+      "heat": 0.772,
+      "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
       "id": "hf:paper:2612.29238",
@@ -182,10 +182,10 @@
       "url": "https://news.ycombinator.com/item?id=50948647",
       "link": "https://hamel.dev/blog/posts/benchmarks/",
       "metric": {
-        "up": 389,
-        "comments": 152
+        "up": 399,
+        "comments": 155
       },
-      "heat": 0.718,
+      "heat": 0.671,
       "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
@@ -200,27 +200,27 @@
       "link": "",
       "metric": {
         "stars": 768,
-        "total": 3762
+        "total": 3791
       },
       "heat": 0.618,
-      "publishedAt": "2026-12-18T19:17:42.458Z"
+      "publishedAt": "2026-12-18T19:47:45.370Z"
     },
     {
-      "id": "hf:paper:2612.27404",
+      "id": "hf:paper:2612.29132",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
-      "titleZh": "COOK-E：迈向人机协作的厨房长序列任务",
-      "why": "研究者探讨了具身智能模型在处理复杂厨房协作任务时的规划与交互能力。",
-      "url": "https://huggingface.co/papers/2612.27404",
+      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+      "titleZh": "Recurva：通过嵌套循环实现AI递归自我改进",
+      "why": "学术界探讨如何通过显式嵌套循环机制，让AI系统在执行任务的同时优化自身的改进逻辑。",
+      "url": "https://huggingface.co/papers/2612.29132",
       "link": "",
       "metric": {
-        "up": 46,
-        "comments": 2
+        "up": 45,
+        "comments": 1
       },
-      "heat": 0.593,
-      "publishedAt": "2026-12-16T14:04:53.000Z"
+      "heat": 0.579,
+      "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -234,27 +234,10 @@
       "link": "",
       "metric": {
         "stars": 715,
-        "total": 340337
+        "total": 340347
       },
       "heat": 0.576,
-      "publishedAt": "2026-12-18T19:17:42.458Z"
-    },
-    {
-      "id": "hn:50943084",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI companies said the quiet part out loud",
-      "titleZh": "AI 公司公开讨论行业内幕",
-      "why": "网友热议 AI 企业逐渐公开其发展背后的真实意图与行业隐秘规则。",
-      "url": "https://news.ycombinator.com/item?id=50943084",
-      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "metric": {
-        "up": 140,
-        "comments": 206
-      },
-      "heat": 0.572,
-      "publishedAt": "2026-12-17T21:33:07.000Z"
+      "publishedAt": "2026-12-18T19:47:45.370Z"
     },
     {
       "id": "github:google-gemini/gemini-skills",
@@ -268,27 +251,27 @@
       "link": "",
       "metric": {
         "stars": 711,
-        "total": 6501
+        "total": 6505
       },
       "heat": 0.572,
-      "publishedAt": "2026-12-18T19:17:42.458Z"
+      "publishedAt": "2026-12-18T19:47:45.370Z"
     },
     {
-      "id": "hf:paper:2612.29132",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-      "titleZh": "Recurva：通过嵌套循环实现AI递归自我改进",
-      "why": "学术界探讨如何通过显式嵌套循环机制，让AI系统在执行任务的同时优化自身的改进逻辑。",
-      "url": "https://huggingface.co/papers/2612.29132",
-      "link": "",
+      "id": "hn:50943084",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI companies said the quiet part out loud",
+      "titleZh": "AI 公司公开讨论行业内幕",
+      "why": "网友热议 AI 企业逐渐公开其发展背后的真实意图与行业隐秘规则。",
+      "url": "https://news.ycombinator.com/item?id=50943084",
+      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
       "metric": {
-        "up": 44,
-        "comments": 1
+        "up": 140,
+        "comments": 207
       },
-      "heat": 0.567,
-      "publishedAt": "2026-12-17T11:56:37.000Z"
+      "heat": 0.525,
+      "publishedAt": "2026-12-17T21:33:07.000Z"
     },
     {
       "id": "hf:paper:2612.29072",
@@ -318,10 +301,10 @@
       "url": "https://news.ycombinator.com/item?id=50953208",
       "link": "https://openai.com/index/introducing-gpt-live-1-2/",
       "metric": {
-        "up": 265,
-        "comments": 105
+        "up": 287,
+        "comments": 111
       },
-      "heat": 0.492,
+      "heat": 0.482,
       "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
@@ -338,7 +321,7 @@
         "up": 37,
         "comments": 1
       },
-      "heat": 0.477,
+      "heat": 0.476,
       "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
@@ -355,7 +338,7 @@
         "up": 36,
         "comments": 2
       },
-      "heat": 0.464,
+      "heat": 0.463,
       "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
@@ -369,10 +352,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10516,
-        "trend": 1297
+        "likes": 10524,
+        "trend": 1295
       },
-      "heat": 0.418,
+      "heat": 0.417,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -386,11 +369,28 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1354,
-        "trend": 1261
+        "likes": 1368,
+        "trend": 1274
       },
-      "heat": 0.406,
+      "heat": 0.41,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hn:50954030",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: What is the point of LICENCE in AI age?",
+      "titleZh": "AI 时代开源协议还有意义吗？",
+      "why": "AI 模型训练大量抓取数据引发争议，开发者讨论法律授权在当下的效力。",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "link": "",
+      "metric": {
+        "up": 79,
+        "comments": 107
+      },
+      "heat": 0.277,
+      "publishedAt": "2026-12-18T16:59:32.000Z"
     },
     {
       "id": "hf:paper:2612.28590",
@@ -406,7 +406,7 @@
         "up": 21,
         "comments": 2
       },
-      "heat": 0.271,
+      "heat": 0.27,
       "publishedAt": "2026-12-17T08:00:36.000Z"
     },
     {
@@ -420,45 +420,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1113,
-        "trend": 788
+        "likes": 1115,
+        "trend": 781
       },
-      "heat": 0.254,
+      "heat": 0.251,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "hn:50946994",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "titleZh": "Relic-Y2K：知识截止于1999年的复古风AI模型",
-      "why": "网友热议这款完全基于1999年前数据训练的模型，旨在提供独特的千禧年前夕知识视角。",
-      "url": "https://news.ycombinator.com/item?id=50946994",
-      "link": "https://www.gr.inc/releases/relic",
-      "metric": {
-        "up": 128,
-        "comments": 53
-      },
-      "heat": 0.242,
-      "publishedAt": "2026-12-18T04:32:10.000Z"
-    },
-    {
-      "id": "hn:50954030",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: What is the point of LICENCE in AI age?",
-      "titleZh": "AI 时代开源协议还有意义吗？",
-      "why": "AI 模型训练大量抓取数据引发争议，开发者讨论法律授权在当下的效力。",
-      "url": "https://news.ycombinator.com/item?id=50954030",
-      "link": "",
-      "metric": {
-        "up": 68,
-        "comments": 79
-      },
-      "heat": 0.234,
-      "publishedAt": "2026-12-18T16:59:32.000Z"
     },
     {
       "id": "hf:paper:2612.29130",
@@ -471,11 +437,28 @@
       "url": "https://huggingface.co/papers/2612.29130",
       "link": "",
       "metric": {
-        "up": 18,
+        "up": 19,
         "comments": 1
       },
-      "heat": 0.232,
+      "heat": 0.245,
       "publishedAt": "2026-12-17T11:53:57.000Z"
+    },
+    {
+      "id": "hn:50946994",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "titleZh": "Relic-Y2K：知识截止于1999年的复古风AI模型",
+      "why": "网友热议这款完全基于1999年前数据训练的模型，旨在提供独特的千禧年前夕知识视角。",
+      "url": "https://news.ycombinator.com/item?id=50946994",
+      "link": "https://www.gr.inc/releases/relic",
+      "metric": {
+        "up": 131,
+        "comments": 53
+      },
+      "heat": 0.224,
+      "publishedAt": "2026-12-18T04:32:10.000Z"
     },
     {
       "id": "hf:paper:2612.26210",
@@ -495,6 +478,23 @@
       "publishedAt": "2026-12-16T04:25:33.000Z"
     },
     {
+      "id": "hf:paper:2612.29037",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+      "titleZh": "DirectAct：无需去噪即可直接预测动作的机器人模型方法",
+      "why": "研究提出一种新方法，通过直接预测动作块取代繁琐的去噪过程，提升机器人控制效率。",
+      "url": "https://huggingface.co/papers/2612.29037",
+      "link": "",
+      "metric": {
+        "up": 16,
+        "comments": 1
+      },
+      "heat": 0.206,
+      "publishedAt": "2026-12-17T11:11:43.000Z"
+    },
+    {
       "id": "hn:50948271",
       "src": "hn",
       "source": "Hacker News",
@@ -508,7 +508,7 @@
         "up": 60,
         "comments": 57
       },
-      "heat": 0.18,
+      "heat": 0.165,
       "publishedAt": "2026-12-18T07:55:04.000Z"
     },
     {
@@ -525,7 +525,7 @@
         "up": 63,
         "comments": 35
       },
-      "heat": 0.138,
+      "heat": 0.126,
       "publishedAt": "2026-12-18T09:50:47.000Z"
     },
     {
@@ -545,23 +545,6 @@
       "publishedAt": "2026-12-18T07:36:02.000Z"
     },
     {
-      "id": "hn:50943885",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "titleZh": "开发者为 DeepSeek 开发的多种插件合集",
-      "why": "开发者分享了 Kanban、Sidecar 等插件，旨在优化 DeepSeek 的工作流应用。",
-      "url": "https://news.ycombinator.com/item?id=50943885",
-      "link": "https://lukstei.com/dsh-plugins/",
-      "metric": {
-        "up": 77,
-        "comments": 14
-      },
-      "heat": 0.109,
-      "publishedAt": "2026-12-17T22:30:17.000Z"
-    },
-    {
       "id": "v2ex:1265791",
       "src": "v2ex",
       "source": "V2EX",
@@ -578,6 +561,23 @@
       "publishedAt": "2026-12-18T10:41:54.000Z"
     },
     {
+      "id": "hn:50943885",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "titleZh": "开发者为 DeepSeek 开发的多种插件合集",
+      "why": "开发者分享了 Kanban、Sidecar 等插件，旨在优化 DeepSeek 的工作流应用。",
+      "url": "https://news.ycombinator.com/item?id=50943885",
+      "link": "https://lukstei.com/dsh-plugins/",
+      "metric": {
+        "up": 79,
+        "comments": 14
+      },
+      "heat": 0.101,
+      "publishedAt": "2026-12-17T22:30:17.000Z"
+    },
+    {
       "id": "hn:50951473",
       "src": "hn",
       "source": "Hacker News",
@@ -588,10 +588,10 @@
       "url": "https://news.ycombinator.com/item?id=50951473",
       "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
       "metric": {
-        "up": 66,
+        "up": 67,
         "comments": 17
       },
-      "heat": 0.104,
+      "heat": 0.096,
       "publishedAt": "2026-12-18T13:52:56.000Z"
     },
     {
@@ -605,11 +605,28 @@
       "url": "https://news.ycombinator.com/item?id=50949692",
       "link": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
       "metric": {
-        "up": 33,
-        "comments": 29
+        "up": 36,
+        "comments": 31
       },
-      "heat": 0.094,
+      "heat": 0.093,
       "publishedAt": "2026-12-18T10:52:02.000Z"
+    },
+    {
+      "id": "hn:50953462",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Helium",
+      "titleZh": "谷歌推出轻量化模型 Gemini Helium",
+      "why": "开发者社区讨论谷歌新发布的轻量模型，关注其在低资源环境下的性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50953462",
+      "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "metric": {
+        "up": 71,
+        "comments": 12
+      },
+      "heat": 0.09,
+      "publishedAt": "2026-12-18T16:24:46.000Z"
     },
     {
       "id": "github:unitycatalog/unitycatalog",
@@ -623,27 +640,27 @@
       "link": "",
       "metric": {
         "stars": 112,
-        "total": 3896
+        "total": 3904
       },
       "heat": 0.09,
-      "publishedAt": "2026-12-18T19:17:42.458Z"
+      "publishedAt": "2026-12-18T19:47:45.370Z"
     },
     {
-      "id": "hn:50953462",
+      "id": "hn:50955160",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Gemini Helium",
-      "titleZh": "谷歌推出轻量化模型 Gemini Helium",
-      "why": "开发者社区讨论谷歌新发布的轻量模型，关注其在低资源环境下的性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50953462",
-      "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "titleZh": "美国主要零售商下架 AI 聊天机器人玩具",
+      "why": "因安全测评中发现令人不安的问题，AI 玩具的安全性引发公众广泛关注。",
+      "url": "https://news.ycombinator.com/item?id=50955160",
+      "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
       "metric": {
-        "up": 59,
-        "comments": 9
+        "up": 41,
+        "comments": 10
       },
-      "heat": 0.08,
-      "publishedAt": "2026-12-18T16:24:46.000Z"
+      "heat": 0.058,
+      "publishedAt": "2026-12-18T18:16:57.000Z"
     },
     {
       "id": "v2ex:1265673",
@@ -676,22 +693,6 @@
       },
       "heat": 0.047,
       "publishedAt": "2026-12-18T04:13:44.000Z"
-    },
-    {
-      "id": "v2ex:1265653",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "我发现 AI 的一个问题是：无法分清楚主次详略",
-      "titleZh": "网友热议：为何AI生成的文档和UI设计往往抓不住重点",
-      "why": "用户探讨AI在处理复杂任务时逻辑主次不分、输出冗余的问题，引发了对AI能力局限性的广泛讨论。",
-      "url": "https://www.v2ex.com/t/1265653",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.047,
-      "publishedAt": "2026-12-18T03:31:07.000Z"
     }
   ],
   "homeCount": 5
