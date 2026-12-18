@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:47:39.330Z",
+  "updatedAt": "2026-12-18T16:17:44.131Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
@@ -8,8 +8,8 @@
         {
           "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
           "url": "https://status.claude.com/incidents/2bh29nlrjdcv",
-          "publishedAt": "2026-12-18T15:32:27.000Z",
-          "resolved": false
+          "publishedAt": "2026-12-18T15:59:24.000Z",
+          "resolved": true
         },
         {
           "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
@@ -61,14 +61,14 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-18T15:47:39.330Z"
+      "fetchedAt": "2026-12-18T16:17:44.131Z"
     },
     "Google": {
       "name": "Google（Gemini）",
       "page": "https://aistudio.google.com/status",
       "items": [],
       "filtered": true,
-      "fetchedAt": "2026-12-18T15:47:39.330Z"
+      "fetchedAt": "2026-12-18T16:17:44.131Z"
     },
     "OpenAI": {
       "name": "OpenAI 状态页",
@@ -232,7 +232,7 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-18T15:47:39.330Z"
+      "fetchedAt": "2026-12-18T16:17:44.131Z"
     }
   }
 }
