@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:48:00.670Z",
+  "updatedAt": "2026-12-18T05:57:40.804Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50940325",
       "link": "https://mistral.ai/news/mistral-5/",
       "metric": {
-        "up": 1157,
-        "comments": 315
+        "up": 1164,
+        "comments": 314
       },
       "heat": 1,
       "publishedAt": "2026-12-17T18:33:57.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1419,
-        "total": 19390
+        "total": 19395
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T05:48:00.670Z"
+      "publishedAt": "2026-12-18T05:57:40.804Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3655,
-        "trend": 3016
+        "likes": 3659,
+        "trend": 3020
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1347,
-        "total": 351131
+        "total": 351134
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T05:48:00.670Z"
+      "publishedAt": "2026-12-18T05:57:40.804Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1265,
-        "total": 72769
+        "total": 72781
       },
       "heat": 0.891,
-      "publishedAt": "2026-12-18T05:48:00.670Z"
+      "publishedAt": "2026-12-18T05:57:40.804Z"
     },
     {
       "id": "github:openai/plugins",
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1248,
-        "total": 11501
+        "total": 11512
       },
       "heat": 0.879,
-      "publishedAt": "2026-12-18T05:48:00.670Z"
+      "publishedAt": "2026-12-18T05:57:40.804Z"
     },
     {
       "id": "hn:50933107",
@@ -148,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=50933107",
       "link": "",
       "metric": {
-        "up": 725,
+        "up": 727,
         "comments": 334
       },
-      "heat": 0.78,
+      "heat": 0.778,
       "publishedAt": "2026-12-17T09:18:12.000Z"
     },
     {
@@ -168,7 +168,7 @@
         "up": 56,
         "comments": 2
       },
-      "heat": 0.743,
+      "heat": 0.742,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -182,10 +182,10 @@
       "url": "https://news.ycombinator.com/item?id=50938868",
       "link": "https://www.anthropic.com/conjectures",
       "metric": {
-        "up": 548,
+        "up": 550,
         "comments": 323
       },
-      "heat": 0.668,
+      "heat": 0.667,
       "publishedAt": "2026-12-17T17:05:34.000Z"
     },
     {
@@ -199,9 +199,9 @@
       "url": "https://www.v2ex.com/t/1265602",
       "link": "",
       "metric": {
-        "comments": 36
+        "comments": 39
       },
-      "heat": 0.58,
+      "heat": 0.614,
       "publishedAt": "2026-12-18T01:34:13.000Z"
     },
     {
@@ -218,7 +218,7 @@
         "up": 42,
         "comments": 3
       },
-      "heat": 0.557,
+      "heat": 0.556,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -232,8 +232,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10481,
-        "trend": 1437
+        "likes": 10482,
+        "trend": 1438
       },
       "heat": 0.476,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -269,7 +269,7 @@
         "up": 423,
         "comments": 188
       },
-      "heat": 0.447,
+      "heat": 0.446,
       "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
@@ -283,11 +283,28 @@
       "url": "https://news.ycombinator.com/item?id=50935626",
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "metric": {
-        "up": 120,
+        "up": 121,
         "comments": 334
       },
-      "heat": 0.441,
+      "heat": 0.44,
       "publishedAt": "2026-12-17T13:40:46.000Z"
+    },
+    {
+      "id": "hf:paper:2612.27404",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+      "titleZh": "COOK-E：迈向人机协作的厨房长序列任务",
+      "why": "研究者探讨了具身智能模型在处理复杂厨房协作任务时的规划与交互能力。",
+      "url": "https://huggingface.co/papers/2612.27404",
+      "link": "",
+      "metric": {
+        "up": 32,
+        "comments": 1
+      },
+      "heat": 0.424,
+      "publishedAt": "2026-12-16T14:04:53.000Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -301,10 +318,10 @@
       "link": "",
       "metric": {
         "stars": 571,
-        "total": 339931
+        "total": 339932
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-18T05:48:00.670Z"
+      "publishedAt": "2026-12-18T05:57:40.804Z"
     },
     {
       "id": "v2ex:1265213",
@@ -321,23 +338,6 @@
       },
       "heat": 0.398,
       "publishedAt": "2026-12-16T08:15:12.000Z"
-    },
-    {
-      "id": "hf:paper:2612.27404",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
-      "titleZh": "COOK-E：迈向人机协作的厨房长序列任务",
-      "why": "研究者探讨了具身智能模型在处理复杂厨房协作任务时的规划与交互能力。",
-      "url": "https://huggingface.co/papers/2612.27404",
-      "link": "",
-      "metric": {
-        "up": 30,
-        "comments": 1
-      },
-      "heat": 0.398,
-      "publishedAt": "2026-12-16T14:04:53.000Z"
     },
     {
       "id": "v2ex:1265604",
@@ -366,28 +366,11 @@
       "url": "https://huggingface.co/papers/2612.29072",
       "link": "",
       "metric": {
-        "up": 23,
+        "up": 24,
         "comments": 1
       },
-      "heat": 0.305,
+      "heat": 0.318,
       "publishedAt": "2026-12-17T11:26:37.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
-      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 966,
-        "trend": 905
-      },
-      "heat": 0.3,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "v2ex:1265530",
@@ -400,10 +383,27 @@
       "url": "https://www.v2ex.com/t/1265530",
       "link": "",
       "metric": {
-        "comments": 26
+        "comments": 27
       },
-      "heat": 0.295,
+      "heat": 0.307,
       "publishedAt": "2026-12-17T10:35:00.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
+      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 972,
+        "trend": 911
+      },
+      "heat": 0.302,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hn:50943084",
@@ -419,7 +419,7 @@
         "up": 131,
         "comments": 178
       },
-      "heat": 0.273,
+      "heat": 0.272,
       "publishedAt": "2026-12-17T21:33:07.000Z"
     },
     {
@@ -434,10 +434,10 @@
       "link": "",
       "metric": {
         "stars": 386,
-        "total": 2207
+        "total": 2209
       },
       "heat": 0.272,
-      "publishedAt": "2026-12-18T05:48:00.670Z"
+      "publishedAt": "2026-12-18T05:57:40.804Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -518,10 +518,10 @@
       "link": "",
       "metric": {
         "stars": 265,
-        "total": 6147
+        "total": 6152
       },
       "heat": 0.187,
-      "publishedAt": "2026-12-18T05:48:00.670Z"
+      "publishedAt": "2026-12-18T05:57:40.804Z"
     },
     {
       "id": "hf:paper:2612.26249",
@@ -537,7 +537,7 @@
         "up": 14,
         "comments": 2
       },
-      "heat": 0.186,
+      "heat": 0.185,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -554,7 +554,7 @@
         "up": 307,
         "comments": 9
       },
-      "heat": 0.182,
+      "heat": 0.181,
       "publishedAt": "2026-12-17T16:05:10.000Z"
     },
     {
@@ -684,10 +684,10 @@
       "url": "https://news.ycombinator.com/item?id=50943885",
       "link": "https://lukstei.com/dsh-plugins/",
       "metric": {
-        "up": 55,
+        "up": 57,
         "comments": 7
       },
-      "heat": 0.039,
+      "heat": 0.04,
       "publishedAt": "2026-12-17T22:30:17.000Z"
     }
   ],
