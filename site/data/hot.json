@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-18T18:18:05.313Z",
+  "updatedAt": "2026-12-18T18:48:03.673Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 14
+      "count": 13
     },
     "v2ex": {
       "ok": true,
-      "count": 23
+      "count": 24
     },
     "github": {
       "ok": true,
@@ -20,21 +20,21 @@
   },
   "items": [
     {
-      "id": "hn:50940325",
+      "id": "hn:50953587",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Mistral 5 Nano and Flash",
-      "titleZh": "Mistral 发布 Nano 和 Flash 小模型系列",
-      "why": "网友热议 Mistral 新发布的小参数模型在性能与效率上的表现。",
-      "url": "https://news.ycombinator.com/item?id=50940325",
-      "link": "https://mistral.ai/news/mistral-5/",
+      "title": "Gemini Helium",
+      "titleZh": "Google Gemini Helium 新模型讨论",
+      "why": "社区正在探讨这一新模型的技术特性与性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50953587",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 1597,
-        "comments": 376
+        "up": 311,
+        "comments": 266
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T18:33:57.000Z"
+      "publishedAt": "2026-12-18T16:33:12.000Z"
     },
     {
       "id": "v2ex:1265602",
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1265602",
       "link": "",
       "metric": {
-        "comments": 70
+        "comments": 71
       },
       "heat": 1,
       "publishedAt": "2026-12-18T01:34:13.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1242,
-        "total": 351854
+        "total": 351873
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T18:18:05.313Z"
+      "publishedAt": "2026-12-18T18:48:03.673Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3743,
-        "trend": 3102
+        "likes": 3745,
+        "trend": 3104
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1179,
-        "total": 73315
+        "total": 73333
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T18:18:05.313Z"
+      "publishedAt": "2026-12-18T18:48:03.673Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,27 @@
       "link": "",
       "metric": {
         "stars": 1117,
-        "total": 11903
+        "total": 11914
       },
       "heat": 0.899,
-      "publishedAt": "2026-12-18T18:18:05.313Z"
+      "publishedAt": "2026-12-18T18:48:03.673Z"
+    },
+    {
+      "id": "hn:50948647",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "titleZh": "AI 评测基准的可信度争议",
+      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
+      "url": "https://news.ycombinator.com/item?id=50948647",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "metric": {
+        "up": 378,
+        "comments": 143
+      },
+      "heat": 0.788,
+      "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -131,10 +148,10 @@
       "url": "https://huggingface.co/papers/2612.29160",
       "link": "",
       "metric": {
-        "up": 58,
+        "up": 59,
         "comments": 1
       },
-      "heat": 0.748,
+      "heat": 0.76,
       "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
@@ -165,11 +182,28 @@
       "url": "https://huggingface.co/papers/2612.28817",
       "link": "",
       "metric": {
-        "up": 49,
+        "up": 51,
         "comments": 1
       },
-      "heat": 0.632,
+      "heat": 0.657,
       "publishedAt": "2026-12-17T09:40:56.000Z"
+    },
+    {
+      "id": "hn:50943084",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI companies said the quiet part out loud",
+      "titleZh": "AI 公司公开讨论行业内幕",
+      "why": "网友热议 AI 企业逐渐公开其发展背后的真实意图与行业隐秘规则。",
+      "url": "https://news.ycombinator.com/item?id=50943084",
+      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "metric": {
+        "up": 140,
+        "comments": 204
+      },
+      "heat": 0.65,
+      "publishedAt": "2026-12-17T21:33:07.000Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -183,10 +217,10 @@
       "link": "",
       "metric": {
         "stars": 768,
-        "total": 3707
+        "total": 3730
       },
       "heat": 0.618,
-      "publishedAt": "2026-12-18T18:18:05.313Z"
+      "publishedAt": "2026-12-18T18:48:03.673Z"
     },
     {
       "id": "hf:paper:2612.27404",
@@ -217,10 +251,10 @@
       "link": "",
       "metric": {
         "stars": 715,
-        "total": 340311
+        "total": 340325
       },
       "heat": 0.576,
-      "publishedAt": "2026-12-18T18:18:05.313Z"
+      "publishedAt": "2026-12-18T18:48:03.673Z"
     },
     {
       "id": "github:google-gemini/gemini-skills",
@@ -234,10 +268,10 @@
       "link": "",
       "metric": {
         "stars": 711,
-        "total": 6486
+        "total": 6491
       },
       "heat": 0.572,
-      "publishedAt": "2026-12-18T18:18:05.313Z"
+      "publishedAt": "2026-12-18T18:48:03.673Z"
     },
     {
       "id": "hf:paper:2612.29132",
@@ -272,6 +306,23 @@
       },
       "heat": 0.503,
       "publishedAt": "2026-12-17T11:26:37.000Z"
+    },
+    {
+      "id": "hn:50953208",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "titleZh": "GPT-Live-1.2 支持全双工视频通话",
+      "why": "网友热议其支持全双工实时视频交互的功能表现。",
+      "url": "https://news.ycombinator.com/item?id=50953208",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "metric": {
+        "up": 230,
+        "comments": 89
+      },
+      "heat": 0.484,
+      "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
       "id": "hf:paper:2612.29005",
@@ -318,10 +369,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10506,
-        "trend": 1309
+        "likes": 10510,
+        "trend": 1305
       },
-      "heat": 0.422,
+      "heat": 0.42,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -335,45 +386,28 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1337,
-        "trend": 1246
+        "likes": 1346,
+        "trend": 1255
       },
-      "heat": 0.402,
+      "heat": 0.404,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
-      "id": "hn:50953587",
+      "id": "hn:50946994",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Gemini Helium",
-      "titleZh": "Google Gemini Helium 新模型讨论",
-      "why": "社区正在探讨这一新模型的技术特性与性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50953587",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "titleZh": "Relic-Y2K：知识截止于1999年的复古风AI模型",
+      "why": "网友热议这款完全基于1999年前数据训练的模型，旨在提供独特的千禧年前夕知识视角。",
+      "url": "https://news.ycombinator.com/item?id=50946994",
+      "link": "https://www.gr.inc/releases/relic",
       "metric": {
-        "up": 267,
-        "comments": 226
+        "up": 127,
+        "comments": 53
       },
-      "heat": 0.306,
-      "publishedAt": "2026-12-18T16:33:12.000Z"
-    },
-    {
-      "id": "hn:50948647",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "titleZh": "AI 评测基准的可信度争议",
-      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
-      "url": "https://news.ycombinator.com/item?id=50948647",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
-      "metric": {
-        "up": 360,
-        "comments": 142
-      },
-      "heat": 0.274,
-      "publishedAt": "2026-12-18T08:44:07.000Z"
+      "heat": 0.276,
+      "publishedAt": "2026-12-18T04:32:10.000Z"
     },
     {
       "id": "hf:paper:2612.28590",
@@ -403,44 +437,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1111,
-        "trend": 816
+        "likes": 1113,
+        "trend": 805
       },
-      "heat": 0.263,
+      "heat": 0.259,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "v2ex:1265635",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "分享一个最大化利用 ChatGPT（Codex）5 小时额度的小技巧",
-      "titleZh": "利用自动任务技巧最大化 ChatGPT 使用额度",
-      "why": "网友分享通过自动脚本触发轻量任务，实现ChatGPT额度无缝衔接循环的技巧。",
-      "url": "https://www.v2ex.com/t/1265635",
-      "link": "",
-      "metric": {
-        "comments": 20
-      },
-      "heat": 0.235,
-      "publishedAt": "2026-12-18T02:45:01.000Z"
-    },
-    {
-      "id": "hn:50943084",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI companies said the quiet part out loud",
-      "titleZh": "AI 公司公开讨论行业内幕",
-      "why": "网友热议 AI 企业逐渐公开其发展背后的真实意图与行业隐秘规则。",
-      "url": "https://news.ycombinator.com/item?id=50943084",
-      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "metric": {
-        "up": 140,
-        "comments": 204
-      },
-      "heat": 0.233,
-      "publishedAt": "2026-12-17T21:33:07.000Z"
     },
     {
       "id": "hf:paper:2612.26210",
@@ -477,21 +478,72 @@
       "publishedAt": "2026-12-17T11:53:57.000Z"
     },
     {
-      "id": "hn:50953208",
+      "id": "hn:50948271",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "titleZh": "GPT-Live-1.2 支持全双工视频通话",
-      "why": "网友热议其支持全双工实时视频交互的功能表现。",
-      "url": "https://news.ycombinator.com/item?id=50953208",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "titleZh": "机器学习学生现在还应该学什么？",
+      "why": "AI时代背景下，针对机器学习入门者该侧重理论还是工程实践的热议。",
+      "url": "https://news.ycombinator.com/item?id=50948271",
+      "link": "https://arxiv.org/abs/2612.28743",
       "metric": {
-        "up": 214,
-        "comments": 71
+        "up": 59,
+        "comments": 56
       },
-      "heat": 0.152,
-      "publishedAt": "2026-12-18T16:04:39.000Z"
+      "heat": 0.203,
+      "publishedAt": "2026-12-18T07:55:04.000Z"
+    },
+    {
+      "id": "hn:50954030",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: What is the point of LICENCE in AI age?",
+      "titleZh": "AI 时代开源协议还有意义吗？",
+      "why": "AI 模型训练大量抓取数据引发争议，开发者讨论法律授权在当下的效力。",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "link": "",
+      "metric": {
+        "up": 53,
+        "comments": 44
+      },
+      "heat": 0.167,
+      "publishedAt": "2026-12-18T16:59:32.000Z"
+    },
+    {
+      "id": "hn:50949205",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+      "titleZh": "美军应用AI后平民伤亡增加：技术带来的伦理争议",
+      "why": "关于AI军事应用导致平民伤亡增加的讨论引发了对技术伦理的深刻反思。",
+      "url": "https://news.ycombinator.com/item?id=50949205",
+      "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+      "metric": {
+        "up": 62,
+        "comments": 34
+      },
+      "heat": 0.154,
+      "publishedAt": "2026-12-18T09:50:47.000Z"
+    },
+    {
+      "id": "hn:50943885",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "titleZh": "开发者为 DeepSeek 开发的多种插件合集",
+      "why": "开发者分享了 Kanban、Sidecar 等插件，旨在优化 DeepSeek 的工作流应用。",
+      "url": "https://news.ycombinator.com/item?id=50943885",
+      "link": "https://lukstei.com/dsh-plugins/",
+      "metric": {
+        "up": 77,
+        "comments": 14
+      },
+      "heat": 0.125,
+      "publishedAt": "2026-12-17T22:30:17.000Z"
     },
     {
       "id": "v2ex:1265727",
@@ -506,25 +558,41 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.118,
+      "heat": 0.116,
       "publishedAt": "2026-12-18T07:36:02.000Z"
     },
     {
-      "id": "hn:50946994",
+      "id": "hn:50951473",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "titleZh": "Relic-Y2K：知识截止于1999年的复古风AI模型",
-      "why": "网友热议这款完全基于1999年前数据训练的模型，旨在提供独特的千禧年前夕知识视角。",
-      "url": "https://news.ycombinator.com/item?id=50946994",
-      "link": "https://www.gr.inc/releases/relic",
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "titleZh": "在 Wolfram Language 中调用 Apple 基础模型",
+      "why": "开发者分享了如何将 Apple 基础模型与 Wolfram 语言集成，以增强编程环境的智能能力。",
+      "url": "https://news.ycombinator.com/item?id=50951473",
+      "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
       "metric": {
-        "up": 125,
-        "comments": 51
+        "up": 63,
+        "comments": 16
       },
-      "heat": 0.097,
-      "publishedAt": "2026-12-18T04:32:10.000Z"
+      "heat": 0.113,
+      "publishedAt": "2026-12-18T13:52:56.000Z"
+    },
+    {
+      "id": "v2ex:1265791",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "6.3 Astra 是真的让我觉得 AGI 临近了",
+      "titleZh": "Google Astra 演示引发关于 AGI 的热议",
+      "why": "网友认为 Astra 在多模态融合与现实问题解决能力上表现惊人，展现了 AGI 的潜质。",
+      "url": "https://www.v2ex.com/t/1265791",
+      "link": "",
+      "metric": {
+        "comments": 8
+      },
+      "heat": 0.093,
+      "publishedAt": "2026-12-18T10:41:54.000Z"
     },
     {
       "id": "github:unitycatalog/unitycatalog",
@@ -538,60 +606,27 @@
       "link": "",
       "metric": {
         "stars": 112,
-        "total": 3880
+        "total": 3888
       },
       "heat": 0.09,
-      "publishedAt": "2026-12-18T18:18:05.313Z"
+      "publishedAt": "2026-12-18T18:48:03.673Z"
     },
     {
-      "id": "v2ex:1265791",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:50953462",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "6.3 Astra 是真的让我觉得 AGI 临近了",
-      "titleZh": "Google Astra 演示引发关于 AGI 的热议",
-      "why": "网友认为 Astra 在多模态融合与现实问题解决能力上表现惊人，展现了 AGI 的潜质。",
-      "url": "https://www.v2ex.com/t/1265791",
-      "link": "",
+      "title": "Gemini Helium",
+      "titleZh": "谷歌推出轻量化模型 Gemini Helium",
+      "why": "开发者社区讨论谷歌新发布的轻量模型，关注其在低资源环境下的性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50953462",
+      "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
       "metric": {
+        "up": 51,
         "comments": 7
       },
-      "heat": 0.082,
-      "publishedAt": "2026-12-18T10:41:54.000Z"
-    },
-    {
-      "id": "hn:50948271",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "What Should Students of Machine Learning Still Learn?",
-      "titleZh": "机器学习学生现在还应该学什么？",
-      "why": "AI时代背景下，针对机器学习入门者该侧重理论还是工程实践的热议。",
-      "url": "https://news.ycombinator.com/item?id=50948271",
-      "link": "https://arxiv.org/abs/2612.28743",
-      "metric": {
-        "up": 59,
-        "comments": 55
-      },
-      "heat": 0.072,
-      "publishedAt": "2026-12-18T07:55:04.000Z"
-    },
-    {
-      "id": "hn:50949205",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-      "titleZh": "美军应用AI后平民伤亡增加：技术带来的伦理争议",
-      "why": "关于AI军事应用导致平民伤亡增加的讨论引发了对技术伦理的深刻反思。",
-      "url": "https://news.ycombinator.com/item?id=50949205",
-      "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
-      "metric": {
-        "up": 59,
-        "comments": 35
-      },
-      "heat": 0.055,
-      "publishedAt": "2026-12-18T09:50:47.000Z"
+      "heat": 0.077,
+      "publishedAt": "2026-12-18T16:24:46.000Z"
     },
     {
       "id": "v2ex:1265673",
@@ -656,38 +691,6 @@
       },
       "heat": 0.047,
       "publishedAt": "2026-12-18T07:52:54.000Z"
-    },
-    {
-      "id": "v2ex:1265757",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "deepseek 炸了，何意谓？",
-      "titleZh": "DeepSeek 服务疑似出现大规模中断",
-      "why": "用户反馈 DeepSeek 服务无法正常访问，引发对服务器稳定性的讨论。",
-      "url": "https://www.v2ex.com/t/1265757",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.047,
-      "publishedAt": "2026-12-18T09:15:40.000Z"
-    },
-    {
-      "id": "v2ex:1265654",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "ds 模型推理还得用 vllm",
-      "titleZh": "大模型推理引擎选型建议：vLLM 与 SGLang 实测",
-      "why": "开发者分享了使用 vLLM 替换 SGLang 后，在推理速度与吞吐量上的显著提升。",
-      "url": "https://www.v2ex.com/t/1265654",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.047,
-      "publishedAt": "2026-12-18T03:31:14.000Z"
     }
   ],
   "homeCount": 5
