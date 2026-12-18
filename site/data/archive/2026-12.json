@@ -2,6 +2,20 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "status:aa971d83d6eb",
+      "source": "status-openai",
+      "sourceName": "OpenAI 状态页",
+      "vendor": "OpenAI",
+      "category": "status",
+      "title": "OpenAI 无法创建新的技术支持工单",
+      "summary": "OpenAI 官方状态页显示，目前用户在尝试创建新的支持请求时遇到问题。该故障正在处理中，目前尚不明确受影响的具体用户群体或预计恢复时间。",
+      "originalTitle": "Issue creating new support requests",
+      "url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP",
+      "publishedAt": "2026-12-18T00:02:26.000Z",
+      "importance": 2,
+      "community": false
+    },
+    {
       "id": "claude-code-releases:094dcfd5072c",
       "source": "claude-code-releases",
       "sourceName": "Claude Code Releases",
