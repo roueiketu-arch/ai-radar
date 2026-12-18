@@ -2,6 +2,21 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "claude-code-releases:61bd75925466",
+      "source": "claude-code-releases",
+      "sourceName": "Claude Code Releases",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude Code v2.1.353 更新发布",
+      "summary": "Claude Code 发布 2.1.353 版本，MCP 服务器技能正式上线。新增命令行交互功能：支持输出前序回答、通过 Ctrl+x d 跳过被拦截指令，并在 Ghostty 和 kitty 等终端中引入图片缩略图及悬停链接提示。此外，版本完善了针对 Claude Opus 4.1 的弃用提醒，并修复了包括沙盒路径配置、/rewind 逻辑及 subagents 在内的多项性能问题。",
+      "originalTitle": "Claude Code v2.1.353",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "publishedAt": "2026-12-18T20:34:55.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "status:a1f3d37f1560",
       "source": "status-openai",
       "sourceName": "OpenAI 状态页",
@@ -115,6 +130,21 @@
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
       "publishedAt": "2026-12-18T12:00:00.000Z",
       "importance": 2,
+      "community": false,
+      "dd": 1
+    },
+    {
+      "id": "claude-release-notes:December 18, 2026:90c0a1845471",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude MCP 工具正式支持图片传输",
+      "summary": "Anthropic 宣布在 MCP (Model Context Protocol) 连接器中新增图片传输功能（目前为 Beta 版）。开发者可通过设置 mcp-client-2026-11-21 beta 头，使 Claude 能够接收工具返回的图片信息，并将其整合在 mcp_tool_result 块中，提升了工具调用的交互能力。",
+      "originalTitle": "Images from MCP tools",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "importance": 3,
       "community": false,
       "dd": 1
     },

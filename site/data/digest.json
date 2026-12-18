@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-18T08:17:49.719Z",
-  "rangeStart": "2026-12-11T08:17:44.691Z",
-  "rangeEnd": "2026-12-18T08:17:44.691Z",
-  "total": 51,
-  "intro": "本周 AI 领域迎来爆发，OpenAI 发布 GPT-6.3 Astra，Google 推出 Gemini Live 1、Decision 2 及音乐模型 Lyria 4，Mistral 5 系列模型正式登场。各大厂商加速布局多模态实时交互与 Agent 自动化工具。",
+  "generatedAt": "2026-12-18T20:47:49.675Z",
+  "rangeStart": "2026-12-11T20:47:43.806Z",
+  "rangeEnd": "2026-12-18T20:47:43.806Z",
+  "total": 54,
+  "intro": "本周 AI 领域迎来重磅爆发，Google 发布了 Gemini 系列多款实时音视频与决策模型，OpenAI 推出的全双工视频交互功能与桌面自动化工具重塑了生产力体验，Anthropic 则持续深化其开发工具链与 MCP 生态建设。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
-      "id": "openai-news:a0beaac744c1",
-      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
-      "summary": "OpenAI 推出新旗舰模型 GPT-6.3 Astra，在编码、视觉与音频感知方面实现重大突破。该模型支持直接处理动态影像与音频，在多项专业基准测试中表现领先且成本更低。ChatGPT Plus/Pro/Business 用户现可用额度提升至 3 倍，API 响应速度提升 25%。",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "id": "openai-news:3aeade938fba",
+      "title": "OpenAI发布GPT-Live-1.2，支持实时全双工视频",
+      "summary": "OpenAI推出GPT-Live-1.2模型，首次实现原生全双工视频交互，模型可同时听、说并感知实时视频流或屏幕共享内容。该模型现已向ChatGPT Plus、Pro等付费用户及API开发者开放，支持语音和视频同步处理。此外，OpenAI还同步增加了多语言语音选项，并在模型推理性能与语音自然度方面进行了优化。",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "vendor": "OpenAI",
       "category": "model",
       "importance": 5,
-      "publishedAt": "2026-12-11T19:00:00.000Z",
-      "why": "GPT-6.3 Astra 旗舰模型在感知与编码能力上大增，直接提升了开发者 API 使用的性价比与效率。"
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "why": "GPT-Live-1.2 带来原生全双工视频交互，极大提升了 AI 处理复杂实时场景的能力。"
     },
     {
       "id": "deepmind-blog:1b0d3f6ab7d7",
@@ -26,18 +26,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-16T20:03:38.000Z",
-      "why": "Google 推出的实时音视频对话模型，标志着低延迟全双工多模态交互已进入成熟商用阶段。"
-    },
-    {
-      "id": "mistral-news:ec20de4376ee",
-      "title": "Mistral 5 系列模型 Nano 与 Flash 发布",
-      "summary": "Mistral 推出 Mistral 5 系列高效能开放模型 Nano（95B 参数，7B 活跃）与 Flash（422B 参数，24B 活跃）。该系列由 Mistral 与 NVIDIA 合作开发，在网络防御和恶意任务拒绝率上表现出色。现已开放预览，用户可通过 Hugging Face、OpenRouter 或 Mistral 平台获取，并公布了相应的 API 使用定价。",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "vendor": "Mistral",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-17T12:00:06.000Z",
-      "why": "Mistral 5 系列高效能模型的发布，为开发者提供了强大的轻量级选择，进一步降低了部署门槛。"
+      "why": "Gemini Live Duplex 实现无缝音视频沟通，为开发者提供了更自然的实时交互方案。"
     },
     {
       "id": "openai-news:250fe17bbcbb",
@@ -48,18 +37,29 @@
       "category": "feature",
       "importance": 5,
       "publishedAt": "2026-12-14T18:00:00.000Z",
-      "why": "Skydive 功能大幅提升了桌面自动化效率，AI 正从单纯的聊天工具转向真正的电脑操作代理。"
+      "why": "Skydive 显著提升 AI 操作电脑的速度，直接将 Mac 转化为可交互的自动化工作台。"
     },
     {
-      "id": "deepmind-blog:ff2380d1c077",
-      "title": "Google 发布 Gemini Decision 2 模型",
-      "summary": "Google 推出 Gemini Decision 2 决策模型，在 Artificial Analysis 决策指数中达到顶尖水平。该模型支持文本、图像、音频、视频及 PDF 的原生多模态输入，提供更快的推理速度及 256K 上下文处理能力。现已在 Google AI Studio 和 Gemini for business 公测，定价保持每百万输入 Token 0.10 美元，输出 Token 免费。",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "vendor": "Google",
+      "id": "mistral-news:ec20de4376ee",
+      "title": "Mistral 5 系列模型 Nano 与 Flash 发布",
+      "summary": "Mistral 推出 Mistral 5 系列高效能开放模型 Nano（95B 参数，7B 活跃）与 Flash（422B 参数，24B 活跃）。该系列由 Mistral 与 NVIDIA 合作开发，在网络防御和恶意任务拒绝率上表现出色。现已开放预览，用户可通过 Hugging Face、OpenRouter 或 Mistral 平台获取，并公布了相应的 API 使用定价。",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "vendor": "Mistral",
       "category": "model",
       "importance": 5,
-      "publishedAt": "2026-12-15T09:55:26.000Z",
-      "why": "Gemini Decision 2 提供极具竞争力的定价，并显著优化了推理速度，是高频决策业务的首选。"
+      "publishedAt": "2026-12-17T12:00:06.000Z",
+      "why": "Mistral 5 系列 Nano 与 Flash 为开发者提供了高性能、高防御力的本地模型部署新选择。"
+    },
+    {
+      "id": "claude-release-notes:December 18, 2026:90c0a1845471",
+      "title": "Claude MCP 工具正式支持图片传输",
+      "summary": "Anthropic 宣布在 MCP (Model Context Protocol) 连接器中新增图片传输功能（目前为 Beta 版）。开发者可通过设置 mcp-client-2026-11-21 beta 头，使 Claude 能够接收工具返回的图片信息，并将其整合在 mcp_tool_result 块中，提升了工具调用的交互能力。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "importance": 3,
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "why": "MCP 支持图片传输进一步打破了协议限制，让 Claude 工具调用具备了更强的多模态感知力。"
     }
   ]
 }
