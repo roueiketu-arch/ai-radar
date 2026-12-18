@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:17:46.219Z",
+  "updatedAt": "2026-12-18T05:48:00.670Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 25
+      "count": 26
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50940325",
       "link": "https://mistral.ai/news/mistral-5/",
       "metric": {
-        "up": 1135,
-        "comments": 312
+        "up": 1157,
+        "comments": 315
       },
       "heat": 1,
       "publishedAt": "2026-12-17T18:33:57.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1265454",
       "link": "",
       "metric": {
-        "comments": 72
+        "comments": 73
       },
       "heat": 1,
       "publishedAt": "2026-12-17T06:36:18.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1419,
-        "total": 19372
+        "total": 19390
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T05:17:46.219Z"
+      "publishedAt": "2026-12-18T05:48:00.670Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3654,
-        "trend": 3015
+        "likes": 3655,
+        "trend": 3016
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1347,
-        "total": 351103
+        "total": 351131
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T05:17:46.219Z"
+      "publishedAt": "2026-12-18T05:48:00.670Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1265,
-        "total": 72747
+        "total": 72769
       },
       "heat": 0.891,
-      "publishedAt": "2026-12-18T05:17:46.219Z"
+      "publishedAt": "2026-12-18T05:48:00.670Z"
     },
     {
       "id": "github:openai/plugins",
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1248,
-        "total": 11477
+        "total": 11501
       },
       "heat": 0.879,
-      "publishedAt": "2026-12-18T05:17:46.219Z"
+      "publishedAt": "2026-12-18T05:48:00.670Z"
     },
     {
       "id": "hn:50933107",
@@ -151,7 +151,7 @@
         "up": 725,
         "comments": 334
       },
-      "heat": 0.792,
+      "heat": 0.78,
       "publishedAt": "2026-12-17T09:18:12.000Z"
     },
     {
@@ -182,11 +182,27 @@
       "url": "https://news.ycombinator.com/item?id=50938868",
       "link": "https://www.anthropic.com/conjectures",
       "metric": {
-        "up": 542,
-        "comments": 316
+        "up": 548,
+        "comments": 323
       },
-      "heat": 0.667,
+      "heat": 0.668,
       "publishedAt": "2026-12-17T17:05:34.000Z"
+    },
+    {
+      "id": "v2ex:1265602",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "token 效率？我发现 deepseek 一直在干（toks 高），但是不出活。gpt 干着很慢（toks 低）但是很快就出活。",
+      "titleZh": "DeepSeek 和 GPT 处理任务效率差异引发热议",
+      "why": "网友讨论 DeepSeek 在处理复杂任务时可能出现只产出 Token 却不出结果的现象。",
+      "url": "https://www.v2ex.com/t/1265602",
+      "link": "",
+      "metric": {
+        "comments": 36
+      },
+      "heat": 0.58,
+      "publishedAt": "2026-12-18T01:34:13.000Z"
     },
     {
       "id": "hf:paper:2612.26075",
@@ -216,10 +232,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10478,
-        "trend": 1444
+        "likes": 10481,
+        "trend": 1437
       },
-      "heat": 0.479,
+      "heat": 0.476,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -250,10 +266,10 @@
       "url": "https://news.ycombinator.com/item?id=50938539",
       "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
       "metric": {
-        "up": 421,
+        "up": 423,
         "comments": 188
       },
-      "heat": 0.453,
+      "heat": 0.447,
       "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
@@ -268,9 +284,9 @@
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "metric": {
         "up": 120,
-        "comments": 333
+        "comments": 334
       },
-      "heat": 0.447,
+      "heat": 0.441,
       "publishedAt": "2026-12-17T13:40:46.000Z"
     },
     {
@@ -285,10 +301,10 @@
       "link": "",
       "metric": {
         "stars": 571,
-        "total": 339916
+        "total": 339931
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-18T05:17:46.219Z"
+      "publishedAt": "2026-12-18T05:48:00.670Z"
     },
     {
       "id": "v2ex:1265213",
@@ -301,9 +317,9 @@
       "url": "https://www.v2ex.com/t/1265213",
       "link": "",
       "metric": {
-        "comments": 34
+        "comments": 35
       },
-      "heat": 0.391,
+      "heat": 0.398,
       "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
@@ -317,10 +333,10 @@
       "url": "https://huggingface.co/papers/2612.27404",
       "link": "",
       "metric": {
-        "up": 26,
+        "up": 30,
         "comments": 1
       },
-      "heat": 0.345,
+      "heat": 0.398,
       "publishedAt": "2026-12-16T14:04:53.000Z"
     },
     {
@@ -334,10 +350,44 @@
       "url": "https://www.v2ex.com/t/1265604",
       "link": "",
       "metric": {
-        "comments": 27
+        "comments": 29
       },
-      "heat": 0.31,
+      "heat": 0.33,
       "publishedAt": "2026-12-18T01:41:37.000Z"
+    },
+    {
+      "id": "hf:paper:2612.29072",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "titleZh": "PEAR-Go：一种更高效的机器人控制模型训练方法",
+      "why": "针对机器人控制模型训练成本高的问题，提出新的反馈机制以优化训练效率。",
+      "url": "https://huggingface.co/papers/2612.29072",
+      "link": "",
+      "metric": {
+        "up": 23,
+        "comments": 1
+      },
+      "heat": 0.305,
+      "publishedAt": "2026-12-17T11:26:37.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
+      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 966,
+        "trend": 905
+      },
+      "heat": 0.3,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "v2ex:1265530",
@@ -352,25 +402,8 @@
       "metric": {
         "comments": 26
       },
-      "heat": 0.299,
+      "heat": 0.295,
       "publishedAt": "2026-12-17T10:35:00.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
-      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 946,
-        "trend": 886
-      },
-      "heat": 0.294,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hn:50943084",
@@ -383,10 +416,10 @@
       "url": "https://news.ycombinator.com/item?id=50943084",
       "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
       "metric": {
-        "up": 130,
+        "up": 131,
         "comments": 178
       },
-      "heat": 0.276,
+      "heat": 0.273,
       "publishedAt": "2026-12-17T21:33:07.000Z"
     },
     {
@@ -401,10 +434,10 @@
       "link": "",
       "metric": {
         "stars": 386,
-        "total": 2199
+        "total": 2207
       },
       "heat": 0.272,
-      "publishedAt": "2026-12-18T05:17:46.219Z"
+      "publishedAt": "2026-12-18T05:48:00.670Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -417,78 +450,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1101,
-        "trend": 813
+        "likes": 1102,
+        "trend": 814
       },
       "heat": 0.27,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "v2ex:1265143",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "DSH 配 DeepSeek V4.1 Flash 1214 我看评分挺高 有人用了吗 体验如何？",
-      "titleZh": "DeepSeek V4.1 Flash 搭配 DSH 体验如何？",
-      "why": "用户讨论 DeepSeek 最新模型的性能表现及测评反馈。",
-      "url": "https://www.v2ex.com/t/1265143",
-      "link": "",
-      "metric": {
-        "comments": 22
-      },
-      "heat": 0.253,
-      "publishedAt": "2026-12-16T05:42:30.000Z"
-    },
-    {
-      "id": "hf:paper:2612.26190",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
-      "titleZh": "VideoFoundry：视频数据收集与标注的自动演进代理引擎",
-      "why": "利用智能体自动处理视频标注，解决大模型训练中数据获取昂贵且耗时的难题。",
-      "url": "https://huggingface.co/papers/2612.26190",
-      "link": "",
-      "metric": {
-        "up": 19,
-        "comments": 4
-      },
-      "heat": 0.252,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.29072",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "PEAR-Go: Learning to Use Robots Efficiently",
-      "titleZh": "PEAR-Go：一种更高效的机器人控制模型训练方法",
-      "why": "针对机器人控制模型训练成本高的问题，提出新的反馈机制以优化训练效率。",
-      "url": "https://huggingface.co/papers/2612.29072",
-      "link": "",
-      "metric": {
-        "up": 17,
-        "comments": 1
-      },
-      "heat": 0.226,
-      "publishedAt": "2026-12-17T11:26:37.000Z"
-    },
-    {
-      "id": "hf:paper:2612.27215",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-      "titleZh": "解决视频生成中的视觉漂移：因果并行解码蒸馏法",
-      "why": "学术界提出新方法提升自回归视频生成模型的质量，有效缓解长序列生成的视觉漂移问题。",
-      "url": "https://huggingface.co/papers/2612.27215",
-      "link": "",
-      "metric": {
-        "up": 17,
-        "comments": 2
-      },
-      "heat": 0.226,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "id": "v2ex:1265236",
@@ -503,7 +469,7 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.218,
+      "heat": 0.216,
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
@@ -552,10 +518,10 @@
       "link": "",
       "metric": {
         "stars": 265,
-        "total": 6131
+        "total": 6147
       },
       "heat": 0.187,
-      "publishedAt": "2026-12-18T05:17:46.219Z"
+      "publishedAt": "2026-12-18T05:48:00.670Z"
     },
     {
       "id": "hf:paper:2612.26249",
@@ -588,7 +554,7 @@
         "up": 307,
         "comments": 9
       },
-      "heat": 0.185,
+      "heat": 0.182,
       "publishedAt": "2026-12-17T16:05:10.000Z"
     },
     {
@@ -602,8 +568,8 @@
       "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 698,
-        "trend": 482
+        "likes": 699,
+        "trend": 483
       },
       "heat": 0.16,
       "publishedAt": "2026-12-07T18:55:29.000Z"
@@ -619,10 +585,43 @@
       "url": "https://www.v2ex.com/t/1265617",
       "link": "",
       "metric": {
-        "comments": 12
+        "comments": 13
       },
-      "heat": 0.138,
+      "heat": 0.148,
       "publishedAt": "2026-12-18T02:11:33.000Z"
+    },
+    {
+      "id": "hf:paper:2612.24235",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+      "titleZh": "ARISE：机器人操作的动作自演练方法",
+      "why": "该论文提出一种通过自进化技能树演练机器人动作的方法，以解决具身智能中的执行瓶颈。",
+      "url": "https://huggingface.co/papers/2612.24235",
+      "link": "",
+      "metric": {
+        "up": 11,
+        "comments": 1
+      },
+      "heat": 0.146,
+      "publishedAt": "2026-12-15T06:04:56.000Z"
+    },
+    {
+      "id": "v2ex:1265635",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "分享一个最大化利用 ChatGPT（Codex）5 小时额度的小技巧",
+      "titleZh": "利用自动任务技巧最大化 ChatGPT 使用额度",
+      "why": "网友分享通过自动脚本触发轻量任务，实现ChatGPT额度无缝衔接循环的技巧。",
+      "url": "https://www.v2ex.com/t/1265635",
+      "link": "",
+      "metric": {
+        "comments": 10
+      },
+      "heat": 0.114,
+      "publishedAt": "2026-12-18T02:45:01.000Z"
     },
     {
       "id": "hn:50937281",
@@ -638,24 +637,8 @@
         "up": 131,
         "comments": 26
       },
-      "heat": 0.104,
+      "heat": 0.102,
       "publishedAt": "2026-12-17T15:30:01.000Z"
-    },
-    {
-      "id": "v2ex:1265635",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "分享一个最大化利用 ChatGPT（Codex）5 小时额度的小技巧",
-      "titleZh": "利用自动任务技巧最大化 ChatGPT 使用额度",
-      "why": "网友分享通过自动脚本触发轻量任务，实现ChatGPT额度无缝衔接循环的技巧。",
-      "url": "https://www.v2ex.com/t/1265635",
-      "link": "",
-      "metric": {
-        "comments": 9
-      },
-      "heat": 0.103,
-      "publishedAt": "2026-12-18T02:45:01.000Z"
     },
     {
       "id": "hn:50939643",
@@ -671,7 +654,7 @@
         "up": 82,
         "comments": 10
       },
-      "heat": 0.058,
+      "heat": 0.057,
       "publishedAt": "2026-12-17T17:56:25.000Z"
     },
     {
@@ -687,8 +670,25 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.046,
+      "heat": 0.045,
       "publishedAt": "2026-12-18T04:13:44.000Z"
+    },
+    {
+      "id": "hn:50943885",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "titleZh": "开发者为 DeepSeek 开发的多种插件合集",
+      "why": "开发者分享了 Kanban、Sidecar 等插件，旨在优化 DeepSeek 的工作流应用。",
+      "url": "https://news.ycombinator.com/item?id=50943885",
+      "link": "https://lukstei.com/dsh-plugins/",
+      "metric": {
+        "up": 55,
+        "comments": 7
+      },
+      "heat": 0.039,
+      "publishedAt": "2026-12-17T22:30:17.000Z"
     }
   ],
   "homeCount": 5
