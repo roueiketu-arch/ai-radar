@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T21:17:44.946Z",
+  "updatedAt": "2026-12-18T21:47:45.099Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 17
+      "count": 16
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50953587",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 463,
-        "comments": 403
+        "up": 495,
+        "comments": 420
       },
       "heat": 1,
       "publishedAt": "2026-12-18T16:33:12.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1242,
-        "total": 351944
+        "total": 351960
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T21:17:44.946Z"
+      "publishedAt": "2026-12-18T21:47:45.099Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3774,
-        "trend": 3115
+        "likes": 3783,
+        "trend": 3119
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1179,
-        "total": 73428
+        "total": 73456
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T21:17:44.946Z"
+      "publishedAt": "2026-12-18T21:47:45.099Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1117,
-        "total": 11950
+        "total": 11959
       },
       "heat": 0.899,
-      "publishedAt": "2026-12-18T21:17:44.946Z"
+      "publishedAt": "2026-12-18T21:47:45.099Z"
     },
     {
       "id": "hf:paper:2612.28817",
@@ -134,7 +134,7 @@
         "up": 69,
         "comments": 1
       },
-      "heat": 0.886,
+      "heat": 0.885,
       "publishedAt": "2026-12-17T09:40:56.000Z"
     },
     {
@@ -151,7 +151,7 @@
         "up": 61,
         "comments": 1
       },
-      "heat": 0.783,
+      "heat": 0.782,
       "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
@@ -168,7 +168,7 @@
         "up": 56,
         "comments": 1
       },
-      "heat": 0.719,
+      "heat": 0.718,
       "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
@@ -183,10 +183,10 @@
       "link": "",
       "metric": {
         "stars": 768,
-        "total": 3873
+        "total": 3893
       },
       "heat": 0.618,
-      "publishedAt": "2026-12-18T21:17:44.946Z"
+      "publishedAt": "2026-12-18T21:47:45.099Z"
     },
     {
       "id": "hf:paper:2612.29132",
@@ -202,25 +202,8 @@
         "up": 46,
         "comments": 1
       },
-      "heat": 0.591,
+      "heat": 0.59,
       "publishedAt": "2026-12-17T11:56:37.000Z"
-    },
-    {
-      "id": "hn:50948647",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "titleZh": "AI 评测基准的可信度争议",
-      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
-      "url": "https://news.ycombinator.com/item?id=50948647",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
-      "metric": {
-        "up": 419,
-        "comments": 162
-      },
-      "heat": 0.586,
-      "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -234,10 +217,10 @@
       "link": "",
       "metric": {
         "stars": 715,
-        "total": 340386
+        "total": 340398
       },
       "heat": 0.576,
-      "publishedAt": "2026-12-18T21:17:44.946Z"
+      "publishedAt": "2026-12-18T21:47:45.099Z"
     },
     {
       "id": "github:google-gemini/gemini-skills",
@@ -251,10 +234,27 @@
       "link": "",
       "metric": {
         "stars": 711,
-        "total": 6531
+        "total": 6538
       },
       "heat": 0.572,
-      "publishedAt": "2026-12-18T21:17:44.946Z"
+      "publishedAt": "2026-12-18T21:47:45.099Z"
+    },
+    {
+      "id": "hn:50948647",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "titleZh": "AI 评测基准的可信度争议",
+      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
+      "url": "https://news.ycombinator.com/item?id=50948647",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "metric": {
+        "up": 428,
+        "comments": 164
+      },
+      "heat": 0.566,
+      "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
       "id": "hf:paper:2612.29072",
@@ -270,25 +270,8 @@
         "up": 40,
         "comments": 2
       },
-      "heat": 0.514,
+      "heat": 0.513,
       "publishedAt": "2026-12-17T11:26:37.000Z"
-    },
-    {
-      "id": "hn:50953208",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "titleZh": "GPT-Live-1.2 支持全双工视频通话",
-      "why": "网友热议其支持全双工实时视频交互的功能表现。",
-      "url": "https://news.ycombinator.com/item?id=50953208",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "metric": {
-        "up": 329,
-        "comments": 149
-      },
-      "heat": 0.494,
-      "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
       "id": "hf:paper:2612.29005",
@@ -304,7 +287,7 @@
         "up": 38,
         "comments": 1
       },
-      "heat": 0.488,
+      "heat": 0.487,
       "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
@@ -321,25 +304,25 @@
         "up": 38,
         "comments": 2
       },
-      "heat": 0.488,
+      "heat": 0.487,
       "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
-      "id": "hn:50943084",
+      "id": "hn:50953208",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "AI companies said the quiet part out loud",
-      "titleZh": "AI 公司公开讨论行业内幕",
-      "why": "网友热议 AI 企业逐渐公开其发展背后的真实意图与行业隐秘规则。",
-      "url": "https://news.ycombinator.com/item?id=50943084",
-      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "titleZh": "GPT-Live-1.2 支持全双工视频通话",
+      "why": "网友热议其支持全双工实时视频交互的功能表现。",
+      "url": "https://news.ycombinator.com/item?id=50953208",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
       "metric": {
-        "up": 140,
-        "comments": 207
+        "up": 343,
+        "comments": 153
       },
-      "heat": 0.437,
-      "publishedAt": "2026-12-17T21:33:07.000Z"
+      "heat": 0.486,
+      "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -352,10 +335,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1402,
-        "trend": 1303
+        "likes": 1411,
+        "trend": 1310
       },
-      "heat": 0.418,
+      "heat": 0.42,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -369,11 +352,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10541,
-        "trend": 1272
+        "likes": 10545,
+        "trend": 1271
       },
       "heat": 0.408,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:50956920",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "titleZh": "Google AI可解释性团队负责人宣布离职",
+      "why": "该负责人分享了在Google从事AI可解释性研究三年的心得与离职原因，引发业内对AI透明度的关注。",
+      "url": "https://news.ycombinator.com/item?id=50956920",
+      "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "metric": {
+        "up": 119,
+        "comments": 147
+      },
+      "heat": 0.309,
+      "publishedAt": "2026-12-18T20:30:37.000Z"
     },
     {
       "id": "hn:50954030",
@@ -386,10 +386,10 @@
       "url": "https://news.ycombinator.com/item?id=50954030",
       "link": "",
       "metric": {
-        "up": 85,
-        "comments": 130
+        "up": 99,
+        "comments": 146
       },
-      "heat": 0.272,
+      "heat": 0.293,
       "publishedAt": "2026-12-18T16:59:32.000Z"
     },
     {
@@ -406,7 +406,7 @@
         "up": 21,
         "comments": 2
       },
-      "heat": 0.27,
+      "heat": 0.269,
       "publishedAt": "2026-12-17T08:00:36.000Z"
     },
     {
@@ -437,10 +437,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1123,
-        "trend": 757
+        "likes": 1125,
+        "trend": 750
       },
-      "heat": 0.243,
+      "heat": 0.24,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -461,38 +461,21 @@
       "publishedAt": "2026-12-16T04:25:33.000Z"
     },
     {
-      "id": "hf:paper:2612.29037",
+      "id": "hf:paper:2612.25928",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
-      "titleZh": "DirectAct：无需去噪即可直接预测动作的机器人模型方法",
-      "why": "研究提出一种新方法，通过直接预测动作块取代繁琐的去噪过程，提升机器人控制效率。",
-      "url": "https://huggingface.co/papers/2612.29037",
+      "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+      "titleZh": "Codar-Bio-Bench：生物信息学领域的 AI 智能体基准",
+      "why": "针对生物科研场景，提出了一种评估 AI 智能体在开放式研究任务中表现的方法。",
+      "url": "https://huggingface.co/papers/2612.25928",
       "link": "",
       "metric": {
         "up": 17,
-        "comments": 1
+        "comments": 2
       },
       "heat": 0.218,
-      "publishedAt": "2026-12-17T11:11:43.000Z"
-    },
-    {
-      "id": "hn:50956920",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-      "titleZh": "Google AI可解释性团队负责人宣布离职",
-      "why": "该负责人分享了在Google从事AI可解释性研究三年的心得与离职原因，引发业内对AI透明度的关注。",
-      "url": "https://news.ycombinator.com/item?id=50956920",
-      "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-      "metric": {
-        "up": 103,
-        "comments": 78
-      },
-      "heat": 0.204,
-      "publishedAt": "2026-12-18T20:30:37.000Z"
+      "publishedAt": "2026-12-16T00:24:25.000Z"
     },
     {
       "id": "hn:50946994",
@@ -508,8 +491,25 @@
         "up": 133,
         "comments": 59
       },
-      "heat": 0.198,
+      "heat": 0.188,
       "publishedAt": "2026-12-18T04:32:10.000Z"
+    },
+    {
+      "id": "hn:50955160",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "titleZh": "美国主要零售商下架 AI 聊天机器人玩具",
+      "why": "因安全测评中发现令人不安的问题，AI 玩具的安全性引发公众广泛关注。",
+      "url": "https://news.ycombinator.com/item?id=50955160",
+      "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "metric": {
+        "up": 84,
+        "comments": 47
+      },
+      "heat": 0.133,
+      "publishedAt": "2026-12-18T18:16:57.000Z"
     },
     {
       "id": "hn:50948271",
@@ -525,25 +525,24 @@
         "up": 60,
         "comments": 58
       },
-      "heat": 0.139,
+      "heat": 0.132,
       "publishedAt": "2026-12-18T07:55:04.000Z"
     },
     {
-      "id": "hn:50955160",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1265791",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-      "titleZh": "美国主要零售商下架 AI 聊天机器人玩具",
-      "why": "因安全测评中发现令人不安的问题，AI 玩具的安全性引发公众广泛关注。",
-      "url": "https://news.ycombinator.com/item?id=50955160",
-      "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "title": "6.3 Astra 是真的让我觉得 AGI 临近了",
+      "titleZh": "Google Astra 演示引发关于 AGI 的热议",
+      "why": "网友认为 Astra 在多模态融合与现实问题解决能力上表现惊人，展现了 AGI 的潜质。",
+      "url": "https://www.v2ex.com/t/1265791",
+      "link": "",
       "metric": {
-        "up": 73,
-        "comments": 40
+        "comments": 10
       },
-      "heat": 0.121,
-      "publishedAt": "2026-12-18T18:16:57.000Z"
+      "heat": 0.114,
+      "publishedAt": "2026-12-18T10:41:54.000Z"
     },
     {
       "id": "v2ex:1265727",
@@ -562,6 +561,23 @@
       "publishedAt": "2026-12-18T07:36:02.000Z"
     },
     {
+      "id": "hn:50956530",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "titleZh": "基于 chonk.cpp 在 RTX 3090 上实现 Mistral 5 Na…",
+      "why": "开发者通过优化推理引擎，使大参数模型在单卡上达到极高吞吐量。",
+      "url": "https://news.ycombinator.com/item?id=50956530",
+      "link": "https://github.com/V3sr/chonk.cpp",
+      "metric": {
+        "up": 87,
+        "comments": 27
+      },
+      "heat": 0.106,
+      "publishedAt": "2026-12-18T19:57:18.000Z"
+    },
+    {
       "id": "hn:50949205",
       "src": "hn",
       "source": "Hacker News",
@@ -572,27 +588,45 @@
       "url": "https://news.ycombinator.com/item?id=50949205",
       "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
       "metric": {
-        "up": 66,
-        "comments": 35
+        "up": 68,
+        "comments": 36
       },
-      "heat": 0.107,
+      "heat": 0.105,
       "publishedAt": "2026-12-18T09:50:47.000Z"
     },
     {
-      "id": "v2ex:1265791",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:50951473",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "6.3 Astra 是真的让我觉得 AGI 临近了",
-      "titleZh": "Google Astra 演示引发关于 AGI 的热议",
-      "why": "网友认为 Astra 在多模态融合与现实问题解决能力上表现惊人，展现了 AGI 的潜质。",
-      "url": "https://www.v2ex.com/t/1265791",
-      "link": "",
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "titleZh": "在 Wolfram Language 中调用 Apple 基础模型",
+      "why": "开发者分享了如何将 Apple 基础模型与 Wolfram 语言集成，以增强编程环境的智能能力。",
+      "url": "https://news.ycombinator.com/item?id=50951473",
+      "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
       "metric": {
-        "comments": 9
+        "up": 78,
+        "comments": 22
       },
-      "heat": 0.102,
-      "publishedAt": "2026-12-18T10:41:54.000Z"
+      "heat": 0.091,
+      "publishedAt": "2026-12-18T13:52:56.000Z"
+    },
+    {
+      "id": "hn:50949692",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
+      "titleZh": "Paradox Interactive 员工谈 AI 强制使用政策",
+      "why": "员工讨论公司强制使用 AI 的规定及其带来的潜在负面影响。",
+      "url": "https://news.ycombinator.com/item?id=50949692",
+      "link": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
+      "metric": {
+        "up": 44,
+        "comments": 39
+      },
+      "heat": 0.091,
+      "publishedAt": "2026-12-18T10:52:02.000Z"
     },
     {
       "id": "hn:50953462",
@@ -608,42 +642,8 @@
         "up": 82,
         "comments": 19
       },
-      "heat": 0.095,
+      "heat": 0.09,
       "publishedAt": "2026-12-18T16:24:46.000Z"
-    },
-    {
-      "id": "hn:50951473",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Using Apple's foundation models in Wolfram Language sessions",
-      "titleZh": "在 Wolfram Language 中调用 Apple 基础模型",
-      "why": "开发者分享了如何将 Apple 基础模型与 Wolfram 语言集成，以增强编程环境的智能能力。",
-      "url": "https://news.ycombinator.com/item?id=50951473",
-      "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-      "metric": {
-        "up": 75,
-        "comments": 22
-      },
-      "heat": 0.094,
-      "publishedAt": "2026-12-18T13:52:56.000Z"
-    },
-    {
-      "id": "hn:50949692",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
-      "titleZh": "Paradox Interactive 员工谈 AI 强制使用政策",
-      "why": "员工讨论公司强制使用 AI 的规定及其带来的潜在负面影响。",
-      "url": "https://news.ycombinator.com/item?id=50949692",
-      "link": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
-      "metric": {
-        "up": 42,
-        "comments": 37
-      },
-      "heat": 0.091,
-      "publishedAt": "2026-12-18T10:52:02.000Z"
     },
     {
       "id": "github:unitycatalog/unitycatalog",
@@ -657,10 +657,10 @@
       "link": "",
       "metric": {
         "stars": 112,
-        "total": 3944
+        "total": 3953
       },
       "heat": 0.09,
-      "publishedAt": "2026-12-18T21:17:44.946Z"
+      "publishedAt": "2026-12-18T21:47:45.099Z"
     },
     {
       "id": "v2ex:1265673",
