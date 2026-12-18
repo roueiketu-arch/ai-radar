@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T09:17:44.027Z",
+  "updatedAt": "2026-12-18T09:47:44.337Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 15
+      "count": 14
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 58
+      "count": 59
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=50940325",
       "link": "https://mistral.ai/news/mistral-5/",
       "metric": {
-        "up": 1340,
+        "up": 1356,
         "comments": 338
       },
       "heat": 1,
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1419,
-        "total": 19551
+        "total": 19570
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T09:17:44.027Z"
+      "publishedAt": "2026-12-18T09:47:44.337Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3697,
-        "trend": 3044
+        "likes": 3705,
+        "trend": 3049
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1347,
-        "total": 351339
+        "total": 351356
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T09:17:44.027Z"
+      "publishedAt": "2026-12-18T09:47:44.337Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1265,
-        "total": 72942
+        "total": 72973
       },
       "heat": 0.891,
-      "publishedAt": "2026-12-18T09:17:44.027Z"
+      "publishedAt": "2026-12-18T09:47:44.337Z"
     },
     {
       "id": "github:openai/plugins",
@@ -132,44 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1248,
-        "total": 11696
+        "total": 11718
       },
       "heat": 0.879,
-      "publishedAt": "2026-12-18T09:17:44.027Z"
-    },
-    {
-      "id": "hn:50933107",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "titleZh": "Claude Opus 5.5 针对华为 GPU 咨询触发安全拦截",
-      "why": "用户询问如何利用华为 Atlas 显卡运行本地模型时，被模型判定为违反安全策略。",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "link": "",
-      "metric": {
-        "up": 737,
-        "comments": 338
-      },
-      "heat": 0.701,
-      "publishedAt": "2026-12-17T09:18:12.000Z"
-    },
-    {
-      "id": "hn:50938868",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude Conjectures",
-      "titleZh": "Claude Conjectures：深度探讨 Claude 的能力边界",
-      "why": "网友们围绕 Claude 模型的潜在能力与逻辑推演展开热烈讨论。",
-      "url": "https://news.ycombinator.com/item?id=50938868",
-      "link": "https://www.anthropic.com/conjectures",
-      "metric": {
-        "up": 583,
-        "comments": 347
-      },
-      "heat": 0.633,
-      "publishedAt": "2026-12-17T17:05:34.000Z"
+      "publishedAt": "2026-12-18T09:47:44.337Z"
     },
     {
       "id": "hf:paper:2612.29238",
@@ -182,11 +148,28 @@
       "url": "https://huggingface.co/papers/2612.29238",
       "link": "",
       "metric": {
-        "up": 48,
+        "up": 49,
         "comments": 1
       },
-      "heat": 0.631,
+      "heat": 0.643,
       "publishedAt": "2026-12-17T12:43:42.000Z"
+    },
+    {
+      "id": "hn:50938868",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude Conjectures",
+      "titleZh": "Claude Conjectures：深度探讨 Claude 的能力边界",
+      "why": "网友们围绕 Claude 模型的潜在能力与逻辑推演展开热烈讨论。",
+      "url": "https://news.ycombinator.com/item?id=50938868",
+      "link": "https://www.anthropic.com/conjectures",
+      "metric": {
+        "up": 592,
+        "comments": 350
+      },
+      "heat": 0.636,
+      "publishedAt": "2026-12-17T17:05:34.000Z"
     },
     {
       "id": "hf:paper:2612.27404",
@@ -199,10 +182,10 @@
       "url": "https://huggingface.co/papers/2612.27404",
       "link": "",
       "metric": {
-        "up": 42,
+        "up": 43,
         "comments": 2
       },
-      "heat": 0.552,
+      "heat": 0.564,
       "publishedAt": "2026-12-16T14:04:53.000Z"
     },
     {
@@ -216,27 +199,10 @@
       "url": "https://www.v2ex.com/t/1265604",
       "link": "",
       "metric": {
-        "comments": 32
+        "comments": 35
       },
-      "heat": 0.464,
+      "heat": 0.507,
       "publishedAt": "2026-12-18T01:41:37.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 10514,
-        "trend": 1404
-      },
-      "heat": 0.461,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hf:paper:2612.29072",
@@ -249,11 +215,28 @@
       "url": "https://huggingface.co/papers/2612.29072",
       "link": "",
       "metric": {
-        "up": 34,
+        "up": 35,
         "comments": 2
       },
-      "heat": 0.447,
+      "heat": 0.459,
       "publishedAt": "2026-12-17T11:26:37.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 10520,
+        "trend": 1399
+      },
+      "heat": 0.459,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hn:50935626",
@@ -266,10 +249,10 @@
       "url": "https://news.ycombinator.com/item?id=50935626",
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "metric": {
-        "up": 136,
+        "up": 137,
         "comments": 363
       },
-      "heat": 0.428,
+      "heat": 0.425,
       "publishedAt": "2026-12-17T13:40:46.000Z"
     },
     {
@@ -283,10 +266,10 @@
       "url": "https://news.ycombinator.com/item?id=50938539",
       "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
       "metric": {
-        "up": 437,
+        "up": 438,
         "comments": 191
       },
-      "heat": 0.406,
+      "heat": 0.404,
       "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
@@ -301,10 +284,10 @@
       "link": "",
       "metric": {
         "stars": 571,
-        "total": 340048
+        "total": 340058
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-18T09:17:44.027Z"
+      "publishedAt": "2026-12-18T09:47:44.337Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -317,11 +300,45 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1094,
-        "trend": 1023
+        "likes": 1115,
+        "trend": 1042
       },
-      "heat": 0.336,
+      "heat": 0.342,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hf:paper:2612.29160",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "titleZh": "ESPA：让消费级设备本地运行万亿参数模型",
+      "why": "论文提出一种优化方法，通过内存层级分配权重，解决移动设备运行大模型的算力瓶颈。",
+      "url": "https://huggingface.co/papers/2612.29160",
+      "link": "",
+      "metric": {
+        "up": 22,
+        "comments": 1
+      },
+      "heat": 0.289,
+      "publishedAt": "2026-12-17T12:08:15.000Z"
+    },
+    {
+      "id": "hf:paper:2612.29132",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+      "titleZh": "Recurva：通过嵌套循环实现AI递归自我改进",
+      "why": "学术界探讨如何通过显式嵌套循环机制，让AI系统在执行任务的同时优化自身的改进逻辑。",
+      "url": "https://huggingface.co/papers/2612.29132",
+      "link": "",
+      "metric": {
+        "up": 21,
+        "comments": 1
+      },
+      "heat": 0.276,
+      "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
       "id": "github:zaneris/passenger",
@@ -335,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 386,
-        "total": 2250
+        "total": 2260
       },
       "heat": 0.272,
-      "publishedAt": "2026-12-18T09:17:44.027Z"
+      "publishedAt": "2026-12-18T09:47:44.337Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -351,28 +368,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1113,
-        "trend": 824
+        "likes": 1114,
+        "trend": 825
       },
       "heat": 0.271,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.29132",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-      "titleZh": "Recurva：通过嵌套循环实现AI递归自我改进",
-      "why": "学术界探讨如何通过显式嵌套循环机制，让AI系统在执行任务的同时优化自身的改进逻辑。",
-      "url": "https://huggingface.co/papers/2612.29132",
-      "link": "",
-      "metric": {
-        "up": 20,
-        "comments": 1
-      },
-      "heat": 0.263,
-      "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
       "id": "hn:50943084",
@@ -386,7 +386,7 @@
       "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
       "metric": {
         "up": 134,
-        "comments": 183
+        "comments": 185
       },
       "heat": 0.248,
       "publishedAt": "2026-12-17T21:33:07.000Z"
@@ -402,10 +402,27 @@
       "url": "https://www.v2ex.com/t/1265635",
       "link": "",
       "metric": {
-        "comments": 16
+        "comments": 17
       },
-      "heat": 0.232,
+      "heat": 0.246,
       "publishedAt": "2026-12-18T02:45:01.000Z"
+    },
+    {
+      "id": "hf:paper:2612.28590",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+      "titleZh": "RoboForcing：具身智能的动作条件视频世界模型",
+      "why": "该论文提出一种通过动作条件生成视频的新模型，旨在提升具身AI对物理世界的交互模拟能力。",
+      "url": "https://huggingface.co/papers/2612.28590",
+      "link": "",
+      "metric": {
+        "up": 17,
+        "comments": 2
+      },
+      "heat": 0.223,
+      "publishedAt": "2026-12-17T08:00:36.000Z"
     },
     {
       "id": "v2ex:1265617",
@@ -422,6 +439,23 @@
       },
       "heat": 0.217,
       "publishedAt": "2026-12-18T02:11:33.000Z"
+    },
+    {
+      "id": "hf:paper:2612.29005",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "titleZh": "SubtleLens：通过非语言信号提升AI交互感知能力",
+      "why": "研究提出AI如何捕捉对话中的细微非语言特征，以改善人机交互体验。",
+      "url": "https://huggingface.co/papers/2612.29005",
+      "link": "",
+      "metric": {
+        "up": 16,
+        "comments": 1
+      },
+      "heat": 0.21,
+      "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
       "id": "hf:paper:2612.25282",
@@ -441,23 +475,6 @@
       "publishedAt": "2026-12-15T13:31:32.000Z"
     },
     {
-      "id": "hf:paper:2612.28590",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-      "titleZh": "RoboForcing：具身智能的动作条件视频世界模型",
-      "why": "该论文提出一种通过动作条件生成视频的新模型，旨在提升具身AI对物理世界的交互模拟能力。",
-      "url": "https://huggingface.co/papers/2612.28590",
-      "link": "",
-      "metric": {
-        "up": 15,
-        "comments": 2
-      },
-      "heat": 0.197,
-      "publishedAt": "2026-12-17T08:00:36.000Z"
-    },
-    {
       "id": "github:google-gemini/gemini-skills",
       "src": "github",
       "source": "GitHub 趋势",
@@ -469,27 +486,10 @@
       "link": "",
       "metric": {
         "stars": 265,
-        "total": 6258
+        "total": 6273
       },
       "heat": 0.187,
-      "publishedAt": "2026-12-18T09:17:44.027Z"
-    },
-    {
-      "id": "hf:paper:2612.29005",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
-      "titleZh": "SubtleLens：通过非语言信号提升AI交互感知能力",
-      "why": "研究提出AI如何捕捉对话中的细微非语言特征，以改善人机交互体验。",
-      "url": "https://huggingface.co/papers/2612.29005",
-      "link": "",
-      "metric": {
-        "up": 14,
-        "comments": 1
-      },
-      "heat": 0.184,
-      "publishedAt": "2026-12-17T10:58:28.000Z"
+      "publishedAt": "2026-12-18T09:47:44.337Z"
     },
     {
       "id": "hf:paper:2612.29037",
@@ -522,7 +522,7 @@
         "up": 307,
         "comments": 9
       },
-      "heat": 0.161,
+      "heat": 0.16,
       "publishedAt": "2026-12-17T16:05:10.000Z"
     },
     {
@@ -543,23 +543,6 @@
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
-      "id": "hf:paper:2612.26210",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
-      "titleZh": "SceneCompiler：提升视频空间推理的 Token 使用效率",
-      "why": "该研究旨在解决视频推理中处理过多帧导致 Token 消耗过大的难题。",
-      "url": "https://huggingface.co/papers/2612.26210",
-      "link": "",
-      "metric": {
-        "up": 12,
-        "comments": 1
-      },
-      "heat": 0.158,
-      "publishedAt": "2026-12-16T04:25:33.000Z"
-    },
-    {
       "id": "v2ex:1265727",
       "src": "v2ex",
       "source": "V2EX",
@@ -570,9 +553,9 @@
       "url": "https://www.v2ex.com/t/1265727",
       "link": "",
       "metric": {
-        "comments": 7
+        "comments": 8
       },
-      "heat": 0.101,
+      "heat": 0.116,
       "publishedAt": "2026-12-18T07:36:02.000Z"
     },
     {
@@ -641,6 +624,22 @@
       "publishedAt": "2026-12-18T07:52:54.000Z"
     },
     {
+      "id": "v2ex:1265757",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "deepseek 炸了，何意谓？",
+      "titleZh": "DeepSeek 服务疑似出现大规模中断",
+      "why": "用户反馈 DeepSeek 服务无法正常访问，引发对服务器稳定性的讨论。",
+      "url": "https://www.v2ex.com/t/1265757",
+      "link": "",
+      "metric": {
+        "comments": 4
+      },
+      "heat": 0.058,
+      "publishedAt": "2026-12-18T09:15:40.000Z"
+    },
+    {
       "id": "hn:50939643",
       "src": "hn",
       "source": "Hacker News",
@@ -658,6 +657,23 @@
       "publishedAt": "2026-12-17T17:56:25.000Z"
     },
     {
+      "id": "hn:50946994",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "titleZh": "Relic-Y2K：知识截止于1999年的复古风AI模型",
+      "why": "网友热议这款完全基于1999年前数据训练的模型，旨在提供独特的千禧年前夕知识视角。",
+      "url": "https://news.ycombinator.com/item?id=50946994",
+      "link": "https://www.gr.inc/releases/relic",
+      "metric": {
+        "up": 55,
+        "comments": 24
+      },
+      "heat": 0.051,
+      "publishedAt": "2026-12-18T04:32:10.000Z"
+    },
+    {
       "id": "hn:50943885",
       "src": "hn",
       "source": "Hacker News",
@@ -669,27 +685,10 @@
       "link": "https://lukstei.com/dsh-plugins/",
       "metric": {
         "up": 66,
-        "comments": 11
+        "comments": 12
       },
       "heat": 0.044,
       "publishedAt": "2026-12-17T22:30:17.000Z"
-    },
-    {
-      "id": "hn:50946994",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "titleZh": "Relic-Y2K：知识截止于1999年的复古风AI模型",
-      "why": "网友热议这款完全基于1999年前数据训练的模型，旨在提供独特的千禧年前夕知识视角。",
-      "url": "https://news.ycombinator.com/item?id=50946994",
-      "link": "https://www.gr.inc/releases/relic",
-      "metric": {
-        "up": 47,
-        "comments": 20
-      },
-      "heat": 0.043,
-      "publishedAt": "2026-12-18T04:32:10.000Z"
     }
   ],
   "homeCount": 5
