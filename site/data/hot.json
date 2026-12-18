@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:17:43.231Z",
+  "updatedAt": "2026-12-18T07:47:38.579Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 58
+      "count": 60
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50940325",
       "link": "https://mistral.ai/news/mistral-5/",
       "metric": {
-        "up": 1233,
-        "comments": 328
+        "up": 1254,
+        "comments": 332
       },
       "heat": 1,
       "publishedAt": "2026-12-17T18:33:57.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1265602",
       "link": "",
       "metric": {
-        "comments": 50
+        "comments": 52
       },
       "heat": 1,
       "publishedAt": "2026-12-18T01:34:13.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1419,
-        "total": 19458
+        "total": 19475
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T07:17:43.231Z"
+      "publishedAt": "2026-12-18T07:47:38.579Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3677,
-        "trend": 3029
+        "likes": 3681,
+        "trend": 3033
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1347,
-        "total": 351211
+        "total": 351239
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T07:17:43.231Z"
+      "publishedAt": "2026-12-18T07:47:38.579Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1265,
-        "total": 72850
+        "total": 72872
       },
       "heat": 0.891,
-      "publishedAt": "2026-12-18T07:17:43.231Z"
+      "publishedAt": "2026-12-18T07:47:38.579Z"
     },
     {
       "id": "github:openai/plugins",
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1248,
-        "total": 11591
+        "total": 11629
       },
       "heat": 0.879,
-      "publishedAt": "2026-12-18T07:17:43.231Z"
+      "publishedAt": "2026-12-18T07:47:38.579Z"
     },
     {
       "id": "hn:50933107",
@@ -148,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=50933107",
       "link": "",
       "metric": {
-        "up": 730,
+        "up": 733,
         "comments": 336
       },
-      "heat": 0.742,
+      "heat": 0.733,
       "publishedAt": "2026-12-17T09:18:12.000Z"
     },
     {
@@ -165,11 +165,28 @@
       "url": "https://news.ycombinator.com/item?id=50938868",
       "link": "https://www.anthropic.com/conjectures",
       "metric": {
-        "up": 563,
-        "comments": 332
+        "up": 565,
+        "comments": 333
       },
-      "heat": 0.65,
+      "heat": 0.642,
       "publishedAt": "2026-12-17T17:05:34.000Z"
+    },
+    {
+      "id": "hf:paper:2612.29238",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "titleZh": "WorldAtlas：面向世界模型构建的统一大规模基准测试",
+      "why": "研究人员提出了统一基准，旨在解决当前视频与世界模型生成任务评估标准不一致的问题。",
+      "url": "https://huggingface.co/papers/2612.29238",
+      "link": "",
+      "metric": {
+        "up": 41,
+        "comments": 1
+      },
+      "heat": 0.541,
+      "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
       "id": "v2ex:1265213",
@@ -184,7 +201,7 @@
       "metric": {
         "comments": 35
       },
-      "heat": 0.538,
+      "heat": 0.522,
       "publishedAt": "2026-12-16T08:15:12.000Z"
     },
     {
@@ -198,28 +215,11 @@
       "url": "https://huggingface.co/papers/2612.27404",
       "link": "",
       "metric": {
-        "up": 37,
+        "up": 39,
         "comments": 1
       },
-      "heat": 0.489,
+      "heat": 0.514,
       "publishedAt": "2026-12-16T14:04:53.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 10493,
-        "trend": 1422
-      },
-      "heat": 0.469,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "v2ex:1265530",
@@ -232,10 +232,27 @@
       "url": "https://www.v2ex.com/t/1265530",
       "link": "",
       "metric": {
-        "comments": 30
+        "comments": 33
       },
-      "heat": 0.462,
+      "heat": 0.493,
       "publishedAt": "2026-12-17T10:35:00.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 10501,
+        "trend": 1422
+      },
+      "heat": 0.469,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "v2ex:1265604",
@@ -248,9 +265,9 @@
       "url": "https://www.v2ex.com/t/1265604",
       "link": "",
       "metric": {
-        "comments": 29
+        "comments": 30
       },
-      "heat": 0.446,
+      "heat": 0.448,
       "publishedAt": "2026-12-18T01:41:37.000Z"
     },
     {
@@ -264,8 +281,8 @@
       "url": "https://news.ycombinator.com/item?id=50935626",
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "metric": {
-        "up": 131,
-        "comments": 340
+        "up": 132,
+        "comments": 345
       },
       "heat": 0.429,
       "publishedAt": "2026-12-17T13:40:46.000Z"
@@ -281,10 +298,10 @@
       "url": "https://news.ycombinator.com/item?id=50938539",
       "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
       "metric": {
-        "up": 429,
-        "comments": 189
+        "up": 431,
+        "comments": 190
       },
-      "heat": 0.427,
+      "heat": 0.423,
       "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
@@ -298,10 +315,10 @@
       "url": "https://huggingface.co/papers/2612.29072",
       "link": "",
       "metric": {
-        "up": 31,
+        "up": 32,
         "comments": 1
       },
-      "heat": 0.409,
+      "heat": 0.422,
       "publishedAt": "2026-12-17T11:26:37.000Z"
     },
     {
@@ -316,27 +333,10 @@
       "link": "",
       "metric": {
         "stars": 571,
-        "total": 339982
+        "total": 339995
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-18T07:17:43.231Z"
-    },
-    {
-      "id": "hf:paper:2612.29238",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-      "titleZh": "WorldAtlas：面向世界模型构建的统一大规模基准测试",
-      "why": "研究人员提出了统一基准，旨在解决当前视频与世界模型生成任务评估标准不一致的问题。",
-      "url": "https://huggingface.co/papers/2612.29238",
-      "link": "",
-      "metric": {
-        "up": 30,
-        "comments": 1
-      },
-      "heat": 0.396,
-      "publishedAt": "2026-12-17T12:43:42.000Z"
+      "publishedAt": "2026-12-18T07:47:38.579Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -349,10 +349,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1017,
-        "trend": 955
+        "likes": 1034,
+        "trend": 971
       },
-      "heat": 0.315,
+      "heat": 0.32,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -368,7 +368,7 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.292,
+      "heat": 0.284,
       "publishedAt": "2026-12-16T09:12:58.000Z"
     },
     {
@@ -383,10 +383,10 @@
       "link": "",
       "metric": {
         "stars": 386,
-        "total": 2225
+        "total": 2234
       },
       "heat": 0.272,
-      "publishedAt": "2026-12-18T07:17:43.231Z"
+      "publishedAt": "2026-12-18T07:47:38.579Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -399,8 +399,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1105,
-        "trend": 817
+        "likes": 1109,
+        "trend": 820
       },
       "heat": 0.27,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -417,9 +417,9 @@
       "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
       "metric": {
         "up": 133,
-        "comments": 180
+        "comments": 181
       },
-      "heat": 0.261,
+      "heat": 0.258,
       "publishedAt": "2026-12-17T21:33:07.000Z"
     },
     {
@@ -435,24 +435,8 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.231,
+      "heat": 0.224,
       "publishedAt": "2026-12-18T02:11:33.000Z"
-    },
-    {
-      "id": "v2ex:1265635",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "分享一个最大化利用 ChatGPT（Codex）5 小时额度的小技巧",
-      "titleZh": "利用自动任务技巧最大化 ChatGPT 使用额度",
-      "why": "网友分享通过自动脚本触发轻量任务，实现ChatGPT额度无缝衔接循环的技巧。",
-      "url": "https://www.v2ex.com/t/1265635",
-      "link": "",
-      "metric": {
-        "comments": 14
-      },
-      "heat": 0.215,
-      "publishedAt": "2026-12-18T02:45:01.000Z"
     },
     {
       "id": "hf:paper:2612.25282",
@@ -470,6 +454,22 @@
       },
       "heat": 0.211,
       "publishedAt": "2026-12-15T13:31:32.000Z"
+    },
+    {
+      "id": "v2ex:1265635",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "分享一个最大化利用 ChatGPT（Codex）5 小时额度的小技巧",
+      "titleZh": "利用自动任务技巧最大化 ChatGPT 使用额度",
+      "why": "网友分享通过自动脚本触发轻量任务，实现ChatGPT额度无缝衔接循环的技巧。",
+      "url": "https://www.v2ex.com/t/1265635",
+      "link": "",
+      "metric": {
+        "comments": 14
+      },
+      "heat": 0.209,
+      "publishedAt": "2026-12-18T02:45:01.000Z"
     },
     {
       "id": "hf:paper:2612.27220",
@@ -500,27 +500,27 @@
       "link": "",
       "metric": {
         "stars": 265,
-        "total": 6191
+        "total": 6212
       },
       "heat": 0.187,
-      "publishedAt": "2026-12-18T07:17:43.231Z"
+      "publishedAt": "2026-12-18T07:47:38.579Z"
     },
     {
-      "id": "hf:paper:2612.26249",
+      "id": "hf:paper:2612.29132",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
-      "titleZh": "Lorikeet：全景摄影、感知与编辑的统一多模态模型",
-      "why": "研究者推出 Lorikeet 模型，旨在直接处理全景图像，解决传统拼接方案中的几何畸变问题。",
-      "url": "https://huggingface.co/papers/2612.26249",
+      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+      "titleZh": "Recurva：通过嵌套循环实现AI递归自我改进",
+      "why": "学术界探讨如何通过显式嵌套循环机制，让AI系统在执行任务的同时优化自身的改进逻辑。",
+      "url": "https://huggingface.co/papers/2612.29132",
       "link": "",
       "metric": {
         "up": 14,
-        "comments": 2
+        "comments": 1
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-16T04:52:04.000Z"
+      "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
       "id": "hn:50937919",
@@ -536,7 +536,7 @@
         "up": 307,
         "comments": 9
       },
-      "heat": 0.172,
+      "heat": 0.169,
       "publishedAt": "2026-12-17T16:05:10.000Z"
     },
     {
@@ -557,6 +557,23 @@
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
+      "id": "hf:paper:2612.29037",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+      "titleZh": "DirectAct：无需去噪即可直接预测动作的机器人模型方法",
+      "why": "研究提出一种新方法，通过直接预测动作块取代繁琐的去噪过程，提升机器人控制效率。",
+      "url": "https://huggingface.co/papers/2612.29037",
+      "link": "",
+      "metric": {
+        "up": 12,
+        "comments": 1
+      },
+      "heat": 0.158,
+      "publishedAt": "2026-12-17T11:11:43.000Z"
+    },
+    {
       "id": "hf:paper:2612.26425",
       "src": "hf",
       "source": "Hugging Face",
@@ -574,38 +591,21 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
-      "id": "hf:paper:2612.29132",
+      "id": "hf:paper:2612.29005",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-      "titleZh": "Recurva：通过嵌套循环实现AI递归自我改进",
-      "why": "学术界探讨如何通过显式嵌套循环机制，让AI系统在执行任务的同时优化自身的改进逻辑。",
-      "url": "https://huggingface.co/papers/2612.29132",
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "titleZh": "SubtleLens：通过非语言信号提升AI交互感知能力",
+      "why": "研究提出AI如何捕捉对话中的细微非语言特征，以改善人机交互体验。",
+      "url": "https://huggingface.co/papers/2612.29005",
       "link": "",
       "metric": {
         "up": 11,
         "comments": 1
       },
       "heat": 0.145,
-      "publishedAt": "2026-12-17T11:56:37.000Z"
-    },
-    {
-      "id": "hf:paper:2612.29037",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
-      "titleZh": "DirectAct：无需去噪即可直接预测动作的机器人模型方法",
-      "why": "研究提出一种新方法，通过直接预测动作块取代繁琐的去噪过程，提升机器人控制效率。",
-      "url": "https://huggingface.co/papers/2612.29037",
-      "link": "",
-      "metric": {
-        "up": 11,
-        "comments": 1
-      },
-      "heat": 0.145,
-      "publishedAt": "2026-12-17T11:11:43.000Z"
+      "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
       "id": "hn:50937281",
@@ -618,10 +618,10 @@
       "url": "https://news.ycombinator.com/item?id=50937281",
       "link": "https://twitter.com/MistralAI/status/2133584867233268201",
       "metric": {
-        "up": 131,
+        "up": 132,
         "comments": 26
       },
-      "heat": 0.097,
+      "heat": 0.096,
       "publishedAt": "2026-12-17T15:30:01.000Z"
     },
     {
@@ -637,7 +637,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.062,
+      "heat": 0.06,
       "publishedAt": "2026-12-18T04:13:44.000Z"
     },
     {
@@ -654,7 +654,7 @@
         "up": 83,
         "comments": 10
       },
-      "heat": 0.055,
+      "heat": 0.054,
       "publishedAt": "2026-12-17T17:56:25.000Z"
     },
     {
@@ -670,7 +670,7 @@
       "metric": {
         "comments": 3
       },
-      "heat": 0.046,
+      "heat": 0.045,
       "publishedAt": "2026-12-18T04:30:18.000Z"
     },
     {
@@ -684,10 +684,10 @@
       "url": "https://news.ycombinator.com/item?id=50943885",
       "link": "https://lukstei.com/dsh-plugins/",
       "metric": {
-        "up": 61,
-        "comments": 8
+        "up": 62,
+        "comments": 9
       },
-      "heat": 0.041,
+      "heat": 0.042,
       "publishedAt": "2026-12-17T22:30:17.000Z"
     }
   ],
