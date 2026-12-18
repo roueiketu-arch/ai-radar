@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T04:18:04.806Z",
+  "updatedAt": "2026-12-18T04:47:42.541Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 14
+      "count": 13
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 54
+      "count": 55
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50940325",
       "link": "https://mistral.ai/news/mistral-5/",
       "metric": {
-        "up": 1093,
-        "comments": 305
+        "up": 1116,
+        "comments": 307
       },
       "heat": 1,
       "publishedAt": "2026-12-17T18:33:57.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1419,
-        "total": 19337
+        "total": 19352
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T04:18:04.806Z"
+      "publishedAt": "2026-12-18T04:47:42.541Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3641,
-        "trend": 3010
+        "likes": 3648,
+        "trend": 3013
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1347,
-        "total": 351055
+        "total": 351081
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T04:18:04.806Z"
+      "publishedAt": "2026-12-18T04:47:42.541Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1265,
-        "total": 72706
+        "total": 72725
       },
       "heat": 0.891,
-      "publishedAt": "2026-12-18T04:18:04.806Z"
+      "publishedAt": "2026-12-18T04:47:42.541Z"
     },
     {
       "id": "github:openai/plugins",
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1248,
-        "total": 11424
+        "total": 11446
       },
       "heat": 0.879,
-      "publishedAt": "2026-12-18T04:18:04.806Z"
+      "publishedAt": "2026-12-18T04:47:42.541Z"
     },
     {
       "id": "hn:50933107",
@@ -149,9 +149,9 @@
       "link": "",
       "metric": {
         "up": 724,
-        "comments": 330
+        "comments": 331
       },
-      "heat": 0.813,
+      "heat": 0.801,
       "publishedAt": "2026-12-17T09:18:12.000Z"
     },
     {
@@ -168,7 +168,7 @@
         "up": 56,
         "comments": 2
       },
-      "heat": 0.744,
+      "heat": 0.743,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -182,10 +182,10 @@
       "url": "https://news.ycombinator.com/item?id=50938868",
       "link": "https://www.anthropic.com/conjectures",
       "metric": {
-        "up": 532,
-        "comments": 313
+        "up": 538,
+        "comments": 316
       },
-      "heat": 0.68,
+      "heat": 0.676,
       "publishedAt": "2026-12-17T17:05:34.000Z"
     },
     {
@@ -216,28 +216,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10467,
-        "trend": 1442
+        "likes": 10474,
+        "trend": 1443
       },
       "heat": 0.479,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hn:50938539",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "titleZh": "因疑似违规使用 Gemini，谷歌封禁整个 GCP 项目",
-      "why": "用户反馈因触犯 Gemini 使用条款导致 GCP 项目被强制停用，引发争议。",
-      "url": "https://news.ycombinator.com/item?id=50938539",
-      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "metric": {
-        "up": 419,
-        "comments": 187
-      },
-      "heat": 0.466,
-      "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
       "id": "hf:paper:2612.26709",
@@ -257,6 +240,23 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
+      "id": "hn:50938539",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "titleZh": "因疑似违规使用 Gemini，谷歌封禁整个 GCP 项目",
+      "why": "用户反馈因触犯 Gemini 使用条款导致 GCP 项目被强制停用，引发争议。",
+      "url": "https://news.ycombinator.com/item?id=50938539",
+      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "metric": {
+        "up": 421,
+        "comments": 187
+      },
+      "heat": 0.46,
+      "publishedAt": "2026-12-17T16:45:43.000Z"
+    },
+    {
       "id": "hn:50935626",
       "src": "hn",
       "source": "Hacker News",
@@ -267,10 +267,10 @@
       "url": "https://news.ycombinator.com/item?id=50935626",
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "metric": {
-        "up": 118,
-        "comments": 319
+        "up": 120,
+        "comments": 326
       },
-      "heat": 0.444,
+      "heat": 0.446,
       "publishedAt": "2026-12-17T13:40:46.000Z"
     },
     {
@@ -285,10 +285,10 @@
       "link": "",
       "metric": {
         "stars": 571,
-        "total": 339892
+        "total": 339904
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-18T04:18:04.806Z"
+      "publishedAt": "2026-12-18T04:47:42.541Z"
     },
     {
       "id": "v2ex:1265213",
@@ -317,9 +317,9 @@
       "url": "https://www.v2ex.com/t/1265530",
       "link": "",
       "metric": {
-        "comments": 25
+        "comments": 26
       },
-      "heat": 0.287,
+      "heat": 0.299,
       "publishedAt": "2026-12-17T10:35:00.000Z"
     },
     {
@@ -333,11 +333,44 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 913,
-        "trend": 854
+        "likes": 929,
+        "trend": 869
       },
-      "heat": 0.284,
+      "heat": 0.288,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "v2ex:1265604",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "chatgpt 把 codex 和 chat 合并之后，额度掉的飞快。应该是出现问题了",
+      "titleZh": "ChatGPT合并Codex后额度消耗异常",
+      "why": "用户反馈ChatGPT合并功能后，简单的代码审查导致额度消耗过快。",
+      "url": "https://www.v2ex.com/t/1265604",
+      "link": "",
+      "metric": {
+        "comments": 25
+      },
+      "heat": 0.287,
+      "publishedAt": "2026-12-18T01:41:37.000Z"
+    },
+    {
+      "id": "hf:paper:2612.27404",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+      "titleZh": "COOK-E：迈向人机协作的厨房长序列任务",
+      "why": "研究者探讨了具身智能模型在处理复杂厨房协作任务时的规划与交互能力。",
+      "url": "https://huggingface.co/papers/2612.27404",
+      "link": "",
+      "metric": {
+        "up": 21,
+        "comments": 1
+      },
+      "heat": 0.279,
+      "publishedAt": "2026-12-16T14:04:53.000Z"
     },
     {
       "id": "hn:50943084",
@@ -351,9 +384,9 @@
       "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
       "metric": {
         "up": 129,
-        "comments": 171
+        "comments": 176
       },
-      "heat": 0.277,
+      "heat": 0.278,
       "publishedAt": "2026-12-17T21:33:07.000Z"
     },
     {
@@ -368,10 +401,10 @@
       "link": "",
       "metric": {
         "stars": 386,
-        "total": 2192
+        "total": 2196
       },
       "heat": 0.272,
-      "publishedAt": "2026-12-18T04:18:04.806Z"
+      "publishedAt": "2026-12-18T04:47:42.541Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -384,27 +417,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1099,
+        "likes": 1100,
         "trend": 812
       },
-      "heat": 0.27,
+      "heat": 0.269,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "v2ex:1265604",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "chatgpt 把 codex 和 chat 合并之后，额度掉的飞快。应该是出现问题了",
-      "titleZh": "ChatGPT合并Codex后额度消耗异常",
-      "why": "用户反馈ChatGPT合并功能后，简单的代码审查导致额度消耗过快。",
-      "url": "https://www.v2ex.com/t/1265604",
-      "link": "",
-      "metric": {
-        "comments": 23
-      },
-      "heat": 0.264,
-      "publishedAt": "2026-12-18T01:41:37.000Z"
     },
     {
       "id": "v2ex:1265143",
@@ -423,23 +440,6 @@
       "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
-      "id": "hf:paper:2612.27404",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
-      "titleZh": "COOK-E：迈向人机协作的厨房长序列任务",
-      "why": "研究者探讨了具身智能模型在处理复杂厨房协作任务时的规划与交互能力。",
-      "url": "https://huggingface.co/papers/2612.27404",
-      "link": "",
-      "metric": {
-        "up": 18,
-        "comments": 1
-      },
-      "heat": 0.239,
-      "publishedAt": "2026-12-16T14:04:53.000Z"
-    },
-    {
       "id": "hf:paper:2612.26190",
       "src": "hf",
       "source": "Hugging Face",
@@ -450,10 +450,10 @@
       "url": "https://huggingface.co/papers/2612.26190",
       "link": "",
       "metric": {
-        "up": 18,
+        "up": 19,
         "comments": 4
       },
-      "heat": 0.239,
+      "heat": 0.252,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -465,23 +465,6 @@
       "titleZh": "解决视频生成中的视觉漂移：因果并行解码蒸馏法",
       "why": "学术界提出新方法提升自回归视频生成模型的质量，有效缓解长序列生成的视觉漂移问题。",
       "url": "https://huggingface.co/papers/2612.27215",
-      "link": "",
-      "metric": {
-        "up": 17,
-        "comments": 2
-      },
-      "heat": 0.226,
-      "publishedAt": "2026-12-15T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.26079",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
-      "titleZh": "Toy Challenge：评估视觉智能体的基础物理交互能力",
-      "why": "研究指出当前视觉模型虽擅长数学代码，但在基础物理交互能力上仍远落后于人类。",
-      "url": "https://huggingface.co/papers/2612.26079",
       "link": "",
       "metric": {
         "up": 17,
@@ -517,10 +500,10 @@
       "url": "https://huggingface.co/papers/2612.25282",
       "link": "",
       "metric": {
-        "up": 15,
+        "up": 16,
         "comments": 2
       },
-      "heat": 0.199,
+      "heat": 0.212,
       "publishedAt": "2026-12-15T13:31:32.000Z"
     },
     {
@@ -554,7 +537,7 @@
         "up": 307,
         "comments": 9
       },
-      "heat": 0.191,
+      "heat": 0.188,
       "publishedAt": "2026-12-17T16:05:10.000Z"
     },
     {
@@ -569,10 +552,10 @@
       "link": "",
       "metric": {
         "stars": 265,
-        "total": 6100
+        "total": 6113
       },
       "heat": 0.187,
-      "publishedAt": "2026-12-18T04:18:04.806Z"
+      "publishedAt": "2026-12-18T04:47:42.541Z"
     },
     {
       "id": "hf:paper:2612.26249",
@@ -635,10 +618,10 @@
       "url": "https://news.ycombinator.com/item?id=50937281",
       "link": "https://twitter.com/MistralAI/status/2133584867233268201",
       "metric": {
-        "up": 130,
+        "up": 131,
         "comments": 26
       },
-      "heat": 0.107,
+      "heat": 0.106,
       "publishedAt": "2026-12-17T15:30:01.000Z"
     },
     {
@@ -671,7 +654,7 @@
         "up": 82,
         "comments": 10
       },
-      "heat": 0.06,
+      "heat": 0.059,
       "publishedAt": "2026-12-17T17:56:25.000Z"
     },
     {
@@ -685,11 +668,28 @@
       "url": "https://news.ycombinator.com/item?id=50943885",
       "link": "https://lukstei.com/dsh-plugins/",
       "metric": {
-        "up": 54,
+        "up": 55,
         "comments": 7
       },
       "heat": 0.04,
       "publishedAt": "2026-12-17T22:30:17.000Z"
+    },
+    {
+      "id": "hn:50938821",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Shrinking Half-Life of an Inference Advantage",
+      "titleZh": "AI模型推理优势的窗口期为何不断缩短？",
+      "why": "探讨AI技术迭代极快，模型推理带来的竞争优势如何迅速被行业追平。",
+      "url": "https://news.ycombinator.com/item?id=50938821",
+      "link": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+      "metric": {
+        "up": 55,
+        "comments": 6
+      },
+      "heat": 0.039,
+      "publishedAt": "2026-12-17T17:02:18.000Z"
     }
   ],
   "homeCount": 5
