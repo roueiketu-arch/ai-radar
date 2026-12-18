@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:18:01.689Z",
+  "updatedAt": "2026-12-18T02:47:47.847Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 24
+      "count": 25
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50940325",
       "link": "https://mistral.ai/news/mistral-5/",
       "metric": {
-        "up": 990,
-        "comments": 269
+        "up": 1019,
+        "comments": 276
       },
       "heat": 1,
       "publishedAt": "2026-12-17T18:33:57.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1419,
-        "total": 19239
+        "total": 19263
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T02:18:01.689Z"
+      "publishedAt": "2026-12-18T02:47:47.847Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3614,
-        "trend": 2990
+        "likes": 3622,
+        "trend": 2994
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,27 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1347,
-        "total": 350932
+        "total": 350967
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T02:18:01.689Z"
-    },
-    {
-      "id": "hn:50933107",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "titleZh": "Claude Opus 5.5 针对华为 GPU 咨询触发安全拦截",
-      "why": "用户询问如何利用华为 Atlas 显卡运行本地模型时，被模型判定为违反安全策略。",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "link": "",
-      "metric": {
-        "up": 713,
-        "comments": 326
-      },
-      "heat": 0.893,
-      "publishedAt": "2026-12-17T09:18:12.000Z"
+      "publishedAt": "2026-12-18T02:47:47.847Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -132,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1265,
-        "total": 72592
+        "total": 72613
       },
       "heat": 0.891,
-      "publishedAt": "2026-12-18T02:18:01.689Z"
+      "publishedAt": "2026-12-18T02:47:47.847Z"
     },
     {
       "id": "github:openai/plugins",
@@ -149,10 +132,27 @@
       "link": "",
       "metric": {
         "stars": 1248,
-        "total": 11319
+        "total": 11341
       },
       "heat": 0.879,
-      "publishedAt": "2026-12-18T02:18:01.689Z"
+      "publishedAt": "2026-12-18T02:47:47.847Z"
+    },
+    {
+      "id": "hn:50933107",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+      "titleZh": "Claude Opus 5.5 针对华为 GPU 咨询触发安全拦截",
+      "why": "用户询问如何利用华为 Atlas 显卡运行本地模型时，被模型判定为违反安全策略。",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "link": "",
+      "metric": {
+        "up": 716,
+        "comments": 327
+      },
+      "heat": 0.872,
+      "publishedAt": "2026-12-17T09:18:12.000Z"
     },
     {
       "id": "v2ex:1265380",
@@ -165,9 +165,9 @@
       "url": "https://www.v2ex.com/t/1265380",
       "link": "",
       "metric": {
-        "comments": 57
+        "comments": 58
       },
-      "heat": 0.857,
+      "heat": 0.869,
       "publishedAt": "2026-12-17T02:49:42.000Z"
     },
     {
@@ -184,7 +184,7 @@
         "up": 55,
         "comments": 2
       },
-      "heat": 0.736,
+      "heat": 0.735,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -198,10 +198,10 @@
       "url": "https://news.ycombinator.com/item?id=50938868",
       "link": "https://www.anthropic.com/conjectures",
       "metric": {
-        "up": 496,
-        "comments": 290
+        "up": 505,
+        "comments": 295
       },
-      "heat": 0.704,
+      "heat": 0.697,
       "publishedAt": "2026-12-17T17:05:34.000Z"
     },
     {
@@ -218,7 +218,7 @@
         "up": 42,
         "comments": 3
       },
-      "heat": 0.562,
+      "heat": 0.561,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -232,10 +232,10 @@
       "url": "https://news.ycombinator.com/item?id=50938539",
       "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
       "metric": {
-        "up": 406,
+        "up": 410,
         "comments": 186
       },
-      "heat": 0.509,
+      "heat": 0.498,
       "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
@@ -249,10 +249,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10445,
-        "trend": 1459
+        "likes": 10451,
+        "trend": 1453
       },
-      "heat": 0.488,
+      "heat": 0.485,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -266,10 +266,10 @@
       "url": "https://news.ycombinator.com/item?id=50935626",
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "metric": {
-        "up": 111,
-        "comments": 303
+        "up": 113,
+        "comments": 309
       },
-      "heat": 0.469,
+      "heat": 0.465,
       "publishedAt": "2026-12-17T13:40:46.000Z"
     },
     {
@@ -286,7 +286,7 @@
         "up": 34,
         "comments": 2
       },
-      "heat": 0.455,
+      "heat": 0.454,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -317,10 +317,10 @@
       "link": "",
       "metric": {
         "stars": 571,
-        "total": 339833
+        "total": 339847
       },
       "heat": 0.402,
-      "publishedAt": "2026-12-18T02:18:01.689Z"
+      "publishedAt": "2026-12-18T02:47:47.847Z"
     },
     {
       "id": "hn:50943084",
@@ -333,11 +333,27 @@
       "url": "https://news.ycombinator.com/item?id=50943084",
       "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
       "metric": {
-        "up": 127,
-        "comments": 167
+        "up": 128,
+        "comments": 170
       },
-      "heat": 0.302,
+      "heat": 0.298,
       "publishedAt": "2026-12-17T21:33:07.000Z"
+    },
+    {
+      "id": "v2ex:1265503",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "ChatGPT 怎么感觉没有我想象中的那么好？还是我使用方式不对？",
+      "titleZh": "ChatGPT 写代码效果不理想？可能是 Prompt 约束不足",
+      "why": "网友反馈在使用 ChatGPT 开发项目时代码质量不佳，引发关于如何优化 AI 编码引导的讨论。",
+      "url": "https://www.v2ex.com/t/1265503",
+      "link": "",
+      "metric": {
+        "comments": 23
+      },
+      "heat": 0.274,
+      "publishedAt": "2026-12-17T08:47:33.000Z"
     },
     {
       "id": "github:zaneris/passenger",
@@ -351,10 +367,10 @@
       "link": "",
       "metric": {
         "stars": 386,
-        "total": 2168
+        "total": 2174
       },
       "heat": 0.272,
-      "publishedAt": "2026-12-18T02:18:01.689Z"
+      "publishedAt": "2026-12-18T02:47:47.847Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -367,8 +383,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1095,
-        "trend": 808
+        "likes": 1096,
+        "trend": 809
       },
       "heat": 0.27,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -384,10 +400,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 845,
-        "trend": 788
+        "likes": 860,
+        "trend": 802
       },
-      "heat": 0.264,
+      "heat": 0.268,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -423,22 +439,6 @@
       "publishedAt": "2026-12-17T10:35:00.000Z"
     },
     {
-      "id": "v2ex:1265503",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "ChatGPT 怎么感觉没有我想象中的那么好？还是我使用方式不对？",
-      "titleZh": "ChatGPT 写代码效果不理想？可能是 Prompt 约束不足",
-      "why": "网友反馈在使用 ChatGPT 开发项目时代码质量不佳，引发关于如何优化 AI 编码引导的讨论。",
-      "url": "https://www.v2ex.com/t/1265503",
-      "link": "",
-      "metric": {
-        "comments": 21
-      },
-      "heat": 0.25,
-      "publishedAt": "2026-12-17T08:47:33.000Z"
-    },
-    {
       "id": "hf:paper:2612.26190",
       "src": "hf",
       "source": "Hugging Face",
@@ -452,7 +452,7 @@
         "up": 18,
         "comments": 4
       },
-      "heat": 0.241,
+      "heat": 0.24,
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
@@ -519,7 +519,7 @@
         "up": 307,
         "comments": 9
       },
-      "heat": 0.213,
+      "heat": 0.207,
       "publishedAt": "2026-12-17T16:05:10.000Z"
     },
     {
@@ -536,8 +536,24 @@
         "up": 15,
         "comments": 2
       },
-      "heat": 0.201,
+      "heat": 0.2,
       "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1265604",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "chatgpt 把 codex 和 chat 合并之后，额度掉的飞快。应该是出现问题了",
+      "titleZh": "ChatGPT合并Codex后额度消耗异常",
+      "why": "用户反馈ChatGPT合并功能后，简单的代码审查导致额度消耗过快。",
+      "url": "https://www.v2ex.com/t/1265604",
+      "link": "",
+      "metric": {
+        "comments": 16
+      },
+      "heat": 0.19,
+      "publishedAt": "2026-12-18T01:41:37.000Z"
     },
     {
       "id": "github:google-gemini/gemini-skills",
@@ -551,10 +567,10 @@
       "link": "",
       "metric": {
         "stars": 265,
-        "total": 6017
+        "total": 6037
       },
       "heat": 0.187,
-      "publishedAt": "2026-12-18T02:18:01.689Z"
+      "publishedAt": "2026-12-18T02:47:47.847Z"
     },
     {
       "id": "hf:paper:2612.26249",
@@ -620,7 +636,7 @@
         "likes": 696,
         "trend": 480
       },
-      "heat": 0.161,
+      "heat": 0.16,
       "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
@@ -635,9 +651,9 @@
       "link": "",
       "metric": {
         "likes": 1362,
-        "trend": 406
+        "trend": 401
       },
-      "heat": 0.136,
+      "heat": 0.134,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -654,24 +670,8 @@
         "up": 129,
         "comments": 26
       },
-      "heat": 0.118,
+      "heat": 0.115,
       "publishedAt": "2026-12-17T15:30:01.000Z"
-    },
-    {
-      "id": "v2ex:1265604",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "chatgpt 把 codex 和 chat 合并之后，额度掉的飞快。应该是出现问题了",
-      "titleZh": "ChatGPT合并Codex后额度消耗异常",
-      "why": "用户反馈ChatGPT合并功能后，简单的代码审查导致额度消耗过快。",
-      "url": "https://www.v2ex.com/t/1265604",
-      "link": "",
-      "metric": {
-        "comments": 9
-      },
-      "heat": 0.107,
-      "publishedAt": "2026-12-18T01:41:37.000Z"
     },
     {
       "id": "hn:50939643",
@@ -687,7 +687,7 @@
         "up": 81,
         "comments": 10
       },
-      "heat": 0.066,
+      "heat": 0.064,
       "publishedAt": "2026-12-17T17:56:25.000Z"
     }
   ],
