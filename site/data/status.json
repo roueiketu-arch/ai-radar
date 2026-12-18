@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:47:45.370Z",
+  "updatedAt": "2026-12-18T20:17:42.736Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
@@ -61,19 +61,25 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-18T19:47:45.370Z"
+      "fetchedAt": "2026-12-18T20:17:42.736Z"
     },
     "Google": {
       "name": "Google（Gemini）",
       "page": "https://aistudio.google.com/status",
       "items": [],
       "filtered": true,
-      "fetchedAt": "2026-12-18T19:47:45.370Z"
+      "fetchedAt": "2026-12-18T20:17:42.736Z"
     },
     "OpenAI": {
       "name": "OpenAI 状态页",
       "page": "https://status.openai.com",
       "items": [
+        {
+          "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+          "url": "https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD",
+          "publishedAt": "2026-12-18T20:09:31.000Z",
+          "resolved": false
+        },
         {
           "title": "Elevated errors across ChatGPT plans (Plus, Pro, Business, Team)",
           "url": "https://status.openai.com/incidents/01MA4ZBEKATQ731FN6HPE08YQ9",
@@ -238,7 +244,7 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-18T19:47:45.370Z"
+      "fetchedAt": "2026-12-18T20:17:42.736Z"
     }
   }
 }

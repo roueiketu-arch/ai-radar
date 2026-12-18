@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "status:a1f3d37f1560",
+      "source": "status-openai",
+      "sourceName": "OpenAI 状态页",
+      "vendor": "OpenAI",
+      "category": "status",
+      "title": "OpenAI 服务出现故障",
+      "summary": "OpenAI 官方状态页显示，Codex reviews、ChatGPT Automations 以及 API webhooks 目前出现服务异常。该问题正处于处理中状态，可能影响相关功能的正常调用，用户需关注后续状态更新。",
+      "originalTitle": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
+      "url": "https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD",
+      "publishedAt": "2026-12-18T20:09:31.000Z",
+      "importance": 2,
+      "community": false
+    },
+    {
       "id": "google-dev-blog:622e0c850c2c",
       "source": "google-dev-blog",
       "sourceName": "Google Developers Blog",
@@ -43,6 +57,21 @@
       "publishedAt": "2026-12-18T16:21:52.000Z",
       "importance": 2,
       "community": false
+    },
+    {
+      "id": "google-ai-blog:2311d667b147",
+      "source": "google-ai-blog",
+      "sourceName": "Google AI Blog",
+      "vendor": "Google",
+      "category": "model",
+      "title": "Google 发布多款 Gemini 系列新模型",
+      "summary": "Google 在 2026 年度回顾中公布了多款新模型，包括主打速度与效率的 Gemini Helium，以及用于网络安全防御的 Gemini Titanium。此外，Gemini Robotics 2.5 也在本体智能方面取得了进展。这些模型旨在针对特定任务优化性能、成本与安全，部分已向合作伙伴开放。",
+      "originalTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "importance": 4,
+      "community": false,
+      "dd": 1
     },
     {
       "id": "status:067e37d4c578",
@@ -5092,9 +5121,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-18T18:18:05.313Z",
+  "updatedAt": "2026-12-18T20:17:42.736Z",
   "schema": 2,
   "since": "2026-10-19T16:00:00.000Z",
   "days": 60,
-  "total": 1040
+  "total": 1042
 }
