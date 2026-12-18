@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T10:17:42.807Z",
+  "updatedAt": "2026-12-18T10:47:43.305Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 15
+      "count": 16
     },
     "v2ex": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "github": {
       "ok": true,
-      "count": 7
+      "count": 9
     },
     "hf": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50940325",
       "link": "https://mistral.ai/news/mistral-5/",
       "metric": {
-        "up": 1371,
-        "comments": 343
+        "up": 1388,
+        "comments": 347
       },
       "heat": 1,
       "publishedAt": "2026-12-17T18:33:57.000Z"
@@ -47,44 +47,10 @@
       "url": "https://www.v2ex.com/t/1265602",
       "link": "",
       "metric": {
-        "comments": 54
+        "comments": 58
       },
       "heat": 1,
       "publishedAt": "2026-12-18T01:34:13.000Z"
-    },
-    {
-      "id": "github:bittersecurity/decepticon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "BitterSecurity/Decepticon：Autonomous Hacking Agent for Red Team",
-      "titleZh": "Decepticon：红队自动渗透测试 AI Agent",
-      "why": "该项目通过 AI 代理实现自动化的漏洞扫描和渗透测试，引发安全社区关注。",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "link": "",
-      "metric": {
-        "stars": 1419,
-        "total": 19587
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-18T10:17:42.807Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
-      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 3713,
-        "trend": 3056
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -98,10 +64,27 @@
       "link": "",
       "metric": {
         "stars": 1347,
-        "total": 351375
+        "total": 351394
       },
-      "heat": 0.949,
-      "publishedAt": "2026-12-18T10:17:42.807Z"
+      "heat": 1,
+      "publishedAt": "2026-12-18T10:47:43.305Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
+      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 3718,
+        "trend": 3061
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -115,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1265,
-        "total": 72999
+        "total": 73027
       },
-      "heat": 0.891,
-      "publishedAt": "2026-12-18T10:17:42.807Z"
+      "heat": 0.939,
+      "publishedAt": "2026-12-18T10:47:43.305Z"
     },
     {
       "id": "github:openai/plugins",
@@ -132,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1248,
-        "total": 11738
+        "total": 11760
       },
-      "heat": 0.879,
-      "publishedAt": "2026-12-18T10:17:42.807Z"
+      "heat": 0.927,
+      "publishedAt": "2026-12-18T10:47:43.305Z"
     },
     {
       "id": "hf:paper:2612.29238",
@@ -148,10 +131,10 @@
       "url": "https://huggingface.co/papers/2612.29238",
       "link": "",
       "metric": {
-        "up": 49,
+        "up": 50,
         "comments": 1
       },
-      "heat": 0.641,
+      "heat": 0.653,
       "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
@@ -165,11 +148,28 @@
       "url": "https://news.ycombinator.com/item?id=50938868",
       "link": "https://www.anthropic.com/conjectures",
       "metric": {
-        "up": 594,
+        "up": 599,
         "comments": 353
       },
-      "heat": 0.632,
+      "heat": 0.627,
       "publishedAt": "2026-12-17T17:05:34.000Z"
+    },
+    {
+      "id": "github:leonxlnx/cinetic",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Leonxlnx/cinetic：Cinematic launch films and motion design from code, directed by your coding agent.",
+      "titleZh": "Cinetic：由 AI Agent 驱动的代码生成电影感视频工具",
+      "why": "该工具能通过代码编写实现电影级的发布视频与动效设计。",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "link": "",
+      "metric": {
+        "stars": 812,
+        "total": 3227
+      },
+      "heat": 0.603,
+      "publishedAt": "2026-12-18T10:47:43.305Z"
     },
     {
       "id": "hf:paper:2612.27404",
@@ -185,7 +185,7 @@
         "up": 44,
         "comments": 2
       },
-      "heat": 0.576,
+      "heat": 0.575,
       "publishedAt": "2026-12-16T14:04:53.000Z"
     },
     {
@@ -201,7 +201,7 @@
       "metric": {
         "comments": 35
       },
-      "heat": 0.507,
+      "heat": 0.479,
       "publishedAt": "2026-12-18T01:41:37.000Z"
     },
     {
@@ -215,10 +215,10 @@
       "url": "https://huggingface.co/papers/2612.29072",
       "link": "",
       "metric": {
-        "up": 35,
+        "up": 36,
         "comments": 2
       },
-      "heat": 0.458,
+      "heat": 0.47,
       "publishedAt": "2026-12-17T11:26:37.000Z"
     },
     {
@@ -232,28 +232,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10523,
-        "trend": 1398
+        "likes": 10528,
+        "trend": 1393
       },
-      "heat": 0.457,
+      "heat": 0.455,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hn:50935626",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "titleZh": "如果AI取代了人类所有工作，大家每天该做什么？",
-      "why": "AI对就业市场的潜在冲击引发了关于人类未来生活与意义的深入讨论。",
-      "url": "https://news.ycombinator.com/item?id=50935626",
-      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "metric": {
-        "up": 137,
-        "comments": 365
-      },
-      "heat": 0.421,
-      "publishedAt": "2026-12-17T13:40:46.000Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -267,10 +250,27 @@
       "link": "",
       "metric": {
         "stars": 571,
-        "total": 340068
+        "total": 340088
       },
-      "heat": 0.402,
-      "publishedAt": "2026-12-18T10:17:42.807Z"
+      "heat": 0.424,
+      "publishedAt": "2026-12-18T10:47:43.305Z"
+    },
+    {
+      "id": "hn:50935626",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "titleZh": "如果AI取代了人类所有工作，大家每天该做什么？",
+      "why": "AI对就业市场的潜在冲击引发了关于人类未来生活与意义的深入讨论。",
+      "url": "https://news.ycombinator.com/item?id=50935626",
+      "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "metric": {
+        "up": 138,
+        "comments": 368
+      },
+      "heat": 0.42,
+      "publishedAt": "2026-12-17T13:40:46.000Z"
     },
     {
       "id": "hn:50938539",
@@ -286,25 +286,8 @@
         "up": 439,
         "comments": 191
       },
-      "heat": 0.399,
+      "heat": 0.394,
       "publishedAt": "2026-12-17T16:45:43.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
-      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 1130,
-        "trend": 1056
-      },
-      "heat": 0.346,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -317,11 +300,28 @@
       "url": "https://huggingface.co/papers/2612.29160",
       "link": "",
       "metric": {
-        "up": 23,
+        "up": 30,
         "comments": 1
       },
-      "heat": 0.301,
+      "heat": 0.392,
       "publishedAt": "2026-12-17T12:08:15.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
+      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 1147,
+        "trend": 1071
+      },
+      "heat": 0.35,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hf:paper:2612.29132",
@@ -334,28 +334,11 @@
       "url": "https://huggingface.co/papers/2612.29132",
       "link": "",
       "metric": {
-        "up": 21,
+        "up": 23,
         "comments": 1
       },
-      "heat": 0.275,
+      "heat": 0.301,
       "publishedAt": "2026-12-17T11:56:37.000Z"
-    },
-    {
-      "id": "github:zaneris/passenger",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Zaneris/passenger：A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "titleZh": "Passenger：集成MCP服务器的开源C#开发环境",
-      "why": "这款跨平台IDE内置了MCP服务器，为编码智能体提供了更好的交互支持。",
-      "url": "https://github.com/Zaneris/passenger",
-      "link": "",
-      "metric": {
-        "stars": 386,
-        "total": 2265
-      },
-      "heat": 0.272,
-      "publishedAt": "2026-12-18T10:17:42.807Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -368,11 +351,45 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1115,
-        "trend": 826
+        "likes": 1116,
+        "trend": 827
       },
       "heat": 0.27,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hn:50943084",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI companies said the quiet part out loud",
+      "titleZh": "AI 公司公开讨论行业内幕",
+      "why": "网友热议 AI 企业逐渐公开其发展背后的真实意图与行业隐秘规则。",
+      "url": "https://news.ycombinator.com/item?id=50943084",
+      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "metric": {
+        "up": 134,
+        "comments": 187
+      },
+      "heat": 0.244,
+      "publishedAt": "2026-12-17T21:33:07.000Z"
+    },
+    {
+      "id": "hf:paper:2612.29005",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "titleZh": "SubtleLens：通过非语言信号提升AI交互感知能力",
+      "why": "研究提出AI如何捕捉对话中的细微非语言特征，以改善人机交互体验。",
+      "url": "https://huggingface.co/papers/2612.29005",
+      "link": "",
+      "metric": {
+        "up": 18,
+        "comments": 1
+      },
+      "heat": 0.235,
+      "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
       "id": "v2ex:1265635",
@@ -387,42 +404,8 @@
       "metric": {
         "comments": 17
       },
-      "heat": 0.246,
+      "heat": 0.233,
       "publishedAt": "2026-12-18T02:45:01.000Z"
-    },
-    {
-      "id": "hn:50943084",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI companies said the quiet part out loud",
-      "titleZh": "AI 公司公开讨论行业内幕",
-      "why": "网友热议 AI 企业逐渐公开其发展背后的真实意图与行业隐秘规则。",
-      "url": "https://news.ycombinator.com/item?id=50943084",
-      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "metric": {
-        "up": 134,
-        "comments": 185
-      },
-      "heat": 0.245,
-      "publishedAt": "2026-12-17T21:33:07.000Z"
-    },
-    {
-      "id": "hf:paper:2612.29005",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
-      "titleZh": "SubtleLens：通过非语言信号提升AI交互感知能力",
-      "why": "研究提出AI如何捕捉对话中的细微非语言特征，以改善人机交互体验。",
-      "url": "https://huggingface.co/papers/2612.29005",
-      "link": "",
-      "metric": {
-        "up": 17,
-        "comments": 1
-      },
-      "heat": 0.223,
-      "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
       "id": "hf:paper:2612.28590",
@@ -438,24 +421,8 @@
         "up": 17,
         "comments": 2
       },
-      "heat": 0.223,
+      "heat": 0.222,
       "publishedAt": "2026-12-17T08:00:36.000Z"
-    },
-    {
-      "id": "v2ex:1265617",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "你们的 gpt 重置了吗",
-      "titleZh": "ChatGPT Plus 额度重置了吗？",
-      "why": "用户在讨论 ChatGPT 账号额度重置的时间点及后续使用情况。",
-      "url": "https://www.v2ex.com/t/1265617",
-      "link": "",
-      "metric": {
-        "comments": 15
-      },
-      "heat": 0.217,
-      "publishedAt": "2026-12-18T02:11:33.000Z"
     },
     {
       "id": "hf:paper:2612.25282",
@@ -475,6 +442,22 @@
       "publishedAt": "2026-12-15T13:31:32.000Z"
     },
     {
+      "id": "v2ex:1265617",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "你们的 gpt 重置了吗",
+      "titleZh": "ChatGPT Plus 额度重置了吗？",
+      "why": "用户在讨论 ChatGPT 账号额度重置的时间点及后续使用情况。",
+      "url": "https://www.v2ex.com/t/1265617",
+      "link": "",
+      "metric": {
+        "comments": 15
+      },
+      "heat": 0.205,
+      "publishedAt": "2026-12-18T02:11:33.000Z"
+    },
+    {
       "id": "github:google-gemini/gemini-skills",
       "src": "github",
       "source": "GitHub 趋势",
@@ -486,10 +469,10 @@
       "link": "",
       "metric": {
         "stars": 265,
-        "total": 6284
+        "total": 6302
       },
-      "heat": 0.187,
-      "publishedAt": "2026-12-18T10:17:42.807Z"
+      "heat": 0.197,
+      "publishedAt": "2026-12-18T10:47:43.305Z"
     },
     {
       "id": "hf:paper:2612.29037",
@@ -509,21 +492,38 @@
       "publishedAt": "2026-12-17T11:11:43.000Z"
     },
     {
-      "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
+      "id": "hf:paper:2612.26210",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "model",
-      "title": "ukisai/Swift-Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "Swift-Qwen4-35B-A3B 模型",
-      "why": "基于 Qwen 架构构建的多模态语言模型。",
-      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "kind": "paper",
+      "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+      "titleZh": "SceneCompiler：提升视频空间推理的 Token 使用效率",
+      "why": "该研究旨在解决视频推理中处理过多帧导致 Token 消耗过大的难题。",
+      "url": "https://huggingface.co/papers/2612.26210",
       "link": "",
       "metric": {
-        "likes": 702,
-        "trend": 486
+        "up": 13,
+        "comments": 1
       },
-      "heat": 0.159,
-      "publishedAt": "2026-12-07T18:55:29.000Z"
+      "heat": 0.17,
+      "publishedAt": "2026-12-16T04:25:33.000Z"
+    },
+    {
+      "id": "hf:paper:2612.25928",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+      "titleZh": "Codar-Bio-Bench：生物信息学领域的 AI 智能体基准",
+      "why": "针对生物科研场景，提出了一种评估 AI 智能体在开放式研究任务中表现的方法。",
+      "url": "https://huggingface.co/papers/2612.25928",
+      "link": "",
+      "metric": {
+        "up": 13,
+        "comments": 1
+      },
+      "heat": 0.17,
+      "publishedAt": "2026-12-16T00:24:25.000Z"
     },
     {
       "id": "hn:50937919",
@@ -539,7 +539,7 @@
         "up": 308,
         "comments": 9
       },
-      "heat": 0.158,
+      "heat": 0.157,
       "publishedAt": "2026-12-17T16:05:10.000Z"
     },
     {
@@ -555,8 +555,25 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.116,
+      "heat": 0.11,
       "publishedAt": "2026-12-18T07:36:02.000Z"
+    },
+    {
+      "id": "github:unitycatalog/unitycatalog",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "unitycatalog/unitycatalog：Open, Multi-modal Catalog for Data & AI",
+      "titleZh": "Unity Catalog：开源的多模态数据与 AI 目录系统",
+      "why": "为数据和 AI 模型提供统一的开源管理平台，受到开发者关注。",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "link": "",
+      "metric": {
+        "stars": 137,
+        "total": 3783
+      },
+      "heat": 0.102,
+      "publishedAt": "2026-12-18T10:47:43.305Z"
     },
     {
       "id": "hn:50937281",
@@ -572,8 +589,25 @@
         "up": 134,
         "comments": 26
       },
-      "heat": 0.09,
+      "heat": 0.089,
       "publishedAt": "2026-12-17T15:30:01.000Z"
+    },
+    {
+      "id": "hn:50948271",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "titleZh": "机器学习学生现在还应该学什么？",
+      "why": "AI时代背景下，针对机器学习入门者该侧重理论还是工程实践的热议。",
+      "url": "https://news.ycombinator.com/item?id=50948271",
+      "link": "https://arxiv.org/abs/2612.28743",
+      "metric": {
+        "up": 44,
+        "comments": 40
+      },
+      "heat": 0.06,
+      "publishedAt": "2026-12-18T07:55:04.000Z"
     },
     {
       "id": "v2ex:1265673",
@@ -588,7 +622,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.058,
+      "heat": 0.055,
       "publishedAt": "2026-12-18T04:30:18.000Z"
     },
     {
@@ -604,7 +638,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.058,
+      "heat": 0.055,
       "publishedAt": "2026-12-18T04:13:44.000Z"
     },
     {
@@ -620,7 +654,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.058,
+      "heat": 0.055,
       "publishedAt": "2026-12-18T03:31:07.000Z"
     },
     {
@@ -636,59 +670,24 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.058,
+      "heat": 0.055,
       "publishedAt": "2026-12-18T07:52:54.000Z"
     },
     {
-      "id": "hn:50946994",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1265757",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "titleZh": "Relic-Y2K：知识截止于1999年的复古风AI模型",
-      "why": "网友热议这款完全基于1999年前数据训练的模型，旨在提供独特的千禧年前夕知识视角。",
-      "url": "https://news.ycombinator.com/item?id=50946994",
-      "link": "https://www.gr.inc/releases/relic",
+      "title": "deepseek 炸了，何意谓？",
+      "titleZh": "DeepSeek 服务疑似出现大规模中断",
+      "why": "用户反馈 DeepSeek 服务无法正常访问，引发对服务器稳定性的讨论。",
+      "url": "https://www.v2ex.com/t/1265757",
+      "link": "",
       "metric": {
-        "up": 58,
-        "comments": 24
+        "comments": 4
       },
-      "heat": 0.052,
-      "publishedAt": "2026-12-18T04:32:10.000Z"
-    },
-    {
-      "id": "hn:50939643",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Mistral 5 Flash",
-      "titleZh": "Mistral 5 Flash 模型发布引发讨论",
-      "why": "社区关注 Mistral 5 Flash 的推理速度及在边缘设备上的应用潜力。",
-      "url": "https://news.ycombinator.com/item?id=50939643",
-      "link": "https://docs.mistral.ai/models/mistral-5-flash",
-      "metric": {
-        "up": 83,
-        "comments": 10
-      },
-      "heat": 0.05,
-      "publishedAt": "2026-12-17T17:56:25.000Z"
-    },
-    {
-      "id": "hn:50943885",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "titleZh": "开发者为 DeepSeek 开发的多种插件合集",
-      "why": "开发者分享了 Kanban、Sidecar 等插件，旨在优化 DeepSeek 的工作流应用。",
-      "url": "https://news.ycombinator.com/item?id=50943885",
-      "link": "https://lukstei.com/dsh-plugins/",
-      "metric": {
-        "up": 66,
-        "comments": 12
-      },
-      "heat": 0.044,
-      "publishedAt": "2026-12-17T22:30:17.000Z"
+      "heat": 0.055,
+      "publishedAt": "2026-12-18T09:15:40.000Z"
     }
   ],
   "homeCount": 5
