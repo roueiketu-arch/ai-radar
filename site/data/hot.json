@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:17:53.789Z",
+  "updatedAt": "2026-12-18T00:43:05.901Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 24
+      "count": 23
     },
     "github": {
       "ok": true,
@@ -30,44 +30,27 @@
       "url": "https://news.ycombinator.com/item?id=50940325",
       "link": "https://mistral.ai/news/mistral-5/",
       "metric": {
-        "up": 869,
-        "comments": 235
+        "up": 893,
+        "comments": 243
       },
       "heat": 1,
       "publishedAt": "2026-12-17T18:33:57.000Z"
     },
     {
-      "id": "hn:50933107",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "titleZh": "Claude Opus 5.5 针对华为 GPU 咨询触发安全拦截",
-      "why": "用户询问如何利用华为 Atlas 显卡运行本地模型时，被模型判定为违反安全策略。",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "link": "",
-      "metric": {
-        "up": 695,
-        "comments": 322
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-17T09:18:12.000Z"
-    },
-    {
-      "id": "v2ex:1265332",
+      "id": "v2ex:1265454",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "chatgpt 的 plus 用户今早重置了",
-      "titleZh": "ChatGPT Plus 用户额度重置",
-      "why": "用户反馈 ChatGPT Plus 账号额度在今早出现重置情况。",
-      "url": "https://www.v2ex.com/t/1265332",
+      "title": "全民 AI 时代，为什么大厂反而裁员少了？",
+      "titleZh": "大厂AI时代裁员现象讨论",
+      "why": "网友探讨在大模型浪潮下，为何互联网大厂近期裁员规模有所减少。",
+      "url": "https://www.v2ex.com/t/1265454",
       "link": "",
       "metric": {
-        "comments": 82
+        "comments": 65
       },
       "heat": 1,
-      "publishedAt": "2026-12-17T00:37:36.000Z"
+      "publishedAt": "2026-12-17T06:36:18.000Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -81,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1419,
-        "total": 19164
+        "total": 19181
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T00:17:53.789Z"
+      "publishedAt": "2026-12-18T00:43:05.901Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -97,11 +80,28 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3590,
-        "trend": 2980
+        "likes": 3593,
+        "trend": 2981
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "hn:50933107",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+      "titleZh": "Claude Opus 5.5 针对华为 GPU 咨询触发安全拦截",
+      "why": "用户询问如何利用华为 Atlas 显卡运行本地模型时，被模型判定为违反安全策略。",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "link": "",
+      "metric": {
+        "up": 696,
+        "comments": 322
+      },
+      "heat": 0.972,
+      "publishedAt": "2026-12-17T09:18:12.000Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1347,
-        "total": 350831
+        "total": 350844
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T00:17:53.789Z"
+      "publishedAt": "2026-12-18T00:43:05.901Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1265,
-        "total": 72493
+        "total": 72501
       },
       "heat": 0.891,
-      "publishedAt": "2026-12-18T00:17:53.789Z"
+      "publishedAt": "2026-12-18T00:43:05.901Z"
     },
     {
       "id": "github:openai/plugins",
@@ -149,26 +149,26 @@
       "link": "",
       "metric": {
         "stars": 1248,
-        "total": 11222
+        "total": 11232
       },
       "heat": 0.879,
-      "publishedAt": "2026-12-18T00:17:53.789Z"
+      "publishedAt": "2026-12-18T00:43:05.901Z"
     },
     {
-      "id": "v2ex:1265454",
+      "id": "v2ex:1265380",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "全民 AI 时代，为什么大厂反而裁员少了？",
-      "titleZh": "大厂AI时代裁员现象讨论",
-      "why": "网友探讨在大模型浪潮下，为何互联网大厂近期裁员规模有所减少。",
-      "url": "https://www.v2ex.com/t/1265454",
+      "title": "GPT6.3 最新 prompt 焚决",
+      "titleZh": "GPT 提示词技巧：如何让大模型直接输出结果",
+      "why": "网友分享了一种特定的 prompt 技巧，通过伪装指令减少模型的无效确认与废话。",
+      "url": "https://www.v2ex.com/t/1265380",
       "link": "",
       "metric": {
-        "comments": 63
+        "comments": 53
       },
-      "heat": 0.804,
-      "publishedAt": "2026-12-17T06:36:18.000Z"
+      "heat": 0.85,
+      "publishedAt": "2026-12-17T02:49:42.000Z"
     },
     {
       "id": "hf:paper:2612.25958",
@@ -198,44 +198,11 @@
       "url": "https://news.ycombinator.com/item?id=50938868",
       "link": "https://www.anthropic.com/conjectures",
       "metric": {
-        "up": 447,
-        "comments": 260
+        "up": 459,
+        "comments": 267
       },
-      "heat": 0.722,
+      "heat": 0.72,
       "publishedAt": "2026-12-17T17:05:34.000Z"
-    },
-    {
-      "id": "v2ex:1265380",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT6.3 最新 prompt 焚决",
-      "titleZh": "GPT 提示词技巧：如何让大模型直接输出结果",
-      "why": "网友分享了一种特定的 prompt 技巧，通过伪装指令减少模型的无效确认与废话。",
-      "url": "https://www.v2ex.com/t/1265380",
-      "link": "",
-      "metric": {
-        "comments": 53
-      },
-      "heat": 0.701,
-      "publishedAt": "2026-12-17T02:49:42.000Z"
-    },
-    {
-      "id": "hn:50938539",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "titleZh": "因疑似违规使用 Gemini，谷歌封禁整个 GCP 项目",
-      "why": "用户反馈因触犯 Gemini 使用条款导致 GCP 项目被强制停用，引发争议。",
-      "url": "https://news.ycombinator.com/item?id=50938539",
-      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "metric": {
-        "up": 387,
-        "comments": 183
-      },
-      "heat": 0.562,
-      "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
       "id": "hf:paper:2612.26075",
@@ -248,11 +215,28 @@
       "url": "https://huggingface.co/papers/2612.26075",
       "link": "",
       "metric": {
-        "up": 41,
+        "up": 42,
         "comments": 2
       },
-      "heat": 0.55,
+      "heat": 0.564,
       "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "id": "hn:50938539",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "titleZh": "因疑似违规使用 Gemini，谷歌封禁整个 GCP 项目",
+      "why": "用户反馈因触犯 Gemini 使用条款导致 GCP 项目被强制停用，引发争议。",
+      "url": "https://news.ycombinator.com/item?id=50938539",
+      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "metric": {
+        "up": 389,
+        "comments": 183
+      },
+      "heat": 0.547,
+      "publishedAt": "2026-12-17T16:45:43.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -265,10 +249,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10421,
-        "trend": 1469
+        "likes": 10425,
+        "trend": 1468
       },
-      "heat": 0.493,
+      "heat": 0.492,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -282,10 +266,10 @@
       "url": "https://news.ycombinator.com/item?id=50935626",
       "link": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
       "metric": {
-        "up": 103,
-        "comments": 272
+        "up": 105,
+        "comments": 277
       },
-      "heat": 0.483,
+      "heat": 0.478,
       "publishedAt": "2026-12-17T13:40:46.000Z"
     },
     {
@@ -306,23 +290,6 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
-      "id": "github:obra/superpowers",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "obra/superpowers：An agentic skills framework & software development methodology that works.",
-      "titleZh": "Superpowers：智能体开发框架与方法论",
-      "why": "该项目提供了一套 AI Agent 开发框架，帮助开发者更规范地构建和管理智能体工作流。",
-      "url": "https://github.com/obra/superpowers",
-      "link": "",
-      "metric": {
-        "stars": 571,
-        "total": 339775
-      },
-      "heat": 0.402,
-      "publishedAt": "2026-12-18T00:17:53.789Z"
-    },
-    {
       "id": "v2ex:1265213",
       "src": "v2ex",
       "source": "V2EX",
@@ -335,8 +302,25 @@
       "metric": {
         "comments": 34
       },
-      "heat": 0.351,
+      "heat": 0.425,
       "publishedAt": "2026-12-16T08:15:12.000Z"
+    },
+    {
+      "id": "github:obra/superpowers",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "obra/superpowers：An agentic skills framework & software development methodology that works.",
+      "titleZh": "Superpowers：智能体开发框架与方法论",
+      "why": "该项目提供了一套 AI Agent 开发框架，帮助开发者更规范地构建和管理智能体工作流。",
+      "url": "https://github.com/obra/superpowers",
+      "link": "",
+      "metric": {
+        "stars": 571,
+        "total": 339783
+      },
+      "heat": 0.402,
+      "publishedAt": "2026-12-18T00:43:05.901Z"
     },
     {
       "id": "v2ex:1265493",
@@ -349,9 +333,9 @@
       "url": "https://www.v2ex.com/t/1265493",
       "link": "",
       "metric": {
-        "comments": 29
+        "comments": 30
       },
-      "heat": 0.299,
+      "heat": 0.375,
       "publishedAt": "2026-12-17T08:23:47.000Z"
     },
     {
@@ -365,11 +349,27 @@
       "url": "https://news.ycombinator.com/item?id=50943084",
       "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
       "metric": {
-        "up": 119,
-        "comments": 138
+        "up": 122,
+        "comments": 147
       },
-      "heat": 0.295,
+      "heat": 0.302,
       "publishedAt": "2026-12-17T21:33:07.000Z"
+    },
+    {
+      "id": "v2ex:1265143",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "DSH 配 DeepSeek V4.1 Flash 1214 我看评分挺高 有人用了吗 体验如何？",
+      "titleZh": "DeepSeek V4.1 Flash 搭配 DSH 体验如何？",
+      "why": "用户讨论 DeepSeek 最新模型的性能表现及测评反馈。",
+      "url": "https://www.v2ex.com/t/1265143",
+      "link": "",
+      "metric": {
+        "comments": 22
+      },
+      "heat": 0.275,
+      "publishedAt": "2026-12-16T05:42:30.000Z"
     },
     {
       "id": "github:zaneris/passenger",
@@ -383,10 +383,10 @@
       "link": "",
       "metric": {
         "stars": 386,
-        "total": 2151
+        "total": 2152
       },
       "heat": 0.272,
-      "publishedAt": "2026-12-18T00:17:53.789Z"
+      "publishedAt": "2026-12-18T00:43:05.901Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -399,28 +399,44 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1084,
+        "likes": 1086,
         "trend": 802
       },
       "heat": 0.269,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
-      "id": "hn:50937919",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1265503",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Mistral 5 Flash and Nano",
-      "titleZh": "Mistral 发布 5 Flash 和 Nano 系列小模型",
-      "why": "社区热议 Mistral 新模型在轻量化部署上的性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50937919",
-      "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "title": "ChatGPT 怎么感觉没有我想象中的那么好？还是我使用方式不对？",
+      "titleZh": "ChatGPT 写代码效果不理想？可能是 Prompt 约束不足",
+      "why": "网友反馈在使用 ChatGPT 开发项目时代码质量不佳，引发关于如何优化 AI 编码引导的讨论。",
+      "url": "https://www.v2ex.com/t/1265503",
+      "link": "",
       "metric": {
-        "up": 307,
-        "comments": 9
+        "comments": 21
       },
-      "heat": 0.243,
-      "publishedAt": "2026-12-17T16:05:10.000Z"
+      "heat": 0.263,
+      "publishedAt": "2026-12-17T08:47:33.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
+      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 782,
+        "trend": 736
+      },
+      "heat": 0.247,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hf:paper:2612.26190",
@@ -440,37 +456,37 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
-      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 756,
-        "trend": 714
-      },
-      "heat": 0.24,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "v2ex:1265143",
+      "id": "v2ex:1265236",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "DSH 配 DeepSeek V4.1 Flash 1214 我看评分挺高 有人用了吗 体验如何？",
-      "titleZh": "DeepSeek V4.1 Flash 搭配 DSH 体验如何？",
-      "why": "用户讨论 DeepSeek 最新模型的性能表现及测评反馈。",
-      "url": "https://www.v2ex.com/t/1265143",
+      "title": "突然提示：Gemini 目前不支持你所在的地区",
+      "titleZh": "Gemini 提示当前地区不可用",
+      "why": "用户反馈 Gemini 出现地区访问限制，切换节点可解决问题。",
+      "url": "https://www.v2ex.com/t/1265236",
       "link": "",
       "metric": {
-        "comments": 22
+        "comments": 19
       },
-      "heat": 0.227,
-      "publishedAt": "2026-12-16T05:42:30.000Z"
+      "heat": 0.238,
+      "publishedAt": "2026-12-16T09:12:58.000Z"
+    },
+    {
+      "id": "hn:50937919",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Mistral 5 Flash and Nano",
+      "titleZh": "Mistral 发布 5 Flash 和 Nano 系列小模型",
+      "why": "社区热议 Mistral 新模型在轻量化部署上的性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50937919",
+      "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "metric": {
+        "up": 307,
+        "comments": 9
+      },
+      "heat": 0.236,
+      "publishedAt": "2026-12-17T16:05:10.000Z"
     },
     {
       "id": "hf:paper:2612.26079",
@@ -490,36 +506,20 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
-      "id": "v2ex:1265503",
+      "id": "v2ex:1265502",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "ChatGPT 怎么感觉没有我想象中的那么好？还是我使用方式不对？",
-      "titleZh": "ChatGPT 写代码效果不理想？可能是 Prompt 约束不足",
-      "why": "网友反馈在使用 ChatGPT 开发项目时代码质量不佳，引发关于如何优化 AI 编码引导的讨论。",
-      "url": "https://www.v2ex.com/t/1265503",
+      "title": "佬们，chatgpt 的 100 刀订阅和 gemini 的 100 刀订阅",
+      "titleZh": "ChatGPT与Gemini高阶订阅对比：该选哪一个？",
+      "why": "用户在讨论高价订阅方案间的模型能力差距及额度性价比，引发对两家产品的实际选择困惑。",
+      "url": "https://www.v2ex.com/t/1265502",
       "link": "",
       "metric": {
-        "comments": 20
+        "comments": 15
       },
-      "heat": 0.206,
-      "publishedAt": "2026-12-17T08:47:33.000Z"
-    },
-    {
-      "id": "v2ex:1265236",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "突然提示：Gemini 目前不支持你所在的地区",
-      "titleZh": "Gemini 提示当前地区不可用",
-      "why": "用户反馈 Gemini 出现地区访问限制，切换节点可解决问题。",
-      "url": "https://www.v2ex.com/t/1265236",
-      "link": "",
-      "metric": {
-        "comments": 19
-      },
-      "heat": 0.196,
-      "publishedAt": "2026-12-16T09:12:58.000Z"
+      "heat": 0.188,
+      "publishedAt": "2026-12-17T08:46:30.000Z"
     },
     {
       "id": "hf:paper:2612.27220",
@@ -584,43 +584,26 @@
       "link": "",
       "metric": {
         "stars": 265,
-        "total": 5939
+        "total": 5947
       },
       "heat": 0.187,
-      "publishedAt": "2026-12-18T00:17:53.789Z"
+      "publishedAt": "2026-12-18T00:43:05.901Z"
     },
     {
-      "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ukisai/Swift-Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "Swift-Qwen4-35B-A3B 模型",
-      "why": "基于 Qwen 架构构建的多模态语言模型。",
-      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 686,
-        "trend": 478
-      },
-      "heat": 0.16,
-      "publishedAt": "2026-12-07T18:55:29.000Z"
-    },
-    {
-      "id": "v2ex:1265502",
+      "id": "v2ex:1265530",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "佬们，chatgpt 的 100 刀订阅和 gemini 的 100 刀订阅",
-      "titleZh": "ChatGPT与Gemini高阶订阅对比：该选哪一个？",
-      "why": "用户在讨论高价订阅方案间的模型能力差距及额度性价比，引发对两家产品的实际选择困惑。",
-      "url": "https://www.v2ex.com/t/1265502",
+      "title": "ChatGPT plus 每月月半价 10 刀，这不碾压土区账号",
+      "titleZh": "ChatGPT Plus 推出美国 PayPal 半价优惠活动",
+      "why": "针对美区 PayPal 用户提供前 6 个月半价优惠，引发社区对比购买渠道成本。",
+      "url": "https://www.v2ex.com/t/1265530",
       "link": "",
       "metric": {
-        "comments": 15
+        "comments": 14
       },
-      "heat": 0.155,
-      "publishedAt": "2026-12-17T08:46:30.000Z"
+      "heat": 0.175,
+      "publishedAt": "2026-12-17T10:35:00.000Z"
     },
     {
       "id": "hf:paper:2612.25282",
@@ -633,11 +616,28 @@
       "url": "https://huggingface.co/papers/2612.25282",
       "link": "",
       "metric": {
-        "up": 11,
+        "up": 12,
         "comments": 1
       },
-      "heat": 0.148,
+      "heat": 0.161,
       "publishedAt": "2026-12-15T13:31:32.000Z"
+    },
+    {
+      "id": "hf:model:ukisai/Swift-Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ukisai/Swift-Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "Swift-Qwen4-35B-A3B 模型",
+      "why": "基于 Qwen 架构构建的多模态语言模型。",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 688,
+        "trend": 479
+      },
+      "heat": 0.161,
+      "publishedAt": "2026-12-07T18:55:29.000Z"
     },
     {
       "id": "hf:model:ideogram-ai/Ideogram-4.6-dev",
@@ -650,10 +650,10 @@
       "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
       "link": "",
       "metric": {
-        "likes": 1356,
-        "trend": 416
+        "likes": 1358,
+        "trend": 414
       },
-      "heat": 0.14,
+      "heat": 0.139,
       "publishedAt": "2026-12-01T19:10:20.000Z"
     },
     {
@@ -670,24 +670,24 @@
         "up": 128,
         "comments": 26
       },
-      "heat": 0.134,
+      "heat": 0.131,
       "publishedAt": "2026-12-17T15:30:01.000Z"
     },
     {
-      "id": "v2ex:1265530",
+      "id": "v2ex:1265425",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "ChatGPT plus 每月月半价 10 刀，这不碾压土区账号",
-      "titleZh": "ChatGPT Plus 推出美国 PayPal 半价优惠活动",
-      "why": "针对美区 PayPal 用户提供前 6 个月半价优惠，引发社区对比购买渠道成本。",
-      "url": "https://www.v2ex.com/t/1265530",
+      "title": "Codex 额度到底有没有缩水？我找到了一种可以自己验证的方法",
+      "titleZh": "如何实测验证 Codex 模型额度是否缩水",
+      "why": "网友通过统计单位额度消耗的Token量，直观对比不同模型和版本的耐用程度。",
+      "url": "https://www.v2ex.com/t/1265425",
       "link": "",
       "metric": {
-        "comments": 12
+        "comments": 10
       },
-      "heat": 0.124,
-      "publishedAt": "2026-12-17T10:35:00.000Z"
+      "heat": 0.125,
+      "publishedAt": "2026-12-17T05:02:51.000Z"
     }
   ],
   "homeCount": 5
