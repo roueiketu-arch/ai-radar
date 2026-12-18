@@ -221,6 +221,21 @@
       "community": false
     },
     {
+      "id": "openai-news:d89c0cd582d7",
+      "source": "openai-news",
+      "sourceName": "OpenAI News",
+      "vendor": "OpenAI",
+      "category": "statement",
+      "title": "OpenAI与Etched合作实现硬件推理性能优化",
+      "summary": "OpenAI展示了其模型在Etched芯片上进行推理优化的能力。通过读取文档，模型在28小时内编写并优化了Kimi-K3核心至峰值性能的97%，并大幅提升了Kimi-K3-2.8T和DeepSeek-V3.1在不同并发下的推理吞吐量。该研究证明了AI模型在异构计算平台上进行自动底层性能优化的潜力。",
+      "originalTitle": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "claude-code-releases:094dcfd5072c",
       "source": "claude-code-releases",
       "sourceName": "Claude Code Releases",
@@ -5166,9 +5181,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-18T21:17:44.946Z",
+  "updatedAt": "2026-12-18T23:17:42.629Z",
   "schema": 2,
   "since": "2026-10-19T16:00:00.000Z",
   "days": 60,
-  "total": 1045
+  "total": 1046
 }
