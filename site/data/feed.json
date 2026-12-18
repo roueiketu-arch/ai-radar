@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "google-dev-blog:535a1840dabf",
+      "source": "google-dev-blog",
+      "sourceName": "Google Developers Blog",
+      "vendor": "Google",
+      "category": "statement",
+      "title": "Google发布企业级自演进AI实践模式指南",
+      "summary": "谷歌开发者博客分享了关于递归自改进AI（RSI）在六大企业领域的应用模式。文章探讨了基于Gemini Agent Platform的代理架构，涵盖闭环评估、安全闸门及工程权衡。开发者可通过构建有界反馈循环，在不影响生产稳定性的前提下，持续优化运行时提示词、代码及控制逻辑。",
+      "originalTitle": "Self evolving AI in practice: Six emerging enterprise patterns",
+      "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+      "publishedAt": "2026-12-18T13:48:01.858Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "status:f920f992d02a",
       "source": "status-openai",
       "sourceName": "OpenAI 状态页",
@@ -4974,9 +4989,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-18T03:47:40.528Z",
+  "updatedAt": "2026-12-18T13:48:01.858Z",
   "schema": 2,
   "since": "2026-10-18T16:00:00.000Z",
   "days": 60,
-  "total": 1031
+  "total": 1032
 }
