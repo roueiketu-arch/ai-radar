@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T18:48:03.673Z",
+  "updatedAt": "2026-12-18T19:17:42.458Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 13
+      "count": 14
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 64
+      "count": 63
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50953587",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 311,
-        "comments": 266
+        "up": 353,
+        "comments": 306
       },
       "heat": 1,
       "publishedAt": "2026-12-18T16:33:12.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1242,
-        "total": 351873
+        "total": 351886
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T18:48:03.673Z"
+      "publishedAt": "2026-12-18T19:17:42.458Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3745,
-        "trend": 3104
+        "likes": 3748,
+        "trend": 3105
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1179,
-        "total": 73333
+        "total": 73357
       },
       "heat": 0.949,
-      "publishedAt": "2026-12-18T18:48:03.673Z"
+      "publishedAt": "2026-12-18T19:17:42.458Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,27 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1117,
-        "total": 11914
+        "total": 11918
       },
       "heat": 0.899,
-      "publishedAt": "2026-12-18T18:48:03.673Z"
-    },
-    {
-      "id": "hn:50948647",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "titleZh": "AI 评测基准的可信度争议",
-      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
-      "url": "https://news.ycombinator.com/item?id=50948647",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
-      "metric": {
-        "up": 378,
-        "comments": 143
-      },
-      "heat": 0.788,
-      "publishedAt": "2026-12-18T08:44:07.000Z"
+      "publishedAt": "2026-12-18T19:17:42.458Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -155,6 +138,23 @@
       "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
+      "id": "hf:paper:2612.28817",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "titleZh": "ARC-AGI-3D：评估AI智能体在3D环境下的任务执行能力",
+      "why": "研究者推出新的3D基准测试，旨在衡量AI在抽象目标下与物理环境的交互能力。",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "link": "",
+      "metric": {
+        "up": 56,
+        "comments": 1
+      },
+      "heat": 0.721,
+      "publishedAt": "2026-12-17T09:40:56.000Z"
+    },
+    {
       "id": "hf:paper:2612.29238",
       "src": "hf",
       "source": "Hugging Face",
@@ -168,42 +168,25 @@
         "up": 56,
         "comments": 1
       },
-      "heat": 0.722,
+      "heat": 0.721,
       "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
-      "id": "hf:paper:2612.28817",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-      "titleZh": "ARC-AGI-3D：评估AI智能体在3D环境下的任务执行能力",
-      "why": "研究者推出新的3D基准测试，旨在衡量AI在抽象目标下与物理环境的交互能力。",
-      "url": "https://huggingface.co/papers/2612.28817",
-      "link": "",
-      "metric": {
-        "up": 51,
-        "comments": 1
-      },
-      "heat": 0.657,
-      "publishedAt": "2026-12-17T09:40:56.000Z"
-    },
-    {
-      "id": "hn:50943084",
+      "id": "hn:50948647",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "AI companies said the quiet part out loud",
-      "titleZh": "AI 公司公开讨论行业内幕",
-      "why": "网友热议 AI 企业逐渐公开其发展背后的真实意图与行业隐秘规则。",
-      "url": "https://news.ycombinator.com/item?id=50943084",
-      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "titleZh": "AI 评测基准的可信度争议",
+      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
+      "url": "https://news.ycombinator.com/item?id=50948647",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
       "metric": {
-        "up": 140,
-        "comments": 204
+        "up": 389,
+        "comments": 152
       },
-      "heat": 0.65,
-      "publishedAt": "2026-12-17T21:33:07.000Z"
+      "heat": 0.718,
+      "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -217,10 +200,10 @@
       "link": "",
       "metric": {
         "stars": 768,
-        "total": 3730
+        "total": 3762
       },
       "heat": 0.618,
-      "publishedAt": "2026-12-18T18:48:03.673Z"
+      "publishedAt": "2026-12-18T19:17:42.458Z"
     },
     {
       "id": "hf:paper:2612.27404",
@@ -251,10 +234,27 @@
       "link": "",
       "metric": {
         "stars": 715,
-        "total": 340325
+        "total": 340337
       },
       "heat": 0.576,
-      "publishedAt": "2026-12-18T18:48:03.673Z"
+      "publishedAt": "2026-12-18T19:17:42.458Z"
+    },
+    {
+      "id": "hn:50943084",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI companies said the quiet part out loud",
+      "titleZh": "AI 公司公开讨论行业内幕",
+      "why": "网友热议 AI 企业逐渐公开其发展背后的真实意图与行业隐秘规则。",
+      "url": "https://news.ycombinator.com/item?id=50943084",
+      "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "metric": {
+        "up": 140,
+        "comments": 206
+      },
+      "heat": 0.572,
+      "publishedAt": "2026-12-17T21:33:07.000Z"
     },
     {
       "id": "github:google-gemini/gemini-skills",
@@ -268,10 +268,10 @@
       "link": "",
       "metric": {
         "stars": 711,
-        "total": 6491
+        "total": 6501
       },
       "heat": 0.572,
-      "publishedAt": "2026-12-18T18:48:03.673Z"
+      "publishedAt": "2026-12-18T19:17:42.458Z"
     },
     {
       "id": "hf:paper:2612.29132",
@@ -301,10 +301,10 @@
       "url": "https://huggingface.co/papers/2612.29072",
       "link": "",
       "metric": {
-        "up": 39,
+        "up": 40,
         "comments": 2
       },
-      "heat": 0.503,
+      "heat": 0.515,
       "publishedAt": "2026-12-17T11:26:37.000Z"
     },
     {
@@ -318,10 +318,10 @@
       "url": "https://news.ycombinator.com/item?id=50953208",
       "link": "https://openai.com/index/introducing-gpt-live-1-2/",
       "metric": {
-        "up": 230,
-        "comments": 89
+        "up": 265,
+        "comments": 105
       },
-      "heat": 0.484,
+      "heat": 0.492,
       "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
@@ -369,10 +369,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10510,
-        "trend": 1305
+        "likes": 10516,
+        "trend": 1297
       },
-      "heat": 0.42,
+      "heat": 0.418,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -386,28 +386,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1346,
-        "trend": 1255
+        "likes": 1354,
+        "trend": 1261
       },
-      "heat": 0.404,
+      "heat": 0.406,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hn:50946994",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "titleZh": "Relic-Y2K：知识截止于1999年的复古风AI模型",
-      "why": "网友热议这款完全基于1999年前数据训练的模型，旨在提供独特的千禧年前夕知识视角。",
-      "url": "https://news.ycombinator.com/item?id=50946994",
-      "link": "https://www.gr.inc/releases/relic",
-      "metric": {
-        "up": 127,
-        "comments": 53
-      },
-      "heat": 0.276,
-      "publishedAt": "2026-12-18T04:32:10.000Z"
     },
     {
       "id": "hf:paper:2612.28590",
@@ -438,10 +421,61 @@
       "link": "",
       "metric": {
         "likes": 1113,
-        "trend": 805
+        "trend": 788
       },
-      "heat": 0.259,
+      "heat": 0.254,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hn:50946994",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "titleZh": "Relic-Y2K：知识截止于1999年的复古风AI模型",
+      "why": "网友热议这款完全基于1999年前数据训练的模型，旨在提供独特的千禧年前夕知识视角。",
+      "url": "https://news.ycombinator.com/item?id=50946994",
+      "link": "https://www.gr.inc/releases/relic",
+      "metric": {
+        "up": 128,
+        "comments": 53
+      },
+      "heat": 0.242,
+      "publishedAt": "2026-12-18T04:32:10.000Z"
+    },
+    {
+      "id": "hn:50954030",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: What is the point of LICENCE in AI age?",
+      "titleZh": "AI 时代开源协议还有意义吗？",
+      "why": "AI 模型训练大量抓取数据引发争议，开发者讨论法律授权在当下的效力。",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "link": "",
+      "metric": {
+        "up": 68,
+        "comments": 79
+      },
+      "heat": 0.234,
+      "publishedAt": "2026-12-18T16:59:32.000Z"
+    },
+    {
+      "id": "hf:paper:2612.29130",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+      "titleZh": "StereoGraft：让视频模型无需训练即可生成立体3D视频",
+      "why": "该方法可将现有视频模型转为立体视频生成器，无需额外训练，受到学术界关注。",
+      "url": "https://huggingface.co/papers/2612.29130",
+      "link": "",
+      "metric": {
+        "up": 18,
+        "comments": 1
+      },
+      "heat": 0.232,
+      "publishedAt": "2026-12-17T11:53:57.000Z"
     },
     {
       "id": "hf:paper:2612.26210",
@@ -461,23 +495,6 @@
       "publishedAt": "2026-12-16T04:25:33.000Z"
     },
     {
-      "id": "hf:paper:2612.29130",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
-      "titleZh": "StereoGraft：让视频模型无需训练即可生成立体3D视频",
-      "why": "该方法可将现有视频模型转为立体视频生成器，无需额外训练，受到学术界关注。",
-      "url": "https://huggingface.co/papers/2612.29130",
-      "link": "",
-      "metric": {
-        "up": 16,
-        "comments": 1
-      },
-      "heat": 0.206,
-      "publishedAt": "2026-12-17T11:53:57.000Z"
-    },
-    {
       "id": "hn:50948271",
       "src": "hn",
       "source": "Hacker News",
@@ -488,28 +505,11 @@
       "url": "https://news.ycombinator.com/item?id=50948271",
       "link": "https://arxiv.org/abs/2612.28743",
       "metric": {
-        "up": 59,
-        "comments": 56
+        "up": 60,
+        "comments": 57
       },
-      "heat": 0.203,
+      "heat": 0.18,
       "publishedAt": "2026-12-18T07:55:04.000Z"
-    },
-    {
-      "id": "hn:50954030",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: What is the point of LICENCE in AI age?",
-      "titleZh": "AI 时代开源协议还有意义吗？",
-      "why": "AI 模型训练大量抓取数据引发争议，开发者讨论法律授权在当下的效力。",
-      "url": "https://news.ycombinator.com/item?id=50954030",
-      "link": "",
-      "metric": {
-        "up": 53,
-        "comments": 44
-      },
-      "heat": 0.167,
-      "publishedAt": "2026-12-18T16:59:32.000Z"
     },
     {
       "id": "hn:50949205",
@@ -522,28 +522,11 @@
       "url": "https://news.ycombinator.com/item?id=50949205",
       "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
       "metric": {
-        "up": 62,
-        "comments": 34
+        "up": 63,
+        "comments": 35
       },
-      "heat": 0.154,
+      "heat": 0.138,
       "publishedAt": "2026-12-18T09:50:47.000Z"
-    },
-    {
-      "id": "hn:50943885",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "titleZh": "开发者为 DeepSeek 开发的多种插件合集",
-      "why": "开发者分享了 Kanban、Sidecar 等插件，旨在优化 DeepSeek 的工作流应用。",
-      "url": "https://news.ycombinator.com/item?id=50943885",
-      "link": "https://lukstei.com/dsh-plugins/",
-      "metric": {
-        "up": 77,
-        "comments": 14
-      },
-      "heat": 0.125,
-      "publishedAt": "2026-12-17T22:30:17.000Z"
     },
     {
       "id": "v2ex:1265727",
@@ -562,21 +545,21 @@
       "publishedAt": "2026-12-18T07:36:02.000Z"
     },
     {
-      "id": "hn:50951473",
+      "id": "hn:50943885",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Using Apple's foundation models in Wolfram Language sessions",
-      "titleZh": "在 Wolfram Language 中调用 Apple 基础模型",
-      "why": "开发者分享了如何将 Apple 基础模型与 Wolfram 语言集成，以增强编程环境的智能能力。",
-      "url": "https://news.ycombinator.com/item?id=50951473",
-      "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "titleZh": "开发者为 DeepSeek 开发的多种插件合集",
+      "why": "开发者分享了 Kanban、Sidecar 等插件，旨在优化 DeepSeek 的工作流应用。",
+      "url": "https://news.ycombinator.com/item?id=50943885",
+      "link": "https://lukstei.com/dsh-plugins/",
       "metric": {
-        "up": 63,
-        "comments": 16
+        "up": 77,
+        "comments": 14
       },
-      "heat": 0.113,
-      "publishedAt": "2026-12-18T13:52:56.000Z"
+      "heat": 0.109,
+      "publishedAt": "2026-12-17T22:30:17.000Z"
     },
     {
       "id": "v2ex:1265791",
@@ -589,10 +572,44 @@
       "url": "https://www.v2ex.com/t/1265791",
       "link": "",
       "metric": {
-        "comments": 8
+        "comments": 9
       },
-      "heat": 0.093,
+      "heat": 0.105,
       "publishedAt": "2026-12-18T10:41:54.000Z"
+    },
+    {
+      "id": "hn:50951473",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "titleZh": "在 Wolfram Language 中调用 Apple 基础模型",
+      "why": "开发者分享了如何将 Apple 基础模型与 Wolfram 语言集成，以增强编程环境的智能能力。",
+      "url": "https://news.ycombinator.com/item?id=50951473",
+      "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "metric": {
+        "up": 66,
+        "comments": 17
+      },
+      "heat": 0.104,
+      "publishedAt": "2026-12-18T13:52:56.000Z"
+    },
+    {
+      "id": "hn:50949692",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
+      "titleZh": "Paradox Interactive 员工谈 AI 强制使用政策",
+      "why": "员工讨论公司强制使用 AI 的规定及其带来的潜在负面影响。",
+      "url": "https://news.ycombinator.com/item?id=50949692",
+      "link": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
+      "metric": {
+        "up": 33,
+        "comments": 29
+      },
+      "heat": 0.094,
+      "publishedAt": "2026-12-18T10:52:02.000Z"
     },
     {
       "id": "github:unitycatalog/unitycatalog",
@@ -606,10 +623,10 @@
       "link": "",
       "metric": {
         "stars": 112,
-        "total": 3888
+        "total": 3896
       },
       "heat": 0.09,
-      "publishedAt": "2026-12-18T18:48:03.673Z"
+      "publishedAt": "2026-12-18T19:17:42.458Z"
     },
     {
       "id": "hn:50953462",
@@ -622,10 +639,10 @@
       "url": "https://news.ycombinator.com/item?id=50953462",
       "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
       "metric": {
-        "up": 51,
-        "comments": 7
+        "up": 59,
+        "comments": 9
       },
-      "heat": 0.077,
+      "heat": 0.08,
       "publishedAt": "2026-12-18T16:24:46.000Z"
     },
     {
@@ -675,22 +692,6 @@
       },
       "heat": 0.047,
       "publishedAt": "2026-12-18T03:31:07.000Z"
-    },
-    {
-      "id": "v2ex:1265735",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "时至今日，有没有封号风险低的在 Magpie 里接 Google AI 订阅的方法？",
-      "titleZh": "如何低风险将Google AI订阅接入Magpie插件",
-      "why": "用户寻求将Google AI服务接入Magpie以优化AI工作流并规避账号风险。",
-      "url": "https://www.v2ex.com/t/1265735",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.047,
-      "publishedAt": "2026-12-18T07:52:54.000Z"
     }
   ],
   "homeCount": 5
