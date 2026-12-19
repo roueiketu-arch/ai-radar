@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:17:42.829Z",
+  "updatedAt": "2026-12-19T07:48:00.300Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 25
+      "count": 24
     },
     "github": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 62
+      "count": 61
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50953587",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 663,
-        "comments": 549
+        "up": 671,
+        "comments": 551
       },
       "heat": 1,
       "publishedAt": "2026-12-18T16:33:12.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1243,
-        "total": 352314
+        "total": 352343
       },
       "heat": 1,
-      "publishedAt": "2026-12-19T07:17:42.829Z"
+      "publishedAt": "2026-12-19T07:48:00.300Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3888,
-        "trend": 3180
+        "likes": 3889,
+        "trend": 3181
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1184,
-        "total": 73777
+        "total": 73795
       },
       "heat": 0.953,
-      "publishedAt": "2026-12-19T07:17:42.829Z"
+      "publishedAt": "2026-12-19T07:48:00.300Z"
     },
     {
       "id": "hf:paper:2612.28817",
@@ -116,26 +116,10 @@
       "link": "",
       "metric": {
         "stars": 1136,
-        "total": 12110
+        "total": 12122
       },
       "heat": 0.914,
-      "publishedAt": "2026-12-19T07:17:42.829Z"
-    },
-    {
-      "id": "v2ex:1265750",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "手头 Claude Ultra / Google Ultra / ChatGPT 周期末尾常有富余额度，免费帮 V 友的开源项目修 Bug / 提 PR",
-      "titleZh": "AI订阅额度溢出，开发者发起免费修复开源Bug行动",
-      "why": "开发者利用Claude等大模型订阅闲置额度，帮助开源项目修复缺陷或进行代码审查。",
-      "url": "https://www.v2ex.com/t/1265750",
-      "link": "",
-      "metric": {
-        "comments": 16
-      },
-      "heat": 0.886,
-      "publishedAt": "2026-12-18T08:58:21.000Z"
+      "publishedAt": "2026-12-19T07:48:00.300Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -155,6 +139,23 @@
       "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
+      "id": "hn:50960304",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Expanding our safeguards on AI research",
+      "titleZh": "AI 研究机构发布最新的 AI 安全防护准则",
+      "why": "官方更新了 AI 研究相关的安全准则，引发社区对 AI 安全边界的讨论。",
+      "url": "https://news.ycombinator.com/item?id=50960304",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "metric": {
+        "up": 452,
+        "comments": 440
+      },
+      "heat": 0.751,
+      "publishedAt": "2026-12-19T01:45:19.000Z"
+    },
+    {
       "id": "hf:paper:2612.29238",
       "src": "hf",
       "source": "Hugging Face",
@@ -170,23 +171,6 @@
       },
       "heat": 0.704,
       "publishedAt": "2026-12-17T12:43:42.000Z"
-    },
-    {
-      "id": "hn:50960304",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Expanding our safeguards on AI research",
-      "titleZh": "AI 研究机构发布最新的 AI 安全防护准则",
-      "why": "官方更新了 AI 研究相关的安全准则，引发社区对 AI 安全边界的讨论。",
-      "url": "https://news.ycombinator.com/item?id=50960304",
-      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "metric": {
-        "up": 423,
-        "comments": 403
-      },
-      "heat": 0.698,
-      "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
       "id": "hf:paper:2612.29132",
@@ -217,10 +201,10 @@
       "link": "",
       "metric": {
         "stars": 718,
-        "total": 6696
+        "total": 6708
       },
       "heat": 0.578,
-      "publishedAt": "2026-12-19T07:17:42.829Z"
+      "publishedAt": "2026-12-19T07:48:00.300Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -234,10 +218,10 @@
       "link": "",
       "metric": {
         "stars": 712,
-        "total": 340553
+        "total": 340569
       },
       "heat": 0.573,
-      "publishedAt": "2026-12-19T07:17:42.829Z"
+      "publishedAt": "2026-12-19T07:48:00.300Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -251,10 +235,10 @@
       "link": "",
       "metric": {
         "stars": 677,
-        "total": 4336
+        "total": 4362
       },
       "heat": 0.545,
-      "publishedAt": "2026-12-19T07:17:42.829Z"
+      "publishedAt": "2026-12-19T07:48:00.300Z"
     },
     {
       "id": "hf:paper:2612.29005",
@@ -291,23 +275,6 @@
       "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
-      "id": "hn:50948647",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Lies, damned lies, and AI benchmarks",
-      "titleZh": "AI 评测基准的可信度争议",
-      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
-      "url": "https://news.ycombinator.com/item?id=50948647",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
-      "metric": {
-        "up": 519,
-        "comments": 185
-      },
-      "heat": 0.505,
-      "publishedAt": "2026-12-18T08:44:07.000Z"
-    },
-    {
       "id": "hf:paper:2612.29072",
       "src": "hf",
       "source": "Hugging Face",
@@ -318,11 +285,28 @@
       "url": "https://huggingface.co/papers/2612.29072",
       "link": "",
       "metric": {
-        "up": 40,
+        "up": 41,
         "comments": 2
       },
-      "heat": 0.503,
+      "heat": 0.516,
       "publishedAt": "2026-12-17T11:26:37.000Z"
+    },
+    {
+      "id": "hn:50948647",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Lies, damned lies, and AI benchmarks",
+      "titleZh": "AI 评测基准的可信度争议",
+      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
+      "url": "https://news.ycombinator.com/item?id=50948647",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "metric": {
+        "up": 520,
+        "comments": 186
+      },
+      "heat": 0.503,
+      "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
       "id": "hn:50953208",
@@ -335,8 +319,8 @@
       "url": "https://news.ycombinator.com/item?id=50953208",
       "link": "https://openai.com/index/introducing-gpt-live-1-2/",
       "metric": {
-        "up": 428,
-        "comments": 195
+        "up": 431,
+        "comments": 197
       },
       "heat": 0.465,
       "publishedAt": "2026-12-18T16:04:39.000Z"
@@ -352,28 +336,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1535,
-        "trend": 1406
+        "likes": 1536,
+        "trend": 1407
       },
       "heat": 0.442,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 10623,
-        "trend": 1221
-      },
-      "heat": 0.384,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "v2ex:1265863",
@@ -386,27 +353,27 @@
       "url": "https://www.v2ex.com/t/1265863",
       "link": "",
       "metric": {
-        "comments": 13
+        "comments": 14
       },
-      "heat": 0.371,
+      "heat": 0.4,
       "publishedAt": "2026-12-19T02:45:14.000Z"
     },
     {
-      "id": "hn:50954030",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: What is the point of LICENCE in the AI age?",
-      "titleZh": "AI 时代开源协议还有意义吗？",
-      "why": "AI 模型训练大量抓取数据引发争议，开发者讨论法律授权在当下的效力。",
-      "url": "https://news.ycombinator.com/item?id=50954030",
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "up": 167,
-        "comments": 236
+        "likes": 10626,
+        "trend": 1216
       },
-      "heat": 0.363,
-      "publishedAt": "2026-12-18T16:59:32.000Z"
+      "heat": 0.382,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hn:50958822",
@@ -419,11 +386,28 @@
       "url": "https://news.ycombinator.com/item?id=50958822",
       "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "metric": {
-        "up": 424,
-        "comments": 101
+        "up": 438,
+        "comments": 103
       },
-      "heat": 0.355,
+      "heat": 0.363,
       "publishedAt": "2026-12-18T23:17:24.000Z"
+    },
+    {
+      "id": "hn:50954030",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "titleZh": "AI 时代开源协议还有意义吗？",
+      "why": "AI 模型训练大量抓取数据引发争议，开发者讨论法律授权在当下的效力。",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "link": "",
+      "metric": {
+        "up": 169,
+        "comments": 237
+      },
+      "heat": 0.363,
+      "publishedAt": "2026-12-18T16:59:32.000Z"
     },
     {
       "id": "hn:50956920",
@@ -437,10 +421,26 @@
       "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "metric": {
         "up": 144,
-        "comments": 229
+        "comments": 230
       },
-      "heat": 0.342,
+      "heat": 0.341,
       "publishedAt": "2026-12-18T20:30:37.000Z"
+    },
+    {
+      "id": "v2ex:1265844",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "A/ 发钱了",
+      "titleZh": "Claude 免费发放使用额度",
+      "why": "用户发现 Claude 正在向部分账号发放免费使用额度，引发讨论。",
+      "url": "https://www.v2ex.com/t/1265844",
+      "link": "",
+      "metric": {
+        "comments": 10
+      },
+      "heat": 0.286,
+      "publishedAt": "2026-12-18T22:01:17.000Z"
     },
     {
       "id": "hf:paper:2612.28590",
@@ -460,22 +460,6 @@
       "publishedAt": "2026-12-17T08:00:36.000Z"
     },
     {
-      "id": "v2ex:1265844",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "A/ 发钱了",
-      "titleZh": "Claude 免费发放使用额度",
-      "why": "用户发现 Claude 正在向部分账号发放免费使用额度，引发讨论。",
-      "url": "https://www.v2ex.com/t/1265844",
-      "link": "",
-      "metric": {
-        "comments": 9
-      },
-      "heat": 0.257,
-      "publishedAt": "2026-12-18T22:01:17.000Z"
-    },
-    {
       "id": "hn:50956530",
       "src": "hn",
       "source": "Hacker News",
@@ -486,10 +470,10 @@
       "url": "https://news.ycombinator.com/item?id=50956530",
       "link": "https://github.com/V3sr/chonk.cpp",
       "metric": {
-        "up": 275,
+        "up": 282,
         "comments": 86
       },
-      "heat": 0.254,
+      "heat": 0.256,
       "publishedAt": "2026-12-18T19:57:18.000Z"
     },
     {
@@ -537,11 +521,27 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1161,
-        "trend": 655
+        "likes": 1162,
+        "trend": 649
       },
-      "heat": 0.206,
+      "heat": 0.204,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "v2ex:1265904",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
+      "titleZh": "如何通过Apple ID支付Claude订阅",
+      "why": "用户讨论Claude订阅的支付渠道问题，反映了国内用户对AI工具使用便利性的关注。",
+      "url": "https://www.v2ex.com/t/1265904",
+      "link": "",
+      "metric": {
+        "comments": 6
+      },
+      "heat": 0.171,
+      "publishedAt": "2026-12-19T07:02:41.000Z"
     },
     {
       "id": "hn:50960937",
@@ -554,10 +554,10 @@
       "url": "https://news.ycombinator.com/item?id=50960937",
       "link": "",
       "metric": {
-        "up": 157,
-        "comments": 44
+        "up": 179,
+        "comments": 52
       },
-      "heat": 0.139,
+      "heat": 0.16,
       "publishedAt": "2026-12-19T03:07:18.000Z"
     },
     {
@@ -574,7 +574,7 @@
         "up": 112,
         "comments": 62
       },
-      "heat": 0.134,
+      "heat": 0.133,
       "publishedAt": "2026-12-18T18:16:57.000Z"
     },
     {
@@ -643,23 +643,6 @@
       "publishedAt": "2026-12-18T07:55:04.000Z"
     },
     {
-      "id": "hn:50949205",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-      "titleZh": "美军应用AI后平民伤亡增加：技术带来的伦理争议",
-      "why": "关于AI军事应用导致平民伤亡增加的讨论引发了对技术伦理的深刻反思。",
-      "url": "https://news.ycombinator.com/item?id=50949205",
-      "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
-      "metric": {
-        "up": 71,
-        "comments": 40
-      },
-      "heat": 0.086,
-      "publishedAt": "2026-12-18T09:50:47.000Z"
-    },
-    {
       "id": "v2ex:1265803",
       "src": "v2ex",
       "source": "V2EX",
@@ -690,6 +673,23 @@
       },
       "heat": 0.086,
       "publishedAt": "2026-12-18T01:38:40.000Z"
+    },
+    {
+      "id": "hn:50949205",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+      "titleZh": "美军应用AI后平民伤亡增加：技术带来的伦理争议",
+      "why": "关于AI军事应用导致平民伤亡增加的讨论引发了对技术伦理的深刻反思。",
+      "url": "https://news.ycombinator.com/item?id=50949205",
+      "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+      "metric": {
+        "up": 71,
+        "comments": 40
+      },
+      "heat": 0.085,
+      "publishedAt": "2026-12-18T09:50:47.000Z"
     }
   ],
   "homeCount": 5
