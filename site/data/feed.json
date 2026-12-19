@@ -5149,56 +5149,11 @@
       "importance": 2,
       "community": false,
       "dd": 1
-    },
-    {
-      "id": "mistral-news:835e678b11fa",
-      "source": "mistral-news",
-      "sourceName": "Mistral News",
-      "vendor": "Mistral",
-      "category": "model",
-      "title": "Mistral发布Voxtral 3语音Agent SDK与语音模型",
-      "summary": "Mistral推出Voxtral 3系列，包括语音转写模型Voxtral Small Transcribe 3（支持50+语言、说话人分离、上下文偏置、轮次结束检测）和语音合成模型Voxtral Mini TTS 3（35+语言、50+方言，可按语境调整情绪与语速）。配套语音Agent SDK把听、推理、工具调用和说话整合为实时流式管线，可通过Mistral欧盟托管API或私有化部署使用，面向呼叫中心、虚拟助手等场景。另外提供Pro Voice声音适配。",
-      "originalTitle": "Voxtral 3",
-      "url": "https://mistral.ai/news/voxtral-3/",
-      "publishedAt": "2026-10-20T12:00:22.000Z",
-      "importance": 4,
-      "community": false,
-      "dd": 1
-    },
-    {
-      "id": "claude-release-notes:October 20, 2026:ed46835d6559",
-      "source": "claude-release-notes",
-      "sourceName": "Claude 平台更新日志",
-      "vendor": "Anthropic",
-      "category": "feature",
-      "title": "Claude API新增用户档案与组织级Webhook",
-      "summary": "Claude平台上线user profiles，可标记每次API请求对应的终端客户，使安全处置只作用于单个客户而非整个组织，SDK与ant CLI支持/v1/user_profiles接口。Admin API新增组织级webhook（beta），用于通知用户档案被限制或解封事件。管理员还可在Console的Capabilities页面关闭web fetch、设置允许或阻止的域名，Managed Agents中的web_fetch与web search也会遵循这些限制。Inference hooks对Enterprise组织转为正式可用。",
-      "originalTitle": "Claude 平台更新日志 October 20, 2026",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "publishedAt": "2026-10-20T12:00:00.000Z",
-      "importance": 3,
-      "community": false,
-      "dd": 1
-    },
-    {
-      "id": "openai-news:dbaa90254253",
-      "source": "openai-news",
-      "sourceName": "OpenAI News",
-      "vendor": "OpenAI",
-      "category": "statement",
-      "title": "OpenAI收购Orchestra Bio",
-      "summary": "OpenAI宣布收购生命科学平台Orchestra Bio，将其团队与技术并入面向科研的Rosalind产品线。Orchestra的平台用AI Agent协调药物研发流程，例如某个环节出问题时可定位受影响的试验与时间线并比较应对方案。OpenAI计划结合GPT-Rosalind与Rosalind Workbench，构建帮助团队衔接研究发现与后续研究、决策的Agent，加快新药开发。",
-      "originalTitle": "OpenAI acquires Orchestra Bio",
-      "url": "https://openai.com/index/openai-to-acquire-orchestra-bio",
-      "publishedAt": "2026-10-20T00:00:00.000Z",
-      "importance": 3,
-      "community": false,
-      "dd": 1
     }
   ],
   "updatedAt": "2026-12-19T01:48:03.088Z",
   "schema": 2,
-  "since": "2026-10-19T16:00:00.000Z",
+  "since": "2026-10-20T16:00:00.000Z",
   "days": 60,
   "total": 1047
 }
