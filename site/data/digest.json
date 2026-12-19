@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T20:47:49.675Z",
-  "rangeStart": "2026-12-11T20:47:43.806Z",
-  "rangeEnd": "2026-12-18T20:47:43.806Z",
-  "total": 54,
-  "intro": "本周 AI 领域迎来重磅爆发，Google 发布了 Gemini 系列多款实时音视频与决策模型，OpenAI 推出的全双工视频交互功能与桌面自动化工具重塑了生产力体验，Anthropic 则持续深化其开发工具链与 MCP 生态建设。",
+  "generatedAt": "2026-12-19T09:17:49.509Z",
+  "rangeStart": "2026-12-12T09:17:44.156Z",
+  "rangeEnd": "2026-12-19T09:17:44.156Z",
+  "total": 56,
+  "intro": "本周 AI 领域迎来爆发式更新：OpenAI 推出实时视频交互的 GPT-Live，Google 多款 Gemini 系列模型密集发布，Claude 则在终端工具与 MCP 生态建设上持续发力。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,7 +15,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-18T08:00:00.000Z",
-      "why": "GPT-Live-1.2 带来原生全双工视频交互，极大提升了 AI 处理复杂实时场景的能力。"
+      "why": "GPT-Live-1.2 引入原生全双工视频能力，将大幅改变人机实时协作与视觉辅助的交互体验。"
     },
     {
       "id": "deepmind-blog:1b0d3f6ab7d7",
@@ -26,18 +26,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-16T20:03:38.000Z",
-      "why": "Gemini Live Duplex 实现无缝音视频沟通，为开发者提供了更自然的实时交互方案。"
-    },
-    {
-      "id": "openai-news:250fe17bbcbb",
-      "title": "OpenAI发布Skydive功能，支持Mac桌面自动化",
-      "summary": "Skydive是运行在macOS ChatGPT客户端上的新交互界面，允许AI实时查看并操作用户电脑。该功能基于GPT-6模型，操作速度较以往计算机使用功能提升10倍，支持语音与文字指令。目前已向除EEA、英国和瑞士外的Pro及全球Business Premium用户推送，未来将支持Windows及更多地区。",
-      "url": "https://openai.com/index/meet-skydive",
-      "vendor": "OpenAI",
-      "category": "feature",
-      "importance": 5,
-      "publishedAt": "2026-12-14T18:00:00.000Z",
-      "why": "Skydive 显著提升 AI 操作电脑的速度，直接将 Mac 转化为可交互的自动化工作台。"
+      "why": "Gemini Live 系列通过全双工音频与多语言支持，并提供缓存折扣，显著提升了实时对话应用的开发性价比。"
     },
     {
       "id": "mistral-news:ec20de4376ee",
@@ -48,18 +37,29 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-17T12:00:06.000Z",
-      "why": "Mistral 5 系列 Nano 与 Flash 为开发者提供了高性能、高防御力的本地模型部署新选择。"
+      "why": "Mistral 5 系列高效能模型发布，为开发者提供了性能更强且侧重网络安全防御的开源新选择。"
     },
     {
-      "id": "claude-release-notes:December 18, 2026:90c0a1845471",
-      "title": "Claude MCP 工具正式支持图片传输",
-      "summary": "Anthropic 宣布在 MCP (Model Context Protocol) 连接器中新增图片传输功能（目前为 Beta 版）。开发者可通过设置 mcp-client-2026-11-21 beta 头，使 Claude 能够接收工具返回的图片信息，并将其整合在 mcp_tool_result 块中，提升了工具调用的交互能力。",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "id": "openai-news:250fe17bbcbb",
+      "title": "OpenAI发布Skydive功能，支持Mac桌面自动化",
+      "summary": "Skydive是运行在macOS ChatGPT客户端上的新交互界面，允许AI实时查看并操作用户电脑。该功能基于GPT-6模型，操作速度较以往计算机使用功能提升10倍，支持语音与文字指令。目前已向除EEA、英国和瑞士外的Pro及全球Business Premium用户推送，未来将支持Windows及更多地区。",
+      "url": "https://openai.com/index/meet-skydive",
+      "vendor": "OpenAI",
+      "category": "feature",
+      "importance": 5,
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "why": "Skydive 功能赋予 AI 直接操控桌面应用的能力，大幅提升了自动化工作流的处理速度与便捷性。"
+    },
+    {
+      "id": "claude-code-releases:61bd75925466",
+      "title": "Claude Code v2.1.353 更新发布",
+      "summary": "Claude Code 发布 2.1.353 版本，MCP 服务器技能正式上线。新增命令行交互功能：支持输出前序回答、通过 Ctrl+x d 跳过被拦截指令，并在 Ghostty 和 kitty 等终端中引入图片缩略图及悬停链接提示。此外，版本完善了针对 Claude Opus 4.1 的弃用提醒，并修复了包括沙盒路径配置、/rewind 逻辑及 subagents 在内的多项性能问题。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
       "vendor": "Anthropic",
       "category": "feature",
       "importance": 3,
-      "publishedAt": "2026-12-18T12:00:00.000Z",
-      "why": "MCP 支持图片传输进一步打破了协议限制，让 Claude 工具调用具备了更强的多模态感知力。"
+      "publishedAt": "2026-12-18T20:34:55.000Z",
+      "why": "Claude Code 全面集成 MCP 服务器技能，进一步强化了 AI 在本地终端辅助编程的生态控制力。"
     }
   ]
 }
