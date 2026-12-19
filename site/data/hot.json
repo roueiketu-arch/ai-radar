@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:48:03.088Z",
+  "updatedAt": "2026-12-19T02:17:45.200Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 23
+      "count": 24
     },
     "github": {
       "ok": true,
@@ -30,11 +30,27 @@
       "url": "https://news.ycombinator.com/item?id=50953587",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 613,
-        "comments": 486
+        "up": 621,
+        "comments": 493
       },
       "heat": 1,
       "publishedAt": "2026-12-18T16:33:12.000Z"
+    },
+    {
+      "id": "v2ex:1265710",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "求助帖：如果最大化利用 codex 和 antigravity 来提高高中生的成绩？",
+      "titleZh": "利用 AI 工具辅助高中学习的经验探讨",
+      "why": "家长探讨如何通过大模型等 AI 工具提升高中学科成绩的有效方法。",
+      "url": "https://www.v2ex.com/t/1265710",
+      "link": "",
+      "metric": {
+        "comments": 42
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-18T06:42:30.000Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -48,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1243,
-        "total": 352084
+        "total": 352095
       },
       "heat": 1,
-      "publishedAt": "2026-12-19T01:48:03.088Z"
+      "publishedAt": "2026-12-19T02:17:45.200Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3835,
-        "trend": 3142
+        "likes": 3839,
+        "trend": 3145
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -82,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1184,
-        "total": 73610
+        "total": 73628
       },
       "heat": 0.953,
-      "publishedAt": "2026-12-19T01:48:03.088Z"
+      "publishedAt": "2026-12-19T02:17:45.200Z"
     },
     {
       "id": "github:openai/plugins",
@@ -99,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1136,
-        "total": 12018
+        "total": 12024
       },
       "heat": 0.914,
-      "publishedAt": "2026-12-19T01:48:03.088Z"
+      "publishedAt": "2026-12-19T02:17:45.200Z"
     },
     {
       "id": "hf:paper:2612.28817",
@@ -132,10 +148,10 @@
       "url": "https://huggingface.co/papers/2612.29160",
       "link": "",
       "metric": {
-        "up": 61,
+        "up": 62,
         "comments": 1
       },
-      "heat": 0.777,
+      "heat": 0.789,
       "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
@@ -152,7 +168,7 @@
         "up": 56,
         "comments": 1
       },
-      "heat": 0.713,
+      "heat": 0.712,
       "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
@@ -184,10 +200,10 @@
       "link": "",
       "metric": {
         "stars": 718,
-        "total": 6596
+        "total": 6604
       },
       "heat": 0.578,
-      "publishedAt": "2026-12-19T01:48:03.088Z"
+      "publishedAt": "2026-12-19T02:17:45.200Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -201,10 +217,10 @@
       "link": "",
       "metric": {
         "stars": 712,
-        "total": 340461
+        "total": 340473
       },
       "heat": 0.573,
-      "publishedAt": "2026-12-19T01:48:03.088Z"
+      "publishedAt": "2026-12-19T02:17:45.200Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -218,10 +234,10 @@
       "link": "",
       "metric": {
         "stars": 677,
-        "total": 4071
+        "total": 4098
       },
       "heat": 0.545,
-      "publishedAt": "2026-12-19T01:48:03.088Z"
+      "publishedAt": "2026-12-19T02:17:45.200Z"
     },
     {
       "id": "hn:50948647",
@@ -234,10 +250,10 @@
       "url": "https://news.ycombinator.com/item?id=50948647",
       "link": "https://hamel.dev/blog/posts/benchmarks/",
       "metric": {
-        "up": 483,
+        "up": 490,
         "comments": 175
       },
-      "heat": 0.526,
+      "heat": 0.523,
       "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
@@ -258,6 +274,23 @@
       "publishedAt": "2026-12-17T11:26:37.000Z"
     },
     {
+      "id": "hf:paper:2612.29408",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+      "titleZh": "AutoCV-Bench：评估前沿模型自主解决 CV 任务的能力",
+      "why": "研究探讨了让大模型从预测器转向自主构建可部署的计算机视觉系统。",
+      "url": "https://huggingface.co/papers/2612.29408",
+      "link": "",
+      "metric": {
+        "up": 39,
+        "comments": 2
+      },
+      "heat": 0.496,
+      "publishedAt": "2026-12-17T13:54:49.000Z"
+    },
+    {
       "id": "hf:paper:2612.29005",
       "src": "hf",
       "source": "Hugging Face",
@@ -271,25 +304,8 @@
         "up": 38,
         "comments": 1
       },
-      "heat": 0.484,
+      "heat": 0.483,
       "publishedAt": "2026-12-17T10:58:28.000Z"
-    },
-    {
-      "id": "hf:paper:2612.29408",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-      "titleZh": "AutoCV-Bench：评估前沿模型自主解决 CV 任务的能力",
-      "why": "研究探讨了让大模型从预测器转向自主构建可部署的计算机视觉系统。",
-      "url": "https://huggingface.co/papers/2612.29408",
-      "link": "",
-      "metric": {
-        "up": 38,
-        "comments": 2
-      },
-      "heat": 0.484,
-      "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
       "id": "hn:50953208",
@@ -302,10 +318,10 @@
       "url": "https://news.ycombinator.com/item?id=50953208",
       "link": "https://openai.com/index/introducing-gpt-live-1-2/",
       "metric": {
-        "up": 400,
-        "comments": 171
+        "up": 405,
+        "comments": 174
       },
-      "heat": 0.468,
+      "heat": 0.469,
       "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
@@ -319,10 +335,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1479,
-        "trend": 1353
+        "likes": 1484,
+        "trend": 1358
       },
-      "heat": 0.431,
+      "heat": 0.432,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -336,10 +352,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10597,
-        "trend": 1252
+        "likes": 10600,
+        "trend": 1250
       },
-      "heat": 0.398,
+      "heat": 0.397,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -353,10 +369,10 @@
       "url": "https://news.ycombinator.com/item?id=50954030",
       "link": "",
       "metric": {
-        "up": 145,
-        "comments": 219
+        "up": 148,
+        "comments": 223
       },
-      "heat": 0.368,
+      "heat": 0.37,
       "publishedAt": "2026-12-18T16:59:32.000Z"
     },
     {
@@ -370,43 +386,11 @@
       "url": "https://news.ycombinator.com/item?id=50956920",
       "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "metric": {
-        "up": 133,
+        "up": 134,
         "comments": 215
       },
-      "heat": 0.355,
+      "heat": 0.351,
       "publishedAt": "2026-12-18T20:30:37.000Z"
-    },
-    {
-      "id": "v2ex:1265791",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "6.3 Astra 是真的让我觉得 AGI 临近了",
-      "titleZh": "Google Astra 演示引发关于 AGI 的热议",
-      "why": "网友认为 Astra 在多模态融合与现实问题解决能力上表现惊人，展现了 AGI 的潜质。",
-      "url": "https://www.v2ex.com/t/1265791",
-      "link": "",
-      "metric": {
-        "comments": 11
-      },
-      "heat": 0.314,
-      "publishedAt": "2026-12-18T10:41:54.000Z"
-    },
-    {
-      "id": "v2ex:1265727",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "终于把 GPT 驯服了",
-      "titleZh": "分享个人成功驯服 GPT 的心得与技巧",
-      "why": "V2EX 用户交流通过特定提示词或工作流有效调教 GPT 的使用心得。",
-      "url": "https://www.v2ex.com/t/1265727",
-      "link": "",
-      "metric": {
-        "comments": 10
-      },
-      "heat": 0.286,
-      "publishedAt": "2026-12-18T07:36:02.000Z"
     },
     {
       "id": "hf:paper:2612.28590",
@@ -460,21 +444,21 @@
       "publishedAt": "2026-12-17T11:53:57.000Z"
     },
     {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
+      "id": "hn:50958822",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "titleZh": "Anthropic的Rattle解析器被发现存在三个漏洞",
+      "why": "安全研究人员披露了Anthropic工具中的解析漏洞，引发对AI系统安全性的讨论。",
+      "url": "https://news.ycombinator.com/item?id=50958822",
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "metric": {
-        "likes": 1151,
-        "trend": 712
+        "up": 258,
+        "comments": 64
       },
-      "heat": 0.227,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
+      "heat": 0.24,
+      "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
       "id": "hn:50956530",
@@ -487,11 +471,28 @@
       "url": "https://news.ycombinator.com/item?id=50956530",
       "link": "https://github.com/V3sr/chonk.cpp",
       "metric": {
-        "up": 204,
-        "comments": 75
+        "up": 213,
+        "comments": 76
       },
-      "heat": 0.223,
+      "heat": 0.227,
       "publishedAt": "2026-12-18T19:57:18.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 1152,
+        "trend": 705
+      },
+      "heat": 0.224,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hf:paper:2612.29037",
@@ -511,21 +512,36 @@
       "publishedAt": "2026-12-17T11:11:43.000Z"
     },
     {
-      "id": "hn:50958822",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1265791",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "titleZh": "Anthropic的Rattle解析器被发现存在三个漏洞",
-      "why": "安全研究人员披露了Anthropic工具中的解析漏洞，引发对AI系统安全性的讨论。",
-      "url": "https://news.ycombinator.com/item?id=50958822",
-      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "title": "6.3 Astra 是真的让我觉得 AGI 临近了",
+      "titleZh": "Google Astra 演示引发关于 AGI 的热议",
+      "why": "网友认为 Astra 在多模态融合与现实问题解决能力上表现惊人，展现了 AGI 的潜质。",
+      "url": "https://www.v2ex.com/t/1265791",
+      "link": "",
       "metric": {
-        "up": 222,
-        "comments": 53
+        "comments": 11
       },
-      "heat": 0.207,
-      "publishedAt": "2026-12-18T23:17:24.000Z"
+      "heat": 0.193,
+      "publishedAt": "2026-12-18T10:41:54.000Z"
+    },
+    {
+      "id": "v2ex:1265727",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "终于把 GPT 驯服了",
+      "titleZh": "分享个人成功驯服 GPT 的心得与技巧",
+      "why": "V2EX 用户交流通过特定提示词或工作流有效调教 GPT 的使用心得。",
+      "url": "https://www.v2ex.com/t/1265727",
+      "link": "",
+      "metric": {
+        "comments": 10
+      },
+      "heat": 0.175,
+      "publishedAt": "2026-12-18T07:36:02.000Z"
     },
     {
       "id": "hn:50946994",
@@ -541,7 +557,7 @@
         "up": 141,
         "comments": 62
       },
-      "heat": 0.167,
+      "heat": 0.165,
       "publishedAt": "2026-12-18T04:32:10.000Z"
     },
     {
@@ -555,8 +571,8 @@
       "url": "https://news.ycombinator.com/item?id=50955160",
       "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
       "metric": {
-        "up": 105,
-        "comments": 56
+        "up": 106,
+        "comments": 57
       },
       "heat": 0.137,
       "publishedAt": "2026-12-18T18:16:57.000Z"
@@ -575,8 +591,75 @@
         "up": 60,
         "comments": 60
       },
-      "heat": 0.114,
+      "heat": 0.112,
       "publishedAt": "2026-12-18T07:55:04.000Z"
+    },
+    {
+      "id": "v2ex:1265844",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "A/ 发钱了",
+      "titleZh": "Claude 免费发放使用额度",
+      "why": "用户发现 Claude 正在向部分账号发放免费使用额度，引发讨论。",
+      "url": "https://www.v2ex.com/t/1265844",
+      "link": "",
+      "metric": {
+        "comments": 6
+      },
+      "heat": 0.105,
+      "publishedAt": "2026-12-18T22:01:17.000Z"
+    },
+    {
+      "id": "hn:50949205",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+      "titleZh": "美军应用AI后平民伤亡增加：技术带来的伦理争议",
+      "why": "关于AI军事应用导致平民伤亡增加的讨论引发了对技术伦理的深刻反思。",
+      "url": "https://news.ycombinator.com/item?id=50949205",
+      "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+      "metric": {
+        "up": 70,
+        "comments": 40
+      },
+      "heat": 0.093,
+      "publishedAt": "2026-12-18T09:50:47.000Z"
+    },
+    {
+      "id": "hn:50951473",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "titleZh": "在 Wolfram Language 中调用 Apple 基础模型",
+      "why": "开发者分享了如何将 Apple 基础模型与 Wolfram 语言集成，以增强编程环境的智能能力。",
+      "url": "https://news.ycombinator.com/item?id=50951473",
+      "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "metric": {
+        "up": 83,
+        "comments": 23
+      },
+      "heat": 0.08,
+      "publishedAt": "2026-12-18T13:52:56.000Z"
+    },
+    {
+      "id": "hn:50953462",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Helium",
+      "titleZh": "谷歌推出轻量化模型 Gemini Helium",
+      "why": "开发者社区讨论谷歌新发布的轻量模型，关注其在低资源环境下的性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50953462",
+      "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "metric": {
+        "up": 87,
+        "comments": 20
+      },
+      "heat": 0.079,
+      "publishedAt": "2026-12-18T16:24:46.000Z"
     },
     {
       "id": "v2ex:1265673",
@@ -591,7 +674,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.114,
+      "heat": 0.07,
       "publishedAt": "2026-12-18T04:30:18.000Z"
     },
     {
@@ -607,88 +690,8 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.114,
+      "heat": 0.07,
       "publishedAt": "2026-12-18T04:13:44.000Z"
-    },
-    {
-      "id": "v2ex:1265653",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "我发现 AI 的一个问题是：无法分清楚主次详略",
-      "titleZh": "网友热议：为何AI生成的文档和UI设计往往抓不住重点",
-      "why": "用户探讨AI在处理复杂任务时逻辑主次不分、输出冗余的问题，引发了对AI能力局限性的广泛讨论。",
-      "url": "https://www.v2ex.com/t/1265653",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.114,
-      "publishedAt": "2026-12-18T03:31:07.000Z"
-    },
-    {
-      "id": "v2ex:1265844",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "A/ 发钱了",
-      "titleZh": "Claude 免费发放使用额度",
-      "why": "用户发现 Claude 正在向部分账号发放免费使用额度，引发讨论。",
-      "url": "https://www.v2ex.com/t/1265844",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.114,
-      "publishedAt": "2026-12-18T22:01:17.000Z"
-    },
-    {
-      "id": "v2ex:1265735",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "时至今日，有没有封号风险低的在 Magpie 里接 Google AI 订阅的方法？",
-      "titleZh": "如何低风险将Google AI订阅接入Magpie插件",
-      "why": "用户寻求将Google AI服务接入Magpie以优化AI工作流并规避账号风险。",
-      "url": "https://www.v2ex.com/t/1265735",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.114,
-      "publishedAt": "2026-12-18T07:52:54.000Z"
-    },
-    {
-      "id": "v2ex:1265757",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "deepseek 炸了，何意谓？",
-      "titleZh": "DeepSeek 服务疑似出现大规模中断",
-      "why": "用户反馈 DeepSeek 服务无法正常访问，引发对服务器稳定性的讨论。",
-      "url": "https://www.v2ex.com/t/1265757",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.114,
-      "publishedAt": "2026-12-18T09:15:40.000Z"
-    },
-    {
-      "id": "v2ex:1265654",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "ds 模型推理还得用 vllm",
-      "titleZh": "大模型推理引擎选型建议：vLLM 与 SGLang 实测",
-      "why": "开发者分享了使用 vLLM 替换 SGLang 后，在推理速度与吞吐量上的显著提升。",
-      "url": "https://www.v2ex.com/t/1265654",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.114,
-      "publishedAt": "2026-12-18T03:31:14.000Z"
     }
   ],
   "homeCount": 5
