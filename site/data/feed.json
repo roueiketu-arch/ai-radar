@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "status:50993ab799d3",
+      "source": "status-claude",
+      "sourceName": "Claude 状态页",
+      "vendor": "Anthropic",
+      "category": "status",
+      "title": "Claude iOS版出现Apple登录故障",
+      "summary": "Claude iOS移动端出现部分用户无法通过Apple账号登录的问题。目前该故障处于处理中状态，可能影响部分使用Apple ID进行身份验证的iOS端用户。请受影响用户关注官方状态页以获取恢复更新。",
+      "originalTitle": "Some users unable to sign in with Apple on the Claude iOS app",
+      "url": "https://status.claude.com/incidents/km1ylh66ddcx",
+      "publishedAt": "2026-12-19T17:55:43.000Z",
+      "importance": 2,
+      "community": false
+    },
+    {
       "id": "claude-code-releases:61bd75925466",
       "source": "claude-code-releases",
       "sourceName": "Claude Code Releases",
@@ -5151,9 +5165,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-19T01:48:03.088Z",
+  "updatedAt": "2026-12-19T17:56:25.887Z",
   "schema": 2,
   "since": "2026-10-20T16:00:00.000Z",
   "days": 60,
-  "total": 1047
+  "total": 1048
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:47:44.263Z",
+  "updatedAt": "2026-12-19T17:56:25.887Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 60
+      "count": 59
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50960304",
       "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "metric": {
-        "up": 643,
-        "comments": 681
+        "up": 645,
+        "comments": 683
       },
       "heat": 1,
       "publishedAt": "2026-12-19T01:45:19.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1319,
-        "total": 4971
+        "total": 4978
       },
       "heat": 1,
-      "publishedAt": "2026-12-19T17:47:44.263Z"
+      "publishedAt": "2026-12-19T17:56:25.887Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -131,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 1170,
-        "total": 352840
+        "total": 352848
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-19T17:47:44.263Z"
+      "publishedAt": "2026-12-19T17:56:25.887Z"
     },
     {
       "id": "v2ex:1265956",
@@ -180,10 +180,10 @@
       "url": "https://news.ycombinator.com/item?id=50965083",
       "link": "https://twitter.com/mark_k/status/2134189805395120497",
       "metric": {
-        "up": 810,
-        "comments": 313
+        "up": 849,
+        "comments": 335
       },
-      "heat": 0.716,
+      "heat": 0.755,
       "publishedAt": "2026-12-19T14:06:24.000Z"
     },
     {
@@ -282,8 +282,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1664,
-        "trend": 1525
+        "likes": 1666,
+        "trend": 1526
       },
       "heat": 0.47,
       "publishedAt": "2026-12-16T13:29:19.000Z"
@@ -300,10 +300,10 @@
       "link": "",
       "metric": {
         "stars": 598,
-        "total": 10963
+        "total": 10964
       },
       "heat": 0.453,
-      "publishedAt": "2026-12-19T17:47:44.263Z"
+      "publishedAt": "2026-12-19T17:56:25.887Z"
     },
     {
       "id": "hn:50958822",
@@ -319,8 +319,25 @@
         "up": 542,
         "comments": 141
       },
-      "heat": 0.411,
+      "heat": 0.41,
       "publishedAt": "2026-12-18T23:17:24.000Z"
+    },
+    {
+      "id": "hn:50966598",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "titleZh": "Mitnc 协议发布：除 Anthropic 外皆可使用",
+      "why": "开发者针对 AI 模型版权限制推出了新开源协议，限制 Anthropic 使用其成果引发热议。",
+      "url": "https://news.ycombinator.com/item?id=50966598",
+      "link": "https://github.com/the-shop/mitnc",
+      "metric": {
+        "up": 486,
+        "comments": 161
+      },
+      "heat": 0.402,
+      "publishedAt": "2026-12-19T16:14:51.000Z"
     },
     {
       "id": "v2ex:1265933",
@@ -349,28 +366,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10669,
-        "trend": 1182
+        "likes": 10670,
+        "trend": 1181
       },
       "heat": 0.364,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hn:50966598",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "titleZh": "Mitnc 协议发布：除 Anthropic 外皆可使用",
-      "why": "开发者针对 AI 模型版权限制推出了新开源协议，限制 Anthropic 使用其成果引发热议。",
-      "url": "https://news.ycombinator.com/item?id=50966598",
-      "link": "https://github.com/the-shop/mitnc",
-      "metric": {
-        "up": 450,
-        "comments": 137
-      },
-      "heat": 0.361,
-      "publishedAt": "2026-12-19T16:14:51.000Z"
     },
     {
       "id": "github:google-gemini/gemini-skills",
@@ -384,10 +384,10 @@
       "link": "",
       "metric": {
         "stars": 464,
-        "total": 6959
+        "total": 6964
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-19T17:47:44.263Z"
+      "publishedAt": "2026-12-19T17:56:25.887Z"
     },
     {
       "id": "hn:50960937",
@@ -400,8 +400,8 @@
       "url": "https://news.ycombinator.com/item?id=50960937",
       "link": "",
       "metric": {
-        "up": 375,
-        "comments": 137
+        "up": 376,
+        "comments": 138
       },
       "heat": 0.324,
       "publishedAt": "2026-12-19T03:07:18.000Z"
@@ -418,7 +418,7 @@
       "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "metric": {
         "up": 155,
-        "comments": 239
+        "comments": 240
       },
       "heat": 0.316,
       "publishedAt": "2026-12-18T20:30:37.000Z"
@@ -434,11 +434,27 @@
       "url": "https://news.ycombinator.com/item?id=50956530",
       "link": "https://github.com/V3sr/chonk.cpp",
       "metric": {
-        "up": 391,
+        "up": 392,
         "comments": 111
       },
-      "heat": 0.306,
+      "heat": 0.305,
       "publishedAt": "2026-12-18T19:57:18.000Z"
+    },
+    {
+      "id": "v2ex:1265930",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "除了 Claude、开通那个 ai、哪种套餐最划算、用量非常大的情况下",
+      "titleZh": "大模型高频使用场景下，哪种付费套餐最划算？",
+      "why": "用户讨论在Claude等主流模型外，高用量需求下的高性价比API或订阅选择。",
+      "url": "https://www.v2ex.com/t/1265930",
+      "link": "",
+      "metric": {
+        "comments": 12
+      },
+      "heat": 0.286,
+      "publishedAt": "2026-12-19T09:10:06.000Z"
     },
     {
       "id": "hf:paper:2612.29130",
@@ -485,27 +501,11 @@
       "url": "https://news.ycombinator.com/item?id=50964854",
       "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "metric": {
-        "up": 235,
-        "comments": 145
+        "up": 243,
+        "comments": 146
       },
-      "heat": 0.262,
+      "heat": 0.266,
       "publishedAt": "2026-12-19T13:39:22.000Z"
-    },
-    {
-      "id": "v2ex:1265930",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "除了 Claude、开通那个 ai、哪种套餐最划算、用量非常大的情况下",
-      "titleZh": "大模型高频使用场景下，哪种付费套餐最划算？",
-      "why": "用户讨论在Claude等主流模型外，高用量需求下的高性价比API或订阅选择。",
-      "url": "https://www.v2ex.com/t/1265930",
-      "link": "",
-      "metric": {
-        "comments": 11
-      },
-      "heat": 0.262,
-      "publishedAt": "2026-12-19T09:10:06.000Z"
     },
     {
       "id": "github:0x4m4/hexstrike-ai",
@@ -519,10 +519,10 @@
       "link": "",
       "metric": {
         "stars": 334,
-        "total": 15574
+        "total": 15577
       },
       "heat": 0.253,
-      "publishedAt": "2026-12-19T17:47:44.263Z"
+      "publishedAt": "2026-12-19T17:56:25.887Z"
     },
     {
       "id": "github:google/gnm",
@@ -536,10 +536,10 @@
       "link": "",
       "metric": {
         "stars": 329,
-        "total": 2665
+        "total": 2679
       },
       "heat": 0.249,
-      "publishedAt": "2026-12-19T17:47:44.263Z"
+      "publishedAt": "2026-12-19T17:56:25.887Z"
     },
     {
       "id": "v2ex:1265931",
@@ -602,10 +602,10 @@
       "link": "",
       "metric": {
         "stars": 305,
-        "total": 4045
+        "total": 4046
       },
       "heat": 0.231,
-      "publishedAt": "2026-12-19T17:47:44.263Z"
+      "publishedAt": "2026-12-19T17:56:25.887Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -618,10 +618,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 649,
-        "trend": 618
+        "likes": 653,
+        "trend": 622
       },
-      "heat": 0.19,
+      "heat": 0.192,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -636,10 +636,10 @@
       "link": "",
       "metric": {
         "stars": 241,
-        "total": 40526
+        "total": 40527
       },
       "heat": 0.183,
-      "publishedAt": "2026-12-19T17:47:44.263Z"
+      "publishedAt": "2026-12-19T17:56:25.887Z"
     },
     {
       "id": "v2ex:1265859",

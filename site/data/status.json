@@ -1,10 +1,16 @@
 {
-  "updatedAt": "2026-12-19T17:47:44.263Z",
+  "updatedAt": "2026-12-19T17:56:25.887Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
       "page": "https://status.claude.com",
       "items": [
+        {
+          "title": "Some users unable to sign in with Apple on the Claude iOS app",
+          "url": "https://status.claude.com/incidents/km1ylh66ddcx",
+          "publishedAt": "2026-12-19T17:55:43.000Z",
+          "resolved": false
+        },
         {
           "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
           "url": "https://status.claude.com/incidents/2bh29nlrjdcv",
@@ -55,14 +61,14 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-19T17:47:44.263Z"
+      "fetchedAt": "2026-12-19T17:56:25.887Z"
     },
     "Google": {
       "name": "Google（Gemini）",
       "page": "https://aistudio.google.com/status",
       "items": [],
       "filtered": true,
-      "fetchedAt": "2026-12-19T17:47:44.263Z"
+      "fetchedAt": "2026-12-19T17:56:25.887Z"
     },
     "OpenAI": {
       "name": "OpenAI 状态页",
@@ -226,7 +232,7 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-19T17:47:44.263Z"
+      "fetchedAt": "2026-12-19T17:56:25.887Z"
     }
   }
 }
