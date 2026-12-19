@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:17:44.156Z",
+  "updatedAt": "2026-12-19T09:47:42.435Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50953587",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 684,
-        "comments": 561
+        "up": 692,
+        "comments": 569
       },
       "heat": 1,
       "publishedAt": "2026-12-18T16:33:12.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1243,
-        "total": 352424
+        "total": 352452
       },
       "heat": 1,
-      "publishedAt": "2026-12-19T09:17:44.156Z"
+      "publishedAt": "2026-12-19T09:47:42.435Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,11 +64,27 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3905,
+        "likes": 3908,
         "trend": 3191
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "v2ex:1265863",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "你们的 Claude 日常够用嘛",
+      "titleZh": "Claude Pro用户吐槽额度严重不足",
+      "why": "用户讨论订阅Claude Pro后的额度使用体验，反映日常任务常因额度耗尽受限。",
+      "url": "https://www.v2ex.com/t/1265863",
+      "link": "",
+      "metric": {
+        "comments": 19
+      },
+      "heat": 0.971,
+      "publishedAt": "2026-12-19T02:45:14.000Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -82,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1184,
-        "total": 73856
+        "total": 73883
       },
       "heat": 0.953,
-      "publishedAt": "2026-12-19T09:17:44.156Z"
+      "publishedAt": "2026-12-19T09:47:42.435Z"
     },
     {
       "id": "hf:paper:2612.28817",
@@ -116,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1136,
-        "total": 12149
+        "total": 12160
       },
       "heat": 0.914,
-      "publishedAt": "2026-12-19T09:17:44.156Z"
+      "publishedAt": "2026-12-19T09:47:42.435Z"
     },
     {
       "id": "hn:50960304",
@@ -132,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=50960304",
       "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "metric": {
-        "up": 507,
-        "comments": 525
+        "up": 516,
+        "comments": 537
       },
-      "heat": 0.862,
+      "heat": 0.869,
       "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
@@ -201,10 +217,10 @@
       "link": "",
       "metric": {
         "stars": 718,
-        "total": 6730
+        "total": 6740
       },
       "heat": 0.578,
-      "publishedAt": "2026-12-19T09:17:44.156Z"
+      "publishedAt": "2026-12-19T09:47:42.435Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -218,10 +234,10 @@
       "link": "",
       "metric": {
         "stars": 712,
-        "total": 340614
+        "total": 340630
       },
       "heat": 0.573,
-      "publishedAt": "2026-12-19T09:17:44.156Z"
+      "publishedAt": "2026-12-19T09:47:42.435Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -235,10 +251,10 @@
       "link": "",
       "metric": {
         "stars": 677,
-        "total": 4443
+        "total": 4485
       },
       "heat": 0.545,
-      "publishedAt": "2026-12-19T09:17:44.156Z"
+      "publishedAt": "2026-12-19T09:47:42.435Z"
     },
     {
       "id": "hf:paper:2612.29005",
@@ -302,10 +318,10 @@
       "url": "https://news.ycombinator.com/item?id=50953208",
       "link": "https://openai.com/index/introducing-gpt-live-1-2/",
       "metric": {
-        "up": 438,
+        "up": 440,
         "comments": 199
       },
-      "heat": 0.463,
+      "heat": 0.458,
       "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
@@ -319,27 +335,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1552,
-        "trend": 1421
+        "likes": 1555,
+        "trend": 1423
       },
-      "heat": 0.445,
+      "heat": 0.446,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "v2ex:1265863",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "你们的 Claude 日常够用嘛",
-      "titleZh": "Claude Pro用户吐槽额度严重不足",
-      "why": "用户讨论订阅Claude Pro后的额度使用体验，反映日常任务常因额度耗尽受限。",
-      "url": "https://www.v2ex.com/t/1265863",
-      "link": "",
-      "metric": {
-        "comments": 14
-      },
-      "heat": 0.4,
-      "publishedAt": "2026-12-19T02:45:14.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -369,8 +369,8 @@
       "url": "https://news.ycombinator.com/item?id=50958822",
       "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "metric": {
-        "up": 459,
-        "comments": 112
+        "up": 465,
+        "comments": 113
       },
       "heat": 0.378,
       "publishedAt": "2026-12-18T23:17:24.000Z"
@@ -386,28 +386,11 @@
       "url": "https://news.ycombinator.com/item?id=50954030",
       "link": "",
       "metric": {
-        "up": 173,
+        "up": 174,
         "comments": 237
       },
-      "heat": 0.358,
+      "heat": 0.354,
       "publishedAt": "2026-12-18T16:59:32.000Z"
-    },
-    {
-      "id": "hn:50956920",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-      "titleZh": "Google AI可解释性团队负责人宣布离职",
-      "why": "该负责人分享了在Google从事AI可解释性研究三年的心得与离职原因，引发业内对AI透明度的关注。",
-      "url": "https://news.ycombinator.com/item?id=50956920",
-      "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-      "metric": {
-        "up": 148,
-        "comments": 231
-      },
-      "heat": 0.338,
-      "publishedAt": "2026-12-18T20:30:37.000Z"
     },
     {
       "id": "v2ex:1265904",
@@ -420,10 +403,27 @@
       "url": "https://www.v2ex.com/t/1265904",
       "link": "",
       "metric": {
-        "comments": 11
+        "comments": 12
       },
-      "heat": 0.314,
+      "heat": 0.343,
       "publishedAt": "2026-12-19T07:02:41.000Z"
+    },
+    {
+      "id": "hn:50956920",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "titleZh": "Google AI可解释性团队负责人宣布离职",
+      "why": "该负责人分享了在Google从事AI可解释性研究三年的心得与离职原因，引发业内对AI透明度的关注。",
+      "url": "https://news.ycombinator.com/item?id=50956920",
+      "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "metric": {
+        "up": 149,
+        "comments": 232
+      },
+      "heat": 0.335,
+      "publishedAt": "2026-12-18T20:30:37.000Z"
     },
     {
       "id": "v2ex:1265844",
@@ -469,10 +469,10 @@
       "url": "https://news.ycombinator.com/item?id=50956530",
       "link": "https://github.com/V3sr/chonk.cpp",
       "metric": {
-        "up": 295,
-        "comments": 92
+        "up": 301,
+        "comments": 93
       },
-      "heat": 0.265,
+      "heat": 0.266,
       "publishedAt": "2026-12-18T19:57:18.000Z"
     },
     {
@@ -510,23 +510,6 @@
       "publishedAt": "2026-12-17T11:11:43.000Z"
     },
     {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 1168,
-        "trend": 640
-      },
-      "heat": 0.201,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
       "id": "hn:50960937",
       "src": "hn",
       "source": "Hacker News",
@@ -537,11 +520,28 @@
       "url": "https://news.ycombinator.com/item?id=50960937",
       "link": "",
       "metric": {
-        "up": 216,
-        "comments": 67
+        "up": 231,
+        "comments": 73
       },
-      "heat": 0.194,
+      "heat": 0.206,
       "publishedAt": "2026-12-19T03:07:18.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 1169,
+        "trend": 635
+      },
+      "heat": 0.199,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hn:50955160",
@@ -554,10 +554,10 @@
       "url": "https://news.ycombinator.com/item?id=50955160",
       "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
       "metric": {
-        "up": 114,
+        "up": 115,
         "comments": 62
       },
-      "heat": 0.132,
+      "heat": 0.131,
       "publishedAt": "2026-12-18T18:16:57.000Z"
     },
     {
@@ -641,6 +641,22 @@
       "publishedAt": "2026-12-19T02:27:33.000Z"
     },
     {
+      "id": "v2ex:1265804",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "天塌啦，ChatGPT 开始占用 Codex 额度了",
+      "titleZh": "ChatGPT 额度机制调整引发用户不满",
+      "why": "用户抱怨聊天与编程额度合并，导致编程可用次数被挤占。",
+      "url": "https://www.v2ex.com/t/1265804",
+      "link": "",
+      "metric": {
+        "comments": 3
+      },
+      "heat": 0.086,
+      "publishedAt": "2026-12-18T12:05:47.000Z"
+    },
+    {
       "id": "v2ex:1265803",
       "src": "v2ex",
       "source": "V2EX",
@@ -671,23 +687,6 @@
       },
       "heat": 0.086,
       "publishedAt": "2026-12-18T01:38:40.000Z"
-    },
-    {
-      "id": "hn:50949205",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-      "titleZh": "美军应用AI后平民伤亡增加：技术带来的伦理争议",
-      "why": "关于AI军事应用导致平民伤亡增加的讨论引发了对技术伦理的深刻反思。",
-      "url": "https://news.ycombinator.com/item?id=50949205",
-      "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
-      "metric": {
-        "up": 71,
-        "comments": 40
-      },
-      "heat": 0.084,
-      "publishedAt": "2026-12-18T09:50:47.000Z"
     }
   ],
   "homeCount": 5
