@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T09:17:49.509Z",
-  "rangeStart": "2026-12-12T09:17:44.156Z",
-  "rangeEnd": "2026-12-19T09:17:44.156Z",
-  "total": 56,
-  "intro": "本周 AI 领域迎来爆发式更新：OpenAI 推出实时视频交互的 GPT-Live，Google 多款 Gemini 系列模型密集发布，Claude 则在终端工具与 MCP 生态建设上持续发力。",
+  "generatedAt": "2026-12-19T21:26:43.083Z",
+  "rangeStart": "2026-12-12T21:26:38.451Z",
+  "rangeEnd": "2026-12-19T21:26:38.451Z",
+  "total": 55,
+  "intro": "近期 AI 行业大模型竞争激烈，Google 全面铺开实时音视频与决策模型，OpenAI 推动实时多模态交互及桌面自动化，Claude 则深化开发者生态与 MCP 协议集成。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,29 +15,18 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-18T08:00:00.000Z",
-      "why": "GPT-Live-1.2 引入原生全双工视频能力，将大幅改变人机实时协作与视觉辅助的交互体验。"
+      "why": "GPT-Live-1.2实现原生全双工视频交互，极大提升了AI与真实物理环境互动的流畅度。"
     },
     {
-      "id": "deepmind-blog:1b0d3f6ab7d7",
-      "title": "Google发布Gemini Live 1与Gemini Live Duplex 1",
-      "summary": "Google推出两款实时音视频对话模型。Gemini Live Duplex 1支持全双工交互，可同时进行看、听、说，实现自然无缝沟通；Gemini Live 1则侧重全球化部署，支持70+语言和2000+声音，具备更强的多步工具调用能力。两者即日起可在Google AI Studio及Live Interactions API中使用，Gemini Live 1已在移动端Gemini App上线，并针对长会话提供95%的缓存折扣。",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "id": "openrouter:google/gemini-helium",
+      "title": "Google 发布 Gemini Helium 模型",
+      "summary": "Gemini Helium 是 Google Gemini Hydrogen 的继任者，支持文本、图像、音频、PDF 和视频输入。该模型具备推理、函数调用、JSON Schema 输出及 Google 搜索能力，支持 1048576 token 上下文长度。目前已在 OpenRouter 上架，输入价格为 1.50 美元/百万 token，输出价格为 7.50 美元/百万 token。",
+      "url": "https://openrouter.ai/google/gemini-helium",
       "vendor": "Google",
       "category": "model",
       "importance": 5,
-      "publishedAt": "2026-12-16T20:03:38.000Z",
-      "why": "Gemini Live 系列通过全双工音频与多语言支持，并提供缓存折扣，显著提升了实时对话应用的开发性价比。"
-    },
-    {
-      "id": "mistral-news:ec20de4376ee",
-      "title": "Mistral 5 系列模型 Nano 与 Flash 发布",
-      "summary": "Mistral 推出 Mistral 5 系列高效能开放模型 Nano（95B 参数，7B 活跃）与 Flash（422B 参数，24B 活跃）。该系列由 Mistral 与 NVIDIA 合作开发，在网络防御和恶意任务拒绝率上表现出色。现已开放预览，用户可通过 Hugging Face、OpenRouter 或 Mistral 平台获取，并公布了相应的 API 使用定价。",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "vendor": "Mistral",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-17T12:00:06.000Z",
-      "why": "Mistral 5 系列高效能模型发布，为开发者提供了性能更强且侧重网络安全防御的开源新选择。"
+      "publishedAt": "2026-12-18T16:45:38.000Z",
+      "why": "Google推出的新一代模型具备超长上下文与完善的函数调用能力，为开发者提供高性价比选择。"
     },
     {
       "id": "openai-news:250fe17bbcbb",
@@ -48,18 +37,29 @@
       "category": "feature",
       "importance": 5,
       "publishedAt": "2026-12-14T18:00:00.000Z",
-      "why": "Skydive 功能赋予 AI 直接操控桌面应用的能力，大幅提升了自动化工作流的处理速度与便捷性。"
+      "why": "Skydive功能让AI能实时查看并操作电脑，显著降低了跨应用自动化任务的执行门槛。"
     },
     {
-      "id": "claude-code-releases:61bd75925466",
-      "title": "Claude Code v2.1.353 更新发布",
-      "summary": "Claude Code 发布 2.1.353 版本，MCP 服务器技能正式上线。新增命令行交互功能：支持输出前序回答、通过 Ctrl+x d 跳过被拦截指令，并在 Ghostty 和 kitty 等终端中引入图片缩略图及悬停链接提示。此外，版本完善了针对 Claude Opus 4.1 的弃用提醒，并修复了包括沙盒路径配置、/rewind 逻辑及 subagents 在内的多项性能问题。",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "id": "mistral-news:ec20de4376ee",
+      "title": "Mistral 5 系列模型 Nano 与 Flash 发布",
+      "summary": "Mistral 推出 Mistral 5 系列高效能开放模型 Nano（95B 参数，7B 活跃）与 Flash（422B 参数，24B 活跃）。该系列由 Mistral 与 NVIDIA 合作开发，在网络防御和恶意任务拒绝率上表现出色。现已开放预览，用户可通过 Hugging Face、OpenRouter 或 Mistral 平台获取，并公布了相应的 API 使用定价。",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "vendor": "Mistral",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-17T12:00:06.000Z",
+      "why": "Mistral 5系列高性能开放模型发布，为构建安全防御类AI应用提供了强大的底层支撑。"
+    },
+    {
+      "id": "claude-release-notes:December 18, 2026:90c0a1845471",
+      "title": "Claude MCP 工具正式支持图片传输",
+      "summary": "Anthropic 宣布在 MCP (Model Context Protocol) 连接器中新增图片传输功能（目前为 Beta 版）。开发者可通过设置 mcp-client-2026-11-21 beta 头，使 Claude 能够接收工具返回的图片信息，并将其整合在 mcp_tool_result 块中，提升了工具调用的交互能力。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
       "vendor": "Anthropic",
       "category": "feature",
       "importance": 3,
-      "publishedAt": "2026-12-18T20:34:55.000Z",
-      "why": "Claude Code 全面集成 MCP 服务器技能，进一步强化了 AI 在本地终端辅助编程的生态控制力。"
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "why": "Claude MCP工具新增图片传输功能，拓宽了模型与外部工具交互的视觉处理边界。"
     }
   ]
 }
