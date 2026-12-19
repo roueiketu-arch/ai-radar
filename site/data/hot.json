@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-19T17:17:40.755Z",
+  "updatedAt": "2026-12-19T17:47:44.263Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 10
+      "count": 11
     },
     "v2ex": {
       "ok": true,
-      "count": 25
+      "count": 26
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50960304",
       "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "metric": {
-        "up": 639,
-        "comments": 675
+        "up": 643,
+        "comments": 681
       },
       "heat": 1,
       "publishedAt": "2026-12-19T01:45:19.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1319,
-        "total": 4946
+        "total": 4971
       },
       "heat": 1,
-      "publishedAt": "2026-12-19T17:17:40.755Z"
+      "publishedAt": "2026-12-19T17:47:44.263Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3993,
-        "trend": 3245
+        "likes": 3996,
+        "trend": 3248
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -100,7 +100,7 @@
         "up": 80,
         "comments": 2
       },
-      "heat": 0.986,
+      "heat": 0.985,
       "publishedAt": "2026-12-17T09:40:56.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 1170,
-        "total": 352818
+        "total": 352840
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-19T17:17:40.755Z"
+      "publishedAt": "2026-12-19T17:47:44.263Z"
     },
     {
       "id": "v2ex:1265956",
@@ -147,9 +147,9 @@
       "url": "https://www.v2ex.com/t/1265956",
       "link": "",
       "metric": {
-        "comments": 20
+        "comments": 21
       },
-      "heat": 0.833,
+      "heat": 0.857,
       "publishedAt": "2026-12-19T11:56:02.000Z"
     },
     {
@@ -166,8 +166,25 @@
         "up": 64,
         "comments": 2
       },
-      "heat": 0.789,
+      "heat": 0.788,
       "publishedAt": "2026-12-17T12:08:15.000Z"
+    },
+    {
+      "id": "hn:50965083",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "titleZh": "Anthropic 被指正成为科学自由的巨大威胁",
+      "why": "讨论 Anthropic 的商业化模式对学术研究与科学自由可能产生的潜在负面影响。",
+      "url": "https://news.ycombinator.com/item?id=50965083",
+      "link": "https://twitter.com/mark_k/status/2134189805395120497",
+      "metric": {
+        "up": 810,
+        "comments": 313
+      },
+      "heat": 0.716,
+      "publishedAt": "2026-12-19T14:06:24.000Z"
     },
     {
       "id": "hf:paper:2612.29238",
@@ -183,7 +200,7 @@
         "up": 57,
         "comments": 2
       },
-      "heat": 0.703,
+      "heat": 0.702,
       "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
@@ -200,25 +217,8 @@
         "up": 48,
         "comments": 1
       },
-      "heat": 0.592,
+      "heat": 0.591,
       "publishedAt": "2026-12-17T11:56:37.000Z"
-    },
-    {
-      "id": "hn:50965083",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "titleZh": "Anthropic 被指正成为科学自由的巨大威胁",
-      "why": "讨论 Anthropic 的商业化模式对学术研究与科学自由可能产生的潜在负面影响。",
-      "url": "https://news.ycombinator.com/item?id=50965083",
-      "link": "https://twitter.com/mark_k/status/2134189805395120497",
-      "metric": {
-        "up": 675,
-        "comments": 246
-      },
-      "heat": 0.587,
-      "publishedAt": "2026-12-19T14:06:24.000Z"
     },
     {
       "id": "hf:paper:2612.29408",
@@ -268,7 +268,7 @@
         "up": 42,
         "comments": 1
       },
-      "heat": 0.518,
+      "heat": 0.517,
       "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
@@ -282,10 +282,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1656,
-        "trend": 1518
+        "likes": 1664,
+        "trend": 1525
       },
-      "heat": 0.468,
+      "heat": 0.47,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -300,10 +300,10 @@
       "link": "",
       "metric": {
         "stars": 598,
-        "total": 10950
+        "total": 10963
       },
       "heat": 0.453,
-      "publishedAt": "2026-12-19T17:17:40.755Z"
+      "publishedAt": "2026-12-19T17:47:44.263Z"
     },
     {
       "id": "hn:50958822",
@@ -316,10 +316,10 @@
       "url": "https://news.ycombinator.com/item?id=50958822",
       "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "metric": {
-        "up": 537,
+        "up": 542,
         "comments": 141
       },
-      "heat": 0.412,
+      "heat": 0.411,
       "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
@@ -349,11 +349,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10666,
-        "trend": 1184
+        "likes": 10669,
+        "trend": 1182
       },
-      "heat": 0.365,
+      "heat": 0.364,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:50966598",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "titleZh": "Mitnc 协议发布：除 Anthropic 外皆可使用",
+      "why": "开发者针对 AI 模型版权限制推出了新开源协议，限制 Anthropic 使用其成果引发热议。",
+      "url": "https://news.ycombinator.com/item?id=50966598",
+      "link": "https://github.com/the-shop/mitnc",
+      "metric": {
+        "up": 450,
+        "comments": 137
+      },
+      "heat": 0.361,
+      "publishedAt": "2026-12-19T16:14:51.000Z"
     },
     {
       "id": "github:google-gemini/gemini-skills",
@@ -367,10 +384,10 @@
       "link": "",
       "metric": {
         "stars": 464,
-        "total": 6946
+        "total": 6959
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-19T17:17:40.755Z"
+      "publishedAt": "2026-12-19T17:47:44.263Z"
     },
     {
       "id": "hn:50960937",
@@ -383,10 +400,10 @@
       "url": "https://news.ycombinator.com/item?id=50960937",
       "link": "",
       "metric": {
-        "up": 369,
-        "comments": 132
+        "up": 375,
+        "comments": 137
       },
-      "heat": 0.318,
+      "heat": 0.324,
       "publishedAt": "2026-12-19T03:07:18.000Z"
     },
     {
@@ -403,7 +420,7 @@
         "up": 155,
         "comments": 239
       },
-      "heat": 0.318,
+      "heat": 0.316,
       "publishedAt": "2026-12-18T20:30:37.000Z"
     },
     {
@@ -417,11 +434,28 @@
       "url": "https://news.ycombinator.com/item?id=50956530",
       "link": "https://github.com/V3sr/chonk.cpp",
       "metric": {
-        "up": 387,
+        "up": 391,
         "comments": 111
       },
       "heat": 0.306,
       "publishedAt": "2026-12-18T19:57:18.000Z"
+    },
+    {
+      "id": "hf:paper:2612.29130",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+      "titleZh": "StereoGraft：让视频模型无需训练即可生成立体3D视频",
+      "why": "该方法可将现有视频模型转为立体视频生成器，无需额外训练，受到学术界关注。",
+      "url": "https://huggingface.co/papers/2612.29130",
+      "link": "",
+      "metric": {
+        "up": 22,
+        "comments": 1
+      },
+      "heat": 0.271,
+      "publishedAt": "2026-12-17T11:53:57.000Z"
     },
     {
       "id": "hf:paper:2612.28590",
@@ -441,6 +475,23 @@
       "publishedAt": "2026-12-17T08:00:36.000Z"
     },
     {
+      "id": "hn:50964854",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "titleZh": "前员工爆料：OpenAI 与 Anthropic 重发展轻安全",
+      "why": "网友热议 AI 头部公司在激烈的竞争中是否牺牲了模型安全与伦理。",
+      "url": "https://news.ycombinator.com/item?id=50964854",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "metric": {
+        "up": 235,
+        "comments": 145
+      },
+      "heat": 0.262,
+      "publishedAt": "2026-12-19T13:39:22.000Z"
+    },
+    {
       "id": "v2ex:1265930",
       "src": "v2ex",
       "source": "V2EX",
@@ -457,23 +508,6 @@
       "publishedAt": "2026-12-19T09:10:06.000Z"
     },
     {
-      "id": "hf:paper:2612.29130",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
-      "titleZh": "StereoGraft：让视频模型无需训练即可生成立体3D视频",
-      "why": "该方法可将现有视频模型转为立体视频生成器，无需额外训练，受到学术界关注。",
-      "url": "https://huggingface.co/papers/2612.29130",
-      "link": "",
-      "metric": {
-        "up": 21,
-        "comments": 1
-      },
-      "heat": 0.259,
-      "publishedAt": "2026-12-17T11:53:57.000Z"
-    },
-    {
       "id": "github:0x4m4/hexstrike-ai",
       "src": "github",
       "source": "GitHub 趋势",
@@ -485,10 +519,10 @@
       "link": "",
       "metric": {
         "stars": 334,
-        "total": 15561
+        "total": 15574
       },
       "heat": 0.253,
-      "publishedAt": "2026-12-19T17:17:40.755Z"
+      "publishedAt": "2026-12-19T17:47:44.263Z"
     },
     {
       "id": "github:google/gnm",
@@ -502,27 +536,10 @@
       "link": "",
       "metric": {
         "stars": 329,
-        "total": 2638
+        "total": 2665
       },
       "heat": 0.249,
-      "publishedAt": "2026-12-19T17:17:40.755Z"
-    },
-    {
-      "id": "hn:50966598",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "titleZh": "Mitnc 协议发布：除 Anthropic 外皆可使用",
-      "why": "开发者针对 AI 模型版权限制推出了新开源协议，限制 Anthropic 使用其成果引发热议。",
-      "url": "https://news.ycombinator.com/item?id=50966598",
-      "link": "https://github.com/the-shop/mitnc",
-      "metric": {
-        "up": 287,
-        "comments": 94
-      },
-      "heat": 0.239,
-      "publishedAt": "2026-12-19T16:14:51.000Z"
+      "publishedAt": "2026-12-19T17:47:44.263Z"
     },
     {
       "id": "v2ex:1265931",
@@ -585,27 +602,10 @@
       "link": "",
       "metric": {
         "stars": 305,
-        "total": 4035
+        "total": 4045
       },
       "heat": 0.231,
-      "publishedAt": "2026-12-19T17:17:40.755Z"
-    },
-    {
-      "id": "hn:50964854",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "titleZh": "前员工爆料：OpenAI 与 Anthropic 重发展轻安全",
-      "why": "网友热议 AI 头部公司在激烈的竞争中是否牺牲了模型安全与伦理。",
-      "url": "https://news.ycombinator.com/item?id=50964854",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "metric": {
-        "up": 201,
-        "comments": 127
-      },
-      "heat": 0.229,
-      "publishedAt": "2026-12-19T13:39:22.000Z"
+      "publishedAt": "2026-12-19T17:47:44.263Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -618,10 +618,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 641,
-        "trend": 610
+        "likes": 649,
+        "trend": 618
       },
-      "heat": 0.188,
+      "heat": 0.19,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -636,10 +636,10 @@
       "link": "",
       "metric": {
         "stars": 241,
-        "total": 40505
+        "total": 40526
       },
       "heat": 0.183,
-      "publishedAt": "2026-12-19T17:17:40.755Z"
+      "publishedAt": "2026-12-19T17:47:44.263Z"
     },
     {
       "id": "v2ex:1265859",
@@ -687,7 +687,7 @@
         "up": 119,
         "comments": 63
       },
-      "heat": 0.123,
+      "heat": 0.122,
       "publishedAt": "2026-12-18T18:16:57.000Z"
     }
   ],
