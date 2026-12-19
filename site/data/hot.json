@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-19T09:47:42.435Z",
+  "updatedAt": "2026-12-19T10:17:44.098Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 14
+      "count": 13
     },
     "v2ex": {
       "ok": true,
-      "count": 23
+      "count": 24
     },
     "github": {
       "ok": true,
@@ -30,11 +30,27 @@
       "url": "https://news.ycombinator.com/item?id=50953587",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 692,
-        "comments": 569
+        "up": 702,
+        "comments": 576
       },
       "heat": 1,
       "publishedAt": "2026-12-18T16:33:12.000Z"
+    },
+    {
+      "id": "v2ex:1265863",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "你们的 Claude 日常够用嘛",
+      "titleZh": "Claude Pro用户吐槽额度严重不足",
+      "why": "用户讨论订阅Claude Pro后的额度使用体验，反映日常任务常因额度耗尽受限。",
+      "url": "https://www.v2ex.com/t/1265863",
+      "link": "",
+      "metric": {
+        "comments": 20
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-19T02:45:14.000Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -48,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1243,
-        "total": 352452
+        "total": 352475
       },
       "heat": 1,
-      "publishedAt": "2026-12-19T09:47:42.435Z"
+      "publishedAt": "2026-12-19T10:17:44.098Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,27 +80,11 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3908,
-        "trend": 3191
+        "likes": 3914,
+        "trend": 3196
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "v2ex:1265863",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "你们的 Claude 日常够用嘛",
-      "titleZh": "Claude Pro用户吐槽额度严重不足",
-      "why": "用户讨论订阅Claude Pro后的额度使用体验，反映日常任务常因额度耗尽受限。",
-      "url": "https://www.v2ex.com/t/1265863",
-      "link": "",
-      "metric": {
-        "comments": 19
-      },
-      "heat": 0.971,
-      "publishedAt": "2026-12-19T02:45:14.000Z"
     },
     {
       "id": "github:shanraisshan/claude-code-best-practice",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1184,
-        "total": 73883
+        "total": 73899
       },
       "heat": 0.953,
-      "publishedAt": "2026-12-19T09:47:42.435Z"
+      "publishedAt": "2026-12-19T10:17:44.098Z"
     },
     {
       "id": "hf:paper:2612.28817",
@@ -114,10 +114,10 @@
       "url": "https://huggingface.co/papers/2612.28817",
       "link": "",
       "metric": {
-        "up": 74,
-        "comments": 1
+        "up": 75,
+        "comments": 2
       },
-      "heat": 0.928,
+      "heat": 0.939,
       "publishedAt": "2026-12-17T09:40:56.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1136,
-        "total": 12160
+        "total": 12173
       },
       "heat": 0.914,
-      "publishedAt": "2026-12-19T09:47:42.435Z"
+      "publishedAt": "2026-12-19T10:17:44.098Z"
     },
     {
       "id": "hn:50960304",
@@ -148,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=50960304",
       "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "metric": {
-        "up": 516,
-        "comments": 537
+        "up": 523,
+        "comments": 550
       },
-      "heat": 0.869,
+      "heat": 0.875,
       "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
@@ -168,7 +168,7 @@
         "up": 63,
         "comments": 1
       },
-      "heat": 0.79,
+      "heat": 0.788,
       "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
@@ -185,7 +185,7 @@
         "up": 56,
         "comments": 2
       },
-      "heat": 0.702,
+      "heat": 0.701,
       "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
@@ -202,7 +202,7 @@
         "up": 48,
         "comments": 1
       },
-      "heat": 0.602,
+      "heat": 0.601,
       "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
@@ -217,10 +217,10 @@
       "link": "",
       "metric": {
         "stars": 718,
-        "total": 6740
+        "total": 6747
       },
       "heat": 0.578,
-      "publishedAt": "2026-12-19T09:47:42.435Z"
+      "publishedAt": "2026-12-19T10:17:44.098Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -234,10 +234,10 @@
       "link": "",
       "metric": {
         "stars": 712,
-        "total": 340630
+        "total": 340638
       },
       "heat": 0.573,
-      "publishedAt": "2026-12-19T09:47:42.435Z"
+      "publishedAt": "2026-12-19T10:17:44.098Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -251,10 +251,27 @@
       "link": "",
       "metric": {
         "stars": 677,
-        "total": 4485
+        "total": 4516
       },
       "heat": 0.545,
-      "publishedAt": "2026-12-19T09:47:42.435Z"
+      "publishedAt": "2026-12-19T10:17:44.098Z"
+    },
+    {
+      "id": "hf:paper:2612.29408",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+      "titleZh": "AutoCV-Bench：评估前沿模型自主解决 CV 任务的能力",
+      "why": "研究探讨了让大模型从预测器转向自主构建可部署的计算机视觉系统。",
+      "url": "https://huggingface.co/papers/2612.29408",
+      "link": "",
+      "metric": {
+        "up": 43,
+        "comments": 3
+      },
+      "heat": 0.538,
+      "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
       "id": "hf:paper:2612.29005",
@@ -270,25 +287,8 @@
         "up": 41,
         "comments": 1
       },
-      "heat": 0.514,
+      "heat": 0.513,
       "publishedAt": "2026-12-17T10:58:28.000Z"
-    },
-    {
-      "id": "hf:paper:2612.29408",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-      "titleZh": "AutoCV-Bench：评估前沿模型自主解决 CV 任务的能力",
-      "why": "研究探讨了让大模型从预测器转向自主构建可部署的计算机视觉系统。",
-      "url": "https://huggingface.co/papers/2612.29408",
-      "link": "",
-      "metric": {
-        "up": 41,
-        "comments": 2
-      },
-      "heat": 0.514,
-      "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
       "id": "hf:paper:2612.29072",
@@ -304,7 +304,7 @@
         "up": 41,
         "comments": 2
       },
-      "heat": 0.514,
+      "heat": 0.513,
       "publishedAt": "2026-12-17T11:26:37.000Z"
     },
     {
@@ -318,10 +318,10 @@
       "url": "https://news.ycombinator.com/item?id=50953208",
       "link": "https://openai.com/index/introducing-gpt-live-1-2/",
       "metric": {
-        "up": 440,
-        "comments": 199
+        "up": 441,
+        "comments": 201
       },
-      "heat": 0.458,
+      "heat": 0.455,
       "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
@@ -335,28 +335,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1555,
-        "trend": 1423
+        "likes": 1559,
+        "trend": 1427
       },
       "heat": 0.446,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 10636,
-        "trend": 1212
-      },
-      "heat": 0.38,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hn:50958822",
@@ -369,11 +352,44 @@
       "url": "https://news.ycombinator.com/item?id=50958822",
       "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "metric": {
-        "up": 465,
+        "up": 474,
         "comments": 113
       },
       "heat": 0.378,
       "publishedAt": "2026-12-18T23:17:24.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
+      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 10638,
+        "trend": 1207
+      },
+      "heat": 0.378,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "v2ex:1265904",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
+      "titleZh": "如何通过Apple ID支付Claude订阅",
+      "why": "用户讨论Claude订阅的支付渠道问题，反映了国内用户对AI工具使用便利性的关注。",
+      "url": "https://www.v2ex.com/t/1265904",
+      "link": "",
+      "metric": {
+        "comments": 13
+      },
+      "heat": 0.371,
+      "publishedAt": "2026-12-19T07:02:41.000Z"
     },
     {
       "id": "hn:50954030",
@@ -389,24 +405,8 @@
         "up": 174,
         "comments": 237
       },
-      "heat": 0.354,
+      "heat": 0.35,
       "publishedAt": "2026-12-18T16:59:32.000Z"
-    },
-    {
-      "id": "v2ex:1265904",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
-      "titleZh": "如何通过Apple ID支付Claude订阅",
-      "why": "用户讨论Claude订阅的支付渠道问题，反映了国内用户对AI工具使用便利性的关注。",
-      "url": "https://www.v2ex.com/t/1265904",
-      "link": "",
-      "metric": {
-        "comments": 12
-      },
-      "heat": 0.343,
-      "publishedAt": "2026-12-19T07:02:41.000Z"
     },
     {
       "id": "hn:50956920",
@@ -420,9 +420,9 @@
       "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "metric": {
         "up": 149,
-        "comments": 232
+        "comments": 233
       },
-      "heat": 0.335,
+      "heat": 0.332,
       "publishedAt": "2026-12-18T20:30:37.000Z"
     },
     {
@@ -455,7 +455,7 @@
         "up": 22,
         "comments": 2
       },
-      "heat": 0.276,
+      "heat": 0.275,
       "publishedAt": "2026-12-17T08:00:36.000Z"
     },
     {
@@ -469,10 +469,10 @@
       "url": "https://news.ycombinator.com/item?id=50956530",
       "link": "https://github.com/V3sr/chonk.cpp",
       "metric": {
-        "up": 301,
+        "up": 305,
         "comments": 93
       },
-      "heat": 0.266,
+      "heat": 0.265,
       "publishedAt": "2026-12-18T19:57:18.000Z"
     },
     {
@@ -506,7 +506,7 @@
         "up": 18,
         "comments": 1
       },
-      "heat": 0.226,
+      "heat": 0.225,
       "publishedAt": "2026-12-17T11:11:43.000Z"
     },
     {
@@ -520,10 +520,10 @@
       "url": "https://news.ycombinator.com/item?id=50960937",
       "link": "",
       "metric": {
-        "up": 231,
-        "comments": 73
+        "up": 239,
+        "comments": 75
       },
-      "heat": 0.206,
+      "heat": 0.21,
       "publishedAt": "2026-12-19T03:07:18.000Z"
     },
     {
@@ -538,10 +538,26 @@
       "link": "",
       "metric": {
         "likes": 1169,
-        "trend": 635
+        "trend": 631
       },
-      "heat": 0.199,
+      "heat": 0.197,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "v2ex:1265907",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "2026 年 12 月 20 日 (周日)早上 8:00 GPT 重置",
+      "titleZh": "OpenAI 将进行 GPT 额度重置，网友呼吁清空额度",
+      "why": "传言 GPT 将迎来重大更新，用户正赶在额度重置前使用剩余次数。",
+      "url": "https://www.v2ex.com/t/1265907",
+      "link": "",
+      "metric": {
+        "comments": 5
+      },
+      "heat": 0.143,
+      "publishedAt": "2026-12-19T07:15:28.000Z"
     },
     {
       "id": "hn:50955160",
@@ -557,8 +573,24 @@
         "up": 115,
         "comments": 62
       },
-      "heat": 0.131,
+      "heat": 0.129,
       "publishedAt": "2026-12-18T18:16:57.000Z"
+    },
+    {
+      "id": "v2ex:1265859",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "为什么 OpenAI 感觉快死了，现在又活过来了，又雄起了？",
+      "titleZh": "OpenAI 凭借新模型与自研芯片重回视野",
+      "why": "社区讨论 OpenAI 通过发布 Astra、SkyDive 及自研推理芯片等布局重获竞争力。",
+      "url": "https://www.v2ex.com/t/1265859",
+      "link": "",
+      "metric": {
+        "comments": 4
+      },
+      "heat": 0.114,
+      "publishedAt": "2026-12-19T02:27:33.000Z"
     },
     {
       "id": "v2ex:1265735",
@@ -607,38 +639,6 @@
       },
       "heat": 0.114,
       "publishedAt": "2026-12-18T03:31:14.000Z"
-    },
-    {
-      "id": "v2ex:1265907",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "2026 年 12 月 20 日 (周日)早上 8:00 GPT 重置",
-      "titleZh": "OpenAI 将进行 GPT 额度重置，网友呼吁清空额度",
-      "why": "传言 GPT 将迎来重大更新，用户正赶在额度重置前使用剩余次数。",
-      "url": "https://www.v2ex.com/t/1265907",
-      "link": "",
-      "metric": {
-        "comments": 3
-      },
-      "heat": 0.086,
-      "publishedAt": "2026-12-19T07:15:28.000Z"
-    },
-    {
-      "id": "v2ex:1265859",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "为什么 OpenAI 感觉快死了，现在又活过来了，又雄起了？",
-      "titleZh": "OpenAI 凭借新模型与自研芯片重回视野",
-      "why": "社区讨论 OpenAI 通过发布 Astra、SkyDive 及自研推理芯片等布局重获竞争力。",
-      "url": "https://www.v2ex.com/t/1265859",
-      "link": "",
-      "metric": {
-        "comments": 3
-      },
-      "heat": 0.086,
-      "publishedAt": "2026-12-19T02:27:33.000Z"
     },
     {
       "id": "v2ex:1265804",
