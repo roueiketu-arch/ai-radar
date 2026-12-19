@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:18:04.963Z",
+  "updatedAt": "2026-12-19T22:47:42.652Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50965083",
       "link": "https://twitter.com/mark_k/status/2134189805395120497",
       "metric": {
-        "up": 1699,
-        "comments": 637
+        "up": 1758,
+        "comments": 653
       },
       "heat": 1,
       "publishedAt": "2026-12-19T14:06:24.000Z"
@@ -80,10 +80,27 @@
       "link": "",
       "metric": {
         "stars": 1319,
-        "total": 5199
+        "total": 5223
       },
       "heat": 1,
-      "publishedAt": "2026-12-19T22:18:04.963Z"
+      "publishedAt": "2026-12-19T22:47:42.652Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
+      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 4055,
+        "trend": 3281
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hf:paper:2612.28817",
@@ -101,23 +118,6 @@
       },
       "heat": 1,
       "publishedAt": "2026-12-17T09:40:56.000Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
-      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 4048,
-        "trend": 3277
-      },
-      "heat": 0.999,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "v2ex:1265904",
@@ -147,10 +147,10 @@
       "link": "",
       "metric": {
         "stars": 1170,
-        "total": 352984
+        "total": 353007
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-19T22:18:04.963Z"
+      "publishedAt": "2026-12-19T22:47:42.652Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -163,28 +163,11 @@
       "url": "https://huggingface.co/papers/2612.29160",
       "link": "",
       "metric": {
-        "up": 65,
+        "up": 66,
         "comments": 2
       },
-      "heat": 0.793,
+      "heat": 0.805,
       "publishedAt": "2026-12-17T12:08:15.000Z"
-    },
-    {
-      "id": "hn:50960304",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Expanding our safeguards on AI research",
-      "titleZh": "AI 研究机构发布最新的 AI 安全防护准则",
-      "why": "官方更新了 AI 研究相关的安全准则，引发社区对 AI 安全边界的讨论。",
-      "url": "https://news.ycombinator.com/item?id=50960304",
-      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "metric": {
-        "up": 736,
-        "comments": 752
-      },
-      "heat": 0.753,
-      "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
       "id": "hn:50966598",
@@ -197,11 +180,28 @@
       "url": "https://news.ycombinator.com/item?id=50966598",
       "link": "https://github.com/the-shop/mitnc",
       "metric": {
-        "up": 1466,
-        "comments": 375
+        "up": 1497,
+        "comments": 384
       },
-      "heat": 0.745,
+      "heat": 0.739,
       "publishedAt": "2026-12-19T16:14:51.000Z"
+    },
+    {
+      "id": "hn:50960304",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Expanding our safeguards on AI research",
+      "titleZh": "AI 研究机构发布最新的 AI 安全防护准则",
+      "why": "官方更新了 AI 研究相关的安全准则，引发社区对 AI 安全边界的讨论。",
+      "url": "https://news.ycombinator.com/item?id=50960304",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "metric": {
+        "up": 743,
+        "comments": 758
+      },
+      "heat": 0.737,
+      "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
       "id": "hf:paper:2612.29238",
@@ -234,7 +234,7 @@
         "up": 49,
         "comments": 1
       },
-      "heat": 0.598,
+      "heat": 0.597,
       "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
@@ -299,8 +299,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1729,
-        "trend": 1580
+        "likes": 1730,
+        "trend": 1581
       },
       "heat": 0.482,
       "publishedAt": "2026-12-16T13:29:19.000Z"
@@ -317,10 +317,10 @@
       "link": "",
       "metric": {
         "stars": 598,
-        "total": 11048
+        "total": 11060
       },
       "heat": 0.453,
-      "publishedAt": "2026-12-19T22:18:04.963Z"
+      "publishedAt": "2026-12-19T22:47:42.652Z"
     },
     {
       "id": "v2ex:1265933",
@@ -349,10 +349,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10718,
-        "trend": 1171
+        "likes": 10721,
+        "trend": 1167
       },
-      "heat": 0.357,
+      "heat": 0.356,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -367,27 +367,10 @@
       "link": "",
       "metric": {
         "stars": 464,
-        "total": 7047
+        "total": 7054
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-19T22:18:04.963Z"
-    },
-    {
-      "id": "hn:50958822",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "titleZh": "Anthropic的Rattle解析器被发现存在三个漏洞",
-      "why": "安全研究人员披露了Anthropic工具中的解析漏洞，引发对AI系统安全性的讨论。",
-      "url": "https://news.ycombinator.com/item?id=50958822",
-      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "metric": {
-        "up": 555,
-        "comments": 148
-      },
-      "heat": 0.286,
-      "publishedAt": "2026-12-18T23:17:24.000Z"
+      "publishedAt": "2026-12-19T22:47:42.652Z"
     },
     {
       "id": "v2ex:1265930",
@@ -404,6 +387,23 @@
       },
       "heat": 0.286,
       "publishedAt": "2026-12-19T09:10:06.000Z"
+    },
+    {
+      "id": "hn:50958822",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "titleZh": "Anthropic的Rattle解析器被发现存在三个漏洞",
+      "why": "安全研究人员披露了Anthropic工具中的解析漏洞，引发对AI系统安全性的讨论。",
+      "url": "https://news.ycombinator.com/item?id=50958822",
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "metric": {
+        "up": 557,
+        "comments": 148
+      },
+      "heat": 0.278,
+      "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
       "id": "hf:paper:2612.29130",
@@ -483,10 +483,10 @@
       "link": "",
       "metric": {
         "stars": 334,
-        "total": 15691
+        "total": 15702
       },
       "heat": 0.253,
-      "publishedAt": "2026-12-19T22:18:04.963Z"
+      "publishedAt": "2026-12-19T22:47:42.652Z"
     },
     {
       "id": "github:google/gnm",
@@ -500,10 +500,10 @@
       "link": "",
       "metric": {
         "stars": 329,
-        "total": 2858
+        "total": 2877
       },
       "heat": 0.249,
-      "publishedAt": "2026-12-19T22:18:04.963Z"
+      "publishedAt": "2026-12-19T22:47:42.652Z"
     },
     {
       "id": "hn:50964854",
@@ -517,27 +517,10 @@
       "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "metric": {
         "up": 317,
-        "comments": 200
+        "comments": 201
       },
-      "heat": 0.241,
+      "heat": 0.235,
       "publishedAt": "2026-12-19T13:39:22.000Z"
-    },
-    {
-      "id": "hn:50960937",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: How can one help improve open models?",
-      "titleZh": "如何为开源模型的发展做出贡献？",
-      "why": "网友探讨在闭源限制背景下，个人开发者如何通过贡献代码或数据助力开源AI发展。",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "link": "",
-      "metric": {
-        "up": 394,
-        "comments": 151
-      },
-      "heat": 0.234,
-      "publishedAt": "2026-12-19T03:07:18.000Z"
     },
     {
       "id": "hf:paper:2612.29037",
@@ -568,10 +551,27 @@
       "link": "",
       "metric": {
         "stars": 305,
-        "total": 4096
+        "total": 4104
       },
       "heat": 0.231,
-      "publishedAt": "2026-12-19T22:18:04.963Z"
+      "publishedAt": "2026-12-19T22:47:42.652Z"
+    },
+    {
+      "id": "hn:50960937",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: How can one help improve open models?",
+      "titleZh": "如何为开源模型的发展做出贡献？",
+      "why": "网友探讨在闭源限制背景下，个人开发者如何通过贡献代码或数据助力开源AI发展。",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "link": "",
+      "metric": {
+        "up": 395,
+        "comments": 151
+      },
+      "heat": 0.227,
+      "publishedAt": "2026-12-19T03:07:18.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -584,10 +584,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 746,
-        "trend": 706
+        "likes": 757,
+        "trend": 711
       },
-      "heat": 0.215,
+      "heat": 0.217,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -602,27 +602,43 @@
       "link": "",
       "metric": {
         "stars": 241,
-        "total": 40647
+        "total": 40660
       },
       "heat": 0.183,
-      "publishedAt": "2026-12-19T22:18:04.963Z"
+      "publishedAt": "2026-12-19T22:47:42.652Z"
     },
     {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "id": "hf:paper:2612.28983",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "kind": "paper",
+      "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+      "titleZh": "Pelican-Sim 2.0：面向开放世界交互的统一世界模型模拟器",
+      "why": "通过生成式世界模型为具身智能提供低成本的交互训练环境。",
+      "url": "https://huggingface.co/papers/2612.28983",
       "link": "",
       "metric": {
-        "likes": 1207,
-        "trend": 540
+        "up": 14,
+        "comments": 1
       },
-      "heat": 0.165,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
+      "heat": 0.171,
+      "publishedAt": "2026-12-17T10:52:42.000Z"
+    },
+    {
+      "id": "v2ex:1265907",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "2026 年 12 月 20 日 (周日)早上 8:00 GPT 重置",
+      "titleZh": "OpenAI 将进行 GPT 额度重置，网友呼吁清空额度",
+      "why": "传言 GPT 将迎来重大更新，用户正赶在额度重置前使用剩余次数。",
+      "url": "https://www.v2ex.com/t/1265907",
+      "link": "",
+      "metric": {
+        "comments": 6
+      },
+      "heat": 0.143,
+      "publishedAt": "2026-12-19T07:15:28.000Z"
     },
     {
       "id": "v2ex:1265859",
@@ -655,22 +671,6 @@
       },
       "heat": 0.143,
       "publishedAt": "2026-12-18T12:05:47.000Z"
-    },
-    {
-      "id": "v2ex:1265907",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "2026 年 12 月 20 日 (周日)早上 8:00 GPT 重置",
-      "titleZh": "OpenAI 将进行 GPT 额度重置，网友呼吁清空额度",
-      "why": "传言 GPT 将迎来重大更新，用户正赶在额度重置前使用剩余次数。",
-      "url": "https://www.v2ex.com/t/1265907",
-      "link": "",
-      "metric": {
-        "comments": 5
-      },
-      "heat": 0.119,
-      "publishedAt": "2026-12-19T07:15:28.000Z"
     },
     {
       "id": "v2ex:1265735",
