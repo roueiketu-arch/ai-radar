@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T14:47:41.747Z",
+  "updatedAt": "2026-12-19T15:17:43.069Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 11
+      "count": 13
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 62
+      "count": 61
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50953587",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 758,
-        "comments": 616
+        "up": 762,
+        "comments": 620
       },
       "heat": 1,
       "publishedAt": "2026-12-18T16:33:12.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1319,
-        "total": 4793
+        "total": 4829
       },
       "heat": 1,
-      "publishedAt": "2026-12-19T14:47:41.747Z"
+      "publishedAt": "2026-12-19T15:17:43.069Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3965,
-        "trend": 3230
+        "likes": 3968,
+        "trend": 3232
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -114,10 +114,10 @@
       "url": "https://news.ycombinator.com/item?id=50960304",
       "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "metric": {
-        "up": 610,
-        "comments": 637
+        "up": 618,
+        "comments": 649
       },
-      "heat": 0.947,
+      "heat": 0.957,
       "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
@@ -132,10 +132,26 @@
       "link": "",
       "metric": {
         "stars": 1170,
-        "total": 352702
+        "total": 352728
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-19T14:47:41.747Z"
+      "publishedAt": "2026-12-19T15:17:43.069Z"
+    },
+    {
+      "id": "v2ex:1265904",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
+      "titleZh": "如何通过Apple ID支付Claude订阅",
+      "why": "用户讨论Claude订阅的支付渠道问题，反映了国内用户对AI工具使用便利性的关注。",
+      "url": "https://www.v2ex.com/t/1265904",
+      "link": "",
+      "metric": {
+        "comments": 19
+      },
+      "heat": 0.81,
+      "publishedAt": "2026-12-19T07:02:41.000Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -151,24 +167,8 @@
         "up": 64,
         "comments": 2
       },
-      "heat": 0.793,
+      "heat": 0.792,
       "publishedAt": "2026-12-17T12:08:15.000Z"
-    },
-    {
-      "id": "v2ex:1265904",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
-      "titleZh": "如何通过Apple ID支付Claude订阅",
-      "why": "用户讨论Claude订阅的支付渠道问题，反映了国内用户对AI工具使用便利性的关注。",
-      "url": "https://www.v2ex.com/t/1265904",
-      "link": "",
-      "metric": {
-        "comments": 17
-      },
-      "heat": 0.762,
-      "publishedAt": "2026-12-19T07:02:41.000Z"
     },
     {
       "id": "hf:paper:2612.29238",
@@ -184,7 +184,7 @@
         "up": 57,
         "comments": 2
       },
-      "heat": 0.706,
+      "heat": 0.705,
       "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
@@ -218,8 +218,25 @@
         "up": 43,
         "comments": 3
       },
-      "heat": 0.533,
+      "heat": 0.532,
       "publishedAt": "2026-12-17T13:54:49.000Z"
+    },
+    {
+      "id": "hf:paper:2612.29072",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "titleZh": "PEAR-Go：一种更高效的机器人控制模型训练方法",
+      "why": "针对机器人控制模型训练成本高的问题，提出新的反馈机制以优化训练效率。",
+      "url": "https://huggingface.co/papers/2612.29072",
+      "link": "",
+      "metric": {
+        "up": 43,
+        "comments": 2
+      },
+      "heat": 0.532,
+      "publishedAt": "2026-12-17T11:26:37.000Z"
     },
     {
       "id": "hf:paper:2612.29005",
@@ -239,23 +256,6 @@
       "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
-      "id": "hf:paper:2612.29072",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "PEAR-Go: Learning to Use Robots Efficiently",
-      "titleZh": "PEAR-Go：一种更高效的机器人控制模型训练方法",
-      "why": "针对机器人控制模型训练成本高的问题，提出新的反馈机制以优化训练效率。",
-      "url": "https://huggingface.co/papers/2612.29072",
-      "link": "",
-      "metric": {
-        "up": 42,
-        "comments": 2
-      },
-      "heat": 0.52,
-      "publishedAt": "2026-12-17T11:26:37.000Z"
-    },
-    {
       "id": "github:0x4m4/hexstrike-ai",
       "src": "github",
       "source": "GitHub 趋势",
@@ -267,10 +267,10 @@
       "link": "",
       "metric": {
         "stars": 654,
-        "total": 15496
+        "total": 15514
       },
       "heat": 0.496,
-      "publishedAt": "2026-12-19T14:47:41.747Z"
+      "publishedAt": "2026-12-19T15:17:43.069Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -283,10 +283,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1621,
-        "trend": 1485
+        "likes": 1630,
+        "trend": 1494
       },
-      "heat": 0.46,
+      "heat": 0.462,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -301,10 +301,10 @@
       "link": "",
       "metric": {
         "stars": 598,
-        "total": 10883
+        "total": 10893
       },
       "heat": 0.453,
-      "publishedAt": "2026-12-19T14:47:41.747Z"
+      "publishedAt": "2026-12-19T15:17:43.069Z"
     },
     {
       "id": "hn:50953208",
@@ -317,10 +317,10 @@
       "url": "https://news.ycombinator.com/item?id=50953208",
       "link": "https://openai.com/index/introducing-gpt-live-1-2/",
       "metric": {
-        "up": 457,
+        "up": 459,
         "comments": 204
       },
-      "heat": 0.435,
+      "heat": 0.433,
       "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
@@ -334,10 +334,10 @@
       "url": "https://news.ycombinator.com/item?id=50958822",
       "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "metric": {
-        "up": 516,
-        "comments": 131
+        "up": 520,
+        "comments": 134
       },
-      "heat": 0.391,
+      "heat": 0.394,
       "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
@@ -351,10 +351,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10669,
-        "trend": 1191
+        "likes": 10672,
+        "trend": 1189
       },
-      "heat": 0.369,
+      "heat": 0.368,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -368,8 +368,8 @@
       "url": "https://news.ycombinator.com/item?id=50954030",
       "link": "",
       "metric": {
-        "up": 184,
-        "comments": 258
+        "up": 186,
+        "comments": 259
       },
       "heat": 0.352,
       "publishedAt": "2026-12-18T16:59:32.000Z"
@@ -386,10 +386,10 @@
       "link": "",
       "metric": {
         "stars": 464,
-        "total": 6884
+        "total": 6892
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-19T14:47:41.747Z"
+      "publishedAt": "2026-12-19T15:17:43.069Z"
     },
     {
       "id": "hn:50956920",
@@ -405,7 +405,7 @@
         "up": 154,
         "comments": 237
       },
-      "heat": 0.316,
+      "heat": 0.314,
       "publishedAt": "2026-12-18T20:30:37.000Z"
     },
     {
@@ -419,10 +419,10 @@
       "url": "https://news.ycombinator.com/item?id=50956530",
       "link": "https://github.com/V3sr/chonk.cpp",
       "metric": {
-        "up": 365,
-        "comments": 106
+        "up": 369,
+        "comments": 107
       },
-      "heat": 0.29,
+      "heat": 0.291,
       "publishedAt": "2026-12-18T19:57:18.000Z"
     },
     {
@@ -452,10 +452,10 @@
       "url": "https://news.ycombinator.com/item?id=50960937",
       "link": "",
       "metric": {
-        "up": 328,
-        "comments": 111
+        "up": 336,
+        "comments": 113
       },
-      "heat": 0.276,
+      "heat": 0.281,
       "publishedAt": "2026-12-19T03:07:18.000Z"
     },
     {
@@ -503,10 +503,10 @@
       "link": "",
       "metric": {
         "stars": 329,
-        "total": 2504
+        "total": 2532
       },
       "heat": 0.249,
-      "publishedAt": "2026-12-19T14:47:41.747Z"
+      "publishedAt": "2026-12-19T15:17:43.069Z"
     },
     {
       "id": "v2ex:1265931",
@@ -586,10 +586,10 @@
       "link": "",
       "metric": {
         "stars": 305,
-        "total": 3991
+        "total": 4000
       },
       "heat": 0.231,
-      "publishedAt": "2026-12-19T14:47:41.747Z"
+      "publishedAt": "2026-12-19T15:17:43.069Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -602,8 +602,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1179,
-        "trend": 599
+        "likes": 1182,
+        "trend": 598
       },
       "heat": 0.185,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -619,10 +619,10 @@
       "url": "https://news.ycombinator.com/item?id=50955160",
       "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
       "metric": {
-        "up": 116,
+        "up": 117,
         "comments": 63
       },
-      "heat": 0.122,
+      "heat": 0.121,
       "publishedAt": "2026-12-18T18:16:57.000Z"
     },
     {
