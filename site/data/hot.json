@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:17:41.680Z",
+  "updatedAt": "2026-12-19T11:47:45.336Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 60
+      "count": 61
     }
   },
   "items": [
@@ -30,11 +30,27 @@
       "url": "https://news.ycombinator.com/item?id=50953587",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 717,
-        "comments": 582
+        "up": 722,
+        "comments": 587
       },
       "heat": 1,
       "publishedAt": "2026-12-18T16:33:12.000Z"
+    },
+    {
+      "id": "v2ex:1265863",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "你们的 Claude 日常够用嘛",
+      "titleZh": "Claude Pro用户吐槽额度严重不足",
+      "why": "用户讨论订阅Claude Pro后的额度使用体验，反映日常任务常因额度耗尽受限。",
+      "url": "https://www.v2ex.com/t/1265863",
+      "link": "",
+      "metric": {
+        "comments": 21
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-19T02:45:14.000Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -48,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1319,
-        "total": 4570
+        "total": 4597
       },
       "heat": 1,
-      "publishedAt": "2026-12-19T11:17:41.680Z"
+      "publishedAt": "2026-12-19T11:47:45.336Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,27 +80,11 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3924,
-        "trend": 3204
+        "likes": 3932,
+        "trend": 3208
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "v2ex:1265863",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "你们的 Claude 日常够用嘛",
-      "titleZh": "Claude Pro用户吐槽额度严重不足",
-      "why": "用户讨论订阅Claude Pro后的额度使用体验，反映日常任务常因额度耗尽受限。",
-      "url": "https://www.v2ex.com/t/1265863",
-      "link": "",
-      "metric": {
-        "comments": 20
-      },
-      "heat": 0.972,
-      "publishedAt": "2026-12-19T02:45:14.000Z"
     },
     {
       "id": "hf:paper:2612.28817",
@@ -100,7 +100,7 @@
         "up": 75,
         "comments": 2
       },
-      "heat": 0.936,
+      "heat": 0.935,
       "publishedAt": "2026-12-17T09:40:56.000Z"
     },
     {
@@ -114,10 +114,10 @@
       "url": "https://news.ycombinator.com/item?id=50960304",
       "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "metric": {
-        "up": 540,
-        "comments": 567
+        "up": 550,
+        "comments": 577
       },
-      "heat": 0.89,
+      "heat": 0.899,
       "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1170,
-        "total": 352532
+        "total": 352551
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-19T11:17:41.680Z"
+      "publishedAt": "2026-12-19T11:47:45.336Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -151,7 +151,7 @@
         "up": 63,
         "comments": 1
       },
-      "heat": 0.787,
+      "heat": 0.786,
       "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
@@ -168,7 +168,7 @@
         "up": 56,
         "comments": 2
       },
-      "heat": 0.699,
+      "heat": 0.698,
       "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
@@ -202,7 +202,7 @@
         "up": 43,
         "comments": 3
       },
-      "heat": 0.537,
+      "heat": 0.536,
       "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
@@ -219,7 +219,7 @@
         "up": 41,
         "comments": 1
       },
-      "heat": 0.512,
+      "heat": 0.511,
       "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
@@ -236,7 +236,7 @@
         "up": 41,
         "comments": 2
       },
-      "heat": 0.512,
+      "heat": 0.511,
       "publishedAt": "2026-12-17T11:26:37.000Z"
     },
     {
@@ -251,10 +251,10 @@
       "link": "",
       "metric": {
         "stars": 654,
-        "total": 15368
+        "total": 15387
       },
       "heat": 0.496,
-      "publishedAt": "2026-12-19T11:17:41.680Z"
+      "publishedAt": "2026-12-19T11:47:45.336Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -268,27 +268,10 @@
       "link": "",
       "metric": {
         "stars": 598,
-        "total": 10799
+        "total": 10809
       },
       "heat": 0.453,
-      "publishedAt": "2026-12-19T11:17:41.680Z"
-    },
-    {
-      "id": "hn:50953208",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "titleZh": "GPT-Live-1.2 支持全双工视频通话",
-      "why": "网友热议其支持全双工实时视频交互的功能表现。",
-      "url": "https://news.ycombinator.com/item?id=50953208",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "metric": {
-        "up": 442,
-        "comments": 201
-      },
-      "heat": 0.449,
-      "publishedAt": "2026-12-18T16:04:39.000Z"
+      "publishedAt": "2026-12-19T11:47:45.336Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -301,11 +284,28 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1572,
-        "trend": 1440
+        "likes": 1579,
+        "trend": 1446
       },
-      "heat": 0.449,
+      "heat": 0.451,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hn:50953208",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "titleZh": "GPT-Live-1.2 支持全双工视频通话",
+      "why": "网友热议其支持全双工实时视频交互的功能表现。",
+      "url": "https://news.ycombinator.com/item?id=50953208",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "metric": {
+        "up": 443,
+        "comments": 201
+      },
+      "heat": 0.446,
+      "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
       "id": "v2ex:1265904",
@@ -334,10 +334,10 @@
       "url": "https://news.ycombinator.com/item?id=50958822",
       "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "metric": {
-        "up": 481,
-        "comments": 118
+        "up": 486,
+        "comments": 120
       },
-      "heat": 0.381,
+      "heat": 0.383,
       "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
@@ -351,8 +351,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10642,
-        "trend": 1206
+        "likes": 10646,
+        "trend": 1205
       },
       "heat": 0.376,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -369,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 464,
-        "total": 6774
+        "total": 6787
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-19T11:17:41.680Z"
+      "publishedAt": "2026-12-19T11:47:45.336Z"
     },
     {
       "id": "hn:50954030",
@@ -385,8 +385,8 @@
       "url": "https://news.ycombinator.com/item?id=50954030",
       "link": "",
       "metric": {
-        "up": 176,
-        "comments": 240
+        "up": 177,
+        "comments": 242
       },
       "heat": 0.349,
       "publishedAt": "2026-12-18T16:59:32.000Z"
@@ -403,9 +403,9 @@
       "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "metric": {
         "up": 150,
-        "comments": 233
+        "comments": 234
       },
-      "heat": 0.327,
+      "heat": 0.326,
       "publishedAt": "2026-12-18T20:30:37.000Z"
     },
     {
@@ -438,7 +438,7 @@
         "up": 22,
         "comments": 2
       },
-      "heat": 0.275,
+      "heat": 0.274,
       "publishedAt": "2026-12-17T08:00:36.000Z"
     },
     {
@@ -452,10 +452,10 @@
       "url": "https://news.ycombinator.com/item?id=50956530",
       "link": "https://github.com/V3sr/chonk.cpp",
       "metric": {
-        "up": 316,
-        "comments": 97
+        "up": 317,
+        "comments": 99
       },
-      "heat": 0.271,
+      "heat": 0.272,
       "publishedAt": "2026-12-18T19:57:18.000Z"
     },
     {
@@ -470,10 +470,27 @@
       "link": "",
       "metric": {
         "stars": 329,
-        "total": 2288
+        "total": 2314
       },
       "heat": 0.249,
-      "publishedAt": "2026-12-19T11:17:41.680Z"
+      "publishedAt": "2026-12-19T11:47:45.336Z"
+    },
+    {
+      "id": "hn:50960937",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: How can one help improve open models?",
+      "titleZh": "如何为开源模型的发展做出贡献？",
+      "why": "网友探讨在闭源限制背景下，个人开发者如何通过贡献代码或数据助力开源AI发展。",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "link": "",
+      "metric": {
+        "up": 272,
+        "comments": 89
+      },
+      "heat": 0.237,
+      "publishedAt": "2026-12-19T03:07:18.000Z"
     },
     {
       "id": "hf:paper:2612.29130",
@@ -504,27 +521,10 @@
       "link": "",
       "metric": {
         "stars": 305,
-        "total": 3934
+        "total": 3940
       },
       "heat": 0.231,
-      "publishedAt": "2026-12-19T11:17:41.680Z"
-    },
-    {
-      "id": "hn:50960937",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: How can one help improve open models?",
-      "titleZh": "如何为开源模型的发展做出贡献？",
-      "why": "网友探讨在闭源限制背景下，个人开发者如何通过贡献代码或数据助力开源AI发展。",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "link": "",
-      "metric": {
-        "up": 259,
-        "comments": 86
-      },
-      "heat": 0.229,
-      "publishedAt": "2026-12-19T03:07:18.000Z"
+      "publishedAt": "2026-12-19T11:47:45.336Z"
     },
     {
       "id": "hf:paper:2612.29037",
@@ -540,7 +540,7 @@
         "up": 18,
         "comments": 1
       },
-      "heat": 0.225,
+      "heat": 0.224,
       "publishedAt": "2026-12-17T11:11:43.000Z"
     },
     {
@@ -555,7 +555,7 @@
       "link": "",
       "metric": {
         "likes": 1170,
-        "trend": 626
+        "trend": 624
       },
       "heat": 0.195,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -571,9 +571,9 @@
       "url": "https://www.v2ex.com/t/1265933",
       "link": "",
       "metric": {
-        "comments": 6
+        "comments": 7
       },
-      "heat": 0.167,
+      "heat": 0.194,
       "publishedAt": "2026-12-19T09:33:40.000Z"
     },
     {
@@ -606,7 +606,7 @@
         "up": 115,
         "comments": 62
       },
-      "heat": 0.127,
+      "heat": 0.126,
       "publishedAt": "2026-12-18T18:16:57.000Z"
     },
     {
