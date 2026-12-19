@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:17:44.098Z",
+  "updatedAt": "2026-12-19T10:47:43.211Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,11 +7,11 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 24
+      "count": 26
     },
     "github": {
       "ok": true,
-      "count": 9
+      "count": 11
     },
     "hf": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50953587",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 702,
-        "comments": 576
+        "up": 706,
+        "comments": 578
       },
       "heat": 1,
       "publishedAt": "2026-12-18T16:33:12.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1243,
-        "total": 352475
+        "total": 352509
       },
       "heat": 1,
-      "publishedAt": "2026-12-19T10:17:44.098Z"
+      "publishedAt": "2026-12-19T10:47:43.211Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,28 +80,11 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3914,
-        "trend": 3196
+        "likes": 3917,
+        "trend": 3199
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "github:shanraisshan/claude-code-best-practice",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "shanraisshan/claude-code-best-practice：from vibe coding to agentic engineering - practice makes claude perfect",
-      "titleZh": "Claude Code最佳实践指南",
-      "why": "汇总了从简单提示词到智能体工程的演进方法，帮助用户更高效使用Claude进行开发。",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "link": "",
-      "metric": {
-        "stars": 1184,
-        "total": 73899
-      },
-      "heat": 0.953,
-      "publishedAt": "2026-12-19T10:17:44.098Z"
     },
     {
       "id": "hf:paper:2612.28817",
@@ -117,25 +100,8 @@
         "up": 75,
         "comments": 2
       },
-      "heat": 0.939,
+      "heat": 0.938,
       "publishedAt": "2026-12-17T09:40:56.000Z"
-    },
-    {
-      "id": "github:openai/plugins",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "openai/plugins：OpenAI Plugins",
-      "titleZh": "OpenAI Plugins：OpenAI 官方插件协议库",
-      "why": "这是 OpenAI 早期开放的插件系统仓库，目前常被作为开发 AI 扩展能力的学习参考。",
-      "url": "https://github.com/openai/plugins",
-      "link": "",
-      "metric": {
-        "stars": 1136,
-        "total": 12173
-      },
-      "heat": 0.914,
-      "publishedAt": "2026-12-19T10:17:44.098Z"
     },
     {
       "id": "hn:50960304",
@@ -148,10 +114,10 @@
       "url": "https://news.ycombinator.com/item?id=50960304",
       "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "metric": {
-        "up": 523,
-        "comments": 550
+        "up": 533,
+        "comments": 561
       },
-      "heat": 0.875,
+      "heat": 0.889,
       "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
@@ -185,8 +151,24 @@
         "up": 56,
         "comments": 2
       },
-      "heat": 0.701,
+      "heat": 0.7,
       "publishedAt": "2026-12-17T12:43:42.000Z"
+    },
+    {
+      "id": "v2ex:1265791",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "6.3 Astra 是真的让我觉得 AGI 临近了",
+      "titleZh": "Google Astra 演示引发关于 AGI 的热议",
+      "why": "网友认为 Astra 在多模态融合与现实问题解决能力上表现惊人，展现了 AGI 的潜质。",
+      "url": "https://www.v2ex.com/t/1265791",
+      "link": "",
+      "metric": {
+        "comments": 23
+      },
+      "heat": 0.657,
+      "publishedAt": "2026-12-18T10:41:54.000Z"
     },
     {
       "id": "hf:paper:2612.29132",
@@ -202,7 +184,7 @@
         "up": 48,
         "comments": 1
       },
-      "heat": 0.601,
+      "heat": 0.6,
       "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
@@ -217,27 +199,10 @@
       "link": "",
       "metric": {
         "stars": 718,
-        "total": 6747
+        "total": 6762
       },
       "heat": 0.578,
-      "publishedAt": "2026-12-19T10:17:44.098Z"
-    },
-    {
-      "id": "github:obra/superpowers",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "obra/superpowers：An agentic skills framework & software development methodology that works.",
-      "titleZh": "Superpowers：智能体开发框架与方法论",
-      "why": "该项目提供了一套 AI Agent 开发框架，帮助开发者更规范地构建和管理智能体工作流。",
-      "url": "https://github.com/obra/superpowers",
-      "link": "",
-      "metric": {
-        "stars": 712,
-        "total": 340638
-      },
-      "heat": 0.573,
-      "publishedAt": "2026-12-19T10:17:44.098Z"
+      "publishedAt": "2026-12-19T10:47:43.211Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -251,10 +216,10 @@
       "link": "",
       "metric": {
         "stars": 677,
-        "total": 4516
+        "total": 4539
       },
       "heat": 0.545,
-      "publishedAt": "2026-12-19T10:17:44.098Z"
+      "publishedAt": "2026-12-19T10:47:43.211Z"
     },
     {
       "id": "hf:paper:2612.29408",
@@ -272,6 +237,23 @@
       },
       "heat": 0.538,
       "publishedAt": "2026-12-17T13:54:49.000Z"
+    },
+    {
+      "id": "github:0x4m4/hexstrike-ai",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "0x4m4/hexstrike-ai：HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "titleZh": "HexStrike AI：让AI自动化运行百种安全攻防工具",
+      "why": "这是一个基于MCP协议的项目，能让AI自主执行网络安全渗透测试和漏洞发现任务。",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "link": "",
+      "metric": {
+        "stars": 654,
+        "total": 15352
+      },
+      "heat": 0.526,
+      "publishedAt": "2026-12-19T10:47:43.211Z"
     },
     {
       "id": "hf:paper:2612.29005",
@@ -318,10 +300,10 @@
       "url": "https://news.ycombinator.com/item?id=50953208",
       "link": "https://openai.com/index/introducing-gpt-live-1-2/",
       "metric": {
-        "up": 441,
+        "up": 442,
         "comments": 201
       },
-      "heat": 0.455,
+      "heat": 0.453,
       "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
@@ -335,10 +317,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1559,
-        "trend": 1427
+        "likes": 1567,
+        "trend": 1435
       },
-      "heat": 0.446,
+      "heat": 0.449,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -352,10 +334,10 @@
       "url": "https://news.ycombinator.com/item?id=50958822",
       "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "metric": {
-        "up": 474,
-        "comments": 113
+        "up": 479,
+        "comments": 115
       },
-      "heat": 0.378,
+      "heat": 0.381,
       "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
@@ -369,10 +351,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10638,
-        "trend": 1207
+        "likes": 10640,
+        "trend": 1206
       },
-      "heat": 0.378,
+      "heat": 0.377,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -402,10 +384,10 @@
       "url": "https://news.ycombinator.com/item?id=50954030",
       "link": "",
       "metric": {
-        "up": 174,
+        "up": 175,
         "comments": 237
       },
-      "heat": 0.35,
+      "heat": 0.349,
       "publishedAt": "2026-12-18T16:59:32.000Z"
     },
     {
@@ -419,10 +401,10 @@
       "url": "https://news.ycombinator.com/item?id=50956920",
       "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "metric": {
-        "up": 149,
+        "up": 150,
         "comments": 233
       },
-      "heat": 0.332,
+      "heat": 0.331,
       "publishedAt": "2026-12-18T20:30:37.000Z"
     },
     {
@@ -469,11 +451,28 @@
       "url": "https://news.ycombinator.com/item?id=50956530",
       "link": "https://github.com/V3sr/chonk.cpp",
       "metric": {
-        "up": 305,
-        "comments": 93
+        "up": 311,
+        "comments": 94
+      },
+      "heat": 0.268,
+      "publishedAt": "2026-12-18T19:57:18.000Z"
+    },
+    {
+      "id": "github:google/gnm",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "google/GNM：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "titleZh": "Google 发布 GNM：参数化人体模型开放生态",
+      "why": "Google推出的开源项目，旨在构建参数化的人体模型和感知技术栈。",
+      "url": "https://github.com/google/GNM",
+      "link": "",
+      "metric": {
+        "stars": 329,
+        "total": 2253
       },
       "heat": 0.265,
-      "publishedAt": "2026-12-18T19:57:18.000Z"
+      "publishedAt": "2026-12-19T10:47:43.211Z"
     },
     {
       "id": "hf:paper:2612.29130",
@@ -520,10 +519,10 @@
       "url": "https://news.ycombinator.com/item?id=50960937",
       "link": "",
       "metric": {
-        "up": 239,
-        "comments": 75
+        "up": 247,
+        "comments": 80
       },
-      "heat": 0.21,
+      "heat": 0.219,
       "publishedAt": "2026-12-19T03:07:18.000Z"
     },
     {
@@ -537,11 +536,27 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1169,
-        "trend": 631
+        "likes": 1170,
+        "trend": 629
       },
       "heat": 0.197,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "v2ex:1265933",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "astra6.3 是我见过最有人味的模型",
+      "titleZh": "网友评测：Astra 6.3 模型的表现更具“人味”",
+      "why": "用户实测对比了多个模型在阅读文档后的表现，认为 Astra 6.3 的交互体验更出色。",
+      "url": "https://www.v2ex.com/t/1265933",
+      "link": "",
+      "metric": {
+        "comments": 5
+      },
+      "heat": 0.143,
+      "publishedAt": "2026-12-19T09:33:40.000Z"
     },
     {
       "id": "v2ex:1265907",
@@ -573,7 +588,7 @@
         "up": 115,
         "comments": 62
       },
-      "heat": 0.129,
+      "heat": 0.128,
       "publishedAt": "2026-12-18T18:16:57.000Z"
     },
     {
@@ -641,52 +656,38 @@
       "publishedAt": "2026-12-18T03:31:14.000Z"
     },
     {
-      "id": "v2ex:1265804",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:50951473",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "天塌啦，ChatGPT 开始占用 Codex 额度了",
-      "titleZh": "ChatGPT 额度机制调整引发用户不满",
-      "why": "用户抱怨聊天与编程额度合并，导致编程可用次数被挤占。",
-      "url": "https://www.v2ex.com/t/1265804",
-      "link": "",
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "titleZh": "在 Wolfram Language 中调用 Apple 基础模型",
+      "why": "开发者分享了如何将 Apple 基础模型与 Wolfram 语言集成，以增强编程环境的智能能力。",
+      "url": "https://news.ycombinator.com/item?id=50951473",
+      "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
       "metric": {
-        "comments": 3
+        "up": 88,
+        "comments": 25
       },
-      "heat": 0.086,
-      "publishedAt": "2026-12-18T12:05:47.000Z"
+      "heat": 0.074,
+      "publishedAt": "2026-12-18T13:52:56.000Z"
     },
     {
-      "id": "v2ex:1265803",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:50953462",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "测完 23 家 GPT-6.3-Astra 中转站：同一道题隔 5 秒就能翻转",
-      "titleZh": "中转站API测试：多家热门大模型API出现频繁翻车与伪装现象",
-      "why": "网友通过测试发现，部分模型中转站存在稳定性极差且回复内容前后矛盾的情况。",
-      "url": "https://www.v2ex.com/t/1265803",
-      "link": "",
+      "title": "Gemini Helium",
+      "titleZh": "谷歌推出轻量化模型 Gemini Helium",
+      "why": "开发者社区讨论谷歌新发布的轻量模型，关注其在低资源环境下的性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50953462",
+      "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
       "metric": {
-        "comments": 3
+        "up": 89,
+        "comments": 21
       },
-      "heat": 0.086,
-      "publishedAt": "2026-12-18T11:59:27.000Z"
-    },
-    {
-      "id": "v2ex:1265603",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "用了三个月零 3 天的 claude 的 20X，今天给我 on hold 了",
-      "titleZh": "Claude 重度使用者的 20X 账号被封禁",
-      "why": "用户分享长期高频使用 Claude 后账号被限制的经验，引发对使用频率和规则的关注。",
-      "url": "https://www.v2ex.com/t/1265603",
-      "link": "",
-      "metric": {
-        "comments": 3
-      },
-      "heat": 0.086,
-      "publishedAt": "2026-12-18T01:38:40.000Z"
+      "heat": 0.07,
+      "publishedAt": "2026-12-18T16:24:46.000Z"
     }
   ],
   "homeCount": 5
