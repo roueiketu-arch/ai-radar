@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-19T04:17:43.595Z",
+  "updatedAt": "2026-12-19T04:47:43.610Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 18
+      "count": 17
     },
     "v2ex": {
       "ok": true,
-      "count": 27
+      "count": 25
     },
     "github": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 63
+      "count": 62
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50953587",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 638,
-        "comments": 526
+        "up": 642,
+        "comments": 531
       },
       "heat": 1,
       "publishedAt": "2026-12-18T16:33:12.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1243,
-        "total": 352179
+        "total": 352202
       },
       "heat": 1,
-      "publishedAt": "2026-12-19T04:17:43.595Z"
+      "publishedAt": "2026-12-19T04:47:43.610Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3861,
-        "trend": 3160
+        "likes": 3865,
+        "trend": 3164
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1184,
-        "total": 73684
+        "total": 73699
       },
       "heat": 0.953,
-      "publishedAt": "2026-12-19T04:17:43.595Z"
+      "publishedAt": "2026-12-19T04:47:43.610Z"
     },
     {
       "id": "github:openai/plugins",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1136,
-        "total": 12060
+        "total": 12071
       },
       "heat": 0.914,
-      "publishedAt": "2026-12-19T04:17:43.595Z"
+      "publishedAt": "2026-12-19T04:47:43.610Z"
     },
     {
       "id": "hf:paper:2612.28817",
@@ -134,7 +134,7 @@
         "up": 72,
         "comments": 1
       },
-      "heat": 0.911,
+      "heat": 0.91,
       "publishedAt": "2026-12-17T09:40:56.000Z"
     },
     {
@@ -151,24 +151,8 @@
         "up": 63,
         "comments": 1
       },
-      "heat": 0.797,
+      "heat": 0.796,
       "publishedAt": "2026-12-17T12:08:15.000Z"
-    },
-    {
-      "id": "v2ex:1265677",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "需求分析，国内现在推荐哪个模型，不吵架",
-      "titleZh": "国内大模型选型推荐与性价比分析",
-      "why": "开发者讨论各国产模型在代码能力及使用成本上的表现差异。",
-      "url": "https://www.v2ex.com/t/1265677",
-      "link": "",
-      "metric": {
-        "comments": 26
-      },
-      "heat": 0.719,
-      "publishedAt": "2026-12-18T04:45:05.000Z"
     },
     {
       "id": "hf:paper:2612.29238",
@@ -184,7 +168,7 @@
         "up": 56,
         "comments": 1
       },
-      "heat": 0.709,
+      "heat": 0.708,
       "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
@@ -201,7 +185,7 @@
         "up": 47,
         "comments": 1
       },
-      "heat": 0.595,
+      "heat": 0.594,
       "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
@@ -216,10 +200,10 @@
       "link": "",
       "metric": {
         "stars": 718,
-        "total": 6637
+        "total": 6646
       },
       "heat": 0.578,
-      "publishedAt": "2026-12-19T04:17:43.595Z"
+      "publishedAt": "2026-12-19T04:47:43.610Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -233,10 +217,10 @@
       "link": "",
       "metric": {
         "stars": 712,
-        "total": 340507
+        "total": 340518
       },
       "heat": 0.573,
-      "publishedAt": "2026-12-19T04:17:43.595Z"
+      "publishedAt": "2026-12-19T04:47:43.610Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -250,27 +234,10 @@
       "link": "",
       "metric": {
         "stars": 677,
-        "total": 4187
+        "total": 4206
       },
       "heat": 0.545,
-      "publishedAt": "2026-12-19T04:17:43.595Z"
-    },
-    {
-      "id": "hn:50948647",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "titleZh": "AI 评测基准的可信度争议",
-      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
-      "url": "https://news.ycombinator.com/item?id=50948647",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
-      "metric": {
-        "up": 507,
-        "comments": 179
-      },
-      "heat": 0.512,
-      "publishedAt": "2026-12-18T08:44:07.000Z"
+      "publishedAt": "2026-12-19T04:47:43.610Z"
     },
     {
       "id": "hf:paper:2612.29005",
@@ -283,11 +250,28 @@
       "url": "https://huggingface.co/papers/2612.29005",
       "link": "",
       "metric": {
-        "up": 40,
+        "up": 41,
         "comments": 1
       },
-      "heat": 0.506,
+      "heat": 0.518,
       "publishedAt": "2026-12-17T10:58:28.000Z"
+    },
+    {
+      "id": "hn:50948647",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Lies, damned lies, and AI benchmarks",
+      "titleZh": "AI 评测基准的可信度争议",
+      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
+      "url": "https://news.ycombinator.com/item?id=50948647",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "metric": {
+        "up": 509,
+        "comments": 179
+      },
+      "heat": 0.509,
+      "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
       "id": "hf:paper:2612.29072",
@@ -320,7 +304,7 @@
         "up": 39,
         "comments": 2
       },
-      "heat": 0.494,
+      "heat": 0.493,
       "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
@@ -334,8 +318,8 @@
       "url": "https://news.ycombinator.com/item?id=50953208",
       "link": "https://openai.com/index/introducing-gpt-live-1-2/",
       "metric": {
-        "up": 417,
-        "comments": 188
+        "up": 418,
+        "comments": 191
       },
       "heat": 0.469,
       "publishedAt": "2026-12-18T16:04:39.000Z"
@@ -351,10 +335,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1502,
-        "trend": 1374
+        "likes": 1508,
+        "trend": 1380
       },
-      "heat": 0.435,
+      "heat": 0.436,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -368,10 +352,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10607,
-        "trend": 1236
+        "likes": 10609,
+        "trend": 1235
       },
-      "heat": 0.391,
+      "heat": 0.39,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -385,10 +369,10 @@
       "url": "https://news.ycombinator.com/item?id=50954030",
       "link": "",
       "metric": {
-        "up": 156,
-        "comments": 231
+        "up": 157,
+        "comments": 232
       },
-      "heat": 0.366,
+      "heat": 0.364,
       "publishedAt": "2026-12-18T16:59:32.000Z"
     },
     {
@@ -405,7 +389,7 @@
         "up": 136,
         "comments": 225
       },
-      "heat": 0.347,
+      "heat": 0.344,
       "publishedAt": "2026-12-18T20:30:37.000Z"
     },
     {
@@ -419,11 +403,27 @@
       "url": "https://news.ycombinator.com/item?id=50958822",
       "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "metric": {
-        "up": 355,
-        "comments": 84
+        "up": 375,
+        "comments": 90
       },
-      "heat": 0.309,
+      "heat": 0.326,
       "publishedAt": "2026-12-18T23:17:24.000Z"
+    },
+    {
+      "id": "v2ex:1265791",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "6.3 Astra 是真的让我觉得 AGI 临近了",
+      "titleZh": "Google Astra 演示引发关于 AGI 的热议",
+      "why": "网友认为 Astra 在多模态融合与现实问题解决能力上表现惊人，展现了 AGI 的潜质。",
+      "url": "https://www.v2ex.com/t/1265791",
+      "link": "",
+      "metric": {
+        "comments": 16
+      },
+      "heat": 0.281,
+      "publishedAt": "2026-12-18T10:41:54.000Z"
     },
     {
       "id": "hf:paper:2612.28590",
@@ -439,41 +439,25 @@
         "up": 21,
         "comments": 2
       },
-      "heat": 0.266,
+      "heat": 0.265,
       "publishedAt": "2026-12-17T08:00:36.000Z"
     },
     {
-      "id": "v2ex:1265791",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:50956530",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "6.3 Astra 是真的让我觉得 AGI 临近了",
-      "titleZh": "Google Astra 演示引发关于 AGI 的热议",
-      "why": "网友认为 Astra 在多模态融合与现实问题解决能力上表现惊人，展现了 AGI 的潜质。",
-      "url": "https://www.v2ex.com/t/1265791",
-      "link": "",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "titleZh": "基于 chonk.cpp 在 RTX 3090 上实现 Mistral 5 Na…",
+      "why": "开发者通过优化推理引擎，使大参数模型在单卡上达到极高吞吐量。",
+      "url": "https://news.ycombinator.com/item?id=50956530",
+      "link": "https://github.com/V3sr/chonk.cpp",
       "metric": {
-        "comments": 14
-      },
-      "heat": 0.246,
-      "publishedAt": "2026-12-18T10:41:54.000Z"
-    },
-    {
-      "id": "hf:paper:2612.26210",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
-      "titleZh": "SceneCompiler：提升视频空间推理的 Token 使用效率",
-      "why": "该研究旨在解决视频推理中处理过多帧导致 Token 消耗过大的难题。",
-      "url": "https://huggingface.co/papers/2612.26210",
-      "link": "",
-      "metric": {
-        "up": 19,
-        "comments": 2
+        "up": 246,
+        "comments": 82
       },
       "heat": 0.241,
-      "publishedAt": "2026-12-16T04:25:33.000Z"
+      "publishedAt": "2026-12-18T19:57:18.000Z"
     },
     {
       "id": "hf:paper:2612.29130",
@@ -489,25 +473,8 @@
         "up": 19,
         "comments": 1
       },
-      "heat": 0.241,
+      "heat": 0.24,
       "publishedAt": "2026-12-17T11:53:57.000Z"
-    },
-    {
-      "id": "hn:50956530",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "titleZh": "基于 chonk.cpp 在 RTX 3090 上实现 Mistral 5 Na…",
-      "why": "开发者通过优化推理引擎，使大参数模型在单卡上达到极高吞吐量。",
-      "url": "https://news.ycombinator.com/item?id=50956530",
-      "link": "https://github.com/V3sr/chonk.cpp",
-      "metric": {
-        "up": 242,
-        "comments": 79
-      },
-      "heat": 0.237,
-      "publishedAt": "2026-12-18T19:57:18.000Z"
     },
     {
       "id": "hf:paper:2612.29037",
@@ -527,6 +494,23 @@
       "publishedAt": "2026-12-17T11:11:43.000Z"
     },
     {
+      "id": "hn:50960304",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Expanding our safeguards on AI research",
+      "titleZh": "AI 研究机构发布最新的 AI 安全防护准则",
+      "why": "官方更新了 AI 研究相关的安全准则，引发社区对 AI 安全边界的讨论。",
+      "url": "https://news.ycombinator.com/item?id=50960304",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "metric": {
+        "up": 169,
+        "comments": 99
+      },
+      "heat": 0.215,
+      "publishedAt": "2026-12-19T01:45:19.000Z"
+    },
+    {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
       "src": "hf",
       "source": "Hugging Face",
@@ -538,9 +522,9 @@
       "link": "",
       "metric": {
         "likes": 1155,
-        "trend": 680
+        "trend": 672
       },
-      "heat": 0.215,
+      "heat": 0.212,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -560,40 +544,6 @@
       "publishedAt": "2026-12-18T07:36:02.000Z"
     },
     {
-      "id": "hn:50946994",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-      "titleZh": "Relic-Y2K：知识截止于1999年的复古风AI模型",
-      "why": "网友热议这款完全基于1999年前数据训练的模型，旨在提供独特的千禧年前夕知识视角。",
-      "url": "https://news.ycombinator.com/item?id=50946994",
-      "link": "https://www.gr.inc/releases/relic",
-      "metric": {
-        "up": 142,
-        "comments": 62
-      },
-      "heat": 0.157,
-      "publishedAt": "2026-12-18T04:32:10.000Z"
-    },
-    {
-      "id": "hn:50960304",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Expanding our safeguards on AI research",
-      "titleZh": "AI 研究机构发布最新的 AI 安全防护准则",
-      "why": "官方更新了 AI 研究相关的安全准则，引发社区对 AI 安全边界的讨论。",
-      "url": "https://news.ycombinator.com/item?id=50960304",
-      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "metric": {
-        "up": 120,
-        "comments": 71
-      },
-      "heat": 0.155,
-      "publishedAt": "2026-12-19T01:45:19.000Z"
-    },
-    {
       "id": "v2ex:1265844",
       "src": "v2ex",
       "source": "V2EX",
@@ -604,9 +554,9 @@
       "url": "https://www.v2ex.com/t/1265844",
       "link": "",
       "metric": {
-        "comments": 8
+        "comments": 9
       },
-      "heat": 0.14,
+      "heat": 0.158,
       "publishedAt": "2026-12-18T22:01:17.000Z"
     },
     {
@@ -623,7 +573,7 @@
         "up": 110,
         "comments": 58
       },
-      "heat": 0.134,
+      "heat": 0.133,
       "publishedAt": "2026-12-18T18:16:57.000Z"
     },
     {
@@ -640,8 +590,24 @@
         "up": 60,
         "comments": 60
       },
-      "heat": 0.107,
+      "heat": 0.106,
       "publishedAt": "2026-12-18T07:55:04.000Z"
+    },
+    {
+      "id": "v2ex:1265863",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "你们的 Claude 日常够用嘛",
+      "titleZh": "Claude Pro用户吐槽额度严重不足",
+      "why": "用户讨论订阅Claude Pro后的额度使用体验，反映日常任务常因额度耗尽受限。",
+      "url": "https://www.v2ex.com/t/1265863",
+      "link": "",
+      "metric": {
+        "comments": 6
+      },
+      "heat": 0.105,
+      "publishedAt": "2026-12-19T02:45:14.000Z"
     },
     {
       "id": "hn:50949205",
@@ -657,7 +623,7 @@
         "up": 71,
         "comments": 41
       },
-      "heat": 0.091,
+      "heat": 0.09,
       "publishedAt": "2026-12-18T09:50:47.000Z"
     },
     {
@@ -674,24 +640,57 @@
         "up": 85,
         "comments": 24
       },
-      "heat": 0.079,
+      "heat": 0.078,
       "publishedAt": "2026-12-18T13:52:56.000Z"
     },
     {
-      "id": "v2ex:1265673",
+      "id": "hn:50953462",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Helium",
+      "titleZh": "谷歌推出轻量化模型 Gemini Helium",
+      "why": "开发者社区讨论谷歌新发布的轻量模型，关注其在低资源环境下的性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50953462",
+      "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "metric": {
+        "up": 88,
+        "comments": 20
+      },
+      "heat": 0.075,
+      "publishedAt": "2026-12-18T16:24:46.000Z"
+    },
+    {
+      "id": "v2ex:1265735",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "Chatgpt 的 chat 和 codex 合并后怎么定时任务也耗额度？",
-      "titleZh": "ChatGPT合并功能后定时任务消耗额度引发用户不满",
-      "why": "用户反馈ChatGPT整合Codex功能后，原有的定时任务逻辑产生额外计费。",
-      "url": "https://www.v2ex.com/t/1265673",
+      "title": "时至今日，有没有封号风险低的在 Magpie 里接 Google AI 订阅的方法？",
+      "titleZh": "如何低风险将Google AI订阅接入Magpie插件",
+      "why": "用户寻求将Google AI服务接入Magpie以优化AI工作流并规避账号风险。",
+      "url": "https://www.v2ex.com/t/1265735",
       "link": "",
       "metric": {
         "comments": 4
       },
       "heat": 0.07,
-      "publishedAt": "2026-12-18T04:30:18.000Z"
+      "publishedAt": "2026-12-18T07:52:54.000Z"
+    },
+    {
+      "id": "v2ex:1265757",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "deepseek 炸了，何意谓？",
+      "titleZh": "DeepSeek 服务疑似出现大规模中断",
+      "why": "用户反馈 DeepSeek 服务无法正常访问，引发对服务器稳定性的讨论。",
+      "url": "https://www.v2ex.com/t/1265757",
+      "link": "",
+      "metric": {
+        "comments": 4
+      },
+      "heat": 0.07,
+      "publishedAt": "2026-12-18T09:15:40.000Z"
     }
   ],
   "homeCount": 5
