@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:17:59.861Z",
+  "updatedAt": "2026-12-19T12:47:57.923Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50953587",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 728,
-        "comments": 593
+        "up": 731,
+        "comments": 601
       },
       "heat": 1,
       "publishedAt": "2026-12-18T16:33:12.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1265863",
       "link": "",
       "metric": {
-        "comments": 21
+        "comments": 22
       },
       "heat": 1,
       "publishedAt": "2026-12-19T02:45:14.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1319,
-        "total": 4620
+        "total": 4656
       },
       "heat": 1,
-      "publishedAt": "2026-12-19T12:17:59.861Z"
+      "publishedAt": "2026-12-19T12:47:57.923Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3939,
-        "trend": 3211
+        "likes": 3944,
+        "trend": 3215
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -97,10 +97,10 @@
       "url": "https://huggingface.co/papers/2612.28817",
       "link": "",
       "metric": {
-        "up": 77,
+        "up": 78,
         "comments": 2
       },
-      "heat": 0.959,
+      "heat": 0.97,
       "publishedAt": "2026-12-17T09:40:56.000Z"
     },
     {
@@ -114,10 +114,10 @@
       "url": "https://news.ycombinator.com/item?id=50960304",
       "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "metric": {
-        "up": 559,
-        "comments": 587
+        "up": 573,
+        "comments": 599
       },
-      "heat": 0.905,
+      "heat": 0.916,
       "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1170,
-        "total": 352582
+        "total": 352606
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-19T12:17:59.861Z"
+      "publishedAt": "2026-12-19T12:47:57.923Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -151,7 +151,7 @@
         "up": 63,
         "comments": 2
       },
-      "heat": 0.785,
+      "heat": 0.784,
       "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
@@ -168,7 +168,7 @@
         "up": 57,
         "comments": 2
       },
-      "heat": 0.71,
+      "heat": 0.709,
       "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
@@ -185,7 +185,7 @@
         "up": 48,
         "comments": 1
       },
-      "heat": 0.598,
+      "heat": 0.597,
       "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
@@ -202,7 +202,7 @@
         "up": 43,
         "comments": 3
       },
-      "heat": 0.536,
+      "heat": 0.535,
       "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
@@ -251,10 +251,27 @@
       "link": "",
       "metric": {
         "stars": 654,
-        "total": 15410
+        "total": 15426
       },
       "heat": 0.496,
-      "publishedAt": "2026-12-19T12:17:59.861Z"
+      "publishedAt": "2026-12-19T12:47:57.923Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
+      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 1595,
+        "trend": 1460
+      },
+      "heat": 0.454,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -268,27 +285,10 @@
       "link": "",
       "metric": {
         "stars": 598,
-        "total": 10825
+        "total": 10837
       },
       "heat": 0.453,
-      "publishedAt": "2026-12-19T12:17:59.861Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
-      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 1586,
-        "trend": 1451
-      },
-      "heat": 0.452,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
+      "publishedAt": "2026-12-19T12:47:57.923Z"
     },
     {
       "id": "hn:50953208",
@@ -301,10 +301,10 @@
       "url": "https://news.ycombinator.com/item?id=50953208",
       "link": "https://openai.com/index/introducing-gpt-live-1-2/",
       "metric": {
-        "up": 445,
-        "comments": 201
+        "up": 447,
+        "comments": 202
       },
-      "heat": 0.443,
+      "heat": 0.44,
       "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
@@ -320,7 +320,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.417,
+      "heat": 0.405,
       "publishedAt": "2026-12-19T07:02:41.000Z"
     },
     {
@@ -334,10 +334,10 @@
       "url": "https://news.ycombinator.com/item?id=50958822",
       "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "metric": {
-        "up": 489,
-        "comments": 123
+        "up": 496,
+        "comments": 125
       },
-      "heat": 0.384,
+      "heat": 0.386,
       "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
@@ -351,10 +351,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10649,
-        "trend": 1204
+        "likes": 10651,
+        "trend": 1200
       },
-      "heat": 0.375,
+      "heat": 0.373,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -369,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 464,
-        "total": 6807
+        "total": 6821
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-19T12:17:59.861Z"
+      "publishedAt": "2026-12-19T12:47:57.923Z"
     },
     {
       "id": "hn:50954030",
@@ -386,9 +386,9 @@
       "link": "",
       "metric": {
         "up": 180,
-        "comments": 244
+        "comments": 249
       },
-      "heat": 0.349,
+      "heat": 0.351,
       "publishedAt": "2026-12-18T16:59:32.000Z"
     },
     {
@@ -402,27 +402,11 @@
       "url": "https://news.ycombinator.com/item?id=50956920",
       "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "metric": {
-        "up": 150,
+        "up": 152,
         "comments": 236
       },
-      "heat": 0.325,
+      "heat": 0.323,
       "publishedAt": "2026-12-18T20:30:37.000Z"
-    },
-    {
-      "id": "v2ex:1265844",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "A/ 发钱了",
-      "titleZh": "Claude 免费发放使用额度",
-      "why": "用户发现 Claude 正在向部分账号发放免费使用额度，引发讨论。",
-      "url": "https://www.v2ex.com/t/1265844",
-      "link": "",
-      "metric": {
-        "comments": 10
-      },
-      "heat": 0.278,
-      "publishedAt": "2026-12-18T22:01:17.000Z"
     },
     {
       "id": "hn:50956530",
@@ -435,7 +419,7 @@
       "url": "https://news.ycombinator.com/item?id=50956530",
       "link": "https://github.com/V3sr/chonk.cpp",
       "metric": {
-        "up": 326,
+        "up": 331,
         "comments": 100
       },
       "heat": 0.275,
@@ -459,21 +443,20 @@
       "publishedAt": "2026-12-17T08:00:36.000Z"
     },
     {
-      "id": "github:google/gnm",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "google/GNM：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "titleZh": "Google 发布 GNM：参数化人体模型开放生态",
-      "why": "Google推出的开源项目，旨在构建参数化的人体模型和感知技术栈。",
-      "url": "https://github.com/google/GNM",
+      "id": "v2ex:1265844",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "A/ 发钱了",
+      "titleZh": "Claude 免费发放使用额度",
+      "why": "用户发现 Claude 正在向部分账号发放免费使用额度，引发讨论。",
+      "url": "https://www.v2ex.com/t/1265844",
       "link": "",
       "metric": {
-        "stars": 329,
-        "total": 2345
+        "comments": 10
       },
-      "heat": 0.249,
-      "publishedAt": "2026-12-19T12:17:59.861Z"
+      "heat": 0.27,
+      "publishedAt": "2026-12-18T22:01:17.000Z"
     },
     {
       "id": "hn:50960937",
@@ -486,11 +469,44 @@
       "url": "https://news.ycombinator.com/item?id=50960937",
       "link": "",
       "metric": {
-        "up": 284,
-        "comments": 92
+        "up": 292,
+        "comments": 97
       },
-      "heat": 0.245,
+      "heat": 0.251,
       "publishedAt": "2026-12-19T03:07:18.000Z"
+    },
+    {
+      "id": "github:google/gnm",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "google/GNM：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "titleZh": "Google 发布 GNM：参数化人体模型开放生态",
+      "why": "Google推出的开源项目，旨在构建参数化的人体模型和感知技术栈。",
+      "url": "https://github.com/google/GNM",
+      "link": "",
+      "metric": {
+        "stars": 329,
+        "total": 2376
+      },
+      "heat": 0.249,
+      "publishedAt": "2026-12-19T12:47:57.923Z"
+    },
+    {
+      "id": "v2ex:1265933",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "astra6.3 是我见过最有人味的模型",
+      "titleZh": "网友评测：Astra 6.3 模型的表现更具“人味”",
+      "why": "用户实测对比了多个模型在阅读文档后的表现，认为 Astra 6.3 的交互体验更出色。",
+      "url": "https://www.v2ex.com/t/1265933",
+      "link": "",
+      "metric": {
+        "comments": 9
+      },
+      "heat": 0.243,
+      "publishedAt": "2026-12-19T09:33:40.000Z"
     },
     {
       "id": "hf:paper:2612.29130",
@@ -506,7 +522,7 @@
         "up": 19,
         "comments": 1
       },
-      "heat": 0.237,
+      "heat": 0.236,
       "publishedAt": "2026-12-17T11:53:57.000Z"
     },
     {
@@ -523,7 +539,7 @@
         "up": 19,
         "comments": 1
       },
-      "heat": 0.237,
+      "heat": 0.236,
       "publishedAt": "2026-12-17T11:11:43.000Z"
     },
     {
@@ -538,26 +554,10 @@
       "link": "",
       "metric": {
         "stars": 305,
-        "total": 3957
+        "total": 3962
       },
       "heat": 0.231,
-      "publishedAt": "2026-12-19T12:17:59.861Z"
-    },
-    {
-      "id": "v2ex:1265933",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "astra6.3 是我见过最有人味的模型",
-      "titleZh": "网友评测：Astra 6.3 模型的表现更具“人味”",
-      "why": "用户实测对比了多个模型在阅读文档后的表现，认为 Astra 6.3 的交互体验更出色。",
-      "url": "https://www.v2ex.com/t/1265933",
-      "link": "",
-      "metric": {
-        "comments": 8
-      },
-      "heat": 0.222,
-      "publishedAt": "2026-12-19T09:33:40.000Z"
+      "publishedAt": "2026-12-19T12:47:57.923Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -570,10 +570,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1171,
-        "trend": 619
+        "likes": 1173,
+        "trend": 618
       },
-      "heat": 0.193,
+      "heat": 0.192,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -589,8 +589,24 @@
       "metric": {
         "comments": 6
       },
-      "heat": 0.167,
+      "heat": 0.162,
       "publishedAt": "2026-12-19T09:10:06.000Z"
+    },
+    {
+      "id": "v2ex:1265931",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "各位明早 GPT 重置了，你蹬完了吗？",
+      "titleZh": "关于 ChatGPT 每月额度重置的讨论",
+      "why": "网友们讨论在每月额度刷新前，如何充分利用剩下的 GPT-4 使用次数。",
+      "url": "https://www.v2ex.com/t/1265931",
+      "link": "",
+      "metric": {
+        "comments": 5
+      },
+      "heat": 0.135,
+      "publishedAt": "2026-12-19T09:13:39.000Z"
     },
     {
       "id": "v2ex:1265907",
@@ -605,7 +621,7 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.139,
+      "heat": 0.135,
       "publishedAt": "2026-12-19T07:15:28.000Z"
     },
     {
@@ -620,7 +636,7 @@
       "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
       "metric": {
         "up": 115,
-        "comments": 62
+        "comments": 63
       },
       "heat": 0.125,
       "publishedAt": "2026-12-18T18:16:57.000Z"
@@ -638,7 +654,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.111,
+      "heat": 0.108,
       "publishedAt": "2026-12-19T02:27:33.000Z"
     },
     {
@@ -654,7 +670,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.111,
+      "heat": 0.108,
       "publishedAt": "2026-12-18T12:05:47.000Z"
     },
     {
@@ -670,24 +686,8 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.111,
+      "heat": 0.108,
       "publishedAt": "2026-12-18T07:52:54.000Z"
-    },
-    {
-      "id": "v2ex:1265757",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "deepseek 炸了，何意谓？",
-      "titleZh": "DeepSeek 服务疑似出现大规模中断",
-      "why": "用户反馈 DeepSeek 服务无法正常访问，引发对服务器稳定性的讨论。",
-      "url": "https://www.v2ex.com/t/1265757",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.111,
-      "publishedAt": "2026-12-18T09:15:40.000Z"
     }
   ],
   "homeCount": 5
