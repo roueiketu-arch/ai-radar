@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T10:47:43.211Z",
+  "updatedAt": "2026-12-19T11:17:41.680Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 13
+      "count": 12
     },
     "v2ex": {
       "ok": true,
@@ -30,11 +30,45 @@
       "url": "https://news.ycombinator.com/item?id=50953587",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 706,
-        "comments": 578
+        "up": 717,
+        "comments": 582
       },
       "heat": 1,
       "publishedAt": "2026-12-18T16:33:12.000Z"
+    },
+    {
+      "id": "github:leonxlnx/cinetic",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Leonxlnx/cinetic：Cinematic launch films and motion design from code, directed by your coding agent.",
+      "titleZh": "Cinetic：由 AI Agent 驱动的代码生成电影感视频工具",
+      "why": "该工具能通过代码编写实现电影级的发布视频与动效设计。",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "link": "",
+      "metric": {
+        "stars": 1319,
+        "total": 4570
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-19T11:17:41.680Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
+      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 3924,
+        "trend": 3204
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "v2ex:1265863",
@@ -49,42 +83,8 @@
       "metric": {
         "comments": 20
       },
-      "heat": 1,
+      "heat": 0.972,
       "publishedAt": "2026-12-19T02:45:14.000Z"
-    },
-    {
-      "id": "github:mattpocock/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
-      "titleZh": "Skills：专为 AI Agent 设计的技能库",
-      "why": "开发者分享了一套为 AI 代理设计的工具集，旨在提升代理执行复杂工程任务的效率。",
-      "url": "https://github.com/mattpocock/skills",
-      "link": "",
-      "metric": {
-        "stars": 1243,
-        "total": 352509
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-19T10:47:43.211Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
-      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 3917,
-        "trend": 3199
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hf:paper:2612.28817",
@@ -100,7 +100,7 @@
         "up": 75,
         "comments": 2
       },
-      "heat": 0.938,
+      "heat": 0.936,
       "publishedAt": "2026-12-17T09:40:56.000Z"
     },
     {
@@ -114,11 +114,28 @@
       "url": "https://news.ycombinator.com/item?id=50960304",
       "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "metric": {
-        "up": 533,
-        "comments": 561
+        "up": 540,
+        "comments": 567
       },
-      "heat": 0.889,
+      "heat": 0.89,
       "publishedAt": "2026-12-19T01:45:19.000Z"
+    },
+    {
+      "id": "github:mattpocock/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
+      "titleZh": "Skills：专为 AI Agent 设计的技能库",
+      "why": "开发者分享了一套为 AI 代理设计的工具集，旨在提升代理执行复杂工程任务的效率。",
+      "url": "https://github.com/mattpocock/skills",
+      "link": "",
+      "metric": {
+        "stars": 1170,
+        "total": 352532
+      },
+      "heat": 0.887,
+      "publishedAt": "2026-12-19T11:17:41.680Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -134,7 +151,7 @@
         "up": 63,
         "comments": 1
       },
-      "heat": 0.788,
+      "heat": 0.787,
       "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
@@ -151,24 +168,8 @@
         "up": 56,
         "comments": 2
       },
-      "heat": 0.7,
+      "heat": 0.699,
       "publishedAt": "2026-12-17T12:43:42.000Z"
-    },
-    {
-      "id": "v2ex:1265791",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "6.3 Astra 是真的让我觉得 AGI 临近了",
-      "titleZh": "Google Astra 演示引发关于 AGI 的热议",
-      "why": "网友认为 Astra 在多模态融合与现实问题解决能力上表现惊人，展现了 AGI 的潜质。",
-      "url": "https://www.v2ex.com/t/1265791",
-      "link": "",
-      "metric": {
-        "comments": 23
-      },
-      "heat": 0.657,
-      "publishedAt": "2026-12-18T10:41:54.000Z"
     },
     {
       "id": "hf:paper:2612.29132",
@@ -184,42 +185,8 @@
         "up": 48,
         "comments": 1
       },
-      "heat": 0.6,
+      "heat": 0.599,
       "publishedAt": "2026-12-17T11:56:37.000Z"
-    },
-    {
-      "id": "github:google-gemini/gemini-skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "google-gemini/gemini-skills：Skills for the Gemini API, SDK and model/agent interactions",
-      "titleZh": "Google开源Gemini开发技能库",
-      "why": "该仓库汇总了Gemini API和SDK的实用开发技巧，旨在辅助开发者构建智能Agent。",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "link": "",
-      "metric": {
-        "stars": 718,
-        "total": 6762
-      },
-      "heat": 0.578,
-      "publishedAt": "2026-12-19T10:47:43.211Z"
-    },
-    {
-      "id": "github:leonxlnx/cinetic",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Leonxlnx/cinetic：Cinematic launch films and motion design from code, directed by your coding agent.",
-      "titleZh": "Cinetic：由 AI Agent 驱动的代码生成电影感视频工具",
-      "why": "该工具能通过代码编写实现电影级的发布视频与动效设计。",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "link": "",
-      "metric": {
-        "stars": 677,
-        "total": 4539
-      },
-      "heat": 0.545,
-      "publishedAt": "2026-12-19T10:47:43.211Z"
     },
     {
       "id": "hf:paper:2612.29408",
@@ -235,25 +202,8 @@
         "up": 43,
         "comments": 3
       },
-      "heat": 0.538,
+      "heat": 0.537,
       "publishedAt": "2026-12-17T13:54:49.000Z"
-    },
-    {
-      "id": "github:0x4m4/hexstrike-ai",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "0x4m4/hexstrike-ai：HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "titleZh": "HexStrike AI：让AI自动化运行百种安全攻防工具",
-      "why": "这是一个基于MCP协议的项目，能让AI自主执行网络安全渗透测试和漏洞发现任务。",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "link": "",
-      "metric": {
-        "stars": 654,
-        "total": 15352
-      },
-      "heat": 0.526,
-      "publishedAt": "2026-12-19T10:47:43.211Z"
     },
     {
       "id": "hf:paper:2612.29005",
@@ -269,7 +219,7 @@
         "up": 41,
         "comments": 1
       },
-      "heat": 0.513,
+      "heat": 0.512,
       "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
@@ -286,8 +236,42 @@
         "up": 41,
         "comments": 2
       },
-      "heat": 0.513,
+      "heat": 0.512,
       "publishedAt": "2026-12-17T11:26:37.000Z"
+    },
+    {
+      "id": "github:0x4m4/hexstrike-ai",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "0x4m4/hexstrike-ai：HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "titleZh": "HexStrike AI：让AI自动化运行百种安全攻防工具",
+      "why": "这是一个基于MCP协议的项目，能让AI自主执行网络安全渗透测试和漏洞发现任务。",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "link": "",
+      "metric": {
+        "stars": 654,
+        "total": 15368
+      },
+      "heat": 0.496,
+      "publishedAt": "2026-12-19T11:17:41.680Z"
+    },
+    {
+      "id": "github:fastrepl/anarlog",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "fastrepl/anarlog：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "titleZh": "Anarlog：本地优先的开源 AI 会议记事本",
+      "why": "强调隐私保护，使用本地 SQLite 存储，替代在线 AI 笔记工具。",
+      "url": "https://github.com/fastrepl/anarlog",
+      "link": "",
+      "metric": {
+        "stars": 598,
+        "total": 10799
+      },
+      "heat": 0.453,
+      "publishedAt": "2026-12-19T11:17:41.680Z"
     },
     {
       "id": "hn:50953208",
@@ -303,7 +287,7 @@
         "up": 442,
         "comments": 201
       },
-      "heat": 0.453,
+      "heat": 0.449,
       "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
@@ -317,11 +301,27 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1567,
-        "trend": 1435
+        "likes": 1572,
+        "trend": 1440
       },
       "heat": 0.449,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "v2ex:1265904",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
+      "titleZh": "如何通过Apple ID支付Claude订阅",
+      "why": "用户讨论Claude订阅的支付渠道问题，反映了国内用户对AI工具使用便利性的关注。",
+      "url": "https://www.v2ex.com/t/1265904",
+      "link": "",
+      "metric": {
+        "comments": 15
+      },
+      "heat": 0.417,
+      "publishedAt": "2026-12-19T07:02:41.000Z"
     },
     {
       "id": "hn:50958822",
@@ -334,8 +334,8 @@
       "url": "https://news.ycombinator.com/item?id=50958822",
       "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "metric": {
-        "up": 479,
-        "comments": 115
+        "up": 481,
+        "comments": 118
       },
       "heat": 0.381,
       "publishedAt": "2026-12-18T23:17:24.000Z"
@@ -351,27 +351,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10640,
+        "likes": 10642,
         "trend": 1206
       },
-      "heat": 0.377,
+      "heat": 0.376,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
-      "id": "v2ex:1265904",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
-      "titleZh": "如何通过Apple ID支付Claude订阅",
-      "why": "用户讨论Claude订阅的支付渠道问题，反映了国内用户对AI工具使用便利性的关注。",
-      "url": "https://www.v2ex.com/t/1265904",
+      "id": "github:google-gemini/gemini-skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "google-gemini/gemini-skills：Skills for the Gemini API, SDK and model/agent interactions",
+      "titleZh": "Google开源Gemini开发技能库",
+      "why": "该仓库汇总了Gemini API和SDK的实用开发技巧，旨在辅助开发者构建智能Agent。",
+      "url": "https://github.com/google-gemini/gemini-skills",
       "link": "",
       "metric": {
-        "comments": 13
+        "stars": 464,
+        "total": 6774
       },
-      "heat": 0.371,
-      "publishedAt": "2026-12-19T07:02:41.000Z"
+      "heat": 0.352,
+      "publishedAt": "2026-12-19T11:17:41.680Z"
     },
     {
       "id": "hn:50954030",
@@ -384,8 +385,8 @@
       "url": "https://news.ycombinator.com/item?id=50954030",
       "link": "",
       "metric": {
-        "up": 175,
-        "comments": 237
+        "up": 176,
+        "comments": 240
       },
       "heat": 0.349,
       "publishedAt": "2026-12-18T16:59:32.000Z"
@@ -404,7 +405,7 @@
         "up": 150,
         "comments": 233
       },
-      "heat": 0.331,
+      "heat": 0.327,
       "publishedAt": "2026-12-18T20:30:37.000Z"
     },
     {
@@ -420,7 +421,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.286,
+      "heat": 0.278,
       "publishedAt": "2026-12-18T22:01:17.000Z"
     },
     {
@@ -451,10 +452,10 @@
       "url": "https://news.ycombinator.com/item?id=50956530",
       "link": "https://github.com/V3sr/chonk.cpp",
       "metric": {
-        "up": 311,
-        "comments": 94
+        "up": 316,
+        "comments": 97
       },
-      "heat": 0.268,
+      "heat": 0.271,
       "publishedAt": "2026-12-18T19:57:18.000Z"
     },
     {
@@ -469,10 +470,10 @@
       "link": "",
       "metric": {
         "stars": 329,
-        "total": 2253
+        "total": 2288
       },
-      "heat": 0.265,
-      "publishedAt": "2026-12-19T10:47:43.211Z"
+      "heat": 0.249,
+      "publishedAt": "2026-12-19T11:17:41.680Z"
     },
     {
       "id": "hf:paper:2612.29130",
@@ -488,8 +489,42 @@
         "up": 19,
         "comments": 1
       },
-      "heat": 0.238,
+      "heat": 0.237,
       "publishedAt": "2026-12-17T11:53:57.000Z"
+    },
+    {
+      "id": "github:nvidia/physicsnemo",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NVIDIA/physicsnemo：PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "titleZh": "NVIDIA PhysicsNeMo：开源物理 AI 模型开发框架",
+      "why": "英伟达推出的框架，专用于物理 AI 模型的训练、研究与部署。",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "link": "",
+      "metric": {
+        "stars": 305,
+        "total": 3934
+      },
+      "heat": 0.231,
+      "publishedAt": "2026-12-19T11:17:41.680Z"
+    },
+    {
+      "id": "hn:50960937",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: How can one help improve open models?",
+      "titleZh": "如何为开源模型的发展做出贡献？",
+      "why": "网友探讨在闭源限制背景下，个人开发者如何通过贡献代码或数据助力开源AI发展。",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "link": "",
+      "metric": {
+        "up": 259,
+        "comments": 86
+      },
+      "heat": 0.229,
+      "publishedAt": "2026-12-19T03:07:18.000Z"
     },
     {
       "id": "hf:paper:2612.29037",
@@ -509,23 +544,6 @@
       "publishedAt": "2026-12-17T11:11:43.000Z"
     },
     {
-      "id": "hn:50960937",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: How can one help improve open models?",
-      "titleZh": "如何为开源模型的发展做出贡献？",
-      "why": "网友探讨在闭源限制背景下，个人开发者如何通过贡献代码或数据助力开源AI发展。",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "link": "",
-      "metric": {
-        "up": 247,
-        "comments": 80
-      },
-      "heat": 0.219,
-      "publishedAt": "2026-12-19T03:07:18.000Z"
-    },
-    {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
       "src": "hf",
       "source": "Hugging Face",
@@ -537,9 +555,9 @@
       "link": "",
       "metric": {
         "likes": 1170,
-        "trend": 629
+        "trend": 626
       },
-      "heat": 0.197,
+      "heat": 0.195,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -553,9 +571,9 @@
       "url": "https://www.v2ex.com/t/1265933",
       "link": "",
       "metric": {
-        "comments": 5
+        "comments": 6
       },
-      "heat": 0.143,
+      "heat": 0.167,
       "publishedAt": "2026-12-19T09:33:40.000Z"
     },
     {
@@ -571,7 +589,7 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.143,
+      "heat": 0.139,
       "publishedAt": "2026-12-19T07:15:28.000Z"
     },
     {
@@ -588,7 +606,7 @@
         "up": 115,
         "comments": 62
       },
-      "heat": 0.128,
+      "heat": 0.127,
       "publishedAt": "2026-12-18T18:16:57.000Z"
     },
     {
@@ -604,8 +622,24 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.114,
+      "heat": 0.111,
       "publishedAt": "2026-12-19T02:27:33.000Z"
+    },
+    {
+      "id": "v2ex:1265804",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "天塌啦，ChatGPT 开始占用 Codex 额度了",
+      "titleZh": "ChatGPT 额度机制调整引发用户不满",
+      "why": "用户抱怨聊天与编程额度合并，导致编程可用次数被挤占。",
+      "url": "https://www.v2ex.com/t/1265804",
+      "link": "",
+      "metric": {
+        "comments": 4
+      },
+      "heat": 0.111,
+      "publishedAt": "2026-12-18T12:05:47.000Z"
     },
     {
       "id": "v2ex:1265735",
@@ -620,7 +654,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.114,
+      "heat": 0.111,
       "publishedAt": "2026-12-18T07:52:54.000Z"
     },
     {
@@ -636,7 +670,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.114,
+      "heat": 0.111,
       "publishedAt": "2026-12-18T09:15:40.000Z"
     },
     {
@@ -652,42 +686,8 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.114,
+      "heat": 0.111,
       "publishedAt": "2026-12-18T03:31:14.000Z"
-    },
-    {
-      "id": "hn:50951473",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Using Apple's foundation models in Wolfram Language sessions",
-      "titleZh": "在 Wolfram Language 中调用 Apple 基础模型",
-      "why": "开发者分享了如何将 Apple 基础模型与 Wolfram 语言集成，以增强编程环境的智能能力。",
-      "url": "https://news.ycombinator.com/item?id=50951473",
-      "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-      "metric": {
-        "up": 88,
-        "comments": 25
-      },
-      "heat": 0.074,
-      "publishedAt": "2026-12-18T13:52:56.000Z"
-    },
-    {
-      "id": "hn:50953462",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Helium",
-      "titleZh": "谷歌推出轻量化模型 Gemini Helium",
-      "why": "开发者社区讨论谷歌新发布的轻量模型，关注其在低资源环境下的性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50953462",
-      "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
-      "metric": {
-        "up": 89,
-        "comments": 21
-      },
-      "heat": 0.07,
-      "publishedAt": "2026-12-18T16:24:46.000Z"
     }
   ],
   "homeCount": 5
