@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:47:57.923Z",
+  "updatedAt": "2026-12-19T13:18:05.204Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 25
+      "count": 26
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50953587",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 731,
-        "comments": 601
+        "up": 738,
+        "comments": 607
       },
       "heat": 1,
       "publishedAt": "2026-12-18T16:33:12.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1265863",
       "link": "",
       "metric": {
-        "comments": 22
+        "comments": 25
       },
       "heat": 1,
       "publishedAt": "2026-12-19T02:45:14.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1319,
-        "total": 4656
+        "total": 4685
       },
       "heat": 1,
-      "publishedAt": "2026-12-19T12:47:57.923Z"
+      "publishedAt": "2026-12-19T13:18:05.204Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3944,
-        "trend": 3215
+        "likes": 3946,
+        "trend": 3217
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -114,10 +114,10 @@
       "url": "https://news.ycombinator.com/item?id=50960304",
       "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "metric": {
-        "up": 573,
-        "comments": 599
+        "up": 583,
+        "comments": 608
       },
-      "heat": 0.916,
+      "heat": 0.922,
       "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1170,
-        "total": 352606
+        "total": 352633
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-19T12:47:57.923Z"
+      "publishedAt": "2026-12-19T13:18:05.204Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -151,7 +151,7 @@
         "up": 63,
         "comments": 2
       },
-      "heat": 0.784,
+      "heat": 0.783,
       "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
@@ -219,7 +219,7 @@
         "up": 42,
         "comments": 1
       },
-      "heat": 0.523,
+      "heat": 0.522,
       "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
@@ -236,7 +236,7 @@
         "up": 42,
         "comments": 2
       },
-      "heat": 0.523,
+      "heat": 0.522,
       "publishedAt": "2026-12-17T11:26:37.000Z"
     },
     {
@@ -251,10 +251,10 @@
       "link": "",
       "metric": {
         "stars": 654,
-        "total": 15426
+        "total": 15448
       },
       "heat": 0.496,
-      "publishedAt": "2026-12-19T12:47:57.923Z"
+      "publishedAt": "2026-12-19T13:18:05.204Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -267,10 +267,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1595,
-        "trend": 1460
+        "likes": 1602,
+        "trend": 1466
       },
-      "heat": 0.454,
+      "heat": 0.456,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -285,10 +285,10 @@
       "link": "",
       "metric": {
         "stars": 598,
-        "total": 10837
+        "total": 10849
       },
       "heat": 0.453,
-      "publishedAt": "2026-12-19T12:47:57.923Z"
+      "publishedAt": "2026-12-19T13:18:05.204Z"
     },
     {
       "id": "hn:50953208",
@@ -301,11 +301,28 @@
       "url": "https://news.ycombinator.com/item?id=50953208",
       "link": "https://openai.com/index/introducing-gpt-live-1-2/",
       "metric": {
-        "up": 447,
+        "up": 450,
         "comments": 202
       },
-      "heat": 0.44,
+      "heat": 0.438,
       "publishedAt": "2026-12-18T16:04:39.000Z"
+    },
+    {
+      "id": "hn:50958822",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "titleZh": "Anthropic的Rattle解析器被发现存在三个漏洞",
+      "why": "安全研究人员披露了Anthropic工具中的解析漏洞，引发对AI系统安全性的讨论。",
+      "url": "https://news.ycombinator.com/item?id=50958822",
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "metric": {
+        "up": 504,
+        "comments": 129
+      },
+      "heat": 0.39,
+      "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
       "id": "v2ex:1265904",
@@ -320,25 +337,8 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.405,
+      "heat": 0.375,
       "publishedAt": "2026-12-19T07:02:41.000Z"
-    },
-    {
-      "id": "hn:50958822",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "titleZh": "Anthropic的Rattle解析器被发现存在三个漏洞",
-      "why": "安全研究人员披露了Anthropic工具中的解析漏洞，引发对AI系统安全性的讨论。",
-      "url": "https://news.ycombinator.com/item?id=50958822",
-      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "metric": {
-        "up": 496,
-        "comments": 125
-      },
-      "heat": 0.386,
-      "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -351,28 +351,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10651,
-        "trend": 1200
+        "likes": 10653,
+        "trend": 1197
       },
-      "heat": 0.373,
+      "heat": 0.372,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "github:google-gemini/gemini-skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "google-gemini/gemini-skills：Skills for the Gemini API, SDK and model/agent interactions",
-      "titleZh": "Google开源Gemini开发技能库",
-      "why": "该仓库汇总了Gemini API和SDK的实用开发技巧，旨在辅助开发者构建智能Agent。",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "link": "",
-      "metric": {
-        "stars": 464,
-        "total": 6821
-      },
-      "heat": 0.352,
-      "publishedAt": "2026-12-19T12:47:57.923Z"
     },
     {
       "id": "hn:50954030",
@@ -386,10 +369,27 @@
       "link": "",
       "metric": {
         "up": 180,
-        "comments": 249
+        "comments": 254
       },
-      "heat": 0.351,
+      "heat": 0.352,
       "publishedAt": "2026-12-18T16:59:32.000Z"
+    },
+    {
+      "id": "github:google-gemini/gemini-skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "google-gemini/gemini-skills：Skills for the Gemini API, SDK and model/agent interactions",
+      "titleZh": "Google开源Gemini开发技能库",
+      "why": "该仓库汇总了Gemini API和SDK的实用开发技巧，旨在辅助开发者构建智能Agent。",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "link": "",
+      "metric": {
+        "stars": 464,
+        "total": 6839
+      },
+      "heat": 0.352,
+      "publishedAt": "2026-12-19T13:18:05.204Z"
     },
     {
       "id": "hn:50956920",
@@ -402,10 +402,10 @@
       "url": "https://news.ycombinator.com/item?id=50956920",
       "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "metric": {
-        "up": 152,
-        "comments": 236
+        "up": 153,
+        "comments": 237
       },
-      "heat": 0.323,
+      "heat": 0.321,
       "publishedAt": "2026-12-18T20:30:37.000Z"
     },
     {
@@ -419,10 +419,10 @@
       "url": "https://news.ycombinator.com/item?id=50956530",
       "link": "https://github.com/V3sr/chonk.cpp",
       "metric": {
-        "up": 331,
-        "comments": 100
+        "up": 344,
+        "comments": 101
       },
-      "heat": 0.275,
+      "heat": 0.28,
       "publishedAt": "2026-12-18T19:57:18.000Z"
     },
     {
@@ -443,6 +443,23 @@
       "publishedAt": "2026-12-17T08:00:36.000Z"
     },
     {
+      "id": "hn:50960937",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: How can one help improve open models?",
+      "titleZh": "如何为开源模型的发展做出贡献？",
+      "why": "网友探讨在闭源限制背景下，个人开发者如何通过贡献代码或数据助力开源AI发展。",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "link": "",
+      "metric": {
+        "up": 297,
+        "comments": 100
+      },
+      "heat": 0.255,
+      "publishedAt": "2026-12-19T03:07:18.000Z"
+    },
+    {
       "id": "v2ex:1265844",
       "src": "v2ex",
       "source": "V2EX",
@@ -455,25 +472,8 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.27,
+      "heat": 0.25,
       "publishedAt": "2026-12-18T22:01:17.000Z"
-    },
-    {
-      "id": "hn:50960937",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: How can one help improve open models?",
-      "titleZh": "如何为开源模型的发展做出贡献？",
-      "why": "网友探讨在闭源限制背景下，个人开发者如何通过贡献代码或数据助力开源AI发展。",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "link": "",
-      "metric": {
-        "up": 292,
-        "comments": 97
-      },
-      "heat": 0.251,
-      "publishedAt": "2026-12-19T03:07:18.000Z"
     },
     {
       "id": "github:google/gnm",
@@ -487,26 +487,10 @@
       "link": "",
       "metric": {
         "stars": 329,
-        "total": 2376
+        "total": 2400
       },
       "heat": 0.249,
-      "publishedAt": "2026-12-19T12:47:57.923Z"
-    },
-    {
-      "id": "v2ex:1265933",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "astra6.3 是我见过最有人味的模型",
-      "titleZh": "网友评测：Astra 6.3 模型的表现更具“人味”",
-      "why": "用户实测对比了多个模型在阅读文档后的表现，认为 Astra 6.3 的交互体验更出色。",
-      "url": "https://www.v2ex.com/t/1265933",
-      "link": "",
-      "metric": {
-        "comments": 9
-      },
-      "heat": 0.243,
-      "publishedAt": "2026-12-19T09:33:40.000Z"
+      "publishedAt": "2026-12-19T13:18:05.204Z"
     },
     {
       "id": "hf:paper:2612.29130",
@@ -554,43 +538,26 @@
       "link": "",
       "metric": {
         "stars": 305,
-        "total": 3962
+        "total": 3971
       },
       "heat": 0.231,
-      "publishedAt": "2026-12-19T12:47:57.923Z"
+      "publishedAt": "2026-12-19T13:18:05.204Z"
     },
     {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 1173,
-        "trend": 618
-      },
-      "heat": 0.192,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "v2ex:1265930",
+      "id": "v2ex:1265933",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "除了 Claude、开通那个 ai、哪种套餐最划算、用量非常大的情况下",
-      "titleZh": "大模型高频使用场景下，哪种付费套餐最划算？",
-      "why": "用户讨论在Claude等主流模型外，高用量需求下的高性价比API或订阅选择。",
-      "url": "https://www.v2ex.com/t/1265930",
+      "title": "astra6.3 是我见过最有人味的模型",
+      "titleZh": "网友评测：Astra 6.3 模型的表现更具“人味”",
+      "why": "用户实测对比了多个模型在阅读文档后的表现，认为 Astra 6.3 的交互体验更出色。",
+      "url": "https://www.v2ex.com/t/1265933",
       "link": "",
       "metric": {
-        "comments": 6
+        "comments": 9
       },
-      "heat": 0.162,
-      "publishedAt": "2026-12-19T09:10:06.000Z"
+      "heat": 0.225,
+      "publishedAt": "2026-12-19T09:33:40.000Z"
     },
     {
       "id": "v2ex:1265931",
@@ -603,10 +570,43 @@
       "url": "https://www.v2ex.com/t/1265931",
       "link": "",
       "metric": {
-        "comments": 5
+        "comments": 9
       },
-      "heat": 0.135,
+      "heat": 0.225,
       "publishedAt": "2026-12-19T09:13:39.000Z"
+    },
+    {
+      "id": "v2ex:1265930",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "除了 Claude、开通那个 ai、哪种套餐最划算、用量非常大的情况下",
+      "titleZh": "大模型高频使用场景下，哪种付费套餐最划算？",
+      "why": "用户讨论在Claude等主流模型外，高用量需求下的高性价比API或订阅选择。",
+      "url": "https://www.v2ex.com/t/1265930",
+      "link": "",
+      "metric": {
+        "comments": 8
+      },
+      "heat": 0.2,
+      "publishedAt": "2026-12-19T09:10:06.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 1174,
+        "trend": 612
+      },
+      "heat": 0.19,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "v2ex:1265907",
@@ -621,8 +621,24 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.135,
+      "heat": 0.125,
       "publishedAt": "2026-12-19T07:15:28.000Z"
+    },
+    {
+      "id": "v2ex:1265859",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "为什么 OpenAI 感觉快死了，现在又活过来了，又雄起了？",
+      "titleZh": "OpenAI 凭借新模型与自研芯片重回视野",
+      "why": "社区讨论 OpenAI 通过发布 Astra、SkyDive 及自研推理芯片等布局重获竞争力。",
+      "url": "https://www.v2ex.com/t/1265859",
+      "link": "",
+      "metric": {
+        "comments": 5
+      },
+      "heat": 0.125,
+      "publishedAt": "2026-12-19T02:27:33.000Z"
     },
     {
       "id": "hn:50955160",
@@ -638,24 +654,8 @@
         "up": 115,
         "comments": 63
       },
-      "heat": 0.125,
+      "heat": 0.123,
       "publishedAt": "2026-12-18T18:16:57.000Z"
-    },
-    {
-      "id": "v2ex:1265859",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "为什么 OpenAI 感觉快死了，现在又活过来了，又雄起了？",
-      "titleZh": "OpenAI 凭借新模型与自研芯片重回视野",
-      "why": "社区讨论 OpenAI 通过发布 Astra、SkyDive 及自研推理芯片等布局重获竞争力。",
-      "url": "https://www.v2ex.com/t/1265859",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.108,
-      "publishedAt": "2026-12-19T02:27:33.000Z"
     },
     {
       "id": "v2ex:1265804",
@@ -670,7 +670,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.108,
+      "heat": 0.1,
       "publishedAt": "2026-12-18T12:05:47.000Z"
     },
     {
@@ -686,7 +686,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.108,
+      "heat": 0.1,
       "publishedAt": "2026-12-18T07:52:54.000Z"
     }
   ],
