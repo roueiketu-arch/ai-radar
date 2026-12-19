@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-18T23:47:41.274Z",
+  "updatedAt": "2026-12-19T00:17:43.002Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 15
+      "count": 16
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50953587",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 573,
-        "comments": 465
+        "up": 587,
+        "comments": 473
       },
       "heat": 1,
       "publishedAt": "2026-12-18T16:33:12.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1265602",
       "link": "",
       "metric": {
-        "comments": 75
+        "comments": 76
       },
       "heat": 1,
       "publishedAt": "2026-12-18T01:34:13.000Z"
@@ -63,11 +63,11 @@
       "url": "https://github.com/mattpocock/skills",
       "link": "",
       "metric": {
-        "stars": 1242,
-        "total": 352018
+        "stars": 1243,
+        "total": 352031
       },
       "heat": 1,
-      "publishedAt": "2026-12-18T23:47:41.274Z"
+      "publishedAt": "2026-12-19T00:17:43.002Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3810,
-        "trend": 3131
+        "likes": 3816,
+        "trend": 3132
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -97,11 +97,11 @@
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "link": "",
       "metric": {
-        "stars": 1179,
-        "total": 73540
+        "stars": 1184,
+        "total": 73557
       },
-      "heat": 0.949,
-      "publishedAt": "2026-12-18T23:47:41.274Z"
+      "heat": 0.953,
+      "publishedAt": "2026-12-19T00:17:43.002Z"
     },
     {
       "id": "github:openai/plugins",
@@ -114,11 +114,11 @@
       "url": "https://github.com/openai/plugins",
       "link": "",
       "metric": {
-        "stars": 1117,
-        "total": 11985
+        "stars": 1136,
+        "total": 11996
       },
-      "heat": 0.899,
-      "publishedAt": "2026-12-18T23:47:41.274Z"
+      "heat": 0.914,
+      "publishedAt": "2026-12-19T00:17:43.002Z"
     },
     {
       "id": "hf:paper:2612.28817",
@@ -134,7 +134,7 @@
         "up": 69,
         "comments": 1
       },
-      "heat": 0.882,
+      "heat": 0.881,
       "publishedAt": "2026-12-17T09:40:56.000Z"
     },
     {
@@ -172,23 +172,6 @@
       "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
-      "id": "github:leonxlnx/cinetic",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Leonxlnx/cinetic：Cinematic launch films and motion design from code, directed by your coding agent.",
-      "titleZh": "Cinetic：由 AI Agent 驱动的代码生成电影感视频工具",
-      "why": "该工具能通过代码编写实现电影级的发布视频与动效设计。",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "link": "",
-      "metric": {
-        "stars": 768,
-        "total": 3979
-      },
-      "heat": 0.618,
-      "publishedAt": "2026-12-18T23:47:41.274Z"
-    },
-    {
       "id": "hf:paper:2612.29132",
       "src": "hf",
       "source": "Hugging Face",
@@ -206,23 +189,6 @@
       "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
-      "id": "github:obra/superpowers",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "obra/superpowers：An agentic skills framework & software development methodology that works.",
-      "titleZh": "Superpowers：智能体开发框架与方法论",
-      "why": "该项目提供了一套 AI Agent 开发框架，帮助开发者更规范地构建和管理智能体工作流。",
-      "url": "https://github.com/obra/superpowers",
-      "link": "",
-      "metric": {
-        "stars": 715,
-        "total": 340420
-      },
-      "heat": 0.576,
-      "publishedAt": "2026-12-18T23:47:41.274Z"
-    },
-    {
       "id": "github:google-gemini/gemini-skills",
       "src": "github",
       "source": "GitHub 趋势",
@@ -233,11 +199,45 @@
       "url": "https://github.com/google-gemini/gemini-skills",
       "link": "",
       "metric": {
-        "stars": 711,
-        "total": 6562
+        "stars": 718,
+        "total": 6571
       },
-      "heat": 0.572,
-      "publishedAt": "2026-12-18T23:47:41.274Z"
+      "heat": 0.578,
+      "publishedAt": "2026-12-19T00:17:43.002Z"
+    },
+    {
+      "id": "github:obra/superpowers",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "obra/superpowers：An agentic skills framework & software development methodology that works.",
+      "titleZh": "Superpowers：智能体开发框架与方法论",
+      "why": "该项目提供了一套 AI Agent 开发框架，帮助开发者更规范地构建和管理智能体工作流。",
+      "url": "https://github.com/obra/superpowers",
+      "link": "",
+      "metric": {
+        "stars": 712,
+        "total": 340429
+      },
+      "heat": 0.573,
+      "publishedAt": "2026-12-19T00:17:43.002Z"
+    },
+    {
+      "id": "github:leonxlnx/cinetic",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Leonxlnx/cinetic：Cinematic launch films and motion design from code, directed by your coding agent.",
+      "titleZh": "Cinetic：由 AI Agent 驱动的代码生成电影感视频工具",
+      "why": "该工具能通过代码编写实现电影级的发布视频与动效设计。",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "link": "",
+      "metric": {
+        "stars": 677,
+        "total": 4001
+      },
+      "heat": 0.545,
+      "publishedAt": "2026-12-19T00:17:43.002Z"
     },
     {
       "id": "hn:50948647",
@@ -250,10 +250,10 @@
       "url": "https://news.ycombinator.com/item?id=50948647",
       "link": "https://hamel.dev/blog/posts/benchmarks/",
       "metric": {
-        "up": 454,
-        "comments": 170
+        "up": 464,
+        "comments": 171
       },
-      "heat": 0.528,
+      "heat": 0.526,
       "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
@@ -318,10 +318,10 @@
       "url": "https://news.ycombinator.com/item?id=50953208",
       "link": "https://openai.com/index/introducing-gpt-live-1-2/",
       "metric": {
-        "up": 372,
-        "comments": 163
+        "up": 382,
+        "comments": 166
       },
-      "heat": 0.464,
+      "heat": 0.466,
       "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
@@ -335,10 +335,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1457,
-        "trend": 1338
+        "likes": 1464,
+        "trend": 1342
       },
-      "heat": 0.427,
+      "heat": 0.428,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -352,10 +352,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10574,
-        "trend": 1261
+        "likes": 10579,
+        "trend": 1258
       },
-      "heat": 0.403,
+      "heat": 0.402,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -370,9 +370,9 @@
       "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "metric": {
         "up": 130,
-        "comments": 204
+        "comments": 211
       },
-      "heat": 0.358,
+      "heat": 0.36,
       "publishedAt": "2026-12-18T20:30:37.000Z"
     },
     {
@@ -386,10 +386,10 @@
       "url": "https://news.ycombinator.com/item?id=50954030",
       "link": "",
       "metric": {
-        "up": 124,
-        "comments": 191
+        "up": 127,
+        "comments": 193
       },
-      "heat": 0.337,
+      "heat": 0.335,
       "publishedAt": "2026-12-18T16:59:32.000Z"
     },
     {
@@ -454,10 +454,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1137,
-        "trend": 735
+        "likes": 1140,
+        "trend": 728
       },
-      "heat": 0.235,
+      "heat": 0.232,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -488,10 +488,10 @@
       "url": "https://news.ycombinator.com/item?id=50956530",
       "link": "https://github.com/V3sr/chonk.cpp",
       "metric": {
-        "up": 163,
-        "comments": 63
+        "up": 177,
+        "comments": 65
       },
-      "heat": 0.192,
+      "heat": 0.2,
       "publishedAt": "2026-12-18T19:57:18.000Z"
     },
     {
@@ -505,10 +505,10 @@
       "url": "https://news.ycombinator.com/item?id=50946994",
       "link": "https://www.gr.inc/releases/relic",
       "metric": {
-        "up": 136,
+        "up": 137,
         "comments": 61
       },
-      "heat": 0.172,
+      "heat": 0.169,
       "publishedAt": "2026-12-18T04:32:10.000Z"
     },
     {
@@ -522,10 +522,10 @@
       "url": "https://news.ycombinator.com/item?id=50955160",
       "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
       "metric": {
-        "up": 99,
+        "up": 101,
         "comments": 56
       },
-      "heat": 0.14,
+      "heat": 0.139,
       "publishedAt": "2026-12-18T18:16:57.000Z"
     },
     {
@@ -542,7 +542,7 @@
         "up": 60,
         "comments": 58
       },
-      "heat": 0.117,
+      "heat": 0.115,
       "publishedAt": "2026-12-18T07:55:04.000Z"
     },
     {
@@ -558,7 +558,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.111,
+      "heat": 0.11,
       "publishedAt": "2026-12-18T10:41:54.000Z"
     },
     {
@@ -574,7 +574,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.111,
+      "heat": 0.11,
       "publishedAt": "2026-12-18T07:36:02.000Z"
     },
     {
@@ -591,25 +591,8 @@
         "up": 68,
         "comments": 39
       },
-      "heat": 0.097,
+      "heat": 0.095,
       "publishedAt": "2026-12-18T09:50:47.000Z"
-    },
-    {
-      "id": "github:unitycatalog/unitycatalog",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "unitycatalog/unitycatalog：Open, Multi-modal Catalog for Data & AI",
-      "titleZh": "Unity Catalog：开源的多模态数据与 AI 目录系统",
-      "why": "为数据和 AI 模型提供统一的开源管理平台，受到开发者关注。",
-      "url": "https://github.com/unitycatalog/unitycatalog",
-      "link": "",
-      "metric": {
-        "stars": 112,
-        "total": 3999
-      },
-      "heat": 0.09,
-      "publishedAt": "2026-12-18T23:47:41.274Z"
     },
     {
       "id": "hn:50951473",
@@ -622,11 +605,28 @@
       "url": "https://news.ycombinator.com/item?id=50951473",
       "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
       "metric": {
-        "up": 81,
-        "comments": 22
+        "up": 82,
+        "comments": 23
       },
       "heat": 0.083,
       "publishedAt": "2026-12-18T13:52:56.000Z"
+    },
+    {
+      "id": "hn:50953462",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini Helium",
+      "titleZh": "谷歌推出轻量化模型 Gemini Helium",
+      "why": "开发者社区讨论谷歌新发布的轻量模型，关注其在低资源环境下的性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50953462",
+      "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "metric": {
+        "up": 86,
+        "comments": 20
+      },
+      "heat": 0.082,
+      "publishedAt": "2026-12-18T16:24:46.000Z"
     },
     {
       "id": "hn:50949692",
@@ -642,25 +642,25 @@
         "up": 45,
         "comments": 40
       },
-      "heat": 0.083,
+      "heat": 0.082,
       "publishedAt": "2026-12-18T10:52:02.000Z"
     },
     {
-      "id": "hn:50953462",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini Helium",
-      "titleZh": "谷歌推出轻量化模型 Gemini Helium",
-      "why": "开发者社区讨论谷歌新发布的轻量模型，关注其在低资源环境下的性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50953462",
-      "link": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "id": "github:unitycatalog/unitycatalog",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "unitycatalog/unitycatalog：Open, Multi-modal Catalog for Data & AI",
+      "titleZh": "Unity Catalog：开源的多模态数据与 AI 目录系统",
+      "why": "为数据和 AI 模型提供统一的开源管理平台，受到开发者关注。",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "link": "",
       "metric": {
-        "up": 84,
-        "comments": 20
+        "stars": 68,
+        "total": 4008
       },
-      "heat": 0.083,
-      "publishedAt": "2026-12-18T16:24:46.000Z"
+      "heat": 0.055,
+      "publishedAt": "2026-12-19T00:17:43.002Z"
     },
     {
       "id": "v2ex:1265673",
