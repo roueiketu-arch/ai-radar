@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T07:48:00.300Z",
+  "updatedAt": "2026-12-19T08:17:43.150Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 16
+      "count": 15
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 61
+      "count": 60
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50953587",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 671,
-        "comments": 551
+        "up": 675,
+        "comments": 553
       },
       "heat": 1,
       "publishedAt": "2026-12-18T16:33:12.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1243,
-        "total": 352343
+        "total": 352379
       },
       "heat": 1,
-      "publishedAt": "2026-12-19T07:48:00.300Z"
+      "publishedAt": "2026-12-19T08:17:43.150Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3889,
-        "trend": 3181
+        "likes": 3896,
+        "trend": 3186
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1184,
-        "total": 73795
+        "total": 73820
       },
       "heat": 0.953,
-      "publishedAt": "2026-12-19T07:48:00.300Z"
+      "publishedAt": "2026-12-19T08:17:43.150Z"
     },
     {
       "id": "hf:paper:2612.28817",
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/papers/2612.28817",
       "link": "",
       "metric": {
-        "up": 73,
+        "up": 74,
         "comments": 1
       },
-      "heat": 0.918,
+      "heat": 0.929,
       "publishedAt": "2026-12-17T09:40:56.000Z"
     },
     {
@@ -116,10 +116,27 @@
       "link": "",
       "metric": {
         "stars": 1136,
-        "total": 12122
+        "total": 12129
       },
       "heat": 0.914,
-      "publishedAt": "2026-12-19T07:48:00.300Z"
+      "publishedAt": "2026-12-19T08:17:43.150Z"
+    },
+    {
+      "id": "hn:50960304",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Expanding our safeguards on AI research",
+      "titleZh": "AI 研究机构发布最新的 AI 安全防护准则",
+      "why": "官方更新了 AI 研究相关的安全准则，引发社区对 AI 安全边界的讨论。",
+      "url": "https://news.ycombinator.com/item?id=50960304",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "metric": {
+        "up": 475,
+        "comments": 475
+      },
+      "heat": 0.8,
+      "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -135,25 +152,8 @@
         "up": 63,
         "comments": 1
       },
-      "heat": 0.792,
+      "heat": 0.791,
       "publishedAt": "2026-12-17T12:08:15.000Z"
-    },
-    {
-      "id": "hn:50960304",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Expanding our safeguards on AI research",
-      "titleZh": "AI 研究机构发布最新的 AI 安全防护准则",
-      "why": "官方更新了 AI 研究相关的安全准则，引发社区对 AI 安全边界的讨论。",
-      "url": "https://news.ycombinator.com/item?id=50960304",
-      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "metric": {
-        "up": 452,
-        "comments": 440
-      },
-      "heat": 0.751,
-      "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
       "id": "hf:paper:2612.29238",
@@ -169,7 +169,7 @@
         "up": 56,
         "comments": 2
       },
-      "heat": 0.704,
+      "heat": 0.703,
       "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
@@ -186,7 +186,7 @@
         "up": 48,
         "comments": 1
       },
-      "heat": 0.604,
+      "heat": 0.603,
       "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
@@ -201,10 +201,10 @@
       "link": "",
       "metric": {
         "stars": 718,
-        "total": 6708
+        "total": 6715
       },
       "heat": 0.578,
-      "publishedAt": "2026-12-19T07:48:00.300Z"
+      "publishedAt": "2026-12-19T08:17:43.150Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -218,10 +218,10 @@
       "link": "",
       "metric": {
         "stars": 712,
-        "total": 340569
+        "total": 340585
       },
       "heat": 0.573,
-      "publishedAt": "2026-12-19T07:48:00.300Z"
+      "publishedAt": "2026-12-19T08:17:43.150Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -235,10 +235,10 @@
       "link": "",
       "metric": {
         "stars": 677,
-        "total": 4362
+        "total": 4383
       },
       "heat": 0.545,
-      "publishedAt": "2026-12-19T07:48:00.300Z"
+      "publishedAt": "2026-12-19T08:17:43.150Z"
     },
     {
       "id": "hf:paper:2612.29005",
@@ -254,7 +254,7 @@
         "up": 41,
         "comments": 1
       },
-      "heat": 0.516,
+      "heat": 0.515,
       "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
@@ -271,7 +271,7 @@
         "up": 41,
         "comments": 2
       },
-      "heat": 0.516,
+      "heat": 0.515,
       "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
@@ -288,7 +288,7 @@
         "up": 41,
         "comments": 2
       },
-      "heat": 0.516,
+      "heat": 0.515,
       "publishedAt": "2026-12-17T11:26:37.000Z"
     },
     {
@@ -302,7 +302,7 @@
       "url": "https://news.ycombinator.com/item?id=50948647",
       "link": "https://hamel.dev/blog/posts/benchmarks/",
       "metric": {
-        "up": 520,
+        "up": 523,
         "comments": 186
       },
       "heat": 0.503,
@@ -319,10 +319,10 @@
       "url": "https://news.ycombinator.com/item?id=50953208",
       "link": "https://openai.com/index/introducing-gpt-live-1-2/",
       "metric": {
-        "up": 431,
-        "comments": 197
+        "up": 437,
+        "comments": 198
       },
-      "heat": 0.465,
+      "heat": 0.468,
       "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
@@ -336,10 +336,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1536,
-        "trend": 1407
+        "likes": 1540,
+        "trend": 1411
       },
-      "heat": 0.442,
+      "heat": 0.443,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -369,10 +369,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10626,
-        "trend": 1216
+        "likes": 10631,
+        "trend": 1220
       },
-      "heat": 0.382,
+      "heat": 0.383,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -386,10 +386,10 @@
       "url": "https://news.ycombinator.com/item?id=50958822",
       "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "metric": {
-        "up": 438,
-        "comments": 103
+        "up": 446,
+        "comments": 104
       },
-      "heat": 0.363,
+      "heat": 0.367,
       "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
@@ -403,10 +403,10 @@
       "url": "https://news.ycombinator.com/item?id=50954030",
       "link": "",
       "metric": {
-        "up": 169,
+        "up": 171,
         "comments": 237
       },
-      "heat": 0.363,
+      "heat": 0.362,
       "publishedAt": "2026-12-18T16:59:32.000Z"
     },
     {
@@ -420,10 +420,10 @@
       "url": "https://news.ycombinator.com/item?id=50956920",
       "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "metric": {
-        "up": 144,
+        "up": 146,
         "comments": 230
       },
-      "heat": 0.341,
+      "heat": 0.34,
       "publishedAt": "2026-12-18T20:30:37.000Z"
     },
     {
@@ -456,7 +456,7 @@
         "up": 22,
         "comments": 2
       },
-      "heat": 0.277,
+      "heat": 0.276,
       "publishedAt": "2026-12-17T08:00:36.000Z"
     },
     {
@@ -470,10 +470,10 @@
       "url": "https://news.ycombinator.com/item?id=50956530",
       "link": "https://github.com/V3sr/chonk.cpp",
       "metric": {
-        "up": 282,
-        "comments": 86
+        "up": 289,
+        "comments": 90
       },
-      "heat": 0.256,
+      "heat": 0.263,
       "publishedAt": "2026-12-18T19:57:18.000Z"
     },
     {
@@ -521,10 +521,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1162,
-        "trend": 649
+        "likes": 1163,
+        "trend": 646
       },
-      "heat": 0.204,
+      "heat": 0.203,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -554,10 +554,10 @@
       "url": "https://news.ycombinator.com/item?id=50960937",
       "link": "",
       "metric": {
-        "up": 179,
-        "comments": 52
+        "up": 191,
+        "comments": 55
       },
-      "heat": 0.16,
+      "heat": 0.169,
       "publishedAt": "2026-12-19T03:07:18.000Z"
     },
     {
@@ -571,7 +571,7 @@
       "url": "https://news.ycombinator.com/item?id=50955160",
       "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
       "metric": {
-        "up": 112,
+        "up": 113,
         "comments": 62
       },
       "heat": 0.133,
@@ -626,23 +626,6 @@
       "publishedAt": "2026-12-18T03:31:14.000Z"
     },
     {
-      "id": "hn:50948271",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "What Should Students of Machine Learning Still Learn?",
-      "titleZh": "机器学习学生现在还应该学什么？",
-      "why": "AI时代背景下，针对机器学习入门者该侧重理论还是工程实践的热议。",
-      "url": "https://news.ycombinator.com/item?id=50948271",
-      "link": "https://arxiv.org/abs/2612.28743",
-      "metric": {
-        "up": 60,
-        "comments": 60
-      },
-      "heat": 0.102,
-      "publishedAt": "2026-12-18T07:55:04.000Z"
-    },
-    {
       "id": "v2ex:1265803",
       "src": "v2ex",
       "source": "V2EX",
@@ -690,6 +673,23 @@
       },
       "heat": 0.085,
       "publishedAt": "2026-12-18T09:50:47.000Z"
+    },
+    {
+      "id": "hn:50951473",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "titleZh": "在 Wolfram Language 中调用 Apple 基础模型",
+      "why": "开发者分享了如何将 Apple 基础模型与 Wolfram 语言集成，以增强编程环境的智能能力。",
+      "url": "https://news.ycombinator.com/item?id=50951473",
+      "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "metric": {
+        "up": 88,
+        "comments": 24
+      },
+      "heat": 0.076,
+      "publishedAt": "2026-12-18T13:52:56.000Z"
     }
   ],
   "homeCount": 5
