@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-19T08:17:43.150Z",
+  "updatedAt": "2026-12-19T08:47:44.125Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 15
+      "count": 14
     },
     "v2ex": {
       "ok": true,
-      "count": 24
+      "count": 25
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50953587",
       "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "metric": {
-        "up": 675,
-        "comments": 553
+        "up": 676,
+        "comments": 554
       },
       "heat": 1,
       "publishedAt": "2026-12-18T16:33:12.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1243,
-        "total": 352379
+        "total": 352403
       },
       "heat": 1,
-      "publishedAt": "2026-12-19T08:17:43.150Z"
+      "publishedAt": "2026-12-19T08:47:44.125Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 3896,
-        "trend": 3186
+        "likes": 3899,
+        "trend": 3188
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1184,
-        "total": 73820
+        "total": 73840
       },
       "heat": 0.953,
-      "publishedAt": "2026-12-19T08:17:43.150Z"
+      "publishedAt": "2026-12-19T08:47:44.125Z"
     },
     {
       "id": "hf:paper:2612.28817",
@@ -101,8 +101,24 @@
         "up": 74,
         "comments": 1
       },
-      "heat": 0.929,
+      "heat": 0.928,
       "publishedAt": "2026-12-17T09:40:56.000Z"
+    },
+    {
+      "id": "v2ex:1265750",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "手头 Claude Ultra / Google Ultra / ChatGPT 周期末尾常有富余额度，免费帮 V 友的开源项目修 Bug / 提 PR",
+      "titleZh": "AI订阅额度溢出，开发者发起免费修复开源Bug行动",
+      "why": "开发者利用Claude等大模型订阅闲置额度，帮助开源项目修复缺陷或进行代码审查。",
+      "url": "https://www.v2ex.com/t/1265750",
+      "link": "",
+      "metric": {
+        "comments": 17
+      },
+      "heat": 0.914,
+      "publishedAt": "2026-12-18T08:58:21.000Z"
     },
     {
       "id": "github:openai/plugins",
@@ -116,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1136,
-        "total": 12129
+        "total": 12140
       },
       "heat": 0.914,
-      "publishedAt": "2026-12-19T08:17:43.150Z"
+      "publishedAt": "2026-12-19T08:47:44.125Z"
     },
     {
       "id": "hn:50960304",
@@ -132,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=50960304",
       "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "metric": {
-        "up": 475,
-        "comments": 475
+        "up": 496,
+        "comments": 501
       },
-      "heat": 0.8,
+      "heat": 0.84,
       "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
@@ -152,7 +168,7 @@
         "up": 63,
         "comments": 1
       },
-      "heat": 0.791,
+      "heat": 0.79,
       "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
@@ -186,7 +202,7 @@
         "up": 48,
         "comments": 1
       },
-      "heat": 0.603,
+      "heat": 0.602,
       "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
@@ -201,10 +217,10 @@
       "link": "",
       "metric": {
         "stars": 718,
-        "total": 6715
+        "total": 6724
       },
       "heat": 0.578,
-      "publishedAt": "2026-12-19T08:17:43.150Z"
+      "publishedAt": "2026-12-19T08:47:44.125Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -218,10 +234,10 @@
       "link": "",
       "metric": {
         "stars": 712,
-        "total": 340585
+        "total": 340598
       },
       "heat": 0.573,
-      "publishedAt": "2026-12-19T08:17:43.150Z"
+      "publishedAt": "2026-12-19T08:47:44.125Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -235,10 +251,10 @@
       "link": "",
       "metric": {
         "stars": 677,
-        "total": 4383
+        "total": 4412
       },
       "heat": 0.545,
-      "publishedAt": "2026-12-19T08:17:43.150Z"
+      "publishedAt": "2026-12-19T08:47:44.125Z"
     },
     {
       "id": "hf:paper:2612.29005",
@@ -254,7 +270,7 @@
         "up": 41,
         "comments": 1
       },
-      "heat": 0.515,
+      "heat": 0.514,
       "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
@@ -271,7 +287,7 @@
         "up": 41,
         "comments": 2
       },
-      "heat": 0.515,
+      "heat": 0.514,
       "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
@@ -288,25 +304,8 @@
         "up": 41,
         "comments": 2
       },
-      "heat": 0.515,
+      "heat": 0.514,
       "publishedAt": "2026-12-17T11:26:37.000Z"
-    },
-    {
-      "id": "hn:50948647",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Lies, damned lies, and AI benchmarks",
-      "titleZh": "AI 评测基准的可信度争议",
-      "why": "文章深度讨论当前 AI 模型评测基准存在的局限性与误导性。",
-      "url": "https://news.ycombinator.com/item?id=50948647",
-      "link": "https://hamel.dev/blog/posts/benchmarks/",
-      "metric": {
-        "up": 523,
-        "comments": 186
-      },
-      "heat": 0.503,
-      "publishedAt": "2026-12-18T08:44:07.000Z"
     },
     {
       "id": "hn:50953208",
@@ -322,7 +321,7 @@
         "up": 437,
         "comments": 198
       },
-      "heat": 0.468,
+      "heat": 0.467,
       "publishedAt": "2026-12-18T16:04:39.000Z"
     },
     {
@@ -336,10 +335,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1540,
-        "trend": 1411
+        "likes": 1545,
+        "trend": 1414
       },
-      "heat": 0.443,
+      "heat": 0.444,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -369,10 +368,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10631,
-        "trend": 1220
+        "likes": 10634,
+        "trend": 1215
       },
-      "heat": 0.383,
+      "heat": 0.381,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -386,10 +385,10 @@
       "url": "https://news.ycombinator.com/item?id=50958822",
       "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "metric": {
-        "up": 446,
-        "comments": 104
+        "up": 454,
+        "comments": 107
       },
-      "heat": 0.367,
+      "heat": 0.374,
       "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
@@ -420,10 +419,10 @@
       "url": "https://news.ycombinator.com/item?id=50956920",
       "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
       "metric": {
-        "up": 146,
-        "comments": 230
+        "up": 148,
+        "comments": 231
       },
-      "heat": 0.34,
+      "heat": 0.342,
       "publishedAt": "2026-12-18T20:30:37.000Z"
     },
     {
@@ -470,10 +469,10 @@
       "url": "https://news.ycombinator.com/item?id=50956530",
       "link": "https://github.com/V3sr/chonk.cpp",
       "metric": {
-        "up": 289,
-        "comments": 90
+        "up": 292,
+        "comments": 91
       },
-      "heat": 0.263,
+      "heat": 0.266,
       "publishedAt": "2026-12-18T19:57:18.000Z"
     },
     {
@@ -490,7 +489,7 @@
         "up": 19,
         "comments": 1
       },
-      "heat": 0.239,
+      "heat": 0.238,
       "publishedAt": "2026-12-17T11:53:57.000Z"
     },
     {
@@ -521,11 +520,28 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1163,
-        "trend": 646
+        "likes": 1168,
+        "trend": 647
       },
       "heat": 0.203,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hn:50960937",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: How can one help improve open models?",
+      "titleZh": "如何为开源模型的发展做出贡献？",
+      "why": "网友探讨在闭源限制背景下，个人开发者如何通过贡献代码或数据助力开源AI发展。",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "link": "",
+      "metric": {
+        "up": 205,
+        "comments": 56
+      },
+      "heat": 0.178,
+      "publishedAt": "2026-12-19T03:07:18.000Z"
     },
     {
       "id": "v2ex:1265904",
@@ -542,23 +558,6 @@
       },
       "heat": 0.171,
       "publishedAt": "2026-12-19T07:02:41.000Z"
-    },
-    {
-      "id": "hn:50960937",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: How can one help improve open models?",
-      "titleZh": "如何为开源模型的发展做出贡献？",
-      "why": "网友探讨在闭源限制背景下，个人开发者如何通过贡献代码或数据助力开源AI发展。",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "link": "",
-      "metric": {
-        "up": 191,
-        "comments": 55
-      },
-      "heat": 0.169,
-      "publishedAt": "2026-12-19T03:07:18.000Z"
     },
     {
       "id": "hn:50955160",
@@ -626,6 +625,38 @@
       "publishedAt": "2026-12-18T03:31:14.000Z"
     },
     {
+      "id": "v2ex:1265907",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "2026 年 12 月 20 日 (周日)早上 8:00 GPT 重置",
+      "titleZh": "OpenAI 将进行 GPT 额度重置，网友呼吁清空额度",
+      "why": "传言 GPT 将迎来重大更新，用户正赶在额度重置前使用剩余次数。",
+      "url": "https://www.v2ex.com/t/1265907",
+      "link": "",
+      "metric": {
+        "comments": 3
+      },
+      "heat": 0.086,
+      "publishedAt": "2026-12-19T07:15:28.000Z"
+    },
+    {
+      "id": "v2ex:1265859",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "为什么 OpenAI 感觉快死了，现在又活过来了，又雄起了？",
+      "titleZh": "OpenAI 凭借新模型与自研芯片重回视野",
+      "why": "社区讨论 OpenAI 通过发布 Astra、SkyDive 及自研推理芯片等布局重获竞争力。",
+      "url": "https://www.v2ex.com/t/1265859",
+      "link": "",
+      "metric": {
+        "comments": 3
+      },
+      "heat": 0.086,
+      "publishedAt": "2026-12-19T02:27:33.000Z"
+    },
+    {
       "id": "v2ex:1265803",
       "src": "v2ex",
       "source": "V2EX",
@@ -656,40 +687,6 @@
       },
       "heat": 0.086,
       "publishedAt": "2026-12-18T01:38:40.000Z"
-    },
-    {
-      "id": "hn:50949205",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-      "titleZh": "美军应用AI后平民伤亡增加：技术带来的伦理争议",
-      "why": "关于AI军事应用导致平民伤亡增加的讨论引发了对技术伦理的深刻反思。",
-      "url": "https://news.ycombinator.com/item?id=50949205",
-      "link": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
-      "metric": {
-        "up": 71,
-        "comments": 40
-      },
-      "heat": 0.085,
-      "publishedAt": "2026-12-18T09:50:47.000Z"
-    },
-    {
-      "id": "hn:50951473",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Using Apple's foundation models in Wolfram Language sessions",
-      "titleZh": "在 Wolfram Language 中调用 Apple 基础模型",
-      "why": "开发者分享了如何将 Apple 基础模型与 Wolfram 语言集成，以增强编程环境的智能能力。",
-      "url": "https://news.ycombinator.com/item?id=50951473",
-      "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
-      "metric": {
-        "up": 88,
-        "comments": 24
-      },
-      "heat": 0.076,
-      "publishedAt": "2026-12-18T13:52:56.000Z"
     }
   ],
   "homeCount": 5
