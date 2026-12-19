@@ -237,6 +237,21 @@
       "dd": 1
     },
     {
+      "id": "anthropic-news:/news/expanding-safeguards-ai-research",
+      "source": "anthropic-news",
+      "sourceName": "Anthropic News",
+      "vendor": "Anthropic",
+      "category": "statement",
+      "title": "Anthropic宣布限制Claude的AI预训练研究功能",
+      "summary": "Anthropic宣布将对Claude进行安全限制，从下一代Opus模型开始，禁止使用Claude进行LLM预训练相关的研究工作。公司同时调整了公开模型的训练方式，旨在放缓Claude在LLM研发领域的进化速度，以防止AI技术进步过快带来不可控风险。非LLM相关的机器学习研究（如金融模型、风控系统等）不受此次策略影响。",
+      "originalTitle": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "claude-code-releases:094dcfd5072c",
       "source": "claude-code-releases",
       "sourceName": "Claude Code Releases",
