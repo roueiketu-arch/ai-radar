@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:47:43.474Z",
+  "updatedAt": "2026-12-19T20:17:59.668Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,11 +30,27 @@
       "url": "https://news.ycombinator.com/item?id=50965083",
       "link": "https://twitter.com/mark_k/status/2134189805395120497",
       "metric": {
-        "up": 1245,
-        "comments": 497
+        "up": 1355,
+        "comments": 520
       },
       "heat": 1,
       "publishedAt": "2026-12-19T14:06:24.000Z"
+    },
+    {
+      "id": "v2ex:1265956",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "大家跑本地模型吗？",
+      "titleZh": "本地运行大模型需要什么配置？",
+      "why": "社区讨论本地部署模型的硬件门槛，特别是针对 Mac M4 Pro 芯片的性能表现。",
+      "url": "https://www.v2ex.com/t/1265956",
+      "link": "",
+      "metric": {
+        "comments": 27
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-19T11:56:02.000Z"
     },
     {
       "id": "v2ex:1265863",
@@ -64,10 +80,10 @@
       "link": "",
       "metric": {
         "stars": 1319,
-        "total": 5087
+        "total": 5113
       },
       "heat": 1,
-      "publishedAt": "2026-12-19T19:47:43.474Z"
+      "publishedAt": "2026-12-19T20:17:59.668Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +96,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4010,
-        "trend": 3258
+        "likes": 4015,
+        "trend": 3263
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -100,41 +116,8 @@
         "up": 81,
         "comments": 2
       },
-      "heat": 0.994,
+      "heat": 0.993,
       "publishedAt": "2026-12-17T09:40:56.000Z"
-    },
-    {
-      "id": "v2ex:1265956",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "大家跑本地模型吗？",
-      "titleZh": "本地运行大模型需要什么配置？",
-      "why": "社区讨论本地部署模型的硬件门槛，特别是针对 Mac M4 Pro 芯片的性能表现。",
-      "url": "https://www.v2ex.com/t/1265956",
-      "link": "",
-      "metric": {
-        "comments": 26
-      },
-      "heat": 0.976,
-      "publishedAt": "2026-12-19T11:56:02.000Z"
-    },
-    {
-      "id": "hn:50960304",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Expanding our safeguards on AI research",
-      "titleZh": "AI 研究机构发布最新的 AI 安全防护准则",
-      "why": "官方更新了 AI 研究相关的安全准则，引发社区对 AI 安全边界的讨论。",
-      "url": "https://news.ycombinator.com/item?id=50960304",
-      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "metric": {
-        "up": 669,
-        "comments": 720
-      },
-      "heat": 0.942,
-      "publishedAt": "2026-12-19T01:45:19.000Z"
     },
     {
       "id": "v2ex:1265904",
@@ -153,6 +136,23 @@
       "publishedAt": "2026-12-19T07:02:41.000Z"
     },
     {
+      "id": "hn:50960304",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Expanding our safeguards on AI research",
+      "titleZh": "AI 研究机构发布最新的 AI 安全防护准则",
+      "why": "官方更新了 AI 研究相关的安全准则，引发社区对 AI 安全边界的讨论。",
+      "url": "https://news.ycombinator.com/item?id=50960304",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "metric": {
+        "up": 686,
+        "comments": 728
+      },
+      "heat": 0.894,
+      "publishedAt": "2026-12-19T01:45:19.000Z"
+    },
+    {
       "id": "github:mattpocock/skills",
       "src": "github",
       "source": "GitHub 趋势",
@@ -164,10 +164,10 @@
       "link": "",
       "metric": {
         "stars": 1170,
-        "total": 352905
+        "total": 352924
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-19T19:47:43.474Z"
+      "publishedAt": "2026-12-19T20:17:59.668Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -183,8 +183,25 @@
         "up": 64,
         "comments": 2
       },
-      "heat": 0.786,
+      "heat": 0.785,
       "publishedAt": "2026-12-17T12:08:15.000Z"
+    },
+    {
+      "id": "hn:50966598",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "titleZh": "Mitnc 协议发布：除 Anthropic 外皆可使用",
+      "why": "开发者针对 AI 模型版权限制推出了新开源协议，限制 Anthropic 使用其成果引发热议。",
+      "url": "https://news.ycombinator.com/item?id=50966598",
+      "link": "https://github.com/the-shop/mitnc",
+      "metric": {
+        "up": 1147,
+        "comments": 318
+      },
+      "heat": 0.744,
+      "publishedAt": "2026-12-19T16:14:51.000Z"
     },
     {
       "id": "hf:paper:2612.29238",
@@ -200,25 +217,8 @@
         "up": 57,
         "comments": 2
       },
-      "heat": 0.7,
+      "heat": 0.699,
       "publishedAt": "2026-12-17T12:43:42.000Z"
-    },
-    {
-      "id": "hn:50966598",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "titleZh": "Mitnc 协议发布：除 Anthropic 外皆可使用",
-      "why": "开发者针对 AI 模型版权限制推出了新开源协议，限制 Anthropic 使用其成果引发热议。",
-      "url": "https://news.ycombinator.com/item?id=50966598",
-      "link": "https://github.com/the-shop/mitnc",
-      "metric": {
-        "up": 1004,
-        "comments": 277
-      },
-      "heat": 0.696,
-      "publishedAt": "2026-12-19T16:14:51.000Z"
     },
     {
       "id": "hf:paper:2612.29132",
@@ -234,7 +234,7 @@
         "up": 49,
         "comments": 1
       },
-      "heat": 0.602,
+      "heat": 0.601,
       "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
@@ -251,7 +251,7 @@
         "up": 47,
         "comments": 3
       },
-      "heat": 0.577,
+      "heat": 0.576,
       "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
@@ -265,10 +265,10 @@
       "url": "https://huggingface.co/papers/2612.29072",
       "link": "",
       "metric": {
-        "up": 44,
+        "up": 45,
         "comments": 2
       },
-      "heat": 0.54,
+      "heat": 0.552,
       "publishedAt": "2026-12-17T11:26:37.000Z"
     },
     {
@@ -285,7 +285,7 @@
         "up": 42,
         "comments": 1
       },
-      "heat": 0.516,
+      "heat": 0.515,
       "publishedAt": "2026-12-17T10:58:28.000Z"
     },
     {
@@ -299,10 +299,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1692,
-        "trend": 1551
+        "likes": 1700,
+        "trend": 1557
       },
-      "heat": 0.476,
+      "heat": 0.477,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -317,10 +317,10 @@
       "link": "",
       "metric": {
         "stars": 598,
-        "total": 10998
+        "total": 11011
       },
       "heat": 0.453,
-      "publishedAt": "2026-12-19T19:47:43.474Z"
+      "publishedAt": "2026-12-19T20:17:59.668Z"
     },
     {
       "id": "v2ex:1265933",
@@ -339,23 +339,6 @@
       "publishedAt": "2026-12-19T09:33:40.000Z"
     },
     {
-      "id": "hn:50958822",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "titleZh": "Anthropic的Rattle解析器被发现存在三个漏洞",
-      "why": "安全研究人员披露了Anthropic工具中的解析漏洞，引发对AI系统安全性的讨论。",
-      "url": "https://news.ycombinator.com/item?id=50958822",
-      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "metric": {
-        "up": 547,
-        "comments": 144
-      },
-      "heat": 0.373,
-      "publishedAt": "2026-12-18T23:17:24.000Z"
-    },
-    {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
       "src": "hf",
       "source": "Hugging Face",
@@ -366,8 +349,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10686,
-        "trend": 1172
+        "likes": 10697,
+        "trend": 1174
       },
       "heat": 0.36,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -384,10 +367,27 @@
       "link": "",
       "metric": {
         "stars": 464,
-        "total": 7001
+        "total": 7011
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-19T19:47:43.474Z"
+      "publishedAt": "2026-12-19T20:17:59.668Z"
+    },
+    {
+      "id": "hn:50958822",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "titleZh": "Anthropic的Rattle解析器被发现存在三个漏洞",
+      "why": "安全研究人员披露了Anthropic工具中的解析漏洞，引发对AI系统安全性的讨论。",
+      "url": "https://news.ycombinator.com/item?id=50958822",
+      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "metric": {
+        "up": 549,
+        "comments": 145
+      },
+      "heat": 0.35,
+      "publishedAt": "2026-12-18T23:17:24.000Z"
     },
     {
       "id": "hn:50960937",
@@ -403,7 +403,7 @@
         "up": 389,
         "comments": 148
       },
-      "heat": 0.306,
+      "heat": 0.286,
       "publishedAt": "2026-12-19T03:07:18.000Z"
     },
     {
@@ -417,10 +417,10 @@
       "url": "https://news.ycombinator.com/item?id=50964854",
       "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "metric": {
-        "up": 295,
-        "comments": 190
+        "up": 302,
+        "comments": 191
       },
-      "heat": 0.301,
+      "heat": 0.286,
       "publishedAt": "2026-12-19T13:39:22.000Z"
     },
     {
@@ -438,40 +438,6 @@
       },
       "heat": 0.286,
       "publishedAt": "2026-12-19T09:10:06.000Z"
-    },
-    {
-      "id": "hn:50956920",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-      "titleZh": "Google AI可解释性团队负责人宣布离职",
-      "why": "该负责人分享了在Google从事AI可解释性研究三年的心得与离职原因，引发业内对AI透明度的关注。",
-      "url": "https://news.ycombinator.com/item?id=50956920",
-      "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-      "metric": {
-        "up": 155,
-        "comments": 242
-      },
-      "heat": 0.285,
-      "publishedAt": "2026-12-18T20:30:37.000Z"
-    },
-    {
-      "id": "hn:50956530",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "titleZh": "基于 chonk.cpp 在 RTX 3090 上实现 Mistral 5 Na…",
-      "why": "开发者通过优化推理引擎，使大参数模型在单卡上达到极高吞吐量。",
-      "url": "https://news.ycombinator.com/item?id=50956530",
-      "link": "https://github.com/V3sr/chonk.cpp",
-      "metric": {
-        "up": 403,
-        "comments": 115
-      },
-      "heat": 0.283,
-      "publishedAt": "2026-12-18T19:57:18.000Z"
     },
     {
       "id": "hf:paper:2612.29130",
@@ -506,6 +472,23 @@
       },
       "heat": 0.27,
       "publishedAt": "2026-12-17T08:00:36.000Z"
+    },
+    {
+      "id": "hn:50956920",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "titleZh": "Google AI可解释性团队负责人宣布离职",
+      "why": "该负责人分享了在Google从事AI可解释性研究三年的心得与离职原因，引发业内对AI透明度的关注。",
+      "url": "https://news.ycombinator.com/item?id=50956920",
+      "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "metric": {
+        "up": 155,
+        "comments": 245
+      },
+      "heat": 0.269,
+      "publishedAt": "2026-12-18T20:30:37.000Z"
     },
     {
       "id": "v2ex:1265931",
@@ -551,10 +534,10 @@
       "link": "",
       "metric": {
         "stars": 334,
-        "total": 15633
+        "total": 15650
       },
       "heat": 0.253,
-      "publishedAt": "2026-12-19T19:47:43.474Z"
+      "publishedAt": "2026-12-19T20:17:59.668Z"
     },
     {
       "id": "github:google/gnm",
@@ -568,10 +551,10 @@
       "link": "",
       "metric": {
         "stars": 329,
-        "total": 2757
+        "total": 2780
       },
       "heat": 0.249,
-      "publishedAt": "2026-12-19T19:47:43.474Z"
+      "publishedAt": "2026-12-19T20:17:59.668Z"
     },
     {
       "id": "hf:paper:2612.29037",
@@ -602,10 +585,10 @@
       "link": "",
       "metric": {
         "stars": 305,
-        "total": 4071
+        "total": 4079
       },
       "heat": 0.231,
-      "publishedAt": "2026-12-19T19:47:43.474Z"
+      "publishedAt": "2026-12-19T20:17:59.668Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -618,10 +601,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 696,
-        "trend": 665
+        "likes": 711,
+        "trend": 678
       },
-      "heat": 0.204,
+      "heat": 0.208,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -636,10 +619,10 @@
       "link": "",
       "metric": {
         "stars": 241,
-        "total": 40587
+        "total": 40604
       },
       "heat": 0.183,
-      "publishedAt": "2026-12-19T19:47:43.474Z"
+      "publishedAt": "2026-12-19T20:17:59.668Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -652,8 +635,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1190,
-        "trend": 555
+        "likes": 1194,
+        "trend": 554
       },
       "heat": 0.17,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -689,6 +672,22 @@
       },
       "heat": 0.143,
       "publishedAt": "2026-12-18T12:05:47.000Z"
+    },
+    {
+      "id": "v2ex:1265907",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "2026 年 12 月 20 日 (周日)早上 8:00 GPT 重置",
+      "titleZh": "OpenAI 将进行 GPT 额度重置，网友呼吁清空额度",
+      "why": "传言 GPT 将迎来重大更新，用户正赶在额度重置前使用剩余次数。",
+      "url": "https://www.v2ex.com/t/1265907",
+      "link": "",
+      "metric": {
+        "comments": 5
+      },
+      "heat": 0.119,
+      "publishedAt": "2026-12-19T07:15:28.000Z"
     }
   ],
   "homeCount": 5
