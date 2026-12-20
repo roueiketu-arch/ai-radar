@@ -2,6 +2,20 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "status:6e3ba61d669e",
+      "source": "status-openai",
+      "sourceName": "OpenAI 状态页",
+      "vendor": "OpenAI",
+      "category": "status",
+      "title": "OpenAI API 出现错误与延迟增加",
+      "summary": "OpenAI 官方状态页显示，当前多个 API 接口正面临错误率升高和延迟增加的问题。目前官方正在对该故障进行处理，受影响的业务可能出现响应迟缓或失败的情况。",
+      "originalTitle": "Elevated errors and latency across several APIs",
+      "url": "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
+      "publishedAt": "2026-12-20T01:03:17.000Z",
+      "importance": 2,
+      "community": false
+    },
+    {
       "id": "status:50993ab799d3",
       "source": "status-claude",
       "sourceName": "Claude 状态页",
