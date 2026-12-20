@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-20T12:48:01.159Z",
+  "updatedAt": "2026-12-20T13:17:43.318Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 13
+      "count": 14
     },
     "v2ex": {
       "ok": true,
@@ -11,11 +11,11 @@
     },
     "github": {
       "ok": true,
-      "count": 11
+      "count": 9
     },
     "hf": {
       "ok": true,
-      "count": 35
+      "count": 33
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50965083",
       "link": "https://twitter.com/mark_k/status/2134189805395120497",
       "metric": {
-        "up": 2548,
-        "comments": 862
+        "up": 2574,
+        "comments": 870
       },
       "heat": 1,
       "publishedAt": "2026-12-19T14:06:24.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1266041",
       "link": "",
       "metric": {
-        "comments": 56
+        "comments": 57
       },
       "heat": 1,
       "publishedAt": "2026-12-20T05:37:12.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1368,
-        "total": 6059
+        "total": 6098
       },
       "heat": 1,
-      "publishedAt": "2026-12-20T12:48:01.159Z"
+      "publishedAt": "2026-12-20T13:17:43.318Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4187,
-        "trend": 3352
+        "likes": 4189,
+        "trend": 3353
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,27 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1241,
-        "total": 3593
+        "total": 3615
       },
       "heat": 0.907,
-      "publishedAt": "2026-12-20T12:48:01.159Z"
-    },
-    {
-      "id": "github:mattpocock/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
-      "titleZh": "Skills：专为 AI Agent 设计的技能库",
-      "why": "开发者分享了一套为 AI 代理设计的工具集，旨在提升代理执行复杂工程任务的效率。",
-      "url": "https://github.com/mattpocock/skills",
-      "link": "",
-      "metric": {
-        "stars": 937,
-        "total": 353488
-      },
-      "heat": 0.685,
-      "publishedAt": "2026-12-20T12:48:01.159Z"
+      "publishedAt": "2026-12-20T13:17:43.318Z"
     },
     {
       "id": "hn:50966598",
@@ -131,10 +114,10 @@
       "url": "https://news.ycombinator.com/item?id=50966598",
       "link": "https://github.com/the-shop/mitnc",
       "metric": {
-        "up": 1966,
-        "comments": 459
+        "up": 1979,
+        "comments": 461
       },
-      "heat": 0.675,
+      "heat": 0.672,
       "publishedAt": "2026-12-19T16:14:51.000Z"
     },
     {
@@ -165,45 +148,27 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1853,
-        "trend": 1676
+        "likes": 1857,
+        "trend": 1680
       },
-      "heat": 0.5,
+      "heat": 0.501,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
-      "id": "github:hkuds/vibe-trading",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "HKUDS/Vibe-Trading：\"Vibe-Trading: Your Personal Trading Agent\"",
-      "titleZh": "Vibe-Trading：一款个性化的AI交易智能体",
-      "why": "针对量化交易场景推出的AI智能体，旨在辅助用户进行个人交易决策。",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "id": "v2ex:1266069",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
+      "titleZh": "网友反馈 Codex 更新后 GPT 模型表现下滑",
+      "why": "用户讨论模型更新后的知识库截止日期变化及推理能力退化现象。",
+      "url": "https://www.v2ex.com/t/1266069",
       "link": "",
       "metric": {
-        "stars": 660,
-        "total": 40985
+        "comments": 18
       },
-      "heat": 0.482,
-      "publishedAt": "2026-12-20T12:48:01.159Z"
-    },
-    {
-      "id": "github:0x4m4/hexstrike-ai",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "0x4m4/hexstrike-ai：HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "titleZh": "HexStrike AI：让AI自动化运行百种安全攻防工具",
-      "why": "这是一个基于MCP协议的项目，能让AI自主执行网络安全渗透测试和漏洞发现任务。",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "link": "",
-      "metric": {
-        "stars": 632,
-        "total": 16049
-      },
-      "heat": 0.462,
-      "publishedAt": "2026-12-20T12:48:01.159Z"
+      "heat": 0.458,
+      "publishedAt": "2026-12-20T08:48:37.000Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -217,26 +182,10 @@
       "link": "",
       "metric": {
         "stars": 613,
-        "total": 52454
+        "total": 52475
       },
       "heat": 0.448,
-      "publishedAt": "2026-12-20T12:48:01.159Z"
-    },
-    {
-      "id": "v2ex:1266069",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
-      "titleZh": "网友反馈 Codex 更新后 GPT 模型表现下滑",
-      "why": "用户讨论模型更新后的知识库截止日期变化及推理能力退化现象。",
-      "url": "https://www.v2ex.com/t/1266069",
-      "link": "",
-      "metric": {
-        "comments": 16
-      },
-      "heat": 0.437,
-      "publishedAt": "2026-12-20T08:48:37.000Z"
+      "publishedAt": "2026-12-20T13:17:43.318Z"
     },
     {
       "id": "v2ex:1266000",
@@ -251,25 +200,8 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.423,
+      "heat": 0.417,
       "publishedAt": "2026-12-20T01:38:41.000Z"
-    },
-    {
-      "id": "github:google-gemini/gemini-skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "google-gemini/gemini-skills：Skills for the Gemini API, SDK and model/agent interactions",
-      "titleZh": "Google开源Gemini开发技能库",
-      "why": "该仓库汇总了Gemini API和SDK的实用开发技巧，旨在辅助开发者构建智能Agent。",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "link": "",
-      "metric": {
-        "stars": 564,
-        "total": 7360
-      },
-      "heat": 0.412,
-      "publishedAt": "2026-12-20T12:48:01.159Z"
     },
     {
       "id": "v2ex:1265863",
@@ -284,7 +216,7 @@
       "metric": {
         "comments": 28
       },
-      "heat": 0.394,
+      "heat": 0.389,
       "publishedAt": "2026-12-19T02:45:14.000Z"
     },
     {
@@ -299,10 +231,10 @@
       "link": "",
       "metric": {
         "stars": 532,
-        "total": 11364
+        "total": 11374
       },
       "heat": 0.389,
-      "publishedAt": "2026-12-20T12:48:01.159Z"
+      "publishedAt": "2026-12-20T13:17:43.318Z"
     },
     {
       "id": "v2ex:1265904",
@@ -317,7 +249,7 @@
       "metric": {
         "comments": 27
       },
-      "heat": 0.38,
+      "heat": 0.375,
       "publishedAt": "2026-12-19T07:02:41.000Z"
     },
     {
@@ -331,8 +263,8 @@
       "url": "https://news.ycombinator.com/item?id=50971112",
       "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "metric": {
-        "up": 823,
-        "comments": 385
+        "up": 835,
+        "comments": 387
       },
       "heat": 0.373,
       "publishedAt": "2026-12-19T22:47:07.000Z"
@@ -348,10 +280,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10832,
-        "trend": 1107
+        "likes": 10839,
+        "trend": 1104
       },
-      "heat": 0.33,
+      "heat": 0.329,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -367,7 +299,7 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.268,
+      "heat": 0.264,
       "publishedAt": "2026-12-19T09:33:40.000Z"
     },
     {
@@ -383,7 +315,7 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.268,
+      "heat": 0.264,
       "publishedAt": "2026-12-19T09:13:39.000Z"
     },
     {
@@ -397,10 +329,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 920,
-        "trend": 844
+        "likes": 925,
+        "trend": 848
       },
-      "heat": 0.252,
+      "heat": 0.253,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -415,27 +347,10 @@
       "link": "",
       "metric": {
         "stars": 326,
-        "total": 609
+        "total": 614
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-20T12:48:01.159Z"
-    },
-    {
-      "id": "github:nvidia/physicsnemo",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NVIDIA/physicsnemo：PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "titleZh": "NVIDIA PhysicsNeMo：开源物理 AI 模型开发框架",
-      "why": "英伟达推出的框架，专用于物理 AI 模型的训练、研究与部署。",
-      "url": "https://github.com/NVIDIA/physicsnemo",
-      "link": "",
-      "metric": {
-        "stars": 326,
-        "total": 4278
-      },
-      "heat": 0.238,
-      "publishedAt": "2026-12-20T12:48:01.159Z"
+      "publishedAt": "2026-12-20T13:17:43.318Z"
     },
     {
       "id": "hn:50972876",
@@ -448,10 +363,10 @@
       "url": "https://news.ycombinator.com/item?id=50972876",
       "link": "https://compute.cheap/models/deepseek-v4-1-flash",
       "metric": {
-        "up": 455,
-        "comments": 211
+        "up": 457,
+        "comments": 212
       },
-      "heat": 0.205,
+      "heat": 0.204,
       "publishedAt": "2026-12-20T02:44:21.000Z"
     },
     {
@@ -467,7 +382,7 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.197,
+      "heat": 0.194,
       "publishedAt": "2026-12-19T09:10:06.000Z"
     },
     {
@@ -484,7 +399,7 @@
         "up": 339,
         "comments": 216
       },
-      "heat": 0.18,
+      "heat": 0.179,
       "publishedAt": "2026-12-19T13:39:22.000Z"
     },
     {
@@ -505,6 +420,22 @@
       "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
+      "id": "v2ex:1266022",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude 封号已经丧心病狂了",
+      "titleZh": "Claude账号封禁频繁，引发用户讨论风控机制",
+      "why": "用户反馈Claude Pro账号频繁遭遇封禁，讨论其风控逻辑及订阅必要性。",
+      "url": "https://www.v2ex.com/t/1266022",
+      "link": "",
+      "metric": {
+        "comments": 12
+      },
+      "heat": 0.167,
+      "publishedAt": "2026-12-20T03:21:38.000Z"
+    },
+    {
       "id": "v2ex:1265844",
       "src": "v2ex",
       "source": "V2EX",
@@ -517,7 +448,7 @@
       "metric": {
         "comments": 11
       },
-      "heat": 0.155,
+      "heat": 0.153,
       "publishedAt": "2026-12-18T22:01:17.000Z"
     },
     {
@@ -533,7 +464,7 @@
       "metric": {
         "comments": 11
       },
-      "heat": 0.155,
+      "heat": 0.153,
       "publishedAt": "2026-12-20T07:08:12.000Z"
     },
     {
@@ -548,10 +479,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 24954
+        "total": 24957
       },
       "heat": 0.148,
-      "publishedAt": "2026-12-20T12:48:01.159Z"
+      "publishedAt": "2026-12-20T13:17:43.318Z"
     },
     {
       "id": "hf:paper:2612.29360",
@@ -571,22 +502,6 @@
       "publishedAt": "2026-12-17T13:41:32.000Z"
     },
     {
-      "id": "v2ex:1266022",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 封号已经丧心病狂了",
-      "titleZh": "Claude账号封禁频繁，引发用户讨论风控机制",
-      "why": "用户反馈Claude Pro账号频繁遭遇封禁，讨论其风控逻辑及订阅必要性。",
-      "url": "https://www.v2ex.com/t/1266022",
-      "link": "",
-      "metric": {
-        "comments": 10
-      },
-      "heat": 0.141,
-      "publishedAt": "2026-12-20T03:21:38.000Z"
-    },
-    {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
       "src": "hf",
       "source": "Hugging Face",
@@ -597,7 +512,7 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1234,
+        "likes": 1236,
         "trend": 472
       },
       "heat": 0.141,
@@ -614,11 +529,28 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 571,
-        "trend": 446
+        "likes": 575,
+        "trend": 450
       },
-      "heat": 0.133,
+      "heat": 0.134,
       "publishedAt": "2026-12-14T20:22:01.000Z"
+    },
+    {
+      "id": "github:1jehuang/jcode",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "1jehuang/jcode：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "titleZh": "Rust 编写的高性能 AI 编程助手",
+      "why": "针对重型多智能体开发工作流设计，高性能特性引发开发者关注。",
+      "url": "https://github.com/1jehuang/jcode",
+      "link": "",
+      "metric": {
+        "stars": 180,
+        "total": 22861
+      },
+      "heat": 0.132,
+      "publishedAt": "2026-12-20T13:17:43.318Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -631,28 +563,11 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 591,
-        "trend": 431
+        "likes": 593,
+        "trend": 433
       },
       "heat": 0.129,
       "publishedAt": "2026-12-16T02:51:33.000Z"
-    },
-    {
-      "id": "hf:paper:2612.29253",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
-      "titleZh": "新研究：利用生成式验证优化代码生成与强化学习奖励",
-      "why": "研究通过验证代码演进状态，解决代码生成中反馈不足的问题，提升模型表现。",
-      "url": "https://huggingface.co/papers/2612.29253",
-      "link": "",
-      "metric": {
-        "up": 10,
-        "comments": 2
-      },
-      "heat": 0.119,
-      "publishedAt": "2026-12-17T12:52:14.000Z"
     },
     {
       "id": "v2ex:1266049",
@@ -665,9 +580,9 @@
       "url": "https://www.v2ex.com/t/1266049",
       "link": "",
       "metric": {
-        "comments": 8
+        "comments": 9
       },
-      "heat": 0.113,
+      "heat": 0.125,
       "publishedAt": "2026-12-20T06:58:50.000Z"
     },
     {
@@ -681,11 +596,95 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16426,
-        "trend": 368
+        "likes": 16428,
+        "trend": 369
       },
       "heat": 0.11,
       "publishedAt": "2026-07-23T07:55:24.000Z"
+    },
+    {
+      "id": "hf:paper:2612.29393",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "titleZh": "Flint：评估具身AI流体智力的新基准",
+      "why": "该基准通过283个沉浸式物理谜题，测试AI在陌生环境中的推理与适应能力。",
+      "url": "https://huggingface.co/papers/2612.29393",
+      "link": "",
+      "metric": {
+        "up": 9,
+        "comments": 2
+      },
+      "heat": 0.107,
+      "publishedAt": "2026-12-17T13:51:00.000Z"
+    },
+    {
+      "id": "v2ex:1265907",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "2026 年 12 月 20 日 (周日)早上 8:00 GPT 重置",
+      "titleZh": "OpenAI 将进行 GPT 额度重置，网友呼吁清空额度",
+      "why": "传言 GPT 将迎来重大更新，用户正赶在额度重置前使用剩余次数。",
+      "url": "https://www.v2ex.com/t/1265907",
+      "link": "",
+      "metric": {
+        "comments": 7
+      },
+      "heat": 0.097,
+      "publishedAt": "2026-12-19T07:15:28.000Z"
+    },
+    {
+      "id": "hn:50970379",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "titleZh": "呼吁抵制 Claude 并坚持 AI 研究开源化",
+      "why": "网友讨论 AI 闭源趋势，担忧商业模型发展偏离开放研究初衷。",
+      "url": "https://news.ycombinator.com/item?id=50970379",
+      "link": "https://dumpclaude.com/",
+      "metric": {
+        "up": 265,
+        "comments": 63
+      },
+      "heat": 0.091,
+      "publishedAt": "2026-12-19T21:29:21.000Z"
+    },
+    {
+      "id": "hf:paper:2612.29446",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+      "titleZh": "大模型自进化学习新范式：如何实现自动闭环训练",
+      "why": "探讨了多模态大模型如何通过自生成问题和自定标签，实现无需人工介入的自我演进。",
+      "url": "https://huggingface.co/papers/2612.29446",
+      "link": "",
+      "metric": {
+        "up": 7,
+        "comments": 2
+      },
+      "heat": 0.084,
+      "publishedAt": "2026-12-17T13:59:57.000Z"
+    },
+    {
+      "id": "hf:model:fishaudio/realtime1-mini-thinker",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "fishaudio/realtime1-mini-thinker（audio-text-to-text）",
+      "titleZh": "Fish Audio发布实时思维模型realtime1-mini-thinker",
+      "why": "作为热门开源模型，其具备语音与文本交互能力，在社区引发广泛关注。",
+      "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+      "link": "",
+      "metric": {
+        "likes": 425,
+        "trend": 273
+      },
+      "heat": 0.081,
+      "publishedAt": "2026-12-11T07:23:18.000Z"
     }
   ],
   "homeCount": 5
