@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-20T21:17:41.617Z",
+  "updatedAt": "2026-12-20T21:47:43.871Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 11
+      "count": 10
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50976255",
       "link": "https://github.com/LEXUGE/robotic",
       "metric": {
-        "up": 1276,
-        "comments": 540
+        "up": 1286,
+        "comments": 544
       },
       "heat": 1,
       "publishedAt": "2026-12-20T12:37:23.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1368,
-        "total": 6676
+        "total": 6704
       },
       "heat": 1,
-      "publishedAt": "2026-12-20T21:17:41.617Z"
+      "publishedAt": "2026-12-20T21:47:43.871Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4267,
-        "trend": 3400
+        "likes": 4272,
+        "trend": 3402
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1241,
-        "total": 4043
+        "total": 4067
       },
       "heat": 0.907,
-      "publishedAt": "2026-12-20T21:17:41.617Z"
+      "publishedAt": "2026-12-20T21:47:43.871Z"
     },
     {
       "id": "hn:50971112",
@@ -115,9 +115,9 @@
       "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "metric": {
         "up": 948,
-        "comments": 428
+        "comments": 429
       },
-      "heat": 0.766,
+      "heat": 0.761,
       "publishedAt": "2026-12-19T22:47:07.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1940,
-        "trend": 1746
+        "likes": 1952,
+        "trend": 1751
       },
-      "heat": 0.514,
+      "heat": 0.515,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -165,10 +165,10 @@
       "link": "",
       "metric": {
         "stars": 613,
-        "total": 52695
+        "total": 52705
       },
       "heat": 0.448,
-      "publishedAt": "2026-12-20T21:17:41.617Z"
+      "publishedAt": "2026-12-20T21:47:43.871Z"
     },
     {
       "id": "v2ex:1266032",
@@ -198,10 +198,10 @@
       "link": "",
       "metric": {
         "stars": 532,
-        "total": 11658
+        "total": 11679
       },
       "heat": 0.389,
-      "publishedAt": "2026-12-20T21:17:41.617Z"
+      "publishedAt": "2026-12-20T21:47:43.871Z"
     },
     {
       "id": "hn:50972876",
@@ -217,7 +217,7 @@
         "up": 467,
         "comments": 223
       },
-      "heat": 0.388,
+      "heat": 0.385,
       "publishedAt": "2026-12-20T02:44:21.000Z"
     },
     {
@@ -263,28 +263,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10897,
-        "trend": 1065
+        "likes": 10900,
+        "trend": 1057
       },
-      "heat": 0.313,
+      "heat": 0.311,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
-      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 1020,
-        "trend": 930
-      },
-      "heat": 0.274,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "hn:50977135",
@@ -297,11 +280,28 @@
       "url": "https://news.ycombinator.com/item?id=50977135",
       "link": "",
       "metric": {
-        "up": 128,
-        "comments": 255
+        "up": 139,
+        "comments": 269
       },
-      "heat": 0.271,
+      "heat": 0.285,
       "publishedAt": "2026-12-20T14:12:38.000Z"
+    },
+    {
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
+      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "",
+      "metric": {
+        "likes": 1030,
+        "trend": 933
+      },
+      "heat": 0.274,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "v2ex:1265933",
@@ -347,10 +347,10 @@
       "link": "",
       "metric": {
         "stars": 326,
-        "total": 746
+        "total": 751
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-20T21:17:41.617Z"
+      "publishedAt": "2026-12-20T21:47:43.871Z"
     },
     {
       "id": "v2ex:1266022",
@@ -427,28 +427,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 708,
-        "trend": 587
+        "likes": 716,
+        "trend": 589
       },
       "heat": 0.173,
       "publishedAt": "2026-12-16T13:27:53.000Z"
-    },
-    {
-      "id": "hn:50970379",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Cancel Claude and Keep AI Research Open",
-      "titleZh": "呼吁抵制 Claude 并坚持 AI 研究开源化",
-      "why": "网友讨论 AI 闭源趋势，担忧商业模型发展偏离开放研究初衷。",
-      "url": "https://news.ycombinator.com/item?id=50970379",
-      "link": "https://dumpclaude.com/",
-      "metric": {
-        "up": 275,
-        "comments": 63
-      },
-      "heat": 0.17,
-      "publishedAt": "2026-12-19T21:29:21.000Z"
     },
     {
       "id": "github:antirez/ds4",
@@ -462,10 +445,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 25021
+        "total": 25027
       },
       "heat": 0.148,
-      "publishedAt": "2026-12-20T21:17:41.617Z"
+      "publishedAt": "2026-12-20T21:47:43.871Z"
     },
     {
       "id": "v2ex:1265844",
@@ -494,11 +477,28 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 607,
-        "trend": 474
+        "likes": 612,
+        "trend": 475
       },
-      "heat": 0.139,
+      "heat": 0.14,
       "publishedAt": "2026-12-14T20:22:01.000Z"
+    },
+    {
+      "id": "hf:model:LoyalAI/loyal-6gb",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "LoyalAI/loyal-6gb（text-generation）",
+      "titleZh": "LoyalAI推出loyal-6gb文本生成模型",
+      "why": "该模型在Hugging Face上近期热度较高，被用户广泛用于文本生成任务。",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "link": "",
+      "metric": {
+        "likes": 618,
+        "trend": 451
+      },
+      "heat": 0.133,
+      "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
       "id": "github:1jehuang/jcode",
@@ -512,27 +512,10 @@
       "link": "",
       "metric": {
         "stars": 180,
-        "total": 23007
+        "total": 23013
       },
       "heat": 0.132,
-      "publishedAt": "2026-12-20T21:17:41.617Z"
-    },
-    {
-      "id": "hf:model:LoyalAI/loyal-6gb",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "LoyalAI/loyal-6gb（text-generation）",
-      "titleZh": "LoyalAI推出loyal-6gb文本生成模型",
-      "why": "该模型在Hugging Face上近期热度较高，被用户广泛用于文本生成任务。",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "link": "",
-      "metric": {
-        "likes": 616,
-        "trend": 450
-      },
-      "heat": 0.132,
-      "publishedAt": "2026-12-16T02:51:33.000Z"
+      "publishedAt": "2026-12-20T21:47:43.871Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -545,8 +528,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1254,
-        "trend": 435
+        "likes": 1259,
+        "trend": 437
       },
       "heat": 0.128,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -578,7 +561,7 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16492,
+        "likes": 16498,
         "trend": 370
       },
       "heat": 0.109,
@@ -595,10 +578,10 @@
       "url": "https://news.ycombinator.com/item?id=50979301",
       "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
       "metric": {
-        "up": 77,
-        "comments": 81
+        "up": 79,
+        "comments": 82
       },
-      "heat": 0.101,
+      "heat": 0.102,
       "publishedAt": "2026-12-20T17:35:58.000Z"
     },
     {
@@ -612,8 +595,8 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 395,
-        "trend": 343
+        "likes": 397,
+        "trend": 345
       },
       "heat": 0.101,
       "publishedAt": "2026-12-18T05:31:50.000Z"
@@ -629,7 +612,7 @@
       "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
       "link": "",
       "metric": {
-        "likes": 439,
+        "likes": 440,
         "trend": 277
       },
       "heat": 0.081,
@@ -646,7 +629,7 @@
       "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
       "link": "",
       "metric": {
-        "likes": 408,
+        "likes": 413,
         "trend": 263
       },
       "heat": 0.077,
@@ -664,10 +647,27 @@
       "link": "",
       "metric": {
         "stars": 91,
-        "total": 23285
+        "total": 23292
       },
       "heat": 0.067,
-      "publishedAt": "2026-12-20T21:17:41.617Z"
+      "publishedAt": "2026-12-20T21:47:43.871Z"
+    },
+    {
+      "id": "hf:model:nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "titleZh": "NVIDIA推出Nemotron-3.5-Decision-8B模型",
+      "why": "英伟达发布的新款小型化模型在社区热度较高，备受开发者关注。",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "link": "",
+      "metric": {
+        "likes": 412,
+        "trend": 223
+      },
+      "heat": 0.066,
+      "publishedAt": "2026-11-12T12:51:49.000Z"
     },
     {
       "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
@@ -680,7 +680,7 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 684,
+        "likes": 687,
         "trend": 223
       },
       "heat": 0.066,
