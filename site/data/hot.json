@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:18:05.729Z",
+  "updatedAt": "2026-12-20T06:47:42.827Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50965083",
       "link": "https://twitter.com/mark_k/status/2134189805395120497",
       "metric": {
-        "up": 2253,
-        "comments": 765
+        "up": 2277,
+        "comments": 771
       },
       "heat": 1,
       "publishedAt": "2026-12-19T14:06:24.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1265956",
       "link": "",
       "metric": {
-        "comments": 37
+        "comments": 38
       },
       "heat": 1,
       "publishedAt": "2026-12-19T11:56:02.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1319,
-        "total": 5611
+        "total": 5631
       },
       "heat": 1,
-      "publishedAt": "2026-12-20T06:18:05.729Z"
+      "publishedAt": "2026-12-20T06:47:42.827Z"
     },
     {
       "id": "hf:paper:2612.28817",
@@ -97,10 +97,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4128,
-        "trend": 3314
+        "likes": 4134,
+        "trend": 3319
       },
-      "heat": 0.998,
+      "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -115,26 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1170,
-        "total": 353229
+        "total": 353249
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-20T06:18:05.729Z"
-    },
-    {
-      "id": "v2ex:1265904",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
-      "titleZh": "如何通过Apple ID支付Claude订阅",
-      "why": "用户讨论Claude订阅的支付渠道问题，反映了国内用户对AI工具使用便利性的关注。",
-      "url": "https://www.v2ex.com/t/1265904",
-      "link": "",
-      "metric": {
-        "comments": 27
-      },
-      "heat": 0.808,
-      "publishedAt": "2026-12-19T07:02:41.000Z"
+      "publishedAt": "2026-12-20T06:47:42.827Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -154,6 +138,22 @@
       "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
+      "id": "v2ex:1265904",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
+      "titleZh": "如何通过Apple ID支付Claude订阅",
+      "why": "用户讨论Claude订阅的支付渠道问题，反映了国内用户对AI工具使用便利性的关注。",
+      "url": "https://www.v2ex.com/t/1265904",
+      "link": "",
+      "metric": {
+        "comments": 27
+      },
+      "heat": 0.792,
+      "publishedAt": "2026-12-19T07:02:41.000Z"
+    },
+    {
       "id": "hn:50966598",
       "src": "hn",
       "source": "Hacker News",
@@ -164,8 +164,8 @@
       "url": "https://news.ycombinator.com/item?id=50966598",
       "link": "https://github.com/the-shop/mitnc",
       "metric": {
-        "up": 1808,
-        "comments": 427
+        "up": 1821,
+        "comments": 433
       },
       "heat": 0.704,
       "publishedAt": "2026-12-19T16:14:51.000Z"
@@ -200,8 +200,24 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.654,
+      "heat": 0.642,
       "publishedAt": "2026-12-19T09:13:39.000Z"
+    },
+    {
+      "id": "v2ex:1266041",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Anthropic 一出事，站里都静悄悄？",
+      "titleZh": "Claude 被曝暗中降速并限制大模型研究能力",
+      "why": "Anthropic承认曾悄悄削弱Claude性能，并限制其在模型预训练研究中的使用，引发用户不满。",
+      "url": "https://www.v2ex.com/t/1266041",
+      "link": "",
+      "metric": {
+        "comments": 19
+      },
+      "heat": 0.642,
+      "publishedAt": "2026-12-20T05:37:12.000Z"
     },
     {
       "id": "v2ex:1265915",
@@ -216,7 +232,7 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.654,
+      "heat": 0.642,
       "publishedAt": "2026-12-19T08:17:37.000Z"
     },
     {
@@ -235,22 +251,6 @@
       },
       "heat": 0.614,
       "publishedAt": "2026-12-17T11:56:37.000Z"
-    },
-    {
-      "id": "v2ex:1265933",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "astra6.3 是我见过最有人味的模型",
-      "titleZh": "网友评测：Astra 6.3 模型的表现更具“人味”",
-      "why": "用户实测对比了多个模型在阅读文档后的表现，认为 Astra 6.3 的交互体验更出色。",
-      "url": "https://www.v2ex.com/t/1265933",
-      "link": "",
-      "metric": {
-        "comments": 16
-      },
-      "heat": 0.596,
-      "publishedAt": "2026-12-19T09:33:40.000Z"
     },
     {
       "id": "hf:paper:2612.29408",
@@ -299,7 +299,7 @@
       "metric": {
         "comments": 28
       },
-      "heat": 0.538,
+      "heat": 0.528,
       "publishedAt": "2026-12-19T02:45:14.000Z"
     },
     {
@@ -330,10 +330,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1810,
-        "trend": 1640
+        "likes": 1813,
+        "trend": 1643
       },
-      "heat": 0.494,
+      "heat": 0.495,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -348,10 +348,10 @@
       "link": "",
       "metric": {
         "stars": 595,
-        "total": 11203
+        "total": 11213
       },
       "heat": 0.451,
-      "publishedAt": "2026-12-20T06:18:05.729Z"
+      "publishedAt": "2026-12-20T06:47:42.827Z"
     },
     {
       "id": "github:google-gemini/gemini-skills",
@@ -365,10 +365,10 @@
       "link": "",
       "metric": {
         "stars": 464,
-        "total": 7207
+        "total": 7216
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-20T06:18:05.729Z"
+      "publishedAt": "2026-12-20T06:47:42.827Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -381,10 +381,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10782,
-        "trend": 1142
+        "likes": 10786,
+        "trend": 1135
       },
-      "heat": 0.344,
+      "heat": 0.342,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -398,27 +398,27 @@
       "url": "https://news.ycombinator.com/item?id=50971112",
       "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "metric": {
-        "up": 636,
-        "comments": 289
+        "up": 655,
+        "comments": 298
       },
-      "heat": 0.321,
+      "heat": 0.328,
       "publishedAt": "2026-12-19T22:47:07.000Z"
     },
     {
-      "id": "v2ex:1266041",
+      "id": "v2ex:1265933",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "Anthropic 一出事，站里都静悄悄？",
-      "titleZh": "Claude 被曝暗中降速并限制大模型研究能力",
-      "why": "Anthropic承认曾悄悄削弱Claude性能，并限制其在模型预训练研究中的使用，引发用户不满。",
-      "url": "https://www.v2ex.com/t/1266041",
+      "title": "astra6.3 是我见过最有人味的模型",
+      "titleZh": "网友评测：Astra 6.3 模型的表现更具“人味”",
+      "why": "用户实测对比了多个模型在阅读文档后的表现，认为 Astra 6.3 的交互体验更出色。",
+      "url": "https://www.v2ex.com/t/1265933",
       "link": "",
       "metric": {
-        "comments": 14
+        "comments": 16
       },
-      "heat": 0.269,
-      "publishedAt": "2026-12-20T05:37:12.000Z"
+      "heat": 0.302,
+      "publishedAt": "2026-12-19T09:33:40.000Z"
     },
     {
       "id": "github:google/gnm",
@@ -432,10 +432,10 @@
       "link": "",
       "metric": {
         "stars": 351,
-        "total": 3207
+        "total": 3245
       },
       "heat": 0.266,
-      "publishedAt": "2026-12-20T06:18:05.729Z"
+      "publishedAt": "2026-12-20T06:47:42.827Z"
     },
     {
       "id": "hf:paper:2612.29130",
@@ -484,7 +484,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.25,
+      "heat": 0.245,
       "publishedAt": "2026-12-19T09:10:06.000Z"
     },
     {
@@ -498,10 +498,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 858,
-        "trend": 789
+        "likes": 863,
+        "trend": 794
       },
-      "heat": 0.238,
+      "heat": 0.239,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -516,10 +516,10 @@
       "link": "",
       "metric": {
         "stars": 304,
-        "total": 4182
+        "total": 4187
       },
       "heat": 0.23,
-      "publishedAt": "2026-12-20T06:18:05.729Z"
+      "publishedAt": "2026-12-20T06:47:42.827Z"
     },
     {
       "id": "hf:paper:2612.29037",
@@ -550,10 +550,10 @@
       "link": "",
       "metric": {
         "stars": 299,
-        "total": 15860
+        "total": 15873
       },
       "heat": 0.227,
-      "publishedAt": "2026-12-20T06:18:05.729Z"
+      "publishedAt": "2026-12-20T06:47:42.827Z"
     },
     {
       "id": "v2ex:1265844",
@@ -568,7 +568,7 @@
       "metric": {
         "comments": 11
       },
-      "heat": 0.212,
+      "heat": 0.208,
       "publishedAt": "2026-12-18T22:01:17.000Z"
     },
     {
@@ -582,10 +582,10 @@
       "url": "https://news.ycombinator.com/item?id=50964854",
       "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "metric": {
-        "up": 328,
-        "comments": 209
+        "up": 329,
+        "comments": 210
       },
-      "heat": 0.197,
+      "heat": 0.196,
       "publishedAt": "2026-12-19T13:39:22.000Z"
     },
     {
@@ -601,7 +601,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.173,
+      "heat": 0.17,
       "publishedAt": "2026-12-20T03:21:38.000Z"
     },
     {
@@ -617,7 +617,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.173,
+      "heat": 0.17,
       "publishedAt": "2026-12-20T01:38:41.000Z"
     },
     {
@@ -650,8 +650,25 @@
       "metric": {
         "comments": 7
       },
-      "heat": 0.135,
+      "heat": 0.132,
       "publishedAt": "2026-12-19T07:15:28.000Z"
+    },
+    {
+      "id": "hn:50972876",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "titleZh": "DeepSeek v4.1 无删减版模型部署实测",
+      "why": "网友分享了极速部署方案，实现超高性能的每秒812 token输出。",
+      "url": "https://news.ycombinator.com/item?id=50972876",
+      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "metric": {
+        "up": 224,
+        "comments": 98
+      },
+      "heat": 0.11,
+      "publishedAt": "2026-12-20T02:44:21.000Z"
     },
     {
       "id": "hn:50970379",
@@ -667,25 +684,8 @@
         "up": 252,
         "comments": 59
       },
-      "heat": 0.098,
+      "heat": 0.097,
       "publishedAt": "2026-12-19T21:29:21.000Z"
-    },
-    {
-      "id": "hn:50972876",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "titleZh": "DeepSeek v4.1 无删减版模型部署实测",
-      "why": "网友分享了极速部署方案，实现超高性能的每秒812 token输出。",
-      "url": "https://news.ycombinator.com/item?id=50972876",
-      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "metric": {
-        "up": 195,
-        "comments": 77
-      },
-      "heat": 0.092,
-      "publishedAt": "2026-12-20T02:44:21.000Z"
     }
   ],
   "homeCount": 5
