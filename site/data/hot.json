@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-20T16:47:45.426Z",
+  "updatedAt": "2026-12-20T17:17:44.132Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 12
+      "count": 11
     },
     "v2ex": {
       "ok": true,
@@ -20,21 +20,21 @@
   },
   "items": [
     {
-      "id": "hn:50971112",
+      "id": "hn:50976255",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Don't pay Claude API rates",
-      "titleZh": "无需支付高昂的 Claude API 费用",
-      "why": "网友讨论如何通过优化使用策略或替代方案来降低调用 Claude API 的成本。",
-      "url": "https://news.ycombinator.com/item?id=50971112",
-      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "Block Anthropic traffic from your websites",
+      "titleZh": "网页开发者呼吁封锁 Anthropic 的爬虫流量",
+      "why": "网站所有者担心 AI 抓取数据侵权，讨论如何通过设置禁止 Anthropic 访问网页。",
+      "url": "https://news.ycombinator.com/item?id=50976255",
+      "link": "https://github.com/LEXUGE/robotic",
       "metric": {
-        "up": 917,
-        "comments": 410
+        "up": 978,
+        "comments": 412
       },
       "heat": 1,
-      "publishedAt": "2026-12-19T22:47:07.000Z"
+      "publishedAt": "2026-12-20T12:37:23.000Z"
     },
     {
       "id": "v2ex:1266041",
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1368,
-        "total": 6382
+        "total": 6420
       },
       "heat": 1,
-      "publishedAt": "2026-12-20T16:47:45.426Z"
+      "publishedAt": "2026-12-20T17:17:44.132Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,28 +80,28 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4227,
-        "trend": 3378
+        "likes": 4232,
+        "trend": 3383
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
-      "id": "hn:50976255",
+      "id": "hn:50971112",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Block Anthropic traffic from your websites",
-      "titleZh": "网页开发者呼吁封锁 Anthropic 的爬虫流量",
-      "why": "网站所有者担心 AI 抓取数据侵权，讨论如何通过设置禁止 Anthropic 访问网页。",
-      "url": "https://news.ycombinator.com/item?id=50976255",
-      "link": "https://github.com/LEXUGE/robotic",
+      "title": "Don't pay Claude API rates",
+      "titleZh": "无需支付高昂的 Claude API 费用",
+      "why": "网友讨论如何通过优化使用策略或替代方案来降低调用 Claude API 的成本。",
+      "url": "https://news.ycombinator.com/item?id=50971112",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "metric": {
-        "up": 880,
-        "comments": 386
+        "up": 925,
+        "comments": 412
       },
-      "heat": 0.951,
-      "publishedAt": "2026-12-20T12:37:23.000Z"
+      "heat": 0.971,
+      "publishedAt": "2026-12-19T22:47:07.000Z"
     },
     {
       "id": "github:google/gnm",
@@ -115,10 +115,27 @@
       "link": "",
       "metric": {
         "stars": 1241,
-        "total": 3793
+        "total": 3832
       },
       "heat": 0.907,
-      "publishedAt": "2026-12-20T16:47:45.426Z"
+      "publishedAt": "2026-12-20T17:17:44.132Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
+      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 1897,
+        "trend": 1715
+      },
+      "heat": 0.507,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hn:50972876",
@@ -134,25 +151,8 @@
         "up": 465,
         "comments": 219
       },
-      "heat": 0.52,
+      "heat": 0.501,
       "publishedAt": "2026-12-20T02:44:21.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
-      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 1891,
-        "trend": 1709
-      },
-      "heat": 0.506,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "v2ex:1266069",
@@ -182,10 +182,10 @@
       "link": "",
       "metric": {
         "stars": 613,
-        "total": 52564
+        "total": 52581
       },
       "heat": 0.448,
-      "publishedAt": "2026-12-20T16:47:45.426Z"
+      "publishedAt": "2026-12-20T17:17:44.132Z"
     },
     {
       "id": "v2ex:1266032",
@@ -198,9 +198,9 @@
       "url": "https://www.v2ex.com/t/1266032",
       "link": "",
       "metric": {
-        "comments": 16
+        "comments": 18
       },
-      "heat": 0.413,
+      "heat": 0.44,
       "publishedAt": "2026-12-20T04:27:21.000Z"
     },
     {
@@ -215,10 +215,10 @@
       "link": "",
       "metric": {
         "stars": 532,
-        "total": 11486
+        "total": 11500
       },
       "heat": 0.389,
-      "publishedAt": "2026-12-20T16:47:45.426Z"
+      "publishedAt": "2026-12-20T17:17:44.132Z"
     },
     {
       "id": "v2ex:1265863",
@@ -263,10 +263,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10863,
-        "trend": 1083
+        "likes": 10867,
+        "trend": 1082
       },
-      "heat": 0.321,
+      "heat": 0.32,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -280,8 +280,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 971,
-        "trend": 892
+        "likes": 973,
+        "trend": 894
       },
       "heat": 0.264,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -330,10 +330,10 @@
       "link": "",
       "metric": {
         "stars": 326,
-        "total": 672
+        "total": 682
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-20T16:47:45.426Z"
+      "publishedAt": "2026-12-20T17:17:44.132Z"
     },
     {
       "id": "hn:50970379",
@@ -346,10 +346,10 @@
       "url": "https://news.ycombinator.com/item?id=50970379",
       "link": "https://dumpclaude.com/",
       "metric": {
-        "up": 270,
+        "up": 271,
         "comments": 63
       },
-      "heat": 0.228,
+      "heat": 0.22,
       "publishedAt": "2026-12-19T21:29:21.000Z"
     },
     {
@@ -427,10 +427,10 @@
       "url": "https://news.ycombinator.com/item?id=50977135",
       "link": "",
       "metric": {
-        "up": 68,
-        "comments": 120
+        "up": 69,
+        "comments": 132
       },
-      "heat": 0.177,
+      "heat": 0.185,
       "publishedAt": "2026-12-20T14:12:38.000Z"
     },
     {
@@ -444,11 +444,27 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 697,
-        "trend": 581
+        "likes": 700,
+        "trend": 584
       },
-      "heat": 0.172,
+      "heat": 0.173,
       "publishedAt": "2026-12-16T13:27:53.000Z"
+    },
+    {
+      "id": "v2ex:1266111",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "让 Astra 审核一个大型代码库，每一轮都可以找出新的 P2 P3 问题，你遇到这种情况你怎么办？",
+      "titleZh": "如何应对 Astra 反复指出代码库中的不同问题",
+      "why": "开发者讨论在使用 AI 工具 Astra 审核代码时，面对持续出现的各种级别报错应如何处理。",
+      "url": "https://www.v2ex.com/t/1266111",
+      "link": "",
+      "metric": {
+        "comments": 12
+      },
+      "heat": 0.16,
+      "publishedAt": "2026-12-20T14:43:04.000Z"
     },
     {
       "id": "github:antirez/ds4",
@@ -462,10 +478,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 24984
+        "total": 24991
       },
       "heat": 0.148,
-      "publishedAt": "2026-12-20T16:47:45.426Z"
+      "publishedAt": "2026-12-20T17:17:44.132Z"
     },
     {
       "id": "v2ex:1265844",
@@ -494,10 +510,10 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 586,
-        "trend": 459
+        "likes": 591,
+        "trend": 464
       },
-      "heat": 0.136,
+      "heat": 0.137,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -512,9 +528,9 @@
       "link": "",
       "metric": {
         "likes": 1244,
-        "trend": 458
+        "trend": 455
       },
-      "heat": 0.136,
+      "heat": 0.134,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -529,10 +545,10 @@
       "link": "",
       "metric": {
         "stars": 180,
-        "total": 22929
+        "total": 22943
       },
       "heat": 0.132,
-      "publishedAt": "2026-12-20T16:47:45.426Z"
+      "publishedAt": "2026-12-20T17:17:44.132Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -545,10 +561,10 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 602,
-        "trend": 440
+        "likes": 605,
+        "trend": 442
       },
-      "heat": 0.13,
+      "heat": 0.131,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -578,28 +594,11 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16453,
+        "likes": 16455,
         "trend": 368
       },
       "heat": 0.109,
       "publishedAt": "2026-07-23T07:55:24.000Z"
-    },
-    {
-      "id": "hn:50967147",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "titleZh": "Google开源新工具：大幅降低AI编程代理Token消耗",
-      "why": "该工具旨在优化AI编码代理的上下文管理，帮助开发者显著降低调用大模型的Token成本。",
-      "url": "https://news.ycombinator.com/item?id=50967147",
-      "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "metric": {
-        "up": 109,
-        "comments": 31
-      },
-      "heat": 0.098,
-      "publishedAt": "2026-12-19T16:58:16.000Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -612,10 +611,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 335,
-        "trend": 296
+        "likes": 346,
+        "trend": 307
       },
-      "heat": 0.088,
+      "heat": 0.091,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -629,8 +628,8 @@
       "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
       "link": "",
       "metric": {
-        "likes": 428,
-        "trend": 276
+        "likes": 429,
+        "trend": 277
       },
       "heat": 0.082,
       "publishedAt": "2026-12-11T07:23:18.000Z"
@@ -646,8 +645,8 @@
       "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
       "link": "",
       "metric": {
-        "likes": 398,
-        "trend": 259
+        "likes": 399,
+        "trend": 260
       },
       "heat": 0.077,
       "publishedAt": "2026-12-04T15:21:18.000Z"
@@ -666,7 +665,7 @@
         "up": 70,
         "comments": 29
       },
-      "heat": 0.074,
+      "heat": 0.071,
       "publishedAt": "2026-12-19T20:04:52.000Z"
     },
     {
@@ -681,10 +680,10 @@
       "link": "",
       "metric": {
         "stars": 91,
-        "total": 23210
+        "total": 23218
       },
       "heat": 0.067,
-      "publishedAt": "2026-12-20T16:47:45.426Z"
+      "publishedAt": "2026-12-20T17:17:44.132Z"
     }
   ],
   "homeCount": 5
