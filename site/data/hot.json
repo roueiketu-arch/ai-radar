@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-20T13:47:42.258Z",
+  "updatedAt": "2026-12-20T14:17:41.016Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 14
+      "count": 13
     },
     "v2ex": {
       "ok": true,
@@ -15,26 +15,26 @@
     },
     "hf": {
       "ok": true,
-      "count": 31
+      "count": 26
     }
   },
   "items": [
     {
-      "id": "hn:50965083",
+      "id": "hn:50966598",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "titleZh": "Anthropic 被指正成为科学自由的巨大威胁",
-      "why": "讨论 Anthropic 的商业化模式对学术研究与科学自由可能产生的潜在负面影响。",
-      "url": "https://news.ycombinator.com/item?id=50965083",
-      "link": "https://twitter.com/mark_k/status/2134189805395120497",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "titleZh": "Mitnc 协议发布：除 Anthropic 外皆可使用",
+      "why": "开发者针对 AI 模型版权限制推出了新开源协议，限制 Anthropic 使用其成果引发热议。",
+      "url": "https://news.ycombinator.com/item?id=50966598",
+      "link": "https://github.com/the-shop/mitnc",
       "metric": {
-        "up": 2595,
-        "comments": 876
+        "up": 1994,
+        "comments": 475
       },
       "heat": 1,
-      "publishedAt": "2026-12-19T14:06:24.000Z"
+      "publishedAt": "2026-12-19T16:14:51.000Z"
     },
     {
       "id": "v2ex:1266041",
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1368,
-        "total": 6137
+        "total": 6186
       },
       "heat": 1,
-      "publishedAt": "2026-12-20T13:47:42.258Z"
+      "publishedAt": "2026-12-20T14:17:41.016Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4195,
-        "trend": 3355
+        "likes": 4208,
+        "trend": 3363
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,44 +98,27 @@
       "link": "",
       "metric": {
         "stars": 1241,
-        "total": 3640
+        "total": 3668
       },
       "heat": 0.907,
-      "publishedAt": "2026-12-20T13:47:42.258Z"
+      "publishedAt": "2026-12-20T14:17:41.016Z"
     },
     {
-      "id": "hn:50966598",
+      "id": "hn:50971112",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "titleZh": "Mitnc 协议发布：除 Anthropic 外皆可使用",
-      "why": "开发者针对 AI 模型版权限制推出了新开源协议，限制 Anthropic 使用其成果引发热议。",
-      "url": "https://news.ycombinator.com/item?id=50966598",
-      "link": "https://github.com/the-shop/mitnc",
+      "title": "Don't pay Claude API rates",
+      "titleZh": "无需支付高昂的 Claude API 费用",
+      "why": "网友讨论如何通过优化使用策略或替代方案来降低调用 Claude API 的成本。",
+      "url": "https://news.ycombinator.com/item?id=50971112",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "metric": {
-        "up": 1984,
-        "comments": 467
+        "up": 853,
+        "comments": 394
       },
-      "heat": 0.671,
-      "publishedAt": "2026-12-19T16:14:51.000Z"
-    },
-    {
-      "id": "hf:paper:2612.29408",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-      "titleZh": "AutoCV-Bench：评估前沿模型自主解决 CV 任务的能力",
-      "why": "研究探讨了让大模型从预测器转向自主构建可部署的计算机视觉系统。",
-      "url": "https://huggingface.co/papers/2612.29408",
-      "link": "",
-      "metric": {
-        "up": 47,
-        "comments": 4
-      },
-      "heat": 0.56,
-      "publishedAt": "2026-12-17T13:54:49.000Z"
+      "heat": 0.557,
+      "publishedAt": "2026-12-19T22:47:07.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -148,10 +131,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1857,
-        "trend": 1680
+        "likes": 1866,
+        "trend": 1687
       },
-      "heat": 0.501,
+      "heat": 0.502,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -182,26 +165,10 @@
       "link": "",
       "metric": {
         "stars": 613,
-        "total": 52486
+        "total": 52501
       },
       "heat": 0.448,
-      "publishedAt": "2026-12-20T13:47:42.258Z"
-    },
-    {
-      "id": "v2ex:1266000",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "我的 claude 还有救吗",
-      "titleZh": "Claude 账号弹出身份验证要求上传证件",
-      "why": "用户反馈 Claude 账号触发了严格的实名验证机制，询问账号是否还有解封可能。",
-      "url": "https://www.v2ex.com/t/1266000",
-      "link": "",
-      "metric": {
-        "comments": 15
-      },
-      "heat": 0.411,
-      "publishedAt": "2026-12-20T01:38:41.000Z"
+      "publishedAt": "2026-12-20T14:17:41.016Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -215,10 +182,10 @@
       "link": "",
       "metric": {
         "stars": 532,
-        "total": 11388
+        "total": 11404
       },
       "heat": 0.389,
-      "publishedAt": "2026-12-20T13:47:42.258Z"
+      "publishedAt": "2026-12-20T14:17:41.016Z"
     },
     {
       "id": "v2ex:1265863",
@@ -235,23 +202,6 @@
       },
       "heat": 0.384,
       "publishedAt": "2026-12-19T02:45:14.000Z"
-    },
-    {
-      "id": "hn:50971112",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Don't pay Claude API rates",
-      "titleZh": "无需支付高昂的 Claude API 费用",
-      "why": "网友讨论如何通过优化使用策略或替代方案来降低调用 Claude API 的成本。",
-      "url": "https://news.ycombinator.com/item?id=50971112",
-      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "metric": {
-        "up": 843,
-        "comments": 393
-      },
-      "heat": 0.375,
-      "publishedAt": "2026-12-19T22:47:07.000Z"
     },
     {
       "id": "v2ex:1265904",
@@ -280,11 +230,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10843,
-        "trend": 1100
+        "likes": 10845,
+        "trend": 1095
       },
-      "heat": 0.328,
+      "heat": 0.326,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:50972876",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "titleZh": "DeepSeek v4.1 无删减版模型部署实测",
+      "why": "网友分享了极速部署方案，实现超高性能的每秒812 token输出。",
+      "url": "https://news.ycombinator.com/item?id=50972876",
+      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "metric": {
+        "up": 460,
+        "comments": 215
+      },
+      "heat": 0.302,
+      "publishedAt": "2026-12-20T02:44:21.000Z"
     },
     {
       "id": "v2ex:1265933",
@@ -329,11 +296,28 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 927,
-        "trend": 850
+        "likes": 934,
+        "trend": 856
       },
-      "heat": 0.253,
+      "heat": 0.255,
       "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
+      "id": "hn:50976255",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Block Anthropic traffic from your websites",
+      "titleZh": "网页开发者呼吁封锁 Anthropic 的爬虫流量",
+      "why": "网站所有者担心 AI 抓取数据侵权，讨论如何通过设置禁止 Anthropic 访问网页。",
+      "url": "https://news.ycombinator.com/item?id=50976255",
+      "link": "https://github.com/LEXUGE/robotic",
+      "metric": {
+        "up": 353,
+        "comments": 183
+      },
+      "heat": 0.244,
+      "publishedAt": "2026-12-20T12:37:23.000Z"
     },
     {
       "id": "github:hiveforensics-ai/knolo-core",
@@ -347,27 +331,26 @@
       "link": "",
       "metric": {
         "stars": 326,
-        "total": 624
+        "total": 634
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-20T13:47:42.258Z"
+      "publishedAt": "2026-12-20T14:17:41.016Z"
     },
     {
-      "id": "hn:50972876",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1266000",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "titleZh": "DeepSeek v4.1 无删减版模型部署实测",
-      "why": "网友分享了极速部署方案，实现超高性能的每秒812 token输出。",
-      "url": "https://news.ycombinator.com/item?id=50972876",
-      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "title": "我的 claude 还有救吗",
+      "titleZh": "Claude 账号弹出身份验证要求上传证件",
+      "why": "用户反馈 Claude 账号触发了严格的实名验证机制，询问账号是否还有解封可能。",
+      "url": "https://www.v2ex.com/t/1266000",
+      "link": "",
       "metric": {
-        "up": 459,
-        "comments": 214
+        "comments": 15
       },
-      "heat": 0.204,
-      "publishedAt": "2026-12-20T02:44:21.000Z"
+      "heat": 0.205,
+      "publishedAt": "2026-12-20T01:38:41.000Z"
     },
     {
       "id": "v2ex:1265930",
@@ -462,10 +445,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 24962
+        "total": 24967
       },
       "heat": 0.148,
-      "publishedAt": "2026-12-20T13:47:42.258Z"
+      "publishedAt": "2026-12-20T14:17:41.016Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -478,10 +461,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1237,
-        "trend": 472
+        "likes": 1238,
+        "trend": 471
       },
-      "heat": 0.141,
+      "heat": 0.14,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -495,11 +478,28 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 577,
-        "trend": 452
+        "likes": 581,
+        "trend": 454
       },
       "heat": 0.135,
       "publishedAt": "2026-12-14T20:22:01.000Z"
+    },
+    {
+      "id": "hn:50970379",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "titleZh": "呼吁抵制 Claude 并坚持 AI 研究开源化",
+      "why": "网友讨论 AI 闭源趋势，担忧商业模型发展偏离开放研究初衷。",
+      "url": "https://news.ycombinator.com/item?id=50970379",
+      "link": "https://dumpclaude.com/",
+      "metric": {
+        "up": 267,
+        "comments": 63
+      },
+      "heat": 0.133,
+      "publishedAt": "2026-12-19T21:29:21.000Z"
     },
     {
       "id": "github:1jehuang/jcode",
@@ -513,10 +513,10 @@
       "link": "",
       "metric": {
         "stars": 180,
-        "total": 22873
+        "total": 22886
       },
       "heat": 0.132,
-      "publishedAt": "2026-12-20T13:47:42.258Z"
+      "publishedAt": "2026-12-20T14:17:41.016Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -552,23 +552,6 @@
       "publishedAt": "2026-12-20T06:58:50.000Z"
     },
     {
-      "id": "hn:50976255",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Block Anthropic traffic from your websites",
-      "titleZh": "网页开发者呼吁封锁 Anthropic 的爬虫流量",
-      "why": "网站所有者担心 AI 抓取数据侵权，讨论如何通过设置禁止 Anthropic 访问网页。",
-      "url": "https://news.ycombinator.com/item?id=50976255",
-      "link": "https://github.com/LEXUGE/robotic",
-      "metric": {
-        "up": 239,
-        "comments": 124
-      },
-      "heat": 0.112,
-      "publishedAt": "2026-12-20T12:37:23.000Z"
-    },
-    {
       "id": "hf:model:Lightricks/LTX-2.5",
       "src": "hf",
       "source": "Hugging Face",
@@ -579,78 +562,11 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16432,
+        "likes": 16437,
         "trend": 370
       },
       "heat": 0.11,
       "publishedAt": "2026-07-23T07:55:24.000Z"
-    },
-    {
-      "id": "hf:paper:2612.29393",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Benchmarking Embodied Fluid Intelligence",
-      "titleZh": "Flint：评估具身AI流体智力的新基准",
-      "why": "该基准通过283个沉浸式物理谜题，测试AI在陌生环境中的推理与适应能力。",
-      "url": "https://huggingface.co/papers/2612.29393",
-      "link": "",
-      "metric": {
-        "up": 9,
-        "comments": 2
-      },
-      "heat": 0.107,
-      "publishedAt": "2026-12-17T13:51:00.000Z"
-    },
-    {
-      "id": "v2ex:1265907",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "2026 年 12 月 20 日 (周日)早上 8:00 GPT 重置",
-      "titleZh": "OpenAI 将进行 GPT 额度重置，网友呼吁清空额度",
-      "why": "传言 GPT 将迎来重大更新，用户正赶在额度重置前使用剩余次数。",
-      "url": "https://www.v2ex.com/t/1265907",
-      "link": "",
-      "metric": {
-        "comments": 7
-      },
-      "heat": 0.096,
-      "publishedAt": "2026-12-19T07:15:28.000Z"
-    },
-    {
-      "id": "hn:50970379",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Cancel Claude and Keep AI Research Open",
-      "titleZh": "呼吁抵制 Claude 并坚持 AI 研究开源化",
-      "why": "网友讨论 AI 闭源趋势，担忧商业模型发展偏离开放研究初衷。",
-      "url": "https://news.ycombinator.com/item?id=50970379",
-      "link": "https://dumpclaude.com/",
-      "metric": {
-        "up": 266,
-        "comments": 63
-      },
-      "heat": 0.09,
-      "publishedAt": "2026-12-19T21:29:21.000Z"
-    },
-    {
-      "id": "hf:paper:2612.29446",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
-      "titleZh": "大模型自进化学习新范式：如何实现自动闭环训练",
-      "why": "探讨了多模态大模型如何通过自生成问题和自定标签，实现无需人工介入的自我演进。",
-      "url": "https://huggingface.co/papers/2612.29446",
-      "link": "",
-      "metric": {
-        "up": 7,
-        "comments": 2
-      },
-      "heat": 0.083,
-      "publishedAt": "2026-12-17T13:59:57.000Z"
     },
     {
       "id": "hf:model:fishaudio/realtime1-mini-thinker",
@@ -666,7 +582,7 @@
         "likes": 426,
         "trend": 274
       },
-      "heat": 0.082,
+      "heat": 0.081,
       "publishedAt": "2026-12-11T07:23:18.000Z"
     },
     {
@@ -680,11 +596,96 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 309,
-        "trend": 272
+        "likes": 310,
+        "trend": 273
       },
       "heat": 0.081,
       "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "hf:model:Sandflow/dust-research-v1-9b",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Sandflow/dust-research-v1-9b（image-text-to-text）",
+      "titleZh": "多模态研究模型 Sandflow/dust-research-v1-9b 发布",
+      "why": "该模型在 Hugging Face 社区热度较高，是一个支持图文处理的研究型模型。",
+      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+      "link": "",
+      "metric": {
+        "likes": 395,
+        "trend": 256
+      },
+      "heat": 0.076,
+      "publishedAt": "2026-12-04T15:21:18.000Z"
+    },
+    {
+      "id": "github:ag-ui-protocol/ag-ui",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "ag-ui-protocol/ag-ui：AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "titleZh": "AG-UI：将 AI Agent 集成到前端的通用协议",
+      "why": "开发者试图建立统一标准，让 AI 智能体更方便地与前端页面进行交互。",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "link": "",
+      "metric": {
+        "stars": 94,
+        "total": 23176
+      },
+      "heat": 0.069,
+      "publishedAt": "2026-12-20T14:17:41.016Z"
+    },
+    {
+      "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "SteelmanLabs/Dexter-1-0.8B（robotics）",
+      "titleZh": "机器人控制模型 Dexter-1-0.8B",
+      "why": "专注于机器人控制的轻量化模型，在 Hugging Face 上热度极高。",
+      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "link": "",
+      "metric": {
+        "likes": 674,
+        "trend": 228
+      },
+      "heat": 0.068,
+      "publishedAt": "2026-12-10T13:37:26.000Z"
+    },
+    {
+      "id": "hf:model:nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "titleZh": "NVIDIA推出Nemotron-3.5-Decision-8B模型",
+      "why": "英伟达发布的新款小型化模型在社区热度较高，备受开发者关注。",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "link": "",
+      "metric": {
+        "likes": 395,
+        "trend": 217
+      },
+      "heat": 0.065,
+      "publishedAt": "2026-11-12T12:51:49.000Z"
+    },
+    {
+      "id": "hn:50966878",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Why Anthropic is in panic now",
+      "titleZh": "深度解析 Anthropic 为何陷入焦虑",
+      "why": "探讨在当前 AI 激烈竞争背景下，Anthropic 面临的市场和战略压力。",
+      "url": "https://news.ycombinator.com/item?id=50966878",
+      "link": "https://twitter.com/AryehDubois/status/2134304218479788331",
+      "metric": {
+        "up": 53,
+        "comments": 65
+      },
+      "heat": 0.062,
+      "publishedAt": "2026-12-19T16:39:31.000Z"
     }
   ],
   "homeCount": 5
