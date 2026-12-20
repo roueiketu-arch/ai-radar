@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-20T22:47:45.802Z",
+  "updatedAt": "2026-12-20T23:17:44.625Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 10
+      "count": 11
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50976255",
       "link": "https://github.com/LEXUGE/robotic",
       "metric": {
-        "up": 1312,
-        "comments": 565
+        "up": 1336,
+        "comments": 568
       },
       "heat": 1,
       "publishedAt": "2026-12-20T12:37:23.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1368,
-        "total": 6761
+        "total": 6787
       },
       "heat": 1,
-      "publishedAt": "2026-12-20T22:47:45.802Z"
+      "publishedAt": "2026-12-20T23:17:44.625Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4290,
-        "trend": 3414
+        "likes": 4296,
+        "trend": 3417
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1241,
-        "total": 4125
+        "total": 4147
       },
       "heat": 0.907,
-      "publishedAt": "2026-12-20T22:47:45.802Z"
+      "publishedAt": "2026-12-20T23:17:44.625Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -114,8 +114,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1971,
-        "trend": 1765
+        "likes": 1974,
+        "trend": 1767
       },
       "heat": 0.517,
       "publishedAt": "2026-12-16T13:29:19.000Z"
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 613,
-        "total": 52724
+        "total": 52734
       },
       "heat": 0.448,
-      "publishedAt": "2026-12-20T22:47:45.802Z"
+      "publishedAt": "2026-12-20T23:17:44.625Z"
     },
     {
       "id": "v2ex:1266032",
@@ -181,10 +181,10 @@
       "link": "",
       "metric": {
         "stars": 532,
-        "total": 11720
+        "total": 11734
       },
       "heat": 0.389,
-      "publishedAt": "2026-12-20T22:47:45.802Z"
+      "publishedAt": "2026-12-20T23:17:44.625Z"
     },
     {
       "id": "v2ex:1265863",
@@ -216,7 +216,7 @@
         "up": 467,
         "comments": 224
       },
-      "heat": 0.375,
+      "heat": 0.37,
       "publishedAt": "2026-12-20T02:44:21.000Z"
     },
     {
@@ -246,10 +246,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10911,
-        "trend": 1050
+        "likes": 10914,
+        "trend": 1045
       },
-      "heat": 0.308,
+      "heat": 0.306,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -263,10 +263,10 @@
       "url": "https://news.ycombinator.com/item?id=50977135",
       "link": "",
       "metric": {
-        "up": 146,
-        "comments": 294
+        "up": 149,
+        "comments": 302
       },
-      "heat": 0.301,
+      "heat": 0.305,
       "publishedAt": "2026-12-20T14:12:38.000Z"
     },
     {
@@ -280,10 +280,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1044,
-        "trend": 942
+        "likes": 1056,
+        "trend": 950
       },
-      "heat": 0.276,
+      "heat": 0.278,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -330,10 +330,10 @@
       "link": "",
       "metric": {
         "stars": 326,
-        "total": 771
+        "total": 776
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-20T22:47:45.802Z"
+      "publishedAt": "2026-12-20T23:17:44.625Z"
     },
     {
       "id": "v2ex:1266022",
@@ -410,11 +410,28 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 724,
-        "trend": 590
+        "likes": 726,
+        "trend": 591
       },
       "heat": 0.173,
       "publishedAt": "2026-12-16T13:27:53.000Z"
+    },
+    {
+      "id": "hn:50980867",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "titleZh": "Gemini用户聊天记录标题存在泄露风险",
+      "why": "开发者发现可通过接口获取他人的Gemini聊天记录标题，引发隐私担忧。",
+      "url": "https://news.ycombinator.com/item?id=50980867",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "metric": {
+        "up": 255,
+        "comments": 70
+      },
+      "heat": 0.16,
+      "publishedAt": "2026-12-20T19:52:05.000Z"
     },
     {
       "id": "github:antirez/ds4",
@@ -428,10 +445,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 25036
+        "total": 25040
       },
       "heat": 0.148,
-      "publishedAt": "2026-12-20T22:47:45.802Z"
+      "publishedAt": "2026-12-20T23:17:44.625Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -444,10 +461,10 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 621,
-        "trend": 479
+        "likes": 627,
+        "trend": 482
       },
-      "heat": 0.14,
+      "heat": 0.141,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -461,7 +478,7 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 622,
+        "likes": 625,
         "trend": 453
       },
       "heat": 0.133,
@@ -479,27 +496,10 @@
       "link": "",
       "metric": {
         "stars": 180,
-        "total": 23029
+        "total": 23037
       },
       "heat": 0.132,
-      "publishedAt": "2026-12-20T22:47:45.802Z"
-    },
-    {
-      "id": "hn:50980867",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-      "titleZh": "Gemini用户聊天记录标题存在泄露风险",
-      "why": "开发者发现可通过接口获取他人的Gemini聊天记录标题，引发隐私担忧。",
-      "url": "https://news.ycombinator.com/item?id=50980867",
-      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "metric": {
-        "up": 204,
-        "comments": 54
-      },
-      "heat": 0.128,
-      "publishedAt": "2026-12-20T19:52:05.000Z"
+      "publishedAt": "2026-12-20T23:17:44.625Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -512,10 +512,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1265,
-        "trend": 432
+        "likes": 1269,
+        "trend": 431
       },
-      "heat": 0.127,
+      "heat": 0.126,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -545,11 +545,28 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16510,
-        "trend": 375
+        "likes": 16512,
+        "trend": 374
       },
-      "heat": 0.11,
+      "heat": 0.109,
       "publishedAt": "2026-07-23T07:55:24.000Z"
+    },
+    {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 425,
+        "trend": 362
+      },
+      "heat": 0.106,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "hn:50979301",
@@ -565,7 +582,7 @@
         "up": 80,
         "comments": 88
       },
-      "heat": 0.105,
+      "heat": 0.104,
       "publishedAt": "2026-12-20T17:35:58.000Z"
     },
     {
@@ -585,23 +602,6 @@
       "publishedAt": "2026-12-20T13:57:45.000Z"
     },
     {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 409,
-        "trend": 351
-      },
-      "heat": 0.103,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
-    },
-    {
       "id": "hf:model:fishaudio/realtime1-mini-thinker",
       "src": "hf",
       "source": "Hugging Face",
@@ -612,7 +612,7 @@
       "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
       "link": "",
       "metric": {
-        "likes": 446,
+        "likes": 447,
         "trend": 277
       },
       "heat": 0.081,
@@ -647,10 +647,10 @@
       "link": "",
       "metric": {
         "stars": 91,
-        "total": 23311
+        "total": 23316
       },
       "heat": 0.067,
-      "publishedAt": "2026-12-20T22:47:45.802Z"
+      "publishedAt": "2026-12-20T23:17:44.625Z"
     },
     {
       "id": "hf:model:nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
@@ -663,8 +663,8 @@
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
       "link": "",
       "metric": {
-        "likes": 422,
-        "trend": 225
+        "likes": 425,
+        "trend": 226
       },
       "heat": 0.066,
       "publishedAt": "2026-11-12T12:51:49.000Z"
@@ -680,7 +680,7 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 693,
+        "likes": 695,
         "trend": 225
       },
       "heat": 0.066,
