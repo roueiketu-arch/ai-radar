@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:47:55.006Z",
+  "updatedAt": "2026-12-20T06:18:05.729Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50965083",
       "link": "https://twitter.com/mark_k/status/2134189805395120497",
       "metric": {
-        "up": 2229,
-        "comments": 762
+        "up": 2253,
+        "comments": 765
       },
       "heat": 1,
       "publishedAt": "2026-12-19T14:06:24.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1319,
-        "total": 5591
+        "total": 5611
       },
       "heat": 1,
-      "publishedAt": "2026-12-20T05:47:55.006Z"
+      "publishedAt": "2026-12-20T06:18:05.729Z"
     },
     {
       "id": "hf:paper:2612.28817",
@@ -97,8 +97,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4123,
-        "trend": 3312
+        "likes": 4128,
+        "trend": 3314
       },
       "heat": 0.998,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1170,
-        "total": 353212
+        "total": 353229
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-20T05:47:55.006Z"
+      "publishedAt": "2026-12-20T06:18:05.729Z"
     },
     {
       "id": "v2ex:1265904",
@@ -164,10 +164,10 @@
       "url": "https://news.ycombinator.com/item?id=50966598",
       "link": "https://github.com/the-shop/mitnc",
       "metric": {
-        "up": 1791,
+        "up": 1808,
         "comments": 427
       },
-      "heat": 0.705,
+      "heat": 0.704,
       "publishedAt": "2026-12-19T16:14:51.000Z"
     },
     {
@@ -330,10 +330,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1806,
-        "trend": 1637
+        "likes": 1810,
+        "trend": 1640
       },
-      "heat": 0.493,
+      "heat": 0.494,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -348,10 +348,10 @@
       "link": "",
       "metric": {
         "stars": 595,
-        "total": 11193
+        "total": 11203
       },
       "heat": 0.451,
-      "publishedAt": "2026-12-20T05:47:55.006Z"
+      "publishedAt": "2026-12-20T06:18:05.729Z"
     },
     {
       "id": "github:google-gemini/gemini-skills",
@@ -365,10 +365,10 @@
       "link": "",
       "metric": {
         "stars": 464,
-        "total": 7195
+        "total": 7207
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-20T05:47:55.006Z"
+      "publishedAt": "2026-12-20T06:18:05.729Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -381,8 +381,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10778,
-        "trend": 1143
+        "likes": 10782,
+        "trend": 1142
       },
       "heat": 0.344,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -398,11 +398,27 @@
       "url": "https://news.ycombinator.com/item?id=50971112",
       "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "metric": {
-        "up": 620,
-        "comments": 286
+        "up": 636,
+        "comments": 289
       },
-      "heat": 0.318,
+      "heat": 0.321,
       "publishedAt": "2026-12-19T22:47:07.000Z"
+    },
+    {
+      "id": "v2ex:1266041",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Anthropic 一出事，站里都静悄悄？",
+      "titleZh": "Claude 被曝暗中降速并限制大模型研究能力",
+      "why": "Anthropic承认曾悄悄削弱Claude性能，并限制其在模型预训练研究中的使用，引发用户不满。",
+      "url": "https://www.v2ex.com/t/1266041",
+      "link": "",
+      "metric": {
+        "comments": 14
+      },
+      "heat": 0.269,
+      "publishedAt": "2026-12-20T05:37:12.000Z"
     },
     {
       "id": "github:google/gnm",
@@ -416,10 +432,10 @@
       "link": "",
       "metric": {
         "stars": 351,
-        "total": 3183
+        "total": 3207
       },
       "heat": 0.266,
-      "publishedAt": "2026-12-20T05:47:55.006Z"
+      "publishedAt": "2026-12-20T06:18:05.729Z"
     },
     {
       "id": "hf:paper:2612.29130",
@@ -482,10 +498,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 854,
-        "trend": 785
+        "likes": 858,
+        "trend": 789
       },
-      "heat": 0.236,
+      "heat": 0.238,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -500,10 +516,10 @@
       "link": "",
       "metric": {
         "stars": 304,
-        "total": 4177
+        "total": 4182
       },
       "heat": 0.23,
-      "publishedAt": "2026-12-20T05:47:55.006Z"
+      "publishedAt": "2026-12-20T06:18:05.729Z"
     },
     {
       "id": "hf:paper:2612.29037",
@@ -534,10 +550,10 @@
       "link": "",
       "metric": {
         "stars": 299,
-        "total": 15846
+        "total": 15860
       },
       "heat": 0.227,
-      "publishedAt": "2026-12-20T05:47:55.006Z"
+      "publishedAt": "2026-12-20T06:18:05.729Z"
     },
     {
       "id": "v2ex:1265844",
@@ -566,11 +582,43 @@
       "url": "https://news.ycombinator.com/item?id=50964854",
       "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "metric": {
-        "up": 327,
-        "comments": 210
+        "up": 328,
+        "comments": 209
       },
-      "heat": 0.199,
+      "heat": 0.197,
       "publishedAt": "2026-12-19T13:39:22.000Z"
+    },
+    {
+      "id": "v2ex:1266022",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude 封号已经丧心病狂了",
+      "titleZh": "Claude账号封禁频繁，引发用户讨论风控机制",
+      "why": "用户反馈Claude Pro账号频繁遭遇封禁，讨论其风控逻辑及订阅必要性。",
+      "url": "https://www.v2ex.com/t/1266022",
+      "link": "",
+      "metric": {
+        "comments": 9
+      },
+      "heat": 0.173,
+      "publishedAt": "2026-12-20T03:21:38.000Z"
+    },
+    {
+      "id": "v2ex:1266000",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "我的 claude 还有救吗",
+      "titleZh": "Claude 账号弹出身份验证要求上传证件",
+      "why": "用户反馈 Claude 账号触发了严格的实名验证机制，询问账号是否还有解封可能。",
+      "url": "https://www.v2ex.com/t/1266000",
+      "link": "",
+      "metric": {
+        "comments": 9
+      },
+      "heat": 0.173,
+      "publishedAt": "2026-12-20T01:38:41.000Z"
     },
     {
       "id": "hf:paper:2612.28983",
@@ -590,22 +638,6 @@
       "publishedAt": "2026-12-17T10:52:42.000Z"
     },
     {
-      "id": "v2ex:1266000",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "我的 claude 还有救吗",
-      "titleZh": "Claude 账号弹出身份验证要求上传证件",
-      "why": "用户反馈 Claude 账号触发了严格的实名验证机制，询问账号是否还有解封可能。",
-      "url": "https://www.v2ex.com/t/1266000",
-      "link": "",
-      "metric": {
-        "comments": 8
-      },
-      "heat": 0.154,
-      "publishedAt": "2026-12-20T01:38:41.000Z"
-    },
-    {
       "id": "v2ex:1265907",
       "src": "v2ex",
       "source": "V2EX",
@@ -622,38 +654,6 @@
       "publishedAt": "2026-12-19T07:15:28.000Z"
     },
     {
-      "id": "v2ex:1265859",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "为什么 OpenAI 感觉快死了，现在又活过来了，又雄起了？",
-      "titleZh": "OpenAI 凭借新模型与自研芯片重回视野",
-      "why": "社区讨论 OpenAI 通过发布 Astra、SkyDive 及自研推理芯片等布局重获竞争力。",
-      "url": "https://www.v2ex.com/t/1265859",
-      "link": "",
-      "metric": {
-        "comments": 7
-      },
-      "heat": 0.135,
-      "publishedAt": "2026-12-19T02:27:33.000Z"
-    },
-    {
-      "id": "v2ex:1266022",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 封号已经丧心病狂了",
-      "titleZh": "Claude账号封禁频繁，引发用户讨论风控机制",
-      "why": "用户反馈Claude Pro账号频繁遭遇封禁，讨论其风控逻辑及订阅必要性。",
-      "url": "https://www.v2ex.com/t/1266022",
-      "link": "",
-      "metric": {
-        "comments": 7
-      },
-      "heat": 0.135,
-      "publishedAt": "2026-12-20T03:21:38.000Z"
-    },
-    {
       "id": "hn:50970379",
       "src": "hn",
       "source": "Hacker News",
@@ -664,8 +664,8 @@
       "url": "https://news.ycombinator.com/item?id=50970379",
       "link": "https://dumpclaude.com/",
       "metric": {
-        "up": 250,
-        "comments": 58
+        "up": 252,
+        "comments": 59
       },
       "heat": 0.098,
       "publishedAt": "2026-12-19T21:29:21.000Z"
@@ -681,10 +681,10 @@
       "url": "https://news.ycombinator.com/item?id=50972876",
       "link": "https://compute.cheap/models/deepseek-v4-1-flash",
       "metric": {
-        "up": 158,
-        "comments": 67
+        "up": 195,
+        "comments": 77
       },
-      "heat": 0.078,
+      "heat": 0.092,
       "publishedAt": "2026-12-20T02:44:21.000Z"
     }
   ],
