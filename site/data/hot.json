@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:17:44.444Z",
+  "updatedAt": "2026-12-20T02:47:43.524Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 52
+      "count": 51
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50965083",
       "link": "https://twitter.com/mark_k/status/2134189805395120497",
       "metric": {
-        "up": 2053,
-        "comments": 721
+        "up": 2088,
+        "comments": 730
       },
       "heat": 1,
       "publishedAt": "2026-12-19T14:06:24.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1319,
-        "total": 5386
+        "total": 5417
       },
       "heat": 1,
-      "publishedAt": "2026-12-20T02:17:44.444Z"
+      "publishedAt": "2026-12-20T02:47:43.524Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4090,
-        "trend": 3294
+        "likes": 4097,
+        "trend": 3295
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -100,24 +100,8 @@
         "up": 82,
         "comments": 3
       },
-      "heat": 0.996,
+      "heat": 0.995,
       "publishedAt": "2026-12-17T09:40:56.000Z"
-    },
-    {
-      "id": "v2ex:1265863",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "你们的 Claude 日常够用嘛",
-      "titleZh": "Claude Pro用户吐槽额度严重不足",
-      "why": "用户讨论订阅Claude Pro后的额度使用体验，反映日常任务常因额度耗尽受限。",
-      "url": "https://www.v2ex.com/t/1265863",
-      "link": "",
-      "metric": {
-        "comments": 27
-      },
-      "heat": 0.933,
-      "publishedAt": "2026-12-19T02:45:14.000Z"
     },
     {
       "id": "v2ex:1265904",
@@ -147,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 1170,
-        "total": 353104
+        "total": 353118
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-20T02:17:44.444Z"
+      "publishedAt": "2026-12-20T02:47:43.524Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -166,7 +150,7 @@
         "up": 67,
         "comments": 3
       },
-      "heat": 0.814,
+      "heat": 0.813,
       "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
@@ -180,10 +164,10 @@
       "url": "https://news.ycombinator.com/item?id=50966598",
       "link": "https://github.com/the-shop/mitnc",
       "metric": {
-        "up": 1698,
-        "comments": 410
+        "up": 1715,
+        "comments": 411
       },
-      "heat": 0.72,
+      "heat": 0.715,
       "publishedAt": "2026-12-19T16:14:51.000Z"
     },
     {
@@ -221,6 +205,22 @@
       "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
+      "id": "v2ex:1265863",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "你们的 Claude 日常够用嘛",
+      "titleZh": "Claude Pro用户吐槽额度严重不足",
+      "why": "用户讨论订阅Claude Pro后的额度使用体验，反映日常任务常因额度耗尽受限。",
+      "url": "https://www.v2ex.com/t/1265863",
+      "link": "",
+      "metric": {
+        "comments": 27
+      },
+      "heat": 0.6,
+      "publishedAt": "2026-12-19T02:45:14.000Z"
+    },
+    {
       "id": "hf:paper:2612.29408",
       "src": "hf",
       "source": "Hugging Face",
@@ -251,7 +251,7 @@
         "up": 46,
         "comments": 3
       },
-      "heat": 0.559,
+      "heat": 0.558,
       "publishedAt": "2026-12-17T11:26:37.000Z"
     },
     {
@@ -282,8 +282,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1780,
-        "trend": 1616
+        "likes": 1786,
+        "trend": 1618
       },
       "heat": 0.491,
       "publishedAt": "2026-12-16T13:29:19.000Z"
@@ -300,10 +300,10 @@
       "link": "",
       "metric": {
         "stars": 595,
-        "total": 11126
+        "total": 11131
       },
       "heat": 0.451,
-      "publishedAt": "2026-12-20T02:17:44.444Z"
+      "publishedAt": "2026-12-20T02:47:43.524Z"
     },
     {
       "id": "v2ex:1265931",
@@ -316,9 +316,9 @@
       "url": "https://www.v2ex.com/t/1265931",
       "link": "",
       "metric": {
-        "comments": 18
+        "comments": 19
       },
-      "heat": 0.4,
+      "heat": 0.422,
       "publishedAt": "2026-12-19T09:13:39.000Z"
     },
     {
@@ -349,10 +349,10 @@
       "link": "",
       "metric": {
         "stars": 464,
-        "total": 7132
+        "total": 7141
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-20T02:17:44.444Z"
+      "publishedAt": "2026-12-20T02:47:43.524Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -365,10 +365,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10758,
+        "likes": 10761,
         "trend": 1158
       },
-      "heat": 0.352,
+      "heat": 0.351,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -433,10 +433,27 @@
       "link": "",
       "metric": {
         "stars": 351,
-        "total": 3010
+        "total": 3037
       },
       "heat": 0.266,
-      "publishedAt": "2026-12-20T02:17:44.444Z"
+      "publishedAt": "2026-12-20T02:47:43.524Z"
+    },
+    {
+      "id": "hn:50971112",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Don't pay Claude API rates",
+      "titleZh": "无需支付高昂的 Claude API 费用",
+      "why": "网友讨论如何通过优化使用策略或替代方案来降低调用 Claude API 的成本。",
+      "url": "https://news.ycombinator.com/item?id=50971112",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "metric": {
+        "up": 467,
+        "comments": 223
+      },
+      "heat": 0.257,
+      "publishedAt": "2026-12-19T22:47:07.000Z"
     },
     {
       "id": "v2ex:1265844",
@@ -453,23 +470,6 @@
       },
       "heat": 0.244,
       "publishedAt": "2026-12-18T22:01:17.000Z"
-    },
-    {
-      "id": "hn:50971112",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Don't pay Claude API rates",
-      "titleZh": "无需支付高昂的 Claude API 费用",
-      "why": "网友讨论如何通过优化使用策略或替代方案来降低调用 Claude API 的成本。",
-      "url": "https://news.ycombinator.com/item?id=50971112",
-      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "metric": {
-        "up": 430,
-        "comments": 210
-      },
-      "heat": 0.243,
-      "publishedAt": "2026-12-19T22:47:07.000Z"
     },
     {
       "id": "hf:paper:2612.29037",
@@ -500,10 +500,27 @@
       "link": "",
       "metric": {
         "stars": 304,
-        "total": 4143
+        "total": 4149
       },
       "heat": 0.23,
-      "publishedAt": "2026-12-20T02:17:44.444Z"
+      "publishedAt": "2026-12-20T02:47:43.524Z"
+    },
+    {
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
+      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "",
+      "metric": {
+        "likes": 823,
+        "trend": 756
+      },
+      "heat": 0.229,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "github:0x4m4/hexstrike-ai",
@@ -517,27 +534,10 @@
       "link": "",
       "metric": {
         "stars": 299,
-        "total": 15782
+        "total": 15797
       },
       "heat": 0.227,
-      "publishedAt": "2026-12-20T02:17:44.444Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
-      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 812,
-        "trend": 749
-      },
-      "heat": 0.227,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
+      "publishedAt": "2026-12-20T02:47:43.524Z"
     },
     {
       "id": "hn:50964854",
@@ -553,7 +553,7 @@
         "up": 323,
         "comments": 206
       },
-      "heat": 0.21,
+      "heat": 0.207,
       "publishedAt": "2026-12-19T13:39:22.000Z"
     },
     {
@@ -568,9 +568,9 @@
       "link": "",
       "metric": {
         "up": 400,
-        "comments": 154
+        "comments": 155
       },
-      "heat": 0.203,
+      "heat": 0.2,
       "publishedAt": "2026-12-19T03:07:18.000Z"
     },
     {
@@ -649,11 +649,27 @@
       "url": "https://news.ycombinator.com/item?id=50970379",
       "link": "https://dumpclaude.com/",
       "metric": {
-        "up": 228,
-        "comments": 51
+        "up": 232,
+        "comments": 55
       },
-      "heat": 0.094,
+      "heat": 0.096,
       "publishedAt": "2026-12-19T21:29:21.000Z"
+    },
+    {
+      "id": "v2ex:1266000",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "我的 claude 还有救吗",
+      "titleZh": "Claude 账号弹出身份验证要求上传证件",
+      "why": "用户反馈 Claude 账号触发了严格的实名验证机制，询问账号是否还有解封可能。",
+      "url": "https://www.v2ex.com/t/1266000",
+      "link": "",
+      "metric": {
+        "comments": 4
+      },
+      "heat": 0.089,
+      "publishedAt": "2026-12-20T01:38:41.000Z"
     },
     {
       "id": "v2ex:1265735",
@@ -670,22 +686,6 @@
       },
       "heat": 0.089,
       "publishedAt": "2026-12-18T07:52:54.000Z"
-    },
-    {
-      "id": "v2ex:1265757",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "deepseek 炸了，何意谓？",
-      "titleZh": "DeepSeek 服务疑似出现大规模中断",
-      "why": "用户反馈 DeepSeek 服务无法正常访问，引发对服务器稳定性的讨论。",
-      "url": "https://www.v2ex.com/t/1265757",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.089,
-      "publishedAt": "2026-12-18T09:15:40.000Z"
     }
   ],
   "homeCount": 5
