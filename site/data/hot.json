@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-20T15:47:44.881Z",
+  "updatedAt": "2026-12-20T16:12:07.614Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 15
+      "count": 14
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50966598",
       "link": "https://github.com/the-shop/mitnc",
       "metric": {
-        "up": 2022,
-        "comments": 480
+        "up": 2029,
+        "comments": 481
       },
       "heat": 1,
       "publishedAt": "2026-12-19T16:14:51.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1368,
-        "total": 6308
+        "total": 6344
       },
       "heat": 1,
-      "publishedAt": "2026-12-20T15:47:44.881Z"
+      "publishedAt": "2026-12-20T16:12:07.614Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1241,
-        "total": 3738
+        "total": 3760
       },
       "heat": 0.907,
-      "publishedAt": "2026-12-20T15:47:44.881Z"
+      "publishedAt": "2026-12-20T16:12:07.614Z"
     },
     {
       "id": "hn:50971112",
@@ -114,10 +114,10 @@
       "url": "https://news.ycombinator.com/item?id=50971112",
       "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "metric": {
-        "up": 886,
-        "comments": 404
+        "up": 896,
+        "comments": 406
       },
-      "heat": 0.568,
+      "heat": 0.571,
       "publishedAt": "2026-12-19T22:47:07.000Z"
     },
     {
@@ -131,11 +131,44 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1885,
-        "trend": 1705
+        "likes": 1888,
+        "trend": 1707
       },
-      "heat": 0.505,
+      "heat": 0.506,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hn:50976255",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Block Anthropic traffic from your websites",
+      "titleZh": "网页开发者呼吁封锁 Anthropic 的爬虫流量",
+      "why": "网站所有者担心 AI 抓取数据侵权，讨论如何通过设置禁止 Anthropic 访问网页。",
+      "url": "https://news.ycombinator.com/item?id=50976255",
+      "link": "https://github.com/LEXUGE/robotic",
+      "metric": {
+        "up": 743,
+        "comments": 339
+      },
+      "heat": 0.475,
+      "publishedAt": "2026-12-20T12:37:23.000Z"
+    },
+    {
+      "id": "v2ex:1266069",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
+      "titleZh": "网友反馈 Codex 更新后 GPT 模型表现下滑",
+      "why": "用户讨论模型更新后的知识库截止日期变化及推理能力退化现象。",
+      "url": "https://www.v2ex.com/t/1266069",
+      "link": "",
+      "metric": {
+        "comments": 20
+      },
+      "heat": 0.467,
+      "publishedAt": "2026-12-20T08:48:37.000Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -149,43 +182,10 @@
       "link": "",
       "metric": {
         "stars": 613,
-        "total": 52542
+        "total": 52553
       },
       "heat": 0.448,
-      "publishedAt": "2026-12-20T15:47:44.881Z"
-    },
-    {
-      "id": "v2ex:1266069",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
-      "titleZh": "网友反馈 Codex 更新后 GPT 模型表现下滑",
-      "why": "用户讨论模型更新后的知识库截止日期变化及推理能力退化现象。",
-      "url": "https://www.v2ex.com/t/1266069",
-      "link": "",
-      "metric": {
-        "comments": 18
-      },
-      "heat": 0.44,
-      "publishedAt": "2026-12-20T08:48:37.000Z"
-    },
-    {
-      "id": "hn:50976255",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Block Anthropic traffic from your websites",
-      "titleZh": "网页开发者呼吁封锁 Anthropic 的爬虫流量",
-      "why": "网站所有者担心 AI 抓取数据侵权，讨论如何通过设置禁止 Anthropic 访问网页。",
-      "url": "https://news.ycombinator.com/item?id=50976255",
-      "link": "https://github.com/LEXUGE/robotic",
-      "metric": {
-        "up": 662,
-        "comments": 305
-      },
-      "heat": 0.427,
-      "publishedAt": "2026-12-20T12:37:23.000Z"
+      "publishedAt": "2026-12-20T16:12:07.614Z"
     },
     {
       "id": "v2ex:1266000",
@@ -215,10 +215,10 @@
       "link": "",
       "metric": {
         "stars": 532,
-        "total": 11450
+        "total": 11466
       },
       "heat": 0.389,
-      "publishedAt": "2026-12-20T15:47:44.881Z"
+      "publishedAt": "2026-12-20T16:12:07.614Z"
     },
     {
       "id": "v2ex:1265863",
@@ -263,8 +263,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10855,
-        "trend": 1084
+        "likes": 10857,
+        "trend": 1085
       },
       "heat": 0.321,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -280,10 +280,10 @@
       "url": "https://news.ycombinator.com/item?id=50972876",
       "link": "https://compute.cheap/models/deepseek-v4-1-flash",
       "metric": {
-        "up": 461,
-        "comments": 216
+        "up": 463,
+        "comments": 217
       },
-      "heat": 0.299,
+      "heat": 0.3,
       "publishedAt": "2026-12-20T02:44:21.000Z"
     },
     {
@@ -297,10 +297,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 958,
-        "trend": 879
+        "likes": 964,
+        "trend": 885
       },
-      "heat": 0.26,
+      "heat": 0.262,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -347,10 +347,10 @@
       "link": "",
       "metric": {
         "stars": 326,
-        "total": 654
+        "total": 660
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-20T15:47:44.881Z"
+      "publishedAt": "2026-12-20T16:12:07.614Z"
     },
     {
       "id": "v2ex:1266022",
@@ -363,9 +363,9 @@
       "url": "https://www.v2ex.com/t/1266022",
       "link": "",
       "metric": {
-        "comments": 14
+        "comments": 15
       },
-      "heat": 0.187,
+      "heat": 0.2,
       "publishedAt": "2026-12-20T03:21:38.000Z"
     },
     {
@@ -402,6 +402,22 @@
       "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
+      "id": "v2ex:1266097",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "大家注意下，GPT 重置后，大面积出现降智",
+      "titleZh": "ChatGPT出现“降智”现象，用户反馈模型路由异常",
+      "why": "用户反馈GPT模型频繁被降级至较弱版本，引发社区对模型智能水平的担忧。",
+      "url": "https://www.v2ex.com/t/1266097",
+      "link": "",
+      "metric": {
+        "comments": 12
+      },
+      "heat": 0.16,
+      "publishedAt": "2026-12-20T13:08:33.000Z"
+    },
+    {
       "id": "github:antirez/ds4",
       "src": "github",
       "source": "GitHub 趋势",
@@ -416,7 +432,7 @@
         "total": 24977
       },
       "heat": 0.148,
-      "publishedAt": "2026-12-20T15:47:44.881Z"
+      "publishedAt": "2026-12-20T16:12:07.614Z"
     },
     {
       "id": "v2ex:1265844",
@@ -445,8 +461,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1241,
-        "trend": 463
+        "likes": 1242,
+        "trend": 462
       },
       "heat": 0.137,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -462,10 +478,10 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 584,
-        "trend": 457
+        "likes": 585,
+        "trend": 458
       },
-      "heat": 0.135,
+      "heat": 0.136,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -497,10 +513,10 @@
       "link": "",
       "metric": {
         "stars": 180,
-        "total": 22907
+        "total": 22913
       },
       "heat": 0.132,
-      "publishedAt": "2026-12-20T15:47:44.881Z"
+      "publishedAt": "2026-12-20T16:12:07.614Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -546,7 +562,7 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16445,
+        "likes": 16447,
         "trend": 368
       },
       "heat": 0.109,
@@ -569,20 +585,21 @@
       "publishedAt": "2026-12-20T13:57:45.000Z"
     },
     {
-      "id": "v2ex:1266097",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:50977135",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "大家注意下，GPT 重置后，大面积出现降智",
-      "titleZh": "ChatGPT出现“降智”现象，用户反馈模型路由异常",
-      "why": "用户反馈GPT模型频繁被降级至较弱版本，引发社区对模型智能水平的担忧。",
-      "url": "https://www.v2ex.com/t/1266097",
+      "title": "Future of AI",
+      "titleZh": "AI 时代的职业前景与竞争力探讨",
+      "why": "网友讨论 AI 自动化冲击下，软件行业及初创公司的未来生存法则。",
+      "url": "https://news.ycombinator.com/item?id=50977135",
       "link": "",
       "metric": {
-        "comments": 7
+        "up": 63,
+        "comments": 104
       },
-      "heat": 0.093,
-      "publishedAt": "2026-12-20T13:08:33.000Z"
+      "heat": 0.091,
+      "publishedAt": "2026-12-20T14:12:38.000Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -595,10 +612,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 322,
-        "trend": 285
+        "likes": 326,
+        "trend": 289
       },
-      "heat": 0.084,
+      "heat": 0.086,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -647,10 +664,10 @@
       "link": "",
       "metric": {
         "stars": 94,
-        "total": 23199
+        "total": 23201
       },
       "heat": 0.069,
-      "publishedAt": "2026-12-20T15:47:44.881Z"
+      "publishedAt": "2026-12-20T16:12:07.614Z"
     },
     {
       "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
@@ -664,27 +681,10 @@
       "link": "",
       "metric": {
         "likes": 674,
-        "trend": 226
+        "trend": 224
       },
-      "heat": 0.067,
+      "heat": 0.066,
       "publishedAt": "2026-12-10T13:37:26.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-      "titleZh": "NVIDIA推出Nemotron-3.5-Decision-8B模型",
-      "why": "英伟达发布的新款小型化模型在社区热度较高，备受开发者关注。",
-      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-      "link": "",
-      "metric": {
-        "likes": 395,
-        "trend": 217
-      },
-      "heat": 0.064,
-      "publishedAt": "2026-11-12T12:51:49.000Z"
     }
   ],
   "homeCount": 5

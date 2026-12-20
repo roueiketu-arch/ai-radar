@@ -1,0 +1,67 @@
+{
+  "generatedAt": "2026-12-20T16:12:12.155Z",
+  "rangeStart": "2026-12-13T16:00:00.000Z",
+  "rangeEnd": "2026-12-20T16:00:00.000Z",
+  "total": 55,
+  "intro": "本周 AI 领域迎来爆发式创新：Google 与 OpenAI 接连发布具备实时音视频交互能力的旗舰模型，多模态与代理执行能力显著提升，同时开发者生态工具链亦在全面升级。",
+  "model": "gemini-3.1-flash-lite",
+  "items": [
+    {
+      "id": "openai-news:3aeade938fba",
+      "title": "OpenAI发布GPT-Live-1.2，支持实时全双工视频",
+      "summary": "OpenAI推出GPT-Live-1.2模型，首次实现原生全双工视频交互，模型可同时听、说并感知实时视频流或屏幕共享内容。该模型现已向ChatGPT Plus、Pro等付费用户及API开发者开放，支持语音和视频同步处理。此外，OpenAI还同步增加了多语言语音选项，并在模型推理性能与语音自然度方面进行了优化。",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "vendor": "OpenAI",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "why": "GPT-Live-1.2 实现原生全双工视频交互，极大拓宽了 AI 在实时感知场景的应用边界。"
+    },
+    {
+      "id": "deepmind-blog:1b0d3f6ab7d7",
+      "title": "Google发布Gemini Live 1与Gemini Live Duplex 1",
+      "summary": "Google推出两款实时音视频对话模型。Gemini Live Duplex 1支持全双工交互，可同时进行看、听、说，实现自然无缝沟通；Gemini Live 1则侧重全球化部署，支持70+语言和2000+声音，具备更强的多步工具调用能力。两者即日起可在Google AI Studio及Live Interactions API中使用，Gemini Live 1已在移动端Gemini App上线，并针对长会话提供95%的缓存折扣。",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "vendor": "Google",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "why": "Google 推出的实时音视频对话模型极大降低了长会话成本，推动 AI 交互向低延迟演进。"
+    },
+    {
+      "id": "openai-news:250fe17bbcbb",
+      "title": "OpenAI发布Skydive功能，支持Mac桌面自动化",
+      "summary": "Skydive是运行在macOS ChatGPT客户端上的新交互界面，允许AI实时查看并操作用户电脑。该功能基于GPT-6模型，操作速度较以往计算机使用功能提升10倍，支持语音与文字指令。目前已向除EEA、英国和瑞士外的Pro及全球Business Premium用户推送，未来将支持Windows及更多地区。",
+      "url": "https://openai.com/index/meet-skydive",
+      "vendor": "OpenAI",
+      "category": "feature",
+      "importance": 5,
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "why": "Skydive 赋能 ChatGPT 操作桌面环境，AI 从单纯的内容生成迈向主动式任务执行。"
+    },
+    {
+      "id": "mistral-news:ec20de4376ee",
+      "title": "Mistral 5 系列模型 Nano 与 Flash 发布",
+      "summary": "Mistral 推出 Mistral 5 系列高效能开放模型 Nano（95B 参数，7B 活跃）与 Flash（422B 参数，24B 活跃）。该系列由 Mistral 与 NVIDIA 合作开发，在网络防御和恶意任务拒绝率上表现出色。现已开放预览，用户可通过 Hugging Face、OpenRouter 或 Mistral 平台获取，并公布了相应的 API 使用定价。",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "vendor": "Mistral",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-17T12:00:06.000Z",
+      "why": "Mistral 5 系列高效能模型发布，为开发者提供了性能更优且更具性价比的开源选型。"
+    },
+    {
+      "id": "claude-release-notes:December 18, 2026:90c0a1845471",
+      "title": "Claude MCP 工具正式支持图片传输",
+      "summary": "Anthropic 宣布在 MCP (Model Context Protocol) 连接器中新增图片传输功能（目前为 Beta 版）。开发者可通过设置 mcp-client-2026-11-21 beta 头，使 Claude 能够接收工具返回的图片信息，并将其整合在 mcp_tool_result 块中，提升了工具调用的交互能力。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "importance": 3,
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "why": "MCP 支持图片传输，显著增强了 AI 在复杂工具链与多模态数据交互中的处理能力。"
+    }
+  ],
+  "issue": 3,
+  "week": "2026-12-14"
+}
