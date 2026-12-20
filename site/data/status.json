@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:17:59.257Z",
+  "updatedAt": "2026-12-20T03:47:49.982Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
@@ -61,14 +61,14 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-20T03:17:59.257Z"
+      "fetchedAt": "2026-12-20T03:47:49.982Z"
     },
     "Google": {
       "name": "Google（Gemini）",
       "page": "https://aistudio.google.com/status",
       "items": [],
       "filtered": true,
-      "fetchedAt": "2026-12-20T03:17:59.257Z"
+      "fetchedAt": "2026-12-20T03:47:49.982Z"
     },
     "OpenAI": {
       "name": "OpenAI 状态页",
@@ -77,8 +77,8 @@
         {
           "title": "Elevated errors and latency across several APIs",
           "url": "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
-          "publishedAt": "2026-12-20T01:18:34.000Z",
-          "resolved": false
+          "publishedAt": "2026-12-20T03:45:50.000Z",
+          "resolved": true
         },
         {
           "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
@@ -238,7 +238,7 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-20T03:17:59.257Z"
+      "fetchedAt": "2026-12-20T03:47:49.982Z"
     }
   }
 }
