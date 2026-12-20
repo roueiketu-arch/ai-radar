@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:47:43.113Z",
+  "updatedAt": "2026-12-20T08:17:42.577Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 29
+      "count": 27
     },
     "github": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 48
+      "count": 47
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50965083",
       "link": "https://twitter.com/mark_k/status/2134189805395120497",
       "metric": {
-        "up": 2320,
-        "comments": 787
+        "up": 2352,
+        "comments": 799
       },
       "heat": 1,
       "publishedAt": "2026-12-19T14:06:24.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1319,
-        "total": 5691
+        "total": 5724
       },
       "heat": 1,
-      "publishedAt": "2026-12-20T07:47:43.113Z"
+      "publishedAt": "2026-12-20T08:17:42.577Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4143,
-        "trend": 3326
+        "likes": 4147,
+        "trend": 3329
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -100,8 +100,24 @@
         "up": 83,
         "comments": 3
       },
-      "heat": 0.998,
+      "heat": 0.997,
       "publishedAt": "2026-12-17T09:40:56.000Z"
+    },
+    {
+      "id": "v2ex:1266041",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Anthropic 一出事，站里都静悄悄？",
+      "titleZh": "Claude 被曝暗中降速并限制大模型研究能力",
+      "why": "Anthropic承认曾悄悄削弱Claude性能，并限制其在模型预训练研究中的使用，引发用户不满。",
+      "url": "https://www.v2ex.com/t/1266041",
+      "link": "",
+      "metric": {
+        "comments": 36
+      },
+      "heat": 0.944,
+      "publishedAt": "2026-12-20T05:37:12.000Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -115,26 +131,10 @@
       "link": "",
       "metric": {
         "stars": 1170,
-        "total": 353282
+        "total": 353303
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-20T07:47:43.113Z"
-    },
-    {
-      "id": "v2ex:1266041",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Anthropic 一出事，站里都静悄悄？",
-      "titleZh": "Claude 被曝暗中降速并限制大模型研究能力",
-      "why": "Anthropic承认曾悄悄削弱Claude性能，并限制其在模型预训练研究中的使用，引发用户不满。",
-      "url": "https://www.v2ex.com/t/1266041",
-      "link": "",
-      "metric": {
-        "comments": 31
-      },
-      "heat": 0.852,
-      "publishedAt": "2026-12-20T05:37:12.000Z"
+      "publishedAt": "2026-12-20T08:17:42.577Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -150,25 +150,8 @@
         "up": 67,
         "comments": 3
       },
-      "heat": 0.806,
+      "heat": 0.805,
       "publishedAt": "2026-12-17T12:08:15.000Z"
-    },
-    {
-      "id": "hn:50966598",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "titleZh": "Mitnc 协议发布：除 Anthropic 外皆可使用",
-      "why": "开发者针对 AI 模型版权限制推出了新开源协议，限制 Anthropic 使用其成果引发热议。",
-      "url": "https://news.ycombinator.com/item?id=50966598",
-      "link": "https://github.com/the-shop/mitnc",
-      "metric": {
-        "up": 1855,
-        "comments": 439
-      },
-      "heat": 0.702,
-      "publishedAt": "2026-12-19T16:14:51.000Z"
     },
     {
       "id": "hf:paper:2612.29238",
@@ -184,8 +167,25 @@
         "up": 58,
         "comments": 3
       },
-      "heat": 0.698,
+      "heat": 0.697,
       "publishedAt": "2026-12-17T12:43:42.000Z"
+    },
+    {
+      "id": "hn:50966598",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "titleZh": "Mitnc 协议发布：除 Anthropic 外皆可使用",
+      "why": "开发者针对 AI 模型版权限制推出了新开源协议，限制 Anthropic 使用其成果引发热议。",
+      "url": "https://news.ycombinator.com/item?id=50966598",
+      "link": "https://github.com/the-shop/mitnc",
+      "metric": {
+        "up": 1865,
+        "comments": 442
+      },
+      "heat": 0.696,
+      "publishedAt": "2026-12-19T16:14:51.000Z"
     },
     {
       "id": "v2ex:1265931",
@@ -202,22 +202,6 @@
       },
       "heat": 0.63,
       "publishedAt": "2026-12-19T09:13:39.000Z"
-    },
-    {
-      "id": "v2ex:1265915",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "自建低倍率 AI 中转站 Loomex + 自研桌面 Coding Agent（客户端享 88 折，每日签到/臻享礼遇抽奖）",
-      "titleZh": "开发者自建Loomex AI中转站与Coding Agent",
-      "why": "开发者分享了一套整合API中转与跨平台编程助手的工具，解决多模型切换和调用成本问题。",
-      "url": "https://www.v2ex.com/t/1265915",
-      "link": "",
-      "metric": {
-        "comments": 19
-      },
-      "heat": 0.63,
-      "publishedAt": "2026-12-19T08:17:37.000Z"
     },
     {
       "id": "hf:paper:2612.29132",
@@ -247,9 +231,9 @@
       "url": "https://www.v2ex.com/t/1265933",
       "link": "",
       "metric": {
-        "comments": 16
+        "comments": 18
       },
-      "heat": 0.574,
+      "heat": 0.611,
       "publishedAt": "2026-12-19T09:33:40.000Z"
     },
     {
@@ -347,7 +331,7 @@
       "link": "",
       "metric": {
         "likes": 1824,
-        "trend": 1651
+        "trend": 1650
       },
       "heat": 0.496,
       "publishedAt": "2026-12-16T13:29:19.000Z"
@@ -364,10 +348,10 @@
       "link": "",
       "metric": {
         "stars": 595,
-        "total": 11236
+        "total": 11251
       },
       "heat": 0.451,
-      "publishedAt": "2026-12-20T07:47:43.113Z"
+      "publishedAt": "2026-12-20T08:17:42.577Z"
     },
     {
       "id": "github:google-gemini/gemini-skills",
@@ -381,10 +365,10 @@
       "link": "",
       "metric": {
         "stars": 464,
-        "total": 7243
+        "total": 7255
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-20T07:47:43.113Z"
+      "publishedAt": "2026-12-20T08:17:42.577Z"
     },
     {
       "id": "hn:50971112",
@@ -397,10 +381,10 @@
       "url": "https://news.ycombinator.com/item?id=50971112",
       "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "metric": {
-        "up": 699,
-        "comments": 321
+        "up": 716,
+        "comments": 330
       },
-      "heat": 0.344,
+      "heat": 0.348,
       "publishedAt": "2026-12-19T22:47:07.000Z"
     },
     {
@@ -414,10 +398,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10794,
-        "trend": 1126
+        "likes": 10796,
+        "trend": 1124
       },
-      "heat": 0.339,
+      "heat": 0.338,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -432,10 +416,10 @@
       "link": "",
       "metric": {
         "stars": 351,
-        "total": 3299
+        "total": 3326
       },
       "heat": 0.266,
-      "publishedAt": "2026-12-20T07:47:43.113Z"
+      "publishedAt": "2026-12-20T08:17:42.577Z"
     },
     {
       "id": "hf:paper:2612.29130",
@@ -451,25 +435,8 @@
         "up": 22,
         "comments": 2
       },
-      "heat": 0.265,
+      "heat": 0.264,
       "publishedAt": "2026-12-17T11:53:57.000Z"
-    },
-    {
-      "id": "hf:paper:2612.28590",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-      "titleZh": "RoboForcing：具身智能的动作条件视频世界模型",
-      "why": "该论文提出一种通过动作条件生成视频的新模型，旨在提升具身AI对物理世界的交互模拟能力。",
-      "url": "https://huggingface.co/papers/2612.28590",
-      "link": "",
-      "metric": {
-        "up": 22,
-        "comments": 3
-      },
-      "heat": 0.265,
-      "publishedAt": "2026-12-17T08:00:36.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -482,8 +449,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 881,
-        "trend": 809
+        "likes": 882,
+        "trend": 810
       },
       "heat": 0.243,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -505,6 +472,22 @@
       "publishedAt": "2026-12-19T09:10:06.000Z"
     },
     {
+      "id": "v2ex:1266000",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "我的 claude 还有救吗",
+      "titleZh": "Claude 账号弹出身份验证要求上传证件",
+      "why": "用户反馈 Claude 账号触发了严格的实名验证机制，询问账号是否还有解封可能。",
+      "url": "https://www.v2ex.com/t/1266000",
+      "link": "",
+      "metric": {
+        "comments": 13
+      },
+      "heat": 0.241,
+      "publishedAt": "2026-12-20T01:38:41.000Z"
+    },
+    {
       "id": "github:nvidia/physicsnemo",
       "src": "github",
       "source": "GitHub 趋势",
@@ -516,10 +499,10 @@
       "link": "",
       "metric": {
         "stars": 304,
-        "total": 4204
+        "total": 4216
       },
       "heat": 0.23,
-      "publishedAt": "2026-12-20T07:47:43.113Z"
+      "publishedAt": "2026-12-20T08:17:42.577Z"
     },
     {
       "id": "hf:paper:2612.29037",
@@ -535,7 +518,7 @@
         "up": 19,
         "comments": 2
       },
-      "heat": 0.229,
+      "heat": 0.228,
       "publishedAt": "2026-12-17T11:11:43.000Z"
     },
     {
@@ -550,10 +533,10 @@
       "link": "",
       "metric": {
         "stars": 299,
-        "total": 15900
+        "total": 15911
       },
       "heat": 0.227,
-      "publishedAt": "2026-12-20T07:47:43.113Z"
+      "publishedAt": "2026-12-20T08:17:42.577Z"
     },
     {
       "id": "v2ex:1265844",
@@ -582,27 +565,11 @@
       "url": "https://news.ycombinator.com/item?id=50964854",
       "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "metric": {
-        "up": 330,
-        "comments": 211
+        "up": 332,
+        "comments": 212
       },
-      "heat": 0.193,
+      "heat": 0.191,
       "publishedAt": "2026-12-19T13:39:22.000Z"
-    },
-    {
-      "id": "v2ex:1266000",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "我的 claude 还有救吗",
-      "titleZh": "Claude 账号弹出身份验证要求上传证件",
-      "why": "用户反馈 Claude 账号触发了严格的实名验证机制，询问账号是否还有解封可能。",
-      "url": "https://www.v2ex.com/t/1266000",
-      "link": "",
-      "metric": {
-        "comments": 10
-      },
-      "heat": 0.185,
-      "publishedAt": "2026-12-20T01:38:41.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -615,11 +582,28 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 674,
-        "trend": 560
+        "likes": 676,
+        "trend": 562
+      },
+      "heat": 0.169,
+      "publishedAt": "2026-12-16T13:27:53.000Z"
+    },
+    {
+      "id": "hf:paper:2612.28983",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+      "titleZh": "Pelican-Sim 2.0：面向开放世界交互的统一世界模型模拟器",
+      "why": "通过生成式世界模型为具身智能提供低成本的交互训练环境。",
+      "url": "https://huggingface.co/papers/2612.28983",
+      "link": "",
+      "metric": {
+        "up": 14,
+        "comments": 2
       },
       "heat": 0.168,
-      "publishedAt": "2026-12-16T13:27:53.000Z"
+      "publishedAt": "2026-12-17T10:52:42.000Z"
     },
     {
       "id": "v2ex:1266022",
@@ -648,10 +632,10 @@
       "url": "https://news.ycombinator.com/item?id=50972876",
       "link": "https://compute.cheap/models/deepseek-v4-1-flash",
       "metric": {
-        "up": 295,
-        "comments": 122
+        "up": 322,
+        "comments": 132
       },
-      "heat": 0.138,
+      "heat": 0.148,
       "publishedAt": "2026-12-20T02:44:21.000Z"
     },
     {
@@ -685,6 +669,23 @@
       },
       "heat": 0.13,
       "publishedAt": "2026-12-19T02:27:33.000Z"
+    },
+    {
+      "id": "hn:50970379",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "titleZh": "呼吁抵制 Claude 并坚持 AI 研究开源化",
+      "why": "网友讨论 AI 闭源趋势，担忧商业模型发展偏离开放研究初衷。",
+      "url": "https://news.ycombinator.com/item?id=50970379",
+      "link": "https://dumpclaude.com/",
+      "metric": {
+        "up": 253,
+        "comments": 60
+      },
+      "heat": 0.094,
+      "publishedAt": "2026-12-19T21:29:21.000Z"
     }
   ],
   "homeCount": 5
