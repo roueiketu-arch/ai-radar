@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:17:43.767Z",
+  "updatedAt": "2026-12-20T09:47:44.224Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 47
+      "count": 44
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50965083",
       "link": "https://twitter.com/mark_k/status/2134189805395120497",
       "metric": {
-        "up": 2400,
-        "comments": 809
+        "up": 2423,
+        "comments": 818
       },
       "heat": 1,
       "publishedAt": "2026-12-19T14:06:24.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1266041",
       "link": "",
       "metric": {
-        "comments": 42
+        "comments": 44
       },
       "heat": 1,
       "publishedAt": "2026-12-20T05:37:12.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1319,
-        "total": 5791
+        "total": 5837
       },
       "heat": 1,
-      "publishedAt": "2026-12-20T09:17:43.767Z"
+      "publishedAt": "2026-12-20T09:47:44.224Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,28 +80,11 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4156,
-        "trend": 3333
+        "likes": 4160,
+        "trend": 3334
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "hf:paper:2612.28817",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-      "titleZh": "ARC-AGI-3D：评估AI智能体在3D环境下的任务执行能力",
-      "why": "研究者推出新的3D基准测试，旨在衡量AI在抽象目标下与物理环境的交互能力。",
-      "url": "https://huggingface.co/papers/2612.28817",
-      "link": "",
-      "metric": {
-        "up": 83,
-        "comments": 3
-      },
-      "heat": 0.996,
-      "publishedAt": "2026-12-17T09:40:56.000Z"
     },
     {
       "id": "v2ex:1265956",
@@ -116,7 +99,7 @@
       "metric": {
         "comments": 39
       },
-      "heat": 0.947,
+      "heat": 0.915,
       "publishedAt": "2026-12-19T11:56:02.000Z"
     },
     {
@@ -131,10 +114,10 @@
       "link": "",
       "metric": {
         "stars": 1170,
-        "total": 353340
+        "total": 353362
       },
       "heat": 0.887,
-      "publishedAt": "2026-12-20T09:17:43.767Z"
+      "publishedAt": "2026-12-20T09:47:44.224Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -181,10 +164,10 @@
       "url": "https://news.ycombinator.com/item?id=50966598",
       "link": "https://github.com/the-shop/mitnc",
       "metric": {
-        "up": 1887,
-        "comments": 444
+        "up": 1899,
+        "comments": 447
       },
-      "heat": 0.691,
+      "heat": 0.688,
       "publishedAt": "2026-12-19T16:14:51.000Z"
     },
     {
@@ -203,22 +186,6 @@
       },
       "heat": 0.612,
       "publishedAt": "2026-12-17T11:56:37.000Z"
-    },
-    {
-      "id": "v2ex:1265933",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "astra6.3 是我见过最有人味的模型",
-      "titleZh": "网友评测：Astra 6.3 模型的表现更具“人味”",
-      "why": "用户实测对比了多个模型在阅读文档后的表现，认为 Astra 6.3 的交互体验更出色。",
-      "url": "https://www.v2ex.com/t/1265933",
-      "link": "",
-      "metric": {
-        "comments": 18
-      },
-      "heat": 0.579,
-      "publishedAt": "2026-12-19T09:33:40.000Z"
     },
     {
       "id": "hf:paper:2612.29408",
@@ -255,22 +222,6 @@
       "publishedAt": "2026-12-17T11:26:37.000Z"
     },
     {
-      "id": "v2ex:1266000",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "我的 claude 还有救吗",
-      "titleZh": "Claude 账号弹出身份验证要求上传证件",
-      "why": "用户反馈 Claude 账号触发了严格的实名验证机制，询问账号是否还有解封可能。",
-      "url": "https://www.v2ex.com/t/1266000",
-      "link": "",
-      "metric": {
-        "comments": 14
-      },
-      "heat": 0.509,
-      "publishedAt": "2026-12-20T01:38:41.000Z"
-    },
-    {
       "id": "hf:paper:2612.29005",
       "src": "hf",
       "source": "Hugging Face",
@@ -298,11 +249,27 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1826,
-        "trend": 1651
+        "likes": 1830,
+        "trend": 1655
       },
-      "heat": 0.495,
+      "heat": 0.496,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "v2ex:1266000",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "我的 claude 还有救吗",
+      "titleZh": "Claude 账号弹出身份验证要求上传证件",
+      "why": "用户反馈 Claude 账号触发了严格的实名验证机制，询问账号是否还有解封可能。",
+      "url": "https://www.v2ex.com/t/1266000",
+      "link": "",
+      "metric": {
+        "comments": 14
+      },
+      "heat": 0.492,
+      "publishedAt": "2026-12-20T01:38:41.000Z"
     },
     {
       "id": "v2ex:1265863",
@@ -317,8 +284,24 @@
       "metric": {
         "comments": 28
       },
-      "heat": 0.491,
+      "heat": 0.475,
       "publishedAt": "2026-12-19T02:45:14.000Z"
+    },
+    {
+      "id": "v2ex:1265971",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "在无人关注的角落，Grok 套餐开始有免费的第三方模型额度了",
+      "titleZh": "Grok 订阅套餐新增第三方模型额度",
+      "why": "Grok 在套餐内悄然引入了第三方 AI 模型的使用额度，引发社区关注。",
+      "url": "https://www.v2ex.com/t/1265971",
+      "link": "",
+      "metric": {
+        "comments": 12
+      },
+      "heat": 0.458,
+      "publishedAt": "2026-12-19T13:50:48.000Z"
     },
     {
       "id": "v2ex:1265904",
@@ -333,7 +316,7 @@
       "metric": {
         "comments": 27
       },
-      "heat": 0.474,
+      "heat": 0.458,
       "publishedAt": "2026-12-19T07:02:41.000Z"
     },
     {
@@ -348,10 +331,10 @@
       "link": "",
       "metric": {
         "stars": 595,
-        "total": 11280
+        "total": 11291
       },
       "heat": 0.451,
-      "publishedAt": "2026-12-20T09:17:43.767Z"
+      "publishedAt": "2026-12-20T09:47:44.224Z"
     },
     {
       "id": "hn:50971112",
@@ -364,10 +347,10 @@
       "url": "https://news.ycombinator.com/item?id=50971112",
       "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "metric": {
-        "up": 748,
-        "comments": 347
+        "up": 757,
+        "comments": 356
       },
-      "heat": 0.359,
+      "heat": 0.362,
       "publishedAt": "2026-12-19T22:47:07.000Z"
     },
     {
@@ -382,10 +365,10 @@
       "link": "",
       "metric": {
         "stars": 464,
-        "total": 7280
+        "total": 7290
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-20T09:17:43.767Z"
+      "publishedAt": "2026-12-20T09:47:44.224Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -398,11 +381,27 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10803,
-        "trend": 1120
+        "likes": 10804,
+        "trend": 1118
       },
-      "heat": 0.336,
+      "heat": 0.335,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "v2ex:1265933",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "astra6.3 是我见过最有人味的模型",
+      "titleZh": "网友评测：Astra 6.3 模型的表现更具“人味”",
+      "why": "用户实测对比了多个模型在阅读文档后的表现，认为 Astra 6.3 的交互体验更出色。",
+      "url": "https://www.v2ex.com/t/1265933",
+      "link": "",
+      "metric": {
+        "comments": 19
+      },
+      "heat": 0.322,
+      "publishedAt": "2026-12-19T09:33:40.000Z"
     },
     {
       "id": "v2ex:1265931",
@@ -417,8 +416,25 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.333,
+      "heat": 0.322,
       "publishedAt": "2026-12-19T09:13:39.000Z"
+    },
+    {
+      "id": "hf:paper:2612.29130",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+      "titleZh": "StereoGraft：让视频模型无需训练即可生成立体3D视频",
+      "why": "该方法可将现有视频模型转为立体视频生成器，无需额外训练，受到学术界关注。",
+      "url": "https://huggingface.co/papers/2612.29130",
+      "link": "",
+      "metric": {
+        "up": 23,
+        "comments": 2
+      },
+      "heat": 0.276,
+      "publishedAt": "2026-12-17T11:53:57.000Z"
     },
     {
       "id": "github:google/gnm",
@@ -432,27 +448,10 @@
       "link": "",
       "metric": {
         "stars": 351,
-        "total": 3385
+        "total": 3414
       },
       "heat": 0.266,
-      "publishedAt": "2026-12-20T09:17:43.767Z"
-    },
-    {
-      "id": "hf:paper:2612.29130",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
-      "titleZh": "StereoGraft：让视频模型无需训练即可生成立体3D视频",
-      "why": "该方法可将现有视频模型转为立体视频生成器，无需额外训练，受到学术界关注。",
-      "url": "https://huggingface.co/papers/2612.29130",
-      "link": "",
-      "metric": {
-        "up": 22,
-        "comments": 2
-      },
-      "heat": 0.264,
-      "publishedAt": "2026-12-17T11:53:57.000Z"
+      "publishedAt": "2026-12-20T09:47:44.224Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -465,10 +464,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 890,
-        "trend": 818
+        "likes": 897,
+        "trend": 825
       },
-      "heat": 0.245,
+      "heat": 0.247,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -483,26 +482,10 @@
       "link": "",
       "metric": {
         "stars": 304,
-        "total": 4227
+        "total": 4235
       },
       "heat": 0.23,
-      "publishedAt": "2026-12-20T09:17:43.767Z"
-    },
-    {
-      "id": "v2ex:1265930",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "除了 Claude、开通那个 ai、哪种套餐最划算、用量非常大的情况下",
-      "titleZh": "大模型高频使用场景下，哪种付费套餐最划算？",
-      "why": "用户讨论在Claude等主流模型外，高用量需求下的高性价比API或订阅选择。",
-      "url": "https://www.v2ex.com/t/1265930",
-      "link": "",
-      "metric": {
-        "comments": 13
-      },
-      "heat": 0.228,
-      "publishedAt": "2026-12-19T09:10:06.000Z"
+      "publishedAt": "2026-12-20T09:47:44.224Z"
     },
     {
       "id": "hf:paper:2612.29037",
@@ -533,10 +516,43 @@
       "link": "",
       "metric": {
         "stars": 299,
-        "total": 15943
+        "total": 15961
       },
       "heat": 0.227,
-      "publishedAt": "2026-12-20T09:17:43.767Z"
+      "publishedAt": "2026-12-20T09:47:44.224Z"
+    },
+    {
+      "id": "v2ex:1265930",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "除了 Claude、开通那个 ai、哪种套餐最划算、用量非常大的情况下",
+      "titleZh": "大模型高频使用场景下，哪种付费套餐最划算？",
+      "why": "用户讨论在Claude等主流模型外，高用量需求下的高性价比API或订阅选择。",
+      "url": "https://www.v2ex.com/t/1265930",
+      "link": "",
+      "metric": {
+        "comments": 13
+      },
+      "heat": 0.22,
+      "publishedAt": "2026-12-19T09:10:06.000Z"
+    },
+    {
+      "id": "hn:50964854",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "titleZh": "前员工爆料：OpenAI 与 Anthropic 重发展轻安全",
+      "why": "网友热议 AI 头部公司在激烈的竞争中是否牺牲了模型安全与伦理。",
+      "url": "https://news.ycombinator.com/item?id=50964854",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "metric": {
+        "up": 334,
+        "comments": 216
+      },
+      "heat": 0.189,
+      "publishedAt": "2026-12-19T13:39:22.000Z"
     },
     {
       "id": "v2ex:1265844",
@@ -551,25 +567,8 @@
       "metric": {
         "comments": 11
       },
-      "heat": 0.193,
+      "heat": 0.186,
       "publishedAt": "2026-12-18T22:01:17.000Z"
-    },
-    {
-      "id": "hn:50964854",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "titleZh": "前员工爆料：OpenAI 与 Anthropic 重发展轻安全",
-      "why": "网友热议 AI 头部公司在激烈的竞争中是否牺牲了模型安全与伦理。",
-      "url": "https://news.ycombinator.com/item?id=50964854",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "metric": {
-        "up": 333,
-        "comments": 215
-      },
-      "heat": 0.19,
-      "publishedAt": "2026-12-19T13:39:22.000Z"
     },
     {
       "id": "v2ex:1266052",
@@ -582,9 +581,9 @@
       "url": "https://www.v2ex.com/t/1266052",
       "link": "",
       "metric": {
-        "comments": 10
+        "comments": 11
       },
-      "heat": 0.175,
+      "heat": 0.186,
       "publishedAt": "2026-12-20T07:08:12.000Z"
     },
     {
@@ -598,10 +597,10 @@
       "url": "https://news.ycombinator.com/item?id=50972876",
       "link": "https://compute.cheap/models/deepseek-v4-1-flash",
       "metric": {
-        "up": 373,
-        "comments": 154
+        "up": 386,
+        "comments": 160
       },
-      "heat": 0.169,
+      "heat": 0.174,
       "publishedAt": "2026-12-20T02:44:21.000Z"
     },
     {
@@ -615,8 +614,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 677,
-        "trend": 563
+        "likes": 678,
+        "trend": 564
       },
       "heat": 0.169,
       "publishedAt": "2026-12-16T13:27:53.000Z"
@@ -651,8 +650,25 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.158,
+      "heat": 0.153,
       "publishedAt": "2026-12-20T03:21:38.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 1230,
+        "trend": 483
+      },
+      "heat": 0.145,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "v2ex:1265907",
@@ -667,25 +683,8 @@
       "metric": {
         "comments": 7
       },
-      "heat": 0.123,
+      "heat": 0.119,
       "publishedAt": "2026-12-19T07:15:28.000Z"
-    },
-    {
-      "id": "hn:50970379",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Cancel Claude and Keep AI Research Open",
-      "titleZh": "呼吁抵制 Claude 并坚持 AI 研究开源化",
-      "why": "网友讨论 AI 闭源趋势，担忧商业模型发展偏离开放研究初衷。",
-      "url": "https://news.ycombinator.com/item?id=50970379",
-      "link": "https://dumpclaude.com/",
-      "metric": {
-        "up": 258,
-        "comments": 61
-      },
-      "heat": 0.095,
-      "publishedAt": "2026-12-19T21:29:21.000Z"
     }
   ],
   "homeCount": 5
