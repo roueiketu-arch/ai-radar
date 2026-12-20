@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:17:44.063Z",
+  "updatedAt": "2026-12-20T11:47:43.601Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 40
+      "count": 39
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50965083",
       "link": "https://twitter.com/mark_k/status/2134189805395120497",
       "metric": {
-        "up": 2489,
-        "comments": 843
+        "up": 2518,
+        "comments": 853
       },
       "heat": 1,
       "publishedAt": "2026-12-19T14:06:24.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1266041",
       "link": "",
       "metric": {
-        "comments": 51
+        "comments": 55
       },
       "heat": 1,
       "publishedAt": "2026-12-20T05:37:12.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1368,
-        "total": 5927
+        "total": 5974
       },
       "heat": 1,
-      "publishedAt": "2026-12-20T11:17:44.063Z"
+      "publishedAt": "2026-12-20T11:47:43.601Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4172,
-        "trend": 3340
+        "likes": 4174,
+        "trend": 3342
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,26 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1241,
-        "total": 3498
+        "total": 3530
       },
       "heat": 0.907,
-      "publishedAt": "2026-12-20T11:17:44.063Z"
-    },
-    {
-      "id": "v2ex:1265956",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "大家跑本地模型吗？",
-      "titleZh": "本地运行大模型需要什么配置？",
-      "why": "社区讨论本地部署模型的硬件门槛，特别是针对 Mac M4 Pro 芯片的性能表现。",
-      "url": "https://www.v2ex.com/t/1265956",
-      "link": "",
-      "metric": {
-        "comments": 40
-      },
-      "heat": 0.833,
-      "publishedAt": "2026-12-19T11:56:02.000Z"
+      "publishedAt": "2026-12-20T11:47:43.601Z"
     },
     {
       "id": "hf:paper:2612.29160",
@@ -137,6 +121,22 @@
       "publishedAt": "2026-12-17T12:08:15.000Z"
     },
     {
+      "id": "v2ex:1265956",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "大家跑本地模型吗？",
+      "titleZh": "本地运行大模型需要什么配置？",
+      "why": "社区讨论本地部署模型的硬件门槛，特别是针对 Mac M4 Pro 芯片的性能表现。",
+      "url": "https://www.v2ex.com/t/1265956",
+      "link": "",
+      "metric": {
+        "comments": 40
+      },
+      "heat": 0.786,
+      "publishedAt": "2026-12-19T11:56:02.000Z"
+    },
+    {
       "id": "hf:paper:2612.29238",
       "src": "hf",
       "source": "Hugging Face",
@@ -150,7 +150,7 @@
         "up": 58,
         "comments": 3
       },
-      "heat": 0.695,
+      "heat": 0.694,
       "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
@@ -165,10 +165,10 @@
       "link": "",
       "metric": {
         "stars": 937,
-        "total": 353421
+        "total": 353440
       },
       "heat": 0.685,
-      "publishedAt": "2026-12-20T11:17:44.063Z"
+      "publishedAt": "2026-12-20T11:47:43.601Z"
     },
     {
       "id": "hn:50966598",
@@ -181,10 +181,10 @@
       "url": "https://news.ycombinator.com/item?id=50966598",
       "link": "https://github.com/the-shop/mitnc",
       "metric": {
-        "up": 1936,
-        "comments": 450
+        "up": 1949,
+        "comments": 452
       },
-      "heat": 0.679,
+      "heat": 0.675,
       "publishedAt": "2026-12-19T16:14:51.000Z"
     },
     {
@@ -201,7 +201,7 @@
         "up": 51,
         "comments": 2
       },
-      "heat": 0.611,
+      "heat": 0.61,
       "publishedAt": "2026-12-17T11:56:37.000Z"
     },
     {
@@ -222,23 +222,6 @@
       "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
-      "id": "hf:paper:2612.29072",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "PEAR-Go: Learning to Use Robots Efficiently",
-      "titleZh": "PEAR-Go：一种更高效的机器人控制模型训练方法",
-      "why": "针对机器人控制模型训练成本高的问题，提出新的反馈机制以优化训练效率。",
-      "url": "https://huggingface.co/papers/2612.29072",
-      "link": "",
-      "metric": {
-        "up": 47,
-        "comments": 3
-      },
-      "heat": 0.563,
-      "publishedAt": "2026-12-17T11:26:37.000Z"
-    },
-    {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "src": "hf",
       "source": "Hugging Face",
@@ -249,10 +232,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1844,
-        "trend": 1668
+        "likes": 1849,
+        "trend": 1672
       },
-      "heat": 0.499,
+      "heat": 0.5,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -267,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 660,
-        "total": 40945
+        "total": 40955
       },
       "heat": 0.482,
-      "publishedAt": "2026-12-20T11:17:44.063Z"
+      "publishedAt": "2026-12-20T11:47:43.601Z"
     },
     {
       "id": "github:0x4m4/hexstrike-ai",
@@ -284,10 +267,10 @@
       "link": "",
       "metric": {
         "stars": 632,
-        "total": 16004
+        "total": 16016
       },
       "heat": 0.462,
-      "publishedAt": "2026-12-20T11:17:44.063Z"
+      "publishedAt": "2026-12-20T11:47:43.601Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -301,10 +284,10 @@
       "link": "",
       "metric": {
         "stars": 613,
-        "total": 52403
+        "total": 52415
       },
       "heat": 0.448,
-      "publishedAt": "2026-12-20T11:17:44.063Z"
+      "publishedAt": "2026-12-20T11:47:43.601Z"
     },
     {
       "id": "v2ex:1266000",
@@ -319,8 +302,25 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.439,
+      "heat": 0.414,
       "publishedAt": "2026-12-20T01:38:41.000Z"
+    },
+    {
+      "id": "github:google-gemini/gemini-skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "google-gemini/gemini-skills：Skills for the Gemini API, SDK and model/agent interactions",
+      "titleZh": "Google开源Gemini开发技能库",
+      "why": "该仓库汇总了Gemini API和SDK的实用开发技巧，旨在辅助开发者构建智能Agent。",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "link": "",
+      "metric": {
+        "stars": 564,
+        "total": 7335
+      },
+      "heat": 0.412,
+      "publishedAt": "2026-12-20T11:47:43.601Z"
     },
     {
       "id": "v2ex:1265863",
@@ -335,25 +335,25 @@
       "metric": {
         "comments": 28
       },
-      "heat": 0.424,
+      "heat": 0.4,
       "publishedAt": "2026-12-19T02:45:14.000Z"
     },
     {
-      "id": "github:google-gemini/gemini-skills",
+      "id": "github:fastrepl/anarlog",
       "src": "github",
       "source": "GitHub 趋势",
       "kind": "repo",
-      "title": "google-gemini/gemini-skills：Skills for the Gemini API, SDK and model/agent interactions",
-      "titleZh": "Google开源Gemini开发技能库",
-      "why": "该仓库汇总了Gemini API和SDK的实用开发技巧，旨在辅助开发者构建智能Agent。",
-      "url": "https://github.com/google-gemini/gemini-skills",
+      "title": "fastrepl/anarlog：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "titleZh": "Anarlog：本地优先的开源 AI 会议记事本",
+      "why": "强调隐私保护，使用本地 SQLite 存储，替代在线 AI 笔记工具。",
+      "url": "https://github.com/fastrepl/anarlog",
       "link": "",
       "metric": {
-        "stars": 564,
-        "total": 7324
+        "stars": 532,
+        "total": 11336
       },
-      "heat": 0.412,
-      "publishedAt": "2026-12-20T11:17:44.063Z"
+      "heat": 0.389,
+      "publishedAt": "2026-12-20T11:47:43.601Z"
     },
     {
       "id": "v2ex:1265904",
@@ -368,25 +368,8 @@
       "metric": {
         "comments": 27
       },
-      "heat": 0.409,
+      "heat": 0.386,
       "publishedAt": "2026-12-19T07:02:41.000Z"
-    },
-    {
-      "id": "github:fastrepl/anarlog",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "fastrepl/anarlog：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "titleZh": "Anarlog：本地优先的开源 AI 会议记事本",
-      "why": "强调隐私保护，使用本地 SQLite 存储，替代在线 AI 笔记工具。",
-      "url": "https://github.com/fastrepl/anarlog",
-      "link": "",
-      "metric": {
-        "stars": 532,
-        "total": 11324
-      },
-      "heat": 0.389,
-      "publishedAt": "2026-12-20T11:17:44.063Z"
     },
     {
       "id": "hn:50971112",
@@ -399,8 +382,8 @@
       "url": "https://news.ycombinator.com/item?id=50971112",
       "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "metric": {
-        "up": 797,
-        "comments": 368
+        "up": 810,
+        "comments": 371
       },
       "heat": 0.367,
       "publishedAt": "2026-12-19T22:47:07.000Z"
@@ -416,43 +399,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10817,
-        "trend": 1113
+        "likes": 10822,
+        "trend": 1110
       },
-      "heat": 0.333,
+      "heat": 0.332,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "v2ex:1265933",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "astra6.3 是我见过最有人味的模型",
-      "titleZh": "网友评测：Astra 6.3 模型的表现更具“人味”",
-      "why": "用户实测对比了多个模型在阅读文档后的表现，认为 Astra 6.3 的交互体验更出色。",
-      "url": "https://www.v2ex.com/t/1265933",
-      "link": "",
-      "metric": {
-        "comments": 19
-      },
-      "heat": 0.288,
-      "publishedAt": "2026-12-19T09:33:40.000Z"
-    },
-    {
-      "id": "v2ex:1265931",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "各位明早 GPT 重置了，你蹬完了吗？",
-      "titleZh": "关于 ChatGPT 每月额度重置的讨论",
-      "why": "网友们讨论在每月额度刷新前，如何充分利用剩下的 GPT-4 使用次数。",
-      "url": "https://www.v2ex.com/t/1265931",
-      "link": "",
-      "metric": {
-        "comments": 19
-      },
-      "heat": 0.288,
-      "publishedAt": "2026-12-19T09:13:39.000Z"
     },
     {
       "id": "hf:paper:2612.29130",
@@ -472,6 +423,38 @@
       "publishedAt": "2026-12-17T11:53:57.000Z"
     },
     {
+      "id": "v2ex:1265933",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "astra6.3 是我见过最有人味的模型",
+      "titleZh": "网友评测：Astra 6.3 模型的表现更具“人味”",
+      "why": "用户实测对比了多个模型在阅读文档后的表现，认为 Astra 6.3 的交互体验更出色。",
+      "url": "https://www.v2ex.com/t/1265933",
+      "link": "",
+      "metric": {
+        "comments": 19
+      },
+      "heat": 0.271,
+      "publishedAt": "2026-12-19T09:33:40.000Z"
+    },
+    {
+      "id": "v2ex:1265931",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "各位明早 GPT 重置了，你蹬完了吗？",
+      "titleZh": "关于 ChatGPT 每月额度重置的讨论",
+      "why": "网友们讨论在每月额度刷新前，如何充分利用剩下的 GPT-4 使用次数。",
+      "url": "https://www.v2ex.com/t/1265931",
+      "link": "",
+      "metric": {
+        "comments": 19
+      },
+      "heat": 0.271,
+      "publishedAt": "2026-12-19T09:13:39.000Z"
+    },
+    {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
       "src": "hf",
       "source": "Hugging Face",
@@ -482,10 +465,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 906,
-        "trend": 833
+        "likes": 910,
+        "trend": 836
       },
-      "heat": 0.249,
+      "heat": 0.25,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -500,10 +483,10 @@
       "link": "",
       "metric": {
         "stars": 326,
-        "total": 589
+        "total": 596
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-20T11:17:44.063Z"
+      "publishedAt": "2026-12-20T11:47:43.601Z"
     },
     {
       "id": "github:nvidia/physicsnemo",
@@ -517,10 +500,10 @@
       "link": "",
       "metric": {
         "stars": 326,
-        "total": 4251
+        "total": 4261
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-20T11:17:44.063Z"
+      "publishedAt": "2026-12-20T11:47:43.601Z"
     },
     {
       "id": "hn:50972876",
@@ -533,11 +516,27 @@
       "url": "https://news.ycombinator.com/item?id=50972876",
       "link": "https://compute.cheap/models/deepseek-v4-1-flash",
       "metric": {
-        "up": 436,
-        "comments": 194
+        "up": 444,
+        "comments": 203
       },
-      "heat": 0.197,
+      "heat": 0.201,
       "publishedAt": "2026-12-20T02:44:21.000Z"
+    },
+    {
+      "id": "v2ex:1266069",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
+      "titleZh": "网友反馈 Codex 更新后 GPT 模型表现下滑",
+      "why": "用户讨论模型更新后的知识库截止日期变化及推理能力退化现象。",
+      "url": "https://www.v2ex.com/t/1266069",
+      "link": "",
+      "metric": {
+        "comments": 14
+      },
+      "heat": 0.2,
+      "publishedAt": "2026-12-20T08:48:37.000Z"
     },
     {
       "id": "v2ex:1265930",
@@ -552,7 +551,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.197,
+      "heat": 0.186,
       "publishedAt": "2026-12-19T09:10:06.000Z"
     },
     {
@@ -566,10 +565,10 @@
       "url": "https://news.ycombinator.com/item?id=50964854",
       "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "metric": {
-        "up": 338,
+        "up": 339,
         "comments": 216
       },
-      "heat": 0.184,
+      "heat": 0.183,
       "publishedAt": "2026-12-19T13:39:22.000Z"
     },
     {
@@ -583,27 +582,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 684,
-        "trend": 570
+        "likes": 687,
+        "trend": 572
       },
       "heat": 0.171,
       "publishedAt": "2026-12-16T13:27:53.000Z"
-    },
-    {
-      "id": "v2ex:1266069",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
-      "titleZh": "网友反馈 Codex 更新后 GPT 模型表现下滑",
-      "why": "用户讨论模型更新后的知识库截止日期变化及推理能力退化现象。",
-      "url": "https://www.v2ex.com/t/1266069",
-      "link": "",
-      "metric": {
-        "comments": 11
-      },
-      "heat": 0.167,
-      "publishedAt": "2026-12-20T08:48:37.000Z"
     },
     {
       "id": "v2ex:1265844",
@@ -618,7 +601,7 @@
       "metric": {
         "comments": 11
       },
-      "heat": 0.167,
+      "heat": 0.157,
       "publishedAt": "2026-12-18T22:01:17.000Z"
     },
     {
@@ -634,24 +617,8 @@
       "metric": {
         "comments": 11
       },
-      "heat": 0.167,
+      "heat": 0.157,
       "publishedAt": "2026-12-20T07:08:12.000Z"
-    },
-    {
-      "id": "v2ex:1266022",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 封号已经丧心病狂了",
-      "titleZh": "Claude账号封禁频繁，引发用户讨论风控机制",
-      "why": "用户反馈Claude Pro账号频繁遭遇封禁，讨论其风控逻辑及订阅必要性。",
-      "url": "https://www.v2ex.com/t/1266022",
-      "link": "",
-      "metric": {
-        "comments": 10
-      },
-      "heat": 0.152,
-      "publishedAt": "2026-12-20T03:21:38.000Z"
     },
     {
       "id": "github:antirez/ds4",
@@ -665,10 +632,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 24941
+        "total": 24946
       },
       "heat": 0.148,
-      "publishedAt": "2026-12-20T11:17:44.063Z"
+      "publishedAt": "2026-12-20T11:47:43.601Z"
     },
     {
       "id": "hf:paper:2612.29360",
@@ -686,6 +653,39 @@
       },
       "heat": 0.144,
       "publishedAt": "2026-12-17T13:41:32.000Z"
+    },
+    {
+      "id": "v2ex:1266022",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude 封号已经丧心病狂了",
+      "titleZh": "Claude账号封禁频繁，引发用户讨论风控机制",
+      "why": "用户反馈Claude Pro账号频繁遭遇封禁，讨论其风控逻辑及订阅必要性。",
+      "url": "https://www.v2ex.com/t/1266022",
+      "link": "",
+      "metric": {
+        "comments": 10
+      },
+      "heat": 0.143,
+      "publishedAt": "2026-12-20T03:21:38.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频模型",
+      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 1233,
+        "trend": 476
+      },
+      "heat": 0.142,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     }
   ],
   "homeCount": 5
