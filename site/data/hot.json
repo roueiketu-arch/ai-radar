@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-20T15:17:46.387Z",
+  "updatedAt": "2026-12-20T15:47:44.881Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 14
+      "count": 15
     },
     "v2ex": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=50966598",
       "link": "https://github.com/the-shop/mitnc",
       "metric": {
-        "up": 2014,
+        "up": 2022,
         "comments": 480
       },
       "heat": 1,
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1266041",
       "link": "",
       "metric": {
-        "comments": 59
+        "comments": 60
       },
       "heat": 1,
       "publishedAt": "2026-12-20T05:37:12.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1368,
-        "total": 6273
+        "total": 6308
       },
       "heat": 1,
-      "publishedAt": "2026-12-20T15:17:46.387Z"
+      "publishedAt": "2026-12-20T15:47:44.881Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4222,
-        "trend": 3375
+        "likes": 4224,
+        "trend": 3376
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1241,
-        "total": 3715
+        "total": 3738
       },
       "heat": 0.907,
-      "publishedAt": "2026-12-20T15:17:46.387Z"
+      "publishedAt": "2026-12-20T15:47:44.881Z"
     },
     {
       "id": "hn:50971112",
@@ -114,10 +114,10 @@
       "url": "https://news.ycombinator.com/item?id=50971112",
       "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "metric": {
-        "up": 880,
-        "comments": 401
+        "up": 886,
+        "comments": 404
       },
-      "heat": 0.566,
+      "heat": 0.568,
       "publishedAt": "2026-12-19T22:47:07.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1882,
-        "trend": 1702
+        "likes": 1885,
+        "trend": 1705
       },
-      "heat": 0.504,
+      "heat": 0.505,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -149,10 +149,10 @@
       "link": "",
       "metric": {
         "stars": 613,
-        "total": 52532
+        "total": 52542
       },
       "heat": 0.448,
-      "publishedAt": "2026-12-20T15:17:46.387Z"
+      "publishedAt": "2026-12-20T15:47:44.881Z"
     },
     {
       "id": "v2ex:1266069",
@@ -167,8 +167,41 @@
       "metric": {
         "comments": 18
       },
-      "heat": 0.446,
+      "heat": 0.44,
       "publishedAt": "2026-12-20T08:48:37.000Z"
+    },
+    {
+      "id": "hn:50976255",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Block Anthropic traffic from your websites",
+      "titleZh": "网页开发者呼吁封锁 Anthropic 的爬虫流量",
+      "why": "网站所有者担心 AI 抓取数据侵权，讨论如何通过设置禁止 Anthropic 访问网页。",
+      "url": "https://news.ycombinator.com/item?id=50976255",
+      "link": "https://github.com/LEXUGE/robotic",
+      "metric": {
+        "up": 662,
+        "comments": 305
+      },
+      "heat": 0.427,
+      "publishedAt": "2026-12-20T12:37:23.000Z"
+    },
+    {
+      "id": "v2ex:1266000",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "我的 claude 还有救吗",
+      "titleZh": "Claude 账号弹出身份验证要求上传证件",
+      "why": "用户反馈 Claude 账号触发了严格的实名验证机制，询问账号是否还有解封可能。",
+      "url": "https://www.v2ex.com/t/1266000",
+      "link": "",
+      "metric": {
+        "comments": 15
+      },
+      "heat": 0.4,
+      "publishedAt": "2026-12-20T01:38:41.000Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -182,10 +215,10 @@
       "link": "",
       "metric": {
         "stars": 532,
-        "total": 11430
+        "total": 11450
       },
       "heat": 0.389,
-      "publishedAt": "2026-12-20T15:17:46.387Z"
+      "publishedAt": "2026-12-20T15:47:44.881Z"
     },
     {
       "id": "v2ex:1265863",
@@ -200,25 +233,8 @@
       "metric": {
         "comments": 28
       },
-      "heat": 0.378,
+      "heat": 0.373,
       "publishedAt": "2026-12-19T02:45:14.000Z"
-    },
-    {
-      "id": "hn:50976255",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Block Anthropic traffic from your websites",
-      "titleZh": "网页开发者呼吁封锁 Anthropic 的爬虫流量",
-      "why": "网站所有者担心 AI 抓取数据侵权，讨论如何通过设置禁止 Anthropic 访问网页。",
-      "url": "https://news.ycombinator.com/item?id=50976255",
-      "link": "https://github.com/LEXUGE/robotic",
-      "metric": {
-        "up": 564,
-        "comments": 267
-      },
-      "heat": 0.369,
-      "publishedAt": "2026-12-20T12:37:23.000Z"
     },
     {
       "id": "v2ex:1265904",
@@ -233,7 +249,7 @@
       "metric": {
         "comments": 27
       },
-      "heat": 0.365,
+      "heat": 0.36,
       "publishedAt": "2026-12-19T07:02:41.000Z"
     },
     {
@@ -242,15 +258,15 @@
       "source": "Hugging Face",
       "kind": "model",
       "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问Qwen4-35B-A3B模型发布",
-      "why": "高性能开源模型，凭借强大能力在社区获得大量关注。",
+      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
+      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10854,
-        "trend": 1093
+        "likes": 10855,
+        "trend": 1084
       },
-      "heat": 0.324,
+      "heat": 0.321,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -267,7 +283,7 @@
         "up": 461,
         "comments": 216
       },
-      "heat": 0.3,
+      "heat": 0.299,
       "publishedAt": "2026-12-20T02:44:21.000Z"
     },
     {
@@ -281,10 +297,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 952,
-        "trend": 874
+        "likes": 958,
+        "trend": 879
       },
-      "heat": 0.259,
+      "heat": 0.26,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -300,7 +316,7 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.257,
+      "heat": 0.253,
       "publishedAt": "2026-12-19T09:33:40.000Z"
     },
     {
@@ -316,7 +332,7 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.257,
+      "heat": 0.253,
       "publishedAt": "2026-12-19T09:13:39.000Z"
     },
     {
@@ -331,26 +347,10 @@
       "link": "",
       "metric": {
         "stars": 326,
-        "total": 648
+        "total": 654
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-20T15:17:46.387Z"
-    },
-    {
-      "id": "v2ex:1266000",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "我的 claude 还有救吗",
-      "titleZh": "Claude 账号弹出身份验证要求上传证件",
-      "why": "用户反馈 Claude 账号触发了严格的实名验证机制，询问账号是否还有解封可能。",
-      "url": "https://www.v2ex.com/t/1266000",
-      "link": "",
-      "metric": {
-        "comments": 15
-      },
-      "heat": 0.203,
-      "publishedAt": "2026-12-20T01:38:41.000Z"
+      "publishedAt": "2026-12-20T15:47:44.881Z"
     },
     {
       "id": "v2ex:1266022",
@@ -365,7 +365,7 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.189,
+      "heat": 0.187,
       "publishedAt": "2026-12-20T03:21:38.000Z"
     },
     {
@@ -381,7 +381,7 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.189,
+      "heat": 0.187,
       "publishedAt": "2026-12-20T07:08:12.000Z"
     },
     {
@@ -395,11 +395,28 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 696,
-        "trend": 580
+        "likes": 697,
+        "trend": 581
       },
       "heat": 0.172,
       "publishedAt": "2026-12-16T13:27:53.000Z"
+    },
+    {
+      "id": "github:antirez/ds4",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "antirez/ds4：DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "titleZh": "DeepSeek 4 本地推理引擎发布，支持多硬件加速",
+      "why": "Redis作者发布的工具，支持在本地环境下高效运行DeepSeek 4模型。",
+      "url": "https://github.com/antirez/ds4",
+      "link": "",
+      "metric": {
+        "stars": 202,
+        "total": 24977
+      },
+      "heat": 0.148,
+      "publishedAt": "2026-12-20T15:47:44.881Z"
     },
     {
       "id": "v2ex:1265844",
@@ -414,25 +431,8 @@
       "metric": {
         "comments": 11
       },
-      "heat": 0.149,
+      "heat": 0.147,
       "publishedAt": "2026-12-18T22:01:17.000Z"
-    },
-    {
-      "id": "github:antirez/ds4",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "antirez/ds4：DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "titleZh": "DeepSeek 4 本地推理引擎发布，支持多硬件加速",
-      "why": "Redis作者发布的工具，支持在本地环境下高效运行DeepSeek 4模型。",
-      "url": "https://github.com/antirez/ds4",
-      "link": "",
-      "metric": {
-        "stars": 202,
-        "total": 24975
-      },
-      "heat": 0.148,
-      "publishedAt": "2026-12-20T15:17:46.387Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -440,15 +440,15 @@
       "source": "Hugging Face",
       "kind": "model",
       "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频模型",
-      "why": "新推出的文本生成音频模型，具备快速响应的特性。",
+      "titleZh": "ACE-Music-V1-Flash 音频生成模型",
+      "why": "该模型支持快速文本生成音频，在社区获得大量关注与下载。",
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1240,
-        "trend": 469
+        "likes": 1241,
+        "trend": 463
       },
-      "heat": 0.139,
+      "heat": 0.137,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -462,8 +462,8 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 583,
-        "trend": 456
+        "likes": 584,
+        "trend": 457
       },
       "heat": 0.135,
       "publishedAt": "2026-12-14T20:22:01.000Z"
@@ -497,10 +497,10 @@
       "link": "",
       "metric": {
         "stars": 180,
-        "total": 22904
+        "total": 22907
       },
       "heat": 0.132,
-      "publishedAt": "2026-12-20T15:17:46.387Z"
+      "publishedAt": "2026-12-20T15:47:44.881Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -513,10 +513,10 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 599,
-        "trend": 437
+        "likes": 600,
+        "trend": 438
       },
-      "heat": 0.129,
+      "heat": 0.13,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -532,7 +532,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.122,
+      "heat": 0.12,
       "publishedAt": "2026-12-20T06:58:50.000Z"
     },
     {
@@ -541,13 +541,13 @@
       "source": "Hugging Face",
       "kind": "model",
       "title": "Lightricks/LTX-2.5（image-to-video）",
-      "titleZh": "LTX-2.5 视频生成模型爆火",
-      "why": "近期 Hugging Face 上最热门的视频生成模型，下载量极高。",
+      "titleZh": "视频生成模型 LTX-2.5 备受关注",
+      "why": "作为高质量的图生视频模型，凭借出色的生成效果在社区迅速走红。",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16443,
-        "trend": 369
+        "likes": 16445,
+        "trend": 368
       },
       "heat": 0.109,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -563,10 +563,26 @@
       "url": "https://www.v2ex.com/t/1266105",
       "link": "",
       "metric": {
+        "comments": 8
+      },
+      "heat": 0.107,
+      "publishedAt": "2026-12-20T13:57:45.000Z"
+    },
+    {
+      "id": "v2ex:1266097",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "大家注意下，GPT 重置后，大面积出现降智",
+      "titleZh": "ChatGPT出现“降智”现象，用户反馈模型路由异常",
+      "why": "用户反馈GPT模型频繁被降级至较弱版本，引发社区对模型智能水平的担忧。",
+      "url": "https://www.v2ex.com/t/1266097",
+      "link": "",
+      "metric": {
         "comments": 7
       },
-      "heat": 0.095,
-      "publishedAt": "2026-12-20T13:57:45.000Z"
+      "heat": 0.093,
+      "publishedAt": "2026-12-20T13:08:33.000Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -579,10 +595,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 318,
-        "trend": 281
+        "likes": 322,
+        "trend": 285
       },
-      "heat": 0.083,
+      "heat": 0.084,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -613,10 +629,10 @@
       "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
       "link": "",
       "metric": {
-        "likes": 397,
-        "trend": 258
+        "likes": 398,
+        "trend": 259
       },
-      "heat": 0.076,
+      "heat": 0.077,
       "publishedAt": "2026-12-04T15:21:18.000Z"
     },
     {
@@ -631,26 +647,10 @@
       "link": "",
       "metric": {
         "stars": 94,
-        "total": 23192
+        "total": 23199
       },
       "heat": 0.069,
-      "publishedAt": "2026-12-20T15:17:46.387Z"
-    },
-    {
-      "id": "v2ex:1266097",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "大家注意下，GPT 重置后，大面积出现降智",
-      "titleZh": "ChatGPT出现“降智”现象，用户反馈模型路由异常",
-      "why": "用户反馈GPT模型频繁被降级至较弱版本，引发社区对模型智能水平的担忧。",
-      "url": "https://www.v2ex.com/t/1266097",
-      "link": "",
-      "metric": {
-        "comments": 5
-      },
-      "heat": 0.068,
-      "publishedAt": "2026-12-20T13:08:33.000Z"
+      "publishedAt": "2026-12-20T15:47:44.881Z"
     },
     {
       "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
@@ -664,7 +664,7 @@
       "link": "",
       "metric": {
         "likes": 674,
-        "trend": 227
+        "trend": 226
       },
       "heat": 0.067,
       "publishedAt": "2026-12-10T13:37:26.000Z"
