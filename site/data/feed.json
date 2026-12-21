@@ -16,6 +16,21 @@
       "dd": 1
     },
     {
+      "id": "claude-release-notes:December 21, 2026:ae687304cfdb",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude Admin API 新增查看学院课程进度功能",
+      "summary": "Claude Enterprise 组织现可通过 Admin API 查询成员参加 Claude Academy 课程的情况及完成进度。企业管理员需使用具备 read:academy 权限的 API Key 即可调用。此功能不适用于已启用 HIPAA 合规性配置的组织。",
+      "originalTitle": "Claude Academy enrollments in the Admin API",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "importance": 2,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "openai-news:161319e6b534",
       "source": "openai-news",
       "sourceName": "OpenAI News",
@@ -5043,9 +5058,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-21T14:17:44.771Z",
+  "updatedAt": "2026-12-21T16:47:43.523Z",
   "schema": 2,
   "since": "2026-10-22T16:00:00.000Z",
   "days": 60,
-  "total": 1053
+  "total": 1054
 }
