@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T14:48:01.161Z",
+  "updatedAt": "2026-12-21T15:17:44.904Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 18
+      "count": 19
     },
     "v2ex": {
       "ok": true,
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1919,
-        "total": 8161
+        "total": 8218
       },
       "heat": 1,
-      "publishedAt": "2026-12-21T14:48:01.161Z"
+      "publishedAt": "2026-12-21T15:17:44.904Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4448,
-        "trend": 2530
+        "likes": 4458,
+        "trend": 2444
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 1826,
-        "total": 5843
+        "total": 5919
       },
       "heat": 0.952,
-      "publishedAt": "2026-12-21T14:48:01.161Z"
+      "publishedAt": "2026-12-21T15:17:44.904Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -97,10 +97,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2110,
-        "trend": 1874
+        "likes": 2113,
+        "trend": 1877
       },
-      "heat": 0.741,
+      "heat": 0.768,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -130,10 +130,10 @@
       "url": "https://news.ycombinator.com/item?id=50988103",
       "link": "https://twitter.com/arthurmensch/status/2134902728568774739",
       "metric": {
-        "up": 799,
-        "comments": 328
+        "up": 865,
+        "comments": 356
       },
-      "heat": 0.45,
+      "heat": 0.483,
       "publishedAt": "2026-12-21T09:32:34.000Z"
     },
     {
@@ -147,10 +147,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1230,
-        "trend": 1094
+        "likes": 1233,
+        "trend": 1097
       },
-      "heat": 0.432,
+      "heat": 0.449,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -165,27 +165,27 @@
       "link": "",
       "metric": {
         "stars": 791,
-        "total": 12238
+        "total": 12268
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-21T14:48:01.161Z"
+      "publishedAt": "2026-12-21T15:17:44.904Z"
     },
     {
-      "id": "hn:50980867",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "titleZh": "Gemini用户聊天记录标题存在泄露风险",
-      "why": "开发者发现可通过接口获取他人的Gemini聊天记录标题，引发隐私担忧。",
-      "url": "https://news.ycombinator.com/item?id=50980867",
-      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
+      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
       "metric": {
-        "up": 822,
-        "comments": 224
+        "likes": 11026,
+        "trend": 971
       },
-      "heat": 0.393,
-      "publishedAt": "2026-12-20T19:52:05.000Z"
+      "heat": 0.397,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -199,27 +199,27 @@
       "link": "",
       "metric": {
         "stars": 752,
-        "total": 53296
+        "total": 53326
       },
       "heat": 0.392,
-      "publishedAt": "2026-12-21T14:48:01.161Z"
+      "publishedAt": "2026-12-21T15:17:44.904Z"
     },
     {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
-      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
+      "id": "hn:50980867",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "titleZh": "Gemini用户聊天记录标题存在泄露风险",
+      "why": "开发者发现可通过接口获取他人的Gemini聊天记录标题，引发隐私担忧。",
+      "url": "https://news.ycombinator.com/item?id=50980867",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "metric": {
-        "likes": 11023,
-        "trend": 980
+        "up": 826,
+        "comments": 226
       },
-      "heat": 0.387,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
+      "heat": 0.391,
+      "publishedAt": "2026-12-20T19:52:05.000Z"
     },
     {
       "id": "github:nvidia/garak",
@@ -233,10 +233,10 @@
       "link": "",
       "metric": {
         "stars": 647,
-        "total": 11406
+        "total": 11455
       },
       "heat": 0.337,
-      "publishedAt": "2026-12-21T14:48:01.161Z"
+      "publishedAt": "2026-12-21T15:17:44.904Z"
     },
     {
       "id": "github:affaan-m/ecc",
@@ -250,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 630,
-        "total": 326076
+        "total": 326091
       },
       "heat": 0.328,
-      "publishedAt": "2026-12-21T14:48:01.161Z"
+      "publishedAt": "2026-12-21T15:17:44.904Z"
     },
     {
       "id": "hn:50983734",
@@ -266,10 +266,10 @@
       "url": "https://news.ycombinator.com/item?id=50983734",
       "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
       "metric": {
-        "up": 548,
+        "up": 551,
         "comments": 248
       },
-      "heat": 0.323,
+      "heat": 0.32,
       "publishedAt": "2026-12-21T00:50:08.000Z"
     },
     {
@@ -283,45 +283,11 @@
       "url": "https://news.ycombinator.com/item?id=50983657",
       "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "metric": {
-        "up": 582,
+        "up": 584,
         "comments": 212
       },
-      "heat": 0.311,
+      "heat": 0.309,
       "publishedAt": "2026-12-21T00:41:17.000Z"
-    },
-    {
-      "id": "hn:50984048",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "titleZh": "Anthropic宣布限制Claude用于预训练新AI模型",
-      "why": "社区讨论此举对AI生态建设及模型数据版权的影响",
-      "url": "https://news.ycombinator.com/item?id=50984048",
-      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "metric": {
-        "up": 555,
-        "comments": 125
-      },
-      "heat": 0.249,
-      "publishedAt": "2026-12-21T01:30:52.000Z"
-    },
-    {
-      "id": "github:hiveforensics-ai/knolo-core",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "HiveForensics-AI/knolo-core：The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "titleZh": "Knolo Core：让AI智能体之间共享知识的框架",
-      "why": "一套创新的知识共享框架，允许智能体通过MCP协议本地化、确定性地共享知识，无需向量数据库。",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "link": "",
-      "metric": {
-        "stars": 471,
-        "total": 1086
-      },
-      "heat": 0.245,
-      "publishedAt": "2026-12-21T14:48:01.161Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -337,8 +303,42 @@
         "likes": 775,
         "trend": 616
       },
-      "heat": 0.243,
+      "heat": 0.252,
       "publishedAt": "2026-12-16T13:27:53.000Z"
+    },
+    {
+      "id": "hn:50984048",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "titleZh": "Anthropic宣布限制Claude用于预训练新AI模型",
+      "why": "社区讨论此举对AI生态建设及模型数据版权的影响",
+      "url": "https://news.ycombinator.com/item?id=50984048",
+      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "metric": {
+        "up": 556,
+        "comments": 125
+      },
+      "heat": 0.247,
+      "publishedAt": "2026-12-21T01:30:52.000Z"
+    },
+    {
+      "id": "github:hiveforensics-ai/knolo-core",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "HiveForensics-AI/knolo-core：The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "titleZh": "Knolo Core：让AI智能体之间共享知识的框架",
+      "why": "一套创新的知识共享框架，允许智能体通过MCP协议本地化、确定性地共享知识，无需向量数据库。",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "link": "",
+      "metric": {
+        "stars": 471,
+        "total": 1091
+      },
+      "heat": 0.245,
+      "publishedAt": "2026-12-21T15:17:44.904Z"
     },
     {
       "id": "github:mengto/skills",
@@ -352,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 462,
-        "total": 12047
+        "total": 12066
       },
       "heat": 0.241,
-      "publishedAt": "2026-12-21T14:48:01.161Z"
+      "publishedAt": "2026-12-21T15:17:44.904Z"
     },
     {
       "id": "github:1jehuang/jcode",
@@ -369,44 +369,10 @@
       "link": "",
       "metric": {
         "stars": 454,
-        "total": 23321
+        "total": 23332
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-21T14:48:01.161Z"
-    },
-    {
-      "id": "hn:50984235",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-      "titleZh": "安永调研：58%的员工认为核对AI输出比自己做更费力",
-      "why": "研究指出AI代理生成的任务准确性存疑，员工在验证和修正上花费了大量精力。",
-      "url": "https://news.ycombinator.com/item?id=50984235",
-      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "metric": {
-        "up": 303,
-        "comments": 190
-      },
-      "heat": 0.211,
-      "publishedAt": "2026-12-21T01:58:31.000Z"
-    },
-    {
-      "id": "hf:model:apple/FLiTo",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "apple/FLiTo（image-to-3d）",
-      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
-      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
-      "url": "https://huggingface.co/apple/FLiTo",
-      "link": "",
-      "metric": {
-        "likes": 686,
-        "trend": 526
-      },
-      "heat": 0.208,
-      "publishedAt": "2026-12-14T20:22:01.000Z"
+      "publishedAt": "2026-12-21T15:17:44.904Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -419,11 +385,62 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 613,
-        "trend": 520
+        "likes": 623,
+        "trend": 529
       },
-      "heat": 0.206,
+      "heat": 0.216,
       "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "hf:model:apple/FLiTo",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "apple/FLiTo（image-to-3d）",
+      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
+      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
+      "url": "https://huggingface.co/apple/FLiTo",
+      "link": "",
+      "metric": {
+        "likes": 687,
+        "trend": 527
+      },
+      "heat": 0.216,
+      "publishedAt": "2026-12-14T20:22:01.000Z"
+    },
+    {
+      "id": "hn:50984235",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+      "titleZh": "安永调研：58%的员工认为核对AI输出比自己做更费力",
+      "why": "研究指出AI代理生成的任务准确性存疑，员工在验证和修正上花费了大量精力。",
+      "url": "https://news.ycombinator.com/item?id=50984235",
+      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "metric": {
+        "up": 304,
+        "comments": 191
+      },
+      "heat": 0.21,
+      "publishedAt": "2026-12-21T01:58:31.000Z"
+    },
+    {
+      "id": "hf:model:LoyalAI/loyal-6gb",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "LoyalAI/loyal-6gb（text-generation）",
+      "titleZh": "LoyalAI推出loyal-6gb文本生成模型",
+      "why": "该模型在Hugging Face上近期热度较高，被用户广泛用于文本生成任务。",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "link": "",
+      "metric": {
+        "likes": 683,
+        "trend": 498
+      },
+      "heat": 0.204,
+      "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
       "id": "v2ex:1266052",
@@ -442,21 +459,21 @@
       "publishedAt": "2026-12-20T07:08:12.000Z"
     },
     {
-      "id": "hf:model:LoyalAI/loyal-6gb",
+      "id": "hf:model:Lightricks/LTX-2.5",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "LoyalAI/loyal-6gb（text-generation）",
-      "titleZh": "LoyalAI推出loyal-6gb文本生成模型",
-      "why": "该模型在Hugging Face上近期热度较高，被用户广泛用于文本生成任务。",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "title": "Lightricks/LTX-2.5（image-to-video）",
+      "titleZh": "视频生成模型 LTX-2.5 备受关注",
+      "why": "作为高质量的图生视频模型，凭借出色的生成效果在社区迅速走红。",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 680,
-        "trend": 495
+        "likes": 16600,
+        "trend": 386
       },
-      "heat": 0.196,
-      "publishedAt": "2026-12-16T02:51:33.000Z"
+      "heat": 0.158,
+      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "github:hkuds/vibe-trading",
@@ -470,27 +487,10 @@
       "link": "",
       "metric": {
         "stars": 302,
-        "total": 41388
+        "total": 41414
       },
       "heat": 0.157,
-      "publishedAt": "2026-12-21T14:48:01.161Z"
-    },
-    {
-      "id": "hf:model:Lightricks/LTX-2.5",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Lightricks/LTX-2.5（image-to-video）",
-      "titleZh": "视频生成模型 LTX-2.5 备受关注",
-      "why": "作为高质量的图生视频模型，凭借出色的生成效果在社区迅速走红。",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "link": "",
-      "metric": {
-        "likes": 16596,
-        "trend": 384
-      },
-      "heat": 0.152,
-      "publishedAt": "2026-07-23T07:55:24.000Z"
+      "publishedAt": "2026-12-21T15:17:44.904Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -504,10 +504,27 @@
       "link": "",
       "metric": {
         "likes": 1299,
-        "trend": 383
+        "trend": 380
       },
-      "heat": 0.151,
+      "heat": 0.155,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hn:50990681",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "OpenAI Voyager announced",
+      "titleZh": "OpenAI Voyager 发布",
+      "why": "大家在讨论 OpenAI Voyager 的最新发布及其功能特性。",
+      "url": "https://news.ycombinator.com/item?id=50990681",
+      "link": "https://openai.com/index/voyager/",
+      "metric": {
+        "up": 189,
+        "comments": 150
+      },
+      "heat": 0.15,
+      "publishedAt": "2026-12-21T13:58:01.000Z"
     },
     {
       "id": "hn:50984921",
@@ -520,10 +537,10 @@
       "url": "https://news.ycombinator.com/item?id=50984921",
       "link": "https://twitter.com/macintogdev/status/2134722652149358923",
       "metric": {
-        "up": 292,
+        "up": 294,
         "comments": 95
       },
-      "heat": 0.149,
+      "heat": 0.148,
       "publishedAt": "2026-12-21T03:09:08.000Z"
     },
     {
@@ -553,7 +570,7 @@
       "url": "https://news.ycombinator.com/item?id=50984133",
       "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
       "metric": {
-        "up": 184,
+        "up": 186,
         "comments": 122
       },
       "heat": 0.132,
@@ -573,8 +590,25 @@
         "likes": 474,
         "trend": 286
       },
-      "heat": 0.113,
+      "heat": 0.117,
       "publishedAt": "2026-12-11T07:23:18.000Z"
+    },
+    {
+      "id": "hf:model:Sandflow/dust-research-v1-9b",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Sandflow/dust-research-v1-9b（image-text-to-text）",
+      "titleZh": "多模态研究模型 Sandflow/dust-research-v1-9b 发布",
+      "why": "该模型在 Hugging Face 社区热度较高，是一个支持图文处理的研究型模型。",
+      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+      "link": "",
+      "metric": {
+        "likes": 443,
+        "trend": 277
+      },
+      "heat": 0.113,
+      "publishedAt": "2026-12-04T15:21:18.000Z"
     },
     {
       "id": "v2ex:1266049",
@@ -593,23 +627,6 @@
       "publishedAt": "2026-12-20T06:58:50.000Z"
     },
     {
-      "id": "hf:model:Sandflow/dust-research-v1-9b",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Sandflow/dust-research-v1-9b（image-text-to-text）",
-      "titleZh": "多模态研究模型 Sandflow/dust-research-v1-9b 发布",
-      "why": "该模型在 Hugging Face 社区热度较高，是一个支持图文处理的研究型模型。",
-      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
-      "link": "",
-      "metric": {
-        "likes": 441,
-        "trend": 275
-      },
-      "heat": 0.109,
-      "publishedAt": "2026-12-04T15:21:18.000Z"
-    },
-    {
       "id": "hf:model:nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
       "src": "hf",
       "source": "Hugging Face",
@@ -623,7 +640,7 @@
         "likes": 455,
         "trend": 235
       },
-      "heat": 0.093,
+      "heat": 0.096,
       "publishedAt": "2026-11-12T12:51:49.000Z"
     },
     {
@@ -640,25 +657,8 @@
         "likes": 347,
         "trend": 228
       },
-      "heat": 0.09,
+      "heat": 0.093,
       "publishedAt": "2026-12-17T10:34:34.000Z"
-    },
-    {
-      "id": "hn:50990681",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "OpenAI Voyager announced",
-      "titleZh": "OpenAI Voyager 发布",
-      "why": "大家在讨论 OpenAI Voyager 的最新发布及其功能特性。",
-      "url": "https://news.ycombinator.com/item?id=50990681",
-      "link": "https://openai.com/index/voyager/",
-      "metric": {
-        "up": 119,
-        "comments": 79
-      },
-      "heat": 0.086,
-      "publishedAt": "2026-12-21T13:58:01.000Z"
     },
     {
       "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
@@ -674,7 +674,7 @@
         "likes": 714,
         "trend": 217
       },
-      "heat": 0.086,
+      "heat": 0.089,
       "publishedAt": "2026-12-10T13:37:26.000Z"
     },
     {
@@ -691,7 +691,7 @@
         "up": 88,
         "comments": 92
       },
-      "heat": 0.084,
+      "heat": 0.083,
       "publishedAt": "2026-12-20T17:35:58.000Z"
     }
   ],
