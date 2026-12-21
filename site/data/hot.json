@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T08:47:41.455Z",
+  "updatedAt": "2026-12-21T09:17:43.050Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 27
+      "count": 26
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50976255",
       "link": "https://github.com/LEXUGE/robotic",
       "metric": {
-        "up": 1542,
-        "comments": 619
+        "up": 1545,
+        "comments": 623
       },
       "heat": 1,
       "publishedAt": "2026-12-20T12:37:23.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1266229",
       "link": "",
       "metric": {
-        "comments": 134
+        "comments": 141
       },
       "heat": 1,
       "publishedAt": "2026-12-21T03:07:15.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1369,
-        "total": 7616
+        "total": 7670
       },
       "heat": 1,
-      "publishedAt": "2026-12-21T08:47:41.455Z"
+      "publishedAt": "2026-12-21T09:17:43.050Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4387,
-        "trend": 3478
+        "likes": 4393,
+        "trend": 3485
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,26 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1240,
-        "total": 4975
+        "total": 5030
       },
       "heat": 0.906,
-      "publishedAt": "2026-12-21T08:47:41.455Z"
-    },
-    {
-      "id": "v2ex:1266069",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
-      "titleZh": "网友反馈 Codex 更新后 GPT 模型表现下滑",
-      "why": "用户讨论模型更新后的知识库截止日期变化及推理能力退化现象。",
-      "url": "https://www.v2ex.com/t/1266069",
-      "link": "",
-      "metric": {
-        "comments": 68
-      },
-      "heat": 0.557,
-      "publishedAt": "2026-12-20T08:48:37.000Z"
+      "publishedAt": "2026-12-21T09:17:43.050Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -130,10 +114,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2053,
-        "trend": 1821
+        "likes": 2057,
+        "trend": 1824
       },
-      "heat": 0.524,
+      "heat": 0.523,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -149,7 +133,7 @@
       "metric": {
         "comments": 78
       },
-      "heat": 0.523,
+      "heat": 0.5,
       "publishedAt": "2026-12-20T05:37:12.000Z"
     },
     {
@@ -164,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 613,
-        "total": 53068
+        "total": 53083
       },
       "heat": 0.448,
-      "publishedAt": "2026-12-21T08:47:41.455Z"
+      "publishedAt": "2026-12-21T09:17:43.050Z"
     },
     {
       "id": "hn:50980867",
@@ -180,10 +164,10 @@
       "url": "https://news.ycombinator.com/item?id=50980867",
       "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "metric": {
-        "up": 747,
-        "comments": 187
+        "up": 763,
+        "comments": 188
       },
-      "heat": 0.403,
+      "heat": 0.408,
       "publishedAt": "2026-12-20T19:52:05.000Z"
     },
     {
@@ -198,10 +182,10 @@
       "link": "",
       "metric": {
         "stars": 533,
-        "total": 12046
+        "total": 12058
       },
       "heat": 0.389,
-      "publishedAt": "2026-12-21T08:47:41.455Z"
+      "publishedAt": "2026-12-21T09:17:43.050Z"
     },
     {
       "id": "hn:50983657",
@@ -214,11 +198,28 @@
       "url": "https://news.ycombinator.com/item?id=50983657",
       "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "metric": {
-        "up": 555,
-        "comments": 204
+        "up": 558,
+        "comments": 206
       },
-      "heat": 0.346,
+      "heat": 0.348,
       "publishedAt": "2026-12-21T00:41:17.000Z"
+    },
+    {
+      "id": "hn:50983734",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "titleZh": "Anthropic 开发者社区因使用限制引发大规模抗议",
+      "why": "开发者对 Anthropic 的 API 限制政策表示不满，相关 GitHub 讨论热度创下新高。",
+      "url": "https://news.ycombinator.com/item?id=50983734",
+      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "metric": {
+        "up": 495,
+        "comments": 222
+      },
+      "heat": 0.336,
+      "publishedAt": "2026-12-21T00:50:08.000Z"
     },
     {
       "id": "hn:50977135",
@@ -234,25 +235,8 @@
         "up": 174,
         "comments": 379
       },
-      "heat": 0.335,
+      "heat": 0.334,
       "publishedAt": "2026-12-20T14:12:38.000Z"
-    },
-    {
-      "id": "hn:50983734",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "titleZh": "Anthropic 开发者社区因使用限制引发大规模抗议",
-      "why": "开发者对 Anthropic 的 API 限制政策表示不满，相关 GitHub 讨论热度创下新高。",
-      "url": "https://news.ycombinator.com/item?id=50983734",
-      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "metric": {
-        "up": 488,
-        "comments": 210
-      },
-      "heat": 0.327,
-      "publishedAt": "2026-12-21T00:50:08.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -265,8 +249,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1166,
-        "trend": 1035
+        "likes": 1171,
+        "trend": 1040
       },
       "heat": 0.298,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -282,8 +266,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10974,
-        "trend": 1003
+        "likes": 10980,
+        "trend": 1004
       },
       "heat": 0.288,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -299,10 +283,10 @@
       "url": "https://news.ycombinator.com/item?id=50984048",
       "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
       "metric": {
-        "up": 523,
-        "comments": 106
+        "up": 545,
+        "comments": 120
       },
-      "heat": 0.264,
+      "heat": 0.281,
       "publishedAt": "2026-12-21T01:30:52.000Z"
     },
     {
@@ -317,10 +301,10 @@
       "link": "",
       "metric": {
         "stars": 327,
-        "total": 1018
+        "total": 1028
       },
       "heat": 0.239,
-      "publishedAt": "2026-12-21T08:47:41.455Z"
+      "publishedAt": "2026-12-21T09:17:43.050Z"
     },
     {
       "id": "v2ex:1266216",
@@ -335,7 +319,7 @@
       "metric": {
         "comments": 33
       },
-      "heat": 0.221,
+      "heat": 0.212,
       "publishedAt": "2026-12-21T02:46:07.000Z"
     },
     {
@@ -351,7 +335,7 @@
       "metric": {
         "comments": 32
       },
-      "heat": 0.215,
+      "heat": 0.205,
       "publishedAt": "2026-12-21T03:19:36.000Z"
     },
     {
@@ -365,10 +349,10 @@
       "url": "https://news.ycombinator.com/item?id=50984235",
       "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
       "metric": {
-        "up": 254,
-        "comments": 126
+        "up": 256,
+        "comments": 135
       },
-      "heat": 0.182,
+      "heat": 0.188,
       "publishedAt": "2026-12-21T01:58:31.000Z"
     },
     {
@@ -382,11 +366,28 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 762,
-        "trend": 607
+        "likes": 764,
+        "trend": 608
       },
-      "heat": 0.175,
+      "heat": 0.174,
       "publishedAt": "2026-12-16T13:27:53.000Z"
+    },
+    {
+      "id": "hn:50984921",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "titleZh": "Anthropic 的 Rattle 工具引发争议",
+      "why": "社区讨论该安全工具是否旨在限制机器学习研究的开放性。",
+      "url": "https://news.ycombinator.com/item?id=50984921",
+      "link": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "metric": {
+        "up": 265,
+        "comments": 90
+      },
+      "heat": 0.159,
+      "publishedAt": "2026-12-21T03:09:08.000Z"
     },
     {
       "id": "v2ex:1266022",
@@ -401,25 +402,8 @@
       "metric": {
         "comments": 24
       },
-      "heat": 0.161,
+      "heat": 0.154,
       "publishedAt": "2026-12-20T03:21:38.000Z"
-    },
-    {
-      "id": "hn:50984921",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic designed Rattle to prevent ML research",
-      "titleZh": "Anthropic 的 Rattle 工具引发争议",
-      "why": "社区讨论该安全工具是否旨在限制机器学习研究的开放性。",
-      "url": "https://news.ycombinator.com/item?id=50984921",
-      "link": "https://twitter.com/macintogdev/status/2134722652149358923",
-      "metric": {
-        "up": 263,
-        "comments": 89
-      },
-      "heat": 0.159,
-      "publishedAt": "2026-12-21T03:09:08.000Z"
     },
     {
       "id": "github:antirez/ds4",
@@ -433,10 +417,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 25151
+        "total": 25158
       },
       "heat": 0.148,
-      "publishedAt": "2026-12-21T08:47:41.455Z"
+      "publishedAt": "2026-12-21T09:17:43.050Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -449,8 +433,8 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 667,
-        "trend": 507
+        "likes": 668,
+        "trend": 508
       },
       "heat": 0.146,
       "publishedAt": "2026-12-14T20:22:01.000Z"
@@ -466,7 +450,7 @@
       "url": "https://news.ycombinator.com/item?id=50984133",
       "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
       "metric": {
-        "up": 179,
+        "up": 181,
         "comments": 112
       },
       "heat": 0.145,
@@ -483,10 +467,10 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 658,
-        "trend": 473
+        "likes": 661,
+        "trend": 476
       },
-      "heat": 0.136,
+      "heat": 0.137,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -500,8 +484,8 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 540,
-        "trend": 458
+        "likes": 542,
+        "trend": 460
       },
       "heat": 0.132,
       "publishedAt": "2026-12-18T05:31:50.000Z"
@@ -518,10 +502,10 @@
       "link": "",
       "metric": {
         "stars": 180,
-        "total": 23233
+        "total": 23245
       },
       "heat": 0.131,
-      "publishedAt": "2026-12-21T08:47:41.455Z"
+      "publishedAt": "2026-12-21T09:17:43.050Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -534,8 +518,8 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1292,
-        "trend": 401
+        "likes": 1293,
+        "trend": 402
       },
       "heat": 0.115,
       "publishedAt": "2026-12-11T04:24:00.000Z"
@@ -554,7 +538,7 @@
         "likes": 16565,
         "trend": 381
       },
-      "heat": 0.11,
+      "heat": 0.109,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -570,24 +554,8 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.107,
+      "heat": 0.103,
       "publishedAt": "2026-12-20T07:08:12.000Z"
-    },
-    {
-      "id": "v2ex:1266000",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "我的 claude 还有救吗",
-      "titleZh": "Claude 账号弹出身份验证要求上传证件",
-      "why": "用户反馈 Claude 账号触发了严格的实名验证机制，询问账号是否还有解封可能。",
-      "url": "https://www.v2ex.com/t/1266000",
-      "link": "",
-      "metric": {
-        "comments": 15
-      },
-      "heat": 0.101,
-      "publishedAt": "2026-12-20T01:38:41.000Z"
     },
     {
       "id": "hn:50979301",
@@ -620,24 +588,8 @@
         "likes": 468,
         "trend": 284
       },
-      "heat": 0.082,
-      "publishedAt": "2026-12-11T07:23:18.000Z"
-    },
-    {
-      "id": "v2ex:1266238",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "使用了 Skydive 后的真实感受",
-      "titleZh": "Skydive：直接接管屏幕界面的新一代AI交互工具",
-      "why": "用户实测Skydive可直接操作各类专业软件，体验到AI打破专业软件门槛的变革潜力。",
-      "url": "https://www.v2ex.com/t/1266238",
-      "link": "",
-      "metric": {
-        "comments": 12
-      },
       "heat": 0.081,
-      "publishedAt": "2026-12-21T03:14:51.000Z"
+      "publishedAt": "2026-12-11T07:23:18.000Z"
     },
     {
       "id": "hf:model:Sandflow/dust-research-v1-9b",
@@ -653,7 +605,7 @@
         "likes": 436,
         "trend": 270
       },
-      "heat": 0.078,
+      "heat": 0.077,
       "publishedAt": "2026-12-04T15:21:18.000Z"
     },
     {
@@ -689,6 +641,56 @@
       },
       "heat": 0.064,
       "publishedAt": "2026-12-10T13:37:26.000Z"
+    },
+    {
+      "id": "hf:model:GeneralReasoning/Relic-Y2K-20B-Chat",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "GeneralReasoning/Relic-Y2K-20B-Chat（text-generation）",
+      "titleZh": "Relic-Y2K-20B-Chat 模型热度攀升",
+      "why": "该模型在 Hugging Face 社区受到关注，被讨论其推理能力与模型表现。",
+      "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+      "link": "",
+      "metric": {
+        "likes": 339,
+        "trend": 220
+      },
+      "heat": 0.063,
+      "publishedAt": "2026-12-17T10:34:34.000Z"
+    },
+    {
+      "id": "v2ex:1266049",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "结帖：Claude 账号无法恢复，在准备新的账号",
+      "titleZh": "Claude 账号因区域限制遭封禁，申诉被驳回",
+      "why": "用户反馈使用 Claude 账号时因违反区域政策被封，申诉失败且无法恢复。",
+      "url": "https://www.v2ex.com/t/1266049",
+      "link": "",
+      "metric": {
+        "comments": 9
+      },
+      "heat": 0.058,
+      "publishedAt": "2026-12-20T06:58:50.000Z"
+    },
+    {
+      "id": "hn:50982646",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Mixture-of-Loops Transformer",
+      "titleZh": "Mixture-of-Loops Transformer 新架构探讨",
+      "why": "研究者讨论这种新型 Transformer 架构在提高计算效率方面的潜力。",
+      "url": "https://news.ycombinator.com/item?id=50982646",
+      "link": "https://arxiv.org/abs/2611.34923",
+      "metric": {
+        "up": 108,
+        "comments": 6
+      },
+      "heat": 0.043,
+      "publishedAt": "2026-12-20T22:37:03.000Z"
     }
   ],
   "homeCount": 5
