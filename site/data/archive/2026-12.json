@@ -131,6 +131,36 @@
       "dd": 1
     },
     {
+      "id": "claude-release-notes:December 21, 2026:932ce1e5bacc",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Google Cloud 托管版 Claude Opus 5.6 支持 Fast 模式",
+      "summary": "Anthropic 在 Google Cloud (Anthropic 托管) 上为 Claude Opus 5.6 引入了 Fast 模式。开发者在调用 Messages API 时，可通过设置 speed: \"fast\" 参数以获取更快的输出响应，该模式采用溢价计费策略。",
+      "originalTitle": "Fast mode for Claude Opus 5.6 on Claude Models on Google Cloud (Anthropic managed)",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
+      "id": "claude-release-notes:December 21, 2026:02fad7709156",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Google Cloud 托管版 Claude Opus 5.6 启用 Fast 模式",
+      "summary": "针对 Google Cloud (Google 托管) 上的 Claude Opus 5.6 模型，现已支持 Fast 模式。用户通过设置 speed: \"fast\" 参数即可提升生成速度，具体定价由 Google Cloud 设置。",
+      "originalTitle": "Fast mode for Claude Opus 5.6 on Claude Models on Google Cloud (Google managed)",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "openai-news:161319e6b534",
       "source": "openai-news",
       "sourceName": "OpenAI News",
