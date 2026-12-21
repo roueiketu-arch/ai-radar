@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T22:18:07.427Z",
-  "rangeStart": "2026-12-13T22:18:00.370Z",
-  "rangeEnd": "2026-12-20T22:18:00.370Z",
-  "total": 54,
-  "intro": "本周大模型生态爆发，OpenAI 发布具备全双工视频能力的 GPT-Live-1.2，Google 多款 Gemini 系列模型迭代并强化音视频交互与决策能力，Mistral 5 系列模型与 Anthropic 在工程工具链上的持续完善，进一步拓宽了 AI 在多模态交互、自动化开发及企业安全领域的应用边界。",
+  "generatedAt": "2026-12-21T10:47:52.151Z",
+  "rangeStart": "2026-12-14T10:47:45.207Z",
+  "rangeEnd": "2026-12-21T10:47:45.207Z",
+  "total": 55,
+  "intro": "本周AI领域竞争进入白热化，OpenAI推出支持实时全双工视频的GPT-Live-1.2，Google则密集发布Gemini Helium、Decision 2及多款实时音视频模型，模型推理能力与多模态交互均迎来重大飞跃。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,7 +15,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-18T08:00:00.000Z",
-      "why": "GPT-Live-1.2 实现原生全双工视频交互，极大提升了 AI 在复杂场景下的感知与实时响应能力。"
+      "why": "GPT-Live-1.2实现原生全双工视频交互，极大提升了模型处理实时视觉与语音流的能力。"
     },
     {
       "id": "openrouter:google/gemini-helium",
@@ -26,18 +26,18 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-18T16:45:38.000Z",
-      "why": "Gemini Helium 提供百万 Token 上下文与强大的多模态处理能力，是目前性价比极具竞争力的旗舰模型选择。"
+      "why": "Gemini Helium在保持高性价比的同时支持百万级长上下文，为长文档处理提供了强力低成本选择。"
     },
     {
-      "id": "mistral-news:ec20de4376ee",
-      "title": "Mistral 5 系列模型 Nano 与 Flash 发布",
-      "summary": "Mistral 推出 Mistral 5 系列高效能开放模型 Nano（95B 参数，7B 活跃）与 Flash（422B 参数，24B 活跃）。该系列由 Mistral 与 NVIDIA 合作开发，在网络防御和恶意任务拒绝率上表现出色。现已开放预览，用户可通过 Hugging Face、OpenRouter 或 Mistral 平台获取，并公布了相应的 API 使用定价。",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "vendor": "Mistral",
+      "id": "deepmind-blog:ff2380d1c077",
+      "title": "Google 发布 Gemini Decision 2 模型",
+      "summary": "Google 推出 Gemini Decision 2 决策模型，在 Artificial Analysis 决策指数中达到顶尖水平。该模型支持文本、图像、音频、视频及 PDF 的原生多模态输入，提供更快的推理速度及 256K 上下文处理能力。现已在 Google AI Studio 和 Gemini for business 公测，定价保持每百万输入 Token 0.10 美元，输出 Token 免费。",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "vendor": "Google",
       "category": "model",
       "importance": 5,
-      "publishedAt": "2026-12-17T12:00:06.000Z",
-      "why": "Mistral 5 系列 Nano 与 Flash 模型的发布，为开发者提供了兼顾高效能与专业领域表现的强力开源方案。"
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "why": "Gemini Decision 2在决策任务中表现顶尖，且输出Token免费，对高频调用开发者极具吸引力。"
     },
     {
       "id": "openai-news:250fe17bbcbb",
@@ -48,18 +48,18 @@
       "category": "feature",
       "importance": 5,
       "publishedAt": "2026-12-14T18:00:00.000Z",
-      "why": "Skydive 功能大幅提升 AI 对 macOS 桌面应用的自动化操作速度，显著优化了开发者的 Agent 交互效率。"
+      "why": "Skydive功能使ChatGPT能实时操控桌面，显著提升了AI处理复杂本地自动化任务的执行效率。"
     },
     {
-      "id": "claude-code-releases:61bd75925466",
-      "title": "Claude Code v2.1.353 更新发布",
-      "summary": "Claude Code 发布 2.1.353 版本，MCP 服务器技能正式上线。新增命令行交互功能：支持输出前序回答、通过 Ctrl+x d 跳过被拦截指令，并在 Ghostty 和 kitty 等终端中引入图片缩略图及悬停链接提示。此外，版本完善了针对 Claude Opus 4.1 的弃用提醒，并修复了包括沙盒路径配置、/rewind 逻辑及 subagents 在内的多项性能问题。",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
-      "vendor": "Anthropic",
-      "category": "feature",
-      "importance": 3,
-      "publishedAt": "2026-12-18T20:34:55.000Z",
-      "why": "Claude Code 全面集成 MCP 服务器技能，进一步强化了 AI 在本地开发环境中的工具调用与自主协作能力。"
+      "id": "mistral-news:ec20de4376ee",
+      "title": "Mistral 5 系列模型 Nano 与 Flash 发布",
+      "summary": "Mistral 推出 Mistral 5 系列高效能开放模型 Nano（95B 参数，7B 活跃）与 Flash（422B 参数，24B 活跃）。该系列由 Mistral 与 NVIDIA 合作开发，在网络防御和恶意任务拒绝率上表现出色。现已开放预览，用户可通过 Hugging Face、OpenRouter 或 Mistral 平台获取，并公布了相应的 API 使用定价。",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "vendor": "Mistral",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-17T12:00:06.000Z",
+      "why": "Mistral 5系列高性能开放模型发布，为需要本地化部署或定制化安全任务的开发者提供了新方案。"
     }
   ]
 }
