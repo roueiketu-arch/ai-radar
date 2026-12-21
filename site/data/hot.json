@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-21T01:17:58.780Z",
+  "updatedAt": "2026-12-21T01:47:43.830Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 12
+      "count": 13
     },
     "v2ex": {
       "ok": true,
-      "count": 25
+      "count": 24
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50976255",
       "link": "https://github.com/LEXUGE/robotic",
       "metric": {
-        "up": 1384,
-        "comments": 599
+        "up": 1394,
+        "comments": 602
       },
       "heat": 1,
       "publishedAt": "2026-12-20T12:37:23.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1266041",
       "link": "",
       "metric": {
-        "comments": 68
+        "comments": 70
       },
       "heat": 1,
       "publishedAt": "2026-12-20T05:37:12.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1369,
-        "total": 6905
+        "total": 6957
       },
       "heat": 1,
-      "publishedAt": "2026-12-21T01:17:58.780Z"
+      "publishedAt": "2026-12-21T01:47:43.830Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4316,
-        "trend": 3426
+        "likes": 4326,
+        "trend": 3431
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,27 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1240,
-        "total": 4263
+        "total": 4318
       },
       "heat": 0.906,
-      "publishedAt": "2026-12-21T01:17:58.780Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
-      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 2001,
-        "trend": 1782
-      },
-      "heat": 0.52,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
+      "publishedAt": "2026-12-21T01:47:43.830Z"
     },
     {
       "id": "v2ex:1266069",
@@ -131,10 +114,27 @@
       "url": "https://www.v2ex.com/t/1266069",
       "link": "",
       "metric": {
-        "comments": 28
+        "comments": 35
       },
-      "heat": 0.518,
+      "heat": 0.588,
       "publishedAt": "2026-12-20T08:48:37.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
+      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 2005,
+        "trend": 1785
+      },
+      "heat": 0.52,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 613,
-        "total": 52794
+        "total": 52816
       },
       "heat": 0.448,
-      "publishedAt": "2026-12-21T01:17:58.780Z"
+      "publishedAt": "2026-12-21T01:47:43.830Z"
     },
     {
       "id": "v2ex:1266032",
@@ -164,9 +164,9 @@
       "url": "https://www.v2ex.com/t/1266032",
       "link": "",
       "metric": {
-        "comments": 19
+        "comments": 21
       },
-      "heat": 0.41,
+      "heat": 0.424,
       "publishedAt": "2026-12-20T04:27:21.000Z"
     },
     {
@@ -181,10 +181,10 @@
       "link": "",
       "metric": {
         "stars": 533,
-        "total": 11796
+        "total": 11823
       },
       "heat": 0.389,
-      "publishedAt": "2026-12-21T01:17:58.780Z"
+      "publishedAt": "2026-12-21T01:47:43.830Z"
     },
     {
       "id": "hn:50972876",
@@ -200,7 +200,7 @@
         "up": 468,
         "comments": 227
       },
-      "heat": 0.357,
+      "heat": 0.355,
       "publishedAt": "2026-12-20T02:44:21.000Z"
     },
     {
@@ -216,7 +216,7 @@
       "metric": {
         "comments": 29
       },
-      "heat": 0.349,
+      "heat": 0.341,
       "publishedAt": "2026-12-19T02:45:14.000Z"
     },
     {
@@ -232,7 +232,7 @@
       "metric": {
         "comments": 28
       },
-      "heat": 0.337,
+      "heat": 0.329,
       "publishedAt": "2026-12-19T07:02:41.000Z"
     },
     {
@@ -246,10 +246,10 @@
       "url": "https://news.ycombinator.com/item?id=50977135",
       "link": "",
       "metric": {
-        "up": 158,
-        "comments": 333
+        "up": 161,
+        "comments": 338
       },
-      "heat": 0.319,
+      "heat": 0.322,
       "publishedAt": "2026-12-20T14:12:38.000Z"
     },
     {
@@ -263,28 +263,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10929,
-        "trend": 1037
+        "likes": 10934,
+        "trend": 1034
       },
-      "heat": 0.303,
+      "heat": 0.301,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
-      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 1083,
-        "trend": 970
-      },
-      "heat": 0.283,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "hn:50980867",
@@ -297,11 +280,28 @@
       "url": "https://news.ycombinator.com/item?id=50980867",
       "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "metric": {
-        "up": 435,
-        "comments": 136
+        "up": 468,
+        "comments": 144
       },
-      "heat": 0.274,
+      "heat": 0.291,
       "publishedAt": "2026-12-20T19:52:05.000Z"
+    },
+    {
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
+      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "",
+      "metric": {
+        "likes": 1090,
+        "trend": 976
+      },
+      "heat": 0.284,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "v2ex:1265933",
@@ -314,9 +314,9 @@
       "url": "https://www.v2ex.com/t/1265933",
       "link": "",
       "metric": {
-        "comments": 20
+        "comments": 21
       },
-      "heat": 0.241,
+      "heat": 0.247,
       "publishedAt": "2026-12-19T09:33:40.000Z"
     },
     {
@@ -331,10 +331,10 @@
       "link": "",
       "metric": {
         "stars": 327,
-        "total": 827
+        "total": 845
       },
       "heat": 0.239,
-      "publishedAt": "2026-12-21T01:17:58.780Z"
+      "publishedAt": "2026-12-21T01:47:43.830Z"
     },
     {
       "id": "v2ex:1266022",
@@ -347,9 +347,9 @@
       "url": "https://www.v2ex.com/t/1266022",
       "link": "",
       "metric": {
-        "comments": 16
+        "comments": 17
       },
-      "heat": 0.193,
+      "heat": 0.2,
       "publishedAt": "2026-12-20T03:21:38.000Z"
     },
     {
@@ -365,7 +365,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.181,
+      "heat": 0.176,
       "publishedAt": "2026-12-20T01:38:41.000Z"
     },
     {
@@ -381,7 +381,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.181,
+      "heat": 0.176,
       "publishedAt": "2026-12-20T07:08:12.000Z"
     },
     {
@@ -395,8 +395,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 739,
-        "trend": 593
+        "likes": 741,
+        "trend": 594
       },
       "heat": 0.173,
       "publishedAt": "2026-12-16T13:27:53.000Z"
@@ -413,10 +413,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 25051
+        "total": 25063
       },
       "heat": 0.148,
-      "publishedAt": "2026-12-21T01:17:58.780Z"
+      "publishedAt": "2026-12-21T01:47:43.830Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -429,10 +429,10 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 642,
-        "trend": 488
+        "likes": 645,
+        "trend": 489
       },
-      "heat": 0.142,
+      "heat": 0.143,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -449,7 +449,7 @@
         "likes": 638,
         "trend": 458
       },
-      "heat": 0.134,
+      "heat": 0.133,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -464,10 +464,10 @@
       "link": "",
       "metric": {
         "stars": 180,
-        "total": 23070
+        "total": 23086
       },
       "heat": 0.131,
-      "publishedAt": "2026-12-21T01:17:58.780Z"
+      "publishedAt": "2026-12-21T01:47:43.830Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -480,45 +480,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1280,
+        "likes": 1282,
         "trend": 426
       },
       "heat": 0.124,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "hf:model:Lightricks/LTX-2.5",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Lightricks/LTX-2.5（image-to-video）",
-      "titleZh": "视频生成模型 LTX-2.5 备受关注",
-      "why": "作为高质量的图生视频模型，凭借出色的生成效果在社区迅速走红。",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "link": "",
-      "metric": {
-        "likes": 16529,
-        "trend": 375
-      },
-      "heat": 0.109,
-      "publishedAt": "2026-07-23T07:55:24.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 449,
-        "trend": 374
-      },
-      "heat": 0.109,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "v2ex:1266105",
@@ -531,10 +497,44 @@
       "url": "https://www.v2ex.com/t/1266105",
       "link": "",
       "metric": {
-        "comments": 9
+        "comments": 10
       },
-      "heat": 0.108,
+      "heat": 0.118,
       "publishedAt": "2026-12-20T13:57:45.000Z"
+    },
+    {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 457,
+        "trend": 381
+      },
+      "heat": 0.111,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "hf:model:Lightricks/LTX-2.5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Lightricks/LTX-2.5（image-to-video）",
+      "titleZh": "视频生成模型 LTX-2.5 备受关注",
+      "why": "作为高质量的图生视频模型，凭借出色的生成效果在社区迅速走红。",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "link": "",
+      "metric": {
+        "likes": 16535,
+        "trend": 375
+      },
+      "heat": 0.109,
+      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "v2ex:1266049",
@@ -549,7 +549,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.108,
+      "heat": 0.106,
       "publishedAt": "2026-12-20T06:58:50.000Z"
     },
     {
@@ -563,7 +563,7 @@
       "url": "https://news.ycombinator.com/item?id=50979301",
       "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
       "metric": {
-        "up": 81,
+        "up": 82,
         "comments": 89
       },
       "heat": 0.1,
@@ -580,7 +580,7 @@
       "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
       "link": "",
       "metric": {
-        "likes": 459,
+        "likes": 463,
         "trend": 280
       },
       "heat": 0.082,
@@ -604,6 +604,38 @@
       "publishedAt": "2026-12-04T15:21:18.000Z"
     },
     {
+      "id": "v2ex:1266158",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
+      "titleZh": "AI 工具 Skydive 的付费模式争议",
+      "why": "用户讨论该工具的付费权益限制，认为目前的体验时长性价比不高。",
+      "url": "https://www.v2ex.com/t/1266158",
+      "link": "",
+      "metric": {
+        "comments": 6
+      },
+      "heat": 0.071,
+      "publishedAt": "2026-12-21T01:14:12.000Z"
+    },
+    {
+      "id": "v2ex:1266133",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？",
+      "titleZh": "Claude、ChatGPT 与 Gemini：谁在跨语言重构中更强？",
+      "why": "开发者在讨论大模型处理复杂 Java 项目迁移至 Golang 的能力及局限性。",
+      "url": "https://www.v2ex.com/t/1266133",
+      "link": "",
+      "metric": {
+        "comments": 6
+      },
+      "heat": 0.071,
+      "publishedAt": "2026-12-20T19:28:45.000Z"
+    },
+    {
       "id": "hf:model:nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
       "src": "hf",
       "source": "Hugging Face",
@@ -614,7 +646,7 @@
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
       "link": "",
       "metric": {
-        "likes": 439,
+        "likes": 442,
         "trend": 226
       },
       "heat": 0.066,
@@ -648,44 +680,11 @@
       "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
       "link": "",
       "metric": {
-        "likes": 319,
+        "likes": 324,
         "trend": 210
       },
       "heat": 0.061,
       "publishedAt": "2026-12-17T10:34:34.000Z"
-    },
-    {
-      "id": "v2ex:1266133",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？",
-      "titleZh": "Claude、ChatGPT 与 Gemini：谁在跨语言重构中更强？",
-      "why": "开发者在讨论大模型处理复杂 Java 项目迁移至 Golang 的能力及局限性。",
-      "url": "https://www.v2ex.com/t/1266133",
-      "link": "",
-      "metric": {
-        "comments": 5
-      },
-      "heat": 0.06,
-      "publishedAt": "2026-12-20T19:28:45.000Z"
-    },
-    {
-      "id": "github:ag-ui-protocol/ag-ui",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "ag-ui-protocol/ag-ui：AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "titleZh": "AG-UI：将 AI Agent 集成到前端的通用协议",
-      "why": "开发者试图建立统一标准，让 AI 智能体更方便地与前端页面进行交互。",
-      "url": "https://github.com/ag-ui-protocol/ag-ui",
-      "link": "",
-      "metric": {
-        "stars": 57,
-        "total": 23354
-      },
-      "heat": 0.042,
-      "publishedAt": "2026-12-21T01:17:58.780Z"
     }
   ],
   "homeCount": 5
