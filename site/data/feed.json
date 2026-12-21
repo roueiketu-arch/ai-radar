@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "claude-code-releases:a89e74b18c04",
+      "source": "claude-code-releases",
+      "sourceName": "Claude Code Releases",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude Code v2.1.354 发布：引入 5.6 系列模型",
+      "summary": "Claude Code v2.1.354 正式发布，新增支持 Claude Opus 5.6 和 Claude Sonnet 5.6 模型，均提供 100 万 token 上下文。新版本支持本地文件与连接器间的传输功能，并新增快捷键 Shift+Up/Down 用于调整任务努力程度（Effort）。企业版需由管理员启用新模型，部分云端环境的默认模型已更新。",
+      "originalTitle": "Claude Code v2.1.354",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "publishedAt": "2026-12-21T19:35:06.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "openai-news:6c6bf9729b70",
       "source": "openai-news",
       "sourceName": "OpenAI News",
@@ -43,7 +58,19 @@
       "publishedAt": "2026-12-21T12:00:00.000Z",
       "importance": 5,
       "community": false,
-      "dd": 1
+      "dd": 1,
+      "also": [
+        {
+          "source": "openrouter",
+          "sourceName": "OpenRouter 模型列表",
+          "url": "https://openrouter.ai/anthropic/claude-opus-5.6",
+          "originalTitle": "Anthropic: Claude Opus 5.6（OpenRouter 上架）",
+          "publishedAt": "2026-12-21T18:22:39.000Z"
+        }
+      ],
+      "mergedIds": [
+        "openrouter:anthropic/claude-opus-5.6"
+      ]
     },
     {
       "id": "claude-release-notes:December 21, 2026:aa12946ac72a",
@@ -58,7 +85,19 @@
       "publishedAt": "2026-12-21T12:00:00.000Z",
       "importance": 5,
       "community": false,
-      "dd": 1
+      "dd": 1,
+      "also": [
+        {
+          "source": "openrouter",
+          "sourceName": "OpenRouter 模型列表",
+          "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6",
+          "originalTitle": "Anthropic: Claude Sonnet 5.6（OpenRouter 上架）",
+          "publishedAt": "2026-12-21T18:22:38.000Z"
+        }
+      ],
+      "mergedIds": [
+        "openrouter:anthropic/claude-sonnet-5.6"
+      ]
     },
     {
       "id": "claude-release-notes:December 21, 2026:66691565e237",
@@ -5133,9 +5172,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-21T19:32:52.024Z",
+  "updatedAt": "2026-12-21T19:47:45.111Z",
   "schema": 2,
   "since": "2026-10-22T16:00:00.000Z",
   "days": 60,
-  "total": 1059
+  "total": 1060
 }

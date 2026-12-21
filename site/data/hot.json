@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T19:32:52.024Z",
+  "updatedAt": "2026-12-21T19:47:45.111Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -20,20 +20,20 @@
   },
   "items": [
     {
-      "id": "v2ex:1266216",
+      "id": "v2ex:1266041",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "呼吁大家在自己的网站、项目上屏蔽 claude 访问",
-      "titleZh": "开源社区发起行动，呼吁网站屏蔽 Claude 爬虫",
-      "why": "开发者担忧被抓取数据用于模型训练，纷纷通过开源协议和脚本限制 Claude 访问。",
-      "url": "https://www.v2ex.com/t/1266216",
+      "title": "Anthropic 一出事，站里都静悄悄？",
+      "titleZh": "Claude 被曝暗中降速并限制大模型研究能力",
+      "why": "Anthropic承认曾悄悄削弱Claude性能，并限制其在模型预训练研究中的使用，引发用户不满。",
+      "url": "https://www.v2ex.com/t/1266041",
       "link": "",
       "metric": {
-        "comments": 53
+        "comments": 81
       },
       "heat": 1,
-      "publishedAt": "2026-12-21T02:46:07.000Z"
+      "publishedAt": "2026-12-20T05:37:12.000Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1919,
-        "total": 8548
+        "total": 8561
       },
       "heat": 1,
-      "publishedAt": "2026-12-21T19:32:52.024Z"
+      "publishedAt": "2026-12-21T19:47:45.111Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4482,
-        "trend": 2002
+        "likes": 4486,
+        "trend": 1990
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -80,10 +80,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2151,
-        "trend": 1912
+        "likes": 2155,
+        "trend": 1915
       },
-      "heat": 0.955,
+      "heat": 0.962,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -98,10 +98,26 @@
       "link": "",
       "metric": {
         "stars": 1826,
-        "total": 6325
+        "total": 6341
       },
       "heat": 0.952,
-      "publishedAt": "2026-12-21T19:32:52.024Z"
+      "publishedAt": "2026-12-21T19:47:45.111Z"
+    },
+    {
+      "id": "v2ex:1266216",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "呼吁大家在自己的网站、项目上屏蔽 claude 访问",
+      "titleZh": "开源社区发起行动，呼吁网站屏蔽 Claude 爬虫",
+      "why": "开发者担忧被抓取数据用于模型训练，纷纷通过开源协议和脚本限制 Claude 访问。",
+      "url": "https://www.v2ex.com/t/1266216",
+      "link": "",
+      "metric": {
+        "comments": 53
+      },
+      "heat": 0.654,
+      "publishedAt": "2026-12-21T02:46:07.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -114,10 +130,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1268,
+        "likes": 1269,
         "trend": 1127
       },
-      "heat": 0.563,
+      "heat": 0.566,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -131,10 +147,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11048,
-        "trend": 937
+        "likes": 11050,
+        "trend": 938
       },
-      "heat": 0.468,
+      "heat": 0.471,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -149,10 +165,10 @@
       "link": "",
       "metric": {
         "stars": 791,
-        "total": 12403
+        "total": 12409
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-21T19:32:52.024Z"
+      "publishedAt": "2026-12-21T19:47:45.111Z"
     },
     {
       "id": "hn:50980867",
@@ -165,10 +181,10 @@
       "url": "https://news.ycombinator.com/item?id=50980867",
       "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "metric": {
-        "up": 835,
+        "up": 836,
         "comments": 235
       },
-      "heat": 0.383,
+      "heat": 0.382,
       "publishedAt": "2026-12-20T19:52:05.000Z"
     },
     {
@@ -183,10 +199,10 @@
       "link": "",
       "metric": {
         "stars": 647,
-        "total": 11708
+        "total": 11715
       },
       "heat": 0.337,
-      "publishedAt": "2026-12-21T19:32:52.024Z"
+      "publishedAt": "2026-12-21T19:47:45.111Z"
     },
     {
       "id": "hn:50990681",
@@ -199,10 +215,10 @@
       "url": "https://news.ycombinator.com/item?id=50990681",
       "link": "https://openai.com/index/voyager/",
       "metric": {
-        "up": 428,
-        "comments": 331
+        "up": 435,
+        "comments": 334
       },
-      "heat": 0.32,
+      "heat": 0.323,
       "publishedAt": "2026-12-21T13:58:01.000Z"
     },
     {
@@ -217,7 +233,7 @@
       "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
       "metric": {
         "up": 562,
-        "comments": 263
+        "comments": 264
       },
       "heat": 0.319,
       "publishedAt": "2026-12-21T00:50:08.000Z"
@@ -234,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 605,
-        "total": 326197
+        "total": 326206
       },
       "heat": 0.315,
-      "publishedAt": "2026-12-21T19:32:52.024Z"
+      "publishedAt": "2026-12-21T19:47:45.111Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -250,27 +266,27 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 784,
-        "trend": 623
+        "likes": 786,
+        "trend": 624
       },
-      "heat": 0.311,
+      "heat": 0.314,
       "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
-      "id": "v2ex:1266052",
+      "id": "v2ex:1266022",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "Gemini reset 了，感觉额度又暗砍了。",
-      "titleZh": "Gemini 使用额度重置后被指大幅减少",
-      "why": "用户反馈新版Gemini额度消耗极快，疑似谷歌下调了使用限制。",
-      "url": "https://www.v2ex.com/t/1266052",
+      "title": "Claude 封号已经丧心病狂了",
+      "titleZh": "Claude账号封禁频繁，引发用户讨论风控机制",
+      "why": "用户反馈Claude Pro账号频繁遭遇封禁，讨论其风控逻辑及订阅必要性。",
+      "url": "https://www.v2ex.com/t/1266022",
       "link": "",
       "metric": {
-        "comments": 16
+        "comments": 25
       },
-      "heat": 0.302,
-      "publishedAt": "2026-12-20T07:08:12.000Z"
+      "heat": 0.309,
+      "publishedAt": "2026-12-20T03:21:38.000Z"
     },
     {
       "id": "hn:50983657",
@@ -283,11 +299,28 @@
       "url": "https://news.ycombinator.com/item?id=50983657",
       "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "metric": {
-        "up": 588,
+        "up": 589,
         "comments": 217
       },
-      "heat": 0.3,
+      "heat": 0.299,
       "publishedAt": "2026-12-21T00:41:17.000Z"
+    },
+    {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 680,
+        "trend": 574
+      },
+      "heat": 0.288,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "github:mengto/skills",
@@ -301,27 +334,10 @@
       "link": "",
       "metric": {
         "stars": 550,
-        "total": 12179
+        "total": 12190
       },
       "heat": 0.287,
-      "publishedAt": "2026-12-21T19:32:52.024Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 677,
-        "trend": 573
-      },
-      "heat": 0.286,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
+      "publishedAt": "2026-12-21T19:47:45.111Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -334,11 +350,28 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 714,
-        "trend": 550
+        "likes": 716,
+        "trend": 552
       },
-      "heat": 0.275,
+      "heat": 0.277,
       "publishedAt": "2026-12-14T20:22:01.000Z"
+    },
+    {
+      "id": "hf:model:LoyalAI/loyal-6gb",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "LoyalAI/loyal-6gb（text-generation）",
+      "titleZh": "LoyalAI推出loyal-6gb文本生成模型",
+      "why": "该模型在Hugging Face上近期热度较高，被用户广泛用于文本生成任务。",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "link": "",
+      "metric": {
+        "likes": 692,
+        "trend": 501
+      },
+      "heat": 0.252,
+      "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
       "id": "github:deepseek-ai/3fs",
@@ -352,27 +385,10 @@
       "link": "",
       "metric": {
         "stars": 482,
-        "total": 11516
+        "total": 11520
       },
       "heat": 0.251,
-      "publishedAt": "2026-12-21T19:32:52.024Z"
-    },
-    {
-      "id": "hf:model:LoyalAI/loyal-6gb",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "LoyalAI/loyal-6gb（text-generation）",
-      "titleZh": "LoyalAI推出loyal-6gb文本生成模型",
-      "why": "该模型在Hugging Face上近期热度较高，被用户广泛用于文本生成任务。",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "link": "",
-      "metric": {
-        "likes": 688,
-        "trend": 501
-      },
-      "heat": 0.25,
-      "publishedAt": "2026-12-16T02:51:33.000Z"
+      "publishedAt": "2026-12-21T19:47:45.111Z"
     },
     {
       "id": "github:hiveforensics-ai/knolo-core",
@@ -386,10 +402,10 @@
       "link": "",
       "metric": {
         "stars": 471,
-        "total": 1138
+        "total": 1142
       },
       "heat": 0.245,
-      "publishedAt": "2026-12-21T19:32:52.024Z"
+      "publishedAt": "2026-12-21T19:47:45.111Z"
     },
     {
       "id": "hn:50984048",
@@ -405,7 +421,7 @@
         "up": 557,
         "comments": 127
       },
-      "heat": 0.238,
+      "heat": 0.237,
       "publishedAt": "2026-12-21T01:30:52.000Z"
     },
     {
@@ -420,26 +436,10 @@
       "link": "",
       "metric": {
         "stars": 454,
-        "total": 23379
+        "total": 23381
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-21T19:32:52.024Z"
-    },
-    {
-      "id": "v2ex:1266352",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "6.3 astra 这样算降智吗?",
-      "titleZh": "Gemini 1.5 Astra 绘画能力实测",
-      "why": "网友通过生成鹈鹕骑车 SVG 动画，讨论新模型在复杂绘图任务上的表现。",
-      "url": "https://www.v2ex.com/t/1266352",
-      "link": "",
-      "metric": {
-        "comments": 12
-      },
-      "heat": 0.226,
-      "publishedAt": "2026-12-21T08:11:17.000Z"
+      "publishedAt": "2026-12-21T19:47:45.111Z"
     },
     {
       "id": "hn:50984235",
@@ -455,8 +455,24 @@
         "up": 308,
         "comments": 210
       },
-      "heat": 0.214,
+      "heat": 0.213,
       "publishedAt": "2026-12-21T01:58:31.000Z"
+    },
+    {
+      "id": "v2ex:1266052",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Gemini reset 了，感觉额度又暗砍了。",
+      "titleZh": "Gemini 使用额度重置后被指大幅减少",
+      "why": "用户反馈新版Gemini额度消耗极快，疑似谷歌下调了使用限制。",
+      "url": "https://www.v2ex.com/t/1266052",
+      "link": "",
+      "metric": {
+        "comments": 16
+      },
+      "heat": 0.198,
+      "publishedAt": "2026-12-20T07:08:12.000Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -469,10 +485,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16628,
-        "trend": 383
+        "likes": 16631,
+        "trend": 384
       },
-      "heat": 0.191,
+      "heat": 0.193,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -486,10 +502,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1302,
-        "trend": 366
+        "likes": 1303,
+        "trend": 367
       },
-      "heat": 0.183,
+      "heat": 0.184,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -504,26 +520,26 @@
       "link": "",
       "metric": {
         "stars": 302,
-        "total": 41569
+        "total": 41576
       },
       "heat": 0.157,
-      "publishedAt": "2026-12-21T19:32:52.024Z"
+      "publishedAt": "2026-12-21T19:47:45.111Z"
     },
     {
-      "id": "v2ex:1266420",
+      "id": "v2ex:1266352",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "plus 不够用了 ，推荐升级 pro 还是再加一个 gemini",
-      "titleZh": "ChatGPT Plus 用户求助：升级 Team/Pro 还是搭配 Gemin…",
-      "why": "用户讨论在额度限制下，是应选择 ChatGPT 更高级订阅还是组合使用 Gemini 等其他模型。",
-      "url": "https://www.v2ex.com/t/1266420",
+      "title": "6.3 astra 这样算降智吗?",
+      "titleZh": "Gemini 1.5 Astra 绘画能力实测",
+      "why": "网友通过生成鹈鹕骑车 SVG 动画，讨论新模型在复杂绘图任务上的表现。",
+      "url": "https://www.v2ex.com/t/1266352",
       "link": "",
       "metric": {
-        "comments": 8
+        "comments": 12
       },
-      "heat": 0.151,
-      "publishedAt": "2026-12-21T11:25:50.000Z"
+      "heat": 0.148,
+      "publishedAt": "2026-12-21T08:11:17.000Z"
     },
     {
       "id": "hn:50984921",
@@ -536,8 +552,8 @@
       "url": "https://news.ycombinator.com/item?id=50984921",
       "link": "https://twitter.com/macintogdev/status/2134722652149358923",
       "metric": {
-        "up": 297,
-        "comments": 95
+        "up": 298,
+        "comments": 96
       },
       "heat": 0.143,
       "publishedAt": "2026-12-21T03:09:08.000Z"
@@ -556,8 +572,25 @@
         "likes": 443,
         "trend": 277
       },
-      "heat": 0.138,
+      "heat": 0.139,
       "publishedAt": "2026-12-04T15:21:18.000Z"
+    },
+    {
+      "id": "hn:50990663",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "titleZh": "GPT-Ada 模型助力物理学家攻克陈年科学难题",
+      "why": "GPT-Ada 在科学研究中展现潜力，成功帮助研究人员推进了物理学领域长期未解的问题。",
+      "url": "https://news.ycombinator.com/item?id=50990663",
+      "link": "https://openai.com/index/gpt-ada-physics/",
+      "metric": {
+        "up": 263,
+        "comments": 98
+      },
+      "heat": 0.134,
+      "publishedAt": "2026-12-21T13:56:21.000Z"
     },
     {
       "id": "hn:50984133",
@@ -577,21 +610,21 @@
       "publishedAt": "2026-12-21T01:45:19.000Z"
     },
     {
-      "id": "hn:50990663",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "titleZh": "GPT-Ada 模型助力物理学家攻克陈年科学难题",
-      "why": "GPT-Ada 在科学研究中展现潜力，成功帮助研究人员推进了物理学领域长期未解的问题。",
-      "url": "https://news.ycombinator.com/item?id=50990663",
-      "link": "https://openai.com/index/gpt-ada-physics/",
+      "id": "hf:model:nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "titleZh": "NVIDIA推出Nemotron-3.5-Decision-8B模型",
+      "why": "英伟达发布的新款小型化模型在社区热度较高，备受开发者关注。",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "link": "",
       "metric": {
-        "up": 260,
-        "comments": 91
+        "likes": 462,
+        "trend": 237
       },
-      "heat": 0.13,
-      "publishedAt": "2026-12-21T13:56:21.000Z"
+      "heat": 0.119,
+      "publishedAt": "2026-11-12T12:51:49.000Z"
     },
     {
       "id": "hf:model:fishaudio/realtime1-mini-thinker",
@@ -604,28 +637,11 @@
       "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
       "link": "",
       "metric": {
-        "likes": 476,
-        "trend": 245
-      },
-      "heat": 0.122,
-      "publishedAt": "2026-12-11T07:23:18.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-      "titleZh": "NVIDIA推出Nemotron-3.5-Decision-8B模型",
-      "why": "英伟达发布的新款小型化模型在社区热度较高，备受开发者关注。",
-      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-      "link": "",
-      "metric": {
-        "likes": 460,
-        "trend": 237
+        "likes": 480,
+        "trend": 235
       },
       "heat": 0.118,
-      "publishedAt": "2026-11-12T12:51:49.000Z"
+      "publishedAt": "2026-12-11T07:23:18.000Z"
     },
     {
       "id": "hf:model:GeneralReasoning/Relic-Y2K-20B-Chat",
@@ -641,24 +657,24 @@
         "likes": 353,
         "trend": 233
       },
-      "heat": 0.116,
+      "heat": 0.117,
       "publishedAt": "2026-12-17T10:34:34.000Z"
     },
     {
-      "id": "v2ex:1266289",
+      "id": "v2ex:1266049",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "提问 gpt 如果买 plus 套餐 自己正常用，会降智吗？",
-      "titleZh": "开通 ChatGPT Plus 会被“降智”吗？",
-      "why": "用户讨论付费会员是否会因使用频率或区域因素，遭遇模型回答质量下降的问题。",
-      "url": "https://www.v2ex.com/t/1266289",
+      "title": "结帖：Claude 账号无法恢复，在准备新的账号",
+      "titleZh": "Claude 账号因区域限制遭封禁，申诉被驳回",
+      "why": "用户反馈使用 Claude 账号时因违反区域政策被封，申诉失败且无法恢复。",
+      "url": "https://www.v2ex.com/t/1266049",
       "link": "",
       "metric": {
-        "comments": 6
+        "comments": 9
       },
-      "heat": 0.113,
-      "publishedAt": "2026-12-21T05:59:54.000Z"
+      "heat": 0.111,
+      "publishedAt": "2026-12-20T06:58:50.000Z"
     },
     {
       "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
@@ -671,28 +687,11 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 714,
-        "trend": 213
+        "likes": 715,
+        "trend": 212
       },
-      "heat": 0.106,
+      "heat": 0.107,
       "publishedAt": "2026-12-10T13:37:26.000Z"
-    },
-    {
-      "id": "hn:50993159",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-      "titleZh": "AI模型在开放式文化测试中更倾向于日本视角",
-      "why": "研究发现AI模型在回答涉及文化常识的开放问题时，表现出对日本文化的显著偏好。",
-      "url": "https://news.ycombinator.com/item?id=50993159",
-      "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-      "metric": {
-        "up": 56,
-        "comments": 80
-      },
-      "heat": 0.063,
-      "publishedAt": "2026-12-21T16:49:21.000Z"
     }
   ],
   "homeCount": 5
