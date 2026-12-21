@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T03:17:49.242Z",
+  "updatedAt": "2026-12-21T03:47:42.224Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 16
+      "count": 18
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50976255",
       "link": "https://github.com/LEXUGE/robotic",
       "metric": {
-        "up": 1423,
-        "comments": 607
+        "up": 1444,
+        "comments": 610
       },
       "heat": 1,
       "publishedAt": "2026-12-20T12:37:23.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1266041",
       "link": "",
       "metric": {
-        "comments": 75
+        "comments": 76
       },
       "heat": 1,
       "publishedAt": "2026-12-20T05:37:12.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1369,
-        "total": 7135
+        "total": 7195
       },
       "heat": 1,
-      "publishedAt": "2026-12-21T03:17:49.242Z"
+      "publishedAt": "2026-12-21T03:47:42.224Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4347,
-        "trend": 3446
+        "likes": 4352,
+        "trend": 3450
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1240,
-        "total": 4486
+        "total": 4535
       },
       "heat": 0.906,
-      "publishedAt": "2026-12-21T03:17:49.242Z"
+      "publishedAt": "2026-12-21T03:47:42.224Z"
     },
     {
       "id": "v2ex:1266069",
@@ -116,7 +116,7 @@
       "metric": {
         "comments": 48
       },
-      "heat": 0.7,
+      "heat": 0.692,
       "publishedAt": "2026-12-20T08:48:37.000Z"
     },
     {
@@ -130,8 +130,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2024,
-        "trend": 1795
+        "likes": 2026,
+        "trend": 1797
       },
       "heat": 0.521,
       "publishedAt": "2026-12-16T13:29:19.000Z"
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 613,
-        "total": 52884
+        "total": 52913
       },
       "heat": 0.448,
-      "publishedAt": "2026-12-21T03:17:49.242Z"
+      "publishedAt": "2026-12-21T03:47:42.224Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -165,10 +165,10 @@
       "link": "",
       "metric": {
         "stars": 533,
-        "total": 11884
+        "total": 11907
       },
       "heat": 0.389,
-      "publishedAt": "2026-12-21T03:17:49.242Z"
+      "publishedAt": "2026-12-21T03:47:42.224Z"
     },
     {
       "id": "v2ex:1265904",
@@ -183,8 +183,25 @@
       "metric": {
         "comments": 32
       },
-      "heat": 0.356,
+      "heat": 0.352,
       "publishedAt": "2026-12-19T07:02:41.000Z"
+    },
+    {
+      "id": "hn:50980867",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "titleZh": "Gemini用户聊天记录标题存在泄露风险",
+      "why": "开发者发现可通过接口获取他人的Gemini聊天记录标题，引发隐私担忧。",
+      "url": "https://news.ycombinator.com/item?id=50980867",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "metric": {
+        "up": 553,
+        "comments": 168
+      },
+      "heat": 0.334,
+      "publishedAt": "2026-12-20T19:52:05.000Z"
     },
     {
       "id": "hn:50977135",
@@ -198,27 +215,10 @@
       "link": "",
       "metric": {
         "up": 164,
-        "comments": 354
-      },
-      "heat": 0.331,
-      "publishedAt": "2026-12-20T14:12:38.000Z"
-    },
-    {
-      "id": "hn:50980867",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "titleZh": "Gemini用户聊天记录标题存在泄露风险",
-      "why": "开发者发现可通过接口获取他人的Gemini聊天记录标题，引发隐私担忧。",
-      "url": "https://news.ycombinator.com/item?id=50980867",
-      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "metric": {
-        "up": 539,
-        "comments": 165
+        "comments": 358
       },
       "heat": 0.33,
-      "publishedAt": "2026-12-20T19:52:05.000Z"
+      "publishedAt": "2026-12-20T14:12:38.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -231,10 +231,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10943,
-        "trend": 1030
+        "likes": 10944,
+        "trend": 1027
       },
-      "heat": 0.299,
+      "heat": 0.298,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -248,10 +248,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1109,
-        "trend": 989
+        "likes": 1114,
+        "trend": 993
       },
-      "heat": 0.287,
+      "heat": 0.288,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -266,10 +266,10 @@
       "link": "",
       "metric": {
         "stars": 327,
-        "total": 890
+        "total": 902
       },
       "heat": 0.239,
-      "publishedAt": "2026-12-21T03:17:49.242Z"
+      "publishedAt": "2026-12-21T03:47:42.224Z"
     },
     {
       "id": "v2ex:1266022",
@@ -284,8 +284,25 @@
       "metric": {
         "comments": 21
       },
-      "heat": 0.233,
+      "heat": 0.231,
       "publishedAt": "2026-12-20T03:21:38.000Z"
+    },
+    {
+      "id": "hn:50983734",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "titleZh": "Anthropic 开发者社区因使用限制引发大规模抗议",
+      "why": "开发者对 Anthropic 的 API 限制政策表示不满，相关 GitHub 讨论热度创下新高。",
+      "url": "https://news.ycombinator.com/item?id=50983734",
+      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "metric": {
+        "up": 245,
+        "comments": 141
+      },
+      "heat": 0.198,
+      "publishedAt": "2026-12-21T00:50:08.000Z"
     },
     {
       "id": "v2ex:1266052",
@@ -300,7 +317,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.178,
+      "heat": 0.176,
       "publishedAt": "2026-12-20T07:08:12.000Z"
     },
     {
@@ -317,25 +334,8 @@
         "likes": 757,
         "trend": 602
       },
-      "heat": 0.175,
-      "publishedAt": "2026-12-16T13:27:53.000Z"
-    },
-    {
-      "id": "hn:50983734",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "titleZh": "Anthropic 开发者社区因使用限制引发大规模抗议",
-      "why": "开发者对 Anthropic 的 API 限制政策表示不满，相关 GitHub 讨论热度创下新高。",
-      "url": "https://news.ycombinator.com/item?id=50983734",
-      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "metric": {
-        "up": 204,
-        "comments": 128
-      },
       "heat": 0.174,
-      "publishedAt": "2026-12-21T00:50:08.000Z"
+      "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
       "id": "v2ex:1266000",
@@ -350,7 +350,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.167,
+      "heat": 0.165,
       "publishedAt": "2026-12-20T01:38:41.000Z"
     },
     {
@@ -365,10 +365,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 25092
+        "total": 25095
       },
       "heat": 0.148,
-      "publishedAt": "2026-12-21T03:17:49.242Z"
+      "publishedAt": "2026-12-21T03:47:42.224Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -405,6 +405,39 @@
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
+      "id": "v2ex:1266105",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
+      "titleZh": "实测对比：GPT-6.3-astra 与 Gemini 4 neon 代码能力",
+      "why": "网友在重写项目时测试对比了两款模型的代码编写效果，发现Gemini 4 neon表现更优。",
+      "url": "https://www.v2ex.com/t/1266105",
+      "link": "",
+      "metric": {
+        "comments": 12
+      },
+      "heat": 0.132,
+      "publishedAt": "2026-12-20T13:57:45.000Z"
+    },
+    {
+      "id": "hn:50983657",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "titleZh": "Anthropic提出：通过法律与加密技术强制执行AI护栏",
+      "why": "引发关于如何通过技术与法律手段确保AI安全性的激烈辩论",
+      "url": "https://news.ycombinator.com/item?id=50983657",
+      "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "metric": {
+        "up": 228,
+        "comments": 61
+      },
+      "heat": 0.131,
+      "publishedAt": "2026-12-21T00:41:17.000Z"
+    },
+    {
       "id": "github:1jehuang/jcode",
       "src": "github",
       "source": "GitHub 趋势",
@@ -416,26 +449,10 @@
       "link": "",
       "metric": {
         "stars": 180,
-        "total": 23123
+        "total": 23138
       },
       "heat": 0.131,
-      "publishedAt": "2026-12-21T03:17:49.242Z"
-    },
-    {
-      "id": "v2ex:1266105",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
-      "titleZh": "实测对比：GPT-6.3-astra 与 Gemini 4 neon 代码能力",
-      "why": "网友在重写项目时测试对比了两款模型的代码编写效果，发现Gemini 4 neon表现更优。",
-      "url": "https://www.v2ex.com/t/1266105",
-      "link": "",
-      "metric": {
-        "comments": 11
-      },
-      "heat": 0.122,
-      "publishedAt": "2026-12-20T13:57:45.000Z"
+      "publishedAt": "2026-12-21T03:47:42.224Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -448,28 +465,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1286,
-        "trend": 422
+        "likes": 1287,
+        "trend": 420
       },
       "heat": 0.122,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 476,
-        "trend": 400
-      },
-      "heat": 0.116,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "v2ex:1266216",
@@ -482,10 +482,43 @@
       "url": "https://www.v2ex.com/t/1266216",
       "link": "",
       "metric": {
+        "comments": 11
+      },
+      "heat": 0.121,
+      "publishedAt": "2026-12-21T02:46:07.000Z"
+    },
+    {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 478,
+        "trend": 401
+      },
+      "heat": 0.116,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "v2ex:1266243",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "臭不要脸的 OpenAI 天天降智",
+      "titleZh": "用户吐槽OpenAI近期模型体验变差",
+      "why": "用户抱怨OpenAI频繁调整模型版本，质疑其通过技术手段降低回答质量。",
+      "url": "https://www.v2ex.com/t/1266243",
+      "link": "",
+      "metric": {
         "comments": 10
       },
-      "heat": 0.111,
-      "publishedAt": "2026-12-21T02:46:07.000Z"
+      "heat": 0.11,
+      "publishedAt": "2026-12-21T03:19:36.000Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -499,7 +532,7 @@
       "link": "",
       "metric": {
         "likes": 16543,
-        "trend": 373
+        "trend": 372
       },
       "heat": 0.108,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -517,7 +550,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.1,
+      "heat": 0.099,
       "publishedAt": "2026-12-20T06:58:50.000Z"
     },
     {
@@ -534,7 +567,7 @@
         "up": 82,
         "comments": 89
       },
-      "heat": 0.099,
+      "heat": 0.098,
       "publishedAt": "2026-12-20T17:35:58.000Z"
     },
     {
@@ -550,25 +583,25 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.089,
+      "heat": 0.088,
       "publishedAt": "2026-12-20T19:28:45.000Z"
     },
     {
-      "id": "hn:50983657",
+      "id": "hn:50984048",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "titleZh": "Anthropic提出：通过法律与加密技术强制执行AI护栏",
-      "why": "引发关于如何通过技术与法律手段确保AI安全性的激烈辩论",
-      "url": "https://news.ycombinator.com/item?id=50983657",
-      "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "titleZh": "Anthropic宣布限制Claude用于预训练新AI模型",
+      "why": "社区讨论此举对AI生态建设及模型数据版权的影响",
+      "url": "https://news.ycombinator.com/item?id=50984048",
+      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
       "metric": {
-        "up": 151,
-        "comments": 39
+        "up": 161,
+        "comments": 31
       },
-      "heat": 0.087,
-      "publishedAt": "2026-12-21T00:41:17.000Z"
+      "heat": 0.084,
+      "publishedAt": "2026-12-21T01:30:52.000Z"
     },
     {
       "id": "hf:model:fishaudio/realtime1-mini-thinker",
@@ -654,39 +687,6 @@
       },
       "heat": 0.061,
       "publishedAt": "2026-12-17T10:34:34.000Z"
-    },
-    {
-      "id": "hn:50984048",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "titleZh": "Anthropic宣布限制Claude用于预训练新AI模型",
-      "why": "社区讨论此举对AI生态建设及模型数据版权的影响",
-      "url": "https://news.ycombinator.com/item?id=50984048",
-      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "metric": {
-        "up": 116,
-        "comments": 20
-      },
-      "heat": 0.059,
-      "publishedAt": "2026-12-21T01:30:52.000Z"
-    },
-    {
-      "id": "v2ex:1266060",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Skydive 不占用套餐额度？",
-      "titleZh": "Skydive 的 AI 模型调用额度消耗异常低",
-      "why": "网友反馈在使用 Skydive 进行高强度设计工作时，套餐额度消耗极少，引起关于计费机制的讨论。",
-      "url": "https://www.v2ex.com/t/1266060",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.044,
-      "publishedAt": "2026-12-20T07:53:25.000Z"
     }
   ],
   "homeCount": 5

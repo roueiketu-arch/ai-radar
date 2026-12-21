@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "hn:50984048",
+      "source": "hn",
+      "sourceName": "Hacker News 热门讨论",
+      "vendor": "Anthropic",
+      "category": "statement",
+      "title": "Anthropic禁止使用Claude数据训练新AI模型",
+      "summary": "Anthropic发布新规定，明确禁止利用Claude生成的输出内容来预训练其他AI模型。该举措旨在保护其模型产出的知识产权，并规范开发者对其API的使用行为，防止未经授权的模型蒸馏与训练。",
+      "originalTitle": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "publishedAt": "2026-12-21T01:30:52.000Z",
+      "importance": 3,
+      "community": true
+    },
+    {
       "id": "status:6e3ba61d669e",
       "source": "status-openai",
       "sourceName": "OpenAI 状态页",
@@ -5044,9 +5058,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-20T01:17:41.151Z",
+  "updatedAt": "2026-12-21T03:47:42.224Z",
   "schema": 2,
   "since": "2026-10-21T16:00:00.000Z",
   "days": 60,
-  "total": 1049
+  "total": 1050
 }
