@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:17:42.716Z",
+  "updatedAt": "2026-12-21T00:47:59.487Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50976255",
       "link": "https://github.com/LEXUGE/robotic",
       "metric": {
-        "up": 1365,
-        "comments": 581
+        "up": 1379,
+        "comments": 594
       },
       "heat": 1,
       "publishedAt": "2026-12-20T12:37:23.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1266041",
       "link": "",
       "metric": {
-        "comments": 64
+        "comments": 65
       },
       "heat": 1,
       "publishedAt": "2026-12-20T05:37:12.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1369,
-        "total": 6848
+        "total": 6871
       },
       "heat": 1,
-      "publishedAt": "2026-12-21T00:17:42.716Z"
+      "publishedAt": "2026-12-21T00:47:59.487Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4302,
-        "trend": 3419
+        "likes": 4310,
+        "trend": 3424
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1240,
-        "total": 4197
+        "total": 4230
       },
       "heat": 0.906,
-      "publishedAt": "2026-12-21T00:17:42.716Z"
+      "publishedAt": "2026-12-21T00:47:59.487Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -114,11 +114,27 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1984,
-        "trend": 1774
+        "likes": 1987,
+        "trend": 1775
       },
-      "heat": 0.519,
+      "heat": 0.518,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "v2ex:1266069",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
+      "titleZh": "网友反馈 Codex 更新后 GPT 模型表现下滑",
+      "why": "用户讨论模型更新后的知识库截止日期变化及推理能力退化现象。",
+      "url": "https://www.v2ex.com/t/1266069",
+      "link": "",
+      "metric": {
+        "comments": 22
+      },
+      "heat": 0.463,
+      "publishedAt": "2026-12-20T08:48:37.000Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -132,26 +148,10 @@
       "link": "",
       "metric": {
         "stars": 613,
-        "total": 52759
+        "total": 52778
       },
       "heat": 0.448,
-      "publishedAt": "2026-12-21T00:17:42.716Z"
-    },
-    {
-      "id": "v2ex:1266069",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
-      "titleZh": "网友反馈 Codex 更新后 GPT 模型表现下滑",
-      "why": "用户讨论模型更新后的知识库截止日期变化及推理能力退化现象。",
-      "url": "https://www.v2ex.com/t/1266069",
-      "link": "",
-      "metric": {
-        "comments": 20
-      },
-      "heat": 0.443,
-      "publishedAt": "2026-12-20T08:48:37.000Z"
+      "publishedAt": "2026-12-21T00:47:59.487Z"
     },
     {
       "id": "v2ex:1266032",
@@ -166,7 +166,7 @@
       "metric": {
         "comments": 18
       },
-      "heat": 0.418,
+      "heat": 0.413,
       "publishedAt": "2026-12-20T04:27:21.000Z"
     },
     {
@@ -181,10 +181,10 @@
       "link": "",
       "metric": {
         "stars": 533,
-        "total": 11757
+        "total": 11776
       },
       "heat": 0.389,
-      "publishedAt": "2026-12-21T00:17:42.716Z"
+      "publishedAt": "2026-12-21T00:47:59.487Z"
     },
     {
       "id": "v2ex:1265863",
@@ -199,7 +199,7 @@
       "metric": {
         "comments": 29
       },
-      "heat": 0.367,
+      "heat": 0.363,
       "publishedAt": "2026-12-19T02:45:14.000Z"
     },
     {
@@ -213,10 +213,10 @@
       "url": "https://news.ycombinator.com/item?id=50972876",
       "link": "https://compute.cheap/models/deepseek-v4-1-flash",
       "metric": {
-        "up": 467,
+        "up": 468,
         "comments": 225
       },
-      "heat": 0.363,
+      "heat": 0.358,
       "publishedAt": "2026-12-20T02:44:21.000Z"
     },
     {
@@ -232,7 +232,7 @@
       "metric": {
         "comments": 27
       },
-      "heat": 0.342,
+      "heat": 0.338,
       "publishedAt": "2026-12-19T07:02:41.000Z"
     },
     {
@@ -246,10 +246,10 @@
       "url": "https://news.ycombinator.com/item?id=50977135",
       "link": "",
       "metric": {
-        "up": 154,
-        "comments": 321
+        "up": 156,
+        "comments": 328
       },
-      "heat": 0.315,
+      "heat": 0.316,
       "publishedAt": "2026-12-20T14:12:38.000Z"
     },
     {
@@ -263,10 +263,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10918,
-        "trend": 1041
+        "likes": 10921,
+        "trend": 1039
       },
-      "heat": 0.304,
+      "heat": 0.303,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -280,11 +280,45 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1068,
-        "trend": 958
+        "likes": 1077,
+        "trend": 966
       },
-      "heat": 0.28,
+      "heat": 0.282,
       "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
+      "id": "hn:50980867",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "titleZh": "Gemini用户聊天记录标题存在泄露风险",
+      "why": "开发者发现可通过接口获取他人的Gemini聊天记录标题，引发隐私担忧。",
+      "url": "https://news.ycombinator.com/item?id=50980867",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "metric": {
+        "up": 399,
+        "comments": 124
+      },
+      "heat": 0.252,
+      "publishedAt": "2026-12-20T19:52:05.000Z"
+    },
+    {
+      "id": "github:hiveforensics-ai/knolo-core",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "HiveForensics-AI/knolo-core：The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "titleZh": "Knolo Core：让AI智能体之间共享知识的框架",
+      "why": "一套创新的知识共享框架，允许智能体通过MCP协议本地化、确定性地共享知识，无需向量数据库。",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "link": "",
+      "metric": {
+        "stars": 327,
+        "total": 813
+      },
+      "heat": 0.239,
+      "publishedAt": "2026-12-21T00:47:59.487Z"
     },
     {
       "id": "v2ex:1265933",
@@ -299,7 +333,7 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.241,
+      "heat": 0.238,
       "publishedAt": "2026-12-19T09:33:40.000Z"
     },
     {
@@ -315,58 +349,8 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.241,
+      "heat": 0.238,
       "publishedAt": "2026-12-19T09:13:39.000Z"
-    },
-    {
-      "id": "github:hiveforensics-ai/knolo-core",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "HiveForensics-AI/knolo-core：The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "titleZh": "Knolo Core：让AI智能体之间共享知识的框架",
-      "why": "一套创新的知识共享框架，允许智能体通过MCP协议本地化、确定性地共享知识，无需向量数据库。",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "link": "",
-      "metric": {
-        "stars": 327,
-        "total": 798
-      },
-      "heat": 0.239,
-      "publishedAt": "2026-12-21T00:17:42.716Z"
-    },
-    {
-      "id": "hn:50980867",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "titleZh": "Gemini用户聊天记录标题存在泄露风险",
-      "why": "开发者发现可通过接口获取他人的Gemini聊天记录标题，引发隐私担忧。",
-      "url": "https://news.ycombinator.com/item?id=50980867",
-      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "metric": {
-        "up": 348,
-        "comments": 106
-      },
-      "heat": 0.222,
-      "publishedAt": "2026-12-20T19:52:05.000Z"
-    },
-    {
-      "id": "v2ex:1266111",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "让 Astra 审核一个大型代码库，每一轮都可以找出新的 P2 P3 问题，你遇到这种情况你怎么办？",
-      "titleZh": "如何应对 Astra 反复指出代码库中的不同问题",
-      "why": "开发者讨论在使用 AI 工具 Astra 审核代码时，面对持续出现的各种级别报错应如何处理。",
-      "url": "https://www.v2ex.com/t/1266111",
-      "link": "",
-      "metric": {
-        "comments": 17
-      },
-      "heat": 0.215,
-      "publishedAt": "2026-12-20T14:43:04.000Z"
     },
     {
       "id": "v2ex:1266022",
@@ -381,7 +365,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.203,
+      "heat": 0.2,
       "publishedAt": "2026-12-20T03:21:38.000Z"
     },
     {
@@ -397,7 +381,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.19,
+      "heat": 0.188,
       "publishedAt": "2026-12-20T01:38:41.000Z"
     },
     {
@@ -413,7 +397,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.19,
+      "heat": 0.188,
       "publishedAt": "2026-12-20T07:08:12.000Z"
     },
     {
@@ -427,7 +411,7 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 736,
+        "likes": 737,
         "trend": 592
       },
       "heat": 0.173,
@@ -445,10 +429,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 25044
+        "total": 25046
       },
       "heat": 0.148,
-      "publishedAt": "2026-12-21T00:17:42.716Z"
+      "publishedAt": "2026-12-21T00:47:59.487Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -461,8 +445,8 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 633,
-        "trend": 484
+        "likes": 640,
+        "trend": 486
       },
       "heat": 0.142,
       "publishedAt": "2026-12-14T20:22:01.000Z"
@@ -478,8 +462,8 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 630,
-        "trend": 455
+        "likes": 633,
+        "trend": 457
       },
       "heat": 0.133,
       "publishedAt": "2026-12-16T02:51:33.000Z"
@@ -496,10 +480,10 @@
       "link": "",
       "metric": {
         "stars": 180,
-        "total": 23046
+        "total": 23056
       },
       "heat": 0.131,
-      "publishedAt": "2026-12-21T00:17:42.716Z"
+      "publishedAt": "2026-12-21T00:47:59.487Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -512,11 +496,27 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1273,
+        "likes": 1276,
         "trend": 429
       },
       "heat": 0.125,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "v2ex:1266105",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
+      "titleZh": "实测对比：GPT-6.3-astra 与 Gemini 4 neon 代码能力",
+      "why": "网友在重写项目时测试对比了两款模型的代码编写效果，发现Gemini 4 neon表现更优。",
+      "url": "https://www.v2ex.com/t/1266105",
+      "link": "",
+      "metric": {
+        "comments": 9
+      },
+      "heat": 0.113,
+      "publishedAt": "2026-12-20T13:57:45.000Z"
     },
     {
       "id": "v2ex:1266049",
@@ -531,7 +531,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.114,
+      "heat": 0.113,
       "publishedAt": "2026-12-20T06:58:50.000Z"
     },
     {
@@ -545,8 +545,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16520,
-        "trend": 372
+        "likes": 16524,
+        "trend": 373
       },
       "heat": 0.109,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -562,8 +562,8 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 441,
-        "trend": 368
+        "likes": 445,
+        "trend": 370
       },
       "heat": 0.108,
       "publishedAt": "2026-12-18T05:31:50.000Z"
@@ -579,27 +579,11 @@
       "url": "https://news.ycombinator.com/item?id=50979301",
       "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
       "metric": {
-        "up": 80,
+        "up": 81,
         "comments": 89
       },
-      "heat": 0.102,
-      "publishedAt": "2026-12-20T17:35:58.000Z"
-    },
-    {
-      "id": "v2ex:1266105",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
-      "titleZh": "实测对比：GPT-6.3-astra 与 Gemini 4 neon 代码能力",
-      "why": "网友在重写项目时测试对比了两款模型的代码编写效果，发现Gemini 4 neon表现更优。",
-      "url": "https://www.v2ex.com/t/1266105",
-      "link": "",
-      "metric": {
-        "comments": 8
-      },
       "heat": 0.101,
-      "publishedAt": "2026-12-20T13:57:45.000Z"
+      "publishedAt": "2026-12-20T17:35:58.000Z"
     },
     {
       "id": "hf:model:fishaudio/realtime1-mini-thinker",
@@ -612,7 +596,7 @@
       "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
       "link": "",
       "metric": {
-        "likes": 452,
+        "likes": 454,
         "trend": 277
       },
       "heat": 0.081,
@@ -629,7 +613,7 @@
       "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
       "link": "",
       "metric": {
-        "likes": 421,
+        "likes": 423,
         "trend": 263
       },
       "heat": 0.077,
@@ -646,7 +630,7 @@
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
       "link": "",
       "metric": {
-        "likes": 431,
+        "likes": 435,
         "trend": 226
       },
       "heat": 0.066,
@@ -680,11 +664,27 @@
       "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
       "link": "",
       "metric": {
-        "likes": 316,
+        "likes": 318,
         "trend": 210
       },
       "heat": 0.061,
       "publishedAt": "2026-12-17T10:34:34.000Z"
+    },
+    {
+      "id": "v2ex:1266133",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？",
+      "titleZh": "Claude、ChatGPT 与 Gemini：谁在跨语言重构中更强？",
+      "why": "开发者在讨论大模型处理复杂 Java 项目迁移至 Golang 的能力及局限性。",
+      "url": "https://www.v2ex.com/t/1266133",
+      "link": "",
+      "metric": {
+        "comments": 4
+      },
+      "heat": 0.05,
+      "publishedAt": "2026-12-20T19:28:45.000Z"
     }
   ],
   "homeCount": 5
