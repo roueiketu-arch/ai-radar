@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:47:59.487Z",
+  "updatedAt": "2026-12-21T01:17:58.780Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 24
+      "count": 25
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=50976255",
       "link": "https://github.com/LEXUGE/robotic",
       "metric": {
-        "up": 1379,
-        "comments": 594
+        "up": 1384,
+        "comments": 599
       },
       "heat": 1,
       "publishedAt": "2026-12-20T12:37:23.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1266041",
       "link": "",
       "metric": {
-        "comments": 65
+        "comments": 68
       },
       "heat": 1,
       "publishedAt": "2026-12-20T05:37:12.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1369,
-        "total": 6871
+        "total": 6905
       },
       "heat": 1,
-      "publishedAt": "2026-12-21T00:47:59.487Z"
+      "publishedAt": "2026-12-21T01:17:58.780Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4310,
-        "trend": 3424
+        "likes": 4316,
+        "trend": 3426
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1240,
-        "total": 4230
+        "total": 4263
       },
       "heat": 0.906,
-      "publishedAt": "2026-12-21T00:47:59.487Z"
+      "publishedAt": "2026-12-21T01:17:58.780Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -114,10 +114,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1987,
-        "trend": 1775
+        "likes": 2001,
+        "trend": 1782
       },
-      "heat": 0.518,
+      "heat": 0.52,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -131,9 +131,9 @@
       "url": "https://www.v2ex.com/t/1266069",
       "link": "",
       "metric": {
-        "comments": 22
+        "comments": 28
       },
-      "heat": 0.463,
+      "heat": 0.518,
       "publishedAt": "2026-12-20T08:48:37.000Z"
     },
     {
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 613,
-        "total": 52778
+        "total": 52794
       },
       "heat": 0.448,
-      "publishedAt": "2026-12-21T00:47:59.487Z"
+      "publishedAt": "2026-12-21T01:17:58.780Z"
     },
     {
       "id": "v2ex:1266032",
@@ -164,9 +164,9 @@
       "url": "https://www.v2ex.com/t/1266032",
       "link": "",
       "metric": {
-        "comments": 18
+        "comments": 19
       },
-      "heat": 0.413,
+      "heat": 0.41,
       "publishedAt": "2026-12-20T04:27:21.000Z"
     },
     {
@@ -181,10 +181,27 @@
       "link": "",
       "metric": {
         "stars": 533,
-        "total": 11776
+        "total": 11796
       },
       "heat": 0.389,
-      "publishedAt": "2026-12-21T00:47:59.487Z"
+      "publishedAt": "2026-12-21T01:17:58.780Z"
+    },
+    {
+      "id": "hn:50972876",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "titleZh": "DeepSeek v4.1 无删减版模型部署实测",
+      "why": "网友分享了极速部署方案，实现超高性能的每秒812 token输出。",
+      "url": "https://news.ycombinator.com/item?id=50972876",
+      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "metric": {
+        "up": 468,
+        "comments": 227
+      },
+      "heat": 0.357,
+      "publishedAt": "2026-12-20T02:44:21.000Z"
     },
     {
       "id": "v2ex:1265863",
@@ -199,25 +216,8 @@
       "metric": {
         "comments": 29
       },
-      "heat": 0.363,
+      "heat": 0.349,
       "publishedAt": "2026-12-19T02:45:14.000Z"
-    },
-    {
-      "id": "hn:50972876",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "titleZh": "DeepSeek v4.1 无删减版模型部署实测",
-      "why": "网友分享了极速部署方案，实现超高性能的每秒812 token输出。",
-      "url": "https://news.ycombinator.com/item?id=50972876",
-      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "metric": {
-        "up": 468,
-        "comments": 225
-      },
-      "heat": 0.358,
-      "publishedAt": "2026-12-20T02:44:21.000Z"
     },
     {
       "id": "v2ex:1265904",
@@ -230,9 +230,9 @@
       "url": "https://www.v2ex.com/t/1265904",
       "link": "",
       "metric": {
-        "comments": 27
+        "comments": 28
       },
-      "heat": 0.338,
+      "heat": 0.337,
       "publishedAt": "2026-12-19T07:02:41.000Z"
     },
     {
@@ -246,10 +246,10 @@
       "url": "https://news.ycombinator.com/item?id=50977135",
       "link": "",
       "metric": {
-        "up": 156,
-        "comments": 328
+        "up": 158,
+        "comments": 333
       },
-      "heat": 0.316,
+      "heat": 0.319,
       "publishedAt": "2026-12-20T14:12:38.000Z"
     },
     {
@@ -263,8 +263,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10921,
-        "trend": 1039
+        "likes": 10929,
+        "trend": 1037
       },
       "heat": 0.303,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -280,10 +280,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1077,
-        "trend": 966
+        "likes": 1083,
+        "trend": 970
       },
-      "heat": 0.282,
+      "heat": 0.283,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -297,11 +297,27 @@
       "url": "https://news.ycombinator.com/item?id=50980867",
       "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "metric": {
-        "up": 399,
-        "comments": 124
+        "up": 435,
+        "comments": 136
       },
-      "heat": 0.252,
+      "heat": 0.274,
       "publishedAt": "2026-12-20T19:52:05.000Z"
+    },
+    {
+      "id": "v2ex:1265933",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "astra6.3 是我见过最有人味的模型",
+      "titleZh": "网友评测：Astra 6.3 模型的表现更具“人味”",
+      "why": "用户实测对比了多个模型在阅读文档后的表现，认为 Astra 6.3 的交互体验更出色。",
+      "url": "https://www.v2ex.com/t/1265933",
+      "link": "",
+      "metric": {
+        "comments": 20
+      },
+      "heat": 0.241,
+      "publishedAt": "2026-12-19T09:33:40.000Z"
     },
     {
       "id": "github:hiveforensics-ai/knolo-core",
@@ -315,42 +331,10 @@
       "link": "",
       "metric": {
         "stars": 327,
-        "total": 813
+        "total": 827
       },
       "heat": 0.239,
-      "publishedAt": "2026-12-21T00:47:59.487Z"
-    },
-    {
-      "id": "v2ex:1265933",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "astra6.3 是我见过最有人味的模型",
-      "titleZh": "网友评测：Astra 6.3 模型的表现更具“人味”",
-      "why": "用户实测对比了多个模型在阅读文档后的表现，认为 Astra 6.3 的交互体验更出色。",
-      "url": "https://www.v2ex.com/t/1265933",
-      "link": "",
-      "metric": {
-        "comments": 19
-      },
-      "heat": 0.238,
-      "publishedAt": "2026-12-19T09:33:40.000Z"
-    },
-    {
-      "id": "v2ex:1265931",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "各位明早 GPT 重置了，你蹬完了吗？",
-      "titleZh": "关于 ChatGPT 每月额度重置的讨论",
-      "why": "网友们讨论在每月额度刷新前，如何充分利用剩下的 GPT-4 使用次数。",
-      "url": "https://www.v2ex.com/t/1265931",
-      "link": "",
-      "metric": {
-        "comments": 19
-      },
-      "heat": 0.238,
-      "publishedAt": "2026-12-19T09:13:39.000Z"
+      "publishedAt": "2026-12-21T01:17:58.780Z"
     },
     {
       "id": "v2ex:1266022",
@@ -365,7 +349,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.2,
+      "heat": 0.193,
       "publishedAt": "2026-12-20T03:21:38.000Z"
     },
     {
@@ -381,7 +365,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.188,
+      "heat": 0.181,
       "publishedAt": "2026-12-20T01:38:41.000Z"
     },
     {
@@ -397,7 +381,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.188,
+      "heat": 0.181,
       "publishedAt": "2026-12-20T07:08:12.000Z"
     },
     {
@@ -411,8 +395,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 737,
-        "trend": 592
+        "likes": 739,
+        "trend": 593
       },
       "heat": 0.173,
       "publishedAt": "2026-12-16T13:27:53.000Z"
@@ -429,10 +413,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 25046
+        "total": 25051
       },
       "heat": 0.148,
-      "publishedAt": "2026-12-21T00:47:59.487Z"
+      "publishedAt": "2026-12-21T01:17:58.780Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -445,8 +429,8 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 640,
-        "trend": 486
+        "likes": 642,
+        "trend": 488
       },
       "heat": 0.142,
       "publishedAt": "2026-12-14T20:22:01.000Z"
@@ -462,10 +446,10 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 633,
-        "trend": 457
+        "likes": 638,
+        "trend": 458
       },
-      "heat": 0.133,
+      "heat": 0.134,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -480,10 +464,10 @@
       "link": "",
       "metric": {
         "stars": 180,
-        "total": 23056
+        "total": 23070
       },
       "heat": 0.131,
-      "publishedAt": "2026-12-21T00:47:59.487Z"
+      "publishedAt": "2026-12-21T01:17:58.780Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -496,43 +480,11 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1276,
-        "trend": 429
+        "likes": 1280,
+        "trend": 426
       },
-      "heat": 0.125,
+      "heat": 0.124,
       "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "v2ex:1266105",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
-      "titleZh": "实测对比：GPT-6.3-astra 与 Gemini 4 neon 代码能力",
-      "why": "网友在重写项目时测试对比了两款模型的代码编写效果，发现Gemini 4 neon表现更优。",
-      "url": "https://www.v2ex.com/t/1266105",
-      "link": "",
-      "metric": {
-        "comments": 9
-      },
-      "heat": 0.113,
-      "publishedAt": "2026-12-20T13:57:45.000Z"
-    },
-    {
-      "id": "v2ex:1266049",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "结帖：Claude 账号无法恢复，在准备新的账号",
-      "titleZh": "Claude 账号因区域限制遭封禁，申诉被驳回",
-      "why": "用户反馈使用 Claude 账号时因违反区域政策被封，申诉失败且无法恢复。",
-      "url": "https://www.v2ex.com/t/1266049",
-      "link": "",
-      "metric": {
-        "comments": 9
-      },
-      "heat": 0.113,
-      "publishedAt": "2026-12-20T06:58:50.000Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -545,8 +497,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16524,
-        "trend": 373
+        "likes": 16529,
+        "trend": 375
       },
       "heat": 0.109,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -562,11 +514,43 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 445,
-        "trend": 370
+        "likes": 449,
+        "trend": 374
+      },
+      "heat": 0.109,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "v2ex:1266105",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
+      "titleZh": "实测对比：GPT-6.3-astra 与 Gemini 4 neon 代码能力",
+      "why": "网友在重写项目时测试对比了两款模型的代码编写效果，发现Gemini 4 neon表现更优。",
+      "url": "https://www.v2ex.com/t/1266105",
+      "link": "",
+      "metric": {
+        "comments": 9
       },
       "heat": 0.108,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
+      "publishedAt": "2026-12-20T13:57:45.000Z"
+    },
+    {
+      "id": "v2ex:1266049",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "结帖：Claude 账号无法恢复，在准备新的账号",
+      "titleZh": "Claude 账号因区域限制遭封禁，申诉被驳回",
+      "why": "用户反馈使用 Claude 账号时因违反区域政策被封，申诉失败且无法恢复。",
+      "url": "https://www.v2ex.com/t/1266049",
+      "link": "",
+      "metric": {
+        "comments": 9
+      },
+      "heat": 0.108,
+      "publishedAt": "2026-12-20T06:58:50.000Z"
     },
     {
       "id": "hn:50979301",
@@ -582,7 +566,7 @@
         "up": 81,
         "comments": 89
       },
-      "heat": 0.101,
+      "heat": 0.1,
       "publishedAt": "2026-12-20T17:35:58.000Z"
     },
     {
@@ -596,10 +580,10 @@
       "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
       "link": "",
       "metric": {
-        "likes": 454,
-        "trend": 277
+        "likes": 459,
+        "trend": 280
       },
-      "heat": 0.081,
+      "heat": 0.082,
       "publishedAt": "2026-12-11T07:23:18.000Z"
     },
     {
@@ -613,7 +597,7 @@
       "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
       "link": "",
       "metric": {
-        "likes": 423,
+        "likes": 427,
         "trend": 263
       },
       "heat": 0.077,
@@ -630,7 +614,7 @@
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
       "link": "",
       "metric": {
-        "likes": 435,
+        "likes": 439,
         "trend": 226
       },
       "heat": 0.066,
@@ -647,7 +631,7 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 701,
+        "likes": 703,
         "trend": 225
       },
       "heat": 0.066,
@@ -664,7 +648,7 @@
       "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
       "link": "",
       "metric": {
-        "likes": 318,
+        "likes": 319,
         "trend": 210
       },
       "heat": 0.061,
@@ -681,10 +665,27 @@
       "url": "https://www.v2ex.com/t/1266133",
       "link": "",
       "metric": {
-        "comments": 4
+        "comments": 5
       },
-      "heat": 0.05,
+      "heat": 0.06,
       "publishedAt": "2026-12-20T19:28:45.000Z"
+    },
+    {
+      "id": "github:ag-ui-protocol/ag-ui",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "ag-ui-protocol/ag-ui：AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "titleZh": "AG-UI：将 AI Agent 集成到前端的通用协议",
+      "why": "开发者试图建立统一标准，让 AI 智能体更方便地与前端页面进行交互。",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "link": "",
+      "metric": {
+        "stars": 57,
+        "total": 23354
+      },
+      "heat": 0.042,
+      "publishedAt": "2026-12-21T01:17:58.780Z"
     }
   ],
   "homeCount": 5
