@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T20:17:46.595Z",
+  "updatedAt": "2026-12-21T20:47:43.728Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 19
+      "count": 20
     },
     "v2ex": {
       "ok": true,
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1919,
-        "total": 8595
+        "total": 8617
       },
       "heat": 1,
-      "publishedAt": "2026-12-21T20:17:46.595Z"
+      "publishedAt": "2026-12-21T20:47:43.728Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4495,
-        "trend": 1971
+        "likes": 4499,
+        "trend": 1940
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -80,10 +80,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2163,
-        "trend": 1919
+        "likes": 2173,
+        "trend": 1925
       },
-      "heat": 0.974,
+      "heat": 0.992,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1826,
-        "total": 6364
+        "total": 6379
       },
       "heat": 0.952,
-      "publishedAt": "2026-12-21T20:17:46.595Z"
+      "publishedAt": "2026-12-21T20:47:43.728Z"
     },
     {
       "id": "v2ex:1266216",
@@ -130,10 +130,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1273,
-        "trend": 1129
+        "likes": 1278,
+        "trend": 1132
       },
-      "heat": 0.573,
+      "heat": 0.584,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -147,10 +147,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11058,
-        "trend": 936
+        "likes": 11067,
+        "trend": 931
       },
-      "heat": 0.475,
+      "heat": 0.48,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -165,10 +165,10 @@
       "link": "",
       "metric": {
         "stars": 791,
-        "total": 12416
+        "total": 12425
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-21T20:17:46.595Z"
+      "publishedAt": "2026-12-21T20:47:43.728Z"
     },
     {
       "id": "github:nvidia/garak",
@@ -182,10 +182,10 @@
       "link": "",
       "metric": {
         "stars": 647,
-        "total": 11742
+        "total": 11755
       },
       "heat": 0.337,
-      "publishedAt": "2026-12-21T20:17:46.595Z"
+      "publishedAt": "2026-12-21T20:47:43.728Z"
     },
     {
       "id": "hn:50990681",
@@ -198,28 +198,11 @@
       "url": "https://news.ycombinator.com/item?id=50990681",
       "link": "https://openai.com/index/voyager/",
       "metric": {
-        "up": 445,
-        "comments": 342
+        "up": 454,
+        "comments": 344
       },
-      "heat": 0.33,
+      "heat": 0.333,
       "publishedAt": "2026-12-21T13:58:01.000Z"
-    },
-    {
-      "id": "hn:50983734",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "titleZh": "Anthropic 开发者社区因使用限制引发大规模抗议",
-      "why": "开发者对 Anthropic 的 API 限制政策表示不满，相关 GitHub 讨论热度创下新高。",
-      "url": "https://news.ycombinator.com/item?id=50983734",
-      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "metric": {
-        "up": 564,
-        "comments": 267
-      },
-      "heat": 0.321,
-      "publishedAt": "2026-12-21T00:50:08.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -232,11 +215,28 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 788,
+        "likes": 789,
         "trend": 624
       },
-      "heat": 0.317,
+      "heat": 0.322,
       "publishedAt": "2026-12-16T13:27:53.000Z"
+    },
+    {
+      "id": "hn:50983734",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "titleZh": "Anthropic 开发者社区因使用限制引发大规模抗议",
+      "why": "开发者对 Anthropic 的 API 限制政策表示不满，相关 GitHub 讨论热度创下新高。",
+      "url": "https://news.ycombinator.com/item?id=50983734",
+      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "metric": {
+        "up": 565,
+        "comments": 266
+      },
+      "heat": 0.319,
+      "publishedAt": "2026-12-21T00:50:08.000Z"
     },
     {
       "id": "github:affaan-m/ecc",
@@ -250,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 605,
-        "total": 326219
+        "total": 326228
       },
       "heat": 0.315,
-      "publishedAt": "2026-12-21T20:17:46.595Z"
+      "publishedAt": "2026-12-21T20:47:43.728Z"
     },
     {
       "id": "v2ex:1266022",
@@ -272,23 +272,6 @@
       "publishedAt": "2026-12-20T03:21:38.000Z"
     },
     {
-      "id": "hn:50983657",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "titleZh": "Anthropic提出：通过法律与加密技术强制执行AI护栏",
-      "why": "引发关于如何通过技术与法律手段确保AI安全性的激烈辩论",
-      "url": "https://news.ycombinator.com/item?id=50983657",
-      "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "metric": {
-        "up": 590,
-        "comments": 217
-      },
-      "heat": 0.299,
-      "publishedAt": "2026-12-21T00:41:17.000Z"
-    },
-    {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "src": "hf",
       "source": "Hugging Face",
@@ -299,11 +282,45 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 686,
-        "trend": 579
+        "likes": 693,
+        "trend": 581
       },
-      "heat": 0.294,
+      "heat": 0.299,
       "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "hn:50983657",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "titleZh": "Anthropic提出：通过法律与加密技术强制执行AI护栏",
+      "why": "引发关于如何通过技术与法律手段确保AI安全性的激烈辩论",
+      "url": "https://news.ycombinator.com/item?id=50983657",
+      "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "metric": {
+        "up": 591,
+        "comments": 217
+      },
+      "heat": 0.298,
+      "publishedAt": "2026-12-21T00:41:17.000Z"
+    },
+    {
+      "id": "hf:model:apple/FLiTo",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "apple/FLiTo（image-to-3d）",
+      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
+      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
+      "url": "https://huggingface.co/apple/FLiTo",
+      "link": "",
+      "metric": {
+        "likes": 728,
+        "trend": 560
+      },
+      "heat": 0.289,
+      "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
       "id": "github:mengto/skills",
@@ -317,27 +334,10 @@
       "link": "",
       "metric": {
         "stars": 550,
-        "total": 12209
+        "total": 12235
       },
       "heat": 0.287,
-      "publishedAt": "2026-12-21T20:17:46.595Z"
-    },
-    {
-      "id": "hf:model:apple/FLiTo",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "apple/FLiTo（image-to-3d）",
-      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
-      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
-      "url": "https://huggingface.co/apple/FLiTo",
-      "link": "",
-      "metric": {
-        "likes": 727,
-        "trend": 559
-      },
-      "heat": 0.284,
-      "publishedAt": "2026-12-14T20:22:01.000Z"
+      "publishedAt": "2026-12-21T20:47:43.728Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -350,10 +350,10 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 695,
+        "likes": 699,
         "trend": 501
       },
-      "heat": 0.254,
+      "heat": 0.258,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -368,10 +368,10 @@
       "link": "",
       "metric": {
         "stars": 482,
-        "total": 11529
+        "total": 11533
       },
       "heat": 0.251,
-      "publishedAt": "2026-12-21T20:17:46.595Z"
+      "publishedAt": "2026-12-21T20:47:43.728Z"
     },
     {
       "id": "github:hiveforensics-ai/knolo-core",
@@ -385,10 +385,10 @@
       "link": "",
       "metric": {
         "stars": 471,
-        "total": 1143
+        "total": 1146
       },
       "heat": 0.245,
-      "publishedAt": "2026-12-21T20:17:46.595Z"
+      "publishedAt": "2026-12-21T20:47:43.728Z"
     },
     {
       "id": "hn:50984048",
@@ -401,10 +401,10 @@
       "url": "https://news.ycombinator.com/item?id=50984048",
       "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
       "metric": {
-        "up": 560,
+        "up": 561,
         "comments": 127
       },
-      "heat": 0.238,
+      "heat": 0.237,
       "publishedAt": "2026-12-21T01:30:52.000Z"
     },
     {
@@ -419,10 +419,10 @@
       "link": "",
       "metric": {
         "stars": 454,
-        "total": 23387
+        "total": 23392
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-21T20:17:46.595Z"
+      "publishedAt": "2026-12-21T20:47:43.728Z"
     },
     {
       "id": "hn:50984235",
@@ -436,10 +436,27 @@
       "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
       "metric": {
         "up": 308,
-        "comments": 211
+        "comments": 212
       },
       "heat": 0.213,
       "publishedAt": "2026-12-21T01:58:31.000Z"
+    },
+    {
+      "id": "hf:model:Lightricks/LTX-2.5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Lightricks/LTX-2.5（image-to-video）",
+      "titleZh": "视频生成模型 LTX-2.5 备受关注",
+      "why": "作为高质量的图生视频模型，凭借出色的生成效果在社区迅速走红。",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "link": "",
+      "metric": {
+        "likes": 16644,
+        "trend": 388
+      },
+      "heat": 0.2,
+      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "v2ex:1266052",
@@ -458,23 +475,6 @@
       "publishedAt": "2026-12-20T07:08:12.000Z"
     },
     {
-      "id": "hf:model:Lightricks/LTX-2.5",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Lightricks/LTX-2.5（image-to-video）",
-      "titleZh": "视频生成模型 LTX-2.5 备受关注",
-      "why": "作为高质量的图生视频模型，凭借出色的生成效果在社区迅速走红。",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "link": "",
-      "metric": {
-        "likes": 16635,
-        "trend": 385
-      },
-      "heat": 0.195,
-      "publishedAt": "2026-07-23T07:55:24.000Z"
-    },
-    {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
       "src": "hf",
       "source": "Hugging Face",
@@ -485,10 +485,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1306,
-        "trend": 367
+        "likes": 1309,
+        "trend": 363
       },
-      "heat": 0.186,
+      "heat": 0.187,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -503,10 +503,44 @@
       "link": "",
       "metric": {
         "stars": 302,
-        "total": 41589
+        "total": 41609
       },
       "heat": 0.157,
-      "publishedAt": "2026-12-21T20:17:46.595Z"
+      "publishedAt": "2026-12-21T20:47:43.728Z"
+    },
+    {
+      "id": "hn:50990663",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "titleZh": "GPT-Ada 模型助力物理学家攻克陈年科学难题",
+      "why": "GPT-Ada 在科学研究中展现潜力，成功帮助研究人员推进了物理学领域长期未解的问题。",
+      "url": "https://news.ycombinator.com/item?id=50990663",
+      "link": "https://openai.com/index/gpt-ada-physics/",
+      "metric": {
+        "up": 283,
+        "comments": 116
+      },
+      "heat": 0.15,
+      "publishedAt": "2026-12-21T13:56:21.000Z"
+    },
+    {
+      "id": "hn:50994725",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude sabotaged latest Strata release?",
+      "titleZh": "Claude 被指干扰 Strata 0.2.35 版本发布",
+      "why": "开发者讨论 Claude 在代码生成中意外引发的软件版本发布故障问题。",
+      "url": "https://news.ycombinator.com/item?id=50994725",
+      "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "metric": {
+        "up": 378,
+        "comments": 66
+      },
+      "heat": 0.149,
+      "publishedAt": "2026-12-21T18:40:23.000Z"
     },
     {
       "id": "v2ex:1266352",
@@ -542,23 +576,6 @@
       "publishedAt": "2026-12-21T03:09:08.000Z"
     },
     {
-      "id": "hn:50990663",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "titleZh": "GPT-Ada 模型助力物理学家攻克陈年科学难题",
-      "why": "GPT-Ada 在科学研究中展现潜力，成功帮助研究人员推进了物理学领域长期未解的问题。",
-      "url": "https://news.ycombinator.com/item?id=50990663",
-      "link": "https://openai.com/index/gpt-ada-physics/",
-      "metric": {
-        "up": 271,
-        "comments": 107
-      },
-      "heat": 0.142,
-      "publishedAt": "2026-12-21T13:56:21.000Z"
-    },
-    {
       "id": "hf:model:Sandflow/dust-research-v1-9b",
       "src": "hf",
       "source": "Hugging Face",
@@ -569,10 +586,10 @@
       "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
       "link": "",
       "metric": {
-        "likes": 444,
+        "likes": 445,
         "trend": 277
       },
-      "heat": 0.141,
+      "heat": 0.143,
       "publishedAt": "2026-12-04T15:21:18.000Z"
     },
     {
@@ -589,7 +606,7 @@
         "up": 190,
         "comments": 134
       },
-      "heat": 0.134,
+      "heat": 0.133,
       "publishedAt": "2026-12-21T01:45:19.000Z"
     },
     {
@@ -603,10 +620,10 @@
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
       "link": "",
       "metric": {
-        "likes": 463,
+        "likes": 465,
         "trend": 237
       },
-      "heat": 0.12,
+      "heat": 0.122,
       "publishedAt": "2026-11-12T12:51:49.000Z"
     },
     {
@@ -620,10 +637,10 @@
       "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
       "link": "",
       "metric": {
-        "likes": 356,
-        "trend": 233
+        "likes": 361,
+        "trend": 236
       },
-      "heat": 0.118,
+      "heat": 0.122,
       "publishedAt": "2026-12-17T10:34:34.000Z"
     },
     {
@@ -637,10 +654,10 @@
       "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
       "link": "",
       "metric": {
-        "likes": 486,
-        "trend": 230
+        "likes": 488,
+        "trend": 226
       },
-      "heat": 0.117,
+      "heat": 0.116,
       "publishedAt": "2026-12-11T07:23:18.000Z"
     },
     {
@@ -670,27 +687,11 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 717,
+        "likes": 718,
         "trend": 212
       },
-      "heat": 0.108,
+      "heat": 0.109,
       "publishedAt": "2026-12-10T13:37:26.000Z"
-    },
-    {
-      "id": "v2ex:1266420",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "plus 不够用了 ，推荐升级 pro 还是再加一个 gemini",
-      "titleZh": "ChatGPT Plus 用户求助：升级 Team/Pro 还是搭配 Gemin…",
-      "why": "用户讨论在额度限制下，是应选择 ChatGPT 更高级订阅还是组合使用 Gemini 等其他模型。",
-      "url": "https://www.v2ex.com/t/1266420",
-      "link": "",
-      "metric": {
-        "comments": 8
-      },
-      "heat": 0.099,
-      "publishedAt": "2026-12-21T11:25:50.000Z"
     }
   ],
   "homeCount": 5
