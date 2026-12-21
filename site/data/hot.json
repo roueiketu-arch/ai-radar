@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T19:17:45.173Z",
+  "updatedAt": "2026-12-21T19:32:52.024Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 19
+      "count": 20
     },
     "v2ex": {
       "ok": true,
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1919,
-        "total": 8532
+        "total": 8548
       },
       "heat": 1,
-      "publishedAt": "2026-12-21T19:17:45.173Z"
+      "publishedAt": "2026-12-21T19:32:52.024Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,11 +63,28 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4480,
-        "trend": 2018
+        "likes": 4482,
+        "trend": 2002
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
+      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 2151,
+        "trend": 1912
+      },
+      "heat": 0.955,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "github:google/gnm",
@@ -81,27 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1826,
-        "total": 6309
+        "total": 6325
       },
       "heat": 0.952,
-      "publishedAt": "2026-12-21T19:17:45.173Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
-      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 2149,
-        "trend": 1911
-      },
-      "heat": 0.947,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
+      "publishedAt": "2026-12-21T19:32:52.024Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -117,7 +117,7 @@
         "likes": 1268,
         "trend": 1127
       },
-      "heat": 0.558,
+      "heat": 0.563,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11044,
+        "likes": 11048,
         "trend": 937
       },
-      "heat": 0.464,
+      "heat": 0.468,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -149,10 +149,10 @@
       "link": "",
       "metric": {
         "stars": 791,
-        "total": 12398
+        "total": 12403
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-21T19:17:45.173Z"
+      "publishedAt": "2026-12-21T19:32:52.024Z"
     },
     {
       "id": "hn:50980867",
@@ -165,10 +165,10 @@
       "url": "https://news.ycombinator.com/item?id=50980867",
       "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "metric": {
-        "up": 833,
-        "comments": 234
+        "up": 835,
+        "comments": 235
       },
-      "heat": 0.382,
+      "heat": 0.383,
       "publishedAt": "2026-12-20T19:52:05.000Z"
     },
     {
@@ -183,44 +183,10 @@
       "link": "",
       "metric": {
         "stars": 647,
-        "total": 11697
+        "total": 11708
       },
       "heat": 0.337,
-      "publishedAt": "2026-12-21T19:17:45.173Z"
-    },
-    {
-      "id": "github:affaan-m/ecc",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "affaan-m/ECC：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "titleZh": "ECC：优化 AI 编程代理性能的框架",
-      "why": "提升 Claude Code 和 Cursor 等编程 AI 的任务执行效率。",
-      "url": "https://github.com/affaan-m/ECC",
-      "link": "",
-      "metric": {
-        "stars": 630,
-        "total": 326192
-      },
-      "heat": 0.328,
-      "publishedAt": "2026-12-21T19:17:45.173Z"
-    },
-    {
-      "id": "hn:50983734",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "titleZh": "Anthropic 开发者社区因使用限制引发大规模抗议",
-      "why": "开发者对 Anthropic 的 API 限制政策表示不满，相关 GitHub 讨论热度创下新高。",
-      "url": "https://news.ycombinator.com/item?id=50983734",
-      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "metric": {
-        "up": 561,
-        "comments": 262
-      },
-      "heat": 0.319,
-      "publishedAt": "2026-12-21T00:50:08.000Z"
+      "publishedAt": "2026-12-21T19:32:52.024Z"
     },
     {
       "id": "hn:50990681",
@@ -233,11 +199,45 @@
       "url": "https://news.ycombinator.com/item?id=50990681",
       "link": "https://openai.com/index/voyager/",
       "metric": {
-        "up": 423,
-        "comments": 319
+        "up": 428,
+        "comments": 331
       },
-      "heat": 0.312,
+      "heat": 0.32,
       "publishedAt": "2026-12-21T13:58:01.000Z"
+    },
+    {
+      "id": "hn:50983734",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "titleZh": "Anthropic 开发者社区因使用限制引发大规模抗议",
+      "why": "开发者对 Anthropic 的 API 限制政策表示不满，相关 GitHub 讨论热度创下新高。",
+      "url": "https://news.ycombinator.com/item?id=50983734",
+      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "metric": {
+        "up": 562,
+        "comments": 263
+      },
+      "heat": 0.319,
+      "publishedAt": "2026-12-21T00:50:08.000Z"
+    },
+    {
+      "id": "github:affaan-m/ecc",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "affaan-m/ECC：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "titleZh": "ECC：优化 AI 编程代理性能的框架",
+      "why": "提升 Claude Code 和 Cursor 等编程 AI 的任务执行效率。",
+      "url": "https://github.com/affaan-m/ECC",
+      "link": "",
+      "metric": {
+        "stars": 605,
+        "total": 326197
+      },
+      "heat": 0.315,
+      "publishedAt": "2026-12-21T19:32:52.024Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -253,7 +253,7 @@
         "likes": 784,
         "trend": 623
       },
-      "heat": 0.309,
+      "heat": 0.311,
       "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
@@ -301,10 +301,10 @@
       "link": "",
       "metric": {
         "stars": 550,
-        "total": 12165
+        "total": 12179
       },
       "heat": 0.287,
-      "publishedAt": "2026-12-21T19:17:45.173Z"
+      "publishedAt": "2026-12-21T19:32:52.024Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -317,10 +317,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 675,
-        "trend": 571
+        "likes": 677,
+        "trend": 573
       },
-      "heat": 0.283,
+      "heat": 0.286,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -334,10 +334,10 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 712,
-        "trend": 548
+        "likes": 714,
+        "trend": 550
       },
-      "heat": 0.272,
+      "heat": 0.275,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -352,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 482,
-        "total": 11511
+        "total": 11516
       },
       "heat": 0.251,
-      "publishedAt": "2026-12-21T19:17:45.173Z"
+      "publishedAt": "2026-12-21T19:32:52.024Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -371,7 +371,7 @@
         "likes": 688,
         "trend": 501
       },
-      "heat": 0.248,
+      "heat": 0.25,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -386,10 +386,10 @@
       "link": "",
       "metric": {
         "stars": 471,
-        "total": 1135
+        "total": 1138
       },
       "heat": 0.245,
-      "publishedAt": "2026-12-21T19:17:45.173Z"
+      "publishedAt": "2026-12-21T19:32:52.024Z"
     },
     {
       "id": "hn:50984048",
@@ -420,10 +420,10 @@
       "link": "",
       "metric": {
         "stars": 454,
-        "total": 23377
+        "total": 23379
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-21T19:17:45.173Z"
+      "publishedAt": "2026-12-21T19:32:52.024Z"
     },
     {
       "id": "v2ex:1266352",
@@ -469,10 +469,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16624,
+        "likes": 16628,
         "trend": 383
       },
-      "heat": 0.19,
+      "heat": 0.191,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -487,9 +487,9 @@
       "link": "",
       "metric": {
         "likes": 1302,
-        "trend": 368
+        "trend": 366
       },
-      "heat": 0.182,
+      "heat": 0.183,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -504,10 +504,10 @@
       "link": "",
       "metric": {
         "stars": 302,
-        "total": 41559
+        "total": 41569
       },
       "heat": 0.157,
-      "publishedAt": "2026-12-21T19:17:45.173Z"
+      "publishedAt": "2026-12-21T19:32:52.024Z"
     },
     {
       "id": "v2ex:1266420",
@@ -537,9 +537,9 @@
       "link": "https://twitter.com/macintogdev/status/2134722652149358923",
       "metric": {
         "up": 297,
-        "comments": 96
+        "comments": 95
       },
-      "heat": 0.144,
+      "heat": 0.143,
       "publishedAt": "2026-12-21T03:09:08.000Z"
     },
     {
@@ -556,7 +556,7 @@
         "likes": 443,
         "trend": 277
       },
-      "heat": 0.137,
+      "heat": 0.138,
       "publishedAt": "2026-12-04T15:21:18.000Z"
     },
     {
@@ -587,10 +587,10 @@
       "url": "https://news.ycombinator.com/item?id=50990663",
       "link": "https://openai.com/index/gpt-ada-physics/",
       "metric": {
-        "up": 259,
-        "comments": 87
+        "up": 260,
+        "comments": 91
       },
-      "heat": 0.127,
+      "heat": 0.13,
       "publishedAt": "2026-12-21T13:56:21.000Z"
     },
     {
@@ -605,9 +605,9 @@
       "link": "",
       "metric": {
         "likes": 476,
-        "trend": 248
+        "trend": 245
       },
-      "heat": 0.123,
+      "heat": 0.122,
       "publishedAt": "2026-12-11T07:23:18.000Z"
     },
     {
@@ -621,10 +621,10 @@
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
       "link": "",
       "metric": {
-        "likes": 459,
-        "trend": 236
+        "likes": 460,
+        "trend": 237
       },
-      "heat": 0.117,
+      "heat": 0.118,
       "publishedAt": "2026-11-12T12:51:49.000Z"
     },
     {
@@ -638,10 +638,10 @@
       "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
       "link": "",
       "metric": {
-        "likes": 351,
-        "trend": 232
+        "likes": 353,
+        "trend": 233
       },
-      "heat": 0.115,
+      "heat": 0.116,
       "publishedAt": "2026-12-17T10:34:34.000Z"
     },
     {
@@ -688,10 +688,10 @@
       "url": "https://news.ycombinator.com/item?id=50993159",
       "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
       "metric": {
-        "up": 53,
-        "comments": 73
+        "up": 56,
+        "comments": 80
       },
-      "heat": 0.058,
+      "heat": 0.063,
       "publishedAt": "2026-12-21T16:49:21.000Z"
     }
   ],
