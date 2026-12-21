@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:47:43.728Z",
+  "updatedAt": "2026-12-21T21:17:45.183Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -47,27 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1919,
-        "total": 8617
+        "total": 8640
       },
       "heat": 1,
-      "publishedAt": "2026-12-21T20:47:43.728Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
-      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 4499,
-        "trend": 1940
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
+      "publishedAt": "2026-12-21T21:17:45.183Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -80,11 +63,28 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2173,
-        "trend": 1925
+        "likes": 2182,
+        "trend": 1930
       },
-      "heat": 0.992,
+      "heat": 1,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
+      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 4509,
+        "trend": 1913
+      },
+      "heat": 0.991,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "github:google/gnm",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1826,
-        "total": 6379
+        "total": 6405
       },
       "heat": 0.952,
-      "publishedAt": "2026-12-21T20:47:43.728Z"
+      "publishedAt": "2026-12-21T21:17:45.183Z"
     },
     {
       "id": "v2ex:1266216",
@@ -130,10 +130,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1278,
-        "trend": 1132
+        "likes": 1286,
+        "trend": 1137
       },
-      "heat": 0.584,
+      "heat": 0.589,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -147,10 +147,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11067,
-        "trend": 931
+        "likes": 11073,
+        "trend": 933
       },
-      "heat": 0.48,
+      "heat": 0.483,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -165,10 +165,27 @@
       "link": "",
       "metric": {
         "stars": 791,
-        "total": 12425
+        "total": 12443
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-21T20:47:43.728Z"
+      "publishedAt": "2026-12-21T21:17:45.183Z"
+    },
+    {
+      "id": "hn:50990681",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "OpenAI Voyager",
+      "titleZh": "OpenAI Voyager 发布",
+      "why": "大家在讨论 OpenAI Voyager 的最新发布及其功能特性。",
+      "url": "https://news.ycombinator.com/item?id=50990681",
+      "link": "https://openai.com/index/voyager/",
+      "metric": {
+        "up": 466,
+        "comments": 351
+      },
+      "heat": 0.339,
+      "publishedAt": "2026-12-21T13:58:01.000Z"
     },
     {
       "id": "github:nvidia/garak",
@@ -182,27 +199,10 @@
       "link": "",
       "metric": {
         "stars": 647,
-        "total": 11755
+        "total": 11780
       },
       "heat": 0.337,
-      "publishedAt": "2026-12-21T20:47:43.728Z"
-    },
-    {
-      "id": "hn:50990681",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "OpenAI Voyager",
-      "titleZh": "OpenAI Voyager 发布",
-      "why": "大家在讨论 OpenAI Voyager 的最新发布及其功能特性。",
-      "url": "https://news.ycombinator.com/item?id=50990681",
-      "link": "https://openai.com/index/voyager/",
-      "metric": {
-        "up": 454,
-        "comments": 344
-      },
-      "heat": 0.333,
-      "publishedAt": "2026-12-21T13:58:01.000Z"
+      "publishedAt": "2026-12-21T21:17:45.183Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -215,10 +215,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 789,
+        "likes": 792,
         "trend": 624
       },
-      "heat": 0.322,
+      "heat": 0.323,
       "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
@@ -232,10 +232,10 @@
       "url": "https://news.ycombinator.com/item?id=50983734",
       "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
       "metric": {
-        "up": 565,
-        "comments": 266
+        "up": 567,
+        "comments": 267
       },
-      "heat": 0.319,
+      "heat": 0.32,
       "publishedAt": "2026-12-21T00:50:08.000Z"
     },
     {
@@ -250,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 605,
-        "total": 326228
+        "total": 326240
       },
       "heat": 0.315,
-      "publishedAt": "2026-12-21T20:47:43.728Z"
+      "publishedAt": "2026-12-21T21:17:45.183Z"
     },
     {
       "id": "v2ex:1266022",
@@ -282,10 +282,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 693,
-        "trend": 581
+        "likes": 698,
+        "trend": 584
       },
-      "heat": 0.299,
+      "heat": 0.303,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -299,7 +299,7 @@
       "url": "https://news.ycombinator.com/item?id=50983657",
       "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "metric": {
-        "up": 591,
+        "up": 594,
         "comments": 217
       },
       "heat": 0.298,
@@ -316,10 +316,10 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 728,
-        "trend": 560
+        "likes": 730,
+        "trend": 562
       },
-      "heat": 0.289,
+      "heat": 0.291,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -334,10 +334,10 @@
       "link": "",
       "metric": {
         "stars": 550,
-        "total": 12235
+        "total": 12257
       },
       "heat": 0.287,
-      "publishedAt": "2026-12-21T20:47:43.728Z"
+      "publishedAt": "2026-12-21T21:17:45.183Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -350,10 +350,10 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 699,
-        "trend": 501
+        "likes": 705,
+        "trend": 504
       },
-      "heat": 0.258,
+      "heat": 0.261,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -368,10 +368,10 @@
       "link": "",
       "metric": {
         "stars": 482,
-        "total": 11533
+        "total": 11541
       },
       "heat": 0.251,
-      "publishedAt": "2026-12-21T20:47:43.728Z"
+      "publishedAt": "2026-12-21T21:17:45.183Z"
     },
     {
       "id": "github:hiveforensics-ai/knolo-core",
@@ -385,10 +385,10 @@
       "link": "",
       "metric": {
         "stars": 471,
-        "total": 1146
+        "total": 1151
       },
       "heat": 0.245,
-      "publishedAt": "2026-12-21T20:47:43.728Z"
+      "publishedAt": "2026-12-21T21:17:45.183Z"
     },
     {
       "id": "hn:50984048",
@@ -402,7 +402,7 @@
       "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
       "metric": {
         "up": 561,
-        "comments": 127
+        "comments": 128
       },
       "heat": 0.237,
       "publishedAt": "2026-12-21T01:30:52.000Z"
@@ -419,10 +419,10 @@
       "link": "",
       "metric": {
         "stars": 454,
-        "total": 23392
+        "total": 23397
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-21T20:47:43.728Z"
+      "publishedAt": "2026-12-21T21:17:45.183Z"
     },
     {
       "id": "hn:50984235",
@@ -435,8 +435,8 @@
       "url": "https://news.ycombinator.com/item?id=50984235",
       "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
       "metric": {
-        "up": 308,
-        "comments": 212
+        "up": 309,
+        "comments": 213
       },
       "heat": 0.213,
       "publishedAt": "2026-12-21T01:58:31.000Z"
@@ -452,8 +452,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16644,
-        "trend": 388
+        "likes": 16648,
+        "trend": 386
       },
       "heat": 0.2,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -485,10 +485,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1309,
-        "trend": 363
+        "likes": 1311,
+        "trend": 362
       },
-      "heat": 0.187,
+      "heat": 0.188,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -503,10 +503,10 @@
       "link": "",
       "metric": {
         "stars": 302,
-        "total": 41609
+        "total": 41621
       },
       "heat": 0.157,
-      "publishedAt": "2026-12-21T20:47:43.728Z"
+      "publishedAt": "2026-12-21T21:17:45.183Z"
     },
     {
       "id": "hn:50990663",
@@ -519,10 +519,10 @@
       "url": "https://news.ycombinator.com/item?id=50990663",
       "link": "https://openai.com/index/gpt-ada-physics/",
       "metric": {
-        "up": 283,
-        "comments": 116
+        "up": 292,
+        "comments": 121
       },
-      "heat": 0.15,
+      "heat": 0.155,
       "publishedAt": "2026-12-21T13:56:21.000Z"
     },
     {
@@ -536,10 +536,10 @@
       "url": "https://news.ycombinator.com/item?id=50994725",
       "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
       "metric": {
-        "up": 378,
-        "comments": 66
+        "up": 384,
+        "comments": 72
       },
-      "heat": 0.149,
+      "heat": 0.153,
       "publishedAt": "2026-12-21T18:40:23.000Z"
     },
     {
@@ -559,6 +559,23 @@
       "publishedAt": "2026-12-21T08:11:17.000Z"
     },
     {
+      "id": "hf:model:Sandflow/dust-research-v1-9b",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Sandflow/dust-research-v1-9b（image-text-to-text）",
+      "titleZh": "多模态研究模型 Sandflow/dust-research-v1-9b 发布",
+      "why": "该模型在 Hugging Face 社区热度较高，是一个支持图文处理的研究型模型。",
+      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+      "link": "",
+      "metric": {
+        "likes": 449,
+        "trend": 277
+      },
+      "heat": 0.144,
+      "publishedAt": "2026-12-04T15:21:18.000Z"
+    },
+    {
       "id": "hn:50984921",
       "src": "hn",
       "source": "Hacker News",
@@ -570,27 +587,10 @@
       "link": "https://twitter.com/macintogdev/status/2134722652149358923",
       "metric": {
         "up": 299,
-        "comments": 96
+        "comments": 97
       },
       "heat": 0.143,
       "publishedAt": "2026-12-21T03:09:08.000Z"
-    },
-    {
-      "id": "hf:model:Sandflow/dust-research-v1-9b",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Sandflow/dust-research-v1-9b（image-text-to-text）",
-      "titleZh": "多模态研究模型 Sandflow/dust-research-v1-9b 发布",
-      "why": "该模型在 Hugging Face 社区热度较高，是一个支持图文处理的研究型模型。",
-      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
-      "link": "",
-      "metric": {
-        "likes": 445,
-        "trend": 277
-      },
-      "heat": 0.143,
-      "publishedAt": "2026-12-04T15:21:18.000Z"
     },
     {
       "id": "hn:50984133",
@@ -620,10 +620,10 @@
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
       "link": "",
       "metric": {
-        "likes": 465,
-        "trend": 237
+        "likes": 467,
+        "trend": 239
       },
-      "heat": 0.122,
+      "heat": 0.124,
       "publishedAt": "2026-11-12T12:51:49.000Z"
     },
     {
@@ -637,7 +637,7 @@
       "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
       "link": "",
       "metric": {
-        "likes": 361,
+        "likes": 362,
         "trend": 236
       },
       "heat": 0.122,
@@ -654,10 +654,10 @@
       "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
       "link": "",
       "metric": {
-        "likes": 488,
-        "trend": 226
+        "likes": 491,
+        "trend": 221
       },
-      "heat": 0.116,
+      "heat": 0.115,
       "publishedAt": "2026-12-11T07:23:18.000Z"
     },
     {
@@ -687,10 +687,10 @@
       "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
       "link": "",
       "metric": {
-        "likes": 718,
+        "likes": 721,
         "trend": 212
       },
-      "heat": 0.109,
+      "heat": 0.11,
       "publishedAt": "2026-12-10T13:37:26.000Z"
     }
   ],
