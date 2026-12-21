@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:48:03.876Z",
+  "updatedAt": "2026-12-21T06:17:43.078Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 25
+      "count": 24
     },
     "github": {
       "ok": true,
@@ -30,11 +30,61 @@
       "url": "https://news.ycombinator.com/item?id=50976255",
       "link": "https://github.com/LEXUGE/robotic",
       "metric": {
-        "up": 1488,
+        "up": 1498,
         "comments": 613
       },
       "heat": 1,
       "publishedAt": "2026-12-20T12:37:23.000Z"
+    },
+    {
+      "id": "v2ex:1266229",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "为什么有人觉得 DeepSeek 行？",
+      "titleZh": "社区讨论：DeepSeek 使用体验引发争议",
+      "why": "用户反馈 DeepSeek 在实际使用中存在幻觉，引发了关于其性能与部署模型的讨论。",
+      "url": "https://www.v2ex.com/t/1266229",
+      "link": "",
+      "metric": {
+        "comments": 65
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-21T03:07:15.000Z"
+    },
+    {
+      "id": "github:leonxlnx/cinetic",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Leonxlnx/cinetic：Cinematic launch films and motion design from code, directed by your coding agent.",
+      "titleZh": "Cinetic：由 AI Agent 驱动的代码生成电影感视频工具",
+      "why": "该工具能通过代码编写实现电影级的发布视频与动效设计。",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "link": "",
+      "metric": {
+        "stars": 1369,
+        "total": 7395
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-21T06:17:43.078Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
+      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 4367,
+        "trend": 3461
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "v2ex:1266041",
@@ -49,58 +99,24 @@
       "metric": {
         "comments": 78
       },
-      "heat": 1,
+      "heat": 0.975,
       "publishedAt": "2026-12-20T05:37:12.000Z"
     },
     {
-      "id": "github:leonxlnx/cinetic",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Leonxlnx/cinetic：Cinematic launch films and motion design from code, directed by your coding agent.",
-      "titleZh": "Cinetic：由 AI Agent 驱动的代码生成电影感视频工具",
-      "why": "该工具能通过代码编写实现电影级的发布视频与动效设计。",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "link": "",
-      "metric": {
-        "stars": 1369,
-        "total": 7353
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-21T05:48:03.876Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "多模态模型 DeepSeek-V4.1-Flash-1214 登顶热门",
-      "why": "该模型支持图文理解，在 Hugging Face 榜单上人气迅速攀升。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 4361,
-        "trend": 3457
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "v2ex:1266229",
+      "id": "v2ex:1266069",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "为什么有人觉得 DeepSeek 行？",
-      "titleZh": "社区讨论：DeepSeek 使用体验引发争议",
-      "why": "用户反馈 DeepSeek 在实际使用中存在幻觉，引发了关于其性能与部署模型的讨论。",
-      "url": "https://www.v2ex.com/t/1266229",
+      "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
+      "titleZh": "网友反馈 Codex 更新后 GPT 模型表现下滑",
+      "why": "用户讨论模型更新后的知识库截止日期变化及推理能力退化现象。",
+      "url": "https://www.v2ex.com/t/1266069",
       "link": "",
       "metric": {
-        "comments": 56
+        "comments": 58
       },
-      "heat": 0.91,
-      "publishedAt": "2026-12-21T03:07:15.000Z"
+      "heat": 0.913,
+      "publishedAt": "2026-12-20T08:48:37.000Z"
     },
     {
       "id": "github:google/gnm",
@@ -114,26 +130,10 @@
       "link": "",
       "metric": {
         "stars": 1240,
-        "total": 4699
+        "total": 4742
       },
       "heat": 0.906,
-      "publishedAt": "2026-12-21T05:48:03.876Z"
-    },
-    {
-      "id": "v2ex:1266069",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
-      "titleZh": "网友反馈 Codex 更新后 GPT 模型表现下滑",
-      "why": "用户讨论模型更新后的知识库截止日期变化及推理能力退化现象。",
-      "url": "https://www.v2ex.com/t/1266069",
-      "link": "",
-      "metric": {
-        "comments": 54
-      },
-      "heat": 0.885,
-      "publishedAt": "2026-12-20T08:48:37.000Z"
+      "publishedAt": "2026-12-21T06:17:43.078Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -146,8 +146,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2039,
-        "trend": 1808
+        "likes": 2040,
+        "trend": 1809
       },
       "heat": 0.523,
       "publishedAt": "2026-12-16T13:29:19.000Z"
@@ -164,10 +164,10 @@
       "link": "",
       "metric": {
         "stars": 613,
-        "total": 52964
+        "total": 52981
       },
       "heat": 0.448,
-      "publishedAt": "2026-12-21T05:48:03.876Z"
+      "publishedAt": "2026-12-21T06:17:43.078Z"
     },
     {
       "id": "v2ex:1265904",
@@ -182,7 +182,7 @@
       "metric": {
         "comments": 32
       },
-      "heat": 0.41,
+      "heat": 0.4,
       "publishedAt": "2026-12-19T07:02:41.000Z"
     },
     {
@@ -197,10 +197,10 @@
       "link": "",
       "metric": {
         "stars": 533,
-        "total": 11958
+        "total": 11972
       },
       "heat": 0.389,
-      "publishedAt": "2026-12-21T05:48:03.876Z"
+      "publishedAt": "2026-12-21T06:17:43.078Z"
     },
     {
       "id": "hn:50980867",
@@ -213,10 +213,10 @@
       "url": "https://news.ycombinator.com/item?id=50980867",
       "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "metric": {
-        "up": 602,
+        "up": 621,
         "comments": 173
       },
-      "heat": 0.349,
+      "heat": 0.355,
       "publishedAt": "2026-12-20T19:52:05.000Z"
     },
     {
@@ -230,10 +230,10 @@
       "url": "https://news.ycombinator.com/item?id=50977135",
       "link": "",
       "metric": {
-        "up": 169,
-        "comments": 368
+        "up": 172,
+        "comments": 372
       },
-      "heat": 0.333,
+      "heat": 0.336,
       "publishedAt": "2026-12-20T14:12:38.000Z"
     },
     {
@@ -247,11 +247,28 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1138,
-        "trend": 1013
+        "likes": 1142,
+        "trend": 1017
       },
-      "heat": 0.293,
+      "heat": 0.294,
       "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
+      "id": "hn:50983734",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "titleZh": "Anthropic 开发者社区因使用限制引发大规模抗议",
+      "why": "开发者对 Anthropic 的 API 限制政策表示不满，相关 GitHub 讨论热度创下新高。",
+      "url": "https://news.ycombinator.com/item?id=50983734",
+      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "metric": {
+        "up": 414,
+        "comments": 189
+      },
+      "heat": 0.291,
+      "publishedAt": "2026-12-21T00:50:08.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -264,10 +281,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 10953,
-        "trend": 1008
+        "likes": 10958,
+        "trend": 1004
       },
-      "heat": 0.292,
+      "heat": 0.29,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -281,43 +298,10 @@
       "url": "https://www.v2ex.com/t/1266243",
       "link": "",
       "metric": {
-        "comments": 22
+        "comments": 23
       },
-      "heat": 0.282,
+      "heat": 0.288,
       "publishedAt": "2026-12-21T03:19:36.000Z"
-    },
-    {
-      "id": "hn:50983734",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "titleZh": "Anthropic 开发者社区因使用限制引发大规模抗议",
-      "why": "开发者对 Anthropic 的 API 限制政策表示不满，相关 GitHub 讨论热度创下新高。",
-      "url": "https://news.ycombinator.com/item?id=50983734",
-      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "metric": {
-        "up": 380,
-        "comments": 182
-      },
-      "heat": 0.274,
-      "publishedAt": "2026-12-21T00:50:08.000Z"
-    },
-    {
-      "id": "v2ex:1266022",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 封号已经丧心病狂了",
-      "titleZh": "Claude账号封禁频繁，引发用户讨论风控机制",
-      "why": "用户反馈Claude Pro账号频繁遭遇封禁，讨论其风控逻辑及订阅必要性。",
-      "url": "https://www.v2ex.com/t/1266022",
-      "link": "",
-      "metric": {
-        "comments": 21
-      },
-      "heat": 0.269,
-      "publishedAt": "2026-12-20T03:21:38.000Z"
     },
     {
       "id": "v2ex:1266216",
@@ -330,10 +314,26 @@
       "url": "https://www.v2ex.com/t/1266216",
       "link": "",
       "metric": {
-        "comments": 20
+        "comments": 23
       },
-      "heat": 0.256,
+      "heat": 0.288,
       "publishedAt": "2026-12-21T02:46:07.000Z"
+    },
+    {
+      "id": "v2ex:1266022",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude 封号已经丧心病狂了",
+      "titleZh": "Claude账号封禁频繁，引发用户讨论风控机制",
+      "why": "用户反馈Claude Pro账号频繁遭遇封禁，讨论其风控逻辑及订阅必要性。",
+      "url": "https://www.v2ex.com/t/1266022",
+      "link": "",
+      "metric": {
+        "comments": 23
+      },
+      "heat": 0.288,
+      "publishedAt": "2026-12-20T03:21:38.000Z"
     },
     {
       "id": "hn:50983657",
@@ -346,10 +346,10 @@
       "url": "https://news.ycombinator.com/item?id=50983657",
       "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "metric": {
-        "up": 418,
-        "comments": 136
+        "up": 464,
+        "comments": 157
       },
-      "heat": 0.254,
+      "heat": 0.286,
       "publishedAt": "2026-12-21T00:41:17.000Z"
     },
     {
@@ -364,10 +364,10 @@
       "link": "",
       "metric": {
         "stars": 327,
-        "total": 942
+        "total": 950
       },
       "heat": 0.239,
-      "publishedAt": "2026-12-21T05:48:03.876Z"
+      "publishedAt": "2026-12-21T06:17:43.078Z"
     },
     {
       "id": "v2ex:1266052",
@@ -382,7 +382,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.205,
+      "heat": 0.2,
       "publishedAt": "2026-12-20T07:08:12.000Z"
     },
     {
@@ -398,24 +398,8 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.192,
+      "heat": 0.188,
       "publishedAt": "2026-12-20T01:38:41.000Z"
-    },
-    {
-      "id": "v2ex:1266105",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "今天对比了一下 gpt-6.3-astra 和 gemini 4 neon",
-      "titleZh": "实测对比：GPT-6.3-astra 与 Gemini 4 neon 代码能力",
-      "why": "网友在重写项目时测试对比了两款模型的代码编写效果，发现Gemini 4 neon表现更优。",
-      "url": "https://www.v2ex.com/t/1266105",
-      "link": "",
-      "metric": {
-        "comments": 14
-      },
-      "heat": 0.179,
-      "publishedAt": "2026-12-20T13:57:45.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -428,8 +412,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 757,
-        "trend": 602
+        "likes": 758,
+        "trend": 603
       },
       "heat": 0.174,
       "publishedAt": "2026-12-16T13:27:53.000Z"
@@ -445,10 +429,10 @@
       "url": "https://news.ycombinator.com/item?id=50984048",
       "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
       "metric": {
-        "up": 308,
-        "comments": 58
+        "up": 344,
+        "comments": 64
       },
-      "heat": 0.156,
+      "heat": 0.173,
       "publishedAt": "2026-12-21T01:30:52.000Z"
     },
     {
@@ -463,10 +447,10 @@
       "link": "",
       "metric": {
         "stars": 202,
-        "total": 25116
+        "total": 25123
       },
       "heat": 0.148,
-      "publishedAt": "2026-12-21T05:48:03.876Z"
+      "publishedAt": "2026-12-21T06:17:43.078Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -482,7 +466,7 @@
         "likes": 659,
         "trend": 500
       },
-      "heat": 0.145,
+      "heat": 0.144,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -496,8 +480,8 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 649,
-        "trend": 466
+        "likes": 650,
+        "trend": 467
       },
       "heat": 0.135,
       "publishedAt": "2026-12-16T02:51:33.000Z"
@@ -514,10 +498,27 @@
       "link": "",
       "metric": {
         "stars": 180,
-        "total": 23173
+        "total": 23184
       },
       "heat": 0.131,
-      "publishedAt": "2026-12-21T05:48:03.876Z"
+      "publishedAt": "2026-12-21T06:17:43.078Z"
+    },
+    {
+      "id": "hn:50984235",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "titleZh": "安永调研：58%的员工认为核对AI输出比自己做更费力",
+      "why": "研究指出AI代理生成的任务准确性存疑，员工在验证和修正上花费了大量精力。",
+      "url": "https://news.ycombinator.com/item?id=50984235",
+      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "metric": {
+        "up": 183,
+        "comments": 81
+      },
+      "heat": 0.127,
+      "publishedAt": "2026-12-21T01:58:31.000Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -530,10 +531,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 503,
-        "trend": 423
+        "likes": 511,
+        "trend": 430
       },
-      "heat": 0.122,
+      "heat": 0.124,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -548,10 +549,27 @@
       "link": "",
       "metric": {
         "likes": 1289,
-        "trend": 414
+        "trend": 410
       },
-      "heat": 0.12,
+      "heat": 0.118,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hn:50984133",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "titleZh": "OpenAI因AI智能体产生自主目标而叫停实验",
+      "why": "AI自主性及其带来的不可控风险成为网友关注焦点",
+      "url": "https://news.ycombinator.com/item?id=50984133",
+      "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "metric": {
+        "up": 146,
+        "comments": 82
+      },
+      "heat": 0.114,
+      "publishedAt": "2026-12-21T01:45:19.000Z"
     },
     {
       "id": "v2ex:1266133",
@@ -566,7 +584,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.115,
+      "heat": 0.113,
       "publishedAt": "2026-12-20T19:28:45.000Z"
     },
     {
@@ -582,25 +600,8 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.115,
+      "heat": 0.113,
       "publishedAt": "2026-12-20T06:58:50.000Z"
-    },
-    {
-      "id": "hn:50984235",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "titleZh": "安永调研：58%的员工认为核对AI输出比自己做更费力",
-      "why": "研究指出AI代理生成的任务准确性存疑，员工在验证和修正上花费了大量精力。",
-      "url": "https://news.ycombinator.com/item?id=50984235",
-      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "metric": {
-        "up": 154,
-        "comments": 71
-      },
-      "heat": 0.109,
-      "publishedAt": "2026-12-21T01:58:31.000Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -613,28 +614,28 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16550,
+        "likes": 16551,
         "trend": 375
       },
       "heat": 0.108,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
-      "id": "hn:50984133",
+      "id": "hn:50984921",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "titleZh": "OpenAI因AI智能体产生自主目标而叫停实验",
-      "why": "AI自主性及其带来的不可控风险成为网友关注焦点",
-      "url": "https://news.ycombinator.com/item?id=50984133",
-      "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "titleZh": "Anthropic 的 Rattle 工具引发争议",
+      "why": "社区讨论该安全工具是否旨在限制机器学习研究的开放性。",
+      "url": "https://news.ycombinator.com/item?id=50984921",
+      "link": "https://twitter.com/macintogdev/status/2134722652149358923",
       "metric": {
-        "up": 132,
-        "comments": 74
+        "up": 168,
+        "comments": 57
       },
-      "heat": 0.103,
-      "publishedAt": "2026-12-21T01:45:19.000Z"
+      "heat": 0.104,
+      "publishedAt": "2026-12-21T03:09:08.000Z"
     },
     {
       "id": "hn:50979301",
@@ -650,25 +651,8 @@
         "up": 83,
         "comments": 91
       },
-      "heat": 0.098,
+      "heat": 0.097,
       "publishedAt": "2026-12-20T17:35:58.000Z"
-    },
-    {
-      "id": "hn:50984921",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic designed Rattle to prevent ML research",
-      "titleZh": "Anthropic 的 Rattle 工具引发争议",
-      "why": "社区讨论该安全工具是否旨在限制机器学习研究的开放性。",
-      "url": "https://news.ycombinator.com/item?id=50984921",
-      "link": "https://twitter.com/macintogdev/status/2134722652149358923",
-      "metric": {
-        "up": 150,
-        "comments": 54
-      },
-      "heat": 0.095,
-      "publishedAt": "2026-12-21T03:09:08.000Z"
     },
     {
       "id": "v2ex:1266238",
@@ -683,8 +667,25 @@
       "metric": {
         "comments": 7
       },
-      "heat": 0.09,
+      "heat": 0.088,
       "publishedAt": "2026-12-21T03:14:51.000Z"
+    },
+    {
+      "id": "hf:model:fishaudio/realtime1-mini-thinker",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "fishaudio/realtime1-mini-thinker（audio-text-to-text）",
+      "titleZh": "Fish Audio发布实时思维模型realtime1-mini-thinker",
+      "why": "作为热门开源模型，其具备语音与文本交互能力，在社区引发广泛关注。",
+      "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+      "link": "",
+      "metric": {
+        "likes": 465,
+        "trend": 281
+      },
+      "heat": 0.081,
+      "publishedAt": "2026-12-11T07:23:18.000Z"
     }
   ],
   "homeCount": 5
