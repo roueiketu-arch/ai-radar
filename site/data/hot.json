@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:47:45.462Z",
+  "updatedAt": "2026-12-21T16:17:44.261Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1919,
-        "total": 8265
+        "total": 8303
       },
       "heat": 1,
-      "publishedAt": "2026-12-21T15:47:45.462Z"
+      "publishedAt": "2026-12-21T16:17:44.261Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4451,
-        "trend": 2357
+        "likes": 4455,
+        "trend": 2279
       },
       "heat": 1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 1826,
-        "total": 5994
+        "total": 6048
       },
       "heat": 0.952,
-      "publishedAt": "2026-12-21T15:47:45.462Z"
+      "publishedAt": "2026-12-21T16:17:44.261Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -97,10 +97,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2116,
-        "trend": 1881
+        "likes": 2124,
+        "trend": 1887
       },
-      "heat": 0.798,
+      "heat": 0.828,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -130,10 +130,10 @@
       "url": "https://news.ycombinator.com/item?id=50988103",
       "link": "https://twitter.com/arthurmensch/status/2134902728568774739",
       "metric": {
-        "up": 931,
-        "comments": 386
+        "up": 985,
+        "comments": 405
       },
-      "heat": 0.517,
+      "heat": 0.542,
       "publishedAt": "2026-12-21T09:32:34.000Z"
     },
     {
@@ -147,11 +147,28 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1239,
-        "trend": 1101
+        "likes": 1244,
+        "trend": 1105
       },
-      "heat": 0.467,
+      "heat": 0.485,
       "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
+      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 11026,
+        "trend": 965
+      },
+      "heat": 0.423,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -165,27 +182,10 @@
       "link": "",
       "metric": {
         "stars": 791,
-        "total": 12284
+        "total": 12300
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-21T15:47:45.462Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
-      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 11018,
-        "trend": 966
-      },
-      "heat": 0.41,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
+      "publishedAt": "2026-12-21T16:17:44.261Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -199,10 +199,10 @@
       "link": "",
       "metric": {
         "stars": 752,
-        "total": 53345
+        "total": 53368
       },
       "heat": 0.392,
-      "publishedAt": "2026-12-21T15:47:45.462Z"
+      "publishedAt": "2026-12-21T16:17:44.261Z"
     },
     {
       "id": "hn:50980867",
@@ -215,8 +215,8 @@
       "url": "https://news.ycombinator.com/item?id=50980867",
       "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "metric": {
-        "up": 827,
-        "comments": 227
+        "up": 828,
+        "comments": 229
       },
       "heat": 0.389,
       "publishedAt": "2026-12-20T19:52:05.000Z"
@@ -233,10 +233,10 @@
       "link": "",
       "metric": {
         "stars": 647,
-        "total": 11488
+        "total": 11514
       },
       "heat": 0.337,
-      "publishedAt": "2026-12-21T15:47:45.462Z"
+      "publishedAt": "2026-12-21T16:17:44.261Z"
     },
     {
       "id": "github:affaan-m/ecc",
@@ -250,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 630,
-        "total": 326102
+        "total": 326117
       },
       "heat": 0.328,
-      "publishedAt": "2026-12-21T15:47:45.462Z"
+      "publishedAt": "2026-12-21T16:17:44.261Z"
     },
     {
       "id": "hn:50983734",
@@ -267,7 +267,7 @@
       "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
       "metric": {
         "up": 553,
-        "comments": 248
+        "comments": 250
       },
       "heat": 0.318,
       "publishedAt": "2026-12-21T00:50:08.000Z"
@@ -283,10 +283,10 @@
       "url": "https://news.ycombinator.com/item?id=50983657",
       "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
       "metric": {
-        "up": 586,
+        "up": 587,
         "comments": 214
       },
-      "heat": 0.308,
+      "heat": 0.307,
       "publishedAt": "2026-12-21T00:41:17.000Z"
     },
     {
@@ -300,11 +300,45 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 774,
-        "trend": 616
+        "likes": 780,
+        "trend": 619
       },
-      "heat": 0.261,
+      "heat": 0.272,
       "publishedAt": "2026-12-16T13:27:53.000Z"
+    },
+    {
+      "id": "github:deepseek-ai/3fs",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "deepseek-ai/3FS：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "titleZh": "DeepSeek 开源高性能 AI 分布式文件系统 3FS",
+      "why": "专为解决大规模 AI 训练和推理任务中的存储性能瓶颈。",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "link": "",
+      "metric": {
+        "stars": 482,
+        "total": 11445
+      },
+      "heat": 0.251,
+      "publishedAt": "2026-12-21T16:17:44.261Z"
+    },
+    {
+      "id": "github:hiveforensics-ai/knolo-core",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "HiveForensics-AI/knolo-core：The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "titleZh": "Knolo Core：让AI智能体之间共享知识的框架",
+      "why": "一套创新的知识共享框架，允许智能体通过MCP协议本地化、确定性地共享知识，无需向量数据库。",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "link": "",
+      "metric": {
+        "stars": 471,
+        "total": 1104
+      },
+      "heat": 0.245,
+      "publishedAt": "2026-12-21T16:17:44.261Z"
     },
     {
       "id": "hn:50984048",
@@ -320,25 +354,8 @@
         "up": 557,
         "comments": 125
       },
-      "heat": 0.245,
+      "heat": 0.244,
       "publishedAt": "2026-12-21T01:30:52.000Z"
-    },
-    {
-      "id": "github:hiveforensics-ai/knolo-core",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "HiveForensics-AI/knolo-core：The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "titleZh": "Knolo Core：让AI智能体之间共享知识的框架",
-      "why": "一套创新的知识共享框架，允许智能体通过MCP协议本地化、确定性地共享知识，无需向量数据库。",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "link": "",
-      "metric": {
-        "stars": 471,
-        "total": 1096
-      },
-      "heat": 0.245,
-      "publishedAt": "2026-12-21T15:47:45.462Z"
     },
     {
       "id": "github:mengto/skills",
@@ -352,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 462,
-        "total": 12078
+        "total": 12091
       },
       "heat": 0.241,
-      "publishedAt": "2026-12-21T15:47:45.462Z"
+      "publishedAt": "2026-12-21T16:17:44.261Z"
     },
     {
       "id": "github:1jehuang/jcode",
@@ -369,10 +386,10 @@
       "link": "",
       "metric": {
         "stars": 454,
-        "total": 23338
+        "total": 23347
       },
       "heat": 0.237,
-      "publishedAt": "2026-12-21T15:47:45.462Z"
+      "publishedAt": "2026-12-21T16:17:44.261Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -385,10 +402,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 625,
-        "trend": 531
+        "likes": 640,
+        "trend": 540
       },
-      "heat": 0.225,
+      "heat": 0.237,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -402,28 +419,11 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 688,
+        "likes": 692,
         "trend": 529
       },
-      "heat": 0.224,
+      "heat": 0.232,
       "publishedAt": "2026-12-14T20:22:01.000Z"
-    },
-    {
-      "id": "hn:50984235",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-      "titleZh": "安永调研：58%的员工认为核对AI输出比自己做更费力",
-      "why": "研究指出AI代理生成的任务准确性存疑，员工在验证和修正上花费了大量精力。",
-      "url": "https://news.ycombinator.com/item?id=50984235",
-      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "metric": {
-        "up": 304,
-        "comments": 195
-      },
-      "heat": 0.21,
-      "publishedAt": "2026-12-21T01:58:31.000Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -436,11 +436,45 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 680,
-        "trend": 495
+        "likes": 684,
+        "trend": 497
       },
-      "heat": 0.21,
+      "heat": 0.218,
       "publishedAt": "2026-12-16T02:51:33.000Z"
+    },
+    {
+      "id": "hn:50990681",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "OpenAI Voyager announced",
+      "titleZh": "OpenAI Voyager 发布",
+      "why": "大家在讨论 OpenAI Voyager 的最新发布及其功能特性。",
+      "url": "https://news.ycombinator.com/item?id=50990681",
+      "link": "https://openai.com/index/voyager/",
+      "metric": {
+        "up": 284,
+        "comments": 216
+      },
+      "heat": 0.216,
+      "publishedAt": "2026-12-21T13:58:01.000Z"
+    },
+    {
+      "id": "hn:50984235",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+      "titleZh": "安永调研：58%的员工认为核对AI输出比自己做更费力",
+      "why": "研究指出AI代理生成的任务准确性存疑，员工在验证和修正上花费了大量精力。",
+      "url": "https://news.ycombinator.com/item?id=50984235",
+      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "metric": {
+        "up": 305,
+        "comments": 202
+      },
+      "heat": 0.214,
+      "publishedAt": "2026-12-21T01:58:31.000Z"
     },
     {
       "id": "v2ex:1266052",
@@ -459,23 +493,6 @@
       "publishedAt": "2026-12-20T07:08:12.000Z"
     },
     {
-      "id": "hn:50990681",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "OpenAI Voyager announced",
-      "titleZh": "OpenAI Voyager 发布",
-      "why": "大家在讨论 OpenAI Voyager 的最新发布及其功能特性。",
-      "url": "https://news.ycombinator.com/item?id=50990681",
-      "link": "https://openai.com/index/voyager/",
-      "metric": {
-        "up": 238,
-        "comments": 188
-      },
-      "heat": 0.186,
-      "publishedAt": "2026-12-21T13:58:01.000Z"
-    },
-    {
       "id": "hf:model:Lightricks/LTX-2.5",
       "src": "hf",
       "source": "Hugging Face",
@@ -486,10 +503,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16598,
-        "trend": 385
+        "likes": 16604,
+        "trend": 383
       },
-      "heat": 0.163,
+      "heat": 0.168,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -506,7 +523,7 @@
         "likes": 1298,
         "trend": 378
       },
-      "heat": 0.16,
+      "heat": 0.166,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -521,10 +538,10 @@
       "link": "",
       "metric": {
         "stars": 302,
-        "total": 41431
+        "total": 41455
       },
       "heat": 0.157,
-      "publishedAt": "2026-12-21T15:47:45.462Z"
+      "publishedAt": "2026-12-21T16:17:44.261Z"
     },
     {
       "id": "hn:50984921",
@@ -587,10 +604,10 @@
       "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
       "link": "",
       "metric": {
-        "likes": 473,
-        "trend": 285
+        "likes": 474,
+        "trend": 284
       },
-      "heat": 0.121,
+      "heat": 0.125,
       "publishedAt": "2026-12-11T07:23:18.000Z"
     },
     {
@@ -607,7 +624,7 @@
         "likes": 443,
         "trend": 277
       },
-      "heat": 0.118,
+      "heat": 0.122,
       "publishedAt": "2026-12-04T15:21:18.000Z"
     },
     {
@@ -637,10 +654,10 @@
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
       "link": "",
       "metric": {
-        "likes": 455,
+        "likes": 458,
         "trend": 235
       },
-      "heat": 0.1,
+      "heat": 0.103,
       "publishedAt": "2026-11-12T12:51:49.000Z"
     },
     {
@@ -657,42 +674,24 @@
         "likes": 347,
         "trend": 228
       },
-      "heat": 0.097,
+      "heat": 0.1,
       "publishedAt": "2026-12-17T10:34:34.000Z"
     },
     {
-      "id": "hf:model:SteelmanLabs/Dexter-1-0.8B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "SteelmanLabs/Dexter-1-0.8B（robotics）",
-      "titleZh": "机器人控制模型 Dexter-1-0.8B",
-      "why": "专注于机器人控制的轻量化模型，在 Hugging Face 上热度极高。",
-      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "id": "v2ex:1266420",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "plus 不够用了 ，推荐升级 pro 还是再加一个 gemini",
+      "titleZh": "ChatGPT Plus 用户求助：升级 Team/Pro 还是搭配 Gemin…",
+      "why": "用户讨论在额度限制下，是应选择 ChatGPT 更高级订阅还是组合使用 Gemini 等其他模型。",
+      "url": "https://www.v2ex.com/t/1266420",
       "link": "",
       "metric": {
-        "likes": 713,
-        "trend": 217
+        "comments": 8
       },
-      "heat": 0.092,
-      "publishedAt": "2026-12-10T13:37:26.000Z"
-    },
-    {
-      "id": "hn:50979301",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
-      "titleZh": "独立游戏开发者因游戏被ChatGPT克隆而宣布退圈",
-      "why": "开发者抱怨AI工具被用于抄袭游戏，引发了关于原创保护和AI伦理的激烈讨论。",
-      "url": "https://news.ycombinator.com/item?id=50979301",
-      "link": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
-      "metric": {
-        "up": 88,
-        "comments": 92
-      },
-      "heat": 0.082,
-      "publishedAt": "2026-12-20T17:35:58.000Z"
+      "heat": 0.099,
+      "publishedAt": "2026-12-21T11:25:50.000Z"
     }
   ],
   "homeCount": 5
