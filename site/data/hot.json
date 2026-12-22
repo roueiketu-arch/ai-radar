@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-22T08:17:43.213Z",
+  "updatedAt": "2026-12-22T08:47:43.217Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 23
+      "count": 24
     },
     "v2ex": {
       "ok": true,
-      "count": 27
+      "count": 28
     },
     "github": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 34
+      "count": 35
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://www.v2ex.com/t/1266501",
       "link": "",
       "metric": {
-        "comments": 216
+        "comments": 231
       },
       "heat": 1,
       "publishedAt": "2026-12-22T01:14:06.000Z"
@@ -47,27 +47,27 @@
       "link": "",
       "metric": {
         "stars": 1926,
-        "total": 9542
+        "total": 9593
       },
       "heat": 1,
-      "publishedAt": "2026-12-22T08:17:43.213Z"
+      "publishedAt": "2026-12-22T08:47:43.217Z"
     },
     {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "id": "hf:paper:2612.34628",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
-      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "kind": "paper",
+      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "titleZh": "论文：通过自管理智能体团队实现集体智能",
+      "why": "研究探讨了如何让多智能体系统摆脱预设规则，自主优化协作流程以提升执行效能。",
+      "url": "https://huggingface.co/papers/2612.34628",
       "link": "",
       "metric": {
-        "likes": 2275,
-        "trend": 1997
+        "up": 61,
+        "comments": 1
       },
       "heat": 1,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
+      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "id": "github:google/gnm",
@@ -81,27 +81,27 @@
       "link": "",
       "metric": {
         "stars": 1839,
-        "total": 7379
+        "total": 7429
       },
       "heat": 0.955,
-      "publishedAt": "2026-12-22T08:17:43.213Z"
+      "publishedAt": "2026-12-22T08:47:43.217Z"
     },
     {
-      "id": "hf:paper:2612.34628",
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-      "titleZh": "论文：通过自管理智能体团队实现集体智能",
-      "why": "研究探讨了如何让多智能体系统摆脱预设规则，自主优化协作流程以提升执行效能。",
-      "url": "https://huggingface.co/papers/2612.34628",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
+      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "up": 43,
-        "comments": 1
+        "likes": 2278,
+        "trend": 1999
       },
-      "heat": 0.861,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
+      "heat": 0.819,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hn:50990681",
@@ -114,28 +114,11 @@
       "url": "https://news.ycombinator.com/item?id=50990681",
       "link": "https://openai.com/index/voyager/",
       "metric": {
-        "up": 621,
-        "comments": 407
+        "up": 623,
+        "comments": 408
       },
-      "heat": 0.793,
+      "heat": 0.796,
       "publishedAt": "2026-12-21T13:58:01.000Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
-      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 4589,
-        "trend": 1469
-      },
-      "heat": 0.736,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hn:50996047",
@@ -148,45 +131,45 @@
       "url": "https://news.ycombinator.com/item?id=50996047",
       "link": "https://commontraces.org/",
       "metric": {
-        "up": 684,
-        "comments": 241
+        "up": 696,
+        "comments": 246
       },
-      "heat": 0.645,
+      "heat": 0.657,
       "publishedAt": "2026-12-21T19:52:37.000Z"
     },
     {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
-      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
+      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 1371,
-        "trend": 1194
+        "likes": 4594,
+        "trend": 1458
       },
       "heat": 0.598,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
-      "id": "hf:paper:2612.34071",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
-      "titleZh": "CoSiT 框架：提升机器人真实世界操作的模拟训练效率",
-      "why": "该框架通过结合物理保真度与逼真渲染，优化了机器人从模拟环境到真实世界的迁移。",
-      "url": "https://huggingface.co/papers/2612.34071",
-      "link": "",
+      "id": "hn:51000839",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "titleZh": "DeepSeek价格战或促使Anthropic寻求监管干预",
+      "why": "业内讨论DeepSeek的低成本模型策略如何对竞争对手施加压力，进而引发对政府监管的关注。",
+      "url": "https://news.ycombinator.com/item?id=51000839",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "metric": {
-        "up": 28,
-        "comments": 1
+        "up": 588,
+        "comments": 229
       },
-      "heat": 0.561,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
+      "heat": 0.579,
+      "publishedAt": "2026-12-22T02:18:16.000Z"
     },
     {
       "id": "v2ex:1266504",
@@ -201,25 +184,76 @@
       "metric": {
         "comments": 109
       },
-      "heat": 0.537,
+      "heat": 0.504,
       "publishedAt": "2026-12-22T01:18:55.000Z"
     },
     {
-      "id": "hn:51000839",
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
+      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "",
+      "metric": {
+        "likes": 1374,
+        "trend": 1196
+      },
+      "heat": 0.49,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
+      "id": "hf:paper:2612.34071",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+      "titleZh": "CoSiT 框架：提升机器人真实世界操作的模拟训练效率",
+      "why": "该框架通过结合物理保真度与逼真渲染，优化了机器人从模拟环境到真实世界的迁移。",
+      "url": "https://huggingface.co/papers/2612.34071",
+      "link": "",
+      "metric": {
+        "up": 29,
+        "comments": 1
+      },
+      "heat": 0.475,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51000756",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "titleZh": "DeepSeek价格战或促使Anthropic寻求监管干预",
-      "why": "业内讨论DeepSeek的低成本模型策略如何对竞争对手施加压力，进而引发对政府监管的关注。",
-      "url": "https://news.ycombinator.com/item?id=51000839",
-      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "title": "Kimi K3.2 Flash",
+      "titleZh": "月之暗面发布 Kimi K3.2 Flash 模型",
+      "why": "网友热议这款新模型的性能表现与成本优势。",
+      "url": "https://news.ycombinator.com/item?id=51000756",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
       "metric": {
-        "up": 541,
-        "comments": 205
+        "up": 533,
+        "comments": 110
       },
-      "heat": 0.526,
-      "publishedAt": "2026-12-22T02:18:16.000Z"
+      "heat": 0.417,
+      "publishedAt": "2026-12-22T02:10:43.000Z"
+    },
+    {
+      "id": "github:fastrepl/anarlog",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "fastrepl/anarlog：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "titleZh": "Anarlog：本地优先的开源 AI 会议记事本",
+      "why": "强调隐私保护，使用本地 SQLite 存储，替代在线 AI 笔记工具。",
+      "url": "https://github.com/fastrepl/anarlog",
+      "link": "",
+      "metric": {
+        "stars": 793,
+        "total": 12835
+      },
+      "heat": 0.412,
+      "publishedAt": "2026-12-22T08:47:43.217Z"
     },
     {
       "id": "hf:paper:2612.34550",
@@ -235,59 +269,8 @@
         "up": 25,
         "comments": 1
       },
-      "heat": 0.501,
+      "heat": 0.41,
       "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
-      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 11152,
-        "trend": 900
-      },
-      "heat": 0.451,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "github:fastrepl/anarlog",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "fastrepl/anarlog：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "titleZh": "Anarlog：本地优先的开源 AI 会议记事本",
-      "why": "强调隐私保护，使用本地 SQLite 存储，替代在线 AI 笔记工具。",
-      "url": "https://github.com/fastrepl/anarlog",
-      "link": "",
-      "metric": {
-        "stars": 793,
-        "total": 12814
-      },
-      "heat": 0.412,
-      "publishedAt": "2026-12-22T08:17:43.213Z"
-    },
-    {
-      "id": "hn:51000756",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Kimi K3.2 Flash",
-      "titleZh": "月之暗面发布 Kimi K3.2 Flash 模型",
-      "why": "网友热议这款新模型的性能表现与成本优势。",
-      "url": "https://news.ycombinator.com/item?id=51000756",
-      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "metric": {
-        "up": 512,
-        "comments": 104
-      },
-      "heat": 0.398,
-      "publishedAt": "2026-12-22T02:10:43.000Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -301,10 +284,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 53797
+        "total": 53831
       },
       "heat": 0.391,
-      "publishedAt": "2026-12-22T08:17:43.213Z"
+      "publishedAt": "2026-12-22T08:47:43.217Z"
     },
     {
       "id": "hn:50990663",
@@ -320,8 +303,42 @@
         "up": 356,
         "comments": 166
       },
-      "heat": 0.38,
+      "heat": 0.381,
       "publishedAt": "2026-12-21T13:56:21.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
+      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 11158,
+        "trend": 896
+      },
+      "heat": 0.367,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:51002442",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "titleZh": "Claude 拒绝完成网站 XSS 审计，触发安全限制",
+      "why": "开发者抱怨 Claude 安全防护过于严格，导致无法完成正常的安全漏洞审计工作。",
+      "url": "https://news.ycombinator.com/item?id=51002442",
+      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "metric": {
+        "up": 406,
+        "comments": 118
+      },
+      "heat": 0.355,
+      "publishedAt": "2026-12-22T06:05:14.000Z"
     },
     {
       "id": "github:nvidia/garak",
@@ -335,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 678,
-        "total": 12145
+        "total": 12161
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-22T08:17:43.213Z"
+      "publishedAt": "2026-12-22T08:47:43.217Z"
     },
     {
       "id": "hn:50994725",
@@ -351,10 +368,10 @@
       "url": "https://news.ycombinator.com/item?id=50994725",
       "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
       "metric": {
-        "up": 403,
+        "up": 404,
         "comments": 89
       },
-      "heat": 0.321,
+      "heat": 0.322,
       "publishedAt": "2026-12-21T18:40:23.000Z"
     },
     {
@@ -369,10 +386,44 @@
       "link": "",
       "metric": {
         "stars": 616,
-        "total": 326487
+        "total": 326496
       },
       "heat": 0.32,
-      "publishedAt": "2026-12-22T08:17:43.213Z"
+      "publishedAt": "2026-12-22T08:47:43.217Z"
+    },
+    {
+      "id": "github:mengto/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "MengTo/Skills：Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "titleZh": "面向设计师的 AI 编程代理技能库",
+      "why": "帮助开发者更好地利用 Cursor 等工具进行应用与游戏开发。",
+      "url": "https://github.com/MengTo/Skills",
+      "link": "",
+      "metric": {
+        "stars": 505,
+        "total": 12751
+      },
+      "heat": 0.262,
+      "publishedAt": "2026-12-22T08:47:43.217Z"
+    },
+    {
+      "id": "hn:51000903",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "titleZh": "Claude 3.5 Opus的安全机制限制了家谱研究",
+      "why": "用户反馈模型安全策略过于严格，导致无法完成正常的家谱数据处理任务。",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "link": "",
+      "metric": {
+        "up": 355,
+        "comments": 57
+      },
+      "heat": 0.26,
+      "publishedAt": "2026-12-22T02:25:42.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -388,7 +439,7 @@
         "likes": 830,
         "trend": 631
       },
-      "heat": 0.316,
+      "heat": 0.259,
       "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
@@ -402,79 +453,11 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 766,
-        "trend": 620
+        "likes": 768,
+        "trend": 621
       },
-      "heat": 0.31,
+      "heat": 0.255,
       "publishedAt": "2026-12-18T05:31:50.000Z"
-    },
-    {
-      "id": "hn:51002442",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "titleZh": "Claude 拒绝完成网站 XSS 审计，触发安全限制",
-      "why": "开发者抱怨 Claude 安全防护过于严格，导致无法完成正常的安全漏洞审计工作。",
-      "url": "https://news.ycombinator.com/item?id=51002442",
-      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "metric": {
-        "up": 343,
-        "comments": 100
-      },
-      "heat": 0.3,
-      "publishedAt": "2026-12-22T06:05:14.000Z"
-    },
-    {
-      "id": "hf:model:apple/FLiTo",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "apple/FLiTo（image-to-3d）",
-      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
-      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
-      "url": "https://huggingface.co/apple/FLiTo",
-      "link": "",
-      "metric": {
-        "likes": 791,
-        "trend": 591
-      },
-      "heat": 0.296,
-      "publishedAt": "2026-12-14T20:22:01.000Z"
-    },
-    {
-      "id": "hf:model:LoyalAI/loyal-6gb",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "LoyalAI/loyal-6gb（text-generation）",
-      "titleZh": "LoyalAI推出loyal-6gb文本生成模型",
-      "why": "该模型在Hugging Face上近期热度较高，被用户广泛用于文本生成任务。",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "link": "",
-      "metric": {
-        "likes": 761,
-        "trend": 536
-      },
-      "heat": 0.268,
-      "publishedAt": "2026-12-16T02:51:33.000Z"
-    },
-    {
-      "id": "github:mengto/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "MengTo/Skills：Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "titleZh": "面向设计师的 AI 编程代理技能库",
-      "why": "帮助开发者更好地利用 Cursor 等工具进行应用与游戏开发。",
-      "url": "https://github.com/MengTo/Skills",
-      "link": "",
-      "metric": {
-        "stars": 505,
-        "total": 12734
-      },
-      "heat": 0.262,
-      "publishedAt": "2026-12-22T08:17:43.213Z"
     },
     {
       "id": "github:hiveforensics-ai/knolo-core",
@@ -488,27 +471,27 @@
       "link": "",
       "metric": {
         "stars": 471,
-        "total": 1288
+        "total": 1300
       },
       "heat": 0.245,
-      "publishedAt": "2026-12-22T08:17:43.213Z"
+      "publishedAt": "2026-12-22T08:47:43.217Z"
     },
     {
-      "id": "hn:51000903",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "titleZh": "Claude 3.5 Opus的安全机制限制了家谱研究",
-      "why": "用户反馈模型安全策略过于严格，导致无法完成正常的家谱数据处理任务。",
-      "url": "https://news.ycombinator.com/item?id=51000903",
+      "id": "hf:model:apple/FLiTo",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "apple/FLiTo（image-to-3d）",
+      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
+      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
+      "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "up": 333,
-        "comments": 54
+        "likes": 793,
+        "trend": 592
       },
-      "heat": 0.244,
-      "publishedAt": "2026-12-22T02:25:42.000Z"
+      "heat": 0.243,
+      "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
       "id": "github:1jehuang/jcode",
@@ -522,10 +505,44 @@
       "link": "",
       "metric": {
         "stars": 442,
-        "total": 23561
+        "total": 23568
       },
       "heat": 0.229,
-      "publishedAt": "2026-12-22T08:17:43.213Z"
+      "publishedAt": "2026-12-22T08:47:43.217Z"
+    },
+    {
+      "id": "hf:model:LoyalAI/loyal-6gb",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "LoyalAI/loyal-6gb（text-generation）",
+      "titleZh": "LoyalAI推出loyal-6gb文本生成模型",
+      "why": "该模型在Hugging Face上近期热度较高，被用户广泛用于文本生成任务。",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "link": "",
+      "metric": {
+        "likes": 765,
+        "trend": 540
+      },
+      "heat": 0.221,
+      "publishedAt": "2026-12-16T02:51:33.000Z"
+    },
+    {
+      "id": "hf:paper:2612.34577",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+      "titleZh": "LLScenes：通过AI代理构建的3D场景数据集",
+      "why": "利用大模型代理从真实扫描数据中重构高保真3D场景，为物理仿真提供基础。",
+      "url": "https://huggingface.co/papers/2612.34577",
+      "link": "",
+      "metric": {
+        "up": 13,
+        "comments": 1
+      },
+      "heat": 0.213,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "id": "github:deepseek-ai/3fs",
@@ -539,10 +556,10 @@
       "link": "",
       "metric": {
         "stars": 396,
-        "total": 11834
+        "total": 11844
       },
       "heat": 0.206,
-      "publishedAt": "2026-12-22T08:17:43.213Z"
+      "publishedAt": "2026-12-22T08:47:43.217Z"
     },
     {
       "id": "hn:50995231",
@@ -555,45 +572,11 @@
       "url": "https://news.ycombinator.com/item?id=50995231",
       "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
       "metric": {
-        "up": 165,
+        "up": 167,
         "comments": 100
       },
-      "heat": 0.202,
+      "heat": 0.203,
       "publishedAt": "2026-12-21T19:10:16.000Z"
-    },
-    {
-      "id": "hf:paper:2612.34577",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
-      "titleZh": "LLScenes：通过AI代理构建的3D场景数据集",
-      "why": "利用大模型代理从真实扫描数据中重构高保真3D场景，为物理仿真提供基础。",
-      "url": "https://huggingface.co/papers/2612.34577",
-      "link": "",
-      "metric": {
-        "up": 10,
-        "comments": 1
-      },
-      "heat": 0.2,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:Lightricks/LTX-2.5",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Lightricks/LTX-2.5（image-to-video）",
-      "titleZh": "视频生成模型 LTX-2.5 备受关注",
-      "why": "作为高质量的图生视频模型，凭借出色的生成效果在社区迅速走红。",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "link": "",
-      "metric": {
-        "likes": 16720,
-        "trend": 377
-      },
-      "heat": 0.189,
-      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "v2ex:1266484",
@@ -608,7 +591,7 @@
       "metric": {
         "comments": 43
       },
-      "heat": 0.186,
+      "heat": 0.175,
       "publishedAt": "2026-12-22T00:21:45.000Z"
     },
     {
@@ -623,27 +606,27 @@
       "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
       "metric": {
         "up": 86,
-        "comments": 110
+        "comments": 111
       },
-      "heat": 0.169,
+      "heat": 0.17,
       "publishedAt": "2026-12-21T16:49:21.000Z"
     },
     {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频生成模型",
-      "why": "该模型支持快速文本生成音频，在社区获得大量关注与下载。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "id": "hn:51002896",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "titleZh": "Claude Code 的替代品有哪些？",
+      "why": "用户担忧模型安全限制变严，正在寻找更高效的自主编程工具。",
+      "url": "https://news.ycombinator.com/item?id=51002896",
       "link": "",
       "metric": {
-        "likes": 1338,
-        "trend": 335
+        "up": 151,
+        "comments": 71
       },
-      "heat": 0.168,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
+      "heat": 0.162,
+      "publishedAt": "2026-12-22T07:21:28.000Z"
     },
     {
       "id": "github:hkuds/vibe-trading",
@@ -657,10 +640,44 @@
       "link": "",
       "metric": {
         "stars": 311,
-        "total": 41972
+        "total": 41986
       },
       "heat": 0.161,
-      "publishedAt": "2026-12-22T08:17:43.213Z"
+      "publishedAt": "2026-12-22T08:47:43.217Z"
+    },
+    {
+      "id": "hf:model:Lightricks/LTX-2.5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Lightricks/LTX-2.5（image-to-video）",
+      "titleZh": "视频生成模型 LTX-2.5 备受关注",
+      "why": "作为高质量的图生视频模型，凭借出色的生成效果在社区迅速走红。",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "link": "",
+      "metric": {
+        "likes": 16721,
+        "trend": 375
+      },
+      "heat": 0.154,
+      "publishedAt": "2026-07-23T07:55:24.000Z"
+    },
+    {
+      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
+      "titleZh": "ACE-Music-V1-Flash 音频生成模型",
+      "why": "该模型支持快速文本生成音频，在社区获得大量关注与下载。",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "link": "",
+      "metric": {
+        "likes": 1339,
+        "trend": 334
+      },
+      "heat": 0.137,
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hf:model:Sandflow/dust-research-v1-9b",
@@ -676,24 +693,8 @@
         "likes": 476,
         "trend": 285
       },
-      "heat": 0.143,
+      "heat": 0.117,
       "publishedAt": "2026-12-04T15:21:18.000Z"
-    },
-    {
-      "id": "v2ex:1266583",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "收到 Claude 节日双倍额度了，来晒一下",
-      "titleZh": "Claude向部分用户发放节日双倍额度",
-      "why": "用户讨论收到Claude节日专属额度奖励，分享并对比获取档位。",
-      "url": "https://www.v2ex.com/t/1266583",
-      "link": "",
-      "metric": {
-        "comments": 26
-      },
-      "heat": 0.113,
-      "publishedAt": "2026-12-22T03:44:40.000Z"
     }
   ],
   "homeCount": 5
