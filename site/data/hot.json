@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:47:42.002Z",
+  "updatedAt": "2026-12-22T07:17:44.941Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 26
+      "count": 27
     },
     "github": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 29
+      "count": 31
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://www.v2ex.com/t/1266501",
       "link": "",
       "metric": {
-        "comments": 170
+        "comments": 186
       },
       "heat": 1,
       "publishedAt": "2026-12-22T01:14:06.000Z"
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1926,
-        "total": 9402
+        "total": 9448
       },
       "heat": 1,
-      "publishedAt": "2026-12-22T06:47:42.002Z"
+      "publishedAt": "2026-12-22T07:17:44.941Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2262,
-        "trend": 1987
+        "likes": 2267,
+        "trend": 1990
       },
       "heat": 1,
       "publishedAt": "2026-12-16T13:29:19.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 1839,
-        "total": 7235
+        "total": 7282
       },
       "heat": 0.955,
-      "publishedAt": "2026-12-22T06:47:42.002Z"
+      "publishedAt": "2026-12-22T07:17:44.941Z"
     },
     {
       "id": "hn:50990681",
@@ -97,10 +97,10 @@
       "url": "https://news.ycombinator.com/item?id=50990681",
       "link": "https://openai.com/index/voyager/",
       "metric": {
-        "up": 613,
-        "comments": 404
+        "up": 618,
+        "comments": 405
       },
-      "heat": 0.791,
+      "heat": 0.792,
       "publishedAt": "2026-12-21T13:58:01.000Z"
     },
     {
@@ -114,10 +114,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4580,
-        "trend": 1531
+        "likes": 4582,
+        "trend": 1512
       },
-      "heat": 0.771,
+      "heat": 0.76,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -131,27 +131,11 @@
       "url": "https://news.ycombinator.com/item?id=50996047",
       "link": "https://commontraces.org/",
       "metric": {
-        "up": 635,
+        "up": 649,
         "comments": 238
       },
-      "heat": 0.618,
+      "heat": 0.624,
       "publishedAt": "2026-12-21T19:52:37.000Z"
-    },
-    {
-      "id": "v2ex:1266504",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "为什么非要用顶级模型？",
-      "titleZh": "探讨为何普通用户仍热衷使用顶级AI模型",
-      "why": "作者对普通人使用昂贵顶级模型的必要性提出质疑，引发社区讨论。",
-      "url": "https://www.v2ex.com/t/1266504",
-      "link": "",
-      "metric": {
-        "comments": 98
-      },
-      "heat": 0.611,
-      "publishedAt": "2026-12-22T01:18:55.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -164,28 +148,27 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1360,
-        "trend": 1186
+        "likes": 1362,
+        "trend": 1187
       },
-      "heat": 0.597,
+      "heat": 0.596,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
-      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "id": "v2ex:1266504",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "为什么非要用顶级模型？",
+      "titleZh": "探讨为何普通用户仍热衷使用顶级AI模型",
+      "why": "作者对普通人使用昂贵顶级模型的必要性提出质疑，引发社区讨论。",
+      "url": "https://www.v2ex.com/t/1266504",
       "link": "",
       "metric": {
-        "likes": 11145,
-        "trend": 910
+        "comments": 102
       },
-      "heat": 0.458,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
+      "heat": 0.582,
+      "publishedAt": "2026-12-22T01:18:55.000Z"
     },
     {
       "id": "hn:51000839",
@@ -198,11 +181,28 @@
       "url": "https://news.ycombinator.com/item?id=51000839",
       "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "metric": {
-        "up": 415,
-        "comments": 172
+        "up": 458,
+        "comments": 181
       },
-      "heat": 0.422,
+      "heat": 0.455,
       "publishedAt": "2026-12-22T02:18:16.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
+      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 11146,
+        "trend": 903
+      },
+      "heat": 0.454,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -216,10 +216,10 @@
       "link": "",
       "metric": {
         "stars": 793,
-        "total": 12768
+        "total": 12788
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-22T06:47:42.002Z"
+      "publishedAt": "2026-12-22T07:17:44.941Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -233,10 +233,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 53698
+        "total": 53736
       },
       "heat": 0.391,
-      "publishedAt": "2026-12-22T06:47:42.002Z"
+      "publishedAt": "2026-12-22T07:17:44.941Z"
     },
     {
       "id": "hn:50990663",
@@ -249,11 +249,28 @@
       "url": "https://news.ycombinator.com/item?id=50990663",
       "link": "https://openai.com/index/gpt-ada-physics/",
       "metric": {
-        "up": 355,
+        "up": 356,
         "comments": 165
       },
       "heat": 0.381,
       "publishedAt": "2026-12-21T13:56:21.000Z"
+    },
+    {
+      "id": "hn:51000756",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Kimi K3.2 Flash",
+      "titleZh": "月之暗面发布 Kimi K3.2 Flash 模型",
+      "why": "网友热议这款新模型的性能表现与成本优势。",
+      "url": "https://news.ycombinator.com/item?id=51000756",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "metric": {
+        "up": 459,
+        "comments": 94
+      },
+      "heat": 0.359,
+      "publishedAt": "2026-12-22T02:10:43.000Z"
     },
     {
       "id": "github:nvidia/garak",
@@ -267,27 +284,27 @@
       "link": "",
       "metric": {
         "stars": 678,
-        "total": 12096
+        "total": 12111
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-22T06:47:42.002Z"
+      "publishedAt": "2026-12-22T07:17:44.941Z"
     },
     {
-      "id": "hn:51000756",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Kimi K3.2 Flash",
-      "titleZh": "月之暗面发布 Kimi K3.2 Flash 模型",
-      "why": "网友热议这款新模型的性能表现与成本优势。",
-      "url": "https://news.ycombinator.com/item?id=51000756",
-      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "id": "hf:paper:2612.34071",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+      "titleZh": "CoSiT 框架：提升机器人真实世界操作的模拟训练效率",
+      "why": "该框架通过结合物理保真度与逼真渲染，优化了机器人从模拟环境到真实世界的迁移。",
+      "url": "https://huggingface.co/papers/2612.34071",
+      "link": "",
       "metric": {
-        "up": 420,
-        "comments": 92
+        "up": 17,
+        "comments": 1
       },
-      "heat": 0.336,
-      "publishedAt": "2026-12-22T02:10:43.000Z"
+      "heat": 0.342,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "id": "hn:50994725",
@@ -300,11 +317,28 @@
       "url": "https://news.ycombinator.com/item?id=50994725",
       "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
       "metric": {
-        "up": 401,
+        "up": 403,
         "comments": 89
       },
       "heat": 0.322,
       "publishedAt": "2026-12-21T18:40:23.000Z"
+    },
+    {
+      "id": "hf:paper:2612.34550",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Ichnia: From General to Medical Deep Research",
+      "titleZh": "Ichnia：从通用到医学领域的深度搜索 AI Agent",
+      "why": "研究提出了一系列针对通用及医学场景的深度搜索智能体，旨在辅助证据评估与报告生成。",
+      "url": "https://huggingface.co/papers/2612.34550",
+      "link": "",
+      "metric": {
+        "up": 16,
+        "comments": 1
+      },
+      "heat": 0.322,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "id": "github:affaan-m/ecc",
@@ -318,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 616,
-        "total": 326437
+        "total": 326456
       },
       "heat": 0.32,
-      "publishedAt": "2026-12-22T06:47:42.002Z"
+      "publishedAt": "2026-12-22T07:17:44.941Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -351,10 +385,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 761,
-        "trend": 616
+        "likes": 764,
+        "trend": 619
       },
-      "heat": 0.31,
+      "heat": 0.311,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -368,10 +402,10 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 783,
-        "trend": 583
+        "likes": 786,
+        "trend": 586
       },
-      "heat": 0.293,
+      "heat": 0.294,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -385,8 +419,8 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 754,
-        "trend": 530
+        "likes": 756,
+        "trend": 532
       },
       "heat": 0.267,
       "publishedAt": "2026-12-16T02:51:33.000Z"
@@ -403,10 +437,10 @@
       "link": "",
       "metric": {
         "stars": 505,
-        "total": 12690
+        "total": 12703
       },
       "heat": 0.262,
-      "publishedAt": "2026-12-22T06:47:42.002Z"
+      "publishedAt": "2026-12-22T07:17:44.941Z"
     },
     {
       "id": "github:hiveforensics-ai/knolo-core",
@@ -420,10 +454,10 @@
       "link": "",
       "metric": {
         "stars": 471,
-        "total": 1271
+        "total": 1274
       },
       "heat": 0.245,
-      "publishedAt": "2026-12-22T06:47:42.002Z"
+      "publishedAt": "2026-12-22T07:17:44.941Z"
     },
     {
       "id": "github:1jehuang/jcode",
@@ -437,10 +471,10 @@
       "link": "",
       "metric": {
         "stars": 442,
-        "total": 23538
+        "total": 23543
       },
       "heat": 0.229,
-      "publishedAt": "2026-12-22T06:47:42.002Z"
+      "publishedAt": "2026-12-22T07:17:44.941Z"
     },
     {
       "id": "github:deepseek-ai/3fs",
@@ -454,10 +488,10 @@
       "link": "",
       "metric": {
         "stars": 396,
-        "total": 11784
+        "total": 11805
       },
       "heat": 0.206,
-      "publishedAt": "2026-12-22T06:47:42.002Z"
+      "publishedAt": "2026-12-22T07:17:44.941Z"
     },
     {
       "id": "v2ex:1266484",
@@ -470,10 +504,27 @@
       "url": "https://www.v2ex.com/t/1266484",
       "link": "",
       "metric": {
-        "comments": 38
+        "comments": 41
       },
-      "heat": 0.205,
+      "heat": 0.204,
       "publishedAt": "2026-12-22T00:21:45.000Z"
+    },
+    {
+      "id": "hn:51000903",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "titleZh": "Claude 3.5 Opus的安全机制限制了家谱研究",
+      "why": "用户反馈模型安全策略过于严格，导致无法完成正常的家谱数据处理任务。",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "link": "",
+      "metric": {
+        "up": 271,
+        "comments": 47
+      },
+      "heat": 0.203,
+      "publishedAt": "2026-12-22T02:25:42.000Z"
     },
     {
       "id": "hn:50995231",
@@ -486,10 +537,10 @@
       "url": "https://news.ycombinator.com/item?id=50995231",
       "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
       "metric": {
-        "up": 157,
-        "comments": 93
+        "up": 159,
+        "comments": 96
       },
-      "heat": 0.191,
+      "heat": 0.195,
       "publishedAt": "2026-12-21T19:10:16.000Z"
     },
     {
@@ -503,28 +554,28 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16712,
-        "trend": 380
+        "likes": 16715,
+        "trend": 379
       },
-      "heat": 0.191,
+      "heat": 0.19,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
-      "id": "hn:51000903",
+      "id": "hn:50993159",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "titleZh": "Claude 3.5 Opus的安全机制限制了家谱研究",
-      "why": "用户反馈模型安全策略过于严格，导致无法完成正常的家谱数据处理任务。",
-      "url": "https://news.ycombinator.com/item?id=51000903",
-      "link": "",
+      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+      "titleZh": "AI模型在开放式文化测试中更倾向于日本视角",
+      "why": "研究发现AI模型在回答涉及文化常识的开放问题时，表现出对日本文化的显著偏好。",
+      "url": "https://news.ycombinator.com/item?id=50993159",
+      "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
       "metric": {
-        "up": 236,
-        "comments": 42
+        "up": 86,
+        "comments": 110
       },
-      "heat": 0.178,
-      "publishedAt": "2026-12-22T02:25:42.000Z"
+      "heat": 0.17,
+      "publishedAt": "2026-12-21T16:49:21.000Z"
     },
     {
       "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
@@ -538,27 +589,10 @@
       "link": "",
       "metric": {
         "likes": 1337,
-        "trend": 343
-      },
-      "heat": 0.173,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
-    },
-    {
-      "id": "hn:50993159",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-      "titleZh": "AI模型在开放式文化测试中更倾向于日本视角",
-      "why": "研究发现AI模型在回答涉及文化常识的开放问题时，表现出对日本文化的显著偏好。",
-      "url": "https://news.ycombinator.com/item?id=50993159",
-      "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-      "metric": {
-        "up": 85,
-        "comments": 110
+        "trend": 339
       },
       "heat": 0.17,
-      "publishedAt": "2026-12-21T16:49:21.000Z"
+      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "github:hkuds/vibe-trading",
@@ -572,10 +606,10 @@
       "link": "",
       "metric": {
         "stars": 311,
-        "total": 41918
+        "total": 41939
       },
       "heat": 0.161,
-      "publishedAt": "2026-12-22T06:47:42.002Z"
+      "publishedAt": "2026-12-22T07:17:44.941Z"
     },
     {
       "id": "hf:model:Sandflow/dust-research-v1-9b",
@@ -593,6 +627,23 @@
       },
       "heat": 0.142,
       "publishedAt": "2026-12-04T15:21:18.000Z"
+    },
+    {
+      "id": "hn:51002442",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+      "titleZh": "Claude 拒绝完成网站 XSS 审计，触发安全限制",
+      "why": "开发者抱怨 Claude 安全防护过于严格，导致无法完成正常的安全漏洞审计工作。",
+      "url": "https://news.ycombinator.com/item?id=51002442",
+      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "metric": {
+        "up": 166,
+        "comments": 39
+      },
+      "heat": 0.135,
+      "publishedAt": "2026-12-22T06:05:14.000Z"
     },
     {
       "id": "hf:model:nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
@@ -644,56 +695,6 @@
       },
       "heat": 0.107,
       "publishedAt": "2026-12-21T09:38:13.000Z"
-    },
-    {
-      "id": "hf:model:naklecha/caramel-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "naklecha/caramel-2（text-to-speech）",
-      "titleZh": "语音合成模型 Caramel-2",
-      "why": "因其出色的文字转语音能力在 Hugging Face 社区获得高度关注。",
-      "url": "https://huggingface.co/naklecha/caramel-2",
-      "link": "",
-      "metric": {
-        "likes": 424,
-        "trend": 209
-      },
-      "heat": 0.105,
-      "publishedAt": "2026-12-16T01:37:18.000Z"
-    },
-    {
-      "id": "v2ex:1266570",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "你们的 6.3 Astra 都没被路由到 5.6 Luna 吗？",
-      "titleZh": "Gemini 6.3 Astra 模型路由异常反馈",
-      "why": "用户讨论部分Gemini Pro账号未能正常使用最新的6.3 Astra模型。",
-      "url": "https://www.v2ex.com/t/1266570",
-      "link": "",
-      "metric": {
-        "comments": 19
-      },
-      "heat": 0.103,
-      "publishedAt": "2026-12-22T03:16:13.000Z"
-    },
-    {
-      "id": "hf:model:jesdga/Mistral-5-Nano-Basalt",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "jesdga/Mistral-5-Nano-Basalt",
-      "titleZh": "Mistral-5-Nano-Basalt开源模型发布",
-      "why": "Hugging Face热门轻量级模型，凭借高关注度成为社区焦点。",
-      "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
-      "link": "",
-      "metric": {
-        "likes": 320,
-        "trend": 201
-      },
-      "heat": 0.101,
-      "publishedAt": "2026-12-17T20:48:06.000Z"
     }
   ],
   "homeCount": 5
