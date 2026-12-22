@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "google-dev-blog:52fa28a560e8",
+      "source": "google-dev-blog",
+      "sourceName": "Google Developers Blog",
+      "vendor": "Google",
+      "category": "statement",
+      "title": "Google分享构建数据中心供应链AI平台的实践",
+      "summary": "Google介绍了如何利用Agent Development Kit (ADK) 和模型上下文协议 (MCP) 构建统一的数据中心供应链AI平台。该平台整合了Spanner、BigQuery等多个数据源，通过Gemini的智能代理搜索功能，为运维团队和IDE编程助手提供统一的访问边界与治理控制。",
+      "originalTitle": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "publishedAt": "2026-12-22T22:47:44.860Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "openai-news:aeb6ccc70b9b",
       "source": "openai-news",
       "sourceName": "OpenAI News",
@@ -5289,9 +5304,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-22T20:18:04.154Z",
+  "updatedAt": "2026-12-22T22:47:44.860Z",
   "schema": 2,
   "since": "2026-10-23T16:00:00.000Z",
   "days": 60,
-  "total": 1071
+  "total": 1072
 }
