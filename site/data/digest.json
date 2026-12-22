@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T23:17:55.728Z",
-  "rangeStart": "2026-12-14T23:17:50.190Z",
-  "rangeEnd": "2026-12-21T23:17:50.190Z",
-  "total": 60,
-  "intro": "近期模型领域激战正酣，Anthropic 发布 Claude 5.6 系列，OpenAI 推出 GPT-Ada 及安全模型，Google 更新 Gemini 并推进代理生态，开发者工具与多模态交互体验持续演进。",
+  "generatedAt": "2026-12-22T11:47:47.963Z",
+  "rangeStart": "2026-12-15T11:47:42.627Z",
+  "rangeEnd": "2026-12-22T11:47:42.627Z",
+  "total": 59,
+  "intro": "本周 AI 领域迎来重磅更新：Anthropic 推出 Opus/Sonnet 5.6 系列模型，OpenAI 发布 GPT-6.2/6.3 及 GPT-Ada 模型，Google 则在实时音视频交互与生物医学领域持续发力，开发者工具生态不断完善。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,40 +15,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-21T12:00:00.000Z",
-      "why": "Claude 5.6 系列发布，进一步强化长时代理编码与知识工作能力，是核心生产力工具的重磅更新。"
-    },
-    {
-      "id": "openai-news:6c6bf9729b70",
-      "title": "OpenAI 推出 Voyager 项目与首款模型 GPT-Ada",
-      "summary": "OpenAI 推出了名为 Voyager 的新项目，旨在为企业和研究人员提供先进的 AI 能力以解决复杂问题。该项目推出的首款模型 GPT-Ada 在芯片设计、代码优化和游戏开发等任务中展现出了极高的速度和推理能力。目前该项目面向合作伙伴和研究机构开放申请。",
-      "url": "https://openai.com/index/voyager",
-      "vendor": "OpenAI",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "why": "GPT-Ada 模型具备极高的推理速度，在芯片设计与代码优化等复杂任务中展现了全新技术潜力。"
-    },
-    {
-      "id": "openai-news:3aeade938fba",
-      "title": "OpenAI发布GPT-Live-1.2，支持实时全双工视频",
-      "summary": "OpenAI推出GPT-Live-1.2模型，首次实现原生全双工视频交互，模型可同时听、说并感知实时视频流或屏幕共享内容。该模型现已向ChatGPT Plus、Pro等付费用户及API开发者开放，支持语音和视频同步处理。此外，OpenAI还同步增加了多语言语音选项，并在模型推理性能与语音自然度方面进行了优化。",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "vendor": "OpenAI",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "why": "GPT-Live-1.2 首次实现原生全双工视频交互，大幅提升了 AI 实时感知与沟通的自然度。"
-    },
-    {
-      "id": "openrouter:google/gemini-helium",
-      "title": "Google 发布 Gemini Helium 模型",
-      "summary": "Gemini Helium 是 Google Gemini Hydrogen 的继任者，支持文本、图像、音频、PDF 和视频输入。该模型具备推理、函数调用、JSON Schema 输出及 Google 搜索能力，支持 1048576 token 上下文长度。目前已在 OpenRouter 上架，输入价格为 1.50 美元/百万 token，输出价格为 7.50 美元/百万 token。",
-      "url": "https://openrouter.ai/google/gemini-helium",
-      "vendor": "Google",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-18T16:45:38.000Z",
-      "why": "作为 Gemini Hydrogen 的继任者，其百万 Token 上下文与多模态能力为超长文本处理提供高效选择。"
+      "why": "Anthropic 发布的 Claude Opus 5.6 进一步提升了编码与知识工作能力，是当前顶级推理模型的首选之一。"
     },
     {
       "id": "openai-news:996a2b0ffaad",
@@ -59,7 +26,40 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-21T00:00:00.000Z",
-      "why": "GPT-6.2 Cyber 等专用模型的发布，标志着 AI 在漏洞挖掘与自动化防御领域迈入深度实战阶段。"
+      "why": "GPT-6.2 Cyber 等专用模型的发布，标志着大模型在自动化漏洞挖掘与安全防御领域迈出了关键一步。"
+    },
+    {
+      "id": "openai-news:3aeade938fba",
+      "title": "OpenAI发布GPT-Live-1.2，支持实时全双工视频",
+      "summary": "OpenAI推出GPT-Live-1.2模型，首次实现原生全双工视频交互，模型可同时听、说并感知实时视频流或屏幕共享内容。该模型现已向ChatGPT Plus、Pro等付费用户及API开发者开放，支持语音和视频同步处理。此外，OpenAI还同步增加了多语言语音选项，并在模型推理性能与语音自然度方面进行了优化。",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "vendor": "OpenAI",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "why": "GPT-Live-1.2 实现原生全双工视频交互，极大拓宽了 AI 在多模态实时感知与任务执行中的应用边界。"
+    },
+    {
+      "id": "deepmind-blog:1b0d3f6ab7d7",
+      "title": "Google发布Gemini Live 1与Gemini Live Duplex 1",
+      "summary": "Google推出两款实时音视频对话模型。Gemini Live Duplex 1支持全双工交互，可同时进行看、听、说，实现自然无缝沟通；Gemini Live 1则侧重全球化部署，支持70+语言和2000+声音，具备更强的多步工具调用能力。两者即日起可在Google AI Studio及Live Interactions API中使用，Gemini Live 1已在移动端Gemini App上线，并针对长会话提供95%的缓存折扣。",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "vendor": "Google",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "why": "Gemini Live Duplex 1 通过全双工音视频对话进一步优化了交互体验，且提供的缓存折扣极具成本吸引力。"
+    },
+    {
+      "id": "mistral-news:ec20de4376ee",
+      "title": "Mistral 5 系列模型 Nano 与 Flash 发布",
+      "summary": "Mistral 推出 Mistral 5 系列高效能开放模型 Nano（95B 参数，7B 活跃）与 Flash（422B 参数，24B 活跃）。该系列由 Mistral 与 NVIDIA 合作开发，在网络防御和恶意任务拒绝率上表现出色。现已开放预览，用户可通过 Hugging Face、OpenRouter 或 Mistral 平台获取，并公布了相应的 API 使用定价。",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "vendor": "Mistral",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-17T12:00:06.000Z",
+      "why": "Mistral 5 系列高效能开放模型的发布，为开发者提供了更具性价比的本地化与专用化部署方案。"
     }
   ]
 }
