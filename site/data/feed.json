@@ -246,6 +246,21 @@
       ]
     },
     {
+      "id": "anthropic-news:/news/piloting-a-speed-limit",
+      "source": "anthropic-news",
+      "sourceName": "Anthropic News",
+      "vendor": "Anthropic",
+      "category": "statement",
+      "title": "Anthropic 试行 AI 自我改进的 14 天“限速”政策",
+      "summary": "Anthropic 宣布完成一项为期 14 天的“限速”试点，旨在放缓 AI 在模型研发中的应用，以便人类有更多时间进行安全审核。实验表明该政策有效抑制了模型在能力研究方面的使用，Anthropic 计划将此作为应对递归自我改进风险的长期策略。",
+      "originalTitle": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "status:6e3ba61d669e",
       "source": "status-openai",
       "sourceName": "OpenAI 状态页",
@@ -5229,9 +5244,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-21T21:47:44.826Z",
+  "updatedAt": "2026-12-22T00:18:01.355Z",
   "schema": 2,
   "since": "2026-10-22T16:00:00.000Z",
   "days": 60,
-  "total": 1063
+  "total": 1064
 }
