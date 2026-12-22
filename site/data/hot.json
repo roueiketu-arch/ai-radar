@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-22T02:17:48.494Z",
+  "updatedAt": "2026-12-22T02:48:03.344Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 15
+      "count": 16
     },
     "v2ex": {
       "ok": true,
-      "count": 24
+      "count": 25
     },
     "github": {
       "ok": true,
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 1926,
-        "total": 9015
+        "total": 9069
       },
       "heat": 1,
-      "publishedAt": "2026-12-22T02:17:48.494Z"
+      "publishedAt": "2026-12-22T02:48:03.344Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -47,11 +47,27 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2234,
-        "trend": 1962
+        "likes": 2237,
+        "trend": 1965
       },
       "heat": 1,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "v2ex:1266504",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "为什么非要用顶级模型？",
+      "titleZh": "探讨为何普通用户仍热衷使用顶级AI模型",
+      "why": "作者对普通人使用昂贵顶级模型的必要性提出质疑，引发社区讨论。",
+      "url": "https://www.v2ex.com/t/1266504",
+      "link": "",
+      "metric": {
+        "comments": 58
+      },
+      "heat": 0.986,
+      "publishedAt": "2026-12-22T01:18:55.000Z"
     },
     {
       "id": "github:google/gnm",
@@ -65,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 1839,
-        "total": 6819
+        "total": 6869
       },
       "heat": 0.955,
-      "publishedAt": "2026-12-22T02:17:48.494Z"
+      "publishedAt": "2026-12-22T02:48:03.344Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -81,10 +97,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4550,
-        "trend": 1702
+        "likes": 4555,
+        "trend": 1675
       },
-      "heat": 0.867,
+      "heat": 0.852,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -98,10 +114,10 @@
       "url": "https://news.ycombinator.com/item?id=50990681",
       "link": "https://openai.com/index/voyager/",
       "metric": {
-        "up": 549,
-        "comments": 395
+        "up": 557,
+        "comments": 398
       },
-      "heat": 0.756,
+      "heat": 0.762,
       "publishedAt": "2026-12-21T13:58:01.000Z"
     },
     {
@@ -115,9 +131,9 @@
       "url": "https://www.v2ex.com/t/1266216",
       "link": "",
       "metric": {
-        "comments": 54
+        "comments": 55
       },
-      "heat": 0.75,
+      "heat": 0.743,
       "publishedAt": "2026-12-21T02:46:07.000Z"
     },
     {
@@ -131,8 +147,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1332,
-        "trend": 1161
+        "likes": 1335,
+        "trend": 1163
       },
       "heat": 0.592,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -148,7 +164,7 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11119,
+        "likes": 11126,
         "trend": 915
       },
       "heat": 0.466,
@@ -166,10 +182,10 @@
       "link": "",
       "metric": {
         "stars": 793,
-        "total": 12605
+        "total": 12625
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-22T02:17:48.494Z"
+      "publishedAt": "2026-12-22T02:48:03.344Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -183,10 +199,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 53479
+        "total": 53505
       },
       "heat": 0.391,
-      "publishedAt": "2026-12-22T02:17:48.494Z"
+      "publishedAt": "2026-12-22T02:48:03.344Z"
     },
     {
       "id": "hn:50990663",
@@ -199,10 +215,10 @@
       "url": "https://news.ycombinator.com/item?id=50990663",
       "link": "https://openai.com/index/gpt-ada-physics/",
       "metric": {
-        "up": 339,
-        "comments": 158
+        "up": 340,
+        "comments": 160
       },
-      "heat": 0.37,
+      "heat": 0.372,
       "publishedAt": "2026-12-21T13:56:21.000Z"
     },
     {
@@ -217,10 +233,43 @@
       "link": "",
       "metric": {
         "stars": 678,
-        "total": 11951
+        "total": 11970
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-22T02:17:48.494Z"
+      "publishedAt": "2026-12-22T02:48:03.344Z"
+    },
+    {
+      "id": "v2ex:1266484",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Opus 5.6 一发，X 上的风向又从反 Ant 变成吹 Ant 了",
+      "titleZh": "Claude 3.5 Opus 发布，用户评价回升",
+      "why": "新模型发布后，社区风向反转，不少用户开始称赞其表现。",
+      "url": "https://www.v2ex.com/t/1266484",
+      "link": "",
+      "metric": {
+        "comments": 26
+      },
+      "heat": 0.351,
+      "publishedAt": "2026-12-22T00:21:45.000Z"
+    },
+    {
+      "id": "hn:50996047",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "titleZh": "号召上传 Agent 日志以加速开源 LLM 研究",
+      "why": "社区呼吁通过共享 Agent 运行日志，帮助研究者改进开源大模型的性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50996047",
+      "link": "https://commontraces.org/",
+      "metric": {
+        "up": 485,
+        "comments": 53
+      },
+      "heat": 0.333,
+      "publishedAt": "2026-12-21T19:52:37.000Z"
     },
     {
       "id": "hn:50994725",
@@ -234,7 +283,7 @@
       "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
       "metric": {
         "up": 397,
-        "comments": 88
+        "comments": 89
       },
       "heat": 0.324,
       "publishedAt": "2026-12-21T18:40:23.000Z"
@@ -251,10 +300,10 @@
       "link": "",
       "metric": {
         "stars": 616,
-        "total": 326351
+        "total": 326363
       },
       "heat": 0.32,
-      "publishedAt": "2026-12-22T02:17:48.494Z"
+      "publishedAt": "2026-12-22T02:48:03.344Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -267,28 +316,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 823,
+        "likes": 825,
         "trend": 626
       },
       "heat": 0.319,
       "publishedAt": "2026-12-16T13:27:53.000Z"
-    },
-    {
-      "id": "hn:50996047",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "titleZh": "号召上传 Agent 日志以加速开源 LLM 研究",
-      "why": "社区呼吁通过共享 Agent 运行日志，帮助研究者改进开源大模型的性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50996047",
-      "link": "https://commontraces.org/",
-      "metric": {
-        "up": 457,
-        "comments": 51
-      },
-      "heat": 0.316,
-      "publishedAt": "2026-12-21T19:52:37.000Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -301,10 +333,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 742,
-        "trend": 602
+        "likes": 747,
+        "trend": 605
       },
-      "heat": 0.307,
+      "heat": 0.308,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -318,10 +350,10 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 774,
+        "likes": 775,
         "trend": 576
       },
-      "heat": 0.294,
+      "heat": 0.293,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -338,24 +370,8 @@
         "up": 301,
         "comments": 99
       },
-      "heat": 0.282,
+      "heat": 0.281,
       "publishedAt": "2026-12-21T03:09:08.000Z"
-    },
-    {
-      "id": "v2ex:1266484",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Opus 5.6 一发，X 上的风向又从反 Ant 变成吹 Ant 了",
-      "titleZh": "Claude 3.5 Opus 发布，用户评价回升",
-      "why": "新模型发布后，社区风向反转，不少用户开始称赞其表现。",
-      "url": "https://www.v2ex.com/t/1266484",
-      "link": "",
-      "metric": {
-        "comments": 20
-      },
-      "heat": 0.278,
-      "publishedAt": "2026-12-22T00:21:45.000Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -368,10 +384,10 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 742,
-        "trend": 520
+        "likes": 746,
+        "trend": 522
       },
-      "heat": 0.265,
+      "heat": 0.266,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -386,10 +402,10 @@
       "link": "",
       "metric": {
         "stars": 505,
-        "total": 12511
+        "total": 12533
       },
       "heat": 0.262,
-      "publishedAt": "2026-12-22T02:17:48.494Z"
+      "publishedAt": "2026-12-22T02:48:03.344Z"
     },
     {
       "id": "github:hiveforensics-ai/knolo-core",
@@ -403,10 +419,10 @@
       "link": "",
       "metric": {
         "stars": 471,
-        "total": 1214
+        "total": 1220
       },
       "heat": 0.245,
-      "publishedAt": "2026-12-22T02:17:48.494Z"
+      "publishedAt": "2026-12-22T02:48:03.344Z"
     },
     {
       "id": "github:1jehuang/jcode",
@@ -420,10 +436,10 @@
       "link": "",
       "metric": {
         "stars": 442,
-        "total": 23464
+        "total": 23469
       },
       "heat": 0.229,
-      "publishedAt": "2026-12-22T02:17:48.494Z"
+      "publishedAt": "2026-12-22T02:48:03.344Z"
     },
     {
       "id": "v2ex:1266052",
@@ -438,7 +454,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.222,
+      "heat": 0.216,
       "publishedAt": "2026-12-20T07:08:12.000Z"
     },
     {
@@ -453,10 +469,10 @@
       "link": "",
       "metric": {
         "stars": 396,
-        "total": 11657
+        "total": 11672
       },
       "heat": 0.206,
-      "publishedAt": "2026-12-22T02:17:48.494Z"
+      "publishedAt": "2026-12-22T02:48:03.344Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -469,10 +485,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16696,
+        "likes": 16698,
         "trend": 382
       },
-      "heat": 0.195,
+      "heat": 0.194,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -486,11 +502,45 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1332,
-        "trend": 351
+        "likes": 1335,
+        "trend": 350
       },
-      "heat": 0.179,
+      "heat": 0.178,
       "publishedAt": "2026-12-11T04:24:00.000Z"
+    },
+    {
+      "id": "hn:50995231",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "titleZh": "Nvidia 与 SpaceX 加入 Frontier Model Forum",
+      "why": "科技巨头加入前沿模型论坛，共同推动AI安全标准与行业监管治理。",
+      "url": "https://news.ycombinator.com/item?id=50995231",
+      "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "metric": {
+        "up": 130,
+        "comments": 81
+      },
+      "heat": 0.164,
+      "publishedAt": "2026-12-21T19:10:16.000Z"
+    },
+    {
+      "id": "hn:50993159",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+      "titleZh": "AI模型在开放式文化测试中更倾向于日本视角",
+      "why": "研究发现AI模型在回答涉及文化常识的开放问题时，表现出对日本文化的显著偏好。",
+      "url": "https://news.ycombinator.com/item?id=50993159",
+      "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "metric": {
+        "up": 75,
+        "comments": 106
+      },
+      "heat": 0.162,
+      "publishedAt": "2026-12-21T16:49:21.000Z"
     },
     {
       "id": "v2ex:1266352",
@@ -505,25 +555,8 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.167,
+      "heat": 0.162,
       "publishedAt": "2026-12-21T08:11:17.000Z"
-    },
-    {
-      "id": "hn:50993159",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-      "titleZh": "AI模型在开放式文化测试中更倾向于日本视角",
-      "why": "研究发现AI模型在回答涉及文化常识的开放问题时，表现出对日本文化的显著偏好。",
-      "url": "https://news.ycombinator.com/item?id=50993159",
-      "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-      "metric": {
-        "up": 73,
-        "comments": 106
-      },
-      "heat": 0.161,
-      "publishedAt": "2026-12-21T16:49:21.000Z"
     },
     {
       "id": "github:hkuds/vibe-trading",
@@ -537,27 +570,10 @@
       "link": "",
       "metric": {
         "stars": 311,
-        "total": 41764
+        "total": 41780
       },
       "heat": 0.161,
-      "publishedAt": "2026-12-22T02:17:48.494Z"
-    },
-    {
-      "id": "hn:50995231",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "titleZh": "Nvidia 与 SpaceX 加入 Frontier Model Forum",
-      "why": "科技巨头加入前沿模型论坛，共同推动AI安全标准与行业监管治理。",
-      "url": "https://news.ycombinator.com/item?id=50995231",
-      "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "metric": {
-        "up": 121,
-        "comments": 80
-      },
-      "heat": 0.159,
-      "publishedAt": "2026-12-21T19:10:16.000Z"
+      "publishedAt": "2026-12-22T02:48:03.344Z"
     },
     {
       "id": "hf:model:Sandflow/dust-research-v1-9b",
@@ -570,7 +586,7 @@
       "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
       "link": "",
       "metric": {
-        "likes": 472,
+        "likes": 473,
         "trend": 282
       },
       "heat": 0.144,
@@ -589,7 +605,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.139,
+      "heat": 0.135,
       "publishedAt": "2026-12-21T14:25:14.000Z"
     },
     {
@@ -603,7 +619,7 @@
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
       "link": "",
       "metric": {
-        "likes": 491,
+        "likes": 492,
         "trend": 243
       },
       "heat": 0.124,
@@ -620,7 +636,7 @@
       "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
       "link": "",
       "metric": {
-        "likes": 385,
+        "likes": 387,
         "trend": 241
       },
       "heat": 0.123,
@@ -639,7 +655,7 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.111,
+      "heat": 0.108,
       "publishedAt": "2026-12-21T11:25:50.000Z"
     },
     {
@@ -670,28 +686,11 @@
       "url": "https://huggingface.co/naklecha/caramel-2",
       "link": "",
       "metric": {
-        "likes": 419,
+        "likes": 421,
         "trend": 206
       },
       "heat": 0.105,
       "publishedAt": "2026-12-16T01:37:18.000Z"
-    },
-    {
-      "id": "hn:50995436",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-      "titleZh": "Anthropic 发布 Claude 3.5 系列系统卡",
-      "why": "技术社区正深度讨论新版 Claude 模型的安全机制与性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50995436",
-      "link": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
-      "metric": {
-        "up": 175,
-        "comments": 1
-      },
-      "heat": 0.1,
-      "publishedAt": "2026-12-21T19:20:53.000Z"
     }
   ],
   "homeCount": 5
