@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:47:41.963Z",
+  "updatedAt": "2026-12-22T01:53:52.974Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 1926,
-        "total": 8951
+        "total": 8967
       },
       "heat": 1,
-      "publishedAt": "2026-12-22T01:47:41.963Z"
+      "publishedAt": "2026-12-22T01:53:52.974Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -47,8 +47,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2229,
-        "trend": 1957
+        "likes": 2231,
+        "trend": 1959
       },
       "heat": 1,
       "publishedAt": "2026-12-16T13:29:19.000Z"
@@ -65,10 +65,10 @@
       "link": "",
       "metric": {
         "stars": 1839,
-        "total": 6753
+        "total": 6761
       },
       "heat": 0.955,
-      "publishedAt": "2026-12-22T01:47:41.963Z"
+      "publishedAt": "2026-12-22T01:53:52.974Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -81,11 +81,27 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4545,
-        "trend": 1722
+        "likes": 4547,
+        "trend": 1720
       },
-      "heat": 0.88,
+      "heat": 0.878,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "v2ex:1266216",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "呼吁大家在自己的网站、项目上屏蔽 claude 访问",
+      "titleZh": "开源社区发起行动，呼吁网站屏蔽 Claude 爬虫",
+      "why": "开发者担忧被抓取数据用于模型训练，纷纷通过开源协议和脚本限制 Claude 访问。",
+      "url": "https://www.v2ex.com/t/1266216",
+      "link": "",
+      "metric": {
+        "comments": 54
+      },
+      "heat": 0.761,
+      "publishedAt": "2026-12-21T02:46:07.000Z"
     },
     {
       "id": "hn:50990681",
@@ -101,24 +117,8 @@
         "up": 542,
         "comments": 391
       },
-      "heat": 0.749,
+      "heat": 0.748,
       "publishedAt": "2026-12-21T13:58:01.000Z"
-    },
-    {
-      "id": "v2ex:1266216",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "呼吁大家在自己的网站、项目上屏蔽 claude 访问",
-      "titleZh": "开源社区发起行动，呼吁网站屏蔽 Claude 爬虫",
-      "why": "开发者担忧被抓取数据用于模型训练，纷纷通过开源协议和脚本限制 Claude 访问。",
-      "url": "https://www.v2ex.com/t/1266216",
-      "link": "",
-      "metric": {
-        "comments": 53
-      },
-      "heat": 0.746,
-      "publishedAt": "2026-12-21T02:46:07.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -131,10 +131,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1328,
+        "likes": 1329,
         "trend": 1158
       },
-      "heat": 0.592,
+      "heat": 0.591,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -149,9 +149,9 @@
       "link": "",
       "metric": {
         "likes": 11116,
-        "trend": 917
+        "trend": 915
       },
-      "heat": 0.469,
+      "heat": 0.467,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -168,7 +168,7 @@
         "up": 318,
         "comments": 219
       },
-      "heat": 0.428,
+      "heat": 0.427,
       "publishedAt": "2026-12-21T01:58:31.000Z"
     },
     {
@@ -183,10 +183,10 @@
       "link": "",
       "metric": {
         "stars": 793,
-        "total": 12577
+        "total": 12585
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-22T01:47:41.963Z"
+      "publishedAt": "2026-12-22T01:53:52.974Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -200,10 +200,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 53447
+        "total": 53453
       },
       "heat": 0.391,
-      "publishedAt": "2026-12-22T01:47:41.963Z"
+      "publishedAt": "2026-12-22T01:53:52.974Z"
     },
     {
       "id": "hn:50990663",
@@ -216,10 +216,10 @@
       "url": "https://news.ycombinator.com/item?id=50990663",
       "link": "https://openai.com/index/gpt-ada-physics/",
       "metric": {
-        "up": 335,
-        "comments": 154
+        "up": 336,
+        "comments": 156
       },
-      "heat": 0.364,
+      "heat": 0.366,
       "publishedAt": "2026-12-21T13:56:21.000Z"
     },
     {
@@ -234,10 +234,10 @@
       "link": "",
       "metric": {
         "stars": 678,
-        "total": 11922
+        "total": 11925
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-22T01:47:41.963Z"
+      "publishedAt": "2026-12-22T01:53:52.974Z"
     },
     {
       "id": "hn:50994725",
@@ -251,9 +251,9 @@
       "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
       "metric": {
         "up": 396,
-        "comments": 87
+        "comments": 88
       },
-      "heat": 0.322,
+      "heat": 0.323,
       "publishedAt": "2026-12-21T18:40:23.000Z"
     },
     {
@@ -268,10 +268,10 @@
       "link": "",
       "metric": {
         "stars": 616,
-        "total": 326342
+        "total": 326344
       },
       "heat": 0.32,
-      "publishedAt": "2026-12-22T01:47:41.963Z"
+      "publishedAt": "2026-12-22T01:53:52.974Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -301,10 +301,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 737,
+        "likes": 738,
         "trend": 600
       },
-      "heat": 0.307,
+      "heat": 0.306,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -318,10 +318,10 @@
       "url": "https://news.ycombinator.com/item?id=50996047",
       "link": "https://commontraces.org/",
       "metric": {
-        "up": 436,
+        "up": 441,
         "comments": 49
       },
-      "heat": 0.302,
+      "heat": 0.305,
       "publishedAt": "2026-12-21T19:52:37.000Z"
     },
     {
@@ -335,7 +335,7 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 772,
+        "likes": 773,
         "trend": 576
       },
       "heat": 0.294,
@@ -359,6 +359,22 @@
       "publishedAt": "2026-12-21T03:09:08.000Z"
     },
     {
+      "id": "v2ex:1266484",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Opus 5.6 一发，X 上的风向又从反 Ant 变成吹 Ant 了",
+      "titleZh": "Claude 3.5 Opus 发布，用户评价回升",
+      "why": "新模型发布后，社区风向反转，不少用户开始称赞其表现。",
+      "url": "https://www.v2ex.com/t/1266484",
+      "link": "",
+      "metric": {
+        "comments": 20
+      },
+      "heat": 0.282,
+      "publishedAt": "2026-12-22T00:21:45.000Z"
+    },
+    {
       "id": "hf:model:LoyalAI/loyal-6gb",
       "src": "hf",
       "source": "Hugging Face",
@@ -369,8 +385,8 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 741,
-        "trend": 519
+        "likes": 742,
+        "trend": 520
       },
       "heat": 0.265,
       "publishedAt": "2026-12-16T02:51:33.000Z"
@@ -387,10 +403,10 @@
       "link": "",
       "metric": {
         "stars": 505,
-        "total": 12487
+        "total": 12489
       },
       "heat": 0.262,
-      "publishedAt": "2026-12-22T01:47:41.963Z"
+      "publishedAt": "2026-12-22T01:53:52.974Z"
     },
     {
       "id": "github:hiveforensics-ai/knolo-core",
@@ -404,26 +420,10 @@
       "link": "",
       "metric": {
         "stars": 471,
-        "total": 1205
+        "total": 1208
       },
       "heat": 0.245,
-      "publishedAt": "2026-12-22T01:47:41.963Z"
-    },
-    {
-      "id": "v2ex:1266484",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Opus 5.6 一发，X 上的风向又从反 Ant 变成吹 Ant 了",
-      "titleZh": "Claude 3.5 Opus 发布，用户评价回升",
-      "why": "新模型发布后，社区风向反转，不少用户开始称赞其表现。",
-      "url": "https://www.v2ex.com/t/1266484",
-      "link": "",
-      "metric": {
-        "comments": 17
-      },
-      "heat": 0.239,
-      "publishedAt": "2026-12-22T00:21:45.000Z"
+      "publishedAt": "2026-12-22T01:53:52.974Z"
     },
     {
       "id": "github:1jehuang/jcode",
@@ -437,10 +437,10 @@
       "link": "",
       "metric": {
         "stars": 442,
-        "total": 23450
+        "total": 23453
       },
       "heat": 0.229,
-      "publishedAt": "2026-12-22T01:47:41.963Z"
+      "publishedAt": "2026-12-22T01:53:52.974Z"
     },
     {
       "id": "v2ex:1266052",
@@ -470,10 +470,10 @@
       "link": "",
       "metric": {
         "stars": 396,
-        "total": 11627
+        "total": 11634
       },
       "heat": 0.206,
-      "publishedAt": "2026-12-22T01:47:41.963Z"
+      "publishedAt": "2026-12-22T01:53:52.974Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -489,7 +489,7 @@
         "likes": 16691,
         "trend": 379
       },
-      "heat": 0.194,
+      "heat": 0.193,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -503,10 +503,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1330,
-        "trend": 352
+        "likes": 1331,
+        "trend": 351
       },
-      "heat": 0.18,
+      "heat": 0.179,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -537,10 +537,10 @@
       "link": "",
       "metric": {
         "stars": 311,
-        "total": 41739
+        "total": 41742
       },
       "heat": 0.161,
-      "publishedAt": "2026-12-22T01:47:41.963Z"
+      "publishedAt": "2026-12-22T01:53:52.974Z"
     },
     {
       "id": "hn:50993159",
@@ -553,7 +553,7 @@
       "url": "https://news.ycombinator.com/item?id=50993159",
       "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
       "metric": {
-        "up": 72,
+        "up": 73,
         "comments": 105
       },
       "heat": 0.16,
@@ -570,10 +570,10 @@
       "url": "https://news.ycombinator.com/item?id=50995231",
       "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
       "metric": {
-        "up": 115,
+        "up": 117,
         "comments": 74
       },
-      "heat": 0.149,
+      "heat": 0.15,
       "publishedAt": "2026-12-21T19:10:16.000Z"
     },
     {
@@ -587,7 +587,7 @@
       "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
       "link": "",
       "metric": {
-        "likes": 470,
+        "likes": 471,
         "trend": 282
       },
       "heat": 0.144,
@@ -620,7 +620,7 @@
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
       "link": "",
       "metric": {
-        "likes": 488,
+        "likes": 489,
         "trend": 243
       },
       "heat": 0.124,
@@ -637,7 +637,7 @@
       "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
       "link": "",
       "metric": {
-        "likes": 382,
+        "likes": 383,
         "trend": 240
       },
       "heat": 0.123,
@@ -687,7 +687,7 @@
       "url": "https://huggingface.co/naklecha/caramel-2",
       "link": "",
       "metric": {
-        "likes": 417,
+        "likes": 418,
         "trend": 206
       },
       "heat": 0.105,
