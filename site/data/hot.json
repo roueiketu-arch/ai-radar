@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T14:47:42.479Z",
+  "updatedAt": "2026-12-22T15:17:49.027Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 24
+      "count": 23
     },
     "v2ex": {
       "ok": true,
@@ -20,21 +20,21 @@
   },
   "items": [
     {
-      "id": "hn:51000839",
+      "id": "hn:51002442",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "titleZh": "DeepSeek价格战或促使Anthropic寻求监管干预",
-      "why": "业内讨论DeepSeek的低成本模型策略如何对竞争对手施加压力，进而引发对政府监管的关注。",
-      "url": "https://news.ycombinator.com/item?id=51000839",
-      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "titleZh": "Claude 拒绝完成网站 XSS 审计，触发安全限制",
+      "why": "开发者抱怨 Claude 安全防护过于严格，导致无法完成正常的安全漏洞审计工作。",
+      "url": "https://news.ycombinator.com/item?id=51002442",
+      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "metric": {
-        "up": 940,
-        "comments": 455
+        "up": 1225,
+        "comments": 345
       },
       "heat": 1,
-      "publishedAt": "2026-12-22T02:18:16.000Z"
+      "publishedAt": "2026-12-22T06:05:14.000Z"
     },
     {
       "id": "v2ex:1266501",
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2494,
-        "total": 7638
+        "total": 7690
       },
       "heat": 1,
-      "publishedAt": "2026-12-22T14:47:42.479Z"
+      "publishedAt": "2026-12-22T15:17:49.027Z"
     },
     {
       "id": "hf:paper:2612.34628",
@@ -80,28 +80,28 @@
       "url": "https://huggingface.co/papers/2612.34628",
       "link": "",
       "metric": {
-        "up": 137,
+        "up": 149,
         "comments": 5
       },
       "heat": 1,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
-      "id": "hn:51002442",
+      "id": "hn:51000839",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "titleZh": "Claude 拒绝完成网站 XSS 审计，触发安全限制",
-      "why": "开发者抱怨 Claude 安全防护过于严格，导致无法完成正常的安全漏洞审计工作。",
-      "url": "https://news.ycombinator.com/item?id=51002442",
-      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "titleZh": "DeepSeek价格战或促使Anthropic寻求监管干预",
+      "why": "业内讨论DeepSeek的低成本模型策略如何对竞争对手施加压力，进而引发对政府监管的关注。",
+      "url": "https://news.ycombinator.com/item?id=51000839",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "metric": {
-        "up": 1179,
-        "comments": 327
+        "up": 967,
+        "comments": 466
       },
-      "heat": 0.991,
-      "publishedAt": "2026-12-22T06:05:14.000Z"
+      "heat": 0.992,
+      "publishedAt": "2026-12-22T02:18:16.000Z"
     },
     {
       "id": "github:google/gnm",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 2300,
-        "total": 7849
+        "total": 7883
       },
       "heat": 0.922,
-      "publishedAt": "2026-12-22T14:47:42.479Z"
+      "publishedAt": "2026-12-22T15:17:49.027Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1932,
-        "total": 9994
+        "total": 10019
       },
       "heat": 0.775,
-      "publishedAt": "2026-12-22T14:47:42.479Z"
+      "publishedAt": "2026-12-22T15:17:49.027Z"
     },
     {
       "id": "hn:51002896",
@@ -148,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=51002896",
       "link": "",
       "metric": {
-        "up": 732,
-        "comments": 324
+        "up": 760,
+        "comments": 339
       },
-      "heat": 0.746,
+      "heat": 0.751,
       "publishedAt": "2026-12-22T07:21:28.000Z"
     },
     {
@@ -165,10 +165,10 @@
       "url": "https://news.ycombinator.com/item?id=50996047",
       "link": "https://commontraces.org/",
       "metric": {
-        "up": 857,
-        "comments": 256
+        "up": 864,
+        "comments": 257
       },
-      "heat": 0.74,
+      "heat": 0.72,
       "publishedAt": "2026-12-21T19:52:37.000Z"
     },
     {
@@ -182,10 +182,10 @@
       "url": "https://news.ycombinator.com/item?id=51002983",
       "link": "",
       "metric": {
-        "up": 840,
-        "comments": 214
+        "up": 903,
+        "comments": 232
       },
-      "heat": 0.685,
+      "heat": 0.714,
       "publishedAt": "2026-12-22T07:34:38.000Z"
     },
     {
@@ -199,10 +199,10 @@
       "url": "https://news.ycombinator.com/item?id=51000756",
       "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
       "metric": {
-        "up": 771,
-        "comments": 145
+        "up": 782,
+        "comments": 146
       },
-      "heat": 0.574,
+      "heat": 0.561,
       "publishedAt": "2026-12-22T02:10:43.000Z"
     },
     {
@@ -216,10 +216,10 @@
       "url": "https://news.ycombinator.com/item?id=51000903",
       "link": "",
       "metric": {
-        "up": 669,
-        "comments": 100
+        "up": 686,
+        "comments": 101
       },
-      "heat": 0.47,
+      "heat": 0.464,
       "publishedAt": "2026-12-22T02:25:42.000Z"
     },
     {
@@ -250,27 +250,10 @@
       "link": "",
       "metric": {
         "stars": 1024,
-        "total": 12325
+        "total": 12337
       },
       "heat": 0.411,
-      "publishedAt": "2026-12-22T14:47:42.479Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
-      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 2321,
-        "trend": 2034
-      },
-      "heat": 0.371,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
+      "publishedAt": "2026-12-22T15:17:49.027Z"
     },
     {
       "id": "github:mengto/skills",
@@ -284,10 +267,27 @@
       "link": "",
       "metric": {
         "stars": 918,
-        "total": 12932
+        "total": 12947
       },
       "heat": 0.368,
-      "publishedAt": "2026-12-22T14:47:42.479Z"
+      "publishedAt": "2026-12-22T15:17:49.027Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
+      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 2324,
+        "trend": 2036
+      },
+      "heat": 0.342,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "github:hkuds/vibe-trading",
@@ -301,10 +301,10 @@
       "link": "",
       "metric": {
         "stars": 829,
-        "total": 42188
+        "total": 42203
       },
       "heat": 0.332,
-      "publishedAt": "2026-12-22T14:47:42.479Z"
+      "publishedAt": "2026-12-22T15:17:49.027Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -318,10 +318,10 @@
       "link": "",
       "metric": {
         "stars": 826,
-        "total": 54069
+        "total": 54078
       },
       "heat": 0.331,
-      "publishedAt": "2026-12-22T14:47:42.479Z"
+      "publishedAt": "2026-12-22T15:17:49.027Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -335,10 +335,10 @@
       "link": "",
       "metric": {
         "stars": 803,
-        "total": 12994
+        "total": 13022
       },
       "heat": 0.322,
-      "publishedAt": "2026-12-22T14:47:42.479Z"
+      "publishedAt": "2026-12-22T15:17:49.027Z"
     },
     {
       "id": "hn:50994725",
@@ -354,7 +354,7 @@
         "up": 406,
         "comments": 92
       },
-      "heat": 0.319,
+      "heat": 0.308,
       "publishedAt": "2026-12-21T18:40:23.000Z"
     },
     {
@@ -368,10 +368,44 @@
       "url": "https://huggingface.co/papers/2612.34550",
       "link": "",
       "metric": {
-        "up": 42,
+        "up": 43,
         "comments": 1
       },
-      "heat": 0.307,
+      "heat": 0.289,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "id": "github:deepseek-ai/3fs",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "deepseek-ai/3FS：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "titleZh": "DeepSeek 开源高性能 AI 分布式文件系统 3FS",
+      "why": "专为解决大规模 AI 训练和推理任务中的存储性能瓶颈。",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "link": "",
+      "metric": {
+        "stars": 568,
+        "total": 11980
+      },
+      "heat": 0.228,
+      "publishedAt": "2026-12-22T15:17:49.027Z"
+    },
+    {
+      "id": "hf:paper:2612.35234",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Keep Moving, Robot",
+      "titleZh": "Keep Moving, Robot：通过VLM提升机器人动作连贯性",
+      "why": "研究提出新方法解决视觉语言模型在控制机器人时因推理延迟导致的动作断续问题。",
+      "url": "https://huggingface.co/papers/2612.35234",
+      "link": "",
+      "metric": {
+        "up": 34,
+        "comments": 2
+      },
+      "heat": 0.228,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -388,93 +422,8 @@
         "up": 34,
         "comments": 1
       },
-      "heat": 0.248,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.35234",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Keep Moving, Robot",
-      "titleZh": "Keep Moving, Robot：通过VLM提升机器人动作连贯性",
-      "why": "研究提出新方法解决视觉语言模型在控制机器人时因推理延迟导致的动作断续问题。",
-      "url": "https://huggingface.co/papers/2612.35234",
-      "link": "",
-      "metric": {
-        "up": 33,
-        "comments": 2
-      },
-      "heat": 0.241,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
-      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 4629,
-        "trend": 1301
-      },
-      "heat": 0.237,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "github:deepseek-ai/3fs",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "deepseek-ai/3FS：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "titleZh": "DeepSeek 开源高性能 AI 分布式文件系统 3FS",
-      "why": "专为解决大规模 AI 训练和推理任务中的存储性能瓶颈。",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "link": "",
-      "metric": {
-        "stars": 568,
-        "total": 11972
-      },
       "heat": 0.228,
-      "publishedAt": "2026-12-22T14:47:42.479Z"
-    },
-    {
-      "id": "hf:paper:2612.34577",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
-      "titleZh": "LLScenes：通过AI代理构建的3D场景数据集",
-      "why": "利用大模型代理从真实扫描数据中重构高保真3D场景，为物理仿真提供基础。",
-      "url": "https://huggingface.co/papers/2612.34577",
-      "link": "",
-      "metric": {
-        "up": 31,
-        "comments": 2
-      },
-      "heat": 0.226,
       "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
-      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 1414,
-        "trend": 1232
-      },
-      "heat": 0.225,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "hn:50995231",
@@ -488,10 +437,61 @@
       "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
       "metric": {
         "up": 179,
-        "comments": 118
+        "comments": 119
       },
-      "heat": 0.224,
+      "heat": 0.218,
       "publishedAt": "2026-12-21T19:10:16.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
+      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 4634,
+        "trend": 1294
+      },
+      "heat": 0.217,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "hf:paper:2612.34577",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+      "titleZh": "LLScenes：通过AI代理构建的3D场景数据集",
+      "why": "利用大模型代理从真实扫描数据中重构高保真3D场景，为物理仿真提供基础。",
+      "url": "https://huggingface.co/papers/2612.34577",
+      "link": "",
+      "metric": {
+        "up": 32,
+        "comments": 2
+      },
+      "heat": 0.215,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
+      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "",
+      "metric": {
+        "likes": 1416,
+        "trend": 1233
+      },
+      "heat": 0.207,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "hf:paper:2612.33656",
@@ -504,10 +504,10 @@
       "url": "https://huggingface.co/papers/2612.33656",
       "link": "",
       "metric": {
-        "up": 29,
+        "up": 30,
         "comments": 2
       },
-      "heat": 0.212,
+      "heat": 0.201,
       "publishedAt": "2026-12-19T19:00:00.000Z"
     },
     {
@@ -522,9 +522,9 @@
       "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
       "metric": {
         "up": 90,
-        "comments": 127
+        "comments": 131
       },
-      "heat": 0.186,
+      "heat": 0.184,
       "publishedAt": "2026-12-21T16:49:21.000Z"
     },
     {
@@ -539,10 +539,10 @@
       "link": "",
       "metric": {
         "stars": 457,
-        "total": 7166
+        "total": 7195
       },
       "heat": 0.183,
-      "publishedAt": "2026-12-22T14:47:42.479Z"
+      "publishedAt": "2026-12-22T15:17:49.027Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -556,10 +556,10 @@
       "link": "",
       "metric": {
         "stars": 415,
-        "total": 166850
+        "total": 166879
       },
       "heat": 0.166,
-      "publishedAt": "2026-12-22T14:47:42.479Z"
+      "publishedAt": "2026-12-22T15:17:49.027Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -572,10 +572,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11204,
+        "likes": 11210,
         "trend": 875
       },
-      "heat": 0.16,
+      "heat": 0.147,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -606,10 +606,10 @@
       "link": "",
       "metric": {
         "stars": 336,
-        "total": 23639
+        "total": 23649
       },
       "heat": 0.135,
-      "publishedAt": "2026-12-22T14:47:42.479Z"
+      "publishedAt": "2026-12-22T15:17:49.027Z"
     },
     {
       "id": "github:earendil-works/pi",
@@ -623,10 +623,10 @@
       "link": "",
       "metric": {
         "stars": 310,
-        "total": 128350
+        "total": 128365
       },
       "heat": 0.124,
-      "publishedAt": "2026-12-22T14:47:42.479Z"
+      "publishedAt": "2026-12-22T15:17:49.027Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -642,7 +642,7 @@
         "likes": 792,
         "trend": 643
       },
-      "heat": 0.117,
+      "heat": 0.108,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -659,7 +659,7 @@
         "likes": 842,
         "trend": 642
       },
-      "heat": 0.117,
+      "heat": 0.108,
       "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
@@ -673,10 +673,10 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 811,
-        "trend": 609
+        "likes": 816,
+        "trend": 614
       },
-      "heat": 0.111,
+      "heat": 0.103,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -693,7 +693,7 @@
         "up": 15,
         "comments": 1
       },
-      "heat": 0.109,
+      "heat": 0.101,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     }
   ],
