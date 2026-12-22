@@ -92,6 +92,21 @@
       "dd": 1
     },
     {
+      "id": "claude-release-notes:December 22, 2026:2a1586ccb2d7",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude Enterprise 成本与使用报表新增 null 值支持",
+      "summary": "Claude Enterprise 的使用与成本分析 API 现在允许在模型、产品及上下文窗口字段中返回 null 值。该变更适用于 2026 年 11 月 1 日及之后的数据。开发者需更新集成以适配这些空值，以确保报表数据解析的稳定性。",
+      "originalTitle": "New null values in Claude Enterprise cost and usage reports",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "importance": 2,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "claude-code-releases:a89e74b18c04",
       "source": "claude-code-releases",
       "sourceName": "Claude Code Releases",
