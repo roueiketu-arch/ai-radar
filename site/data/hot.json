@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T18:47:44.359Z",
+  "updatedAt": "2026-12-22T19:17:44.711Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 24
+      "count": 25
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 51
+      "count": 46
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51002442",
       "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "metric": {
-        "up": 1515,
-        "comments": 458
+        "up": 1544,
+        "comments": 465
       },
       "heat": 1,
       "publishedAt": "2026-12-22T06:05:14.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2494,
-        "total": 8133
+        "total": 8183
       },
       "heat": 1,
-      "publishedAt": "2026-12-22T18:47:44.359Z"
+      "publishedAt": "2026-12-22T19:17:44.711Z"
     },
     {
       "id": "hf:paper:2612.34628",
@@ -97,10 +97,10 @@
       "url": "https://news.ycombinator.com/item?id=51000839",
       "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "metric": {
-        "up": 1137,
-        "comments": 575
+        "up": 1148,
+        "comments": 581
       },
-      "heat": 0.941,
+      "heat": 0.934,
       "publishedAt": "2026-12-22T02:18:16.000Z"
     },
     {
@@ -115,10 +115,27 @@
       "link": "",
       "metric": {
         "stars": 2300,
-        "total": 8052
+        "total": 8060
       },
       "heat": 0.922,
-      "publishedAt": "2026-12-22T18:47:44.359Z"
+      "publishedAt": "2026-12-22T19:17:44.711Z"
+    },
+    {
+      "id": "hn:51002896",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "titleZh": "Claude Code 的替代品有哪些？",
+      "why": "用户担忧模型安全限制变严，正在寻找更高效的自主编程工具。",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "link": "",
+      "metric": {
+        "up": 1039,
+        "comments": 446
+      },
+      "heat": 0.781,
+      "publishedAt": "2026-12-22T07:21:28.000Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -132,27 +149,10 @@
       "link": "",
       "metric": {
         "stars": 1932,
-        "total": 10210
+        "total": 10229
       },
       "heat": 0.775,
-      "publishedAt": "2026-12-22T18:47:44.359Z"
-    },
-    {
-      "id": "hn:51002896",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "titleZh": "Claude Code 的替代品有哪些？",
-      "why": "用户担忧模型安全限制变严，正在寻找更高效的自主编程工具。",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "link": "",
-      "metric": {
-        "up": 1004,
-        "comments": 437
-      },
-      "heat": 0.773,
-      "publishedAt": "2026-12-22T07:21:28.000Z"
+      "publishedAt": "2026-12-22T19:17:44.711Z"
     },
     {
       "id": "hn:51002983",
@@ -165,10 +165,10 @@
       "url": "https://news.ycombinator.com/item?id=51002983",
       "link": "",
       "metric": {
-        "up": 1203,
-        "comments": 335
+        "up": 1212,
+        "comments": 336
       },
-      "heat": 0.77,
+      "heat": 0.762,
       "publishedAt": "2026-12-22T07:34:38.000Z"
     },
     {
@@ -182,10 +182,10 @@
       "url": "https://news.ycombinator.com/item?id=50996047",
       "link": "https://commontraces.org/",
       "metric": {
-        "up": 918,
-        "comments": 262
+        "up": 921,
+        "comments": 263
       },
-      "heat": 0.593,
+      "heat": 0.585,
       "publishedAt": "2026-12-21T19:52:37.000Z"
     },
     {
@@ -199,10 +199,10 @@
       "url": "https://news.ycombinator.com/item?id=51000756",
       "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
       "metric": {
-        "up": 869,
-        "comments": 167
+        "up": 871,
+        "comments": 170
       },
-      "heat": 0.495,
+      "heat": 0.489,
       "publishedAt": "2026-12-22T02:10:43.000Z"
     },
     {
@@ -232,11 +232,28 @@
       "url": "https://news.ycombinator.com/item?id=51000903",
       "link": "",
       "metric": {
-        "up": 800,
-        "comments": 124
+        "up": 817,
+        "comments": 123
       },
-      "heat": 0.431,
+      "heat": 0.43,
       "publishedAt": "2026-12-22T02:25:42.000Z"
+    },
+    {
+      "id": "hn:51008586",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "titleZh": "Mistral Discovery：为科研人员打造的边缘 AI 工具",
+      "why": "该项目旨在将前沿 AI 模型能力带给科研人员，助力科学探索。",
+      "url": "https://news.ycombinator.com/item?id=51008586",
+      "link": "https://mistral.ai/news/mistral-discovery/",
+      "metric": {
+        "up": 752,
+        "comments": 148
+      },
+      "heat": 0.424,
+      "publishedAt": "2026-12-22T15:58:09.000Z"
     },
     {
       "id": "github:nvidia/garak",
@@ -250,27 +267,10 @@
       "link": "",
       "metric": {
         "stars": 1024,
-        "total": 12418
+        "total": 12427
       },
       "heat": 0.411,
-      "publishedAt": "2026-12-22T18:47:44.359Z"
-    },
-    {
-      "id": "hn:51008586",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "titleZh": "Mistral Discovery：为科研人员打造的边缘 AI 工具",
-      "why": "该项目旨在将前沿 AI 模型能力带给科研人员，助力科学探索。",
-      "url": "https://news.ycombinator.com/item?id=51008586",
-      "link": "https://mistral.ai/news/mistral-discovery/",
-      "metric": {
-        "up": 653,
-        "comments": 126
-      },
-      "heat": 0.372,
-      "publishedAt": "2026-12-22T15:58:09.000Z"
+      "publishedAt": "2026-12-22T19:17:44.711Z"
     },
     {
       "id": "github:mengto/skills",
@@ -284,10 +284,10 @@
       "link": "",
       "metric": {
         "stars": 918,
-        "total": 13035
+        "total": 13045
       },
       "heat": 0.368,
-      "publishedAt": "2026-12-22T18:47:44.359Z"
+      "publishedAt": "2026-12-22T19:17:44.711Z"
     },
     {
       "id": "github:hkuds/vibe-trading",
@@ -301,10 +301,27 @@
       "link": "",
       "metric": {
         "stars": 829,
-        "total": 42300
+        "total": 42306
       },
       "heat": 0.332,
-      "publishedAt": "2026-12-22T18:47:44.359Z"
+      "publishedAt": "2026-12-22T19:17:44.711Z"
+    },
+    {
+      "id": "hn:51009951",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "titleZh": "Claude Opus 5.6 默认开启数据保留引发争议",
+      "why": "网友热议 Claude 新版本默认开启数据留存设置，引发隐私担忧。",
+      "url": "https://news.ycombinator.com/item?id=51009951",
+      "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "metric": {
+        "up": 402,
+        "comments": 200
+      },
+      "heat": 0.324,
+      "publishedAt": "2026-12-22T17:21:32.000Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -318,10 +335,10 @@
       "link": "",
       "metric": {
         "stars": 803,
-        "total": 13115
+        "total": 13122
       },
       "heat": 0.322,
-      "publishedAt": "2026-12-22T18:47:44.359Z"
+      "publishedAt": "2026-12-22T19:17:44.711Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -334,28 +351,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2352,
-        "trend": 2063
+        "likes": 2359,
+        "trend": 2068
       },
       "heat": 0.302,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hn:51009951",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "titleZh": "Claude Opus 5.6 默认开启数据保留引发争议",
-      "why": "网友热议 Claude 新版本默认开启数据留存设置，引发隐私担忧。",
-      "url": "https://news.ycombinator.com/item?id=51009951",
-      "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "metric": {
-        "up": 338,
-        "comments": 181
-      },
-      "heat": 0.288,
-      "publishedAt": "2026-12-22T17:21:32.000Z"
     },
     {
       "id": "hf:paper:2612.34550",
@@ -386,27 +386,10 @@
       "link": "",
       "metric": {
         "stars": 568,
-        "total": 12045
+        "total": 12053
       },
       "heat": 0.228,
-      "publishedAt": "2026-12-22T18:47:44.359Z"
-    },
-    {
-      "id": "hf:paper:2612.33656",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-      "titleZh": "论文揭示代码检索基准为何低估了模型质量",
-      "why": "研究指出当前代码检索测试常将有效实现误判为负样本，导致模型评估不准。",
-      "url": "https://huggingface.co/papers/2612.33656",
-      "link": "",
-      "metric": {
-        "up": 37,
-        "comments": 3
-      },
-      "heat": 0.216,
-      "publishedAt": "2026-12-19T19:00:00.000Z"
+      "publishedAt": "2026-12-22T19:17:44.711Z"
     },
     {
       "id": "hf:paper:2612.35234",
@@ -419,10 +402,10 @@
       "url": "https://huggingface.co/papers/2612.35234",
       "link": "",
       "metric": {
-        "up": 37,
+        "up": 38,
         "comments": 2
       },
-      "heat": 0.216,
+      "heat": 0.222,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -460,6 +443,23 @@
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
+      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "",
+      "metric": {
+        "likes": 1442,
+        "trend": 1257
+      },
+      "heat": 0.184,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
       "id": "github:kalil0321/reverse-api-engineer",
       "src": "github",
       "source": "GitHub 趋势",
@@ -471,27 +471,10 @@
       "link": "",
       "metric": {
         "stars": 457,
-        "total": 7458
+        "total": 7493
       },
       "heat": 0.183,
-      "publishedAt": "2026-12-22T18:47:44.359Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
-      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 1439,
-        "trend": 1254
-      },
-      "heat": 0.183,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
+      "publishedAt": "2026-12-22T19:17:44.711Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -504,28 +487,11 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4658,
-        "trend": 1250
+        "likes": 4662,
+        "trend": 1243
       },
-      "heat": 0.183,
+      "heat": 0.182,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "hn:50995231",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "titleZh": "Nvidia 与 SpaceX 加入 Frontier Model Forum",
-      "why": "科技巨头加入前沿模型论坛，共同推动AI安全标准与行业监管治理。",
-      "url": "https://news.ycombinator.com/item?id=50995231",
-      "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "metric": {
-        "up": 183,
-        "comments": 128
-      },
-      "heat": 0.181,
-      "publishedAt": "2026-12-21T19:10:16.000Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -539,10 +505,10 @@
       "link": "",
       "metric": {
         "stars": 415,
-        "total": 167077
+        "total": 167097
       },
       "heat": 0.166,
-      "publishedAt": "2026-12-22T18:47:44.359Z"
+      "publishedAt": "2026-12-22T19:17:44.711Z"
     },
     {
       "id": "v2ex:1266484",
@@ -572,10 +538,10 @@
       "link": "",
       "metric": {
         "stars": 336,
-        "total": 23681
+        "total": 23685
       },
       "heat": 0.135,
-      "publishedAt": "2026-12-22T18:47:44.359Z"
+      "publishedAt": "2026-12-22T19:17:44.711Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -588,8 +554,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11237,
-        "trend": 868
+        "likes": 11243,
+        "trend": 870
       },
       "heat": 0.127,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -606,10 +572,10 @@
       "link": "",
       "metric": {
         "stars": 310,
-        "total": 128450
+        "total": 128457
       },
       "heat": 0.124,
-      "publishedAt": "2026-12-22T18:47:44.359Z"
+      "publishedAt": "2026-12-22T19:17:44.711Z"
     },
     {
       "id": "hf:paper:2612.35428",
@@ -622,11 +588,28 @@
       "url": "https://huggingface.co/papers/2612.35428",
       "link": "",
       "metric": {
-        "up": 19,
+        "up": 21,
         "comments": 3
       },
-      "heat": 0.111,
+      "heat": 0.123,
       "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51010508",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "titleZh": "社区质疑Anthropic新语言Rattle代码原创性",
+      "why": "网友讨论该语言代码库中开源占比过高，质疑其创新价值。",
+      "url": "https://news.ycombinator.com/item?id=51010508",
+      "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "metric": {
+        "up": 161,
+        "comments": 63
+      },
+      "heat": 0.116,
+      "publishedAt": "2026-12-22T17:56:45.000Z"
     },
     {
       "id": "hn:51008187",
@@ -639,10 +622,10 @@
       "url": "https://news.ycombinator.com/item?id=51008187",
       "link": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
       "metric": {
-        "up": 72,
-        "comments": 93
+        "up": 74,
+        "comments": 98
       },
-      "heat": 0.106,
+      "heat": 0.109,
       "publishedAt": "2026-12-22T15:33:22.000Z"
     },
     {
@@ -656,11 +639,28 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 812,
-        "trend": 660
+        "likes": 813,
+        "trend": 661
       },
-      "heat": 0.096,
+      "heat": 0.097,
       "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "hn:51010756",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "titleZh": "开发者社区热议：是否应放弃使用 Claude？",
+      "why": "因不满 Anthropic 的相关政策，部分开发者正考虑在工作中弃用 Claude 并寻找替代方案。",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "link": "",
+      "metric": {
+        "up": 106,
+        "comments": 64
+      },
+      "heat": 0.095,
+      "publishedAt": "2026-12-22T18:13:58.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -673,7 +673,7 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 847,
+        "likes": 848,
         "trend": 647
       },
       "heat": 0.095,
