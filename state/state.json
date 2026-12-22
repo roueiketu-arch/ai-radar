@@ -12347,164 +12347,172 @@
     "hn:51000839": {
       "s": "drop",
       "t": 1797913064748
+    },
+    "hn:51001448": {
+      "s": "drop",
+      "t": 1797918465642
+    },
+    "hn:51000903": {
+      "s": "drop",
+      "t": 1797918465642
     }
   },
   "pending": [],
   "sources": {
     "openrouter": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 223,
       "initialized": true
     },
     "hf": {
-      "failures": 1,
-      "lastSuccess": "2026-12-22T04:47:42.028Z",
-      "lastError": "HTTP 429 https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=30",
+      "failures": 0,
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
+      "lastError": null,
       "lastCount": 116,
       "initialized": true
     },
     "reset-tracker": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 111
     },
     "openai-news": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 1487,
       "initialized": true
     },
     "anthropic-news": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 0,
       "initialized": true
     },
     "claude-release-notes": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 19,
       "initialized": true
     },
     "gemini-changelog": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 0,
       "initialized": true
     },
     "deepmind-blog": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 100,
       "initialized": true
     },
     "google-ai-blog": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 20,
       "initialized": true
     },
     "google-dev-blog": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 20,
       "initialized": true
     },
     "mistral-news": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 100,
       "initialized": true
     },
     "qwen-blog": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 44,
       "initialized": true
     },
     "claude-code-releases": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 10,
       "initialized": true
     },
     "codex-releases": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 0,
       "initialized": true
     },
     "gemini-cli-releases": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 2,
       "initialized": true
     },
     "hn": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
-      "lastCount": 35,
+      "lastCount": 37,
       "initialized": true
     },
     "status-claude": {
-      "failures": 1,
-      "lastSuccess": "2026-12-22T04:47:42.028Z",
-      "lastError": "HTTP 405 https://status.claude.com/history.rss",
+      "failures": 0,
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
+      "lastError": null,
       "lastCount": 22,
       "initialized": true
     },
     "status-openai": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 94,
       "initialized": true
     },
     "status-google-cloud": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 1,
       "initialized": true
     },
     "status-google-workspace": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 0,
       "initialized": true
     },
     "reset-tracker-codex": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 72
     },
     "reset-tracker-claude": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 16
     },
     "reset-tracker-gemini": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T05:17:42.955Z",
+      "lastSuccess": "2026-12-22T05:47:45.642Z",
       "lastError": null,
       "lastCount": 19
     }
@@ -12607,12 +12615,12 @@
       "costUsd": 0.03230515000000001
     },
     "2026-12-22": {
-      "input": 9763,
-      "output": 2058,
+      "input": 11303,
+      "output": 2491,
       "thought": 0,
       "cached": 0,
-      "calls": 14,
-      "costUsd": 0.0055277500000000005
+      "calls": 16,
+      "costUsd": 0.006562250000000001
     }
   },
   "migrations": {
