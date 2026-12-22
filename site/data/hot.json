@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T01:53:52.974Z",
+  "updatedAt": "2026-12-22T02:17:48.494Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 17
+      "count": 15
     },
     "v2ex": {
       "ok": true,
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 1926,
-        "total": 8967
+        "total": 9015
       },
       "heat": 1,
-      "publishedAt": "2026-12-22T01:53:52.974Z"
+      "publishedAt": "2026-12-22T02:17:48.494Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -47,8 +47,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2231,
-        "trend": 1959
+        "likes": 2234,
+        "trend": 1962
       },
       "heat": 1,
       "publishedAt": "2026-12-16T13:29:19.000Z"
@@ -65,10 +65,10 @@
       "link": "",
       "metric": {
         "stars": 1839,
-        "total": 6761
+        "total": 6819
       },
       "heat": 0.955,
-      "publishedAt": "2026-12-22T01:53:52.974Z"
+      "publishedAt": "2026-12-22T02:17:48.494Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -81,11 +81,28 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4547,
-        "trend": 1720
+        "likes": 4550,
+        "trend": 1702
       },
-      "heat": 0.878,
+      "heat": 0.867,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "hn:50990681",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "OpenAI Voyager",
+      "titleZh": "OpenAI Voyager 发布",
+      "why": "大家在讨论 OpenAI Voyager 的最新发布及其功能特性。",
+      "url": "https://news.ycombinator.com/item?id=50990681",
+      "link": "https://openai.com/index/voyager/",
+      "metric": {
+        "up": 549,
+        "comments": 395
+      },
+      "heat": 0.756,
+      "publishedAt": "2026-12-21T13:58:01.000Z"
     },
     {
       "id": "v2ex:1266216",
@@ -100,25 +117,8 @@
       "metric": {
         "comments": 54
       },
-      "heat": 0.761,
+      "heat": 0.75,
       "publishedAt": "2026-12-21T02:46:07.000Z"
-    },
-    {
-      "id": "hn:50990681",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "OpenAI Voyager",
-      "titleZh": "OpenAI Voyager 发布",
-      "why": "大家在讨论 OpenAI Voyager 的最新发布及其功能特性。",
-      "url": "https://news.ycombinator.com/item?id=50990681",
-      "link": "https://openai.com/index/voyager/",
-      "metric": {
-        "up": 542,
-        "comments": 391
-      },
-      "heat": 0.748,
-      "publishedAt": "2026-12-21T13:58:01.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -131,10 +131,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1329,
-        "trend": 1158
+        "likes": 1332,
+        "trend": 1161
       },
-      "heat": 0.591,
+      "heat": 0.592,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -148,28 +148,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11116,
+        "likes": 11119,
         "trend": 915
       },
-      "heat": 0.467,
+      "heat": 0.466,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hn:50984235",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-      "titleZh": "安永调研：58%的员工认为核对AI输出比自己做更费力",
-      "why": "研究指出AI代理生成的任务准确性存疑，员工在验证和修正上花费了大量精力。",
-      "url": "https://news.ycombinator.com/item?id=50984235",
-      "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "metric": {
-        "up": 318,
-        "comments": 219
-      },
-      "heat": 0.427,
-      "publishedAt": "2026-12-21T01:58:31.000Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -183,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 793,
-        "total": 12585
+        "total": 12605
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-22T01:53:52.974Z"
+      "publishedAt": "2026-12-22T02:17:48.494Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -200,10 +183,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 53453
+        "total": 53479
       },
       "heat": 0.391,
-      "publishedAt": "2026-12-22T01:53:52.974Z"
+      "publishedAt": "2026-12-22T02:17:48.494Z"
     },
     {
       "id": "hn:50990663",
@@ -216,10 +199,10 @@
       "url": "https://news.ycombinator.com/item?id=50990663",
       "link": "https://openai.com/index/gpt-ada-physics/",
       "metric": {
-        "up": 336,
-        "comments": 156
+        "up": 339,
+        "comments": 158
       },
-      "heat": 0.366,
+      "heat": 0.37,
       "publishedAt": "2026-12-21T13:56:21.000Z"
     },
     {
@@ -234,10 +217,10 @@
       "link": "",
       "metric": {
         "stars": 678,
-        "total": 11925
+        "total": 11951
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-22T01:53:52.974Z"
+      "publishedAt": "2026-12-22T02:17:48.494Z"
     },
     {
       "id": "hn:50994725",
@@ -250,10 +233,10 @@
       "url": "https://news.ycombinator.com/item?id=50994725",
       "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
       "metric": {
-        "up": 396,
+        "up": 397,
         "comments": 88
       },
-      "heat": 0.323,
+      "heat": 0.324,
       "publishedAt": "2026-12-21T18:40:23.000Z"
     },
     {
@@ -268,10 +251,10 @@
       "link": "",
       "metric": {
         "stars": 616,
-        "total": 326344
+        "total": 326351
       },
       "heat": 0.32,
-      "publishedAt": "2026-12-22T01:53:52.974Z"
+      "publishedAt": "2026-12-22T02:17:48.494Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -284,28 +267,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 822,
+        "likes": 823,
         "trend": 626
       },
-      "heat": 0.32,
+      "heat": 0.319,
       "publishedAt": "2026-12-16T13:27:53.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 738,
-        "trend": 600
-      },
-      "heat": 0.306,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "hn:50996047",
@@ -318,11 +284,28 @@
       "url": "https://news.ycombinator.com/item?id=50996047",
       "link": "https://commontraces.org/",
       "metric": {
-        "up": 441,
-        "comments": 49
+        "up": 457,
+        "comments": 51
       },
-      "heat": 0.305,
+      "heat": 0.316,
       "publishedAt": "2026-12-21T19:52:37.000Z"
+    },
+    {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 742,
+        "trend": 602
+      },
+      "heat": 0.307,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -335,7 +318,7 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 773,
+        "likes": 774,
         "trend": 576
       },
       "heat": 0.294,
@@ -371,7 +354,7 @@
       "metric": {
         "comments": 20
       },
-      "heat": 0.282,
+      "heat": 0.278,
       "publishedAt": "2026-12-22T00:21:45.000Z"
     },
     {
@@ -403,10 +386,10 @@
       "link": "",
       "metric": {
         "stars": 505,
-        "total": 12489
+        "total": 12511
       },
       "heat": 0.262,
-      "publishedAt": "2026-12-22T01:53:52.974Z"
+      "publishedAt": "2026-12-22T02:17:48.494Z"
     },
     {
       "id": "github:hiveforensics-ai/knolo-core",
@@ -420,10 +403,10 @@
       "link": "",
       "metric": {
         "stars": 471,
-        "total": 1208
+        "total": 1214
       },
       "heat": 0.245,
-      "publishedAt": "2026-12-22T01:53:52.974Z"
+      "publishedAt": "2026-12-22T02:17:48.494Z"
     },
     {
       "id": "github:1jehuang/jcode",
@@ -437,10 +420,10 @@
       "link": "",
       "metric": {
         "stars": 442,
-        "total": 23453
+        "total": 23464
       },
       "heat": 0.229,
-      "publishedAt": "2026-12-22T01:53:52.974Z"
+      "publishedAt": "2026-12-22T02:17:48.494Z"
     },
     {
       "id": "v2ex:1266052",
@@ -455,7 +438,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.225,
+      "heat": 0.222,
       "publishedAt": "2026-12-20T07:08:12.000Z"
     },
     {
@@ -470,10 +453,10 @@
       "link": "",
       "metric": {
         "stars": 396,
-        "total": 11634
+        "total": 11657
       },
       "heat": 0.206,
-      "publishedAt": "2026-12-22T01:53:52.974Z"
+      "publishedAt": "2026-12-22T02:17:48.494Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -486,10 +469,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16691,
-        "trend": 379
+        "likes": 16696,
+        "trend": 382
       },
-      "heat": 0.193,
+      "heat": 0.195,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -503,7 +486,7 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1331,
+        "likes": 1332,
         "trend": 351
       },
       "heat": 0.179,
@@ -522,25 +505,8 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.169,
+      "heat": 0.167,
       "publishedAt": "2026-12-21T08:11:17.000Z"
-    },
-    {
-      "id": "github:hkuds/vibe-trading",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "HKUDS/Vibe-Trading：\"Vibe-Trading: Your Personal Trading Agent\"",
-      "titleZh": "Vibe-Trading：一款个性化的AI交易智能体",
-      "why": "针对量化交易场景推出的AI智能体，旨在辅助用户进行个人交易决策。",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "link": "",
-      "metric": {
-        "stars": 311,
-        "total": 41742
-      },
-      "heat": 0.161,
-      "publishedAt": "2026-12-22T01:53:52.974Z"
     },
     {
       "id": "hn:50993159",
@@ -554,10 +520,27 @@
       "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
       "metric": {
         "up": 73,
-        "comments": 105
+        "comments": 106
       },
-      "heat": 0.16,
+      "heat": 0.161,
       "publishedAt": "2026-12-21T16:49:21.000Z"
+    },
+    {
+      "id": "github:hkuds/vibe-trading",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "HKUDS/Vibe-Trading：\"Vibe-Trading: Your Personal Trading Agent\"",
+      "titleZh": "Vibe-Trading：一款个性化的AI交易智能体",
+      "why": "针对量化交易场景推出的AI智能体，旨在辅助用户进行个人交易决策。",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "link": "",
+      "metric": {
+        "stars": 311,
+        "total": 41764
+      },
+      "heat": 0.161,
+      "publishedAt": "2026-12-22T02:17:48.494Z"
     },
     {
       "id": "hn:50995231",
@@ -570,10 +553,10 @@
       "url": "https://news.ycombinator.com/item?id=50995231",
       "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
       "metric": {
-        "up": 117,
-        "comments": 74
+        "up": 121,
+        "comments": 80
       },
-      "heat": 0.15,
+      "heat": 0.159,
       "publishedAt": "2026-12-21T19:10:16.000Z"
     },
     {
@@ -587,7 +570,7 @@
       "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
       "link": "",
       "metric": {
-        "likes": 471,
+        "likes": 472,
         "trend": 282
       },
       "heat": 0.144,
@@ -604,9 +587,9 @@
       "url": "https://www.v2ex.com/t/1266444",
       "link": "",
       "metric": {
-        "comments": 9
+        "comments": 10
       },
-      "heat": 0.127,
+      "heat": 0.139,
       "publishedAt": "2026-12-21T14:25:14.000Z"
     },
     {
@@ -620,7 +603,7 @@
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
       "link": "",
       "metric": {
-        "likes": 489,
+        "likes": 491,
         "trend": 243
       },
       "heat": 0.124,
@@ -637,8 +620,8 @@
       "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
       "link": "",
       "metric": {
-        "likes": 383,
-        "trend": 240
+        "likes": 385,
+        "trend": 241
       },
       "heat": 0.123,
       "publishedAt": "2026-12-17T10:34:34.000Z"
@@ -656,7 +639,7 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.113,
+      "heat": 0.111,
       "publishedAt": "2026-12-21T11:25:50.000Z"
     },
     {
@@ -687,11 +670,28 @@
       "url": "https://huggingface.co/naklecha/caramel-2",
       "link": "",
       "metric": {
-        "likes": 418,
+        "likes": 419,
         "trend": 206
       },
       "heat": 0.105,
       "publishedAt": "2026-12-16T01:37:18.000Z"
+    },
+    {
+      "id": "hn:50995436",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+      "titleZh": "Anthropic 发布 Claude 3.5 系列系统卡",
+      "why": "技术社区正深度讨论新版 Claude 模型的安全机制与性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50995436",
+      "link": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "metric": {
+        "up": 175,
+        "comments": 1
+      },
+      "heat": 0.1,
+      "publishedAt": "2026-12-21T19:20:53.000Z"
     }
   ],
   "homeCount": 5
