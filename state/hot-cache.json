@@ -1,10 +1,4 @@
 {
-  "hn:50906767": {
-    "keep": true,
-    "titleZh": "Anthropic 与 OpenAI SDK 导致 Go 二进制文件暴增 75M…",
-    "why": "开发者讨论 AI 开发工具包在 Go 语言中引发的体积膨胀问题。",
-    "t": 1797358661466
-  },
   "hn:50905945": {
     "keep": false,
     "titleZh": "OpenAI 被传攻克数学难题 Beal's Conjecture",
@@ -2176,5 +2170,11 @@
     "titleZh": "INTELLECT-4：基于 DeepSeek 的 284B 参数 MoE 模型",
     "why": "研究人员发布新模型，重点探索在代理任务中结合强化学习与统一训练架构的性能表现。",
     "t": 1797961662177
+  },
+  "github:alibaba/open-code-review": {
+    "keep": true,
+    "titleZh": "阿里开源智能代码审查工具 OpenCodeReview",
+    "why": "结合确定性管道与LLM Agent，提供精准代码审查及多语言规则支持。",
+    "t": 1797963464039
   }
 }

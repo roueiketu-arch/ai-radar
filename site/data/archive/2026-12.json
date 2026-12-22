@@ -32,6 +32,21 @@
       "dd": 1
     },
     {
+      "id": "claude-release-notes:December 22, 2026:4829bafbad94",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude API 推出 Resumable Messages 测试版",
+      "summary": "Anthropic 推出 Resumable Messages 功能，允许 Claude 在中断处恢复生成。当响应因 max_tokens、服务器超时或暂停触发停止时，API 将返回一个恢复令牌。客户端可使用该令牌并附带完整块，使模型从停止位置继续输出，旨在提升长文本生成的连续性。",
+      "originalTitle": "Resumable Messages",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "importance": 4,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "claude-code-releases:a89e74b18c04",
       "source": "claude-code-releases",
       "sourceName": "Claude Code Releases",
