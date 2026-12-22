@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "deepmind-blog:f3e7113f70ed",
+      "source": "deepmind-blog",
+      "sourceName": "Google DeepMind Blog",
+      "vendor": "Google",
+      "category": "statement",
+      "title": "Google DeepMind发布AI智能体实时安全监督代理",
+      "summary": "Google DeepMind推出了内置的安全监督代理，旨在通过结合AI推理与经典安全规则，保护自主AI智能体免受提示词注入等攻击。该防御机制在智能体执行任务前审查其行为，目前已应用于Google内部开发环境及Gemini应用的代码执行场景。测试显示，该系统能显著降低攻击成功率，且能保持99%的正常工作流不受干扰。",
+      "originalTitle": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "claude-code-releases:a89e74b18c04",
       "source": "claude-code-releases",
       "sourceName": "Claude Code Releases",
@@ -5244,9 +5259,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-22T00:18:01.355Z",
+  "updatedAt": "2026-12-22T14:17:44.770Z",
   "schema": 2,
   "since": "2026-10-22T16:00:00.000Z",
   "days": 60,
-  "total": 1064
+  "total": 1065
 }
