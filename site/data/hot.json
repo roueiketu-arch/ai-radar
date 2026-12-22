@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T13:17:42.962Z",
+  "updatedAt": "2026-12-22T13:47:46.002Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 24
+      "count": 26
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 48
+      "count": 47
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://www.v2ex.com/t/1266501",
       "link": "",
       "metric": {
-        "comments": 300
+        "comments": 302
       },
       "heat": 1,
       "publishedAt": "2026-12-22T01:14:06.000Z"
@@ -46,11 +46,11 @@
       "url": "https://github.com/NVIDIA/NOCA",
       "link": "",
       "metric": {
-        "stars": 3282,
-        "total": 7370
+        "stars": 2494,
+        "total": 7450
       },
       "heat": 1,
-      "publishedAt": "2026-12-22T13:17:42.962Z"
+      "publishedAt": "2026-12-22T13:47:46.002Z"
     },
     {
       "id": "hf:paper:2612.34628",
@@ -63,7 +63,7 @@
       "url": "https://huggingface.co/papers/2612.34628",
       "link": "",
       "metric": {
-        "up": 127,
+        "up": 128,
         "comments": 5
       },
       "heat": 1,
@@ -80,62 +80,11 @@
       "url": "https://news.ycombinator.com/item?id=51000839",
       "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "metric": {
-        "up": 833,
-        "comments": 406
+        "up": 869,
+        "comments": 435
       },
-      "heat": 0.896,
+      "heat": 0.947,
       "publishedAt": "2026-12-22T02:18:16.000Z"
-    },
-    {
-      "id": "hn:50990681",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "OpenAI Voyager",
-      "titleZh": "OpenAI Voyager 发布",
-      "why": "大家在讨论 OpenAI Voyager 的最新发布及其功能特性。",
-      "url": "https://news.ycombinator.com/item?id=50990681",
-      "link": "https://openai.com/index/voyager/",
-      "metric": {
-        "up": 628,
-        "comments": 416
-      },
-      "heat": 0.795,
-      "publishedAt": "2026-12-21T13:58:01.000Z"
-    },
-    {
-      "id": "hn:51002442",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "titleZh": "Claude 拒绝完成网站 XSS 审计，触发安全限制",
-      "why": "开发者抱怨 Claude 安全防护过于严格，导致无法完成正常的安全漏洞审计工作。",
-      "url": "https://news.ycombinator.com/item?id=51002442",
-      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "metric": {
-        "up": 946,
-        "comments": 253
-      },
-      "heat": 0.791,
-      "publishedAt": "2026-12-22T06:05:14.000Z"
-    },
-    {
-      "id": "hn:50996047",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "titleZh": "号召上传 Agent 日志以加速开源 LLM 研究",
-      "why": "社区呼吁通过共享 Agent 运行日志，帮助研究者改进开源大模型的性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50996047",
-      "link": "https://commontraces.org/",
-      "metric": {
-        "up": 829,
-        "comments": 254
-      },
-      "heat": 0.728,
-      "publishedAt": "2026-12-21T19:52:37.000Z"
     },
     {
       "id": "github:google/gnm",
@@ -149,27 +98,44 @@
       "link": "",
       "metric": {
         "stars": 2300,
-        "total": 7748
+        "total": 7773
       },
-      "heat": 0.701,
-      "publishedAt": "2026-12-22T13:17:42.962Z"
+      "heat": 0.922,
+      "publishedAt": "2026-12-22T13:47:46.002Z"
     },
     {
-      "id": "hn:51002896",
+      "id": "hn:51002442",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "titleZh": "Claude Code 的替代品有哪些？",
-      "why": "用户担忧模型安全限制变严，正在寻找更高效的自主编程工具。",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "link": "",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "titleZh": "Claude 拒绝完成网站 XSS 审计，触发安全限制",
+      "why": "开发者抱怨 Claude 安全防护过于严格，导致无法完成正常的安全漏洞审计工作。",
+      "url": "https://news.ycombinator.com/item?id=51002442",
+      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "metric": {
-        "up": 579,
-        "comments": 277
+        "up": 1015,
+        "comments": 267
       },
-      "heat": 0.617,
-      "publishedAt": "2026-12-22T07:21:28.000Z"
+      "heat": 0.844,
+      "publishedAt": "2026-12-22T06:05:14.000Z"
+    },
+    {
+      "id": "hn:50990681",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "OpenAI Voyager",
+      "titleZh": "OpenAI Voyager 发布",
+      "why": "大家在讨论 OpenAI Voyager 的最新发布及其功能特性。",
+      "url": "https://news.ycombinator.com/item?id=50990681",
+      "link": "https://openai.com/index/voyager/",
+      "metric": {
+        "up": 628,
+        "comments": 417
+      },
+      "heat": 0.796,
+      "publishedAt": "2026-12-21T13:58:01.000Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -183,27 +149,44 @@
       "link": "",
       "metric": {
         "stars": 1932,
-        "total": 9887
+        "total": 9930
       },
-      "heat": 0.589,
-      "publishedAt": "2026-12-22T13:17:42.962Z"
+      "heat": 0.775,
+      "publishedAt": "2026-12-22T13:47:46.002Z"
     },
     {
-      "id": "hn:51000756",
+      "id": "hn:50996047",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Kimi K3.2 Flash",
-      "titleZh": "月之暗面发布 Kimi K3.2 Flash 模型",
-      "why": "网友热议这款新模型的性能表现与成本优势。",
-      "url": "https://news.ycombinator.com/item?id=51000756",
-      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "titleZh": "号召上传 Agent 日志以加速开源 LLM 研究",
+      "why": "社区呼吁通过共享 Agent 运行日志，帮助研究者改进开源大模型的性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50996047",
+      "link": "https://commontraces.org/",
       "metric": {
-        "up": 717,
-        "comments": 138
+        "up": 837,
+        "comments": 255
       },
-      "heat": 0.541,
-      "publishedAt": "2026-12-22T02:10:43.000Z"
+      "heat": 0.734,
+      "publishedAt": "2026-12-21T19:52:37.000Z"
+    },
+    {
+      "id": "hn:51002896",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "titleZh": "Claude Code 的替代品有哪些？",
+      "why": "用户担忧模型安全限制变严，正在寻找更高效的自主编程工具。",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "link": "",
+      "metric": {
+        "up": 635,
+        "comments": 300
+      },
+      "heat": 0.673,
+      "publishedAt": "2026-12-22T07:21:28.000Z"
     },
     {
       "id": "hn:51002983",
@@ -216,11 +199,28 @@
       "url": "https://news.ycombinator.com/item?id=51002983",
       "link": "",
       "metric": {
-        "up": 628,
-        "comments": 162
+        "up": 694,
+        "comments": 180
       },
-      "heat": 0.519,
+      "heat": 0.574,
       "publishedAt": "2026-12-22T07:34:38.000Z"
+    },
+    {
+      "id": "hn:51000756",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Kimi K3.2 Flash",
+      "titleZh": "月之暗面发布 Kimi K3.2 Flash 模型",
+      "why": "网友热议这款新模型的性能表现与成本优势。",
+      "url": "https://news.ycombinator.com/item?id=51000756",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "metric": {
+        "up": 734,
+        "comments": 145
+      },
+      "heat": 0.558,
+      "publishedAt": "2026-12-22T02:10:43.000Z"
     },
     {
       "id": "v2ex:1266504",
@@ -235,7 +235,7 @@
       "metric": {
         "comments": 127
       },
-      "heat": 0.451,
+      "heat": 0.448,
       "publishedAt": "2026-12-22T01:18:55.000Z"
     },
     {
@@ -249,11 +249,28 @@
       "url": "https://news.ycombinator.com/item?id=51000903",
       "link": "",
       "metric": {
-        "up": 588,
-        "comments": 89
+        "up": 609,
+        "comments": 91
       },
-      "heat": 0.417,
+      "heat": 0.431,
       "publishedAt": "2026-12-22T02:25:42.000Z"
+    },
+    {
+      "id": "github:nvidia/garak",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NVIDIA/garak：the LLM vulnerability scanner",
+      "titleZh": "NVIDIA 开源大模型漏洞扫描工具 garak",
+      "why": "用于检测 LLM 安全风险，帮助开发者评估模型鲁棒性。",
+      "url": "https://github.com/NVIDIA/garak",
+      "link": "",
+      "metric": {
+        "stars": 1024,
+        "total": 12301
+      },
+      "heat": 0.411,
+      "publishedAt": "2026-12-22T13:47:46.002Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -266,10 +283,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2306,
-        "trend": 2022
+        "likes": 2309,
+        "trend": 2025
       },
-      "heat": 0.398,
+      "heat": 0.396,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -290,6 +307,74 @@
       "publishedAt": "2026-12-21T13:56:21.000Z"
     },
     {
+      "id": "github:mengto/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "MengTo/Skills：Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "titleZh": "面向设计师的 AI 编程代理技能库",
+      "why": "帮助开发者更好地利用 Cursor 等工具进行应用与游戏开发。",
+      "url": "https://github.com/MengTo/Skills",
+      "link": "",
+      "metric": {
+        "stars": 918,
+        "total": 12911
+      },
+      "heat": 0.368,
+      "publishedAt": "2026-12-22T13:47:46.002Z"
+    },
+    {
+      "id": "github:hkuds/vibe-trading",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "HKUDS/Vibe-Trading：\"Vibe-Trading: Your Personal Trading Agent\"",
+      "titleZh": "Vibe-Trading：一款个性化的AI交易智能体",
+      "why": "针对量化交易场景推出的AI智能体，旨在辅助用户进行个人交易决策。",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "link": "",
+      "metric": {
+        "stars": 829,
+        "total": 42161
+      },
+      "heat": 0.332,
+      "publishedAt": "2026-12-22T13:47:46.002Z"
+    },
+    {
+      "id": "github:sickn33/agentic-awesome-skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "sickn33/agentic-awesome-skills：3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "titleZh": "Agentic Awesome Skills：提供超3800种AI智能体技能",
+      "why": "为Claude Code、Cursor等提供海量可重用的AI智能体技能库，方便开发者调用。",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "link": "",
+      "metric": {
+        "stars": 826,
+        "total": 54032
+      },
+      "heat": 0.331,
+      "publishedAt": "2026-12-22T13:47:46.002Z"
+    },
+    {
+      "id": "github:fastrepl/anarlog",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "fastrepl/anarlog：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "titleZh": "Anarlog：本地优先的开源 AI 会议记事本",
+      "why": "强调隐私保护，使用本地 SQLite 存储，替代在线 AI 笔记工具。",
+      "url": "https://github.com/fastrepl/anarlog",
+      "link": "",
+      "metric": {
+        "stars": 803,
+        "total": 12963
+      },
+      "heat": 0.322,
+      "publishedAt": "2026-12-22T13:47:46.002Z"
+    },
+    {
       "id": "hn:50994725",
       "src": "hn",
       "source": "Hacker News",
@@ -307,40 +392,6 @@
       "publishedAt": "2026-12-21T18:40:23.000Z"
     },
     {
-      "id": "github:nvidia/garak",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NVIDIA/garak：the LLM vulnerability scanner",
-      "titleZh": "NVIDIA 开源大模型漏洞扫描工具 garak",
-      "why": "用于检测 LLM 安全风险，帮助开发者评估模型鲁棒性。",
-      "url": "https://github.com/NVIDIA/garak",
-      "link": "",
-      "metric": {
-        "stars": 1024,
-        "total": 12281
-      },
-      "heat": 0.312,
-      "publishedAt": "2026-12-22T13:17:42.962Z"
-    },
-    {
-      "id": "github:mengto/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "MengTo/Skills：Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "titleZh": "面向设计师的 AI 编程代理技能库",
-      "why": "帮助开发者更好地利用 Cursor 等工具进行应用与游戏开发。",
-      "url": "https://github.com/MengTo/Skills",
-      "link": "",
-      "metric": {
-        "stars": 918,
-        "total": 12899
-      },
-      "heat": 0.28,
-      "publishedAt": "2026-12-22T13:17:42.962Z"
-    },
-    {
       "id": "hf:paper:2612.34071",
       "src": "hf",
       "source": "Hugging Face",
@@ -354,7 +405,24 @@
         "up": 34,
         "comments": 1
       },
-      "heat": 0.268,
+      "heat": 0.266,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.34550",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Ichnia: From General to Medical Deep Research",
+      "titleZh": "Ichnia：从通用到医学领域的深度搜索 AI Agent",
+      "why": "研究提出了一系列针对通用及医学场景的深度搜索智能体，旨在辅助证据评估与报告生成。",
+      "url": "https://huggingface.co/papers/2612.34550",
+      "link": "",
+      "metric": {
+        "up": 34,
+        "comments": 1
+      },
+      "heat": 0.266,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -368,62 +436,11 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4622,
-        "trend": 1343
+        "likes": 4625,
+        "trend": 1330
       },
-      "heat": 0.264,
+      "heat": 0.26,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "github:hkuds/vibe-trading",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "HKUDS/Vibe-Trading：\"Vibe-Trading: Your Personal Trading Agent\"",
-      "titleZh": "Vibe-Trading：一款个性化的AI交易智能体",
-      "why": "针对量化交易场景推出的AI智能体，旨在辅助用户进行个人交易决策。",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "link": "",
-      "metric": {
-        "stars": 829,
-        "total": 42141
-      },
-      "heat": 0.253,
-      "publishedAt": "2026-12-22T13:17:42.962Z"
-    },
-    {
-      "id": "github:sickn33/agentic-awesome-skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "sickn33/agentic-awesome-skills：3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "titleZh": "Agentic Awesome Skills：提供超3800种AI智能体技能",
-      "why": "为Claude Code、Cursor等提供海量可重用的AI智能体技能库，方便开发者调用。",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "link": "",
-      "metric": {
-        "stars": 826,
-        "total": 54023
-      },
-      "heat": 0.252,
-      "publishedAt": "2026-12-22T13:17:42.962Z"
-    },
-    {
-      "id": "github:fastrepl/anarlog",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "fastrepl/anarlog：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "titleZh": "Anarlog：本地优先的开源 AI 会议记事本",
-      "why": "强调隐私保护，使用本地 SQLite 存储，替代在线 AI 笔记工具。",
-      "url": "https://github.com/fastrepl/anarlog",
-      "link": "",
-      "metric": {
-        "stars": 803,
-        "total": 12949
-      },
-      "heat": 0.245,
-      "publishedAt": "2026-12-22T13:17:42.962Z"
     },
     {
       "id": "hf:paper:2612.35234",
@@ -439,7 +456,7 @@
         "up": 31,
         "comments": 2
       },
-      "heat": 0.244,
+      "heat": 0.242,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -453,28 +470,28 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1401,
-        "trend": 1220
+        "likes": 1402,
+        "trend": 1221
       },
-      "heat": 0.24,
+      "heat": 0.238,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
-      "id": "hf:paper:2612.34550",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Ichnia: From General to Medical Deep Research",
-      "titleZh": "Ichnia：从通用到医学领域的深度搜索 AI Agent",
-      "why": "研究提出了一系列针对通用及医学场景的深度搜索智能体，旨在辅助证据评估与报告生成。",
-      "url": "https://huggingface.co/papers/2612.34550",
+      "id": "github:deepseek-ai/3fs",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "deepseek-ai/3FS：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "titleZh": "DeepSeek 开源高性能 AI 分布式文件系统 3FS",
+      "why": "专为解决大规模 AI 训练和推理任务中的存储性能瓶颈。",
+      "url": "https://github.com/deepseek-ai/3FS",
       "link": "",
       "metric": {
-        "up": 30,
-        "comments": 1
+        "stars": 568,
+        "total": 11949
       },
-      "heat": 0.236,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
+      "heat": 0.228,
+      "publishedAt": "2026-12-22T13:47:46.002Z"
     },
     {
       "id": "hn:50995231",
@@ -488,9 +505,9 @@
       "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
       "metric": {
         "up": 178,
-        "comments": 114
+        "comments": 115
       },
-      "heat": 0.221,
+      "heat": 0.222,
       "publishedAt": "2026-12-21T19:10:16.000Z"
     },
     {
@@ -507,8 +524,25 @@
         "up": 28,
         "comments": 2
       },
-      "heat": 0.22,
+      "heat": 0.219,
       "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "id": "github:kalil0321/reverse-api-engineer",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "kalil0321/reverse-api-engineer：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "titleZh": "Reverse API Engineer：将任意网站一键反向工程为 API 客户…",
+      "why": "工具能配合 Cursor 和 Claude Code 使用，将网页逻辑快速转化为类型化 API。",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "link": "",
+      "metric": {
+        "stars": 457,
+        "total": 7085
+      },
+      "heat": 0.183,
+      "publishedAt": "2026-12-22T13:47:46.002Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -521,44 +555,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11190,
-        "trend": 885
+        "likes": 11194,
+        "trend": 883
       },
-      "heat": 0.174,
+      "heat": 0.172,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "github:deepseek-ai/3fs",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "deepseek-ai/3FS：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "titleZh": "DeepSeek 开源高性能 AI 分布式文件系统 3FS",
-      "why": "专为解决大规模 AI 训练和推理任务中的存储性能瓶颈。",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "link": "",
-      "metric": {
-        "stars": 568,
-        "total": 11937
-      },
-      "heat": 0.173,
-      "publishedAt": "2026-12-22T13:17:42.962Z"
-    },
-    {
-      "id": "v2ex:1266484",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Opus 5.6 一发，X 上的风向又从反 Ant 变成吹 Ant 了",
-      "titleZh": "Claude 3.5 Opus 发布，用户评价回升",
-      "why": "新模型发布后，社区风向反转，不少用户开始称赞其表现。",
-      "url": "https://www.v2ex.com/t/1266484",
-      "link": "",
-      "metric": {
-        "comments": 44
-      },
-      "heat": 0.14,
-      "publishedAt": "2026-12-22T00:21:45.000Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -572,10 +573,10 @@
       "link": "",
       "metric": {
         "stars": 415,
-        "total": 166773
+        "total": 166799
       },
-      "heat": 0.126,
-      "publishedAt": "2026-12-22T13:17:42.962Z"
+      "heat": 0.166,
+      "publishedAt": "2026-12-22T13:47:46.002Z"
     },
     {
       "id": "hf:paper:2612.33656",
@@ -588,11 +589,78 @@
       "url": "https://huggingface.co/papers/2612.33656",
       "link": "",
       "metric": {
-        "up": 16,
-        "comments": 1
+        "up": 21,
+        "comments": 2
       },
-      "heat": 0.126,
+      "heat": 0.164,
       "publishedAt": "2026-12-19T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1266484",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Opus 5.6 一发，X 上的风向又从反 Ant 变成吹 Ant 了",
+      "titleZh": "Claude 3.5 Opus 发布，用户评价回升",
+      "why": "新模型发布后，社区风向反转，不少用户开始称赞其表现。",
+      "url": "https://www.v2ex.com/t/1266484",
+      "link": "",
+      "metric": {
+        "comments": 45
+      },
+      "heat": 0.142,
+      "publishedAt": "2026-12-22T00:21:45.000Z"
+    },
+    {
+      "id": "github:1jehuang/jcode",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "1jehuang/jcode：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "titleZh": "Rust 编写的高性能 AI 编程助手",
+      "why": "针对重型多智能体开发工作流设计，高性能特性引发开发者关注。",
+      "url": "https://github.com/1jehuang/jcode",
+      "link": "",
+      "metric": {
+        "stars": 336,
+        "total": 23629
+      },
+      "heat": 0.135,
+      "publishedAt": "2026-12-22T13:47:46.002Z"
+    },
+    {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 787,
+        "trend": 639
+      },
+      "heat": 0.125,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "github:earendil-works/pi",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "earendil-works/pi：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "titleZh": "Pi：集成了 LLM API 与代理循环的 AI 工具包",
+      "why": "提供统一的 LLM 接口与命令行终端交互，旨在简化 AI 代理开发流程。",
+      "url": "https://github.com/earendil-works/pi",
+      "link": "",
+      "metric": {
+        "stars": 310,
+        "total": 128322
+      },
+      "heat": 0.124,
+      "publishedAt": "2026-12-22T13:47:46.002Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -608,25 +676,8 @@
         "likes": 837,
         "trend": 637
       },
-      "heat": 0.125,
+      "heat": 0.124,
       "publishedAt": "2026-12-16T13:27:53.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 785,
-        "trend": 637
-      },
-      "heat": 0.125,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -639,62 +690,11 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 807,
-        "trend": 605
+        "likes": 808,
+        "trend": 606
       },
-      "heat": 0.119,
+      "heat": 0.118,
       "publishedAt": "2026-12-14T20:22:01.000Z"
-    },
-    {
-      "id": "hf:model:LoyalAI/loyal-6gb",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "LoyalAI/loyal-6gb（text-generation）",
-      "titleZh": "LoyalAI推出loyal-6gb文本生成模型",
-      "why": "该模型在Hugging Face上近期热度较高，被用户广泛用于文本生成任务。",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "link": "",
-      "metric": {
-        "likes": 780,
-        "trend": 553
-      },
-      "heat": 0.109,
-      "publishedAt": "2026-12-16T02:51:33.000Z"
-    },
-    {
-      "id": "github:kalil0321/reverse-api-engineer",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "kalil0321/reverse-api-engineer：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "titleZh": "Reverse API Engineer：将任意网站一键反向工程为 API 客户…",
-      "why": "工具能配合 Cursor 和 Claude Code 使用，将网页逻辑快速转化为类型化 API。",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "link": "",
-      "metric": {
-        "stars": 341,
-        "total": 7047
-      },
-      "heat": 0.104,
-      "publishedAt": "2026-12-22T13:17:42.962Z"
-    },
-    {
-      "id": "github:1jehuang/jcode",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "1jehuang/jcode：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "titleZh": "Rust 编写的高性能 AI 编程助手",
-      "why": "针对重型多智能体开发工作流设计，高性能特性引发开发者关注。",
-      "url": "https://github.com/1jehuang/jcode",
-      "link": "",
-      "metric": {
-        "stars": 336,
-        "total": 23624
-      },
-      "heat": 0.102,
-      "publishedAt": "2026-12-22T13:17:42.962Z"
     }
   ],
   "homeCount": 5
