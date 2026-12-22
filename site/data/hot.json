@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:03:26.927Z",
+  "updatedAt": "2026-12-22T09:17:56.930Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 38
+      "count": 39
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://www.v2ex.com/t/1266501",
       "link": "",
       "metric": {
-        "comments": 238
+        "comments": 242
       },
       "heat": 1,
       "publishedAt": "2026-12-22T01:14:06.000Z"
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1926,
-        "total": 9623
+        "total": 9650
       },
       "heat": 1,
-      "publishedAt": "2026-12-22T09:03:26.927Z"
+      "publishedAt": "2026-12-22T09:17:56.930Z"
     },
     {
       "id": "hf:paper:2612.34628",
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 1839,
-        "total": 7462
+        "total": 7489
       },
       "heat": 0.955,
-      "publishedAt": "2026-12-22T09:03:26.927Z"
+      "publishedAt": "2026-12-22T09:17:56.930Z"
     },
     {
       "id": "hn:50990681",
@@ -131,10 +131,10 @@
       "url": "https://news.ycombinator.com/item?id=50996047",
       "link": "https://commontraces.org/",
       "metric": {
-        "up": 705,
+        "up": 716,
         "comments": 247
       },
-      "heat": 0.664,
+      "heat": 0.67,
       "publishedAt": "2026-12-21T19:52:37.000Z"
     },
     {
@@ -148,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=51000839",
       "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "metric": {
-        "up": 604,
-        "comments": 242
+        "up": 618,
+        "comments": 254
       },
-      "heat": 0.602,
+      "heat": 0.623,
       "publishedAt": "2026-12-22T02:18:16.000Z"
     },
     {
@@ -165,10 +165,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4595,
-        "trend": 1449
+        "likes": 4596,
+        "trend": 1440
       },
-      "heat": 0.549,
+      "heat": 0.545,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -182,9 +182,9 @@
       "url": "https://www.v2ex.com/t/1266504",
       "link": "",
       "metric": {
-        "comments": 109
+        "comments": 112
       },
-      "heat": 0.49,
+      "heat": 0.494,
       "publishedAt": "2026-12-22T01:18:55.000Z"
     },
     {
@@ -215,10 +215,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1375,
-        "trend": 1197
+        "likes": 1376,
+        "trend": 1198
       },
-      "heat": 0.453,
+      "heat": 0.454,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -232,11 +232,28 @@
       "url": "https://news.ycombinator.com/item?id=51000756",
       "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
       "metric": {
-        "up": 542,
-        "comments": 111
+        "up": 553,
+        "comments": 112
       },
-      "heat": 0.423,
+      "heat": 0.43,
       "publishedAt": "2026-12-22T02:10:43.000Z"
+    },
+    {
+      "id": "hn:51002442",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "titleZh": "Claude 拒绝完成网站 XSS 审计，触发安全限制",
+      "why": "开发者抱怨 Claude 安全防护过于严格，导致无法完成正常的安全漏洞审计工作。",
+      "url": "https://news.ycombinator.com/item?id=51002442",
+      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "metric": {
+        "up": 482,
+        "comments": 135
+      },
+      "heat": 0.416,
+      "publishedAt": "2026-12-22T06:05:14.000Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -250,10 +267,10 @@
       "link": "",
       "metric": {
         "stars": 793,
-        "total": 12845
+        "total": 12850
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-22T09:03:26.927Z"
+      "publishedAt": "2026-12-22T09:17:56.930Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -267,27 +284,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 53861
+        "total": 53877
       },
       "heat": 0.391,
-      "publishedAt": "2026-12-22T09:03:26.927Z"
-    },
-    {
-      "id": "hn:51002442",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "titleZh": "Claude 拒绝完成网站 XSS 审计，触发安全限制",
-      "why": "开发者抱怨 Claude 安全防护过于严格，导致无法完成正常的安全漏洞审计工作。",
-      "url": "https://news.ycombinator.com/item?id=51002442",
-      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "metric": {
-        "up": 441,
-        "comments": 127
-      },
-      "heat": 0.385,
-      "publishedAt": "2026-12-22T06:05:14.000Z"
+      "publishedAt": "2026-12-22T09:17:56.930Z"
     },
     {
       "id": "hn:50990663",
@@ -335,10 +335,10 @@
       "link": "",
       "metric": {
         "stars": 678,
-        "total": 12173
+        "total": 12179
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-22T09:03:26.927Z"
+      "publishedAt": "2026-12-22T09:17:56.930Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -352,7 +352,7 @@
       "link": "",
       "metric": {
         "likes": 11158,
-        "trend": 895
+        "trend": 894
       },
       "heat": 0.339,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -369,9 +369,9 @@
       "link": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
       "metric": {
         "up": 404,
-        "comments": 89
+        "comments": 90
       },
-      "heat": 0.322,
+      "heat": 0.323,
       "publishedAt": "2026-12-21T18:40:23.000Z"
     },
     {
@@ -386,10 +386,10 @@
       "link": "",
       "metric": {
         "stars": 616,
-        "total": 326507
+        "total": 326515
       },
       "heat": 0.32,
-      "publishedAt": "2026-12-22T09:03:26.927Z"
+      "publishedAt": "2026-12-22T09:17:56.930Z"
     },
     {
       "id": "hn:51000903",
@@ -402,10 +402,10 @@
       "url": "https://news.ycombinator.com/item?id=51000903",
       "link": "",
       "metric": {
-        "up": 369,
-        "comments": 59
+        "up": 378,
+        "comments": 62
       },
-      "heat": 0.27,
+      "heat": 0.278,
       "publishedAt": "2026-12-22T02:25:42.000Z"
     },
     {
@@ -420,10 +420,27 @@
       "link": "",
       "metric": {
         "stars": 505,
-        "total": 12766
+        "total": 12775
       },
       "heat": 0.262,
-      "publishedAt": "2026-12-22T09:03:26.927Z"
+      "publishedAt": "2026-12-22T09:17:56.930Z"
+    },
+    {
+      "id": "hf:paper:2612.34577",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+      "titleZh": "LLScenes：通过AI代理构建的3D场景数据集",
+      "why": "利用大模型代理从真实扫描数据中重构高保真3D场景，为物理仿真提供基础。",
+      "url": "https://huggingface.co/papers/2612.34577",
+      "link": "",
+      "metric": {
+        "up": 17,
+        "comments": 1
+      },
+      "heat": 0.258,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "id": "github:hiveforensics-ai/knolo-core",
@@ -437,27 +454,27 @@
       "link": "",
       "metric": {
         "stars": 471,
-        "total": 1305
+        "total": 1307
       },
       "heat": 0.245,
-      "publishedAt": "2026-12-22T09:03:26.927Z"
+      "publishedAt": "2026-12-22T09:17:56.930Z"
     },
     {
-      "id": "hf:paper:2612.34577",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
-      "titleZh": "LLScenes：通过AI代理构建的3D场景数据集",
-      "why": "利用大模型代理从真实扫描数据中重构高保真3D场景，为物理仿真提供基础。",
-      "url": "https://huggingface.co/papers/2612.34577",
+      "id": "hn:51002896",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "titleZh": "Claude Code 的替代品有哪些？",
+      "why": "用户担忧模型安全限制变严，正在寻找更高效的自主编程工具。",
+      "url": "https://news.ycombinator.com/item?id=51002896",
       "link": "",
       "metric": {
-        "up": 16,
-        "comments": 1
+        "up": 214,
+        "comments": 111
       },
-      "heat": 0.242,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
+      "heat": 0.241,
+      "publishedAt": "2026-12-22T07:21:28.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -505,10 +522,10 @@
       "link": "",
       "metric": {
         "stars": 442,
-        "total": 23572
+        "total": 23577
       },
       "heat": 0.229,
-      "publishedAt": "2026-12-22T09:03:26.927Z"
+      "publishedAt": "2026-12-22T09:17:56.930Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -538,7 +555,7 @@
       "url": "https://news.ycombinator.com/item?id=50995231",
       "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
       "metric": {
-        "up": 170,
+        "up": 171,
         "comments": 101
       },
       "heat": 0.206,
@@ -556,10 +573,10 @@
       "link": "",
       "metric": {
         "stars": 396,
-        "total": 11853
+        "total": 11856
       },
       "heat": 0.206,
-      "publishedAt": "2026-12-22T09:03:26.927Z"
+      "publishedAt": "2026-12-22T09:17:56.930Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -572,28 +589,11 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 766,
+        "likes": 768,
         "trend": 541
       },
       "heat": 0.205,
       "publishedAt": "2026-12-16T02:51:33.000Z"
-    },
-    {
-      "id": "hn:51002896",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "titleZh": "Claude Code 的替代品有哪些？",
-      "why": "用户担忧模型安全限制变严，正在寻找更高效的自主编程工具。",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "link": "",
-      "metric": {
-        "up": 185,
-        "comments": 90
-      },
-      "heat": 0.202,
-      "publishedAt": "2026-12-22T07:21:28.000Z"
     },
     {
       "id": "hn:50993159",
@@ -625,7 +625,7 @@
       "metric": {
         "comments": 43
       },
-      "heat": 0.17,
+      "heat": 0.167,
       "publishedAt": "2026-12-22T00:21:45.000Z"
     },
     {
@@ -640,10 +640,10 @@
       "link": "",
       "metric": {
         "stars": 311,
-        "total": 41999
+        "total": 42008
       },
       "heat": 0.161,
-      "publishedAt": "2026-12-22T09:03:26.927Z"
+      "publishedAt": "2026-12-22T09:17:56.930Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -656,7 +656,7 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16721,
+        "likes": 16722,
         "trend": 374
       },
       "heat": 0.142,
