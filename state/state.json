@@ -12415,164 +12415,176 @@
     "hn:51010508": {
       "s": "drop",
       "t": 1797967064711
+    },
+    "openai-news:c0efd3bb69fc": {
+      "s": "done",
+      "t": 1797968886637
+    },
+    "claude-release-notes:December 22, 2026:41a4e1a413d8": {
+      "s": "done",
+      "t": 1797968886637
+    },
+    "hn:51010756": {
+      "s": "drop",
+      "t": 1797968886637
     }
   },
   "pending": [],
   "sources": {
     "openrouter": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 223,
       "initialized": true
     },
     "hf": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 116,
       "initialized": true
     },
     "reset-tracker": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 112
     },
     "openai-news": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
-      "lastCount": 1489,
+      "lastCount": 1490,
       "initialized": true
     },
     "anthropic-news": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 0,
       "initialized": true
     },
     "claude-release-notes": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
-      "lastCount": 12,
+      "lastCount": 13,
       "initialized": true
     },
     "gemini-changelog": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 0,
       "initialized": true
     },
     "deepmind-blog": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 100,
       "initialized": true
     },
     "google-ai-blog": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 20,
       "initialized": true
     },
     "google-dev-blog": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 20,
       "initialized": true
     },
     "mistral-news": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 101,
       "initialized": true
     },
     "qwen-blog": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 44,
       "initialized": true
     },
     "claude-code-releases": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 10,
       "initialized": true
     },
     "codex-releases": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 0,
       "initialized": true
     },
     "gemini-cli-releases": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 2,
       "initialized": true
     },
     "hn": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
-      "lastCount": 38,
+      "lastCount": 39,
       "initialized": true
     },
     "status-claude": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 22,
       "initialized": true
     },
     "status-openai": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 94,
       "initialized": true
     },
     "status-google-cloud": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 1,
       "initialized": true
     },
     "status-google-workspace": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 0,
       "initialized": true
     },
     "reset-tracker-codex": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 72
     },
     "reset-tracker-claude": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 16
     },
     "reset-tracker-gemini": {
       "failures": 0,
-      "lastSuccess": "2026-12-22T19:17:44.711Z",
+      "lastSuccess": "2026-12-22T19:48:06.637Z",
       "lastError": null,
       "lastCount": 19
     }
@@ -12675,12 +12687,12 @@
       "costUsd": 0.03230515000000001
     },
     "2026-12-22": {
-      "input": 41691,
-      "output": 7896,
+      "input": 43925,
+      "output": 8414,
       "thought": 0,
       "cached": 0,
-      "calls": 46,
-      "costUsd": 0.022266750000000002
+      "calls": 47,
+      "costUsd": 0.02360225
     }
   },
   "migrations": {

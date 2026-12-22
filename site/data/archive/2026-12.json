@@ -62,6 +62,36 @@
       "dd": 1
     },
     {
+      "id": "openai-news:c0efd3bb69fc",
+      "source": "openai-news",
+      "sourceName": "OpenAI News",
+      "vendor": "OpenAI",
+      "category": "statement",
+      "title": "OpenAI发布关于大模型安全评估流程的更新",
+      "summary": "OpenAI宣布升级其研究负载的安全评估机制（Safety Cases），要求所有涉及推理的研究任务在启动前必须经过审批。该系统通过Control Room自动化追踪，旨在评估模型对齐程度、边界防护及监控能力，确保在前沿模型训练中有效管理风险。",
+      "originalTitle": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
+      "id": "claude-release-notes:December 22, 2026:41a4e1a413d8",
+      "source": "claude-release-notes",
+      "sourceName": "Claude 平台更新日志",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude Tag API新增凭据与域名管理功能",
+      "summary": "Claude Tag API现支持管理Bundle的服务凭据及白/黑名单域名。该功能处于Beta测试阶段，仅面向Claude Enterprise企业客户开放，需在API请求中添加experimental-claude-tag-2026-10-21标头，并使用具备write:claude_tag权限的API密钥。",
+      "originalTitle": "Claude Tag Bundle credentials and domains",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "claude-code-releases:a89e74b18c04",
       "source": "claude-code-releases",
       "sourceName": "Claude Code Releases",
