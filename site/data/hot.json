@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T04:17:44.748Z",
+  "updatedAt": "2026-12-22T04:47:42.028Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://www.v2ex.com/t/1266501",
       "link": "",
       "metric": {
-        "comments": 111
+        "comments": 122
       },
       "heat": 1,
       "publishedAt": "2026-12-22T01:14:06.000Z"
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1926,
-        "total": 9205
+        "total": 9225
       },
       "heat": 1,
-      "publishedAt": "2026-12-22T04:17:44.748Z"
+      "publishedAt": "2026-12-22T04:47:42.028Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -63,8 +63,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2248,
-        "trend": 1976
+        "likes": 2252,
+        "trend": 1980
       },
       "heat": 1,
       "publishedAt": "2026-12-16T13:29:19.000Z"
@@ -81,10 +81,10 @@
       "link": "",
       "metric": {
         "stars": 1839,
-        "total": 7008
+        "total": 7049
       },
       "heat": 0.955,
-      "publishedAt": "2026-12-22T04:17:44.748Z"
+      "publishedAt": "2026-12-22T04:47:42.028Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -97,10 +97,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4563,
-        "trend": 1612
+        "likes": 4567,
+        "trend": 1601
       },
-      "heat": 0.816,
+      "heat": 0.809,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -114,10 +114,10 @@
       "url": "https://news.ycombinator.com/item?id=50990681",
       "link": "https://openai.com/index/voyager/",
       "metric": {
-        "up": 573,
+        "up": 580,
         "comments": 401
       },
-      "heat": 0.769,
+      "heat": 0.772,
       "publishedAt": "2026-12-21T13:58:01.000Z"
     },
     {
@@ -131,9 +131,9 @@
       "url": "https://www.v2ex.com/t/1266504",
       "link": "",
       "metric": {
-        "comments": 80
+        "comments": 87
       },
-      "heat": 0.754,
+      "heat": 0.745,
       "publishedAt": "2026-12-22T01:18:55.000Z"
     },
     {
@@ -147,11 +147,28 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1344,
-        "trend": 1172
+        "likes": 1350,
+        "trend": 1178
       },
-      "heat": 0.593,
+      "heat": 0.595,
       "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
+      "id": "hn:50996047",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "titleZh": "号召上传 Agent 日志以加速开源 LLM 研究",
+      "why": "社区呼吁通过共享 Agent 运行日志，帮助研究者改进开源大模型的性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50996047",
+      "link": "https://commontraces.org/",
+      "metric": {
+        "up": 564,
+        "comments": 229
+      },
+      "heat": 0.571,
+      "publishedAt": "2026-12-21T19:52:37.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -165,9 +182,9 @@
       "link": "",
       "metric": {
         "likes": 11133,
-        "trend": 908
+        "trend": 907
       },
-      "heat": 0.46,
+      "heat": 0.458,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -182,10 +199,10 @@
       "link": "",
       "metric": {
         "stars": 793,
-        "total": 12685
+        "total": 12699
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-22T04:17:44.748Z"
+      "publishedAt": "2026-12-22T04:47:42.028Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -199,27 +216,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 53581
+        "total": 53602
       },
       "heat": 0.391,
-      "publishedAt": "2026-12-22T04:17:44.748Z"
-    },
-    {
-      "id": "hn:50996047",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "titleZh": "号召上传 Agent 日志以加速开源 LLM 研究",
-      "why": "社区呼吁通过共享 Agent 运行日志，帮助研究者改进开源大模型的性能表现。",
-      "url": "https://news.ycombinator.com/item?id=50996047",
-      "link": "https://commontraces.org/",
-      "metric": {
-        "up": 545,
-        "comments": 68
-      },
-      "heat": 0.381,
-      "publishedAt": "2026-12-21T19:52:37.000Z"
+      "publishedAt": "2026-12-22T04:47:42.028Z"
     },
     {
       "id": "hn:50990663",
@@ -232,10 +232,10 @@
       "url": "https://news.ycombinator.com/item?id=50990663",
       "link": "https://openai.com/index/gpt-ada-physics/",
       "metric": {
-        "up": 349,
+        "up": 352,
         "comments": 163
       },
-      "heat": 0.378,
+      "heat": 0.379,
       "publishedAt": "2026-12-21T13:56:21.000Z"
     },
     {
@@ -250,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 678,
-        "total": 12024
+        "total": 12037
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-22T04:17:44.748Z"
+      "publishedAt": "2026-12-22T04:47:42.028Z"
     },
     {
       "id": "hn:50994725",
@@ -284,10 +284,10 @@
       "link": "",
       "metric": {
         "stars": 616,
-        "total": 326397
+        "total": 326400
       },
       "heat": 0.32,
-      "publishedAt": "2026-12-22T04:17:44.748Z"
+      "publishedAt": "2026-12-22T04:47:42.028Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -300,8 +300,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 827,
-        "trend": 628
+        "likes": 828,
+        "trend": 629
       },
       "heat": 0.318,
       "publishedAt": "2026-12-16T13:27:53.000Z"
@@ -317,10 +317,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 752,
-        "trend": 609
+        "likes": 755,
+        "trend": 612
       },
-      "heat": 0.308,
+      "heat": 0.309,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -337,24 +337,8 @@
         "likes": 777,
         "trend": 578
       },
-      "heat": 0.293,
+      "heat": 0.292,
       "publishedAt": "2026-12-14T20:22:01.000Z"
-    },
-    {
-      "id": "v2ex:1266484",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Opus 5.6 一发，X 上的风向又从反 Ant 变成吹 Ant 了",
-      "titleZh": "Claude 3.5 Opus 发布，用户评价回升",
-      "why": "新模型发布后，社区风向反转，不少用户开始称赞其表现。",
-      "url": "https://www.v2ex.com/t/1266484",
-      "link": "",
-      "metric": {
-        "comments": 34
-      },
-      "heat": 0.27,
-      "publishedAt": "2026-12-22T00:21:45.000Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -367,8 +351,8 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 748,
-        "trend": 524
+        "likes": 749,
+        "trend": 525
       },
       "heat": 0.265,
       "publishedAt": "2026-12-16T02:51:33.000Z"
@@ -385,10 +369,26 @@
       "link": "",
       "metric": {
         "stars": 505,
-        "total": 12587
+        "total": 12600
       },
       "heat": 0.262,
-      "publishedAt": "2026-12-22T04:17:44.748Z"
+      "publishedAt": "2026-12-22T04:47:42.028Z"
+    },
+    {
+      "id": "v2ex:1266484",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Opus 5.6 一发，X 上的风向又从反 Ant 变成吹 Ant 了",
+      "titleZh": "Claude 3.5 Opus 发布，用户评价回升",
+      "why": "新模型发布后，社区风向反转，不少用户开始称赞其表现。",
+      "url": "https://www.v2ex.com/t/1266484",
+      "link": "",
+      "metric": {
+        "comments": 35
+      },
+      "heat": 0.255,
+      "publishedAt": "2026-12-22T00:21:45.000Z"
     },
     {
       "id": "github:hiveforensics-ai/knolo-core",
@@ -402,10 +402,44 @@
       "link": "",
       "metric": {
         "stars": 471,
-        "total": 1241
+        "total": 1242
       },
       "heat": 0.245,
-      "publishedAt": "2026-12-22T04:17:44.748Z"
+      "publishedAt": "2026-12-22T04:47:42.028Z"
+    },
+    {
+      "id": "hn:51000756",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Kimi K3.2 Flash",
+      "titleZh": "月之暗面发布 Kimi K3.2 Flash 模型",
+      "why": "网友热议这款新模型的性能表现与成本优势。",
+      "url": "https://news.ycombinator.com/item?id=51000756",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "metric": {
+        "up": 284,
+        "comments": 74
+      },
+      "heat": 0.241,
+      "publishedAt": "2026-12-22T02:10:43.000Z"
+    },
+    {
+      "id": "hn:51000839",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "titleZh": "DeepSeek价格战或促使Anthropic寻求监管干预",
+      "why": "业内讨论DeepSeek的低成本模型策略如何对竞争对手施加压力，进而引发对政府监管的关注。",
+      "url": "https://news.ycombinator.com/item?id=51000839",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "metric": {
+        "up": 220,
+        "comments": 99
+      },
+      "heat": 0.234,
+      "publishedAt": "2026-12-22T02:18:16.000Z"
     },
     {
       "id": "github:1jehuang/jcode",
@@ -419,27 +453,10 @@
       "link": "",
       "metric": {
         "stars": 442,
-        "total": 23488
+        "total": 23494
       },
       "heat": 0.229,
-      "publishedAt": "2026-12-22T04:17:44.748Z"
-    },
-    {
-      "id": "hn:51000756",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Kimi K3.2 Flash",
-      "titleZh": "月之暗面发布 Kimi K3.2 Flash 模型",
-      "why": "网友热议这款新模型的性能表现与成本优势。",
-      "url": "https://news.ycombinator.com/item?id=51000756",
-      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "metric": {
-        "up": 252,
-        "comments": 71
-      },
-      "heat": 0.22,
-      "publishedAt": "2026-12-22T02:10:43.000Z"
+      "publishedAt": "2026-12-22T04:47:42.028Z"
     },
     {
       "id": "github:deepseek-ai/3fs",
@@ -453,10 +470,10 @@
       "link": "",
       "metric": {
         "stars": 396,
-        "total": 11716
+        "total": 11727
       },
       "heat": 0.206,
-      "publishedAt": "2026-12-22T04:17:44.748Z"
+      "publishedAt": "2026-12-22T04:47:42.028Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -469,28 +486,11 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 16700,
-        "trend": 381
+        "likes": 16702,
+        "trend": 380
       },
-      "heat": 0.193,
+      "heat": 0.192,
       "publishedAt": "2026-07-23T07:55:24.000Z"
-    },
-    {
-      "id": "hn:51000839",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "titleZh": "DeepSeek价格战或促使Anthropic寻求监管干预",
-      "why": "业内讨论DeepSeek的低成本模型策略如何对竞争对手施加压力，进而引发对政府监管的关注。",
-      "url": "https://news.ycombinator.com/item?id=51000839",
-      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "metric": {
-        "up": 171,
-        "comments": 76
-      },
-      "heat": 0.181,
-      "publishedAt": "2026-12-22T02:18:16.000Z"
     },
     {
       "id": "hn:50995231",
@@ -503,10 +503,10 @@
       "url": "https://news.ycombinator.com/item?id=50995231",
       "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
       "metric": {
-        "up": 139,
-        "comments": 88
+        "up": 144,
+        "comments": 89
       },
-      "heat": 0.176,
+      "heat": 0.18,
       "publishedAt": "2026-12-21T19:10:16.000Z"
     },
     {
@@ -520,10 +520,10 @@
       "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "link": "",
       "metric": {
-        "likes": 1335,
-        "trend": 348
+        "likes": 1336,
+        "trend": 347
       },
-      "heat": 0.176,
+      "heat": 0.175,
       "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
@@ -537,10 +537,10 @@
       "url": "https://news.ycombinator.com/item?id=50993159",
       "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
       "metric": {
-        "up": 79,
-        "comments": 107
+        "up": 82,
+        "comments": 109
       },
-      "heat": 0.164,
+      "heat": 0.168,
       "publishedAt": "2026-12-21T16:49:21.000Z"
     },
     {
@@ -555,10 +555,10 @@
       "link": "",
       "metric": {
         "stars": 311,
-        "total": 41842
+        "total": 41854
       },
       "heat": 0.161,
-      "publishedAt": "2026-12-22T04:17:44.748Z"
+      "publishedAt": "2026-12-22T04:47:42.028Z"
     },
     {
       "id": "hf:model:Sandflow/dust-research-v1-9b",
@@ -576,22 +576,6 @@
       },
       "heat": 0.143,
       "publishedAt": "2026-12-04T15:21:18.000Z"
-    },
-    {
-      "id": "v2ex:1266052",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Gemini reset 了，感觉额度又暗砍了。",
-      "titleZh": "Gemini 使用额度重置后被指大幅减少",
-      "why": "用户反馈新版Gemini额度消耗极快，疑似谷歌下调了使用限制。",
-      "url": "https://www.v2ex.com/t/1266052",
-      "link": "",
-      "metric": {
-        "comments": 16
-      },
-      "heat": 0.127,
-      "publishedAt": "2026-12-20T07:08:12.000Z"
     },
     {
       "id": "hf:model:nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
@@ -621,11 +605,27 @@
       "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
       "link": "",
       "metric": {
-        "likes": 387,
-        "trend": 241
+        "likes": 388,
+        "trend": 242
       },
       "heat": 0.122,
       "publishedAt": "2026-12-17T10:34:34.000Z"
+    },
+    {
+      "id": "v2ex:1266052",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Gemini reset 了，感觉额度又暗砍了。",
+      "titleZh": "Gemini 使用额度重置后被指大幅减少",
+      "why": "用户反馈新版Gemini额度消耗极快，疑似谷歌下调了使用限制。",
+      "url": "https://www.v2ex.com/t/1266052",
+      "link": "",
+      "metric": {
+        "comments": 16
+      },
+      "heat": 0.117,
+      "publishedAt": "2026-12-20T07:08:12.000Z"
     },
     {
       "id": "hn:50988148",
@@ -639,9 +639,9 @@
       "link": "https://legal.epicgames.com/epicgames/tos/preview",
       "metric": {
         "up": 63,
-        "comments": 64
+        "comments": 65
       },
-      "heat": 0.107,
+      "heat": 0.108,
       "publishedAt": "2026-12-21T09:38:13.000Z"
     },
     {
@@ -662,22 +662,6 @@
       "publishedAt": "2026-12-16T01:37:18.000Z"
     },
     {
-      "id": "v2ex:1266352",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "6.3 astra 这样算降智吗?",
-      "titleZh": "Gemini 1.5 Astra 绘画能力实测",
-      "why": "网友通过生成鹈鹕骑车 SVG 动画，讨论新模型在复杂绘图任务上的表现。",
-      "url": "https://www.v2ex.com/t/1266352",
-      "link": "",
-      "metric": {
-        "comments": 13
-      },
-      "heat": 0.103,
-      "publishedAt": "2026-12-21T08:11:17.000Z"
-    },
-    {
       "id": "hf:model:jesdga/Mistral-5-Nano-Basalt",
       "src": "hf",
       "source": "Hugging Face",
@@ -693,6 +677,23 @@
       },
       "heat": 0.101,
       "publishedAt": "2026-12-17T20:48:06.000Z"
+    },
+    {
+      "id": "hn:50995436",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+      "titleZh": "Anthropic 发布 Claude 3.5 系列系统卡",
+      "why": "技术社区正深度讨论新版 Claude 模型的安全机制与性能表现。",
+      "url": "https://news.ycombinator.com/item?id=50995436",
+      "link": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "metric": {
+        "up": 176,
+        "comments": 1
+      },
+      "heat": 0.099,
+      "publishedAt": "2026-12-21T19:20:53.000Z"
     }
   ],
   "homeCount": 5
