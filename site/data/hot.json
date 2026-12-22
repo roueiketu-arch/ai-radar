@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T04:47:42.028Z",
+  "updatedAt": "2026-12-22T05:17:42.955Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 26
+      "count": 0
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://www.v2ex.com/t/1266501",
       "link": "",
       "metric": {
-        "comments": 122
+        "comments": 127
       },
       "heat": 1,
       "publishedAt": "2026-12-22T01:14:06.000Z"
@@ -47,27 +47,10 @@
       "link": "",
       "metric": {
         "stars": 1926,
-        "total": 9225
+        "total": 9256
       },
       "heat": 1,
-      "publishedAt": "2026-12-22T04:47:42.028Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
-      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 2252,
-        "trend": 1980
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
+      "publishedAt": "2026-12-22T05:17:42.955Z"
     },
     {
       "id": "github:google/gnm",
@@ -81,27 +64,10 @@
       "link": "",
       "metric": {
         "stars": 1839,
-        "total": 7049
+        "total": 7084
       },
       "heat": 0.955,
-      "publishedAt": "2026-12-22T04:47:42.028Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
-      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 4567,
-        "trend": 1601
-      },
-      "heat": 0.809,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
+      "publishedAt": "2026-12-22T05:17:42.955Z"
     },
     {
       "id": "hn:50990681",
@@ -114,10 +80,10 @@
       "url": "https://news.ycombinator.com/item?id=50990681",
       "link": "https://openai.com/index/voyager/",
       "metric": {
-        "up": 580,
+        "up": 587,
         "comments": 401
       },
-      "heat": 0.772,
+      "heat": 0.775,
       "publishedAt": "2026-12-21T13:58:01.000Z"
     },
     {
@@ -131,27 +97,10 @@
       "url": "https://www.v2ex.com/t/1266504",
       "link": "",
       "metric": {
-        "comments": 87
+        "comments": 90
       },
-      "heat": 0.745,
+      "heat": 0.739,
       "publishedAt": "2026-12-22T01:18:55.000Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
-      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 1350,
-        "trend": 1178
-      },
-      "heat": 0.595,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "hn:50996047",
@@ -164,28 +113,11 @@
       "url": "https://news.ycombinator.com/item?id=50996047",
       "link": "https://commontraces.org/",
       "metric": {
-        "up": 564,
+        "up": 587,
         "comments": 229
       },
-      "heat": 0.571,
+      "heat": 0.583,
       "publishedAt": "2026-12-21T19:52:37.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
-      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 11133,
-        "trend": 907
-      },
-      "heat": 0.458,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -199,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 793,
-        "total": 12699
+        "total": 12708
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-22T04:47:42.028Z"
+      "publishedAt": "2026-12-22T05:17:42.955Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -216,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 753,
-        "total": 53602
+        "total": 53614
       },
       "heat": 0.391,
-      "publishedAt": "2026-12-22T04:47:42.028Z"
+      "publishedAt": "2026-12-22T05:17:42.955Z"
     },
     {
       "id": "hn:50990663",
@@ -232,7 +164,7 @@
       "url": "https://news.ycombinator.com/item?id=50990663",
       "link": "https://openai.com/index/gpt-ada-physics/",
       "metric": {
-        "up": 352,
+        "up": 353,
         "comments": 163
       },
       "heat": 0.379,
@@ -250,10 +182,10 @@
       "link": "",
       "metric": {
         "stars": 678,
-        "total": 12037
+        "total": 12050
       },
       "heat": 0.352,
-      "publishedAt": "2026-12-22T04:47:42.028Z"
+      "publishedAt": "2026-12-22T05:17:42.955Z"
     },
     {
       "id": "hn:50994725",
@@ -269,7 +201,7 @@
         "up": 401,
         "comments": 89
       },
-      "heat": 0.324,
+      "heat": 0.323,
       "publishedAt": "2026-12-21T18:40:23.000Z"
     },
     {
@@ -284,78 +216,44 @@
       "link": "",
       "metric": {
         "stars": 616,
-        "total": 326400
+        "total": 326409
       },
       "heat": 0.32,
-      "publishedAt": "2026-12-22T04:47:42.028Z"
+      "publishedAt": "2026-12-22T05:17:42.955Z"
     },
     {
-      "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Flash-422B-A24B…",
-      "why": "作为 Hugging Face 热门多模态模型，其超大规模参数引发社区广泛关注与讨论。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "link": "",
+      "id": "hn:51000839",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "titleZh": "DeepSeek价格战或促使Anthropic寻求监管干预",
+      "why": "业内讨论DeepSeek的低成本模型策略如何对竞争对手施加压力，进而引发对政府监管的关注。",
+      "url": "https://news.ycombinator.com/item?id=51000839",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "metric": {
-        "likes": 828,
-        "trend": 629
+        "up": 278,
+        "comments": 114
       },
-      "heat": 0.318,
-      "publishedAt": "2026-12-16T13:27:53.000Z"
+      "heat": 0.282,
+      "publishedAt": "2026-12-22T02:18:16.000Z"
     },
     {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
+      "id": "hn:51000756",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Kimi K3.2 Flash",
+      "titleZh": "月之暗面发布 Kimi K3.2 Flash 模型",
+      "why": "网友热议这款新模型的性能表现与成本优势。",
+      "url": "https://news.ycombinator.com/item?id=51000756",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
       "metric": {
-        "likes": 755,
-        "trend": 612
+        "up": 319,
+        "comments": 79
       },
-      "heat": 0.309,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
-    },
-    {
-      "id": "hf:model:apple/FLiTo",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "apple/FLiTo（image-to-3d）",
-      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
-      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
-      "url": "https://huggingface.co/apple/FLiTo",
-      "link": "",
-      "metric": {
-        "likes": 777,
-        "trend": 578
-      },
-      "heat": 0.292,
-      "publishedAt": "2026-12-14T20:22:01.000Z"
-    },
-    {
-      "id": "hf:model:LoyalAI/loyal-6gb",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "LoyalAI/loyal-6gb（text-generation）",
-      "titleZh": "LoyalAI推出loyal-6gb文本生成模型",
-      "why": "该模型在Hugging Face上近期热度较高，被用户广泛用于文本生成任务。",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "link": "",
-      "metric": {
-        "likes": 749,
-        "trend": 525
-      },
-      "heat": 0.265,
-      "publishedAt": "2026-12-16T02:51:33.000Z"
+      "heat": 0.266,
+      "publishedAt": "2026-12-22T02:10:43.000Z"
     },
     {
       "id": "github:mengto/skills",
@@ -369,10 +267,10 @@
       "link": "",
       "metric": {
         "stars": 505,
-        "total": 12600
+        "total": 12618
       },
       "heat": 0.262,
-      "publishedAt": "2026-12-22T04:47:42.028Z"
+      "publishedAt": "2026-12-22T05:17:42.955Z"
     },
     {
       "id": "v2ex:1266484",
@@ -385,9 +283,9 @@
       "url": "https://www.v2ex.com/t/1266484",
       "link": "",
       "metric": {
-        "comments": 35
+        "comments": 37
       },
-      "heat": 0.255,
+      "heat": 0.261,
       "publishedAt": "2026-12-22T00:21:45.000Z"
     },
     {
@@ -402,44 +300,10 @@
       "link": "",
       "metric": {
         "stars": 471,
-        "total": 1242
+        "total": 1249
       },
       "heat": 0.245,
-      "publishedAt": "2026-12-22T04:47:42.028Z"
-    },
-    {
-      "id": "hn:51000756",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Kimi K3.2 Flash",
-      "titleZh": "月之暗面发布 Kimi K3.2 Flash 模型",
-      "why": "网友热议这款新模型的性能表现与成本优势。",
-      "url": "https://news.ycombinator.com/item?id=51000756",
-      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "metric": {
-        "up": 284,
-        "comments": 74
-      },
-      "heat": 0.241,
-      "publishedAt": "2026-12-22T02:10:43.000Z"
-    },
-    {
-      "id": "hn:51000839",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "titleZh": "DeepSeek价格战或促使Anthropic寻求监管干预",
-      "why": "业内讨论DeepSeek的低成本模型策略如何对竞争对手施加压力，进而引发对政府监管的关注。",
-      "url": "https://news.ycombinator.com/item?id=51000839",
-      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "metric": {
-        "up": 220,
-        "comments": 99
-      },
-      "heat": 0.234,
-      "publishedAt": "2026-12-22T02:18:16.000Z"
+      "publishedAt": "2026-12-22T05:17:42.955Z"
     },
     {
       "id": "github:1jehuang/jcode",
@@ -453,10 +317,10 @@
       "link": "",
       "metric": {
         "stars": 442,
-        "total": 23494
+        "total": 23500
       },
       "heat": 0.229,
-      "publishedAt": "2026-12-22T04:47:42.028Z"
+      "publishedAt": "2026-12-22T05:17:42.955Z"
     },
     {
       "id": "github:deepseek-ai/3fs",
@@ -470,27 +334,10 @@
       "link": "",
       "metric": {
         "stars": 396,
-        "total": 11727
+        "total": 11740
       },
       "heat": 0.206,
-      "publishedAt": "2026-12-22T04:47:42.028Z"
-    },
-    {
-      "id": "hf:model:Lightricks/LTX-2.5",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Lightricks/LTX-2.5（image-to-video）",
-      "titleZh": "视频生成模型 LTX-2.5 备受关注",
-      "why": "作为高质量的图生视频模型，凭借出色的生成效果在社区迅速走红。",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "link": "",
-      "metric": {
-        "likes": 16702,
-        "trend": 380
-      },
-      "heat": 0.192,
-      "publishedAt": "2026-07-23T07:55:24.000Z"
+      "publishedAt": "2026-12-22T05:17:42.955Z"
     },
     {
       "id": "hn:50995231",
@@ -503,28 +350,11 @@
       "url": "https://news.ycombinator.com/item?id=50995231",
       "link": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
       "metric": {
-        "up": 144,
-        "comments": 89
+        "up": 146,
+        "comments": 90
       },
-      "heat": 0.18,
+      "heat": 0.182,
       "publishedAt": "2026-12-21T19:10:16.000Z"
-    },
-    {
-      "id": "hf:model:ACE-Music/ACE-Music-V1-Flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "ACE-Music/ACE-Music-V1-Flash（text-to-audio）",
-      "titleZh": "ACE-Music-V1-Flash 音频生成模型",
-      "why": "该模型支持快速文本生成音频，在社区获得大量关注与下载。",
-      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "link": "",
-      "metric": {
-        "likes": 1336,
-        "trend": 347
-      },
-      "heat": 0.175,
-      "publishedAt": "2026-12-11T04:24:00.000Z"
     },
     {
       "id": "hn:50993159",
@@ -537,10 +367,10 @@
       "url": "https://news.ycombinator.com/item?id=50993159",
       "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
       "metric": {
-        "up": 82,
-        "comments": 109
+        "up": 83,
+        "comments": 110
       },
-      "heat": 0.168,
+      "heat": 0.169,
       "publishedAt": "2026-12-21T16:49:21.000Z"
     },
     {
@@ -555,61 +385,10 @@
       "link": "",
       "metric": {
         "stars": 311,
-        "total": 41854
+        "total": 41865
       },
       "heat": 0.161,
-      "publishedAt": "2026-12-22T04:47:42.028Z"
-    },
-    {
-      "id": "hf:model:Sandflow/dust-research-v1-9b",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Sandflow/dust-research-v1-9b（image-text-to-text）",
-      "titleZh": "多模态研究模型 Sandflow/dust-research-v1-9b 发布",
-      "why": "该模型在 Hugging Face 社区热度较高，是一个支持图文处理的研究型模型。",
-      "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
-      "link": "",
-      "metric": {
-        "likes": 474,
-        "trend": 283
-      },
-      "heat": 0.143,
-      "publishedAt": "2026-12-04T15:21:18.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-      "titleZh": "NVIDIA推出Nemotron-3.5-Decision-8B模型",
-      "why": "英伟达发布的新款小型化模型在社区热度较高，备受开发者关注。",
-      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-      "link": "",
-      "metric": {
-        "likes": 493,
-        "trend": 244
-      },
-      "heat": 0.123,
-      "publishedAt": "2026-11-12T12:51:49.000Z"
-    },
-    {
-      "id": "hf:model:GeneralReasoning/Relic-Y2K-20B-Chat",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "GeneralReasoning/Relic-Y2K-20B-Chat（text-generation）",
-      "titleZh": "Relic-Y2K-20B-Chat 模型热度攀升",
-      "why": "该模型在 Hugging Face 社区受到关注，被讨论其推理能力与模型表现。",
-      "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
-      "link": "",
-      "metric": {
-        "likes": 388,
-        "trend": 242
-      },
-      "heat": 0.122,
-      "publishedAt": "2026-12-17T10:34:34.000Z"
+      "publishedAt": "2026-12-22T05:17:42.955Z"
     },
     {
       "id": "v2ex:1266052",
@@ -624,7 +403,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.117,
+      "heat": 0.113,
       "publishedAt": "2026-12-20T07:08:12.000Z"
     },
     {
@@ -645,40 +424,6 @@
       "publishedAt": "2026-12-21T09:38:13.000Z"
     },
     {
-      "id": "hf:model:naklecha/caramel-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "naklecha/caramel-2（text-to-speech）",
-      "titleZh": "语音合成模型 Caramel-2",
-      "why": "因其出色的文字转语音能力在 Hugging Face 社区获得高度关注。",
-      "url": "https://huggingface.co/naklecha/caramel-2",
-      "link": "",
-      "metric": {
-        "likes": 423,
-        "trend": 208
-      },
-      "heat": 0.105,
-      "publishedAt": "2026-12-16T01:37:18.000Z"
-    },
-    {
-      "id": "hf:model:jesdga/Mistral-5-Nano-Basalt",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "jesdga/Mistral-5-Nano-Basalt",
-      "titleZh": "Mistral-5-Nano-Basalt开源模型发布",
-      "why": "Hugging Face热门轻量级模型，凭借高关注度成为社区焦点。",
-      "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
-      "link": "",
-      "metric": {
-        "likes": 318,
-        "trend": 199
-      },
-      "heat": 0.101,
-      "publishedAt": "2026-12-17T20:48:06.000Z"
-    },
-    {
       "id": "hn:50995436",
       "src": "hn",
       "source": "Hacker News",
@@ -694,6 +439,153 @@
       },
       "heat": 0.099,
       "publishedAt": "2026-12-21T19:20:53.000Z"
+    },
+    {
+      "id": "v2ex:1266352",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "6.3 astra 这样算降智吗?",
+      "titleZh": "Gemini 1.5 Astra 绘画能力实测",
+      "why": "网友通过生成鹈鹕骑车 SVG 动画，讨论新模型在复杂绘图任务上的表现。",
+      "url": "https://www.v2ex.com/t/1266352",
+      "link": "",
+      "metric": {
+        "comments": 13
+      },
+      "heat": 0.092,
+      "publishedAt": "2026-12-21T08:11:17.000Z"
+    },
+    {
+      "id": "hn:51000903",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "titleZh": "Claude 3.5 Opus的安全机制限制了家谱研究",
+      "why": "用户反馈模型安全策略过于严格，导致无法完成正常的家谱数据处理任务。",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "link": "",
+      "metric": {
+        "up": 118,
+        "comments": 12
+      },
+      "heat": 0.079,
+      "publishedAt": "2026-12-22T02:25:42.000Z"
+    },
+    {
+      "id": "v2ex:1266444",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "突然发现 chatgpt 只要切换到临时聊天就能恢复成不消耗额度状态",
+      "titleZh": "ChatGPT 临时聊天模式或可绕过额度限制",
+      "why": "有用户发现使用临时聊天模式似乎不消耗账号额度，引发社区热烈讨论。",
+      "url": "https://www.v2ex.com/t/1266444",
+      "link": "",
+      "metric": {
+        "comments": 11
+      },
+      "heat": 0.077,
+      "publishedAt": "2026-12-21T14:25:14.000Z"
+    },
+    {
+      "id": "github:zhulinsen/daily_stock_analysis",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "ZhuLinsen/daily_stock_analysis：LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "titleZh": "LLM 驱动的多市场股票智能分析系统",
+      "why": "利用大模型分析新闻与行情，实现自动化股票分析与推送。",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "link": "",
+      "metric": {
+        "stars": 137,
+        "total": 78287
+      },
+      "heat": 0.071,
+      "publishedAt": "2026-12-22T05:17:42.955Z"
+    },
+    {
+      "id": "v2ex:1266570",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "你们的 6.3 Astra 都没被路由到 5.6 Luna 吗？",
+      "titleZh": "Gemini 6.3 Astra 模型路由异常反馈",
+      "why": "用户讨论部分Gemini Pro账号未能正常使用最新的6.3 Astra模型。",
+      "url": "https://www.v2ex.com/t/1266570",
+      "link": "",
+      "metric": {
+        "comments": 10
+      },
+      "heat": 0.07,
+      "publishedAt": "2026-12-22T03:16:13.000Z"
+    },
+    {
+      "id": "v2ex:1266420",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "plus 不够用了 ，推荐升级 pro 还是再加一个 gemini",
+      "titleZh": "ChatGPT Plus 用户求助：升级 Team/Pro 还是搭配 Gemin…",
+      "why": "用户讨论在额度限制下，是应选择 ChatGPT 更高级订阅还是组合使用 Gemini 等其他模型。",
+      "url": "https://www.v2ex.com/t/1266420",
+      "link": "",
+      "metric": {
+        "comments": 10
+      },
+      "heat": 0.07,
+      "publishedAt": "2026-12-21T11:25:50.000Z"
+    },
+    {
+      "id": "github:scenario-labs/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "scenario-labs/skills：Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "titleZh": "让 AI 代理具备生产级创作能力的工具包",
+      "why": "通过 MCP 赋能 AI，使其能统一管理图像、音频和 3D 内容。",
+      "url": "https://github.com/scenario-labs/skills",
+      "link": "",
+      "metric": {
+        "stars": 115,
+        "total": 5799
+      },
+      "heat": 0.06,
+      "publishedAt": "2026-12-22T05:17:42.955Z"
+    },
+    {
+      "id": "v2ex:1266583",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "收到 Claude 节日双倍额度了，来晒一下",
+      "titleZh": "Claude向部分用户发放节日双倍额度",
+      "why": "用户讨论收到Claude节日专属额度奖励，分享并对比获取档位。",
+      "url": "https://www.v2ex.com/t/1266583",
+      "link": "",
+      "metric": {
+        "comments": 8
+      },
+      "heat": 0.056,
+      "publishedAt": "2026-12-22T03:44:40.000Z"
+    },
+    {
+      "id": "v2ex:1266460",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "用 astra 做浏览器自动化真好呀，基本不出错",
+      "titleZh": "用 Astra 进行浏览器自动化操作体验稳健",
+      "why": "用户反馈Astra模型在自动化任务中表现出色，尤其在账号运营和批量处理任务上十分稳定。",
+      "url": "https://www.v2ex.com/t/1266460",
+      "link": "",
+      "metric": {
+        "comments": 7
+      },
+      "heat": 0.049,
+      "publishedAt": "2026-12-21T15:37:32.000Z"
     }
   ],
   "homeCount": 5
