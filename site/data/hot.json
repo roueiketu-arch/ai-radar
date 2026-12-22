@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:47:42.627Z",
+  "updatedAt": "2026-12-22T12:17:44.544Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 45
+      "count": 46
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://www.v2ex.com/t/1266501",
       "link": "",
       "metric": {
-        "comments": 290
+        "comments": 297
       },
       "heat": 1,
       "publishedAt": "2026-12-22T01:14:06.000Z"
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 3282,
-        "total": 7144
+        "total": 7223
       },
       "heat": 1,
-      "publishedAt": "2026-12-22T11:47:42.627Z"
+      "publishedAt": "2026-12-22T12:17:44.544Z"
     },
     {
       "id": "hf:paper:2612.34628",
@@ -63,28 +63,11 @@
       "url": "https://huggingface.co/papers/2612.34628",
       "link": "",
       "metric": {
-        "up": 91,
+        "up": 103,
         "comments": 3
       },
       "heat": 1,
       "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "id": "hn:50990681",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "OpenAI Voyager",
-      "titleZh": "OpenAI Voyager 发布",
-      "why": "大家在讨论 OpenAI Voyager 的最新发布及其功能特性。",
-      "url": "https://news.ycombinator.com/item?id=50990681",
-      "link": "https://openai.com/index/voyager/",
-      "metric": {
-        "up": 626,
-        "comments": 412
-      },
-      "heat": 0.793,
-      "publishedAt": "2026-12-21T13:58:01.000Z"
     },
     {
       "id": "hn:51000839",
@@ -97,11 +80,28 @@
       "url": "https://news.ycombinator.com/item?id=51000839",
       "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "metric": {
-        "up": 762,
-        "comments": 338
+        "up": 781,
+        "comments": 355
       },
-      "heat": 0.786,
+      "heat": 0.813,
       "publishedAt": "2026-12-22T02:18:16.000Z"
+    },
+    {
+      "id": "hn:50990681",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "OpenAI Voyager",
+      "titleZh": "OpenAI Voyager 发布",
+      "why": "大家在讨论 OpenAI Voyager 的最新发布及其功能特性。",
+      "url": "https://news.ycombinator.com/item?id=50990681",
+      "link": "https://openai.com/index/voyager/",
+      "metric": {
+        "up": 627,
+        "comments": 416
+      },
+      "heat": 0.796,
+      "publishedAt": "2026-12-21T13:58:01.000Z"
     },
     {
       "id": "hn:50996047",
@@ -114,10 +114,10 @@
       "url": "https://news.ycombinator.com/item?id=50996047",
       "link": "https://commontraces.org/",
       "metric": {
-        "up": 787,
+        "up": 807,
         "comments": 252
       },
-      "heat": 0.706,
+      "heat": 0.715,
       "publishedAt": "2026-12-21T19:52:37.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 2300,
-        "total": 7652
+        "total": 7690
       },
       "heat": 0.701,
-      "publishedAt": "2026-12-22T11:47:42.627Z"
+      "publishedAt": "2026-12-22T12:17:44.544Z"
     },
     {
       "id": "hn:51002442",
@@ -148,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=51002442",
       "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "metric": {
-        "up": 753,
-        "comments": 197
+        "up": 810,
+        "comments": 219
       },
-      "heat": 0.627,
+      "heat": 0.681,
       "publishedAt": "2026-12-22T06:05:14.000Z"
     },
     {
@@ -166,10 +166,44 @@
       "link": "",
       "metric": {
         "stars": 1932,
-        "total": 9793
+        "total": 9830
       },
       "heat": 0.589,
-      "publishedAt": "2026-12-22T11:47:42.627Z"
+      "publishedAt": "2026-12-22T12:17:44.544Z"
+    },
+    {
+      "id": "hn:51002896",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "titleZh": "Claude Code 的替代品有哪些？",
+      "why": "用户担忧模型安全限制变严，正在寻找更高效的自主编程工具。",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "link": "",
+      "metric": {
+        "up": 480,
+        "comments": 242
+      },
+      "heat": 0.526,
+      "publishedAt": "2026-12-22T07:21:28.000Z"
+    },
+    {
+      "id": "hn:51000756",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Kimi K3.2 Flash",
+      "titleZh": "月之暗面发布 Kimi K3.2 Flash 模型",
+      "why": "网友热议这款新模型的性能表现与成本优势。",
+      "url": "https://news.ycombinator.com/item?id=51000756",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "metric": {
+        "up": 680,
+        "comments": 132
+      },
+      "heat": 0.515,
+      "publishedAt": "2026-12-22T02:10:43.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -185,42 +219,8 @@
         "likes": 2297,
         "trend": 2014
       },
-      "heat": 0.553,
+      "heat": 0.489,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hn:51000756",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Kimi K3.2 Flash",
-      "titleZh": "月之暗面发布 Kimi K3.2 Flash 模型",
-      "why": "网友热议这款新模型的性能表现与成本优势。",
-      "url": "https://news.ycombinator.com/item?id=51000756",
-      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "metric": {
-        "up": 662,
-        "comments": 129
-      },
-      "heat": 0.503,
-      "publishedAt": "2026-12-22T02:10:43.000Z"
-    },
-    {
-      "id": "hn:51002896",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "titleZh": "Claude Code 的替代品有哪些？",
-      "why": "用户担忧模型安全限制变严，正在寻找更高效的自主编程工具。",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "link": "",
-      "metric": {
-        "up": 446,
-        "comments": 223
-      },
-      "heat": 0.488,
-      "publishedAt": "2026-12-22T07:21:28.000Z"
     },
     {
       "id": "v2ex:1266504",
@@ -233,9 +233,9 @@
       "url": "https://www.v2ex.com/t/1266504",
       "link": "",
       "metric": {
-        "comments": 122
+        "comments": 126
       },
-      "heat": 0.449,
+      "heat": 0.452,
       "publishedAt": "2026-12-22T01:18:55.000Z"
     },
     {
@@ -249,10 +249,10 @@
       "url": "https://news.ycombinator.com/item?id=51002983",
       "link": "",
       "metric": {
-        "up": 467,
-        "comments": 118
+        "up": 517,
+        "comments": 134
       },
-      "heat": 0.384,
+      "heat": 0.428,
       "publishedAt": "2026-12-22T07:34:38.000Z"
     },
     {
@@ -266,10 +266,10 @@
       "url": "https://news.ycombinator.com/item?id=51000903",
       "link": "",
       "metric": {
-        "up": 529,
-        "comments": 81
+        "up": 543,
+        "comments": 86
       },
-      "heat": 0.378,
+      "heat": 0.39,
       "publishedAt": "2026-12-22T02:25:42.000Z"
     },
     {
@@ -286,7 +286,7 @@
         "up": 357,
         "comments": 167
       },
-      "heat": 0.378,
+      "heat": 0.377,
       "publishedAt": "2026-12-21T13:56:21.000Z"
     },
     {
@@ -300,45 +300,11 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4615,
-        "trend": 1374
+        "likes": 4619,
+        "trend": 1363
       },
-      "heat": 0.377,
+      "heat": 0.331,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "hf:paper:2612.34071",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
-      "titleZh": "CoSiT 框架：提升机器人真实世界操作的模拟训练效率",
-      "why": "该框架通过结合物理保真度与逼真渲染，优化了机器人从模拟环境到真实世界的迁移。",
-      "url": "https://huggingface.co/papers/2612.34071",
-      "link": "",
-      "metric": {
-        "up": 33,
-        "comments": 1
-      },
-      "heat": 0.363,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
-      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 1392,
-        "trend": 1212
-      },
-      "heat": 0.333,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "hn:50994725",
@@ -358,6 +324,23 @@
       "publishedAt": "2026-12-21T18:40:23.000Z"
     },
     {
+      "id": "hf:paper:2612.34071",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+      "titleZh": "CoSiT 框架：提升机器人真实世界操作的模拟训练效率",
+      "why": "该框架通过结合物理保真度与逼真渲染，优化了机器人从模拟环境到真实世界的迁移。",
+      "url": "https://huggingface.co/papers/2612.34071",
+      "link": "",
+      "metric": {
+        "up": 33,
+        "comments": 1
+      },
+      "heat": 0.32,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
       "id": "github:nvidia/garak",
       "src": "github",
       "source": "GitHub 趋势",
@@ -369,27 +352,27 @@
       "link": "",
       "metric": {
         "stars": 1024,
-        "total": 12237
+        "total": 12250
       },
       "heat": 0.312,
-      "publishedAt": "2026-12-22T11:47:42.627Z"
+      "publishedAt": "2026-12-22T12:17:44.544Z"
     },
     {
-      "id": "hf:paper:2612.34550",
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Ichnia: From General to Medical Deep Research",
-      "titleZh": "Ichnia：从通用到医学领域的深度搜索 AI Agent",
-      "why": "研究提出了一系列针对通用及医学场景的深度搜索智能体，旨在辅助证据评估与报告生成。",
-      "url": "https://huggingface.co/papers/2612.34550",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
+      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "up": 26,
-        "comments": 1
+        "likes": 1396,
+        "trend": 1215
       },
-      "heat": 0.286,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
+      "heat": 0.295,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "github:mengto/skills",
@@ -403,10 +386,27 @@
       "link": "",
       "metric": {
         "stars": 918,
-        "total": 12850
+        "total": 12867
       },
       "heat": 0.28,
-      "publishedAt": "2026-12-22T11:47:42.627Z"
+      "publishedAt": "2026-12-22T12:17:44.544Z"
+    },
+    {
+      "id": "hf:paper:2612.34550",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Ichnia: From General to Medical Deep Research",
+      "titleZh": "Ichnia：从通用到医学领域的深度搜索 AI Agent",
+      "why": "研究提出了一系列针对通用及医学场景的深度搜索智能体，旨在辅助证据评估与报告生成。",
+      "url": "https://huggingface.co/papers/2612.34550",
+      "link": "",
+      "metric": {
+        "up": 27,
+        "comments": 1
+      },
+      "heat": 0.262,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "id": "github:hkuds/vibe-trading",
@@ -420,10 +420,10 @@
       "link": "",
       "metric": {
         "stars": 829,
-        "total": 42089
+        "total": 42104
       },
       "heat": 0.253,
-      "publishedAt": "2026-12-22T11:47:42.627Z"
+      "publishedAt": "2026-12-22T12:17:44.544Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -437,10 +437,10 @@
       "link": "",
       "metric": {
         "stars": 826,
-        "total": 53969
+        "total": 53986
       },
       "heat": 0.252,
-      "publishedAt": "2026-12-22T11:47:42.627Z"
+      "publishedAt": "2026-12-22T12:17:44.544Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -454,27 +454,27 @@
       "link": "",
       "metric": {
         "stars": 803,
-        "total": 12914
+        "total": 12921
       },
       "heat": 0.245,
-      "publishedAt": "2026-12-22T11:47:42.627Z"
+      "publishedAt": "2026-12-22T12:17:44.544Z"
     },
     {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "id": "hf:paper:2612.34577",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
-      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "kind": "paper",
+      "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+      "titleZh": "LLScenes：通过AI代理构建的3D场景数据集",
+      "why": "利用大模型代理从真实扫描数据中重构高保真3D场景，为物理仿真提供基础。",
+      "url": "https://huggingface.co/papers/2612.34577",
       "link": "",
       "metric": {
-        "likes": 11180,
-        "trend": 887
+        "up": 24,
+        "comments": 2
       },
-      "heat": 0.244,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
+      "heat": 0.233,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.35234",
@@ -487,10 +487,10 @@
       "url": "https://huggingface.co/papers/2612.35234",
       "link": "",
       "metric": {
-        "up": 21,
+        "up": 23,
         "comments": 2
       },
-      "heat": 0.231,
+      "heat": 0.223,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -507,25 +507,42 @@
         "up": 178,
         "comments": 113
       },
-      "heat": 0.221,
+      "heat": 0.22,
       "publishedAt": "2026-12-21T19:10:16.000Z"
     },
     {
-      "id": "hf:paper:2612.34577",
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "paper",
-      "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
-      "titleZh": "LLScenes：通过AI代理构建的3D场景数据集",
-      "why": "利用大模型代理从真实扫描数据中重构高保真3D场景，为物理仿真提供基础。",
-      "url": "https://huggingface.co/papers/2612.34577",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
+      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "up": 20,
-        "comments": 2
+        "likes": 11185,
+        "trend": 889
       },
-      "heat": 0.22,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
+      "heat": 0.216,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "github:deepseek-ai/3fs",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "deepseek-ai/3FS：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "titleZh": "DeepSeek 开源高性能 AI 分布式文件系统 3FS",
+      "why": "专为解决大规模 AI 训练和推理任务中的存储性能瓶颈。",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "link": "",
+      "metric": {
+        "stars": 568,
+        "total": 11910
+      },
+      "heat": 0.173,
+      "publishedAt": "2026-12-22T12:17:44.544Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -541,25 +558,8 @@
         "likes": 836,
         "trend": 636
       },
-      "heat": 0.175,
+      "heat": 0.154,
       "publishedAt": "2026-12-16T13:27:53.000Z"
-    },
-    {
-      "id": "github:deepseek-ai/3fs",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "deepseek-ai/3FS：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "titleZh": "DeepSeek 开源高性能 AI 分布式文件系统 3FS",
-      "why": "专为解决大规模 AI 训练和推理任务中的存储性能瓶颈。",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "link": "",
-      "metric": {
-        "stars": 568,
-        "total": 11895
-      },
-      "heat": 0.173,
-      "publishedAt": "2026-12-22T11:47:42.627Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -575,7 +575,7 @@
         "likes": 779,
         "trend": 631
       },
-      "heat": 0.173,
+      "heat": 0.153,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -589,28 +589,11 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 803,
+        "likes": 804,
         "trend": 602
       },
-      "heat": 0.165,
+      "heat": 0.146,
       "publishedAt": "2026-12-14T20:22:01.000Z"
-    },
-    {
-      "id": "hf:model:LoyalAI/loyal-6gb",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "LoyalAI/loyal-6gb（text-generation）",
-      "titleZh": "LoyalAI推出loyal-6gb文本生成模型",
-      "why": "该模型在Hugging Face上近期热度较高，被用户广泛用于文本生成任务。",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "link": "",
-      "metric": {
-        "likes": 777,
-        "trend": 550
-      },
-      "heat": 0.151,
-      "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
       "id": "v2ex:1266484",
@@ -623,27 +606,27 @@
       "url": "https://www.v2ex.com/t/1266484",
       "link": "",
       "metric": {
-        "comments": 43
+        "comments": 44
       },
       "heat": 0.141,
       "publishedAt": "2026-12-22T00:21:45.000Z"
     },
     {
-      "id": "hf:paper:2612.33947",
+      "id": "hf:model:LoyalAI/loyal-6gb",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "paper",
-      "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
-      "titleZh": "ProgramBench Pro：评估 AI 代理构建 GUI 应用的能力",
-      "why": "学术界新基准，用于衡量编程智能体从零构建真实 GUI 应用的实际能力。",
-      "url": "https://huggingface.co/papers/2612.33947",
+      "kind": "model",
+      "title": "LoyalAI/loyal-6gb（text-generation）",
+      "titleZh": "LoyalAI推出loyal-6gb文本生成模型",
+      "why": "该模型在Hugging Face上近期热度较高，被用户广泛用于文本生成任务。",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "up": 12,
-        "comments": 1
+        "likes": 779,
+        "trend": 552
       },
-      "heat": 0.132,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
+      "heat": 0.134,
+      "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -657,10 +640,27 @@
       "link": "",
       "metric": {
         "stars": 415,
-        "total": 166702
+        "total": 166720
       },
       "heat": 0.126,
-      "publishedAt": "2026-12-22T11:47:42.627Z"
+      "publishedAt": "2026-12-22T12:17:44.544Z"
+    },
+    {
+      "id": "hf:paper:2612.33947",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+      "titleZh": "ProgramBench Pro：评估 AI 代理构建 GUI 应用的能力",
+      "why": "学术界新基准，用于衡量编程智能体从零构建真实 GUI 应用的实际能力。",
+      "url": "https://huggingface.co/papers/2612.33947",
+      "link": "",
+      "metric": {
+        "up": 13,
+        "comments": 1
+      },
+      "heat": 0.126,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "id": "github:kalil0321/reverse-api-engineer",
@@ -674,10 +674,10 @@
       "link": "",
       "metric": {
         "stars": 341,
-        "total": 6948
+        "total": 6983
       },
       "heat": 0.104,
-      "publishedAt": "2026-12-22T11:47:42.627Z"
+      "publishedAt": "2026-12-22T12:17:44.544Z"
     },
     {
       "id": "github:1jehuang/jcode",
@@ -691,10 +691,10 @@
       "link": "",
       "metric": {
         "stars": 336,
-        "total": 23607
+        "total": 23609
       },
       "heat": 0.102,
-      "publishedAt": "2026-12-22T11:47:42.627Z"
+      "publishedAt": "2026-12-22T12:17:44.544Z"
     }
   ],
   "homeCount": 5
