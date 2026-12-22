@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T20:18:04.154Z",
+  "updatedAt": "2026-12-22T20:47:45.146Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 25
+      "count": 26
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 46
+      "count": 47
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51002442",
       "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "metric": {
-        "up": 1597,
-        "comments": 480
+        "up": 1615,
+        "comments": 487
       },
       "heat": 1,
       "publishedAt": "2026-12-22T06:05:14.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1266501",
       "link": "",
       "metric": {
-        "comments": 310
+        "comments": 311
       },
       "heat": 1,
       "publishedAt": "2026-12-22T01:14:06.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2494,
-        "total": 8280
+        "total": 8319
       },
       "heat": 1,
-      "publishedAt": "2026-12-22T20:18:04.154Z"
+      "publishedAt": "2026-12-22T20:47:45.146Z"
     },
     {
       "id": "hf:paper:2612.34628",
@@ -81,27 +81,10 @@
       "link": "",
       "metric": {
         "up": 173,
-        "comments": 5
+        "comments": 6
       },
       "heat": 1,
       "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51000839",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "titleZh": "DeepSeek价格战或促使Anthropic寻求监管干预",
-      "why": "业内讨论DeepSeek的低成本模型策略如何对竞争对手施加压力，进而引发对政府监管的关注。",
-      "url": "https://news.ycombinator.com/item?id=51000839",
-      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "metric": {
-        "up": 1169,
-        "comments": 606
-      },
-      "heat": 0.931,
-      "publishedAt": "2026-12-22T02:18:16.000Z"
     },
     {
       "id": "github:google/gnm",
@@ -115,10 +98,27 @@
       "link": "",
       "metric": {
         "stars": 2300,
-        "total": 8101
+        "total": 8110
       },
       "heat": 0.922,
-      "publishedAt": "2026-12-22T20:18:04.154Z"
+      "publishedAt": "2026-12-22T20:47:45.146Z"
+    },
+    {
+      "id": "hn:51000839",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "titleZh": "DeepSeek价格战或促使Anthropic寻求监管干预",
+      "why": "业内讨论DeepSeek的低成本模型策略如何对竞争对手施加压力，进而引发对政府监管的关注。",
+      "url": "https://news.ycombinator.com/item?id=51000839",
+      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "metric": {
+        "up": 1169,
+        "comments": 608
+      },
+      "heat": 0.921,
+      "publishedAt": "2026-12-22T02:18:16.000Z"
     },
     {
       "id": "hn:51002896",
@@ -131,10 +131,10 @@
       "url": "https://news.ycombinator.com/item?id=51002896",
       "link": "",
       "metric": {
-        "up": 1104,
-        "comments": 457
+        "up": 1130,
+        "comments": 467
       },
-      "heat": 0.789,
+      "heat": 0.797,
       "publishedAt": "2026-12-22T07:21:28.000Z"
     },
     {
@@ -149,10 +149,10 @@
       "link": "",
       "metric": {
         "stars": 1932,
-        "total": 10275
+        "total": 10294
       },
       "heat": 0.775,
-      "publishedAt": "2026-12-22T20:18:04.154Z"
+      "publishedAt": "2026-12-22T20:47:45.146Z"
     },
     {
       "id": "hn:51002983",
@@ -165,10 +165,10 @@
       "url": "https://news.ycombinator.com/item?id=51002983",
       "link": "",
       "metric": {
-        "up": 1235,
-        "comments": 338
+        "up": 1236,
+        "comments": 341
       },
-      "heat": 0.747,
+      "heat": 0.741,
       "publishedAt": "2026-12-22T07:34:38.000Z"
     },
     {
@@ -182,28 +182,11 @@
       "url": "https://news.ycombinator.com/item?id=51008586",
       "link": "https://mistral.ai/news/mistral-discovery/",
       "metric": {
-        "up": 914,
-        "comments": 185
+        "up": 965,
+        "comments": 198
       },
-      "heat": 0.502,
+      "heat": 0.526,
       "publishedAt": "2026-12-22T15:58:09.000Z"
-    },
-    {
-      "id": "hn:51000756",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Kimi K3.2 Flash",
-      "titleZh": "月之暗面发布 Kimi K3.2 Flash 模型",
-      "why": "网友热议这款新模型的性能表现与成本优势。",
-      "url": "https://news.ycombinator.com/item?id=51000756",
-      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "metric": {
-        "up": 875,
-        "comments": 172
-      },
-      "heat": 0.477,
-      "publishedAt": "2026-12-22T02:10:43.000Z"
     },
     {
       "id": "v2ex:1266504",
@@ -218,8 +201,42 @@
       "metric": {
         "comments": 140
       },
-      "heat": 0.477,
+      "heat": 0.475,
       "publishedAt": "2026-12-22T01:18:55.000Z"
+    },
+    {
+      "id": "hn:51000756",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Kimi K3.2 Flash",
+      "titleZh": "月之暗面发布 Kimi K3.2 Flash 模型",
+      "why": "网友热议这款新模型的性能表现与成本优势。",
+      "url": "https://news.ycombinator.com/item?id=51000756",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "metric": {
+        "up": 876,
+        "comments": 172
+      },
+      "heat": 0.471,
+      "publishedAt": "2026-12-22T02:10:43.000Z"
+    },
+    {
+      "id": "hn:51010756",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "titleZh": "开发者社区热议：是否应放弃使用 Claude？",
+      "why": "因不满 Anthropic 的相关政策，部分开发者正考虑在工作中弃用 Claude 并寻找替代方案。",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "link": "",
+      "metric": {
+        "up": 379,
+        "comments": 381
+      },
+      "heat": 0.441,
+      "publishedAt": "2026-12-22T18:13:58.000Z"
     },
     {
       "id": "hn:51000903",
@@ -232,10 +249,10 @@
       "url": "https://news.ycombinator.com/item?id=51000903",
       "link": "",
       "metric": {
-        "up": 829,
-        "comments": 126
+        "up": 830,
+        "comments": 127
       },
-      "heat": 0.423,
+      "heat": 0.419,
       "publishedAt": "2026-12-22T02:25:42.000Z"
     },
     {
@@ -250,10 +267,10 @@
       "link": "",
       "metric": {
         "stars": 1024,
-        "total": 12453
+        "total": 12460
       },
       "heat": 0.411,
-      "publishedAt": "2026-12-22T20:18:04.154Z"
+      "publishedAt": "2026-12-22T20:47:45.146Z"
     },
     {
       "id": "hn:51009951",
@@ -266,10 +283,10 @@
       "url": "https://news.ycombinator.com/item?id=51009951",
       "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
       "metric": {
-        "up": 484,
-        "comments": 229
+        "up": 514,
+        "comments": 239
       },
-      "heat": 0.368,
+      "heat": 0.383,
       "publishedAt": "2026-12-22T17:21:32.000Z"
     },
     {
@@ -284,27 +301,10 @@
       "link": "",
       "metric": {
         "stars": 918,
-        "total": 13072
+        "total": 13076
       },
       "heat": 0.368,
-      "publishedAt": "2026-12-22T20:18:04.154Z"
-    },
-    {
-      "id": "hn:51010756",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "titleZh": "开发者社区热议：是否应放弃使用 Claude？",
-      "why": "因不满 Anthropic 的相关政策，部分开发者正考虑在工作中弃用 Claude 并寻找替代方案。",
-      "url": "https://news.ycombinator.com/item?id=51010756",
-      "link": "",
-      "metric": {
-        "up": 317,
-        "comments": 298
-      },
-      "heat": 0.357,
-      "publishedAt": "2026-12-22T18:13:58.000Z"
+      "publishedAt": "2026-12-22T20:47:45.146Z"
     },
     {
       "id": "github:hkuds/vibe-trading",
@@ -318,10 +318,10 @@
       "link": "",
       "metric": {
         "stars": 829,
-        "total": 42328
+        "total": 42335
       },
       "heat": 0.332,
-      "publishedAt": "2026-12-22T20:18:04.154Z"
+      "publishedAt": "2026-12-22T20:47:45.146Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -335,10 +335,10 @@
       "link": "",
       "metric": {
         "stars": 803,
-        "total": 13147
+        "total": 13159
       },
       "heat": 0.322,
-      "publishedAt": "2026-12-22T20:18:04.154Z"
+      "publishedAt": "2026-12-22T20:47:45.146Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -351,8 +351,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2364,
-        "trend": 2070
+        "likes": 2367,
+        "trend": 2072
       },
       "heat": 0.299,
       "publishedAt": "2026-12-16T13:29:19.000Z"
@@ -386,10 +386,10 @@
       "link": "",
       "metric": {
         "stars": 568,
-        "total": 12066
+        "total": 12071
       },
       "heat": 0.228,
-      "publishedAt": "2026-12-22T20:18:04.154Z"
+      "publishedAt": "2026-12-22T20:47:45.146Z"
     },
     {
       "id": "hf:paper:2612.35234",
@@ -406,6 +406,23 @@
         "comments": 2
       },
       "heat": 0.225,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.34577",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+      "titleZh": "LLScenes：通过AI代理构建的3D场景数据集",
+      "why": "利用大模型代理从真实扫描数据中重构高保真3D场景，为物理仿真提供基础。",
+      "url": "https://huggingface.co/papers/2612.34577",
+      "link": "",
+      "metric": {
+        "up": 37,
+        "comments": 2
+      },
+      "heat": 0.214,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -426,23 +443,6 @@
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
-      "id": "hf:paper:2612.34577",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
-      "titleZh": "LLScenes：通过AI代理构建的3D场景数据集",
-      "why": "利用大模型代理从真实扫描数据中重构高保真3D场景，为物理仿真提供基础。",
-      "url": "https://huggingface.co/papers/2612.34577",
-      "link": "",
-      "metric": {
-        "up": 35,
-        "comments": 2
-      },
-      "heat": 0.202,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
       "id": "github:kalil0321/reverse-api-engineer",
       "src": "github",
       "source": "GitHub 趋势",
@@ -454,10 +454,10 @@
       "link": "",
       "metric": {
         "stars": 457,
-        "total": 7559
+        "total": 7580
       },
       "heat": 0.183,
-      "publishedAt": "2026-12-22T20:18:04.154Z"
+      "publishedAt": "2026-12-22T20:47:45.146Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -470,8 +470,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1451,
-        "trend": 1263
+        "likes": 1455,
+        "trend": 1264
       },
       "heat": 0.183,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -487,10 +487,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4668,
-        "trend": 1231
+        "likes": 4672,
+        "trend": 1221
       },
-      "heat": 0.178,
+      "heat": 0.176,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -505,10 +505,10 @@
       "link": "",
       "metric": {
         "stars": 415,
-        "total": 167135
+        "total": 167149
       },
       "heat": 0.166,
-      "publishedAt": "2026-12-22T20:18:04.154Z"
+      "publishedAt": "2026-12-22T20:47:45.146Z"
     },
     {
       "id": "hn:51010508",
@@ -521,10 +521,10 @@
       "url": "https://news.ycombinator.com/item?id=51010508",
       "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
       "metric": {
-        "up": 217,
-        "comments": 81
+        "up": 222,
+        "comments": 87
       },
-      "heat": 0.148,
+      "heat": 0.153,
       "publishedAt": "2026-12-22T17:56:45.000Z"
     },
     {
@@ -540,7 +540,7 @@
       "metric": {
         "comments": 47
       },
-      "heat": 0.145,
+      "heat": 0.144,
       "publishedAt": "2026-12-22T00:21:45.000Z"
     },
     {
@@ -555,10 +555,10 @@
       "link": "",
       "metric": {
         "stars": 336,
-        "total": 23700
+        "total": 23701
       },
       "heat": 0.135,
-      "publishedAt": "2026-12-22T20:18:04.154Z"
+      "publishedAt": "2026-12-22T20:47:45.146Z"
     },
     {
       "id": "hf:paper:2612.35428",
@@ -588,7 +588,7 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11257,
+        "likes": 11264,
         "trend": 872
       },
       "heat": 0.126,
@@ -606,10 +606,10 @@
       "link": "",
       "metric": {
         "stars": 310,
-        "total": 128471
+        "total": 128478
       },
       "heat": 0.124,
-      "publishedAt": "2026-12-22T20:18:04.154Z"
+      "publishedAt": "2026-12-22T20:47:45.146Z"
     },
     {
       "id": "hn:51008187",
@@ -622,10 +622,10 @@
       "url": "https://news.ycombinator.com/item?id=51008187",
       "link": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
       "metric": {
-        "up": 76,
+        "up": 77,
         "comments": 99
       },
-      "heat": 0.107,
+      "heat": 0.106,
       "publishedAt": "2026-12-22T15:33:22.000Z"
     },
     {
@@ -639,8 +639,8 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 819,
-        "trend": 665
+        "likes": 824,
+        "trend": 666
       },
       "heat": 0.096,
       "publishedAt": "2026-12-18T05:31:50.000Z"
@@ -656,7 +656,7 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 851,
+        "likes": 856,
         "trend": 648
       },
       "heat": 0.094,
@@ -690,8 +690,8 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 828,
-        "trend": 623
+        "likes": 830,
+        "trend": 625
       },
       "heat": 0.09,
       "publishedAt": "2026-12-14T20:22:01.000Z"
