@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T21:18:03.474Z",
+  "updatedAt": "2026-12-22T21:47:44.176Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 27
+      "count": 28
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51002442",
       "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "metric": {
-        "up": 1630,
-        "comments": 491
+        "up": 1650,
+        "comments": 500
       },
       "heat": 1,
       "publishedAt": "2026-12-22T06:05:14.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2494,
-        "total": 8378
+        "total": 8450
       },
       "heat": 1,
-      "publishedAt": "2026-12-22T21:18:03.474Z"
+      "publishedAt": "2026-12-22T21:47:44.176Z"
     },
     {
       "id": "hf:paper:2612.34628",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/papers/2612.34628",
       "link": "",
       "metric": {
-        "up": 173,
-        "comments": 6
+        "up": 174,
+        "comments": 7
       },
       "heat": 1,
       "publishedAt": "2026-12-20T19:00:00.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 2300,
-        "total": 8115
+        "total": 8133
       },
       "heat": 0.922,
-      "publishedAt": "2026-12-22T21:18:03.474Z"
+      "publishedAt": "2026-12-22T21:47:44.176Z"
     },
     {
       "id": "hn:51000839",
@@ -114,10 +114,10 @@
       "url": "https://news.ycombinator.com/item?id=51000839",
       "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "metric": {
-        "up": 1171,
-        "comments": 610
+        "up": 1172,
+        "comments": 617
       },
-      "heat": 0.915,
+      "heat": 0.908,
       "publishedAt": "2026-12-22T02:18:16.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "url": "https://news.ycombinator.com/item?id=51002896",
       "link": "",
       "metric": {
-        "up": 1160,
-        "comments": 477
+        "up": 1190,
+        "comments": 487
       },
-      "heat": 0.809,
+      "heat": 0.817,
       "publishedAt": "2026-12-22T07:21:28.000Z"
     },
     {
@@ -149,10 +149,10 @@
       "link": "",
       "metric": {
         "stars": 1932,
-        "total": 10316
+        "total": 10337
       },
       "heat": 0.775,
-      "publishedAt": "2026-12-22T21:18:03.474Z"
+      "publishedAt": "2026-12-22T21:47:44.176Z"
     },
     {
       "id": "hn:51002983",
@@ -166,9 +166,9 @@
       "link": "",
       "metric": {
         "up": 1238,
-        "comments": 343
+        "comments": 345
       },
-      "heat": 0.737,
+      "heat": 0.728,
       "publishedAt": "2026-12-22T07:34:38.000Z"
     },
     {
@@ -182,11 +182,28 @@
       "url": "https://news.ycombinator.com/item?id=51008586",
       "link": "https://mistral.ai/news/mistral-discovery/",
       "metric": {
-        "up": 1018,
-        "comments": 214
+        "up": 1073,
+        "comments": 218
       },
-      "heat": 0.554,
+      "heat": 0.569,
       "publishedAt": "2026-12-22T15:58:09.000Z"
+    },
+    {
+      "id": "hn:51010756",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "titleZh": "开发者社区热议：是否应放弃使用 Claude？",
+      "why": "因不满 Anthropic 的相关政策，部分开发者正考虑在工作中弃用 Claude 并寻找替代方案。",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "link": "",
+      "metric": {
+        "up": 433,
+        "comments": 440
+      },
+      "heat": 0.495,
+      "publishedAt": "2026-12-22T18:13:58.000Z"
     },
     {
       "id": "v2ex:1266504",
@@ -205,23 +222,6 @@
       "publishedAt": "2026-12-22T01:18:55.000Z"
     },
     {
-      "id": "hn:51010756",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "titleZh": "开发者社区热议：是否应放弃使用 Claude？",
-      "why": "因不满 Anthropic 的相关政策，部分开发者正考虑在工作中弃用 Claude 并寻找替代方案。",
-      "url": "https://news.ycombinator.com/item?id=51010756",
-      "link": "",
-      "metric": {
-        "up": 407,
-        "comments": 409
-      },
-      "heat": 0.469,
-      "publishedAt": "2026-12-22T18:13:58.000Z"
-    },
-    {
       "id": "hn:51000756",
       "src": "hn",
       "source": "Hacker News",
@@ -235,8 +235,25 @@
         "up": 876,
         "comments": 172
       },
-      "heat": 0.467,
+      "heat": 0.46,
       "publishedAt": "2026-12-22T02:10:43.000Z"
+    },
+    {
+      "id": "github:nvidia/garak",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NVIDIA/garak：the LLM vulnerability scanner",
+      "titleZh": "NVIDIA 开源大模型漏洞扫描工具 garak",
+      "why": "用于检测 LLM 安全风险，帮助开发者评估模型鲁棒性。",
+      "url": "https://github.com/NVIDIA/garak",
+      "link": "",
+      "metric": {
+        "stars": 1024,
+        "total": 12481
+      },
+      "heat": 0.411,
+      "publishedAt": "2026-12-22T21:47:44.176Z"
     },
     {
       "id": "hn:51000903",
@@ -252,25 +269,8 @@
         "up": 830,
         "comments": 127
       },
-      "heat": 0.415,
+      "heat": 0.409,
       "publishedAt": "2026-12-22T02:25:42.000Z"
-    },
-    {
-      "id": "github:nvidia/garak",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NVIDIA/garak：the LLM vulnerability scanner",
-      "titleZh": "NVIDIA 开源大模型漏洞扫描工具 garak",
-      "why": "用于检测 LLM 安全风险，帮助开发者评估模型鲁棒性。",
-      "url": "https://github.com/NVIDIA/garak",
-      "link": "",
-      "metric": {
-        "stars": 1024,
-        "total": 12468
-      },
-      "heat": 0.411,
-      "publishedAt": "2026-12-22T21:18:03.474Z"
     },
     {
       "id": "hn:51009951",
@@ -283,10 +283,10 @@
       "url": "https://news.ycombinator.com/item?id=51009951",
       "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
       "metric": {
-        "up": 542,
-        "comments": 249
+        "up": 563,
+        "comments": 252
       },
-      "heat": 0.398,
+      "heat": 0.403,
       "publishedAt": "2026-12-22T17:21:32.000Z"
     },
     {
@@ -301,10 +301,10 @@
       "link": "",
       "metric": {
         "stars": 918,
-        "total": 13086
+        "total": 13095
       },
       "heat": 0.368,
-      "publishedAt": "2026-12-22T21:18:03.474Z"
+      "publishedAt": "2026-12-22T21:47:44.176Z"
     },
     {
       "id": "github:hkuds/vibe-trading",
@@ -318,10 +318,10 @@
       "link": "",
       "metric": {
         "stars": 829,
-        "total": 42342
+        "total": 42353
       },
       "heat": 0.332,
-      "publishedAt": "2026-12-22T21:18:03.474Z"
+      "publishedAt": "2026-12-22T21:47:44.176Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -335,10 +335,10 @@
       "link": "",
       "metric": {
         "stars": 803,
-        "total": 13171
+        "total": 13190
       },
       "heat": 0.322,
-      "publishedAt": "2026-12-22T21:18:03.474Z"
+      "publishedAt": "2026-12-22T21:47:44.176Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -351,10 +351,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2370,
-        "trend": 2074
+        "likes": 2374,
+        "trend": 2078
       },
-      "heat": 0.3,
+      "heat": 0.299,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -371,7 +371,7 @@
         "up": 44,
         "comments": 1
       },
-      "heat": 0.254,
+      "heat": 0.253,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -386,10 +386,10 @@
       "link": "",
       "metric": {
         "stars": 568,
-        "total": 12073
+        "total": 12083
       },
       "heat": 0.228,
-      "publishedAt": "2026-12-22T21:18:03.474Z"
+      "publishedAt": "2026-12-22T21:47:44.176Z"
     },
     {
       "id": "hf:paper:2612.35234",
@@ -405,7 +405,7 @@
         "up": 39,
         "comments": 2
       },
-      "heat": 0.225,
+      "heat": 0.224,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -419,10 +419,10 @@
       "url": "https://huggingface.co/papers/2612.34577",
       "link": "",
       "metric": {
-        "up": 37,
+        "up": 39,
         "comments": 2
       },
-      "heat": 0.214,
+      "heat": 0.224,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -439,7 +439,7 @@
         "up": 36,
         "comments": 1
       },
-      "heat": 0.208,
+      "heat": 0.207,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -454,10 +454,10 @@
       "link": "",
       "metric": {
         "stars": 457,
-        "total": 7606
+        "total": 7639
       },
       "heat": 0.183,
-      "publishedAt": "2026-12-22T21:18:03.474Z"
+      "publishedAt": "2026-12-22T21:47:44.176Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -470,8 +470,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1461,
-        "trend": 1268
+        "likes": 1466,
+        "trend": 1272
       },
       "heat": 0.183,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -487,10 +487,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4674,
-        "trend": 1210
+        "likes": 4677,
+        "trend": 1209
       },
-      "heat": 0.175,
+      "heat": 0.174,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -505,10 +505,10 @@
       "link": "",
       "metric": {
         "stars": 415,
-        "total": 167172
+        "total": 167198
       },
       "heat": 0.166,
-      "publishedAt": "2026-12-22T21:18:03.474Z"
+      "publishedAt": "2026-12-22T21:47:44.176Z"
     },
     {
       "id": "hn:51010508",
@@ -521,8 +521,8 @@
       "url": "https://news.ycombinator.com/item?id=51010508",
       "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
       "metric": {
-        "up": 227,
-        "comments": 90
+        "up": 229,
+        "comments": 92
       },
       "heat": 0.156,
       "publishedAt": "2026-12-22T17:56:45.000Z"
@@ -544,6 +544,23 @@
       "publishedAt": "2026-12-22T00:21:45.000Z"
     },
     {
+      "id": "hn:51010557",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "titleZh": "Anthropic 正在面临严重的信任危机",
+      "why": "用户讨论 Anthropic 在扩张中逐渐偏离其最初的愿景，引发对该品牌信任度的争议。",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "link": "",
+      "metric": {
+        "up": 181,
+        "comments": 89
+      },
+      "heat": 0.135,
+      "publishedAt": "2026-12-22T18:00:00.000Z"
+    },
+    {
       "id": "github:1jehuang/jcode",
       "src": "github",
       "source": "GitHub 趋势",
@@ -555,10 +572,10 @@
       "link": "",
       "metric": {
         "stars": 336,
-        "total": 23704
+        "total": 23711
       },
       "heat": 0.135,
-      "publishedAt": "2026-12-22T21:18:03.474Z"
+      "publishedAt": "2026-12-22T21:47:44.176Z"
     },
     {
       "id": "hf:paper:2612.35428",
@@ -574,7 +591,7 @@
         "up": 22,
         "comments": 3
       },
-      "heat": 0.127,
+      "heat": 0.126,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -588,10 +605,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11270,
-        "trend": 871
+        "likes": 11275,
+        "trend": 868
       },
-      "heat": 0.126,
+      "heat": 0.125,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -606,27 +623,10 @@
       "link": "",
       "metric": {
         "stars": 310,
-        "total": 128481
+        "total": 128485
       },
       "heat": 0.124,
-      "publishedAt": "2026-12-22T21:18:03.474Z"
-    },
-    {
-      "id": "hn:51010557",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic is speedrunning the \"trust\" problem",
-      "titleZh": "Anthropic 正在面临严重的信任危机",
-      "why": "用户讨论 Anthropic 在扩张中逐渐偏离其最初的愿景，引发对该品牌信任度的争议。",
-      "url": "https://news.ycombinator.com/item?id=51010557",
-      "link": "",
-      "metric": {
-        "up": 153,
-        "comments": 72
-      },
-      "heat": 0.114,
-      "publishedAt": "2026-12-22T18:00:00.000Z"
+      "publishedAt": "2026-12-22T21:47:44.176Z"
     },
     {
       "id": "hn:51008187",
@@ -640,7 +640,7 @@
       "link": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
       "metric": {
         "up": 78,
-        "comments": 99
+        "comments": 102
       },
       "heat": 0.106,
       "publishedAt": "2026-12-22T15:33:22.000Z"
@@ -656,7 +656,7 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 827,
+        "likes": 829,
         "trend": 666
       },
       "heat": 0.096,
@@ -676,7 +676,7 @@
         "likes": 860,
         "trend": 648
       },
-      "heat": 0.094,
+      "heat": 0.093,
       "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
