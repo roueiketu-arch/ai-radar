@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T15:17:42.556Z",
+  "updatedAt": "2026-12-23T15:47:44.158Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 34
+      "count": 32
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 64
+      "count": 65
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51008586",
       "link": "https://mistral.ai/news/mistral-discovery/",
       "metric": {
-        "up": 1538,
-        "comments": 314
+        "up": 1539,
+        "comments": 315
       },
       "heat": 1,
       "publishedAt": "2026-12-22T15:58:09.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2976,
-        "total": 10466
+        "total": 10512
       },
       "heat": 1,
-      "publishedAt": "2026-12-23T15:17:42.556Z"
+      "publishedAt": "2026-12-23T15:47:44.158Z"
     },
     {
       "id": "hf:paper:2612.36899",
@@ -64,11 +64,28 @@
       "url": "https://huggingface.co/papers/2612.36899",
       "link": "",
       "metric": {
-        "up": 90,
+        "up": 91,
         "comments": 1
       },
       "heat": 1,
       "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51019938",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "titleZh": "Claude 限制增加引发开发者不满，正转向开源模型",
+      "why": "开发者抱怨 Claude 安全限制过于严苛，导致正常开发工作受阻，引发对使用开源模型的关注。",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "link": "",
+      "metric": {
+        "up": 1086,
+        "comments": 427
+      },
+      "heat": 0.894,
+      "publishedAt": "2026-12-23T08:07:08.000Z"
     },
     {
       "id": "hf:paper:2612.35593",
@@ -84,7 +101,7 @@
         "up": 80,
         "comments": 3
       },
-      "heat": 0.889,
+      "heat": 0.879,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -101,25 +118,8 @@
         "up": 74,
         "comments": 1
       },
-      "heat": 0.822,
+      "heat": 0.813,
       "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51019938",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "titleZh": "Claude 限制增加引发开发者不满，正转向开源模型",
-      "why": "开发者抱怨 Claude 安全限制过于严苛，导致正常开发工作受阻，引发对使用开源模型的关注。",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "link": "",
-      "metric": {
-        "up": 996,
-        "comments": 385
-      },
-      "heat": 0.815,
-      "publishedAt": "2026-12-23T08:07:08.000Z"
     },
     {
       "id": "hn:51010756",
@@ -132,10 +132,10 @@
       "url": "https://news.ycombinator.com/item?id=51010756",
       "link": "",
       "metric": {
-        "up": 514,
-        "comments": 521
+        "up": 515,
+        "comments": 523
       },
-      "heat": 0.718,
+      "heat": 0.72,
       "publishedAt": "2026-12-22T18:13:58.000Z"
     },
     {
@@ -149,10 +149,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2475,
-        "trend": 2151
+        "likes": 2478,
+        "trend": 2153
       },
-      "heat": 0.598,
+      "heat": 0.591,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -167,27 +167,10 @@
       "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
       "metric": {
         "up": 654,
-        "comments": 275
+        "comments": 276
       },
       "heat": 0.556,
       "publishedAt": "2026-12-22T17:21:32.000Z"
-    },
-    {
-      "id": "github:leonxlnx/cinetic",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Leonxlnx/cinetic：Cinematic launch films and motion design from code, directed by your coding agent.",
-      "titleZh": "Cinetic：由 AI Agent 驱动的代码生成电影感视频工具",
-      "why": "该工具能通过代码编写实现电影级的发布视频与动效设计。",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "link": "",
-      "metric": {
-        "stars": 1287,
-        "total": 11214
-      },
-      "heat": 0.432,
-      "publishedAt": "2026-12-23T15:17:42.556Z"
     },
     {
       "id": "hn:51012173",
@@ -201,10 +184,27 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "metric": {
         "up": 462,
-        "comments": 234
+        "comments": 237
       },
-      "heat": 0.429,
+      "heat": 0.432,
       "publishedAt": "2026-12-22T19:47:35.000Z"
+    },
+    {
+      "id": "github:leonxlnx/cinetic",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Leonxlnx/cinetic：Cinematic launch films and motion design from code, directed by your coding agent.",
+      "titleZh": "Cinetic：由 AI Agent 驱动的代码生成电影感视频工具",
+      "why": "该工具能通过代码编写实现电影级的发布视频与动效设计。",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "link": "",
+      "metric": {
+        "stars": 1287,
+        "total": 11240
+      },
+      "heat": 0.432,
+      "publishedAt": "2026-12-23T15:47:44.158Z"
     },
     {
       "id": "hn:51011848",
@@ -217,10 +217,10 @@
       "url": "https://news.ycombinator.com/item?id=51011848",
       "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
       "metric": {
-        "up": 466,
-        "comments": 230
+        "up": 468,
+        "comments": 233
       },
-      "heat": 0.428,
+      "heat": 0.431,
       "publishedAt": "2026-12-22T19:28:08.000Z"
     },
     {
@@ -235,10 +235,10 @@
       "link": "",
       "metric": {
         "stars": 1255,
-        "total": 168117
+        "total": 168145
       },
       "heat": 0.422,
-      "publishedAt": "2026-12-23T15:17:42.556Z"
+      "publishedAt": "2026-12-23T15:47:44.158Z"
     },
     {
       "id": "hn:51016411",
@@ -251,10 +251,10 @@
       "url": "https://news.ycombinator.com/item?id=51016411",
       "link": "",
       "metric": {
-        "up": 688,
-        "comments": 78
+        "up": 701,
+        "comments": 83
       },
-      "heat": 0.39,
+      "heat": 0.4,
       "publishedAt": "2026-12-23T00:28:03.000Z"
     },
     {
@@ -271,7 +271,24 @@
         "up": 35,
         "comments": 1
       },
-      "heat": 0.389,
+      "heat": 0.385,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.36998",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Looping Can Improve LLM Self-Assessment",
+      "titleZh": "研究发现：循环迭代机制可提升LLM自我评估准确性",
+      "why": "研究指出通过循环计算增加推理深度，无需额外生成中间Token即可优化模型的自我评估能力。",
+      "url": "https://huggingface.co/papers/2612.36998",
+      "link": "",
+      "metric": {
+        "up": 34,
+        "comments": 1
+      },
+      "heat": 0.374,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -288,8 +305,25 @@
         "likes": 1589,
         "trend": 1358
       },
-      "heat": 0.377,
+      "heat": 0.373,
       "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
+      "id": "hn:51020354",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "titleZh": "AI 成为操作系统：安全机制会导向反乌托邦吗？",
+      "why": "网友探讨 AI 是否将全面取代传统应用界面，并对未来 AI 安全监管引发的社会后果提出质疑。",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "link": "",
+      "metric": {
+        "up": 336,
+        "comments": 234
+      },
+      "heat": 0.371,
+      "publishedAt": "2026-12-23T08:57:45.000Z"
     },
     {
       "id": "hf:paper:2612.35410",
@@ -305,25 +339,8 @@
         "up": 33,
         "comments": 2
       },
-      "heat": 0.367,
+      "heat": 0.363,
       "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.36998",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Looping Can Improve LLM Self-Assessment",
-      "titleZh": "研究发现：循环迭代机制可提升LLM自我评估准确性",
-      "why": "研究指出通过循环计算增加推理深度，无需额外生成中间Token即可优化模型的自我评估能力。",
-      "url": "https://huggingface.co/papers/2612.36998",
-      "link": "",
-      "metric": {
-        "up": 33,
-        "comments": 1
-      },
-      "heat": 0.367,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "github:google/gnm",
@@ -337,27 +354,10 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 8799
+        "total": 8812
       },
       "heat": 0.356,
-      "publishedAt": "2026-12-23T15:17:42.556Z"
-    },
-    {
-      "id": "hn:51020354",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "titleZh": "AI 成为操作系统：安全机制会导向反乌托邦吗？",
-      "why": "网友探讨 AI 是否将全面取代传统应用界面，并对未来 AI 安全监管引发的社会后果提出质疑。",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "link": "",
-      "metric": {
-        "up": 307,
-        "comments": 215
-      },
-      "heat": 0.34,
-      "publishedAt": "2026-12-23T08:57:45.000Z"
+      "publishedAt": "2026-12-23T15:47:44.158Z"
     },
     {
       "id": "hn:51010557",
@@ -371,9 +371,9 @@
       "link": "",
       "metric": {
         "up": 333,
-        "comments": 176
+        "comments": 177
       },
-      "heat": 0.316,
+      "heat": 0.317,
       "publishedAt": "2026-12-22T18:00:00.000Z"
     },
     {
@@ -387,11 +387,28 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4793,
-        "trend": 1073
+        "likes": 4798,
+        "trend": 1070
       },
-      "heat": 0.298,
+      "heat": 0.294,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "hf:paper:2612.37602",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+      "titleZh": "AlienLab：让AI通过虚拟实验探索科学规律",
+      "why": "研究者推出AlienLab基准，旨在评估AI智能体在虚拟实验室中独立发现科学定律的能力。",
+      "url": "https://huggingface.co/papers/2612.37602",
+      "link": "",
+      "metric": {
+        "up": 26,
+        "comments": 1
+      },
+      "heat": 0.286,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hn:51014479",
@@ -405,7 +422,7 @@
       "link": "https://mistral.ai/pricing/",
       "metric": {
         "up": 390,
-        "comments": 110
+        "comments": 111
       },
       "heat": 0.282,
       "publishedAt": "2026-12-22T22:02:33.000Z"
@@ -424,7 +441,7 @@
         "up": 25,
         "comments": 1
       },
-      "heat": 0.278,
+      "heat": 0.275,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -456,44 +473,10 @@
       "link": "",
       "metric": {
         "stars": 744,
-        "total": 42921
+        "total": 42929
       },
       "heat": 0.25,
-      "publishedAt": "2026-12-23T15:17:42.556Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
-      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 11390,
-        "trend": 845
-      },
-      "heat": 0.235,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hf:paper:2612.37602",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
-      "titleZh": "AlienLab：让AI通过虚拟实验探索科学规律",
-      "why": "研究者推出AlienLab基准，旨在评估AI智能体在虚拟实验室中独立发现科学定律的能力。",
-      "url": "https://huggingface.co/papers/2612.37602",
-      "link": "",
-      "metric": {
-        "up": 21,
-        "comments": 1
-      },
-      "heat": 0.233,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
+      "publishedAt": "2026-12-23T15:47:44.158Z"
     },
     {
       "id": "hn:51019176",
@@ -506,11 +489,28 @@
       "url": "https://news.ycombinator.com/item?id=51019176",
       "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
       "metric": {
-        "up": 305,
-        "comments": 96
+        "up": 322,
+        "comments": 99
       },
-      "heat": 0.229,
+      "heat": 0.24,
       "publishedAt": "2026-12-23T06:27:34.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
+      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 11394,
+        "trend": 842
+      },
+      "heat": 0.231,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -524,10 +524,10 @@
       "link": "",
       "metric": {
         "stars": 648,
-        "total": 13635
+        "total": 13645
       },
       "heat": 0.218,
-      "publishedAt": "2026-12-23T15:17:42.556Z"
+      "publishedAt": "2026-12-23T15:47:44.158Z"
     },
     {
       "id": "hn:51019266",
@@ -540,7 +540,7 @@
       "url": "https://news.ycombinator.com/item?id=51019266",
       "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "metric": {
-        "up": 168,
+        "up": 169,
         "comments": 136
       },
       "heat": 0.203,
@@ -560,7 +560,7 @@
         "up": 18,
         "comments": 1
       },
-      "heat": 0.2,
+      "heat": 0.198,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -581,6 +581,23 @@
       "publishedAt": "2026-12-22T17:56:45.000Z"
     },
     {
+      "id": "github:mengto/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "MengTo/Skills：Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "titleZh": "面向设计师的 AI 编程代理技能库",
+      "why": "帮助开发者更好地利用 Cursor 等工具进行应用与游戏开发。",
+      "url": "https://github.com/MengTo/Skills",
+      "link": "",
+      "metric": {
+        "stars": 571,
+        "total": 13512
+      },
+      "heat": 0.192,
+      "publishedAt": "2026-12-23T15:47:44.158Z"
+    },
+    {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "src": "hf",
       "source": "Hugging Face",
@@ -594,25 +611,25 @@
         "likes": 884,
         "trend": 697
       },
-      "heat": 0.194,
+      "heat": 0.191,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
-      "id": "github:mengto/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "MengTo/Skills：Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "titleZh": "面向设计师的 AI 编程代理技能库",
-      "why": "帮助开发者更好地利用 Cursor 等工具进行应用与游戏开发。",
-      "url": "https://github.com/MengTo/Skills",
-      "link": "",
+      "id": "hn:51022760",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Great AI Freakout Is Coming",
+      "titleZh": "深度解读：AI 带来的技术焦虑与社会变革",
+      "why": "文章探讨了 AI 快速发展对社会带来的广泛影响与潜在冲突，引发了社区对行业未来的热议。",
+      "url": "https://news.ycombinator.com/item?id=51022760",
+      "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
       "metric": {
-        "stars": 571,
-        "total": 13496
+        "up": 99,
+        "comments": 156
       },
-      "heat": 0.192,
-      "publishedAt": "2026-12-23T15:17:42.556Z"
+      "heat": 0.189,
+      "publishedAt": "2026-12-23T13:24:42.000Z"
     },
     {
       "id": "hf:paper:2612.36757",
@@ -628,7 +645,7 @@
         "up": 17,
         "comments": 1
       },
-      "heat": 0.189,
+      "heat": 0.187,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -643,10 +660,10 @@
       "link": "",
       "metric": {
         "stars": 539,
-        "total": 54595
+        "total": 54604
       },
       "heat": 0.181,
-      "publishedAt": "2026-12-23T15:17:42.556Z"
+      "publishedAt": "2026-12-23T15:47:44.158Z"
     },
     {
       "id": "github:earendil-works/pi",
@@ -660,10 +677,10 @@
       "link": "",
       "metric": {
         "stars": 534,
-        "total": 128840
+        "total": 128851
       },
       "heat": 0.179,
-      "publishedAt": "2026-12-23T15:17:42.556Z"
+      "publishedAt": "2026-12-23T15:47:44.158Z"
     },
     {
       "id": "github:nvidia/garak",
@@ -677,27 +694,10 @@
       "link": "",
       "metric": {
         "stars": 508,
-        "total": 12802
+        "total": 12814
       },
       "heat": 0.171,
-      "publishedAt": "2026-12-23T15:17:42.556Z"
-    },
-    {
-      "id": "github:jakubantalik/transitions.dev",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Jakubantalik/transitions.dev：UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-      "titleZh": "Transitions.dev：专为 UI 动效设计的 AI 辅助库",
-      "why": "内置 40 余种精心制作的转场效果，旨在为 UI 开发工作流提供动效代理支持。",
-      "url": "https://github.com/Jakubantalik/transitions.dev",
-      "link": "",
-      "metric": {
-        "stars": 495,
-        "total": 7767
-      },
-      "heat": 0.166,
-      "publishedAt": "2026-12-23T15:17:42.556Z"
+      "publishedAt": "2026-12-23T15:47:44.158Z"
     }
   ],
   "homeCount": 5
