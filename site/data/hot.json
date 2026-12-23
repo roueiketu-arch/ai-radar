@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:11:01.943Z",
+  "updatedAt": "2026-12-23T09:17:44.368Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 2518,
-        "total": 9795
+        "total": 9815
       },
       "heat": 1,
-      "publishedAt": "2026-12-23T09:11:01.943Z"
+      "publishedAt": "2026-12-23T09:17:44.368Z"
     },
     {
       "id": "hf:paper:2612.36899",
@@ -65,27 +65,10 @@
       "link": "",
       "metric": {
         "stars": 2312,
-        "total": 8599
+        "total": 8606
       },
       "heat": 0.918,
-      "publishedAt": "2026-12-23T09:11:01.943Z"
-    },
-    {
-      "id": "hn:51008586",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "titleZh": "Mistral Discovery：为科研人员打造的边缘 AI 工具",
-      "why": "该项目旨在将前沿 AI 模型能力带给科研人员，助力科学探索。",
-      "url": "https://news.ycombinator.com/item?id=51008586",
-      "link": "https://mistral.ai/news/mistral-discovery/",
-      "metric": {
-        "up": 1485,
-        "comments": 305
-      },
-      "heat": 0.868,
-      "publishedAt": "2026-12-22T15:58:09.000Z"
+      "publishedAt": "2026-12-23T09:17:44.368Z"
     },
     {
       "id": "hf:paper:2612.35514",
@@ -98,11 +81,28 @@
       "url": "https://huggingface.co/papers/2612.35514",
       "link": "",
       "metric": {
-        "up": 65,
+        "up": 69,
         "comments": 1
       },
-      "heat": 0.823,
+      "heat": 0.873,
       "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51008586",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "titleZh": "Mistral Discovery：为科研人员打造的边缘 AI 工具",
+      "why": "该项目旨在将前沿 AI 模型能力带给科研人员，助力科学探索。",
+      "url": "https://news.ycombinator.com/item?id=51008586",
+      "link": "https://mistral.ai/news/mistral-discovery/",
+      "metric": {
+        "up": 1488,
+        "comments": 307
+      },
+      "heat": 0.87,
+      "publishedAt": "2026-12-22T15:58:09.000Z"
     },
     {
       "id": "hf:paper:2612.35593",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 1949,
-        "total": 10940
+        "total": 10948
       },
       "heat": 0.774,
-      "publishedAt": "2026-12-23T09:11:01.943Z"
+      "publishedAt": "2026-12-23T09:17:44.368Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -149,8 +149,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2442,
-        "trend": 2120
+        "likes": 2443,
+        "trend": 2121
       },
       "heat": 0.671,
       "publishedAt": "2026-12-16T13:29:19.000Z"
@@ -169,7 +169,7 @@
         "up": 506,
         "comments": 507
       },
-      "heat": 0.63,
+      "heat": 0.629,
       "publishedAt": "2026-12-22T18:13:58.000Z"
     },
     {
@@ -235,10 +235,10 @@
       "link": "",
       "metric": {
         "stars": 1025,
-        "total": 12692
+        "total": 12693
       },
       "heat": 0.407,
-      "publishedAt": "2026-12-23T09:11:01.943Z"
+      "publishedAt": "2026-12-23T09:17:44.368Z"
     },
     {
       "id": "github:mengto/skills",
@@ -252,10 +252,10 @@
       "link": "",
       "metric": {
         "stars": 920,
-        "total": 13359
+        "total": 13363
       },
       "heat": 0.365,
-      "publishedAt": "2026-12-23T09:11:01.943Z"
+      "publishedAt": "2026-12-23T09:17:44.368Z"
     },
     {
       "id": "hn:51011848",
@@ -285,11 +285,28 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4770,
+        "likes": 4771,
         "trend": 1120
       },
       "heat": 0.354,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "hf:paper:2612.36998",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Looping Can Improve LLM Self-Assessment",
+      "titleZh": "研究发现：循环迭代机制可提升LLM自我评估准确性",
+      "why": "研究指出通过循环计算增加推理深度，无需额外生成中间Token即可优化模型的自我评估能力。",
+      "url": "https://huggingface.co/papers/2612.36998",
+      "link": "",
+      "metric": {
+        "up": 27,
+        "comments": 1
+      },
+      "heat": 0.342,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "github:hkuds/vibe-trading",
@@ -303,10 +320,10 @@
       "link": "",
       "metric": {
         "stars": 838,
-        "total": 42743
+        "total": 42747
       },
       "heat": 0.333,
-      "publishedAt": "2026-12-23T09:11:01.943Z"
+      "publishedAt": "2026-12-23T09:17:44.368Z"
     },
     {
       "id": "hn:51012173",
@@ -320,9 +337,9 @@
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "metric": {
         "up": 406,
-        "comments": 195
+        "comments": 197
       },
-      "heat": 0.33,
+      "heat": 0.331,
       "publishedAt": "2026-12-22T19:47:35.000Z"
     },
     {
@@ -337,27 +354,10 @@
       "link": "",
       "metric": {
         "stars": 828,
-        "total": 54425
+        "total": 54429
       },
       "heat": 0.329,
-      "publishedAt": "2026-12-23T09:11:01.943Z"
-    },
-    {
-      "id": "hf:paper:2612.36998",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Looping Can Improve LLM Self-Assessment",
-      "titleZh": "研究发现：循环迭代机制可提升LLM自我评估准确性",
-      "why": "研究指出通过循环计算增加推理深度，无需额外生成中间Token即可优化模型的自我评估能力。",
-      "url": "https://huggingface.co/papers/2612.36998",
-      "link": "",
-      "metric": {
-        "up": 26,
-        "comments": 1
-      },
-      "heat": 0.329,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
+      "publishedAt": "2026-12-23T09:17:44.368Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -371,10 +371,10 @@
       "link": "",
       "metric": {
         "stars": 802,
-        "total": 13477
+        "total": 13480
       },
       "heat": 0.319,
-      "publishedAt": "2026-12-23T09:11:01.943Z"
+      "publishedAt": "2026-12-23T09:17:44.368Z"
     },
     {
       "id": "hf:paper:2612.37744",
@@ -438,8 +438,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11357,
-        "trend": 858
+        "likes": 11358,
+        "trend": 859
       },
       "heat": 0.272,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -455,7 +455,7 @@
       "url": "https://news.ycombinator.com/item?id=51016411",
       "link": "",
       "metric": {
-        "up": 490,
+        "up": 491,
         "comments": 54
       },
       "heat": 0.248,
@@ -507,10 +507,10 @@
       "link": "",
       "metric": {
         "stars": 568,
-        "total": 12344
+        "total": 12348
       },
       "heat": 0.226,
-      "publishedAt": "2026-12-23T09:11:01.943Z"
+      "publishedAt": "2026-12-23T09:17:44.368Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -523,10 +523,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 873,
-        "trend": 687
+        "likes": 874,
+        "trend": 688
       },
-      "heat": 0.217,
+      "heat": 0.218,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -575,9 +575,9 @@
       "link": "https://mistral.ai/pricing/",
       "metric": {
         "up": 311,
-        "comments": 78
+        "comments": 79
       },
-      "heat": 0.193,
+      "heat": 0.194,
       "publishedAt": "2026-12-22T22:02:33.000Z"
     },
     {
@@ -609,10 +609,10 @@
       "link": "",
       "metric": {
         "stars": 432,
-        "total": 167789
+        "total": 167796
       },
       "heat": 0.172,
-      "publishedAt": "2026-12-23T09:11:01.943Z"
+      "publishedAt": "2026-12-23T09:17:44.368Z"
     },
     {
       "id": "v2ex:1266583",
@@ -627,7 +627,7 @@
       "metric": {
         "comments": 27
       },
-      "heat": 0.136,
+      "heat": 0.135,
       "publishedAt": "2026-12-22T03:44:40.000Z"
     },
     {
@@ -642,10 +642,10 @@
       "link": "",
       "metric": {
         "stars": 338,
-        "total": 23834
+        "total": 23836
       },
       "heat": 0.134,
-      "publishedAt": "2026-12-23T09:11:01.943Z"
+      "publishedAt": "2026-12-23T09:17:44.368Z"
     },
     {
       "id": "hn:51008187",
@@ -676,10 +676,10 @@
       "link": "",
       "metric": {
         "stars": 321,
-        "total": 128727
+        "total": 128733
       },
       "heat": 0.127,
-      "publishedAt": "2026-12-23T09:11:01.943Z"
+      "publishedAt": "2026-12-23T09:17:44.368Z"
     },
     {
       "id": "hn:51019266",
@@ -692,10 +692,10 @@
       "url": "https://news.ycombinator.com/item?id=51019266",
       "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "metric": {
-        "up": 116,
-        "comments": 78
+        "up": 118,
+        "comments": 81
       },
-      "heat": 0.113,
+      "heat": 0.116,
       "publishedAt": "2026-12-23T06:40:37.000Z"
     }
   ],
