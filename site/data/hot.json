@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:17:42.889Z",
+  "updatedAt": "2026-12-23T07:47:43.778Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 2518,
-        "total": 9572
+        "total": 9626
       },
       "heat": 1,
-      "publishedAt": "2026-12-23T07:17:42.889Z"
+      "publishedAt": "2026-12-23T07:47:43.778Z"
     },
     {
       "id": "hf:paper:2612.35593",
@@ -47,28 +47,11 @@
       "url": "https://huggingface.co/papers/2612.35593",
       "link": "",
       "metric": {
-        "up": 58,
+        "up": 60,
         "comments": 2
       },
       "heat": 1,
       "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51002896",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "titleZh": "Claude Code 的替代品有哪些？",
-      "why": "用户担忧模型安全限制变严，正在寻找更高效的自主编程工具。",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "link": "",
-      "metric": {
-        "up": 1315,
-        "comments": 526
-      },
-      "heat": 0.983,
-      "publishedAt": "2026-12-22T07:21:28.000Z"
     },
     {
       "id": "github:google/gnm",
@@ -82,10 +65,27 @@
       "link": "",
       "metric": {
         "stars": 2312,
-        "total": 8508
+        "total": 8538
       },
       "heat": 0.918,
-      "publishedAt": "2026-12-23T07:17:42.889Z"
+      "publishedAt": "2026-12-23T07:47:43.778Z"
+    },
+    {
+      "id": "hf:paper:2612.36899",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "titleZh": "WorkX：兼顾隐私与成本的本地化桌面AI助手",
+      "why": "研究者提出一种结合本地与云端模型的AI助手方案，旨在解决桌面自动化中的隐私保护与运行成本问题。",
+      "url": "https://huggingface.co/papers/2612.36899",
+      "link": "",
+      "metric": {
+        "up": 55,
+        "comments": 1
+      },
+      "heat": 0.917,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2435,
-        "trend": 2113
+        "likes": 2436,
+        "trend": 2114
       },
-      "heat": 0.911,
+      "heat": 0.881,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -115,45 +115,28 @@
       "url": "https://news.ycombinator.com/item?id=51008586",
       "link": "https://mistral.ai/news/mistral-discovery/",
       "metric": {
-        "up": 1451,
-        "comments": 294
+        "up": 1460,
+        "comments": 299
       },
-      "heat": 0.847,
+      "heat": 0.855,
       "publishedAt": "2026-12-22T15:58:09.000Z"
     },
     {
-      "id": "hn:51002983",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "I'm canceling my Anthropic Max subscription",
-      "titleZh": "用户因 Anthropic 限制研究与数学功能取消订阅",
-      "why": "用户不满 Anthropic 对数学、生物及安全领域限制过严，决定停止付费订阅。",
-      "url": "https://news.ycombinator.com/item?id=51002983",
-      "link": "",
-      "metric": {
-        "up": 1270,
-        "comments": 350
-      },
-      "heat": 0.818,
-      "publishedAt": "2026-12-22T07:34:38.000Z"
-    },
-    {
-      "id": "hf:paper:2612.36899",
+      "id": "hf:paper:2612.35514",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-      "titleZh": "WorkX：兼顾隐私与成本的本地化桌面AI助手",
-      "why": "研究者提出一种结合本地与云端模型的AI助手方案，旨在解决桌面自动化中的隐私保护与运行成本问题。",
-      "url": "https://huggingface.co/papers/2612.36899",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "titleZh": "SIMON：利用智能体自改进机制提升人形机器人动作合成",
+      "why": "研究提出通过代码智能体进行推理和工具调用，实现人形机器人动作的持续自我优化。",
+      "url": "https://huggingface.co/papers/2612.35514",
       "link": "",
       "metric": {
-        "up": 47,
+        "up": 51,
         "comments": 1
       },
-      "heat": 0.81,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
+      "heat": 0.85,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -167,27 +150,10 @@
       "link": "",
       "metric": {
         "stars": 1949,
-        "total": 10824
+        "total": 10855
       },
       "heat": 0.774,
-      "publishedAt": "2026-12-23T07:17:42.889Z"
-    },
-    {
-      "id": "hf:paper:2612.35514",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-      "titleZh": "SIMON：利用智能体自改进机制提升人形机器人动作合成",
-      "why": "研究提出通过代码智能体进行推理和工具调用，实现人形机器人动作的持续自我优化。",
-      "url": "https://huggingface.co/papers/2612.35514",
-      "link": "",
-      "metric": {
-        "up": 41,
-        "comments": 1
-      },
-      "heat": 0.707,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
+      "publishedAt": "2026-12-23T07:47:43.778Z"
     },
     {
       "id": "hn:51010756",
@@ -200,7 +166,7 @@
       "url": "https://news.ycombinator.com/item?id=51010756",
       "link": "",
       "metric": {
-        "up": 504,
+        "up": 505,
         "comments": 506
       },
       "heat": 0.63,
@@ -217,10 +183,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1544,
-        "trend": 1319
+        "likes": 1546,
+        "trend": 1320
       },
-      "heat": 0.569,
+      "heat": 0.55,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -237,25 +203,8 @@
         "up": 31,
         "comments": 3
       },
-      "heat": 0.534,
+      "heat": 0.517,
       "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
-      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 4761,
-        "trend": 1150
-      },
-      "heat": 0.496,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hn:51009951",
@@ -268,11 +217,28 @@
       "url": "https://news.ycombinator.com/item?id=51009951",
       "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
       "metric": {
-        "up": 647,
+        "up": 648,
         "comments": 273
       },
-      "heat": 0.495,
+      "heat": 0.496,
       "publishedAt": "2026-12-22T17:21:32.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
+      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 4765,
+        "trend": 1141
+      },
+      "heat": 0.475,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "v2ex:1266707",
@@ -285,9 +251,9 @@
       "url": "https://www.v2ex.com/t/1266707",
       "link": "",
       "metric": {
-        "comments": 69
+        "comments": 70
       },
-      "heat": 0.462,
+      "heat": 0.457,
       "publishedAt": "2026-12-22T09:01:14.000Z"
     },
     {
@@ -302,10 +268,10 @@
       "link": "",
       "metric": {
         "stars": 1025,
-        "total": 12652
+        "total": 12663
       },
       "heat": 0.407,
-      "publishedAt": "2026-12-23T07:17:42.889Z"
+      "publishedAt": "2026-12-23T07:47:43.778Z"
     },
     {
       "id": "hf:paper:2612.36998",
@@ -318,28 +284,11 @@
       "url": "https://huggingface.co/papers/2612.36998",
       "link": "",
       "metric": {
-        "up": 22,
+        "up": 23,
         "comments": 1
       },
-      "heat": 0.379,
+      "heat": 0.383,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
-      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 11346,
-        "trend": 859
-      },
-      "heat": 0.37,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "github:mengto/skills",
@@ -353,10 +302,10 @@
       "link": "",
       "metric": {
         "stars": 920,
-        "total": 13308
+        "total": 13322
       },
       "heat": 0.365,
-      "publishedAt": "2026-12-23T07:17:42.889Z"
+      "publishedAt": "2026-12-23T07:47:43.778Z"
     },
     {
       "id": "hn:51011848",
@@ -369,11 +318,28 @@
       "url": "https://news.ycombinator.com/item?id=51011848",
       "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
       "metric": {
-        "up": 442,
-        "comments": 208
+        "up": 443,
+        "comments": 213
       },
-      "heat": 0.356,
+      "heat": 0.361,
       "publishedAt": "2026-12-22T19:28:08.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
+      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 11347,
+        "trend": 856
+      },
+      "heat": 0.357,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "github:hkuds/vibe-trading",
@@ -387,10 +353,27 @@
       "link": "",
       "metric": {
         "stars": 838,
-        "total": 42671
+        "total": 42688
       },
       "heat": 0.333,
-      "publishedAt": "2026-12-23T07:17:42.889Z"
+      "publishedAt": "2026-12-23T07:47:43.778Z"
+    },
+    {
+      "id": "hf:paper:2612.33998",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+      "titleZh": "具身智能体系统：连接模型与现实世界的枢纽",
+      "why": "论文深入剖析了如何构建稳健的系统，将大模型的预测能力转化为机器人的物理操作。",
+      "url": "https://huggingface.co/papers/2612.33998",
+      "link": "",
+      "metric": {
+        "up": 20,
+        "comments": 2
+      },
+      "heat": 0.333,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -404,10 +387,10 @@
       "link": "",
       "metric": {
         "stars": 828,
-        "total": 54365
+        "total": 54382
       },
       "heat": 0.329,
-      "publishedAt": "2026-12-23T07:17:42.889Z"
+      "publishedAt": "2026-12-23T07:47:43.778Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -421,10 +404,10 @@
       "link": "",
       "metric": {
         "stars": 802,
-        "total": 13431
+        "total": 13442
       },
       "heat": 0.319,
-      "publishedAt": "2026-12-23T07:17:42.889Z"
+      "publishedAt": "2026-12-23T07:47:43.778Z"
     },
     {
       "id": "hn:51012173",
@@ -437,10 +420,10 @@
       "url": "https://news.ycombinator.com/item?id=51012173",
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "metric": {
-        "up": 372,
-        "comments": 170
+        "up": 387,
+        "comments": 175
       },
-      "heat": 0.296,
+      "heat": 0.306,
       "publishedAt": "2026-12-22T19:47:35.000Z"
     },
     {
@@ -454,11 +437,28 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 870,
-        "trend": 685
+        "likes": 871,
+        "trend": 686
       },
-      "heat": 0.295,
+      "heat": 0.286,
       "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "hf:paper:2612.35410",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+      "titleZh": "BeyondDRC：评估 LLM 在模拟 IC 布局中的真实可靠性",
+      "why": "研究指出现有大模型生成的芯片布局通过基础验证后仍可能失效，提出了更严格的评估方法。",
+      "url": "https://huggingface.co/papers/2612.35410",
+      "link": "",
+      "metric": {
+        "up": 17,
+        "comments": 1
+      },
+      "heat": 0.283,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -471,10 +471,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 887,
-        "trend": 657
+        "likes": 888,
+        "trend": 658
       },
-      "heat": 0.283,
+      "heat": 0.274,
       "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
@@ -488,44 +488,11 @@
       "url": "https://news.ycombinator.com/item?id=51010557",
       "link": "",
       "metric": {
-        "up": 320,
+        "up": 322,
         "comments": 168
       },
-      "heat": 0.272,
+      "heat": 0.273,
       "publishedAt": "2026-12-22T18:00:00.000Z"
-    },
-    {
-      "id": "hf:model:apple/FLiTo",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "apple/FLiTo（image-to-3d）",
-      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
-      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
-      "url": "https://huggingface.co/apple/FLiTo",
-      "link": "",
-      "metric": {
-        "likes": 887,
-        "trend": 631
-      },
-      "heat": 0.272,
-      "publishedAt": "2026-12-14T20:22:01.000Z"
-    },
-    {
-      "id": "v2ex:1266484",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Opus 5.6 一发，X 上的风向又从反 Ant 变成吹 Ant 了",
-      "titleZh": "Claude 3.5 Opus 发布，用户评价回升",
-      "why": "新模型发布后，社区风向反转，不少用户开始称赞其表现。",
-      "url": "https://www.v2ex.com/t/1266484",
-      "link": "",
-      "metric": {
-        "comments": 49
-      },
-      "heat": 0.269,
-      "publishedAt": "2026-12-22T00:21:45.000Z"
     },
     {
       "id": "hf:paper:2612.37744",
@@ -538,10 +505,10 @@
       "url": "https://huggingface.co/papers/2612.37744",
       "link": "",
       "metric": {
-        "up": 14,
+        "up": 16,
         "comments": 1
       },
-      "heat": 0.241,
+      "heat": 0.267,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -555,28 +522,11 @@
       "url": "https://huggingface.co/papers/2612.37602",
       "link": "",
       "metric": {
-        "up": 14,
+        "up": 16,
         "comments": 1
       },
-      "heat": 0.241,
+      "heat": 0.267,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.35519",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-      "titleZh": "OmegaLoop：探索大模型循环深度的可扩展性",
-      "why": "探讨了通过循环Transformer增加有效深度的方法，分析了增加循环次数对模型性能和延迟的影响。",
-      "url": "https://huggingface.co/papers/2612.35519",
-      "link": "",
-      "metric": {
-        "up": 14,
-        "comments": 1
-      },
-      "heat": 0.241,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "id": "hn:51013474",
@@ -589,10 +539,10 @@
       "url": "https://news.ycombinator.com/item?id=51013474",
       "link": "https://skepticalscience.com/ai-worse-for-climate.html",
       "metric": {
-        "up": 229,
-        "comments": 158
+        "up": 230,
+        "comments": 159
       },
-      "heat": 0.226,
+      "heat": 0.228,
       "publishedAt": "2026-12-22T21:02:33.000Z"
     },
     {
@@ -607,10 +557,10 @@
       "link": "",
       "metric": {
         "stars": 568,
-        "total": 12297
+        "total": 12316
       },
       "heat": 0.226,
-      "publishedAt": "2026-12-23T07:17:42.889Z"
+      "publishedAt": "2026-12-23T07:47:43.778Z"
     },
     {
       "id": "hn:51016411",
@@ -623,10 +573,10 @@
       "url": "https://news.ycombinator.com/item?id=51016411",
       "link": "",
       "metric": {
-        "up": 402,
-        "comments": 44
+        "up": 424,
+        "comments": 48
       },
-      "heat": 0.203,
+      "heat": 0.216,
       "publishedAt": "2026-12-23T00:28:03.000Z"
     },
     {
@@ -658,10 +608,10 @@
       "link": "",
       "metric": {
         "stars": 432,
-        "total": 167686
+        "total": 167712
       },
       "heat": 0.172,
-      "publishedAt": "2026-12-23T07:17:42.889Z"
+      "publishedAt": "2026-12-23T07:47:43.778Z"
     },
     {
       "id": "hn:51014479",
@@ -674,10 +624,10 @@
       "url": "https://news.ycombinator.com/item?id=51014479",
       "link": "https://mistral.ai/pricing/",
       "metric": {
-        "up": 262,
-        "comments": 59
+        "up": 277,
+        "comments": 62
       },
-      "heat": 0.158,
+      "heat": 0.167,
       "publishedAt": "2026-12-22T22:02:33.000Z"
     },
     {
@@ -693,8 +643,59 @@
       "metric": {
         "comments": 27
       },
-      "heat": 0.148,
+      "heat": 0.145,
       "publishedAt": "2026-12-22T03:44:40.000Z"
+    },
+    {
+      "id": "github:1jehuang/jcode",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "1jehuang/jcode：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "titleZh": "Rust 编写的高性能 AI 编程助手",
+      "why": "针对重型多智能体开发工作流设计，高性能特性引发开发者关注。",
+      "url": "https://github.com/1jehuang/jcode",
+      "link": "",
+      "metric": {
+        "stars": 338,
+        "total": 23818
+      },
+      "heat": 0.134,
+      "publishedAt": "2026-12-23T07:47:43.778Z"
+    },
+    {
+      "id": "hn:51008187",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "titleZh": "美医院推行 AI 系统，护士称其导致工作更糟",
+      "why": "医护人员反馈医院引入的 AI 工具在实际工作中增加了负担，引发行业反思。",
+      "url": "https://news.ycombinator.com/item?id=51008187",
+      "link": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "metric": {
+        "up": 86,
+        "comments": 112
+      },
+      "heat": 0.129,
+      "publishedAt": "2026-12-22T15:33:22.000Z"
+    },
+    {
+      "id": "github:earendil-works/pi",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "earendil-works/pi：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "titleZh": "Pi：集成了 LLM API 与代理循环的 AI 工具包",
+      "why": "提供统一的 LLM 接口与命令行终端交互，旨在简化 AI 代理开发流程。",
+      "url": "https://github.com/earendil-works/pi",
+      "link": "",
+      "metric": {
+        "stars": 321,
+        "total": 128698
+      },
+      "heat": 0.127,
+      "publishedAt": "2026-12-23T07:47:43.778Z"
     }
   ],
   "homeCount": 5
