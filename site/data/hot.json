@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T11:47:46.952Z",
+  "updatedAt": "2026-12-23T12:17:48.027Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 30
+      "count": 29
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 63
+      "count": 64
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=51008586",
       "link": "https://mistral.ai/news/mistral-discovery/",
       "metric": {
-        "up": 1512,
+        "up": 1514,
         "comments": 311
       },
       "heat": 1,
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2976,
-        "total": 10054
+        "total": 10125
       },
       "heat": 1,
-      "publishedAt": "2026-12-23T11:47:46.952Z"
+      "publishedAt": "2026-12-23T12:17:48.027Z"
     },
     {
       "id": "hf:paper:2612.36899",
@@ -64,7 +64,7 @@
       "url": "https://huggingface.co/papers/2612.36899",
       "link": "",
       "metric": {
-        "up": 87,
+        "up": 88,
         "comments": 1
       },
       "heat": 1,
@@ -81,10 +81,10 @@
       "url": "https://huggingface.co/papers/2612.35593",
       "link": "",
       "metric": {
-        "up": 75,
-        "comments": 2
+        "up": 79,
+        "comments": 3
       },
-      "heat": 0.862,
+      "heat": 0.898,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -101,7 +101,7 @@
         "up": 74,
         "comments": 1
       },
-      "heat": 0.851,
+      "heat": 0.841,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -115,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=51010756",
       "link": "",
       "metric": {
-        "up": 508,
-        "comments": 514
+        "up": 509,
+        "comments": 517
       },
-      "heat": 0.72,
+      "heat": 0.722,
       "publishedAt": "2026-12-22T18:13:58.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2455,
-        "trend": 2130
+        "likes": 2458,
+        "trend": 2133
       },
-      "heat": 0.612,
+      "heat": 0.606,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -167,10 +167,10 @@
       "link": "",
       "metric": {
         "stars": 1287,
-        "total": 11071
+        "total": 11084
       },
       "heat": 0.432,
-      "publishedAt": "2026-12-23T11:47:46.952Z"
+      "publishedAt": "2026-12-23T12:17:48.027Z"
     },
     {
       "id": "hn:51011848",
@@ -183,10 +183,10 @@
       "url": "https://news.ycombinator.com/item?id=51011848",
       "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
       "metric": {
-        "up": 454,
-        "comments": 226
+        "up": 455,
+        "comments": 227
       },
-      "heat": 0.425,
+      "heat": 0.426,
       "publishedAt": "2026-12-22T19:28:08.000Z"
     },
     {
@@ -201,10 +201,10 @@
       "link": "",
       "metric": {
         "stars": 1255,
-        "total": 167920
+        "total": 167946
       },
       "heat": 0.422,
-      "publishedAt": "2026-12-23T11:47:46.952Z"
+      "publishedAt": "2026-12-23T12:17:48.027Z"
     },
     {
       "id": "hn:51012173",
@@ -217,10 +217,10 @@
       "url": "https://news.ycombinator.com/item?id=51012173",
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "metric": {
-        "up": 437,
-        "comments": 217
+        "up": 446,
+        "comments": 222
       },
-      "heat": 0.408,
+      "heat": 0.417,
       "publishedAt": "2026-12-22T19:47:35.000Z"
     },
     {
@@ -234,11 +234,45 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1572,
-        "trend": 1342
+        "likes": 1575,
+        "trend": 1343
       },
-      "heat": 0.386,
+      "heat": 0.382,
       "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
+      "id": "hf:paper:2612.36998",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Looping Can Improve LLM Self-Assessment",
+      "titleZh": "研究发现：循环迭代机制可提升LLM自我评估准确性",
+      "why": "研究指出通过循环计算增加推理深度，无需额外生成中间Token即可优化模型的自我评估能力。",
+      "url": "https://huggingface.co/papers/2612.36998",
+      "link": "",
+      "metric": {
+        "up": 33,
+        "comments": 1
+      },
+      "heat": 0.375,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51019938",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "titleZh": "Claude 限制增加引发开发者不满，正转向开源模型",
+      "why": "开发者抱怨 Claude 安全限制过于严苛，导致正常开发工作受阻，引发对使用开源模型的关注。",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "link": "",
+      "metric": {
+        "up": 458,
+        "comments": 162
+      },
+      "heat": 0.366,
+      "publishedAt": "2026-12-23T08:07:08.000Z"
     },
     {
       "id": "hf:paper:2612.37744",
@@ -254,7 +288,7 @@
         "up": 32,
         "comments": 1
       },
-      "heat": 0.368,
+      "heat": 0.364,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -269,44 +303,10 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 8677
+        "total": 8695
       },
       "heat": 0.356,
-      "publishedAt": "2026-12-23T11:47:46.952Z"
-    },
-    {
-      "id": "hf:paper:2612.36998",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Looping Can Improve LLM Self-Assessment",
-      "titleZh": "研究发现：循环迭代机制可提升LLM自我评估准确性",
-      "why": "研究指出通过循环计算增加推理深度，无需额外生成中间Token即可优化模型的自我评估能力。",
-      "url": "https://huggingface.co/papers/2612.36998",
-      "link": "",
-      "metric": {
-        "up": 31,
-        "comments": 1
-      },
-      "heat": 0.356,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51016411",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "titleZh": "Cloudflare 修改隐私条款，不再承诺不使用客户数据训练 LLM",
-      "why": "网友发现 Cloudflare 删除了关于不使用用户数据训练模型的声明，引发隐私担忧。",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "link": "",
-      "metric": {
-        "up": 576,
-        "comments": 62
-      },
-      "heat": 0.328,
-      "publishedAt": "2026-12-23T00:28:03.000Z"
+      "publishedAt": "2026-12-23T12:17:48.027Z"
     },
     {
       "id": "hf:paper:2612.35410",
@@ -319,28 +319,28 @@
       "url": "https://huggingface.co/papers/2612.35410",
       "link": "",
       "metric": {
-        "up": 28,
+        "up": 30,
         "comments": 2
       },
-      "heat": 0.322,
+      "heat": 0.341,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
-      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "id": "hn:51016411",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "titleZh": "Cloudflare 修改隐私条款，不再承诺不使用客户数据训练 LLM",
+      "why": "网友发现 Cloudflare 删除了关于不使用用户数据训练模型的声明，引发隐私担忧。",
+      "url": "https://news.ycombinator.com/item?id=51016411",
       "link": "",
       "metric": {
-        "likes": 4786,
-        "trend": 1102
+        "up": 594,
+        "comments": 63
       },
-      "heat": 0.317,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
+      "heat": 0.337,
+      "publishedAt": "2026-12-23T00:28:03.000Z"
     },
     {
       "id": "hn:51010557",
@@ -353,11 +353,28 @@
       "url": "https://news.ycombinator.com/item?id=51010557",
       "link": "",
       "metric": {
-        "up": 325,
-        "comments": 171
+        "up": 326,
+        "comments": 173
       },
-      "heat": 0.313,
+      "heat": 0.315,
       "publishedAt": "2026-12-22T18:00:00.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
+      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 4789,
+        "trend": 1096
+      },
+      "heat": 0.311,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hf:paper:2612.36271",
@@ -370,28 +387,11 @@
       "url": "https://huggingface.co/papers/2612.36271",
       "link": "",
       "metric": {
-        "up": 24,
+        "up": 25,
         "comments": 1
       },
-      "heat": 0.276,
+      "heat": 0.284,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51019938",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "titleZh": "Claude 限制增加引发开发者不满，正转向开源模型",
-      "why": "开发者抱怨 Claude 安全限制过于严苛，导致正常开发工作受阻，引发对使用开源模型的关注。",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "link": "",
-      "metric": {
-        "up": 330,
-        "comments": 121
-      },
-      "heat": 0.268,
-      "publishedAt": "2026-12-23T08:07:08.000Z"
     },
     {
       "id": "hn:51013474",
@@ -404,7 +404,7 @@
       "url": "https://news.ycombinator.com/item?id=51013474",
       "link": "https://skepticalscience.com/ai-worse-for-climate.html",
       "metric": {
-        "up": 235,
+        "up": 236,
         "comments": 159
       },
       "heat": 0.259,
@@ -421,10 +421,10 @@
       "url": "https://news.ycombinator.com/item?id=51014479",
       "link": "https://mistral.ai/pricing/",
       "metric": {
-        "up": 348,
-        "comments": 95
+        "up": 354,
+        "comments": 96
       },
-      "heat": 0.252,
+      "heat": 0.256,
       "publishedAt": "2026-12-22T22:02:33.000Z"
     },
     {
@@ -439,10 +439,10 @@
       "link": "",
       "metric": {
         "stars": 744,
-        "total": 42815
+        "total": 42831
       },
       "heat": 0.25,
-      "publishedAt": "2026-12-23T11:47:46.952Z"
+      "publishedAt": "2026-12-23T12:17:48.027Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -455,10 +455,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11374,
-        "trend": 854
+        "likes": 11378,
+        "trend": 855
       },
-      "heat": 0.245,
+      "heat": 0.243,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -472,10 +472,10 @@
       "url": "https://huggingface.co/papers/2612.37602",
       "link": "",
       "metric": {
-        "up": 20,
+        "up": 21,
         "comments": 1
       },
-      "heat": 0.23,
+      "heat": 0.239,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -490,10 +490,10 @@
       "link": "",
       "metric": {
         "stars": 648,
-        "total": 13539
+        "total": 13549
       },
       "heat": 0.218,
-      "publishedAt": "2026-12-23T11:47:46.952Z"
+      "publishedAt": "2026-12-23T12:17:48.027Z"
     },
     {
       "id": "hf:paper:2612.37737",
@@ -509,25 +509,8 @@
         "up": 18,
         "comments": 1
       },
-      "heat": 0.207,
+      "heat": 0.205,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 878,
-        "trend": 692
-      },
-      "heat": 0.199,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "hn:51010508",
@@ -547,6 +530,40 @@
       "publishedAt": "2026-12-22T17:56:45.000Z"
     },
     {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 878,
+        "trend": 692
+      },
+      "heat": 0.197,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "hf:paper:2612.36757",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
+      "titleZh": "S2S3D：基于视频生成先验的3D场景转换框架",
+      "why": "该框架解决了3D场景在多视角下保持一致性编辑的难题，利用视频生成先验实现高效转换。",
+      "url": "https://huggingface.co/papers/2612.36757",
+      "link": "",
+      "metric": {
+        "up": 17,
+        "comments": 1
+      },
+      "heat": 0.193,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
       "id": "github:mengto/skills",
       "src": "github",
       "source": "GitHub 趋势",
@@ -558,27 +575,10 @@
       "link": "",
       "metric": {
         "stars": 571,
-        "total": 13405
+        "total": 13418
       },
       "heat": 0.192,
-      "publishedAt": "2026-12-23T11:47:46.952Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Flash-422B-A24B…",
-      "why": "作为 Hugging Face 热门多模态模型，其超大规模参数引发社区广泛关注与讨论。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 892,
-        "trend": 662
-      },
-      "heat": 0.19,
-      "publishedAt": "2026-12-16T13:27:53.000Z"
+      "publishedAt": "2026-12-23T12:17:48.027Z"
     },
     {
       "id": "hn:51019266",
@@ -591,10 +591,10 @@
       "url": "https://news.ycombinator.com/item?id=51019266",
       "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "metric": {
-        "up": 154,
-        "comments": 117
+        "up": 155,
+        "comments": 121
       },
-      "heat": 0.182,
+      "heat": 0.186,
       "publishedAt": "2026-12-23T06:40:37.000Z"
     },
     {
@@ -609,10 +609,10 @@
       "link": "",
       "metric": {
         "stars": 539,
-        "total": 54504
+        "total": 54518
       },
       "heat": 0.181,
-      "publishedAt": "2026-12-23T11:47:46.952Z"
+      "publishedAt": "2026-12-23T12:17:48.027Z"
     },
     {
       "id": "github:earendil-works/pi",
@@ -626,10 +626,10 @@
       "link": "",
       "metric": {
         "stars": 534,
-        "total": 128776
+        "total": 128787
       },
       "heat": 0.179,
-      "publishedAt": "2026-12-23T11:47:46.952Z"
+      "publishedAt": "2026-12-23T12:17:48.027Z"
     },
     {
       "id": "github:nvidia/garak",
@@ -643,10 +643,10 @@
       "link": "",
       "metric": {
         "stars": 508,
-        "total": 12734
+        "total": 12739
       },
       "heat": 0.171,
-      "publishedAt": "2026-12-23T11:47:46.952Z"
+      "publishedAt": "2026-12-23T12:17:48.027Z"
     },
     {
       "id": "github:jakubantalik/transitions.dev",
@@ -660,10 +660,10 @@
       "link": "",
       "metric": {
         "stars": 495,
-        "total": 7698
+        "total": 7702
       },
       "heat": 0.166,
-      "publishedAt": "2026-12-23T11:47:46.952Z"
+      "publishedAt": "2026-12-23T12:17:48.027Z"
     },
     {
       "id": "github:deepseek-ai/3fs",
@@ -677,27 +677,27 @@
       "link": "",
       "metric": {
         "stars": 494,
-        "total": 12386
+        "total": 12392
       },
       "heat": 0.166,
-      "publishedAt": "2026-12-23T11:47:46.952Z"
+      "publishedAt": "2026-12-23T12:17:48.027Z"
     },
     {
-      "id": "hn:51008187",
+      "id": "hn:51019176",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
-      "titleZh": "美医院推行 AI 系统，护士称其导致工作更糟",
-      "why": "医护人员反馈医院引入的 AI 工具在实际工作中增加了负担，引发行业反思。",
-      "url": "https://news.ycombinator.com/item?id=51008187",
-      "link": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "titleZh": "Moonshot AI 发布 Kimi 3.2 Flash 模型",
+      "why": "Moonshot AI 推出新款轻量化大模型，在推理速度和效率方面引发开发者讨论。",
+      "url": "https://news.ycombinator.com/item?id=51019176",
+      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
       "metric": {
-        "up": 87,
-        "comments": 113
+        "up": 220,
+        "comments": 58
       },
-      "heat": 0.147,
-      "publishedAt": "2026-12-22T15:33:22.000Z"
+      "heat": 0.157,
+      "publishedAt": "2026-12-23T06:27:34.000Z"
     }
   ],
   "homeCount": 5

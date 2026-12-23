@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T00:17:47.267Z",
-  "rangeStart": "2026-12-16T00:17:42.198Z",
-  "rangeEnd": "2026-12-23T00:17:42.198Z",
-  "total": 55,
-  "intro": "近期 AI 领域密集发布前沿模型，OpenAI 推出 GPT-6.3 Astra 与 Voyager 计划，Anthropic 迭代 Claude 5.6 系列，Google 则通过多项模型与工具更新加速 Agent 开发落地。",
+  "generatedAt": "2026-12-23T12:17:58.863Z",
+  "rangeStart": "2026-12-16T12:17:48.027Z",
+  "rangeEnd": "2026-12-23T12:17:48.027Z",
+  "total": 47,
+  "intro": "本周AI行业全面爆发，OpenAI、Anthropic与Google密集发布顶尖模型，并深度布局实时交互、网络安全及智能体开发工具，AI研发进入快节奏迭代期。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,7 +15,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-22T19:00:00.000Z",
-      "why": "GPT-6.3 Astra 在金融分析任务中表现出色，且对比同类模型具备更高的成本效益。"
+      "why": "GPT-6.3 Astra在金融推理与任务效率上表现出色，为金融科技开发者提供了更强力的生产力工具。"
     },
     {
       "id": "claude-release-notes:December 21, 2026:cebe5a5f8d9e",
@@ -26,18 +26,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-21T12:00:00.000Z",
-      "why": "Claude Opus 5.6 强化了长时代理与知识工作能力，是开发者处理复杂任务的强力工具。"
-    },
-    {
-      "id": "openrouter:google/gemini-helium",
-      "title": "Google 发布 Gemini Helium 模型",
-      "summary": "Gemini Helium 是 Google Gemini Hydrogen 的继任者，支持文本、图像、音频、PDF 和视频输入。该模型具备推理、函数调用、JSON Schema 输出及 Google 搜索能力，支持 1048576 token 上下文长度。目前已在 OpenRouter 上架，输入价格为 1.50 美元/百万 token，输出价格为 7.50 美元/百万 token。",
-      "url": "https://openrouter.ai/google/gemini-helium",
-      "vendor": "Google",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-18T16:45:38.000Z",
-      "why": "Gemini Helium 具备百亿级参数下的高推理性能，并支持超长上下文及多模态输入。"
+      "why": "Claude Opus 5.6作为长时代理编码的核心模型，性价比极高，将大幅优化复杂项目的开发工作流。"
     },
     {
       "id": "openai-news:3aeade938fba",
@@ -48,7 +37,18 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-18T08:00:00.000Z",
-      "why": "原生全双工视频交互功能为开发者的应用场景提供了更自然、即时的感知与交互能力。"
+      "why": "GPT-Live-1.2实现了原生全双工视频交互，为构建实时音视频AI应用开启了全新的交互范式。"
+    },
+    {
+      "id": "openrouter:google/gemini-helium",
+      "title": "Google 发布 Gemini Helium 模型",
+      "summary": "Gemini Helium 是 Google Gemini Hydrogen 的继任者，支持文本、图像、音频、PDF 和视频输入。该模型具备推理、函数调用、JSON Schema 输出及 Google 搜索能力，支持 1048576 token 上下文长度。目前已在 OpenRouter 上架，输入价格为 1.50 美元/百万 token，输出价格为 7.50 美元/百万 token。",
+      "url": "https://openrouter.ai/google/gemini-helium",
+      "vendor": "Google",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-18T16:45:38.000Z",
+      "why": "Gemini Helium以百万token上下文与极高性价比，为处理超长文本和多模态任务提供了有力的新选择。"
     },
     {
       "id": "claude-release-notes:December 22, 2026:4829bafbad94",
@@ -59,7 +59,7 @@
       "category": "feature",
       "importance": 4,
       "publishedAt": "2026-12-22T12:00:00.000Z",
-      "why": "Resumable Messages 功能解决了长文本生成中断难题，显著提升了生产环境下的稳定性。"
+      "why": "API新增中断恢复功能，显著提升了长文本生成任务的鲁棒性，有效降低了生产环境的重试成本。"
     }
   ]
 }
