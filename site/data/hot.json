@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T08:17:43.485Z",
+  "updatedAt": "2026-12-23T08:47:43.684Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 27
+      "count": 28
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 58
+      "count": 59
     }
   },
   "items": [
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 2518,
-        "total": 9698
+        "total": 9750
       },
       "heat": 1,
-      "publishedAt": "2026-12-23T08:17:43.485Z"
+      "publishedAt": "2026-12-23T08:47:43.684Z"
     },
     {
       "id": "hf:paper:2612.36899",
@@ -47,7 +47,7 @@
       "url": "https://huggingface.co/papers/2612.36899",
       "link": "",
       "metric": {
-        "up": 73,
+        "up": 75,
         "comments": 1
       },
       "heat": 1,
@@ -65,10 +65,10 @@
       "link": "",
       "metric": {
         "stars": 2312,
-        "total": 8564
+        "total": 8576
       },
       "heat": 0.918,
-      "publishedAt": "2026-12-23T08:17:43.485Z"
+      "publishedAt": "2026-12-23T08:47:43.684Z"
     },
     {
       "id": "hn:51008586",
@@ -81,11 +81,28 @@
       "url": "https://news.ycombinator.com/item?id=51008586",
       "link": "https://mistral.ai/news/mistral-discovery/",
       "metric": {
-        "up": 1469,
+        "up": 1479,
         "comments": 304
       },
-      "heat": 0.863,
+      "heat": 0.866,
       "publishedAt": "2026-12-22T15:58:09.000Z"
+    },
+    {
+      "id": "hf:paper:2612.35514",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "titleZh": "SIMON：利用智能体自改进机制提升人形机器人动作合成",
+      "why": "研究提出通过代码智能体进行推理和工具调用，实现人形机器人动作的持续自我优化。",
+      "url": "https://huggingface.co/papers/2612.35514",
+      "link": "",
+      "metric": {
+        "up": 64,
+        "comments": 1
+      },
+      "heat": 0.853,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.35593",
@@ -98,10 +115,10 @@
       "url": "https://huggingface.co/papers/2612.35593",
       "link": "",
       "metric": {
-        "up": 62,
+        "up": 63,
         "comments": 2
       },
-      "heat": 0.849,
+      "heat": 0.84,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -116,27 +133,10 @@
       "link": "",
       "metric": {
         "stars": 1949,
-        "total": 10882
+        "total": 10913
       },
       "heat": 0.774,
-      "publishedAt": "2026-12-23T08:17:43.485Z"
-    },
-    {
-      "id": "hf:paper:2612.35514",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-      "titleZh": "SIMON：利用智能体自改进机制提升人形机器人动作合成",
-      "why": "研究提出通过代码智能体进行推理和工具调用，实现人形机器人动作的持续自我优化。",
-      "url": "https://huggingface.co/papers/2612.35514",
-      "link": "",
-      "metric": {
-        "up": 55,
-        "comments": 1
-      },
-      "heat": 0.753,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
+      "publishedAt": "2026-12-23T08:47:43.684Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -149,10 +149,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2440,
-        "trend": 2118
+        "likes": 2442,
+        "trend": 2120
       },
-      "heat": 0.725,
+      "heat": 0.707,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -167,7 +167,7 @@
       "link": "",
       "metric": {
         "up": 506,
-        "comments": 506
+        "comments": 507
       },
       "heat": 0.63,
       "publishedAt": "2026-12-22T18:13:58.000Z"
@@ -186,7 +186,7 @@
         "up": 650,
         "comments": 273
       },
-      "heat": 0.497,
+      "heat": 0.496,
       "publishedAt": "2026-12-22T17:21:32.000Z"
     },
     {
@@ -202,7 +202,7 @@
       "metric": {
         "comments": 71
       },
-      "heat": 0.453,
+      "heat": 0.446,
       "publishedAt": "2026-12-22T09:01:14.000Z"
     },
     {
@@ -216,10 +216,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1547,
-        "trend": 1321
+        "likes": 1551,
+        "trend": 1325
       },
-      "heat": 0.452,
+      "heat": 0.442,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -233,10 +233,10 @@
       "url": "https://huggingface.co/papers/2612.35428",
       "link": "",
       "metric": {
-        "up": 32,
+        "up": 33,
         "comments": 3
       },
-      "heat": 0.438,
+      "heat": 0.44,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -251,10 +251,10 @@
       "link": "",
       "metric": {
         "stars": 1025,
-        "total": 12675
+        "total": 12682
       },
       "heat": 0.407,
-      "publishedAt": "2026-12-23T08:17:43.485Z"
+      "publishedAt": "2026-12-23T08:47:43.684Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -267,10 +267,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4766,
-        "trend": 1135
+        "likes": 4767,
+        "trend": 1123
       },
-      "heat": 0.389,
+      "heat": 0.374,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -285,10 +285,10 @@
       "link": "",
       "metric": {
         "stars": 920,
-        "total": 13332
+        "total": 13350
       },
       "heat": 0.365,
-      "publishedAt": "2026-12-23T08:17:43.485Z"
+      "publishedAt": "2026-12-23T08:47:43.684Z"
     },
     {
       "id": "hn:51011848",
@@ -301,10 +301,10 @@
       "url": "https://news.ycombinator.com/item?id=51011848",
       "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
       "metric": {
-        "up": 444,
-        "comments": 214
+        "up": 446,
+        "comments": 215
       },
-      "heat": 0.362,
+      "heat": 0.363,
       "publishedAt": "2026-12-22T19:28:08.000Z"
     },
     {
@@ -319,10 +319,27 @@
       "link": "",
       "metric": {
         "stars": 838,
-        "total": 42714
+        "total": 42726
       },
       "heat": 0.333,
-      "publishedAt": "2026-12-23T08:17:43.485Z"
+      "publishedAt": "2026-12-23T08:47:43.684Z"
+    },
+    {
+      "id": "hf:paper:2612.36998",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Looping Can Improve LLM Self-Assessment",
+      "titleZh": "研究发现：循环迭代机制可提升LLM自我评估准确性",
+      "why": "研究指出通过循环计算增加推理深度，无需额外生成中间Token即可优化模型的自我评估能力。",
+      "url": "https://huggingface.co/papers/2612.36998",
+      "link": "",
+      "metric": {
+        "up": 25,
+        "comments": 1
+      },
+      "heat": 0.333,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -336,10 +353,27 @@
       "link": "",
       "metric": {
         "stars": 828,
-        "total": 54397
+        "total": 54410
       },
       "heat": 0.329,
-      "publishedAt": "2026-12-23T08:17:43.485Z"
+      "publishedAt": "2026-12-23T08:47:43.684Z"
+    },
+    {
+      "id": "hn:51012173",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google got Gemini back to the frontier",
+      "titleZh": "Google Gemini 重返大模型第一梯队",
+      "why": "社区讨论 Gemini 系列模型的最新表现已追赶上行业顶级水平。",
+      "url": "https://news.ycombinator.com/item?id=51012173",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "metric": {
+        "up": 402,
+        "comments": 189
+      },
+      "heat": 0.324,
+      "publishedAt": "2026-12-22T19:47:35.000Z"
     },
     {
       "id": "hf:paper:2612.35410",
@@ -355,24 +389,24 @@
         "up": 24,
         "comments": 1
       },
-      "heat": 0.329,
+      "heat": 0.32,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
-      "id": "hf:paper:2612.36998",
+      "id": "hf:paper:2612.37744",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "Looping Can Improve LLM Self-Assessment",
-      "titleZh": "研究发现：循环迭代机制可提升LLM自我评估准确性",
-      "why": "研究指出通过循环计算增加推理深度，无需额外生成中间Token即可优化模型的自我评估能力。",
-      "url": "https://huggingface.co/papers/2612.36998",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "titleZh": "Nested-MoE：无需重新训练即可适配不同内存需求的 MoE 模型",
+      "why": "研究提出一种新架构，允许单个 MoE 模型在不同内存限制下灵活运行，无需为每个场景单独训练。",
+      "url": "https://huggingface.co/papers/2612.37744",
       "link": "",
       "metric": {
         "up": 24,
         "comments": 1
       },
-      "heat": 0.329,
+      "heat": 0.32,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -389,7 +423,7 @@
         "up": 24,
         "comments": 2
       },
-      "heat": 0.329,
+      "heat": 0.32,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -404,44 +438,10 @@
       "link": "",
       "metric": {
         "stars": 802,
-        "total": 13453
+        "total": 13468
       },
       "heat": 0.319,
-      "publishedAt": "2026-12-23T08:17:43.485Z"
-    },
-    {
-      "id": "hn:51012173",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google got Gemini back to the frontier",
-      "titleZh": "Google Gemini 重返大模型第一梯队",
-      "why": "社区讨论 Gemini 系列模型的最新表现已追赶上行业顶级水平。",
-      "url": "https://news.ycombinator.com/item?id=51012173",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "metric": {
-        "up": 396,
-        "comments": 182
-      },
-      "heat": 0.316,
-      "publishedAt": "2026-12-22T19:47:35.000Z"
-    },
-    {
-      "id": "hf:paper:2612.37744",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-      "titleZh": "Nested-MoE：无需重新训练即可适配不同内存需求的 MoE 模型",
-      "why": "研究提出一种新架构，允许单个 MoE 模型在不同内存限制下灵活运行，无需为每个场景单独训练。",
-      "url": "https://huggingface.co/papers/2612.37744",
-      "link": "",
-      "metric": {
-        "up": 22,
-        "comments": 1
-      },
-      "heat": 0.301,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
+      "publishedAt": "2026-12-23T08:47:43.684Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -454,10 +454,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11351,
+        "likes": 11352,
         "trend": 858
       },
-      "heat": 0.294,
+      "heat": 0.286,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -472,7 +472,7 @@
       "link": "",
       "metric": {
         "up": 323,
-        "comments": 168
+        "comments": 169
       },
       "heat": 0.274,
       "publishedAt": "2026-12-22T18:00:00.000Z"
@@ -491,25 +491,25 @@
         "up": 19,
         "comments": 1
       },
-      "heat": 0.26,
+      "heat": 0.253,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "id": "hn:51016411",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "titleZh": "Cloudflare 修改隐私条款，不再承诺不使用客户数据训练 LLM",
+      "why": "网友发现 Cloudflare 删除了关于不使用用户数据训练模型的声明，引发隐私担忧。",
+      "url": "https://news.ycombinator.com/item?id=51016411",
       "link": "",
       "metric": {
-        "likes": 871,
-        "trend": 686
+        "up": 475,
+        "comments": 52
       },
-      "heat": 0.235,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
+      "heat": 0.24,
+      "publishedAt": "2026-12-23T00:28:03.000Z"
     },
     {
       "id": "hn:51013474",
@@ -529,21 +529,21 @@
       "publishedAt": "2026-12-22T21:02:33.000Z"
     },
     {
-      "id": "hn:51016411",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "titleZh": "Cloudflare 修改隐私条款，不再承诺不使用客户数据训练 LLM",
-      "why": "网友发现 Cloudflare 删除了关于不使用用户数据训练模型的声明，引发隐私担忧。",
-      "url": "https://news.ycombinator.com/item?id=51016411",
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "up": 446,
-        "comments": 50
+        "likes": 873,
+        "trend": 687
       },
-      "heat": 0.227,
-      "publishedAt": "2026-12-23T00:28:03.000Z"
+      "heat": 0.229,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "github:deepseek-ai/3fs",
@@ -557,10 +557,10 @@
       "link": "",
       "metric": {
         "stars": 568,
-        "total": 12326
+        "total": 12331
       },
       "heat": 0.226,
-      "publishedAt": "2026-12-23T08:17:43.485Z"
+      "publishedAt": "2026-12-23T08:47:43.684Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -573,10 +573,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 889,
-        "trend": 659
+        "likes": 892,
+        "trend": 662
       },
-      "heat": 0.226,
+      "heat": 0.221,
       "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
@@ -590,10 +590,10 @@
       "url": "https://news.ycombinator.com/item?id=51014479",
       "link": "https://mistral.ai/pricing/",
       "metric": {
-        "up": 293,
-        "comments": 66
+        "up": 301,
+        "comments": 72
       },
-      "heat": 0.176,
+      "heat": 0.185,
       "publishedAt": "2026-12-22T22:02:33.000Z"
     },
     {
@@ -625,10 +625,10 @@
       "link": "",
       "metric": {
         "stars": 432,
-        "total": 167742
+        "total": 167764
       },
       "heat": 0.172,
-      "publishedAt": "2026-12-23T08:17:43.485Z"
+      "publishedAt": "2026-12-23T08:47:43.684Z"
     },
     {
       "id": "v2ex:1266583",
@@ -643,7 +643,7 @@
       "metric": {
         "comments": 27
       },
-      "heat": 0.142,
+      "heat": 0.14,
       "publishedAt": "2026-12-22T03:44:40.000Z"
     },
     {
@@ -658,10 +658,10 @@
       "link": "",
       "metric": {
         "stars": 338,
-        "total": 23826
+        "total": 23828
       },
       "heat": 0.134,
-      "publishedAt": "2026-12-23T08:17:43.485Z"
+      "publishedAt": "2026-12-23T08:47:43.684Z"
     },
     {
       "id": "hn:51008187",
@@ -692,10 +692,10 @@
       "link": "",
       "metric": {
         "stars": 321,
-        "total": 128707
+        "total": 128716
       },
       "heat": 0.127,
-      "publishedAt": "2026-12-23T08:17:43.485Z"
+      "publishedAt": "2026-12-23T08:47:43.684Z"
     }
   ],
   "homeCount": 5
