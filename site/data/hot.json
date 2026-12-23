@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-23T02:17:43.415Z",
+  "updatedAt": "2026-12-23T02:30:42.797Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 30
+      "count": 28
     },
     "v2ex": {
       "ok": true,
-      "count": 28
+      "count": 27
     },
     "github": {
       "ok": true,
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2518,
-        "total": 8957
+        "total": 8981
       },
       "heat": 1,
-      "publishedAt": "2026-12-23T02:17:43.415Z"
+      "publishedAt": "2026-12-23T02:30:42.797Z"
     },
     {
       "id": "hf:paper:2612.34628",
@@ -64,7 +64,7 @@
       "url": "https://huggingface.co/papers/2612.34628",
       "link": "",
       "metric": {
-        "up": 180,
+        "up": 181,
         "comments": 7
       },
       "heat": 1,
@@ -82,27 +82,10 @@
       "link": "",
       "metric": {
         "stars": 2312,
-        "total": 8294
+        "total": 8302
       },
       "heat": 0.918,
-      "publishedAt": "2026-12-23T02:17:43.415Z"
-    },
-    {
-      "id": "hn:51000839",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "titleZh": "DeepSeek价格战或促使Anthropic寻求监管干预",
-      "why": "业内讨论DeepSeek的低成本模型策略如何对竞争对手施加压力，进而引发对政府监管的关注。",
-      "url": "https://news.ycombinator.com/item?id=51000839",
-      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "metric": {
-        "up": 1185,
-        "comments": 628
-      },
-      "heat": 0.901,
-      "publishedAt": "2026-12-22T02:18:16.000Z"
+      "publishedAt": "2026-12-23T02:30:42.797Z"
     },
     {
       "id": "hn:51002896",
@@ -115,11 +98,45 @@
       "url": "https://news.ycombinator.com/item?id=51002896",
       "link": "",
       "metric": {
-        "up": 1277,
+        "up": 1279,
         "comments": 525
       },
-      "heat": 0.859,
+      "heat": 0.86,
       "publishedAt": "2026-12-22T07:21:28.000Z"
+    },
+    {
+      "id": "github:leonxlnx/cinetic",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Leonxlnx/cinetic：Cinematic launch films and motion design from code, directed by your coding agent.",
+      "titleZh": "Cinetic：由 AI Agent 驱动的代码生成电影感视频工具",
+      "why": "该工具能通过代码编写实现电影级的发布视频与动效设计。",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "link": "",
+      "metric": {
+        "stars": 1949,
+        "total": 10532
+      },
+      "heat": 0.774,
+      "publishedAt": "2026-12-23T02:30:42.797Z"
+    },
+    {
+      "id": "hn:51002983",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "titleZh": "用户因 Anthropic 限制研究与数学功能取消订阅",
+      "why": "用户不满 Anthropic 对数学、生物及安全领域限制过严，决定停止付费订阅。",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "link": "",
+      "metric": {
+        "up": 1258,
+        "comments": 349
+      },
+      "heat": 0.722,
+      "publishedAt": "2026-12-22T07:34:38.000Z"
     },
     {
       "id": "v2ex:1266707",
@@ -134,42 +151,8 @@
       "metric": {
         "comments": 59
       },
-      "heat": 0.796,
+      "heat": 0.718,
       "publishedAt": "2026-12-22T09:01:14.000Z"
-    },
-    {
-      "id": "github:leonxlnx/cinetic",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Leonxlnx/cinetic：Cinematic launch films and motion design from code, directed by your coding agent.",
-      "titleZh": "Cinetic：由 AI Agent 驱动的代码生成电影感视频工具",
-      "why": "该工具能通过代码编写实现电影级的发布视频与动效设计。",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "link": "",
-      "metric": {
-        "stars": 1949,
-        "total": 10518
-      },
-      "heat": 0.774,
-      "publishedAt": "2026-12-23T02:17:43.415Z"
-    },
-    {
-      "id": "hn:51002983",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "I'm canceling my Anthropic Max subscription",
-      "titleZh": "用户因 Anthropic 限制研究与数学功能取消订阅",
-      "why": "用户不满 Anthropic 对数学、生物及安全领域限制过严，决定停止付费订阅。",
-      "url": "https://news.ycombinator.com/item?id=51002983",
-      "link": "",
-      "metric": {
-        "up": 1256,
-        "comments": 349
-      },
-      "heat": 0.722,
-      "publishedAt": "2026-12-22T07:34:38.000Z"
     },
     {
       "id": "hn:51008586",
@@ -182,10 +165,10 @@
       "url": "https://news.ycombinator.com/item?id=51008586",
       "link": "https://mistral.ai/news/mistral-discovery/",
       "metric": {
-        "up": 1308,
-        "comments": 262
+        "up": 1316,
+        "comments": 263
       },
-      "heat": 0.677,
+      "heat": 0.68,
       "publishedAt": "2026-12-22T15:58:09.000Z"
     },
     {
@@ -199,9 +182,9 @@
       "url": "https://www.v2ex.com/t/1266568",
       "link": "",
       "metric": {
-        "comments": 40
+        "comments": 42
       },
-      "heat": 0.591,
+      "heat": 0.553,
       "publishedAt": "2026-12-22T03:13:25.000Z"
     },
     {
@@ -215,7 +198,7 @@
       "url": "https://news.ycombinator.com/item?id=51010756",
       "link": "",
       "metric": {
-        "up": 483,
+        "up": 484,
         "comments": 488
       },
       "heat": 0.539,
@@ -234,7 +217,7 @@
       "metric": {
         "comments": 48
       },
-      "heat": 0.516,
+      "heat": 0.466,
       "publishedAt": "2026-12-22T00:21:45.000Z"
     },
     {
@@ -249,27 +232,10 @@
       "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
       "metric": {
         "up": 626,
-        "comments": 267
+        "comments": 268
       },
-      "heat": 0.428,
+      "heat": 0.429,
       "publishedAt": "2026-12-22T17:21:32.000Z"
-    },
-    {
-      "id": "hn:51000903",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "titleZh": "Claude 3.5 Opus的安全机制限制了家谱研究",
-      "why": "用户反馈模型安全策略过于严格，导致无法完成正常的家谱数据处理任务。",
-      "url": "https://news.ycombinator.com/item?id=51000903",
-      "link": "",
-      "metric": {
-        "up": 838,
-        "comments": 132
-      },
-      "heat": 0.407,
-      "publishedAt": "2026-12-22T02:25:42.000Z"
     },
     {
       "id": "github:nvidia/garak",
@@ -283,10 +249,10 @@
       "link": "",
       "metric": {
         "stars": 1025,
-        "total": 12555
+        "total": 12558
       },
       "heat": 0.407,
-      "publishedAt": "2026-12-23T02:17:43.415Z"
+      "publishedAt": "2026-12-23T02:30:42.797Z"
     },
     {
       "id": "github:mengto/skills",
@@ -300,10 +266,10 @@
       "link": "",
       "metric": {
         "stars": 920,
-        "total": 13198
+        "total": 13200
       },
       "heat": 0.365,
-      "publishedAt": "2026-12-23T02:17:43.415Z"
+      "publishedAt": "2026-12-23T02:30:42.797Z"
     },
     {
       "id": "github:hkuds/vibe-trading",
@@ -317,10 +283,10 @@
       "link": "",
       "metric": {
         "stars": 838,
-        "total": 42480
+        "total": 42482
       },
       "heat": 0.333,
-      "publishedAt": "2026-12-23T02:17:43.415Z"
+      "publishedAt": "2026-12-23T02:30:42.797Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -334,10 +300,10 @@
       "link": "",
       "metric": {
         "stars": 828,
-        "total": 54238
+        "total": 54241
       },
       "heat": 0.329,
-      "publishedAt": "2026-12-23T02:17:43.415Z"
+      "publishedAt": "2026-12-23T02:30:42.797Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -351,10 +317,27 @@
       "link": "",
       "metric": {
         "stars": 802,
-        "total": 13301
+        "total": 13305
       },
       "heat": 0.319,
-      "publishedAt": "2026-12-23T02:17:43.415Z"
+      "publishedAt": "2026-12-23T02:30:42.797Z"
+    },
+    {
+      "id": "hn:51011848",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "I do not consent to be governed by AI corporations",
+      "titleZh": "关于AI公司治理权的激烈探讨",
+      "why": "网友探讨AI企业权力扩张及其对公众主权的影响，引发广泛共鸣。",
+      "url": "https://news.ycombinator.com/item?id=51011848",
+      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "metric": {
+        "up": 403,
+        "comments": 191
+      },
+      "heat": 0.29,
+      "publishedAt": "2026-12-22T19:28:08.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -367,10 +350,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2409,
+        "likes": 2410,
         "trend": 2092
       },
-      "heat": 0.291,
+      "heat": 0.289,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -386,25 +369,8 @@
       "metric": {
         "comments": 27
       },
-      "heat": 0.29,
+      "heat": 0.262,
       "publishedAt": "2026-12-22T03:44:40.000Z"
-    },
-    {
-      "id": "hn:51011848",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "I do not consent to be governed by AI corporations",
-      "titleZh": "关于AI公司治理权的激烈探讨",
-      "why": "网友探讨AI企业权力扩张及其对公众主权的影响，引发广泛共鸣。",
-      "url": "https://news.ycombinator.com/item?id=51011848",
-      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "metric": {
-        "up": 400,
-        "comments": 189
-      },
-      "heat": 0.287,
-      "publishedAt": "2026-12-22T19:28:08.000Z"
     },
     {
       "id": "hf:paper:2612.34550",
@@ -417,27 +383,11 @@
       "url": "https://huggingface.co/papers/2612.34550",
       "link": "",
       "metric": {
-        "up": 45,
+        "up": 46,
         "comments": 1
       },
-      "heat": 0.25,
+      "heat": 0.254,
       "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1266570",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "你们的 6.3 Astra 都没被路由到 5.6 Luna 吗？",
-      "titleZh": "Gemini 6.3 Astra 模型路由异常反馈",
-      "why": "用户讨论部分Gemini Pro账号未能正常使用最新的6.3 Astra模型。",
-      "url": "https://www.v2ex.com/t/1266570",
-      "link": "",
-      "metric": {
-        "comments": 22
-      },
-      "heat": 0.237,
-      "publishedAt": "2026-12-22T03:16:13.000Z"
     },
     {
       "id": "hf:paper:2612.34577",
@@ -453,7 +403,7 @@
         "up": 42,
         "comments": 2
       },
-      "heat": 0.233,
+      "heat": 0.232,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -467,10 +417,10 @@
       "url": "https://news.ycombinator.com/item?id=51010557",
       "link": "",
       "metric": {
-        "up": 294,
-        "comments": 161
+        "up": 298,
+        "comments": 162
       },
-      "heat": 0.227,
+      "heat": 0.23,
       "publishedAt": "2026-12-22T18:00:00.000Z"
     },
     {
@@ -485,10 +435,10 @@
       "link": "",
       "metric": {
         "stars": 568,
-        "total": 12173
+        "total": 12177
       },
       "heat": 0.226,
-      "publishedAt": "2026-12-23T02:17:43.415Z"
+      "publishedAt": "2026-12-23T02:30:42.797Z"
     },
     {
       "id": "hf:paper:2612.35234",
@@ -504,8 +454,24 @@
         "up": 40,
         "comments": 2
       },
-      "heat": 0.222,
+      "heat": 0.221,
       "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1266570",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "你们的 6.3 Astra 都没被路由到 5.6 Luna 吗？",
+      "titleZh": "Gemini 6.3 Astra 模型路由异常反馈",
+      "why": "用户讨论部分Gemini Pro账号未能正常使用最新的6.3 Astra模型。",
+      "url": "https://www.v2ex.com/t/1266570",
+      "link": "",
+      "metric": {
+        "comments": 22
+      },
+      "heat": 0.214,
+      "publishedAt": "2026-12-22T03:16:13.000Z"
     },
     {
       "id": "hf:paper:2612.34071",
@@ -521,7 +487,7 @@
         "up": 37,
         "comments": 2
       },
-      "heat": 0.206,
+      "heat": 0.204,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -552,10 +518,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1515,
-        "trend": 1297
+        "likes": 1517,
+        "trend": 1298
       },
-      "heat": 0.18,
+      "heat": 0.179,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -569,10 +535,10 @@
       "url": "https://news.ycombinator.com/item?id=51012173",
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "metric": {
-        "up": 255,
-        "comments": 105
+        "up": 262,
+        "comments": 108
       },
-      "heat": 0.172,
+      "heat": 0.177,
       "publishedAt": "2026-12-22T19:47:35.000Z"
     },
     {
@@ -587,10 +553,10 @@
       "link": "",
       "metric": {
         "stars": 432,
-        "total": 167414
+        "total": 167420
       },
       "heat": 0.172,
-      "publishedAt": "2026-12-23T02:17:43.415Z"
+      "publishedAt": "2026-12-23T02:30:42.797Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -603,27 +569,11 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4725,
-        "trend": 1183
+        "likes": 4730,
+        "trend": 1186
       },
       "heat": 0.164,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "v2ex:1266708",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "只要涉及安全问题 codex 就躺平不干活了！",
-      "titleZh": "吐槽 AI 在处理安全相关问题时拒绝回复",
-      "why": "用户反馈编程辅助 AI 在触及安全合规问题时常无法正常工作，引起社区讨论。",
-      "url": "https://www.v2ex.com/t/1266708",
-      "link": "",
-      "metric": {
-        "comments": 15
-      },
-      "heat": 0.161,
-      "publishedAt": "2026-12-22T09:01:21.000Z"
     },
     {
       "id": "hf:paper:2612.35428",
@@ -639,7 +589,7 @@
         "up": 29,
         "comments": 3
       },
-      "heat": 0.161,
+      "heat": 0.16,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -660,6 +610,22 @@
       "publishedAt": "2026-12-22T17:56:45.000Z"
     },
     {
+      "id": "v2ex:1266708",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "只要涉及安全问题 codex 就躺平不干活了！",
+      "titleZh": "吐槽 AI 在处理安全相关问题时拒绝回复",
+      "why": "用户反馈编程辅助 AI 在触及安全合规问题时常无法正常工作，引起社区讨论。",
+      "url": "https://www.v2ex.com/t/1266708",
+      "link": "",
+      "metric": {
+        "comments": 15
+      },
+      "heat": 0.146,
+      "publishedAt": "2026-12-22T09:01:21.000Z"
+    },
+    {
       "id": "v2ex:1266703",
       "src": "v2ex",
       "source": "V2EX",
@@ -672,7 +638,7 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.151,
+      "heat": 0.136,
       "publishedAt": "2026-12-22T08:56:59.000Z"
     },
     {
@@ -687,10 +653,44 @@
       "link": "",
       "metric": {
         "stars": 338,
-        "total": 23762
+        "total": 23766
       },
       "heat": 0.134,
-      "publishedAt": "2026-12-23T02:17:43.415Z"
+      "publishedAt": "2026-12-23T02:30:42.797Z"
+    },
+    {
+      "id": "github:kalil0321/reverse-api-engineer",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "kalil0321/reverse-api-engineer：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "titleZh": "Reverse API Engineer：将任意网站一键反向工程为 API 客户…",
+      "why": "工具能配合 Cursor 和 Claude Code 使用，将网页逻辑快速转化为类型化 API。",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "link": "",
+      "metric": {
+        "stars": 324,
+        "total": 7981
+      },
+      "heat": 0.129,
+      "publishedAt": "2026-12-23T02:30:42.797Z"
+    },
+    {
+      "id": "github:earendil-works/pi",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "earendil-works/pi：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "titleZh": "Pi：集成了 LLM API 与代理循环的 AI 工具包",
+      "why": "提供统一的 LLM 接口与命令行终端交互，旨在简化 AI 代理开发流程。",
+      "url": "https://github.com/earendil-works/pi",
+      "link": "",
+      "metric": {
+        "stars": 321,
+        "total": 128581
+      },
+      "heat": 0.127,
+      "publishedAt": "2026-12-23T02:30:42.797Z"
     }
   ],
   "homeCount": 5
