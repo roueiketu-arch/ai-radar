@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T17:17:43.839Z",
+  "updatedAt": "2026-12-23T17:47:43.374Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 32
+      "count": 30
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 64
+      "count": 65
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51019938",
       "link": "",
       "metric": {
-        "up": 1298,
-        "comments": 549
+        "up": 1370,
+        "comments": 586
       },
       "heat": 1,
       "publishedAt": "2026-12-23T08:07:08.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2976,
-        "total": 10665
+        "total": 10708
       },
       "heat": 1,
-      "publishedAt": "2026-12-23T17:17:43.839Z"
+      "publishedAt": "2026-12-23T17:47:43.374Z"
     },
     {
       "id": "hf:paper:2612.36899",
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/papers/2612.35514",
       "link": "",
       "metric": {
-        "up": 74,
+        "up": 75,
         "comments": 1
       },
-      "heat": 0.796,
+      "heat": 0.806,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -115,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=51010756",
       "link": "",
       "metric": {
-        "up": 518,
-        "comments": 525
+        "up": 519,
+        "comments": 527
       },
-      "heat": 0.654,
+      "heat": 0.619,
       "publishedAt": "2026-12-22T18:13:58.000Z"
     },
     {
@@ -132,28 +132,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2494,
-        "trend": 2165
+        "likes": 2501,
+        "trend": 2171
       },
-      "heat": 0.582,
+      "heat": 0.584,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hn:51009951",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "titleZh": "Claude Opus 5.6 默认开启数据保留引发争议",
-      "why": "网友热议 Claude 新版本默认开启数据留存设置，引发隐私担忧。",
-      "url": "https://news.ycombinator.com/item?id=51009951",
-      "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "metric": {
-        "up": 655,
-        "comments": 276
-      },
-      "heat": 0.504,
-      "publishedAt": "2026-12-22T17:21:32.000Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -167,10 +150,10 @@
       "link": "",
       "metric": {
         "stars": 1287,
-        "total": 11309
+        "total": 11330
       },
       "heat": 0.432,
-      "publishedAt": "2026-12-23T17:17:43.839Z"
+      "publishedAt": "2026-12-23T17:47:43.374Z"
     },
     {
       "id": "hn:51020354",
@@ -183,10 +166,10 @@
       "url": "https://news.ycombinator.com/item?id=51020354",
       "link": "",
       "metric": {
-        "up": 411,
-        "comments": 307
+        "up": 433,
+        "comments": 330
       },
-      "heat": 0.428,
+      "heat": 0.43,
       "publishedAt": "2026-12-23T08:57:45.000Z"
     },
     {
@@ -201,10 +184,27 @@
       "link": "",
       "metric": {
         "stars": 1255,
-        "total": 168241
+        "total": 168264
       },
       "heat": 0.422,
-      "publishedAt": "2026-12-23T17:17:43.839Z"
+      "publishedAt": "2026-12-23T17:47:43.374Z"
+    },
+    {
+      "id": "hf:paper:2612.37744",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "titleZh": "Nested-MoE：无需重新训练即可适配不同内存需求的 MoE 模型",
+      "why": "研究提出一种新架构，允许单个 MoE 模型在不同内存限制下灵活运行，无需为每个场景单独训练。",
+      "url": "https://huggingface.co/papers/2612.37744",
+      "link": "",
+      "metric": {
+        "up": 36,
+        "comments": 1
+      },
+      "heat": 0.387,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hn:51011848",
@@ -218,61 +218,10 @@
       "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
       "metric": {
         "up": 476,
-        "comments": 240
+        "comments": 241
       },
-      "heat": 0.399,
+      "heat": 0.377,
       "publishedAt": "2026-12-22T19:28:08.000Z"
-    },
-    {
-      "id": "hn:51012173",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google got Gemini back to the frontier",
-      "titleZh": "Google Gemini 重返大模型第一梯队",
-      "why": "社区讨论 Gemini 系列模型的最新表现已追赶上行业顶级水平。",
-      "url": "https://news.ycombinator.com/item?id=51012173",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "metric": {
-        "up": 465,
-        "comments": 238
-      },
-      "heat": 0.393,
-      "publishedAt": "2026-12-22T19:47:35.000Z"
-    },
-    {
-      "id": "hn:51016411",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "titleZh": "Cloudflare 修改隐私条款，不再承诺不使用客户数据训练 LLM",
-      "why": "网友发现 Cloudflare 删除了关于不使用用户数据训练模型的声明，引发隐私担忧。",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "link": "",
-      "metric": {
-        "up": 747,
-        "comments": 93
-      },
-      "heat": 0.389,
-      "publishedAt": "2026-12-23T00:28:03.000Z"
-    },
-    {
-      "id": "hf:paper:2612.37744",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-      "titleZh": "Nested-MoE：无需重新训练即可适配不同内存需求的 MoE 模型",
-      "why": "研究提出一种新架构，允许单个 MoE 模型在不同内存限制下灵活运行，无需为每个场景单独训练。",
-      "url": "https://huggingface.co/papers/2612.37744",
-      "link": "",
-      "metric": {
-        "up": 35,
-        "comments": 1
-      },
-      "heat": 0.376,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.36998",
@@ -292,6 +241,40 @@
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
+      "id": "hn:51012173",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google got Gemini back to the frontier",
+      "titleZh": "Google Gemini 重返大模型第一梯队",
+      "why": "社区讨论 Gemini 系列模型的最新表现已追赶上行业顶级水平。",
+      "url": "https://news.ycombinator.com/item?id=51012173",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "metric": {
+        "up": 468,
+        "comments": 240
+      },
+      "heat": 0.373,
+      "publishedAt": "2026-12-22T19:47:35.000Z"
+    },
+    {
+      "id": "hn:51016411",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "titleZh": "Cloudflare 修改隐私条款，不再承诺不使用客户数据训练 LLM",
+      "why": "网友发现 Cloudflare 删除了关于不使用用户数据训练模型的声明，引发隐私担忧。",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "link": "",
+      "metric": {
+        "up": 755,
+        "comments": 96
+      },
+      "heat": 0.373,
+      "publishedAt": "2026-12-23T00:28:03.000Z"
+    },
+    {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
       "src": "hf",
       "source": "Hugging Face",
@@ -302,11 +285,28 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1600,
-        "trend": 1365
+        "likes": 1606,
+        "trend": 1370
       },
-      "heat": 0.367,
+      "heat": 0.368,
       "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
+      "id": "hf:paper:2612.35410",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+      "titleZh": "BeyondDRC：评估 LLM 在模拟 IC 布局中的真实可靠性",
+      "why": "研究指出现有大模型生成的芯片布局通过基础验证后仍可能失效，提出了更严格的评估方法。",
+      "url": "https://huggingface.co/papers/2612.35410",
+      "link": "",
+      "metric": {
+        "up": 34,
+        "comments": 2
+      },
+      "heat": 0.366,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "id": "github:google/gnm",
@@ -320,44 +320,10 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 8846
+        "total": 8856
       },
       "heat": 0.356,
-      "publishedAt": "2026-12-23T17:17:43.839Z"
-    },
-    {
-      "id": "hf:paper:2612.35410",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
-      "titleZh": "BeyondDRC：评估 LLM 在模拟 IC 布局中的真实可靠性",
-      "why": "研究指出现有大模型生成的芯片布局通过基础验证后仍可能失效，提出了更严格的评估方法。",
-      "url": "https://huggingface.co/papers/2612.35410",
-      "link": "",
-      "metric": {
-        "up": 33,
-        "comments": 2
-      },
-      "heat": 0.355,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51010557",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic is speedrunning the \"trust\" problem",
-      "titleZh": "Anthropic 正在面临严重的信任危机",
-      "why": "用户讨论 Anthropic 在扩张中逐渐偏离其最初的愿景，引发对该品牌信任度的争议。",
-      "url": "https://news.ycombinator.com/item?id=51010557",
-      "link": "",
-      "metric": {
-        "up": 337,
-        "comments": 181
-      },
-      "heat": 0.292,
-      "publishedAt": "2026-12-22T18:00:00.000Z"
+      "publishedAt": "2026-12-23T17:47:43.374Z"
     },
     {
       "id": "hf:paper:2612.37602",
@@ -370,10 +336,10 @@
       "url": "https://huggingface.co/papers/2612.37602",
       "link": "",
       "metric": {
-        "up": 27,
+        "up": 28,
         "comments": 1
       },
-      "heat": 0.29,
+      "heat": 0.301,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -387,11 +353,28 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4807,
-        "trend": 1054
+        "likes": 4813,
+        "trend": 1051
       },
       "heat": 0.283,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "hn:51010557",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "titleZh": "Anthropic 正在面临严重的信任危机",
+      "why": "用户讨论 Anthropic 在扩张中逐渐偏离其最初的愿景，引发对该品牌信任度的争议。",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "link": "",
+      "metric": {
+        "up": 340,
+        "comments": 181
+      },
+      "heat": 0.276,
+      "publishedAt": "2026-12-22T18:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.36271",
@@ -411,6 +394,40 @@
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
+      "id": "github:hkuds/vibe-trading",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "HKUDS/Vibe-Trading：\"Vibe-Trading: Your Personal Trading Agent\"",
+      "titleZh": "Vibe-Trading：一款个性化的AI交易智能体",
+      "why": "针对量化交易场景推出的AI智能体，旨在辅助用户进行个人交易决策。",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "link": "",
+      "metric": {
+        "stars": 744,
+        "total": 43010
+      },
+      "heat": 0.25,
+      "publishedAt": "2026-12-23T17:47:43.374Z"
+    },
+    {
+      "id": "hn:51022703",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "titleZh": "Claude 3.5 Sonnet 的 JSON 输出稳定性遭到用户质疑",
+      "why": "用户反馈新版 API 在生成 JSON 时不再保证格式准确，且失败仍会扣费。",
+      "url": "https://news.ycombinator.com/item?id=51022703",
+      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "metric": {
+        "up": 392,
+        "comments": 119
+      },
+      "heat": 0.248,
+      "publishedAt": "2026-12-23T13:19:20.000Z"
+    },
+    {
       "id": "hn:51014479",
       "src": "hn",
       "source": "Hacker News",
@@ -422,9 +439,9 @@
       "link": "https://mistral.ai/pricing/",
       "metric": {
         "up": 392,
-        "comments": 112
+        "comments": 114
       },
-      "heat": 0.257,
+      "heat": 0.244,
       "publishedAt": "2026-12-22T22:02:33.000Z"
     },
     {
@@ -438,62 +455,11 @@
       "url": "https://news.ycombinator.com/item?id=51019176",
       "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
       "metric": {
-        "up": 362,
+        "up": 373,
         "comments": 120
       },
-      "heat": 0.251,
+      "heat": 0.241,
       "publishedAt": "2026-12-23T06:27:34.000Z"
-    },
-    {
-      "id": "github:hkuds/vibe-trading",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "HKUDS/Vibe-Trading：\"Vibe-Trading: Your Personal Trading Agent\"",
-      "titleZh": "Vibe-Trading：一款个性化的AI交易智能体",
-      "why": "针对量化交易场景推出的AI智能体，旨在辅助用户进行个人交易决策。",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "link": "",
-      "metric": {
-        "stars": 744,
-        "total": 42994
-      },
-      "heat": 0.25,
-      "publishedAt": "2026-12-23T17:17:43.839Z"
-    },
-    {
-      "id": "hn:51013474",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI is worse for the climate than previously known",
-      "titleZh": "研究指出AI对气候的影响比预想更严重",
-      "why": "网友热议人工智能发展带来的碳排放和环境成本被严重低估。",
-      "url": "https://news.ycombinator.com/item?id=51013474",
-      "link": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "metric": {
-        "up": 240,
-        "comments": 161
-      },
-      "heat": 0.235,
-      "publishedAt": "2026-12-22T21:02:33.000Z"
-    },
-    {
-      "id": "hn:51022703",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "titleZh": "Claude 3.5 Sonnet 的 JSON 输出稳定性遭到用户质疑",
-      "why": "用户反馈新版 API 在生成 JSON 时不再保证格式准确，且失败仍会扣费。",
-      "url": "https://news.ycombinator.com/item?id=51022703",
-      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "metric": {
-        "up": 328,
-        "comments": 110
-      },
-      "heat": 0.229,
-      "publishedAt": "2026-12-23T13:19:20.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -506,11 +472,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11400,
-        "trend": 834
+        "likes": 11407,
+        "trend": 835
       },
       "heat": 0.224,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:51013474",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI is worse for the climate than previously known",
+      "titleZh": "研究指出AI对气候的影响比预想更严重",
+      "why": "网友热议人工智能发展带来的碳排放和环境成本被严重低估。",
+      "url": "https://news.ycombinator.com/item?id=51013474",
+      "link": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "metric": {
+        "up": 241,
+        "comments": 161
+      },
+      "heat": 0.221,
+      "publishedAt": "2026-12-22T21:02:33.000Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -524,10 +507,10 @@
       "link": "",
       "metric": {
         "stars": 648,
-        "total": 13687
+        "total": 13694
       },
       "heat": 0.218,
-      "publishedAt": "2026-12-23T17:17:43.839Z"
+      "publishedAt": "2026-12-23T17:47:43.374Z"
     },
     {
       "id": "hn:51022760",
@@ -540,10 +523,10 @@
       "url": "https://news.ycombinator.com/item?id=51022760",
       "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
       "metric": {
-        "up": 114,
-        "comments": 195
+        "up": 115,
+        "comments": 199
       },
-      "heat": 0.21,
+      "heat": 0.202,
       "publishedAt": "2026-12-23T13:24:42.000Z"
     },
     {
@@ -555,6 +538,23 @@
       "titleZh": "VOVR：一种无需文本提示的视觉视频修复模型",
       "why": "该模型通过纯视觉路径提升视频修复的连贯性，解决了传统扩散模型细节合成问题。",
       "url": "https://huggingface.co/papers/2612.37737",
+      "link": "",
+      "metric": {
+        "up": 18,
+        "comments": 1
+      },
+      "heat": 0.194,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.36757",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
+      "titleZh": "S2S3D：基于视频生成先验的3D场景转换框架",
+      "why": "该框架解决了3D场景在多视角下保持一致性编辑的难题，利用视频生成先验实现高效转换。",
+      "url": "https://huggingface.co/papers/2612.36757",
       "link": "",
       "metric": {
         "up": 18,
@@ -592,10 +592,10 @@
       "link": "",
       "metric": {
         "stars": 571,
-        "total": 13551
+        "total": 13562
       },
       "heat": 0.192,
-      "publishedAt": "2026-12-23T17:17:43.839Z"
+      "publishedAt": "2026-12-23T17:47:43.374Z"
     },
     {
       "id": "hn:51019266",
@@ -608,28 +608,11 @@
       "url": "https://news.ycombinator.com/item?id=51019266",
       "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "metric": {
-        "up": 172,
-        "comments": 139
+        "up": 174,
+        "comments": 140
       },
-      "heat": 0.188,
+      "heat": 0.179,
       "publishedAt": "2026-12-23T06:40:37.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 888,
-        "trend": 701
-      },
-      "heat": 0.188,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "github:earendil-works/pi",
@@ -643,27 +626,10 @@
       "link": "",
       "metric": {
         "stars": 534,
-        "total": 128875
+        "total": 128882
       },
       "heat": 0.179,
-      "publishedAt": "2026-12-23T17:17:43.839Z"
-    },
-    {
-      "id": "hn:51010508",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "titleZh": "社区质疑Anthropic新语言Rattle代码原创性",
-      "why": "网友讨论该语言代码库中开源占比过高，质疑其创新价值。",
-      "url": "https://news.ycombinator.com/item?id=51010508",
-      "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
-      "metric": {
-        "up": 235,
-        "comments": 95
-      },
-      "heat": 0.177,
-      "publishedAt": "2026-12-22T17:56:45.000Z"
+      "publishedAt": "2026-12-23T17:47:43.374Z"
     },
     {
       "id": "github:nvidia/garak",
@@ -677,10 +643,27 @@
       "link": "",
       "metric": {
         "stars": 508,
-        "total": 12838
+        "total": 12842
       },
       "heat": 0.171,
-      "publishedAt": "2026-12-23T17:17:43.839Z"
+      "publishedAt": "2026-12-23T17:47:43.374Z"
+    },
+    {
+      "id": "hn:51010508",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "titleZh": "社区质疑Anthropic新语言Rattle代码原创性",
+      "why": "网友讨论该语言代码库中开源占比过高，质疑其创新价值。",
+      "url": "https://news.ycombinator.com/item?id=51010508",
+      "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "metric": {
+        "up": 235,
+        "comments": 97
+      },
+      "heat": 0.169,
+      "publishedAt": "2026-12-22T17:56:45.000Z"
     },
     {
       "id": "github:jakubantalik/transitions.dev",
@@ -694,10 +677,27 @@
       "link": "",
       "metric": {
         "stars": 495,
-        "total": 7803
+        "total": 7817
       },
       "heat": 0.166,
-      "publishedAt": "2026-12-23T17:17:43.839Z"
+      "publishedAt": "2026-12-23T17:47:43.374Z"
+    },
+    {
+      "id": "github:deepseek-ai/3fs",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "deepseek-ai/3FS：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "titleZh": "DeepSeek 开源高性能 AI 分布式文件系统 3FS",
+      "why": "专为解决大规模 AI 训练和推理任务中的存储性能瓶颈。",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "link": "",
+      "metric": {
+        "stars": 494,
+        "total": 12464
+      },
+      "heat": 0.166,
+      "publishedAt": "2026-12-23T17:47:43.374Z"
     }
   ],
   "homeCount": 5
