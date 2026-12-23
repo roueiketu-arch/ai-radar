@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:47:44.158Z",
+  "updatedAt": "2026-12-23T16:17:44.947Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "github": {
       "ok": true,
-      "count": 15
+      "count": 14
     },
     "hf": {
       "ok": true,
@@ -20,21 +20,21 @@
   },
   "items": [
     {
-      "id": "hn:51008586",
+      "id": "hn:51019938",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "titleZh": "Mistral Discovery：为科研人员打造的边缘 AI 工具",
-      "why": "该项目旨在将前沿 AI 模型能力带给科研人员，助力科学探索。",
-      "url": "https://news.ycombinator.com/item?id=51008586",
-      "link": "https://mistral.ai/news/mistral-discovery/",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "titleZh": "Claude 限制增加引发开发者不满，正转向开源模型",
+      "why": "开发者抱怨 Claude 安全限制过于严苛，导致正常开发工作受阻，引发对使用开源模型的关注。",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "link": "",
       "metric": {
-        "up": 1539,
-        "comments": 315
+        "up": 1153,
+        "comments": 457
       },
       "heat": 1,
-      "publishedAt": "2026-12-22T15:58:09.000Z"
+      "publishedAt": "2026-12-23T08:07:08.000Z"
     },
     {
       "id": "github:nvidia/noca",
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2976,
-        "total": 10512
+        "total": 10571
       },
       "heat": 1,
-      "publishedAt": "2026-12-23T15:47:44.158Z"
+      "publishedAt": "2026-12-23T16:17:44.947Z"
     },
     {
       "id": "hf:paper:2612.36899",
@@ -64,28 +64,11 @@
       "url": "https://huggingface.co/papers/2612.36899",
       "link": "",
       "metric": {
-        "up": 91,
+        "up": 92,
         "comments": 1
       },
       "heat": 1,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51019938",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "titleZh": "Claude 限制增加引发开发者不满，正转向开源模型",
-      "why": "开发者抱怨 Claude 安全限制过于严苛，导致正常开发工作受阻，引发对使用开源模型的关注。",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "link": "",
-      "metric": {
-        "up": 1086,
-        "comments": 427
-      },
-      "heat": 0.894,
-      "publishedAt": "2026-12-23T08:07:08.000Z"
     },
     {
       "id": "hf:paper:2612.35593",
@@ -101,7 +84,7 @@
         "up": 80,
         "comments": 3
       },
-      "heat": 0.879,
+      "heat": 0.87,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -118,7 +101,7 @@
         "up": 74,
         "comments": 1
       },
-      "heat": 0.813,
+      "heat": 0.804,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -132,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=51010756",
       "link": "",
       "metric": {
-        "up": 515,
-        "comments": 523
+        "up": 516,
+        "comments": 524
       },
-      "heat": 0.72,
+      "heat": 0.757,
       "publishedAt": "2026-12-22T18:13:58.000Z"
     },
     {
@@ -149,10 +132,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2478,
-        "trend": 2153
+        "likes": 2484,
+        "trend": 2157
       },
-      "heat": 0.591,
+      "heat": 0.586,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -166,11 +149,28 @@
       "url": "https://news.ycombinator.com/item?id=51009951",
       "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
       "metric": {
-        "up": 654,
+        "up": 655,
         "comments": 276
       },
-      "heat": 0.556,
+      "heat": 0.584,
       "publishedAt": "2026-12-22T17:21:32.000Z"
+    },
+    {
+      "id": "hn:51011848",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "I do not consent to be governed by AI corporations",
+      "titleZh": "关于AI公司治理权的激烈探讨",
+      "why": "网友探讨AI企业权力扩张及其对公众主权的影响，引发广泛共鸣。",
+      "url": "https://news.ycombinator.com/item?id=51011848",
+      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "metric": {
+        "up": 471,
+        "comments": 234
+      },
+      "heat": 0.454,
+      "publishedAt": "2026-12-22T19:28:08.000Z"
     },
     {
       "id": "hn:51012173",
@@ -183,11 +183,28 @@
       "url": "https://news.ycombinator.com/item?id=51012173",
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "metric": {
-        "up": 462,
+        "up": 464,
         "comments": 237
       },
-      "heat": 0.432,
+      "heat": 0.454,
       "publishedAt": "2026-12-22T19:47:35.000Z"
+    },
+    {
+      "id": "hn:51016411",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "titleZh": "Cloudflare 修改隐私条款，不再承诺不使用客户数据训练 LLM",
+      "why": "网友发现 Cloudflare 删除了关于不使用用户数据训练模型的声明，引发隐私担忧。",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "link": "",
+      "metric": {
+        "up": 720,
+        "comments": 88
+      },
+      "heat": 0.433,
+      "publishedAt": "2026-12-23T00:28:03.000Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -201,27 +218,27 @@
       "link": "",
       "metric": {
         "stars": 1287,
-        "total": 11240
+        "total": 11265
       },
       "heat": 0.432,
-      "publishedAt": "2026-12-23T15:47:44.158Z"
+      "publishedAt": "2026-12-23T16:17:44.947Z"
     },
     {
-      "id": "hn:51011848",
+      "id": "hn:51020354",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "I do not consent to be governed by AI corporations",
-      "titleZh": "关于AI公司治理权的激烈探讨",
-      "why": "网友探讨AI企业权力扩张及其对公众主权的影响，引发广泛共鸣。",
-      "url": "https://news.ycombinator.com/item?id=51011848",
-      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "titleZh": "AI 成为操作系统：安全机制会导向反乌托邦吗？",
+      "why": "网友探讨 AI 是否将全面取代传统应用界面，并对未来 AI 安全监管引发的社会后果提出质疑。",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "link": "",
       "metric": {
-        "up": 468,
-        "comments": 233
+        "up": 362,
+        "comments": 258
       },
-      "heat": 0.431,
-      "publishedAt": "2026-12-22T19:28:08.000Z"
+      "heat": 0.425,
+      "publishedAt": "2026-12-23T08:57:45.000Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -235,27 +252,10 @@
       "link": "",
       "metric": {
         "stars": 1255,
-        "total": 168145
+        "total": 168176
       },
       "heat": 0.422,
-      "publishedAt": "2026-12-23T15:47:44.158Z"
-    },
-    {
-      "id": "hn:51016411",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "titleZh": "Cloudflare 修改隐私条款，不再承诺不使用客户数据训练 LLM",
-      "why": "网友发现 Cloudflare 删除了关于不使用用户数据训练模型的声明，引发隐私担忧。",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "link": "",
-      "metric": {
-        "up": 701,
-        "comments": 83
-      },
-      "heat": 0.4,
-      "publishedAt": "2026-12-23T00:28:03.000Z"
+      "publishedAt": "2026-12-23T16:17:44.947Z"
     },
     {
       "id": "hf:paper:2612.37744",
@@ -271,8 +271,25 @@
         "up": 35,
         "comments": 1
       },
-      "heat": 0.385,
+      "heat": 0.38,
       "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
+      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "",
+      "metric": {
+        "likes": 1595,
+        "trend": 1363
+      },
+      "heat": 0.37,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "hf:paper:2612.36998",
@@ -288,42 +305,8 @@
         "up": 34,
         "comments": 1
       },
-      "heat": 0.374,
+      "heat": 0.37,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
-      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 1589,
-        "trend": 1358
-      },
-      "heat": 0.373,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hn:51020354",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "titleZh": "AI 成为操作系统：安全机制会导向反乌托邦吗？",
-      "why": "网友探讨 AI 是否将全面取代传统应用界面，并对未来 AI 安全监管引发的社会后果提出质疑。",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "link": "",
-      "metric": {
-        "up": 336,
-        "comments": 234
-      },
-      "heat": 0.371,
-      "publishedAt": "2026-12-23T08:57:45.000Z"
     },
     {
       "id": "hf:paper:2612.35410",
@@ -339,7 +322,7 @@
         "up": 33,
         "comments": 2
       },
-      "heat": 0.363,
+      "heat": 0.359,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -354,10 +337,10 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 8812
+        "total": 8825
       },
       "heat": 0.356,
-      "publishedAt": "2026-12-23T15:47:44.158Z"
+      "publishedAt": "2026-12-23T16:17:44.947Z"
     },
     {
       "id": "hn:51010557",
@@ -373,8 +356,25 @@
         "up": 333,
         "comments": 177
       },
-      "heat": 0.317,
+      "heat": 0.332,
       "publishedAt": "2026-12-22T18:00:00.000Z"
+    },
+    {
+      "id": "hn:51014479",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "titleZh": "Mistral 发布全新 Max 模型，单次对话成本高达 1.8k 美元",
+      "why": "用户讨论该模型极高的定价门槛，质疑其在实际商业应用中的性价比。",
+      "url": "https://news.ycombinator.com/item?id=51014479",
+      "link": "https://mistral.ai/pricing/",
+      "metric": {
+        "up": 391,
+        "comments": 111
+      },
+      "heat": 0.297,
+      "publishedAt": "2026-12-22T22:02:33.000Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -387,10 +387,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4798,
-        "trend": 1070
+        "likes": 4802,
+        "trend": 1069
       },
-      "heat": 0.294,
+      "heat": 0.29,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -407,25 +407,8 @@
         "up": 26,
         "comments": 1
       },
-      "heat": 0.286,
+      "heat": 0.283,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51014479",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "titleZh": "Mistral 发布全新 Max 模型，单次对话成本高达 1.8k 美元",
-      "why": "用户讨论该模型极高的定价门槛，质疑其在实际商业应用中的性价比。",
-      "url": "https://news.ycombinator.com/item?id=51014479",
-      "link": "https://mistral.ai/pricing/",
-      "metric": {
-        "up": 390,
-        "comments": 111
-      },
-      "heat": 0.282,
-      "publishedAt": "2026-12-22T22:02:33.000Z"
     },
     {
       "id": "hf:paper:2612.36271",
@@ -441,7 +424,7 @@
         "up": 25,
         "comments": 1
       },
-      "heat": 0.275,
+      "heat": 0.272,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -458,8 +441,25 @@
         "up": 239,
         "comments": 161
       },
-      "heat": 0.259,
+      "heat": 0.271,
       "publishedAt": "2026-12-22T21:02:33.000Z"
+    },
+    {
+      "id": "hn:51019176",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "titleZh": "Moonshot AI 发布 Kimi 3.2 Flash 模型",
+      "why": "Moonshot AI 推出新款轻量化大模型，在推理速度和效率方面引发开发者讨论。",
+      "url": "https://news.ycombinator.com/item?id=51019176",
+      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "metric": {
+        "up": 334,
+        "comments": 107
+      },
+      "heat": 0.265,
+      "publishedAt": "2026-12-23T06:27:34.000Z"
     },
     {
       "id": "github:hkuds/vibe-trading",
@@ -473,27 +473,10 @@
       "link": "",
       "metric": {
         "stars": 744,
-        "total": 42929
+        "total": 42958
       },
       "heat": 0.25,
-      "publishedAt": "2026-12-23T15:47:44.158Z"
-    },
-    {
-      "id": "hn:51019176",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Moonshot Kimi 3.2 Flash",
-      "titleZh": "Moonshot AI 发布 Kimi 3.2 Flash 模型",
-      "why": "Moonshot AI 推出新款轻量化大模型，在推理速度和效率方面引发开发者讨论。",
-      "url": "https://news.ycombinator.com/item?id=51019176",
-      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "metric": {
-        "up": 322,
-        "comments": 99
-      },
-      "heat": 0.24,
-      "publishedAt": "2026-12-23T06:27:34.000Z"
+      "publishedAt": "2026-12-23T16:17:44.947Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -506,11 +489,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11394,
-        "trend": 842
+        "likes": 11397,
+        "trend": 839
       },
-      "heat": 0.231,
+      "heat": 0.228,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:51022760",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Great AI Freakout Is Coming",
+      "titleZh": "深度解读：AI 带来的技术焦虑与社会变革",
+      "why": "文章探讨了 AI 快速发展对社会带来的广泛影响与潜在冲突，引发了社区对行业未来的热议。",
+      "url": "https://news.ycombinator.com/item?id=51022760",
+      "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "metric": {
+        "up": 107,
+        "comments": 174
+      },
+      "heat": 0.22,
+      "publishedAt": "2026-12-23T13:24:42.000Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -524,10 +524,10 @@
       "link": "",
       "metric": {
         "stars": 648,
-        "total": 13645
+        "total": 13660
       },
       "heat": 0.218,
-      "publishedAt": "2026-12-23T15:47:44.158Z"
+      "publishedAt": "2026-12-23T16:17:44.947Z"
     },
     {
       "id": "hn:51019266",
@@ -540,28 +540,11 @@
       "url": "https://news.ycombinator.com/item?id=51019266",
       "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "metric": {
-        "up": 169,
+        "up": 170,
         "comments": 136
       },
-      "heat": 0.203,
+      "heat": 0.214,
       "publishedAt": "2026-12-23T06:40:37.000Z"
-    },
-    {
-      "id": "hf:paper:2612.37737",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "VOVR: Effective Vision-Only Video Restoration",
-      "titleZh": "VOVR：一种无需文本提示的视觉视频修复模型",
-      "why": "该模型通过纯视觉路径提升视频修复的连贯性，解决了传统扩散模型细节合成问题。",
-      "url": "https://huggingface.co/papers/2612.37737",
-      "link": "",
-      "metric": {
-        "up": 18,
-        "comments": 1
-      },
-      "heat": 0.198,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hn:51010508",
@@ -577,8 +560,25 @@
         "up": 235,
         "comments": 93
       },
-      "heat": 0.194,
+      "heat": 0.204,
       "publishedAt": "2026-12-22T17:56:45.000Z"
+    },
+    {
+      "id": "hf:paper:2612.37737",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "VOVR: Effective Vision-Only Video Restoration",
+      "titleZh": "VOVR：一种无需文本提示的视觉视频修复模型",
+      "why": "该模型通过纯视觉路径提升视频修复的连贯性，解决了传统扩散模型细节合成问题。",
+      "url": "https://huggingface.co/papers/2612.37737",
+      "link": "",
+      "metric": {
+        "up": 18,
+        "comments": 1
+      },
+      "heat": 0.196,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "github:mengto/skills",
@@ -592,10 +592,10 @@
       "link": "",
       "metric": {
         "stars": 571,
-        "total": 13512
+        "total": 13529
       },
       "heat": 0.192,
-      "publishedAt": "2026-12-23T15:47:44.158Z"
+      "publishedAt": "2026-12-23T16:17:44.947Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -608,28 +608,11 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 884,
-        "trend": 697
+        "likes": 885,
+        "trend": 698
       },
-      "heat": 0.191,
+      "heat": 0.19,
       "publishedAt": "2026-12-18T05:31:50.000Z"
-    },
-    {
-      "id": "hn:51022760",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The Great AI Freakout Is Coming",
-      "titleZh": "深度解读：AI 带来的技术焦虑与社会变革",
-      "why": "文章探讨了 AI 快速发展对社会带来的广泛影响与潜在冲突，引发了社区对行业未来的热议。",
-      "url": "https://news.ycombinator.com/item?id=51022760",
-      "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "metric": {
-        "up": 99,
-        "comments": 156
-      },
-      "heat": 0.189,
-      "publishedAt": "2026-12-23T13:24:42.000Z"
     },
     {
       "id": "hf:paper:2612.36757",
@@ -645,25 +628,8 @@
         "up": 17,
         "comments": 1
       },
-      "heat": 0.187,
+      "heat": 0.185,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "github:sickn33/agentic-awesome-skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "sickn33/agentic-awesome-skills：3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "titleZh": "Agentic Awesome Skills：提供超3800种AI智能体技能",
-      "why": "为Claude Code、Cursor等提供海量可重用的AI智能体技能库，方便开发者调用。",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "link": "",
-      "metric": {
-        "stars": 539,
-        "total": 54604
-      },
-      "heat": 0.181,
-      "publishedAt": "2026-12-23T15:47:44.158Z"
     },
     {
       "id": "github:earendil-works/pi",
@@ -677,10 +643,10 @@
       "link": "",
       "metric": {
         "stars": 534,
-        "total": 128851
+        "total": 128859
       },
       "heat": 0.179,
-      "publishedAt": "2026-12-23T15:47:44.158Z"
+      "publishedAt": "2026-12-23T16:17:44.947Z"
     },
     {
       "id": "github:nvidia/garak",
@@ -694,10 +660,44 @@
       "link": "",
       "metric": {
         "stars": 508,
-        "total": 12814
+        "total": 12826
       },
       "heat": 0.171,
-      "publishedAt": "2026-12-23T15:47:44.158Z"
+      "publishedAt": "2026-12-23T16:17:44.947Z"
+    },
+    {
+      "id": "github:jakubantalik/transitions.dev",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Jakubantalik/transitions.dev：UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "titleZh": "Transitions.dev：专为 UI 动效设计的 AI 辅助库",
+      "why": "内置 40 余种精心制作的转场效果，旨在为 UI 开发工作流提供动效代理支持。",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "link": "",
+      "metric": {
+        "stars": 495,
+        "total": 7779
+      },
+      "heat": 0.166,
+      "publishedAt": "2026-12-23T16:17:44.947Z"
+    },
+    {
+      "id": "github:deepseek-ai/3fs",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "deepseek-ai/3FS：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "titleZh": "DeepSeek 开源高性能 AI 分布式文件系统 3FS",
+      "why": "专为解决大规模 AI 训练和推理任务中的存储性能瓶颈。",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "link": "",
+      "metric": {
+        "stars": 494,
+        "total": 12446
+      },
+      "heat": 0.166,
+      "publishedAt": "2026-12-23T16:17:44.947Z"
     }
   ],
   "homeCount": 5
