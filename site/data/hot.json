@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T18:17:45.122Z",
+  "updatedAt": "2026-12-23T18:47:44.454Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 29
+      "count": 30
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 65
+      "count": 64
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51019938",
       "link": "",
       "metric": {
-        "up": 1429,
-        "comments": 606
+        "up": 1490,
+        "comments": 641
       },
       "heat": 1,
       "publishedAt": "2026-12-23T08:07:08.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2976,
-        "total": 10756
+        "total": 10796
       },
       "heat": 1,
-      "publishedAt": "2026-12-23T18:17:45.122Z"
+      "publishedAt": "2026-12-23T18:47:44.454Z"
     },
     {
       "id": "hf:paper:2612.36899",
@@ -81,10 +81,10 @@
       "url": "https://huggingface.co/papers/2612.35593",
       "link": "",
       "metric": {
-        "up": 81,
+        "up": 82,
         "comments": 3
       },
-      "heat": 0.871,
+      "heat": 0.882,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/papers/2612.35514",
       "link": "",
       "metric": {
-        "up": 75,
+        "up": 76,
         "comments": 1
       },
-      "heat": 0.806,
+      "heat": 0.817,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -115,28 +115,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2504,
-        "trend": 2174
+        "likes": 2505,
+        "trend": 2175
       },
-      "heat": 0.584,
+      "heat": 0.585,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hn:51020354",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "titleZh": "AI 成为操作系统：安全机制会导向反乌托邦吗？",
-      "why": "网友探讨 AI 是否将全面取代传统应用界面，并对未来 AI 安全监管引发的社会后果提出质疑。",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "link": "",
-      "metric": {
-        "up": 455,
-        "comments": 344
-      },
-      "heat": 0.433,
-      "publishedAt": "2026-12-23T08:57:45.000Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -150,10 +133,27 @@
       "link": "",
       "metric": {
         "stars": 1287,
-        "total": 11362
+        "total": 11384
       },
       "heat": 0.432,
-      "publishedAt": "2026-12-23T18:17:45.122Z"
+      "publishedAt": "2026-12-23T18:47:44.454Z"
+    },
+    {
+      "id": "hn:51020354",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "titleZh": "AI 成为操作系统：安全机制会导向反乌托邦吗？",
+      "why": "网友探讨 AI 是否将全面取代传统应用界面，并对未来 AI 安全监管引发的社会后果提出质疑。",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "link": "",
+      "metric": {
+        "up": 472,
+        "comments": 359
+      },
+      "heat": 0.429,
+      "publishedAt": "2026-12-23T08:57:45.000Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -167,10 +167,10 @@
       "link": "",
       "metric": {
         "stars": 1255,
-        "total": 168293
+        "total": 168316
       },
       "heat": 0.422,
-      "publishedAt": "2026-12-23T18:17:45.122Z"
+      "publishedAt": "2026-12-23T18:47:44.454Z"
     },
     {
       "id": "hf:paper:2612.37744",
@@ -241,21 +241,21 @@
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
-      "id": "hn:51011848",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "I do not consent to be governed by AI corporations",
-      "titleZh": "关于AI公司治理权的激烈探讨",
-      "why": "网友探讨AI企业权力扩张及其对公众主权的影响，引发广泛共鸣。",
-      "url": "https://news.ycombinator.com/item?id=51011848",
-      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "id": "github:google/gnm",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "google/GNM：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "titleZh": "Google 发布 GNM：参数化人体模型开放生态",
+      "why": "Google推出的开源项目，旨在构建参数化的人体模型和感知技术栈。",
+      "url": "https://github.com/google/GNM",
+      "link": "",
       "metric": {
-        "up": 478,
-        "comments": 242
+        "stars": 1059,
+        "total": 8874
       },
-      "heat": 0.364,
-      "publishedAt": "2026-12-22T19:28:08.000Z"
+      "heat": 0.356,
+      "publishedAt": "2026-12-23T18:47:44.454Z"
     },
     {
       "id": "hn:51016411",
@@ -268,11 +268,28 @@
       "url": "https://news.ycombinator.com/item?id=51016411",
       "link": "",
       "metric": {
-        "up": 767,
-        "comments": 97
+        "up": 782,
+        "comments": 99
       },
-      "heat": 0.364,
+      "heat": 0.354,
       "publishedAt": "2026-12-23T00:28:03.000Z"
+    },
+    {
+      "id": "hn:51011848",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "I do not consent to be governed by AI corporations",
+      "titleZh": "关于AI公司治理权的激烈探讨",
+      "why": "网友探讨AI企业权力扩张及其对公众主权的影响，引发广泛共鸣。",
+      "url": "https://news.ycombinator.com/item?id=51011848",
+      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "metric": {
+        "up": 480,
+        "comments": 244
+      },
+      "heat": 0.349,
+      "publishedAt": "2026-12-22T19:28:08.000Z"
     },
     {
       "id": "hn:51012173",
@@ -285,28 +302,11 @@
       "url": "https://news.ycombinator.com/item?id=51012173",
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "metric": {
-        "up": 469,
-        "comments": 241
+        "up": 470,
+        "comments": 243
       },
-      "heat": 0.36,
+      "heat": 0.345,
       "publishedAt": "2026-12-22T19:47:35.000Z"
-    },
-    {
-      "id": "github:google/gnm",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "google/GNM：An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "titleZh": "Google 发布 GNM：参数化人体模型开放生态",
-      "why": "Google推出的开源项目，旨在构建参数化的人体模型和感知技术栈。",
-      "url": "https://github.com/google/GNM",
-      "link": "",
-      "metric": {
-        "stars": 1059,
-        "total": 8863
-      },
-      "heat": 0.356,
-      "publishedAt": "2026-12-23T18:17:45.122Z"
     },
     {
       "id": "hf:paper:2612.37602",
@@ -326,23 +326,6 @@
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
-      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 4816,
-        "trend": 1049
-      },
-      "heat": 0.282,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
       "id": "hn:51022703",
       "src": "hn",
       "source": "Hacker News",
@@ -353,11 +336,28 @@
       "url": "https://news.ycombinator.com/item?id=51022703",
       "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
       "metric": {
-        "up": 462,
-        "comments": 132
+        "up": 507,
+        "comments": 152
       },
-      "heat": 0.275,
+      "heat": 0.293,
       "publishedAt": "2026-12-23T13:19:20.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
+      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 4818,
+        "trend": 1043
+      },
+      "heat": 0.28,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hf:paper:2612.36271",
@@ -388,10 +388,10 @@
       "link": "",
       "metric": {
         "stars": 744,
-        "total": 43028
+        "total": 43044
       },
       "heat": 0.25,
-      "publishedAt": "2026-12-23T18:17:45.122Z"
+      "publishedAt": "2026-12-23T18:47:44.454Z"
     },
     {
       "id": "hn:51019176",
@@ -404,28 +404,11 @@
       "url": "https://news.ycombinator.com/item?id=51019176",
       "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
       "metric": {
-        "up": 384,
-        "comments": 125
-      },
-      "heat": 0.24,
-      "publishedAt": "2026-12-23T06:27:34.000Z"
-    },
-    {
-      "id": "hn:51014479",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "titleZh": "Mistral 发布全新 Max 模型，单次对话成本高达 1.8k 美元",
-      "why": "用户讨论该模型极高的定价门槛，质疑其在实际商业应用中的性价比。",
-      "url": "https://news.ycombinator.com/item?id=51014479",
-      "link": "https://mistral.ai/pricing/",
-      "metric": {
-        "up": 392,
-        "comments": 114
+        "up": 395,
+        "comments": 128
       },
       "heat": 0.235,
-      "publishedAt": "2026-12-22T22:02:33.000Z"
+      "publishedAt": "2026-12-23T06:27:34.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -438,11 +421,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11412,
-        "trend": 836
+        "likes": 11415,
+        "trend": 837
       },
       "heat": 0.225,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:51014479",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "titleZh": "Mistral 发布全新 Max 模型，单次对话成本高达 1.8k 美元",
+      "why": "用户讨论该模型极高的定价门槛，质疑其在实际商业应用中的性价比。",
+      "url": "https://news.ycombinator.com/item?id=51014479",
+      "link": "https://mistral.ai/pricing/",
+      "metric": {
+        "up": 393,
+        "comments": 114
+      },
+      "heat": 0.224,
+      "publishedAt": "2026-12-22T22:02:33.000Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -456,27 +456,10 @@
       "link": "",
       "metric": {
         "stars": 648,
-        "total": 13708
+        "total": 13718
       },
       "heat": 0.218,
-      "publishedAt": "2026-12-23T18:17:45.122Z"
-    },
-    {
-      "id": "hn:51013474",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI is worse for the climate than previously known",
-      "titleZh": "研究指出AI对气候的影响比预想更严重",
-      "why": "网友热议人工智能发展带来的碳排放和环境成本被严重低估。",
-      "url": "https://news.ycombinator.com/item?id=51013474",
-      "link": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "metric": {
-        "up": 241,
-        "comments": 161
-      },
-      "heat": 0.213,
-      "publishedAt": "2026-12-22T21:02:33.000Z"
+      "publishedAt": "2026-12-23T18:47:44.454Z"
     },
     {
       "id": "hf:paper:2612.36757",
@@ -496,21 +479,38 @@
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
-      "id": "hn:51022760",
+      "id": "hf:paper:2612.35523",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+      "titleZh": "States Before Pixels：视频生成的表征空间新路径",
+      "why": "研究探讨通过视觉基础模型在表征空间生成视频，以优化动态语义理解。",
+      "url": "https://huggingface.co/papers/2612.35523",
+      "link": "",
+      "metric": {
+        "up": 19,
+        "comments": 1
+      },
+      "heat": 0.204,
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51013474",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "The Great AI Freakout Is Coming",
-      "titleZh": "深度解读：AI 带来的技术焦虑与社会变革",
-      "why": "文章探讨了 AI 快速发展对社会带来的广泛影响与潜在冲突，引发了社区对行业未来的热议。",
-      "url": "https://news.ycombinator.com/item?id=51022760",
-      "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "title": "AI is worse for the climate than previously known",
+      "titleZh": "研究指出AI对气候的影响比预想更严重",
+      "why": "网友热议人工智能发展带来的碳排放和环境成本被严重低估。",
+      "url": "https://news.ycombinator.com/item?id=51013474",
+      "link": "https://skepticalscience.com/ai-worse-for-climate.html",
       "metric": {
-        "up": 117,
-        "comments": 202
+        "up": 241,
+        "comments": 161
       },
-      "heat": 0.197,
-      "publishedAt": "2026-12-23T13:24:42.000Z"
+      "heat": 0.203,
+      "publishedAt": "2026-12-22T21:02:33.000Z"
     },
     {
       "id": "hf:paper:2612.37737",
@@ -530,23 +530,6 @@
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
-      "id": "hf:paper:2612.35523",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
-      "titleZh": "States Before Pixels：视频生成的表征空间新路径",
-      "why": "研究探讨通过视觉基础模型在表征空间生成视频，以优化动态语义理解。",
-      "url": "https://huggingface.co/papers/2612.35523",
-      "link": "",
-      "metric": {
-        "up": 18,
-        "comments": 1
-      },
-      "heat": 0.194,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
       "id": "github:mengto/skills",
       "src": "github",
       "source": "GitHub 趋势",
@@ -558,10 +541,27 @@
       "link": "",
       "metric": {
         "stars": 571,
-        "total": 13574
+        "total": 13582
       },
       "heat": 0.192,
-      "publishedAt": "2026-12-23T18:17:45.122Z"
+      "publishedAt": "2026-12-23T18:47:44.454Z"
+    },
+    {
+      "id": "hn:51022760",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Great AI Freakout Is Coming",
+      "titleZh": "深度解读：AI 带来的技术焦虑与社会变革",
+      "why": "文章探讨了 AI 快速发展对社会带来的广泛影响与潜在冲突，引发了社区对行业未来的热议。",
+      "url": "https://news.ycombinator.com/item?id=51022760",
+      "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "metric": {
+        "up": 119,
+        "comments": 204
+      },
+      "heat": 0.19,
+      "publishedAt": "2026-12-23T13:24:42.000Z"
     },
     {
       "id": "github:earendil-works/pi",
@@ -575,27 +575,10 @@
       "link": "",
       "metric": {
         "stars": 534,
-        "total": 128890
+        "total": 128896
       },
       "heat": 0.179,
-      "publishedAt": "2026-12-23T18:17:45.122Z"
-    },
-    {
-      "id": "hn:51019266",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "titleZh": "Anthropic 智能体控制与监控系统独立评估报告",
-      "why": "各界关注 Anthropic 对 AI 智能体的安全控制机制及其在实际应用中的表现。",
-      "url": "https://news.ycombinator.com/item?id=51019266",
-      "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "metric": {
-        "up": 175,
-        "comments": 141
-      },
-      "heat": 0.173,
-      "publishedAt": "2026-12-23T06:40:37.000Z"
+      "publishedAt": "2026-12-23T18:47:44.454Z"
     },
     {
       "id": "github:nvidia/garak",
@@ -609,10 +592,27 @@
       "link": "",
       "metric": {
         "stars": 508,
-        "total": 12848
+        "total": 12852
       },
       "heat": 0.171,
-      "publishedAt": "2026-12-23T18:17:45.122Z"
+      "publishedAt": "2026-12-23T18:47:44.454Z"
+    },
+    {
+      "id": "hn:51019266",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "titleZh": "Anthropic 智能体控制与监控系统独立评估报告",
+      "why": "各界关注 Anthropic 对 AI 智能体的安全控制机制及其在实际应用中的表现。",
+      "url": "https://news.ycombinator.com/item?id=51019266",
+      "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "metric": {
+        "up": 177,
+        "comments": 141
+      },
+      "heat": 0.166,
+      "publishedAt": "2026-12-23T06:40:37.000Z"
     },
     {
       "id": "github:jakubantalik/transitions.dev",
@@ -626,10 +626,10 @@
       "link": "",
       "metric": {
         "stars": 495,
-        "total": 7831
+        "total": 7834
       },
       "heat": 0.166,
-      "publishedAt": "2026-12-23T18:17:45.122Z"
+      "publishedAt": "2026-12-23T18:47:44.454Z"
     },
     {
       "id": "github:deepseek-ai/3fs",
@@ -643,10 +643,10 @@
       "link": "",
       "metric": {
         "stars": 494,
-        "total": 12475
+        "total": 12482
       },
       "heat": 0.166,
-      "publishedAt": "2026-12-23T18:17:45.122Z"
+      "publishedAt": "2026-12-23T18:47:44.454Z"
     },
     {
       "id": "github:google/skills",
@@ -660,10 +660,10 @@
       "link": "",
       "metric": {
         "stars": 430,
-        "total": 27078
+        "total": 27090
       },
       "heat": 0.144,
-      "publishedAt": "2026-12-23T18:17:45.122Z"
+      "publishedAt": "2026-12-23T18:47:44.454Z"
     },
     {
       "id": "github:alibaba/open-code-review",
@@ -677,10 +677,10 @@
       "link": "",
       "metric": {
         "stars": 419,
-        "total": 60290
+        "total": 60295
       },
       "heat": 0.141,
-      "publishedAt": "2026-12-23T18:17:45.122Z"
+      "publishedAt": "2026-12-23T18:47:44.454Z"
     },
     {
       "id": "v2ex:1266902",
@@ -693,9 +693,9 @@
       "url": "https://www.v2ex.com/t/1266902",
       "link": "",
       "metric": {
-        "comments": 28
+        "comments": 29
       },
-      "heat": 0.131,
+      "heat": 0.136,
       "publishedAt": "2026-12-23T03:37:32.000Z"
     }
   ],
