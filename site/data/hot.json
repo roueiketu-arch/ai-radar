@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T18:47:44.454Z",
+  "updatedAt": "2026-12-23T19:17:42.964Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 30
+      "count": 31
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 64
+      "count": 49
     }
   },
   "items": [
@@ -24,14 +24,14 @@
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Tell HN: Claude Is Stopping My Everything",
+      "title": "Tell HN: Claude is stopping my everything",
       "titleZh": "Claude 限制增加引发开发者不满，正转向开源模型",
       "why": "开发者抱怨 Claude 安全限制过于严苛，导致正常开发工作受阻，引发对使用开源模型的关注。",
       "url": "https://news.ycombinator.com/item?id=51019938",
       "link": "",
       "metric": {
-        "up": 1490,
-        "comments": 641
+        "up": 1529,
+        "comments": 670
       },
       "heat": 1,
       "publishedAt": "2026-12-23T08:07:08.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2976,
-        "total": 10796
+        "total": 10846
       },
       "heat": 1,
-      "publishedAt": "2026-12-23T18:47:44.454Z"
+      "publishedAt": "2026-12-23T19:17:42.964Z"
     },
     {
       "id": "hf:paper:2612.36899",
@@ -71,40 +71,6 @@
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
-      "id": "hf:paper:2612.35593",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-      "titleZh": "MiniSkydive：实现桌面实时交互的开源全双工 AI 智能体",
-      "why": "针对现有 AI 智能体桌面操作延迟高的问题，提出了一种更符合实时交互需求的方案。",
-      "url": "https://huggingface.co/papers/2612.35593",
-      "link": "",
-      "metric": {
-        "up": 82,
-        "comments": 3
-      },
-      "heat": 0.882,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.35514",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-      "titleZh": "SIMON：利用智能体自改进机制提升人形机器人动作合成",
-      "why": "研究提出通过代码智能体进行推理和工具调用，实现人形机器人动作的持续自我优化。",
-      "url": "https://huggingface.co/papers/2612.35514",
-      "link": "",
-      "metric": {
-        "up": 76,
-        "comments": 1
-      },
-      "heat": 0.817,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "src": "hf",
       "source": "Hugging Face",
@@ -115,11 +81,28 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2505,
-        "trend": 2175
+        "likes": 2508,
+        "trend": 2177
       },
       "heat": 0.585,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hn:51020354",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "titleZh": "AI 成为操作系统：安全机制会导向反乌托邦吗？",
+      "why": "网友探讨 AI 是否将全面取代传统应用界面，并对未来 AI 安全监管引发的社会后果提出质疑。",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "link": "",
+      "metric": {
+        "up": 490,
+        "comments": 374
+      },
+      "heat": 0.432,
+      "publishedAt": "2026-12-23T08:57:45.000Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -133,27 +116,10 @@
       "link": "",
       "metric": {
         "stars": 1287,
-        "total": 11384
+        "total": 11405
       },
       "heat": 0.432,
-      "publishedAt": "2026-12-23T18:47:44.454Z"
-    },
-    {
-      "id": "hn:51020354",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "titleZh": "AI 成为操作系统：安全机制会导向反乌托邦吗？",
-      "why": "网友探讨 AI 是否将全面取代传统应用界面，并对未来 AI 安全监管引发的社会后果提出质疑。",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "link": "",
-      "metric": {
-        "up": 472,
-        "comments": 359
-      },
-      "heat": 0.429,
-      "publishedAt": "2026-12-23T08:57:45.000Z"
+      "publishedAt": "2026-12-23T19:17:42.964Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -167,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 1255,
-        "total": 168316
+        "total": 168341
       },
       "heat": 0.422,
-      "publishedAt": "2026-12-23T18:47:44.454Z"
+      "publishedAt": "2026-12-23T19:17:42.964Z"
     },
     {
       "id": "hf:paper:2612.37744",
@@ -217,28 +183,11 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1609,
-        "trend": 1372
+        "likes": 1610,
+        "trend": 1373
       },
       "heat": 0.369,
       "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hf:paper:2612.35410",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
-      "titleZh": "BeyondDRC：评估 LLM 在模拟 IC 布局中的真实可靠性",
-      "why": "研究指出现有大模型生成的芯片布局通过基础验证后仍可能失效，提出了更严格的评估方法。",
-      "url": "https://huggingface.co/papers/2612.35410",
-      "link": "",
-      "metric": {
-        "up": 34,
-        "comments": 2
-      },
-      "heat": 0.366,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "id": "github:google/gnm",
@@ -252,10 +201,10 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 8874
+        "total": 8883
       },
       "heat": 0.356,
-      "publishedAt": "2026-12-23T18:47:44.454Z"
+      "publishedAt": "2026-12-23T19:17:42.964Z"
     },
     {
       "id": "hn:51016411",
@@ -268,10 +217,10 @@
       "url": "https://news.ycombinator.com/item?id=51016411",
       "link": "",
       "metric": {
-        "up": 782,
+        "up": 794,
         "comments": 99
       },
-      "heat": 0.354,
+      "heat": 0.346,
       "publishedAt": "2026-12-23T00:28:03.000Z"
     },
     {
@@ -285,10 +234,10 @@
       "url": "https://news.ycombinator.com/item?id=51011848",
       "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
       "metric": {
-        "up": 480,
-        "comments": 244
+        "up": 482,
+        "comments": 245
       },
-      "heat": 0.349,
+      "heat": 0.339,
       "publishedAt": "2026-12-22T19:28:08.000Z"
     },
     {
@@ -302,11 +251,28 @@
       "url": "https://news.ycombinator.com/item?id=51012173",
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "metric": {
-        "up": 470,
-        "comments": 243
+        "up": 472,
+        "comments": 244
       },
-      "heat": 0.345,
+      "heat": 0.335,
       "publishedAt": "2026-12-22T19:47:35.000Z"
+    },
+    {
+      "id": "hn:51022703",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "titleZh": "Claude 3.5 Sonnet 的 JSON 输出稳定性遭到用户质疑",
+      "why": "用户反馈新版 API 在生成 JSON 时不再保证格式准确，且失败仍会扣费。",
+      "url": "https://news.ycombinator.com/item?id=51022703",
+      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "metric": {
+        "up": 549,
+        "comments": 162
+      },
+      "heat": 0.304,
+      "publishedAt": "2026-12-23T13:19:20.000Z"
     },
     {
       "id": "hf:paper:2612.37602",
@@ -326,23 +292,6 @@
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
-      "id": "hn:51022703",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "titleZh": "Claude 3.5 Sonnet 的 JSON 输出稳定性遭到用户质疑",
-      "why": "用户反馈新版 API 在生成 JSON 时不再保证格式准确，且失败仍会扣费。",
-      "url": "https://news.ycombinator.com/item?id=51022703",
-      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "metric": {
-        "up": 507,
-        "comments": 152
-      },
-      "heat": 0.293,
-      "publishedAt": "2026-12-23T13:19:20.000Z"
-    },
-    {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "src": "hf",
       "source": "Hugging Face",
@@ -354,9 +303,9 @@
       "link": "",
       "metric": {
         "likes": 4818,
-        "trend": 1043
+        "trend": 1036
       },
-      "heat": 0.28,
+      "heat": 0.278,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -388,10 +337,10 @@
       "link": "",
       "metric": {
         "stars": 744,
-        "total": 43044
+        "total": 43058
       },
       "heat": 0.25,
-      "publishedAt": "2026-12-23T18:47:44.454Z"
+      "publishedAt": "2026-12-23T19:17:42.964Z"
     },
     {
       "id": "hn:51019176",
@@ -404,10 +353,10 @@
       "url": "https://news.ycombinator.com/item?id=51019176",
       "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
       "metric": {
-        "up": 395,
-        "comments": 128
+        "up": 408,
+        "comments": 132
       },
-      "heat": 0.235,
+      "heat": 0.234,
       "publishedAt": "2026-12-23T06:27:34.000Z"
     },
     {
@@ -421,7 +370,7 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11415,
+        "likes": 11420,
         "trend": 837
       },
       "heat": 0.225,
@@ -439,9 +388,9 @@
       "link": "https://mistral.ai/pricing/",
       "metric": {
         "up": 393,
-        "comments": 114
+        "comments": 117
       },
-      "heat": 0.224,
+      "heat": 0.219,
       "publishedAt": "2026-12-22T22:02:33.000Z"
     },
     {
@@ -456,10 +405,27 @@
       "link": "",
       "metric": {
         "stars": 648,
-        "total": 13718
+        "total": 13726
       },
       "heat": 0.218,
-      "publishedAt": "2026-12-23T18:47:44.454Z"
+      "publishedAt": "2026-12-23T19:17:42.964Z"
+    },
+    {
+      "id": "hn:51025030",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell HN: Anthropic doesn't need you forever",
+      "titleZh": "Anthropic限制模型预训练用途引发用户不满",
+      "why": "用户因Anthropic限制模型预训练用途感到不满，引发退订潮并转向竞品。",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "link": "",
+      "metric": {
+        "up": 181,
+        "comments": 209
+      },
+      "heat": 0.209,
+      "publishedAt": "2026-12-23T16:13:27.000Z"
     },
     {
       "id": "hf:paper:2612.36757",
@@ -479,23 +445,6 @@
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
-      "id": "hf:paper:2612.35523",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
-      "titleZh": "States Before Pixels：视频生成的表征空间新路径",
-      "why": "研究探讨通过视觉基础模型在表征空间生成视频，以优化动态语义理解。",
-      "url": "https://huggingface.co/papers/2612.35523",
-      "link": "",
-      "metric": {
-        "up": 19,
-        "comments": 1
-      },
-      "heat": 0.204,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
       "id": "hn:51013474",
       "src": "hn",
       "source": "Hacker News",
@@ -509,7 +458,7 @@
         "up": 241,
         "comments": 161
       },
-      "heat": 0.203,
+      "heat": 0.196,
       "publishedAt": "2026-12-22T21:02:33.000Z"
     },
     {
@@ -530,6 +479,23 @@
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
+      "id": "hn:51022760",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The great AI freakout is coming",
+      "titleZh": "深度解读：AI 带来的技术焦虑与社会变革",
+      "why": "文章探讨了 AI 快速发展对社会带来的广泛影响与潜在冲突，引发了社区对行业未来的热议。",
+      "url": "https://news.ycombinator.com/item?id=51022760",
+      "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "metric": {
+        "up": 120,
+        "comments": 215
+      },
+      "heat": 0.192,
+      "publishedAt": "2026-12-23T13:24:42.000Z"
+    },
+    {
       "id": "github:mengto/skills",
       "src": "github",
       "source": "GitHub 趋势",
@@ -541,27 +507,44 @@
       "link": "",
       "metric": {
         "stars": 571,
-        "total": 13582
+        "total": 13589
       },
       "heat": 0.192,
-      "publishedAt": "2026-12-23T18:47:44.454Z"
+      "publishedAt": "2026-12-23T19:17:42.964Z"
     },
     {
-      "id": "hn:51022760",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The Great AI Freakout Is Coming",
-      "titleZh": "深度解读：AI 带来的技术焦虑与社会变革",
-      "why": "文章探讨了 AI 快速发展对社会带来的广泛影响与潜在冲突，引发了社区对行业未来的热议。",
-      "url": "https://news.ycombinator.com/item?id=51022760",
-      "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
       "metric": {
-        "up": 119,
-        "comments": 204
+        "likes": 893,
+        "trend": 705
       },
       "heat": 0.19,
-      "publishedAt": "2026-12-23T13:24:42.000Z"
+      "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Flash-422B-A24B…",
+      "why": "作为 Hugging Face 热门多模态模型，其超大规模参数引发社区广泛关注与讨论。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 902,
+        "trend": 673
+      },
+      "heat": 0.181,
+      "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
       "id": "github:earendil-works/pi",
@@ -575,10 +558,27 @@
       "link": "",
       "metric": {
         "stars": 534,
-        "total": 128896
+        "total": 128900
       },
       "heat": 0.179,
-      "publishedAt": "2026-12-23T18:47:44.454Z"
+      "publishedAt": "2026-12-23T19:17:42.964Z"
+    },
+    {
+      "id": "hf:paper:2612.37522",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "titleZh": "移动操作机器人全身协调控制研究",
+      "why": "探讨机器人如何通过全身运动协调完成抓取和交互任务，是机器人学核心课题。",
+      "url": "https://huggingface.co/papers/2612.37522",
+      "link": "",
+      "metric": {
+        "up": 16,
+        "comments": 1
+      },
+      "heat": 0.172,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "github:nvidia/garak",
@@ -592,10 +592,61 @@
       "link": "",
       "metric": {
         "stars": 508,
-        "total": 12852
+        "total": 12862
       },
       "heat": 0.171,
-      "publishedAt": "2026-12-23T18:47:44.454Z"
+      "publishedAt": "2026-12-23T19:17:42.964Z"
+    },
+    {
+      "id": "hf:model:apple/FLiTo",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "apple/FLiTo（image-to-3d）",
+      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
+      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
+      "url": "https://huggingface.co/apple/FLiTo",
+      "link": "",
+      "metric": {
+        "likes": 918,
+        "trend": 635
+      },
+      "heat": 0.171,
+      "publishedAt": "2026-12-14T20:22:01.000Z"
+    },
+    {
+      "id": "github:jakubantalik/transitions.dev",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Jakubantalik/transitions.dev：UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "titleZh": "Transitions.dev：专为 UI 动效设计的 AI 辅助库",
+      "why": "内置 40 余种精心制作的转场效果，旨在为 UI 开发工作流提供动效代理支持。",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "link": "",
+      "metric": {
+        "stars": 495,
+        "total": 7842
+      },
+      "heat": 0.166,
+      "publishedAt": "2026-12-23T19:17:42.964Z"
+    },
+    {
+      "id": "github:deepseek-ai/3fs",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "deepseek-ai/3FS：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "titleZh": "DeepSeek 开源高性能 AI 分布式文件系统 3FS",
+      "why": "专为解决大规模 AI 训练和推理任务中的存储性能瓶颈。",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "link": "",
+      "metric": {
+        "stars": 494,
+        "total": 12491
+      },
+      "heat": 0.166,
+      "publishedAt": "2026-12-23T19:17:42.964Z"
     },
     {
       "id": "hn:51019266",
@@ -611,42 +662,8 @@
         "up": 177,
         "comments": 141
       },
-      "heat": 0.166,
+      "heat": 0.16,
       "publishedAt": "2026-12-23T06:40:37.000Z"
-    },
-    {
-      "id": "github:jakubantalik/transitions.dev",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Jakubantalik/transitions.dev：UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-      "titleZh": "Transitions.dev：专为 UI 动效设计的 AI 辅助库",
-      "why": "内置 40 余种精心制作的转场效果，旨在为 UI 开发工作流提供动效代理支持。",
-      "url": "https://github.com/Jakubantalik/transitions.dev",
-      "link": "",
-      "metric": {
-        "stars": 495,
-        "total": 7834
-      },
-      "heat": 0.166,
-      "publishedAt": "2026-12-23T18:47:44.454Z"
-    },
-    {
-      "id": "github:deepseek-ai/3fs",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "deepseek-ai/3FS：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "titleZh": "DeepSeek 开源高性能 AI 分布式文件系统 3FS",
-      "why": "专为解决大规模 AI 训练和推理任务中的存储性能瓶颈。",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "link": "",
-      "metric": {
-        "stars": 494,
-        "total": 12482
-      },
-      "heat": 0.166,
-      "publishedAt": "2026-12-23T18:47:44.454Z"
     },
     {
       "id": "github:google/skills",
@@ -660,10 +677,10 @@
       "link": "",
       "metric": {
         "stars": 430,
-        "total": 27090
+        "total": 27096
       },
       "heat": 0.144,
-      "publishedAt": "2026-12-23T18:47:44.454Z"
+      "publishedAt": "2026-12-23T19:17:42.964Z"
     },
     {
       "id": "github:alibaba/open-code-review",
@@ -677,26 +694,10 @@
       "link": "",
       "metric": {
         "stars": 419,
-        "total": 60295
+        "total": 60301
       },
       "heat": 0.141,
-      "publishedAt": "2026-12-23T18:47:44.454Z"
-    },
-    {
-      "id": "v2ex:1266902",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 用不完了",
-      "titleZh": "Claude 3.5 Sonnet 用量倍增后的用户反馈",
-      "why": "Claude 提升了对话额度，用户表示即使高强度使用也难以消耗完毕。",
-      "url": "https://www.v2ex.com/t/1266902",
-      "link": "",
-      "metric": {
-        "comments": 29
-      },
-      "heat": 0.136,
-      "publishedAt": "2026-12-23T03:37:32.000Z"
+      "publishedAt": "2026-12-23T19:17:42.964Z"
     }
   ],
   "homeCount": 5
