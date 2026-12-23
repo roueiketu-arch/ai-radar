@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:47:41.921Z",
+  "updatedAt": "2026-12-23T06:17:41.494Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,27 +15,10 @@
     },
     "hf": {
       "ok": true,
-      "count": 55
+      "count": 56
     }
   },
   "items": [
-    {
-      "id": "hn:51002442",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "titleZh": "Claude 拒绝完成网站 XSS 审计，触发安全限制",
-      "why": "开发者抱怨 Claude 安全防护过于严格，导致无法完成正常的安全漏洞审计工作。",
-      "url": "https://news.ycombinator.com/item?id=51002442",
-      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "metric": {
-        "up": 1699,
-        "comments": 514
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-22T06:05:14.000Z"
-    },
     {
       "id": "github:nvidia/noca",
       "src": "github",
@@ -48,27 +31,10 @@
       "link": "",
       "metric": {
         "stars": 2518,
-        "total": 9377
+        "total": 9435
       },
       "heat": 1,
-      "publishedAt": "2026-12-23T05:47:41.921Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
-      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 2425,
-        "trend": 2104
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
+      "publishedAt": "2026-12-23T06:17:41.494Z"
     },
     {
       "id": "hf:paper:2612.35593",
@@ -81,11 +47,45 @@
       "url": "https://huggingface.co/papers/2612.35593",
       "link": "",
       "metric": {
-        "up": 50,
+        "up": 53,
         "comments": 2
       },
-      "heat": 0.951,
+      "heat": 1,
       "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
+      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 2428,
+        "trend": 2106
+      },
+      "heat": 0.993,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hn:51002896",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "titleZh": "Claude Code 的替代品有哪些？",
+      "why": "用户担忧模型安全限制变严，正在寻找更高效的自主编程工具。",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "link": "",
+      "metric": {
+        "up": 1312,
+        "comments": 526
+      },
+      "heat": 0.983,
+      "publishedAt": "2026-12-22T07:21:28.000Z"
     },
     {
       "id": "github:google/gnm",
@@ -99,27 +99,44 @@
       "link": "",
       "metric": {
         "stars": 2312,
-        "total": 8429
+        "total": 8452
       },
       "heat": 0.918,
-      "publishedAt": "2026-12-23T05:47:41.921Z"
+      "publishedAt": "2026-12-23T06:17:41.494Z"
     },
     {
-      "id": "hn:51002896",
+      "id": "hn:51008586",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "titleZh": "Claude Code 的替代品有哪些？",
-      "why": "用户担忧模型安全限制变严，正在寻找更高效的自主编程工具。",
-      "url": "https://news.ycombinator.com/item?id=51002896",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "titleZh": "Mistral Discovery：为科研人员打造的边缘 AI 工具",
+      "why": "该项目旨在将前沿 AI 模型能力带给科研人员，助力科学探索。",
+      "url": "https://news.ycombinator.com/item?id=51008586",
+      "link": "https://mistral.ai/news/mistral-discovery/",
+      "metric": {
+        "up": 1425,
+        "comments": 279
+      },
+      "heat": 0.825,
+      "publishedAt": "2026-12-22T15:58:09.000Z"
+    },
+    {
+      "id": "hn:51002983",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "titleZh": "用户因 Anthropic 限制研究与数学功能取消订阅",
+      "why": "用户不满 Anthropic 对数学、生物及安全领域限制过严，决定停止付费订阅。",
+      "url": "https://news.ycombinator.com/item?id=51002983",
       "link": "",
       "metric": {
-        "up": 1307,
-        "comments": 526
+        "up": 1268,
+        "comments": 350
       },
-      "heat": 0.865,
-      "publishedAt": "2026-12-22T07:21:28.000Z"
+      "heat": 0.818,
+      "publishedAt": "2026-12-22T07:34:38.000Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -133,61 +150,10 @@
       "link": "",
       "metric": {
         "stars": 1949,
-        "total": 10729
+        "total": 10750
       },
       "heat": 0.774,
-      "publishedAt": "2026-12-23T05:47:41.921Z"
-    },
-    {
-      "id": "hn:51002983",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "I'm canceling my Anthropic Max subscription",
-      "titleZh": "用户因 Anthropic 限制研究与数学功能取消订阅",
-      "why": "用户不满 Anthropic 对数学、生物及安全领域限制过严，决定停止付费订阅。",
-      "url": "https://news.ycombinator.com/item?id=51002983",
-      "link": "",
-      "metric": {
-        "up": 1265,
-        "comments": 350
-      },
-      "heat": 0.721,
-      "publishedAt": "2026-12-22T07:34:38.000Z"
-    },
-    {
-      "id": "hn:51008586",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "titleZh": "Mistral Discovery：为科研人员打造的边缘 AI 工具",
-      "why": "该项目旨在将前沿 AI 模型能力带给科研人员，助力科学探索。",
-      "url": "https://news.ycombinator.com/item?id=51008586",
-      "link": "https://mistral.ai/news/mistral-discovery/",
-      "metric": {
-        "up": 1412,
-        "comments": 275
-      },
-      "heat": 0.719,
-      "publishedAt": "2026-12-22T15:58:09.000Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
-      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 1535,
-        "trend": 1312
-      },
-      "heat": 0.624,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
+      "publishedAt": "2026-12-23T06:17:41.494Z"
     },
     {
       "id": "hf:paper:2612.35514",
@@ -200,11 +166,45 @@
       "url": "https://huggingface.co/papers/2612.35514",
       "link": "",
       "metric": {
-        "up": 31,
+        "up": 34,
         "comments": 1
       },
-      "heat": 0.589,
+      "heat": 0.642,
       "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51010756",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "titleZh": "开发者社区热议：是否应放弃使用 Claude？",
+      "why": "因不满 Anthropic 的相关政策，部分开发者正考虑在工作中弃用 Claude 并寻找替代方案。",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "link": "",
+      "metric": {
+        "up": 497,
+        "comments": 502
+      },
+      "heat": 0.624,
+      "publishedAt": "2026-12-22T18:13:58.000Z"
+    },
+    {
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
+      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "",
+      "metric": {
+        "likes": 1539,
+        "trend": 1315
+      },
+      "heat": 0.62,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "hf:paper:2612.35428",
@@ -220,7 +220,7 @@
         "up": 31,
         "comments": 3
       },
-      "heat": 0.589,
+      "heat": 0.585,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -234,44 +234,11 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4750,
-        "trend": 1165
+        "likes": 4755,
+        "trend": 1152
       },
-      "heat": 0.554,
+      "heat": 0.543,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "hn:51010756",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "titleZh": "开发者社区热议：是否应放弃使用 Claude？",
-      "why": "因不满 Anthropic 的相关政策，部分开发者正考虑在工作中弃用 Claude 并寻找替代方案。",
-      "url": "https://news.ycombinator.com/item?id=51010756",
-      "link": "",
-      "metric": {
-        "up": 496,
-        "comments": 502
-      },
-      "heat": 0.55,
-      "publishedAt": "2026-12-22T18:13:58.000Z"
-    },
-    {
-      "id": "v2ex:1266707",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "黑五订购的 Google AI Pro 突然被退款了",
-      "titleZh": "Google AI Pro订阅黑五被强行退款",
-      "why": "不少用户反映其黑五期间订购的 Google AI Pro 服务遭遇无故取消和退款。",
-      "url": "https://www.v2ex.com/t/1266707",
-      "link": "",
-      "metric": {
-        "comments": 64
-      },
-      "heat": 0.488,
-      "publishedAt": "2026-12-22T09:01:14.000Z"
     },
     {
       "id": "hn:51009951",
@@ -284,28 +251,27 @@
       "url": "https://news.ycombinator.com/item?id=51009951",
       "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
       "metric": {
-        "up": 642,
+        "up": 644,
         "comments": 272
       },
-      "heat": 0.435,
+      "heat": 0.494,
       "publishedAt": "2026-12-22T17:21:32.000Z"
     },
     {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
-      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "id": "v2ex:1266707",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "黑五订购的 Google AI Pro 突然被退款了",
+      "titleZh": "Google AI Pro订阅黑五被强行退款",
+      "why": "不少用户反映其黑五期间订购的 Google AI Pro 服务遭遇无故取消和退款。",
+      "url": "https://www.v2ex.com/t/1266707",
       "link": "",
       "metric": {
-        "likes": 11336,
-        "trend": 860
+        "comments": 66
       },
-      "heat": 0.409,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
+      "heat": 0.485,
+      "publishedAt": "2026-12-22T09:01:14.000Z"
     },
     {
       "id": "github:nvidia/garak",
@@ -319,10 +285,27 @@
       "link": "",
       "metric": {
         "stars": 1025,
-        "total": 12630
+        "total": 12635
       },
       "heat": 0.407,
-      "publishedAt": "2026-12-23T05:47:41.921Z"
+      "publishedAt": "2026-12-23T06:17:41.494Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
+      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 11339,
+        "trend": 855
+      },
+      "heat": 0.403,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "github:mengto/skills",
@@ -336,10 +319,27 @@
       "link": "",
       "metric": {
         "stars": 920,
-        "total": 13273
+        "total": 13282
       },
       "heat": 0.365,
-      "publishedAt": "2026-12-23T05:47:41.921Z"
+      "publishedAt": "2026-12-23T06:17:41.494Z"
+    },
+    {
+      "id": "hn:51011848",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "I do not consent to be governed by AI corporations",
+      "titleZh": "关于AI公司治理权的激烈探讨",
+      "why": "网友探讨AI企业权力扩张及其对公众主权的影响，引发广泛共鸣。",
+      "url": "https://news.ycombinator.com/item?id=51011848",
+      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "metric": {
+        "up": 435,
+        "comments": 207
+      },
+      "heat": 0.353,
+      "publishedAt": "2026-12-22T19:28:08.000Z"
     },
     {
       "id": "hf:paper:2612.35477",
@@ -355,7 +355,7 @@
         "up": 18,
         "comments": 1
       },
-      "heat": 0.342,
+      "heat": 0.34,
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
@@ -370,10 +370,10 @@
       "link": "",
       "metric": {
         "stars": 838,
-        "total": 42609
+        "total": 42630
       },
       "heat": 0.333,
-      "publishedAt": "2026-12-23T05:47:41.921Z"
+      "publishedAt": "2026-12-23T06:17:41.494Z"
     },
     {
       "id": "github:sickn33/agentic-awesome-skills",
@@ -387,10 +387,10 @@
       "link": "",
       "metric": {
         "stars": 828,
-        "total": 54315
+        "total": 54329
       },
       "heat": 0.329,
-      "publishedAt": "2026-12-23T05:47:41.921Z"
+      "publishedAt": "2026-12-23T06:17:41.494Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -403,11 +403,28 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 865,
-        "trend": 682
+        "likes": 867,
+        "trend": 683
       },
-      "heat": 0.324,
+      "heat": 0.322,
       "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "hf:paper:2612.36998",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Looping Can Improve LLM Self-Assessment",
+      "titleZh": "研究发现：循环迭代机制可提升LLM自我评估准确性",
+      "why": "研究指出通过循环计算增加推理深度，无需额外生成中间Token即可优化模型的自我评估能力。",
+      "url": "https://huggingface.co/papers/2612.36998",
+      "link": "",
+      "metric": {
+        "up": 17,
+        "comments": 1
+      },
+      "heat": 0.321,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -421,10 +438,10 @@
       "link": "",
       "metric": {
         "stars": 802,
-        "total": 13385
+        "total": 13397
       },
       "heat": 0.319,
-      "publishedAt": "2026-12-23T05:47:41.921Z"
+      "publishedAt": "2026-12-23T06:17:41.494Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -440,25 +457,25 @@
         "likes": 886,
         "trend": 656
       },
-      "heat": 0.312,
+      "heat": 0.309,
       "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
-      "id": "hn:51011848",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "I do not consent to be governed by AI corporations",
-      "titleZh": "关于AI公司治理权的激烈探讨",
-      "why": "网友探讨AI企业权力扩张及其对公众主权的影响，引发广泛共鸣。",
-      "url": "https://news.ycombinator.com/item?id=51011848",
-      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "id": "hf:model:apple/FLiTo",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "apple/FLiTo（image-to-3d）",
+      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
+      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
+      "url": "https://huggingface.co/apple/FLiTo",
+      "link": "",
       "metric": {
-        "up": 430,
-        "comments": 207
+        "likes": 886,
+        "trend": 630
       },
-      "heat": 0.309,
-      "publishedAt": "2026-12-22T19:28:08.000Z"
+      "heat": 0.297,
+      "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
       "id": "v2ex:1266484",
@@ -473,25 +490,42 @@
       "metric": {
         "comments": 49
       },
-      "heat": 0.302,
+      "heat": 0.293,
       "publishedAt": "2026-12-22T00:21:45.000Z"
     },
     {
-      "id": "hf:model:apple/FLiTo",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "apple/FLiTo（image-to-3d）",
-      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
-      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
-      "url": "https://huggingface.co/apple/FLiTo",
+      "id": "hn:51012173",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google got Gemini back to the frontier",
+      "titleZh": "Google Gemini 重返大模型第一梯队",
+      "why": "社区讨论 Gemini 系列模型的最新表现已追赶上行业顶级水平。",
+      "url": "https://news.ycombinator.com/item?id=51012173",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "metric": {
+        "up": 352,
+        "comments": 158
+      },
+      "heat": 0.278,
+      "publishedAt": "2026-12-22T19:47:35.000Z"
+    },
+    {
+      "id": "hn:51010557",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "titleZh": "Anthropic 正在面临严重的信任危机",
+      "why": "用户讨论 Anthropic 在扩张中逐渐偏离其最初的愿景，引发对该品牌信任度的争议。",
+      "url": "https://news.ycombinator.com/item?id=51010557",
       "link": "",
       "metric": {
-        "likes": 886,
-        "trend": 632
+        "up": 316,
+        "comments": 167
       },
-      "heat": 0.3,
-      "publishedAt": "2026-12-14T20:22:01.000Z"
+      "heat": 0.27,
+      "publishedAt": "2026-12-22T18:00:00.000Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -505,61 +539,27 @@
       "link": "",
       "metric": {
         "likes": 847,
-        "trend": 568
+        "trend": 566
       },
-      "heat": 0.27,
+      "heat": 0.267,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
-      "id": "hf:paper:2612.36998",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Looping Can Improve LLM Self-Assessment",
-      "titleZh": "研究发现：循环迭代机制可提升LLM自我评估准确性",
-      "why": "研究指出通过循环计算增加推理深度，无需额外生成中间Token即可优化模型的自我评估能力。",
-      "url": "https://huggingface.co/papers/2612.36998",
+      "id": "github:deepseek-ai/3fs",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "deepseek-ai/3FS：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "titleZh": "DeepSeek 开源高性能 AI 分布式文件系统 3FS",
+      "why": "专为解决大规模 AI 训练和推理任务中的存储性能瓶颈。",
+      "url": "https://github.com/deepseek-ai/3FS",
       "link": "",
       "metric": {
-        "up": 14,
-        "comments": 1
+        "stars": 568,
+        "total": 12267
       },
-      "heat": 0.266,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51010557",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic is speedrunning the \"trust\" problem",
-      "titleZh": "Anthropic 正在面临严重的信任危机",
-      "why": "用户讨论 Anthropic 在扩张中逐渐偏离其最初的愿景，引发对该品牌信任度的争议。",
-      "url": "https://news.ycombinator.com/item?id=51010557",
-      "link": "",
-      "metric": {
-        "up": 312,
-        "comments": 167
-      },
-      "heat": 0.237,
-      "publishedAt": "2026-12-22T18:00:00.000Z"
-    },
-    {
-      "id": "hn:51012173",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google got Gemini back to the frontier",
-      "titleZh": "Google Gemini 重返大模型第一梯队",
-      "why": "社区讨论 Gemini 系列模型的最新表现已追赶上行业顶级水平。",
-      "url": "https://news.ycombinator.com/item?id=51012173",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "metric": {
-        "up": 340,
-        "comments": 152
-      },
-      "heat": 0.236,
-      "publishedAt": "2026-12-22T19:47:35.000Z"
+      "heat": 0.226,
+      "publishedAt": "2026-12-23T06:17:41.494Z"
     },
     {
       "id": "hf:paper:2612.35519",
@@ -575,25 +575,8 @@
         "up": 12,
         "comments": 1
       },
-      "heat": 0.228,
-      "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "id": "github:deepseek-ai/3fs",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "deepseek-ai/3FS：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "titleZh": "DeepSeek 开源高性能 AI 分布式文件系统 3FS",
-      "why": "专为解决大规模 AI 训练和推理任务中的存储性能瓶颈。",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "link": "",
-      "metric": {
-        "stars": 568,
-        "total": 12252
-      },
       "heat": 0.226,
-      "publishedAt": "2026-12-23T05:47:41.921Z"
+      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "id": "hn:51013474",
@@ -606,44 +589,28 @@
       "url": "https://news.ycombinator.com/item?id=51013474",
       "link": "https://skepticalscience.com/ai-worse-for-climate.html",
       "metric": {
-        "up": 228,
+        "up": 229,
         "comments": 155
       },
-      "heat": 0.197,
+      "heat": 0.224,
       "publishedAt": "2026-12-22T21:02:33.000Z"
     },
     {
-      "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "titleZh": "UI/UX Pro Max Skill：赋能 AI 进行专业化 UI 设计",
-      "why": "该 AI 技能库提供设计智能，帮助开发者在多平台构建专业的 UI/UX 界面。",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "id": "hf:paper:2612.37602",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+      "titleZh": "AlienLab：让AI通过虚拟实验探索科学规律",
+      "why": "研究者推出AlienLab基准，旨在评估AI智能体在虚拟实验室中独立发现科学定律的能力。",
+      "url": "https://huggingface.co/papers/2612.37602",
       "link": "",
       "metric": {
-        "stars": 432,
-        "total": 167601
+        "up": 11,
+        "comments": 1
       },
-      "heat": 0.172,
-      "publishedAt": "2026-12-23T05:47:41.921Z"
-    },
-    {
-      "id": "v2ex:1266583",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "收到 Claude 节日双倍额度了，来晒一下",
-      "titleZh": "Claude向部分用户发放节日双倍额度",
-      "why": "用户讨论收到Claude节日专属额度奖励，分享并对比获取档位。",
-      "url": "https://www.v2ex.com/t/1266583",
-      "link": "",
-      "metric": {
-        "comments": 27
-      },
-      "heat": 0.167,
-      "publishedAt": "2026-12-22T03:44:40.000Z"
+      "heat": 0.208,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hn:51010508",
@@ -659,8 +626,25 @@
         "up": 235,
         "comments": 93
       },
-      "heat": 0.154,
+      "heat": 0.175,
       "publishedAt": "2026-12-22T17:56:45.000Z"
+    },
+    {
+      "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "titleZh": "UI/UX Pro Max Skill：赋能 AI 进行专业化 UI 设计",
+      "why": "该 AI 技能库提供设计智能，帮助开发者在多平台构建专业的 UI/UX 界面。",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "link": "",
+      "metric": {
+        "stars": 432,
+        "total": 167623
+      },
+      "heat": 0.172,
+      "publishedAt": "2026-12-23T06:17:41.494Z"
     },
     {
       "id": "hn:51016411",
@@ -673,27 +657,44 @@
       "url": "https://news.ycombinator.com/item?id=51016411",
       "link": "",
       "metric": {
-        "up": 321,
-        "comments": 31
+        "up": 347,
+        "comments": 32
       },
-      "heat": 0.14,
+      "heat": 0.171,
       "publishedAt": "2026-12-23T00:28:03.000Z"
     },
     {
-      "id": "v2ex:1266570",
+      "id": "v2ex:1266583",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "你们的 6.3 Astra 都没被路由到 5.6 Luna 吗？",
-      "titleZh": "Gemini 6.3 Astra 模型路由异常反馈",
-      "why": "用户讨论部分Gemini Pro账号未能正常使用最新的6.3 Astra模型。",
-      "url": "https://www.v2ex.com/t/1266570",
+      "title": "收到 Claude 节日双倍额度了，来晒一下",
+      "titleZh": "Claude向部分用户发放节日双倍额度",
+      "why": "用户讨论收到Claude节日专属额度奖励，分享并对比获取档位。",
+      "url": "https://www.v2ex.com/t/1266583",
       "link": "",
       "metric": {
-        "comments": 22
+        "comments": 27
       },
-      "heat": 0.136,
-      "publishedAt": "2026-12-22T03:16:13.000Z"
+      "heat": 0.162,
+      "publishedAt": "2026-12-22T03:44:40.000Z"
+    },
+    {
+      "id": "hn:51014479",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "titleZh": "Mistral 发布全新 Max 模型，单次对话成本高达 1.8k 美元",
+      "why": "用户讨论该模型极高的定价门槛，质疑其在实际商业应用中的性价比。",
+      "url": "https://news.ycombinator.com/item?id=51014479",
+      "link": "https://mistral.ai/pricing/",
+      "metric": {
+        "up": 237,
+        "comments": 54
+      },
+      "heat": 0.143,
+      "publishedAt": "2026-12-22T22:02:33.000Z"
     }
   ],
   "homeCount": 5
