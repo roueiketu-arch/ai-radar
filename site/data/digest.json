@@ -1,11 +1,22 @@
 {
-  "generatedAt": "2026-12-22T11:47:47.963Z",
-  "rangeStart": "2026-12-15T11:47:42.627Z",
-  "rangeEnd": "2026-12-22T11:47:42.627Z",
-  "total": 59,
-  "intro": "本周 AI 领域迎来重磅更新：Anthropic 推出 Opus/Sonnet 5.6 系列模型，OpenAI 发布 GPT-6.2/6.3 及 GPT-Ada 模型，Google 则在实时音视频交互与生物医学领域持续发力，开发者工具生态不断完善。",
+  "generatedAt": "2026-12-23T00:17:47.267Z",
+  "rangeStart": "2026-12-16T00:17:42.198Z",
+  "rangeEnd": "2026-12-23T00:17:42.198Z",
+  "total": 55,
+  "intro": "近期 AI 领域密集发布前沿模型，OpenAI 推出 GPT-6.3 Astra 与 Voyager 计划，Anthropic 迭代 Claude 5.6 系列，Google 则通过多项模型与工具更新加速 Agent 开发落地。",
   "model": "gemini-3.1-flash-lite",
   "items": [
+    {
+      "id": "openai-news:aeb6ccc70b9b",
+      "title": "OpenAI推出GPT-6.3 Astra及金融服务版ChatGPT更新",
+      "summary": "OpenAI发布了GPT-6.3 Astra模型，在金融推理、判断力及搜索能力上显著提升。该模型在内部投行任务评估中表现优于Claude Fable 5.2且成本更低。同时更新了金融服务版ChatGPT，新增了公司筛选工具，并整合了LSEG共识估算与Grata Intelligence私有公司数据，旨在帮助金融专业人士更高效地进行深度分析。",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "vendor": "OpenAI",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "why": "GPT-6.3 Astra 在金融分析任务中表现出色，且对比同类模型具备更高的成本效益。"
+    },
     {
       "id": "claude-release-notes:December 21, 2026:cebe5a5f8d9e",
       "title": "Anthropic发布Claude Opus 5.6",
@@ -15,18 +26,18 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-21T12:00:00.000Z",
-      "why": "Anthropic 发布的 Claude Opus 5.6 进一步提升了编码与知识工作能力，是当前顶级推理模型的首选之一。"
+      "why": "Claude Opus 5.6 强化了长时代理与知识工作能力，是开发者处理复杂任务的强力工具。"
     },
     {
-      "id": "openai-news:996a2b0ffaad",
-      "title": "OpenAI发布GPT-6.2 Cyber及Cyber-critical模型",
-      "summary": "OpenAI推出专注于网络安全研究的模型GPT-6.2 Cyber，支持漏洞挖掘、二进制逆向及补丁生成。同时，面向Daybreak Red用户开放GPT-6.3 Astra。这些模型在ExploitBench Plus基准测试中表现出色，具备识别并直接修复软件或固件二进制漏洞的能力，且大幅降低了人工辅助需求。",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "vendor": "OpenAI",
+      "id": "openrouter:google/gemini-helium",
+      "title": "Google 发布 Gemini Helium 模型",
+      "summary": "Gemini Helium 是 Google Gemini Hydrogen 的继任者，支持文本、图像、音频、PDF 和视频输入。该模型具备推理、函数调用、JSON Schema 输出及 Google 搜索能力，支持 1048576 token 上下文长度。目前已在 OpenRouter 上架，输入价格为 1.50 美元/百万 token，输出价格为 7.50 美元/百万 token。",
+      "url": "https://openrouter.ai/google/gemini-helium",
+      "vendor": "Google",
       "category": "model",
       "importance": 5,
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "why": "GPT-6.2 Cyber 等专用模型的发布，标志着大模型在自动化漏洞挖掘与安全防御领域迈出了关键一步。"
+      "publishedAt": "2026-12-18T16:45:38.000Z",
+      "why": "Gemini Helium 具备百亿级参数下的高推理性能，并支持超长上下文及多模态输入。"
     },
     {
       "id": "openai-news:3aeade938fba",
@@ -37,29 +48,18 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-18T08:00:00.000Z",
-      "why": "GPT-Live-1.2 实现原生全双工视频交互，极大拓宽了 AI 在多模态实时感知与任务执行中的应用边界。"
+      "why": "原生全双工视频交互功能为开发者的应用场景提供了更自然、即时的感知与交互能力。"
     },
     {
-      "id": "deepmind-blog:1b0d3f6ab7d7",
-      "title": "Google发布Gemini Live 1与Gemini Live Duplex 1",
-      "summary": "Google推出两款实时音视频对话模型。Gemini Live Duplex 1支持全双工交互，可同时进行看、听、说，实现自然无缝沟通；Gemini Live 1则侧重全球化部署，支持70+语言和2000+声音，具备更强的多步工具调用能力。两者即日起可在Google AI Studio及Live Interactions API中使用，Gemini Live 1已在移动端Gemini App上线，并针对长会话提供95%的缓存折扣。",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "vendor": "Google",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-16T20:03:38.000Z",
-      "why": "Gemini Live Duplex 1 通过全双工音视频对话进一步优化了交互体验，且提供的缓存折扣极具成本吸引力。"
-    },
-    {
-      "id": "mistral-news:ec20de4376ee",
-      "title": "Mistral 5 系列模型 Nano 与 Flash 发布",
-      "summary": "Mistral 推出 Mistral 5 系列高效能开放模型 Nano（95B 参数，7B 活跃）与 Flash（422B 参数，24B 活跃）。该系列由 Mistral 与 NVIDIA 合作开发，在网络防御和恶意任务拒绝率上表现出色。现已开放预览，用户可通过 Hugging Face、OpenRouter 或 Mistral 平台获取，并公布了相应的 API 使用定价。",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "vendor": "Mistral",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-17T12:00:06.000Z",
-      "why": "Mistral 5 系列高效能开放模型的发布，为开发者提供了更具性价比的本地化与专用化部署方案。"
+      "id": "claude-release-notes:December 22, 2026:4829bafbad94",
+      "title": "Claude API 推出 Resumable Messages 测试版",
+      "summary": "Anthropic 推出 Resumable Messages 功能，允许 Claude 在中断处恢复生成。当响应因 max_tokens、服务器超时或暂停触发停止时，API 将返回一个恢复令牌。客户端可使用该令牌并附带完整块，使模型从停止位置继续输出，旨在提升长文本生成的连续性。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "importance": 4,
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "why": "Resumable Messages 功能解决了长文本生成中断难题，显著提升了生产环境下的稳定性。"
     }
   ]
 }
