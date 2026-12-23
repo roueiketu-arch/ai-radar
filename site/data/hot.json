@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T17:47:43.374Z",
+  "updatedAt": "2026-12-23T18:17:45.122Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 30
+      "count": 29
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51019938",
       "link": "",
       "metric": {
-        "up": 1370,
-        "comments": 586
+        "up": 1429,
+        "comments": 606
       },
       "heat": 1,
       "publishedAt": "2026-12-23T08:07:08.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2976,
-        "total": 10708
+        "total": 10756
       },
       "heat": 1,
-      "publishedAt": "2026-12-23T17:47:43.374Z"
+      "publishedAt": "2026-12-23T18:17:45.122Z"
     },
     {
       "id": "hf:paper:2612.36899",
@@ -105,23 +105,6 @@
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
-      "id": "hn:51010756",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "titleZh": "开发者社区热议：是否应放弃使用 Claude？",
-      "why": "因不满 Anthropic 的相关政策，部分开发者正考虑在工作中弃用 Claude 并寻找替代方案。",
-      "url": "https://news.ycombinator.com/item?id=51010756",
-      "link": "",
-      "metric": {
-        "up": 519,
-        "comments": 527
-      },
-      "heat": 0.619,
-      "publishedAt": "2026-12-22T18:13:58.000Z"
-    },
-    {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "src": "hf",
       "source": "Hugging Face",
@@ -132,11 +115,28 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2501,
-        "trend": 2171
+        "likes": 2504,
+        "trend": 2174
       },
       "heat": 0.584,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hn:51020354",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "titleZh": "AI 成为操作系统：安全机制会导向反乌托邦吗？",
+      "why": "网友探讨 AI 是否将全面取代传统应用界面，并对未来 AI 安全监管引发的社会后果提出质疑。",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "link": "",
+      "metric": {
+        "up": 455,
+        "comments": 344
+      },
+      "heat": 0.433,
+      "publishedAt": "2026-12-23T08:57:45.000Z"
     },
     {
       "id": "github:leonxlnx/cinetic",
@@ -150,27 +150,10 @@
       "link": "",
       "metric": {
         "stars": 1287,
-        "total": 11330
+        "total": 11362
       },
       "heat": 0.432,
-      "publishedAt": "2026-12-23T17:47:43.374Z"
-    },
-    {
-      "id": "hn:51020354",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "titleZh": "AI 成为操作系统：安全机制会导向反乌托邦吗？",
-      "why": "网友探讨 AI 是否将全面取代传统应用界面，并对未来 AI 安全监管引发的社会后果提出质疑。",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "link": "",
-      "metric": {
-        "up": 433,
-        "comments": 330
-      },
-      "heat": 0.43,
-      "publishedAt": "2026-12-23T08:57:45.000Z"
+      "publishedAt": "2026-12-23T18:17:45.122Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -184,10 +167,10 @@
       "link": "",
       "metric": {
         "stars": 1255,
-        "total": 168264
+        "total": 168293
       },
       "heat": 0.422,
-      "publishedAt": "2026-12-23T17:47:43.374Z"
+      "publishedAt": "2026-12-23T18:17:45.122Z"
     },
     {
       "id": "hf:paper:2612.37744",
@@ -207,23 +190,6 @@
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
-      "id": "hn:51011848",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "I do not consent to be governed by AI corporations",
-      "titleZh": "关于AI公司治理权的激烈探讨",
-      "why": "网友探讨AI企业权力扩张及其对公众主权的影响，引发广泛共鸣。",
-      "url": "https://news.ycombinator.com/item?id=51011848",
-      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "metric": {
-        "up": 476,
-        "comments": 241
-      },
-      "heat": 0.377,
-      "publishedAt": "2026-12-22T19:28:08.000Z"
-    },
-    {
       "id": "hf:paper:2612.36998",
       "src": "hf",
       "source": "Hugging Face",
@@ -241,40 +207,6 @@
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
-      "id": "hn:51012173",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google got Gemini back to the frontier",
-      "titleZh": "Google Gemini 重返大模型第一梯队",
-      "why": "社区讨论 Gemini 系列模型的最新表现已追赶上行业顶级水平。",
-      "url": "https://news.ycombinator.com/item?id=51012173",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "metric": {
-        "up": 468,
-        "comments": 240
-      },
-      "heat": 0.373,
-      "publishedAt": "2026-12-22T19:47:35.000Z"
-    },
-    {
-      "id": "hn:51016411",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "titleZh": "Cloudflare 修改隐私条款，不再承诺不使用客户数据训练 LLM",
-      "why": "网友发现 Cloudflare 删除了关于不使用用户数据训练模型的声明，引发隐私担忧。",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "link": "",
-      "metric": {
-        "up": 755,
-        "comments": 96
-      },
-      "heat": 0.373,
-      "publishedAt": "2026-12-23T00:28:03.000Z"
-    },
-    {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
       "src": "hf",
       "source": "Hugging Face",
@@ -285,10 +217,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1606,
-        "trend": 1370
+        "likes": 1609,
+        "trend": 1372
       },
-      "heat": 0.368,
+      "heat": 0.369,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -309,6 +241,57 @@
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
+      "id": "hn:51011848",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "I do not consent to be governed by AI corporations",
+      "titleZh": "关于AI公司治理权的激烈探讨",
+      "why": "网友探讨AI企业权力扩张及其对公众主权的影响，引发广泛共鸣。",
+      "url": "https://news.ycombinator.com/item?id=51011848",
+      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "metric": {
+        "up": 478,
+        "comments": 242
+      },
+      "heat": 0.364,
+      "publishedAt": "2026-12-22T19:28:08.000Z"
+    },
+    {
+      "id": "hn:51016411",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "titleZh": "Cloudflare 修改隐私条款，不再承诺不使用客户数据训练 LLM",
+      "why": "网友发现 Cloudflare 删除了关于不使用用户数据训练模型的声明，引发隐私担忧。",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "link": "",
+      "metric": {
+        "up": 767,
+        "comments": 97
+      },
+      "heat": 0.364,
+      "publishedAt": "2026-12-23T00:28:03.000Z"
+    },
+    {
+      "id": "hn:51012173",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google got Gemini back to the frontier",
+      "titleZh": "Google Gemini 重返大模型第一梯队",
+      "why": "社区讨论 Gemini 系列模型的最新表现已追赶上行业顶级水平。",
+      "url": "https://news.ycombinator.com/item?id=51012173",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "metric": {
+        "up": 469,
+        "comments": 241
+      },
+      "heat": 0.36,
+      "publishedAt": "2026-12-22T19:47:35.000Z"
+    },
+    {
       "id": "github:google/gnm",
       "src": "github",
       "source": "GitHub 趋势",
@@ -320,10 +303,10 @@
       "link": "",
       "metric": {
         "stars": 1059,
-        "total": 8856
+        "total": 8863
       },
       "heat": 0.356,
-      "publishedAt": "2026-12-23T17:47:43.374Z"
+      "publishedAt": "2026-12-23T18:17:45.122Z"
     },
     {
       "id": "hf:paper:2612.37602",
@@ -353,28 +336,28 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4813,
-        "trend": 1051
+        "likes": 4816,
+        "trend": 1049
       },
-      "heat": 0.283,
+      "heat": 0.282,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
-      "id": "hn:51010557",
+      "id": "hn:51022703",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Anthropic is speedrunning the \"trust\" problem",
-      "titleZh": "Anthropic 正在面临严重的信任危机",
-      "why": "用户讨论 Anthropic 在扩张中逐渐偏离其最初的愿景，引发对该品牌信任度的争议。",
-      "url": "https://news.ycombinator.com/item?id=51010557",
-      "link": "",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "titleZh": "Claude 3.5 Sonnet 的 JSON 输出稳定性遭到用户质疑",
+      "why": "用户反馈新版 API 在生成 JSON 时不再保证格式准确，且失败仍会扣费。",
+      "url": "https://news.ycombinator.com/item?id=51022703",
+      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
       "metric": {
-        "up": 340,
-        "comments": 181
+        "up": 462,
+        "comments": 132
       },
-      "heat": 0.276,
-      "publishedAt": "2026-12-22T18:00:00.000Z"
+      "heat": 0.275,
+      "publishedAt": "2026-12-23T13:19:20.000Z"
     },
     {
       "id": "hf:paper:2612.36271",
@@ -405,27 +388,27 @@
       "link": "",
       "metric": {
         "stars": 744,
-        "total": 43010
+        "total": 43028
       },
       "heat": 0.25,
-      "publishedAt": "2026-12-23T17:47:43.374Z"
+      "publishedAt": "2026-12-23T18:17:45.122Z"
     },
     {
-      "id": "hn:51022703",
+      "id": "hn:51019176",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "titleZh": "Claude 3.5 Sonnet 的 JSON 输出稳定性遭到用户质疑",
-      "why": "用户反馈新版 API 在生成 JSON 时不再保证格式准确，且失败仍会扣费。",
-      "url": "https://news.ycombinator.com/item?id=51022703",
-      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "titleZh": "Moonshot AI 发布 Kimi 3.2 Flash 模型",
+      "why": "Moonshot AI 推出新款轻量化大模型，在推理速度和效率方面引发开发者讨论。",
+      "url": "https://news.ycombinator.com/item?id=51019176",
+      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
       "metric": {
-        "up": 392,
-        "comments": 119
+        "up": 384,
+        "comments": 125
       },
-      "heat": 0.248,
-      "publishedAt": "2026-12-23T13:19:20.000Z"
+      "heat": 0.24,
+      "publishedAt": "2026-12-23T06:27:34.000Z"
     },
     {
       "id": "hn:51014479",
@@ -441,25 +424,8 @@
         "up": 392,
         "comments": 114
       },
-      "heat": 0.244,
+      "heat": 0.235,
       "publishedAt": "2026-12-22T22:02:33.000Z"
-    },
-    {
-      "id": "hn:51019176",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Moonshot Kimi 3.2 Flash",
-      "titleZh": "Moonshot AI 发布 Kimi 3.2 Flash 模型",
-      "why": "Moonshot AI 推出新款轻量化大模型，在推理速度和效率方面引发开发者讨论。",
-      "url": "https://news.ycombinator.com/item?id=51019176",
-      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "metric": {
-        "up": 373,
-        "comments": 120
-      },
-      "heat": 0.241,
-      "publishedAt": "2026-12-23T06:27:34.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -472,11 +438,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11407,
-        "trend": 835
+        "likes": 11412,
+        "trend": 836
       },
-      "heat": 0.224,
+      "heat": 0.225,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "github:fastrepl/anarlog",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "fastrepl/anarlog：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "titleZh": "Anarlog：本地优先的开源 AI 会议记事本",
+      "why": "强调隐私保护，使用本地 SQLite 存储，替代在线 AI 笔记工具。",
+      "url": "https://github.com/fastrepl/anarlog",
+      "link": "",
+      "metric": {
+        "stars": 648,
+        "total": 13708
+      },
+      "heat": 0.218,
+      "publishedAt": "2026-12-23T18:17:45.122Z"
     },
     {
       "id": "hn:51013474",
@@ -492,25 +475,25 @@
         "up": 241,
         "comments": 161
       },
-      "heat": 0.221,
+      "heat": 0.213,
       "publishedAt": "2026-12-22T21:02:33.000Z"
     },
     {
-      "id": "github:fastrepl/anarlog",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "fastrepl/anarlog：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "titleZh": "Anarlog：本地优先的开源 AI 会议记事本",
-      "why": "强调隐私保护，使用本地 SQLite 存储，替代在线 AI 笔记工具。",
-      "url": "https://github.com/fastrepl/anarlog",
+      "id": "hf:paper:2612.36757",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
+      "titleZh": "S2S3D：基于视频生成先验的3D场景转换框架",
+      "why": "该框架解决了3D场景在多视角下保持一致性编辑的难题，利用视频生成先验实现高效转换。",
+      "url": "https://huggingface.co/papers/2612.36757",
       "link": "",
       "metric": {
-        "stars": 648,
-        "total": 13694
+        "up": 19,
+        "comments": 1
       },
-      "heat": 0.218,
-      "publishedAt": "2026-12-23T17:47:43.374Z"
+      "heat": 0.204,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hn:51022760",
@@ -523,10 +506,10 @@
       "url": "https://news.ycombinator.com/item?id=51022760",
       "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
       "metric": {
-        "up": 115,
-        "comments": 199
+        "up": 117,
+        "comments": 202
       },
-      "heat": 0.202,
+      "heat": 0.197,
       "publishedAt": "2026-12-23T13:24:42.000Z"
     },
     {
@@ -538,23 +521,6 @@
       "titleZh": "VOVR：一种无需文本提示的视觉视频修复模型",
       "why": "该模型通过纯视觉路径提升视频修复的连贯性，解决了传统扩散模型细节合成问题。",
       "url": "https://huggingface.co/papers/2612.37737",
-      "link": "",
-      "metric": {
-        "up": 18,
-        "comments": 1
-      },
-      "heat": 0.194,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.36757",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
-      "titleZh": "S2S3D：基于视频生成先验的3D场景转换框架",
-      "why": "该框架解决了3D场景在多视角下保持一致性编辑的难题，利用视频生成先验实现高效转换。",
-      "url": "https://huggingface.co/papers/2612.36757",
       "link": "",
       "metric": {
         "up": 18,
@@ -592,27 +558,10 @@
       "link": "",
       "metric": {
         "stars": 571,
-        "total": 13562
+        "total": 13574
       },
       "heat": 0.192,
-      "publishedAt": "2026-12-23T17:47:43.374Z"
-    },
-    {
-      "id": "hn:51019266",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "titleZh": "Anthropic 智能体控制与监控系统独立评估报告",
-      "why": "各界关注 Anthropic 对 AI 智能体的安全控制机制及其在实际应用中的表现。",
-      "url": "https://news.ycombinator.com/item?id=51019266",
-      "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "metric": {
-        "up": 174,
-        "comments": 140
-      },
-      "heat": 0.179,
-      "publishedAt": "2026-12-23T06:40:37.000Z"
+      "publishedAt": "2026-12-23T18:17:45.122Z"
     },
     {
       "id": "github:earendil-works/pi",
@@ -626,10 +575,27 @@
       "link": "",
       "metric": {
         "stars": 534,
-        "total": 128882
+        "total": 128890
       },
       "heat": 0.179,
-      "publishedAt": "2026-12-23T17:47:43.374Z"
+      "publishedAt": "2026-12-23T18:17:45.122Z"
+    },
+    {
+      "id": "hn:51019266",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "titleZh": "Anthropic 智能体控制与监控系统独立评估报告",
+      "why": "各界关注 Anthropic 对 AI 智能体的安全控制机制及其在实际应用中的表现。",
+      "url": "https://news.ycombinator.com/item?id=51019266",
+      "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "metric": {
+        "up": 175,
+        "comments": 141
+      },
+      "heat": 0.173,
+      "publishedAt": "2026-12-23T06:40:37.000Z"
     },
     {
       "id": "github:nvidia/garak",
@@ -643,27 +609,10 @@
       "link": "",
       "metric": {
         "stars": 508,
-        "total": 12842
+        "total": 12848
       },
       "heat": 0.171,
-      "publishedAt": "2026-12-23T17:47:43.374Z"
-    },
-    {
-      "id": "hn:51010508",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "titleZh": "社区质疑Anthropic新语言Rattle代码原创性",
-      "why": "网友讨论该语言代码库中开源占比过高，质疑其创新价值。",
-      "url": "https://news.ycombinator.com/item?id=51010508",
-      "link": "https://www.garygitton.com/notes/rattle-lineage-audit",
-      "metric": {
-        "up": 235,
-        "comments": 97
-      },
-      "heat": 0.169,
-      "publishedAt": "2026-12-22T17:56:45.000Z"
+      "publishedAt": "2026-12-23T18:17:45.122Z"
     },
     {
       "id": "github:jakubantalik/transitions.dev",
@@ -677,10 +626,10 @@
       "link": "",
       "metric": {
         "stars": 495,
-        "total": 7817
+        "total": 7831
       },
       "heat": 0.166,
-      "publishedAt": "2026-12-23T17:47:43.374Z"
+      "publishedAt": "2026-12-23T18:17:45.122Z"
     },
     {
       "id": "github:deepseek-ai/3fs",
@@ -694,10 +643,60 @@
       "link": "",
       "metric": {
         "stars": 494,
-        "total": 12464
+        "total": 12475
       },
       "heat": 0.166,
-      "publishedAt": "2026-12-23T17:47:43.374Z"
+      "publishedAt": "2026-12-23T18:17:45.122Z"
+    },
+    {
+      "id": "github:google/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "google/skills：Agent Skills for Google products and technologies",
+      "titleZh": "Google 发布 Agent Skills 开发库",
+      "why": "谷歌开源的一套专为自家产品与技术生态打造的 AI 智能体技能集合。",
+      "url": "https://github.com/google/skills",
+      "link": "",
+      "metric": {
+        "stars": 430,
+        "total": 27078
+      },
+      "heat": 0.144,
+      "publishedAt": "2026-12-23T18:17:45.122Z"
+    },
+    {
+      "id": "github:alibaba/open-code-review",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "alibaba/open-code-review：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "titleZh": "阿里开源智能代码审查工具 OpenCodeReview",
+      "why": "结合确定性管道与LLM Agent，提供精准代码审查及多语言规则支持。",
+      "url": "https://github.com/alibaba/open-code-review",
+      "link": "",
+      "metric": {
+        "stars": 419,
+        "total": 60290
+      },
+      "heat": 0.141,
+      "publishedAt": "2026-12-23T18:17:45.122Z"
+    },
+    {
+      "id": "v2ex:1266902",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude 用不完了",
+      "titleZh": "Claude 3.5 Sonnet 用量倍增后的用户反馈",
+      "why": "Claude 提升了对话额度，用户表示即使高强度使用也难以消耗完毕。",
+      "url": "https://www.v2ex.com/t/1266902",
+      "link": "",
+      "metric": {
+        "comments": 28
+      },
+      "heat": 0.131,
+      "publishedAt": "2026-12-23T03:37:32.000Z"
     }
   ],
   "homeCount": 5
