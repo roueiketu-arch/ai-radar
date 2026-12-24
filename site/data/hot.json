@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T04:17:43.425Z",
+  "updatedAt": "2026-12-24T04:47:42.704Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 27
+      "count": 26
     },
     "github": {
       "ok": true,
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1267137",
       "link": "",
       "metric": {
-        "comments": 65
+        "comments": 66
       },
       "heat": 1,
       "publishedAt": "2026-12-24T01:19:53.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2957,
-        "total": 11334
+        "total": 11362
       },
       "heat": 1,
-      "publishedAt": "2026-12-24T04:17:43.425Z"
+      "publishedAt": "2026-12-24T04:47:42.704Z"
     },
     {
       "id": "hf:paper:2612.36899",
@@ -97,27 +97,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2556,
-        "trend": 2195
+        "likes": 2562,
+        "trend": 2198
       },
       "heat": 0.566,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "v2ex:1267144",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？",
-      "titleZh": "Gemini4 Neon 与 GPT6.3Astra 代码能力对比讨论",
-      "why": "用户讨论两款前沿模型在实际编程场景下的表现及是否存在降智情况。",
-      "url": "https://www.v2ex.com/t/1267144",
-      "link": "",
-      "metric": {
-        "comments": 39
-      },
-      "heat": 0.488,
-      "publishedAt": "2026-12-24T01:36:14.000Z"
     },
     {
       "id": "hn:51020354",
@@ -130,10 +114,10 @@
       "url": "https://news.ycombinator.com/item?id=51020354",
       "link": "",
       "metric": {
-        "up": 518,
-        "comments": 422
+        "up": 519,
+        "comments": 424
       },
-      "heat": 0.451,
+      "heat": 0.453,
       "publishedAt": "2026-12-23T08:57:45.000Z"
     },
     {
@@ -148,26 +132,27 @@
       "link": "",
       "metric": {
         "stars": 1249,
-        "total": 168745
+        "total": 168765
       },
       "heat": 0.422,
-      "publishedAt": "2026-12-24T04:17:43.425Z"
+      "publishedAt": "2026-12-24T04:47:42.704Z"
     },
     {
-      "id": "v2ex:1266902",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 用不完了",
-      "titleZh": "Claude 3.5 Sonnet 用量倍增后的用户反馈",
-      "why": "Claude 提升了对话额度，用户表示即使高强度使用也难以消耗完毕。",
-      "url": "https://www.v2ex.com/t/1266902",
+      "id": "hf:paper:2612.37536",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "titleZh": "MemoraX：专为AI长短期记忆打造的模型家族",
+      "why": "基于Qwen3.5-9B研发，旨在解决AI代理在处理长期记忆时的信息整合与效率难题。",
+      "url": "https://huggingface.co/papers/2612.37536",
       "link": "",
       "metric": {
-        "comments": 33
+        "up": 40,
+        "comments": 3
       },
-      "heat": 0.413,
-      "publishedAt": "2026-12-23T03:37:32.000Z"
+      "heat": 0.412,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.37744",
@@ -187,6 +172,22 @@
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
+      "id": "v2ex:1266902",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude 用不完了",
+      "titleZh": "Claude 3.5 Sonnet 用量倍增后的用户反馈",
+      "why": "Claude 提升了对话额度，用户表示即使高强度使用也难以消耗完毕。",
+      "url": "https://www.v2ex.com/t/1266902",
+      "link": "",
+      "metric": {
+        "comments": 33
+      },
+      "heat": 0.407,
+      "publishedAt": "2026-12-23T03:37:32.000Z"
+    },
+    {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
       "src": "hf",
       "source": "Hugging Face",
@@ -197,28 +198,11 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1679,
-        "trend": 1410
+        "likes": 1683,
+        "trend": 1413
       },
-      "heat": 0.363,
+      "heat": 0.364,
       "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hf:paper:2612.37536",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-      "titleZh": "MemoraX：专为AI长短期记忆打造的模型家族",
-      "why": "基于Qwen3.5-9B研发，旨在解决AI代理在处理长期记忆时的信息整合与效率难题。",
-      "url": "https://huggingface.co/papers/2612.37536",
-      "link": "",
-      "metric": {
-        "up": 31,
-        "comments": 3
-      },
-      "heat": 0.32,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hn:51022703",
@@ -231,7 +215,7 @@
       "url": "https://news.ycombinator.com/item?id=51022703",
       "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
       "metric": {
-        "up": 570,
+        "up": 572,
         "comments": 185
       },
       "heat": 0.312,
@@ -249,27 +233,10 @@
       "link": "",
       "metric": {
         "up": 249,
-        "comments": 332
+        "comments": 339
       },
-      "heat": 0.303,
+      "heat": 0.307,
       "publishedAt": "2026-12-23T16:13:27.000Z"
-    },
-    {
-      "id": "hf:paper:2612.37602",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
-      "titleZh": "AlienLab：让AI通过虚拟实验探索科学规律",
-      "why": "研究者推出AlienLab基准，旨在评估AI智能体在虚拟实验室中独立发现科学定律的能力。",
-      "url": "https://huggingface.co/papers/2612.37602",
-      "link": "",
-      "metric": {
-        "up": 29,
-        "comments": 2
-      },
-      "heat": 0.299,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hn:51027707",
@@ -282,10 +249,10 @@
       "url": "https://news.ycombinator.com/item?id=51027707",
       "link": "",
       "metric": {
-        "up": 503,
-        "comments": 196
+        "up": 507,
+        "comments": 200
       },
-      "heat": 0.297,
+      "heat": 0.301,
       "publishedAt": "2026-12-23T19:26:21.000Z"
     },
     {
@@ -300,10 +267,10 @@
       "link": "",
       "metric": {
         "stars": 851,
-        "total": 8821
+        "total": 8850
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-24T04:17:43.425Z"
+      "publishedAt": "2026-12-24T04:47:42.704Z"
     },
     {
       "id": "hf:paper:2612.36271",
@@ -333,10 +300,10 @@
       "url": "https://news.ycombinator.com/item?id=51019176",
       "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
       "metric": {
-        "up": 491,
+        "up": 495,
         "comments": 169
       },
-      "heat": 0.275,
+      "heat": 0.276,
       "publishedAt": "2026-12-23T06:27:34.000Z"
     },
     {
@@ -351,9 +318,9 @@
       "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
       "metric": {
         "up": 190,
-        "comments": 319
+        "comments": 320
       },
-      "heat": 0.274,
+      "heat": 0.275,
       "publishedAt": "2026-12-23T13:24:42.000Z"
     },
     {
@@ -367,10 +334,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4884,
-        "trend": 978
+        "likes": 4888,
+        "trend": 980
       },
-      "heat": 0.252,
+      "heat": 0.253,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -384,10 +351,10 @@
       "url": "https://news.ycombinator.com/item?id=51026332",
       "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "metric": {
-        "up": 374,
+        "up": 380,
         "comments": 176
       },
-      "heat": 0.241,
+      "heat": 0.243,
       "publishedAt": "2026-12-23T17:46:50.000Z"
     },
     {
@@ -418,8 +385,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11497,
-        "trend": 813
+        "likes": 11503,
+        "trend": 816
       },
       "heat": 0.21,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -454,7 +421,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.2,
+      "heat": 0.198,
       "publishedAt": "2026-12-23T14:17:35.000Z"
     },
     {
@@ -468,10 +435,10 @@
       "url": "https://news.ycombinator.com/item?id=51019266",
       "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "metric": {
-        "up": 212,
-        "comments": 174
+        "up": 213,
+        "comments": 179
       },
-      "heat": 0.186,
+      "heat": 0.189,
       "publishedAt": "2026-12-23T06:40:37.000Z"
     },
     {
@@ -485,7 +452,7 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 954,
+        "likes": 955,
         "trend": 719
       },
       "heat": 0.185,
@@ -503,10 +470,10 @@
       "link": "",
       "metric": {
         "stars": 526,
-        "total": 129047
+        "total": 129052
       },
       "heat": 0.178,
-      "publishedAt": "2026-12-24T04:17:43.425Z"
+      "publishedAt": "2026-12-24T04:47:42.704Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -519,27 +486,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 935,
+        "likes": 934,
         "trend": 681
       },
       "heat": 0.176,
       "publishedAt": "2026-12-16T13:27:53.000Z"
-    },
-    {
-      "id": "v2ex:1266703",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "99 刀的 pro 年付被退款了啊",
-      "titleZh": "AI订阅服务遭遇大面积强制退款",
-      "why": "用户反馈购买的AI Pro年付会员被无故退款，引发社区对平台订阅稳定性讨论。",
-      "url": "https://www.v2ex.com/t/1266703",
-      "link": "",
-      "metric": {
-        "comments": 14
-      },
-      "heat": 0.175,
-      "publishedAt": "2026-12-22T08:56:59.000Z"
     },
     {
       "id": "hf:paper:2612.37522",
@@ -559,6 +510,22 @@
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
+      "id": "v2ex:1266703",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "99 刀的 pro 年付被退款了啊",
+      "titleZh": "AI订阅服务遭遇大面积强制退款",
+      "why": "用户反馈购买的AI Pro年付会员被无故退款，引发社区对平台订阅稳定性讨论。",
+      "url": "https://www.v2ex.com/t/1266703",
+      "link": "",
+      "metric": {
+        "comments": 14
+      },
+      "heat": 0.173,
+      "publishedAt": "2026-12-22T08:56:59.000Z"
+    },
+    {
       "id": "hn:51022963",
       "src": "hn",
       "source": "Hacker News",
@@ -569,27 +536,11 @@
       "url": "https://news.ycombinator.com/item?id=51022963",
       "link": "https://github.com/erfanzar/inferrex",
       "metric": {
-        "up": 314,
+        "up": 315,
         "comments": 96
       },
       "heat": 0.168,
       "publishedAt": "2026-12-23T13:43:24.000Z"
-    },
-    {
-      "id": "v2ex:1267151",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "gemini 和 gpt 哪个额度多？",
-      "titleZh": "Gemini Pro 与 ChatGPT Plus 使用体验对比",
-      "why": "用户讨论两款主流AI工具在日常使用中的额度耐用性与体感差异。",
-      "url": "https://www.v2ex.com/t/1267151",
-      "link": "",
-      "metric": {
-        "comments": 13
-      },
-      "heat": 0.163,
-      "publishedAt": "2026-12-24T01:50:58.000Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -607,6 +558,39 @@
       },
       "heat": 0.162,
       "publishedAt": "2026-12-14T20:22:01.000Z"
+    },
+    {
+      "id": "v2ex:1267151",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "gemini 和 gpt 哪个额度多？",
+      "titleZh": "Gemini Pro 与 ChatGPT Plus 使用体验对比",
+      "why": "用户讨论两款主流AI工具在日常使用中的额度耐用性与体感差异。",
+      "url": "https://www.v2ex.com/t/1267151",
+      "link": "",
+      "metric": {
+        "comments": 13
+      },
+      "heat": 0.16,
+      "publishedAt": "2026-12-24T01:50:58.000Z"
+    },
+    {
+      "id": "hf:paper:2612.37032",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+      "titleZh": "Touch-AoE：机器人手部操作的触觉与几何建模",
+      "why": "该论文提出一种整合触觉与几何信息的方法，旨在提升机器人对手部操作的学习能力。",
+      "url": "https://huggingface.co/papers/2612.37032",
+      "link": "",
+      "metric": {
+        "up": 15,
+        "comments": 1
+      },
+      "heat": 0.155,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hn:51021542",
@@ -637,10 +621,10 @@
       "link": "",
       "metric": {
         "stars": 414,
-        "total": 60463
+        "total": 60471
       },
       "heat": 0.14,
-      "publishedAt": "2026-12-24T04:17:43.425Z"
+      "publishedAt": "2026-12-24T04:47:42.704Z"
     },
     {
       "id": "hn:51027369",
@@ -672,7 +656,7 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.1,
+      "heat": 0.099,
       "publishedAt": "2026-12-23T07:29:56.000Z"
     },
     {
@@ -686,11 +670,28 @@
       "url": "https://news.ycombinator.com/item?id=51028083",
       "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "metric": {
-        "up": 131,
+        "up": 136,
         "comments": 73
       },
-      "heat": 0.092,
+      "heat": 0.093,
       "publishedAt": "2026-12-23T19:56:25.000Z"
+    },
+    {
+      "id": "hn:51025085",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "OpenAI also becomes unusable – what next?",
+      "titleZh": "OpenAI 服务稳定性引发用户讨论",
+      "why": "用户反馈使用 OpenAI 服务时遇到频繁拒绝和报错，引发了对 AI 工具可靠性的担忧。",
+      "url": "https://news.ycombinator.com/item?id=51025085",
+      "link": "",
+      "metric": {
+        "up": 93,
+        "comments": 92
+      },
+      "heat": 0.092,
+      "publishedAt": "2026-12-23T16:17:24.000Z"
     }
   ],
   "homeCount": 5
