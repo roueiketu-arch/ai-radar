@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:47:43.558Z",
+  "updatedAt": "2026-12-24T07:17:41.675Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 27
+      "count": 26
     },
     "github": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=51019938",
       "link": "",
       "metric": {
-        "up": 1598,
+        "up": 1599,
         "comments": 722
       },
       "heat": 1,
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1267137",
       "link": "",
       "metric": {
-        "comments": 80
+        "comments": 82
       },
       "heat": 1,
       "publishedAt": "2026-12-24T01:19:53.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2957,
-        "total": 11445
+        "total": 11472
       },
       "heat": 1,
-      "publishedAt": "2026-12-24T06:47:43.558Z"
+      "publishedAt": "2026-12-24T07:17:41.675Z"
     },
     {
       "id": "hf:paper:2612.37536",
@@ -80,7 +80,7 @@
       "url": "https://huggingface.co/papers/2612.37536",
       "link": "",
       "metric": {
-        "up": 63,
+        "up": 65,
         "comments": 3
       },
       "heat": 1,
@@ -97,28 +97,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2572,
-        "trend": 2204
+        "likes": 2575,
+        "trend": 2207
       },
-      "heat": 0.875,
+      "heat": 0.849,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
-      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 1695,
-        "trend": 1423
-      },
-      "heat": 0.565,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "hf:paper:2612.39625",
@@ -131,11 +114,28 @@
       "url": "https://huggingface.co/papers/2612.39625",
       "link": "",
       "metric": {
-        "up": 35,
+        "up": 39,
         "comments": 1
       },
-      "heat": 0.556,
+      "heat": 0.6,
       "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
+      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "",
+      "metric": {
+        "likes": 1696,
+        "trend": 1424
+      },
+      "heat": 0.548,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "hn:51020354",
@@ -148,11 +148,28 @@
       "url": "https://news.ycombinator.com/item?id=51020354",
       "link": "",
       "metric": {
-        "up": 521,
+        "up": 523,
         "comments": 429
       },
-      "heat": 0.453,
+      "heat": 0.454,
       "publishedAt": "2026-12-23T08:57:45.000Z"
+    },
+    {
+      "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "titleZh": "UI/UX Pro Max Skill：赋能 AI 进行专业化 UI 设计",
+      "why": "该 AI 技能库提供设计智能，帮助开发者在多平台构建专业的 UI/UX 界面。",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "link": "",
+      "metric": {
+        "stars": 1249,
+        "total": 168894
+      },
+      "heat": 0.422,
+      "publishedAt": "2026-12-24T07:17:41.675Z"
     },
     {
       "id": "hf:paper:2612.36271",
@@ -168,25 +185,8 @@
         "up": 27,
         "comments": 2
       },
-      "heat": 0.429,
+      "heat": 0.415,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "titleZh": "UI/UX Pro Max Skill：赋能 AI 进行专业化 UI 设计",
-      "why": "该 AI 技能库提供设计智能，帮助开发者在多平台构建专业的 UI/UX 界面。",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "link": "",
-      "metric": {
-        "stars": 1249,
-        "total": 168864
-      },
-      "heat": 0.422,
-      "publishedAt": "2026-12-24T06:47:43.558Z"
     },
     {
       "id": "hf:paper:2612.37032",
@@ -199,10 +199,10 @@
       "url": "https://huggingface.co/papers/2612.37032",
       "link": "",
       "metric": {
-        "up": 24,
+        "up": 25,
         "comments": 1
       },
-      "heat": 0.381,
+      "heat": 0.385,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -216,10 +216,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4894,
-        "trend": 956
+        "likes": 4897,
+        "trend": 952
       },
-      "heat": 0.379,
+      "heat": 0.366,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -235,8 +235,25 @@
       "metric": {
         "comments": 34
       },
-      "heat": 0.358,
+      "heat": 0.351,
       "publishedAt": "2026-12-23T03:37:32.000Z"
+    },
+    {
+      "id": "hf:paper:2612.37079",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "titleZh": "新研究提出单次前向传递机器人动作生成方法",
+      "why": "通过并行去噪技术解决机器人策略生成在实时响应上的瓶颈。",
+      "url": "https://huggingface.co/papers/2612.37079",
+      "link": "",
+      "metric": {
+        "up": 21,
+        "comments": 1
+      },
+      "heat": 0.323,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -249,11 +266,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11515,
-        "trend": 813
+        "likes": 11518,
+        "trend": 810
       },
-      "heat": 0.323,
+      "heat": 0.312,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:51022703",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "titleZh": "Claude 3.5 Sonnet 的 JSON 输出稳定性遭到用户质疑",
+      "why": "用户反馈新版 API 在生成 JSON 时不再保证格式准确，且失败仍会扣费。",
+      "url": "https://news.ycombinator.com/item?id=51022703",
+      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "metric": {
+        "up": 575,
+        "comments": 185
+      },
+      "heat": 0.311,
+      "publishedAt": "2026-12-23T13:19:20.000Z"
     },
     {
       "id": "hf:paper:2612.37522",
@@ -269,42 +303,8 @@
         "up": 20,
         "comments": 2
       },
-      "heat": 0.317,
+      "heat": 0.308,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51022703",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "titleZh": "Claude 3.5 Sonnet 的 JSON 输出稳定性遭到用户质疑",
-      "why": "用户反馈新版 API 在生成 JSON 时不再保证格式准确，且失败仍会扣费。",
-      "url": "https://news.ycombinator.com/item?id=51022703",
-      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "metric": {
-        "up": 574,
-        "comments": 185
-      },
-      "heat": 0.31,
-      "publishedAt": "2026-12-23T13:19:20.000Z"
-    },
-    {
-      "id": "hn:51025030",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell HN: Anthropic doesn't need you forever",
-      "titleZh": "Anthropic限制模型预训练用途引发用户不满",
-      "why": "用户因Anthropic限制模型预训练用途感到不满，引发退订潮并转向竞品。",
-      "url": "https://news.ycombinator.com/item?id=51025030",
-      "link": "",
-      "metric": {
-        "up": 251,
-        "comments": 340
-      },
-      "heat": 0.306,
-      "publishedAt": "2026-12-23T16:13:27.000Z"
     },
     {
       "id": "hn:51027707",
@@ -317,11 +317,45 @@
       "url": "https://news.ycombinator.com/item?id=51027707",
       "link": "",
       "metric": {
-        "up": 521,
-        "comments": 204
+        "up": 522,
+        "comments": 206
       },
-      "heat": 0.305,
+      "heat": 0.307,
       "publishedAt": "2026-12-23T19:26:21.000Z"
+    },
+    {
+      "id": "hn:51025030",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell HN: Anthropic doesn't need you forever",
+      "titleZh": "Anthropic限制模型预训练用途引发用户不满",
+      "why": "用户因Anthropic限制模型预训练用途感到不满，引发退订潮并转向竞品。",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "link": "",
+      "metric": {
+        "up": 252,
+        "comments": 340
+      },
+      "heat": 0.306,
+      "publishedAt": "2026-12-23T16:13:27.000Z"
+    },
+    {
+      "id": "hf:paper:2612.36232",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+      "titleZh": "Confucius4-T3PO：实现高质量低延迟的同声传译模型",
+      "why": "提出了一种通过帕累托策略优化实现同声传译的新模型，平衡翻译质量与延迟。",
+      "url": "https://huggingface.co/papers/2612.36232",
+      "link": "",
+      "metric": {
+        "up": 19,
+        "comments": 1
+      },
+      "heat": 0.292,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "github:kalil0321/reverse-api-engineer",
@@ -335,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 851,
-        "total": 8965
+        "total": 8997
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-24T06:47:43.558Z"
+      "publishedAt": "2026-12-24T07:17:41.675Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -354,7 +388,7 @@
         "likes": 957,
         "trend": 721
       },
-      "heat": 0.286,
+      "heat": 0.277,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -388,8 +422,25 @@
         "likes": 937,
         "trend": 684
       },
-      "heat": 0.271,
+      "heat": 0.263,
       "publishedAt": "2026-12-16T13:27:53.000Z"
+    },
+    {
+      "id": "hf:paper:2612.38306",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+      "titleZh": "WorldRUA：无需训练即可控制机器人的零样本代理",
+      "why": "通过内置世界模型，让大语言模型无需专门机器人训练也能操控实体机器人。",
+      "url": "https://huggingface.co/papers/2612.38306",
+      "link": "",
+      "metric": {
+        "up": 17,
+        "comments": 1
+      },
+      "heat": 0.262,
+      "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
       "id": "hn:51026332",
@@ -402,28 +453,11 @@
       "url": "https://news.ycombinator.com/item?id=51026332",
       "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "metric": {
-        "up": 404,
-        "comments": 191
+        "up": 410,
+        "comments": 192
       },
-      "heat": 0.258,
+      "heat": 0.261,
       "publishedAt": "2026-12-23T17:46:50.000Z"
-    },
-    {
-      "id": "hf:paper:2612.36232",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
-      "titleZh": "Confucius4-T3PO：实现高质量低延迟的同声传译模型",
-      "why": "提出了一种通过帕累托策略优化实现同声传译的新模型，平衡翻译质量与延迟。",
-      "url": "https://huggingface.co/papers/2612.36232",
-      "link": "",
-      "metric": {
-        "up": 16,
-        "comments": 1
-      },
-      "heat": 0.254,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -439,25 +473,24 @@
         "likes": 967,
         "trend": 626
       },
-      "heat": 0.248,
+      "heat": 0.241,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
-      "id": "hf:model:zai-org/GLM-5.4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "zai-org/GLM-5.4（text-generation）",
-      "titleZh": "Hugging Face 热门模型：GLM-5.4",
-      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "id": "v2ex:1267095",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "求推荐靠谱的 AI 中转站",
+      "titleZh": "求推荐靠谱的 AI 模型 API 中转站",
+      "why": "网友交流寻找高性价比、模型全且不降智的 API 中转服务使用体验。",
+      "url": "https://www.v2ex.com/t/1267095",
       "link": "",
       "metric": {
-        "likes": 649,
-        "trend": 582
+        "comments": 18
       },
-      "heat": 0.231,
-      "publishedAt": "2026-12-01T12:44:53.000Z"
+      "heat": 0.186,
+      "publishedAt": "2026-12-23T14:17:35.000Z"
     },
     {
       "id": "github:earendil-works/pi",
@@ -471,26 +504,10 @@
       "link": "",
       "metric": {
         "stars": 526,
-        "total": 129084
+        "total": 129091
       },
       "heat": 0.178,
-      "publishedAt": "2026-12-24T06:47:43.558Z"
-    },
-    {
-      "id": "v2ex:1267095",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "求推荐靠谱的 AI 中转站",
-      "titleZh": "求推荐靠谱的 AI 模型 API 中转站",
-      "why": "网友交流寻找高性价比、模型全且不降智的 API 中转服务使用体验。",
-      "url": "https://www.v2ex.com/t/1267095",
-      "link": "",
-      "metric": {
-        "comments": 16
-      },
-      "heat": 0.168,
-      "publishedAt": "2026-12-23T14:17:35.000Z"
+      "publishedAt": "2026-12-24T07:17:41.675Z"
     },
     {
       "id": "hn:51022963",
@@ -504,9 +521,9 @@
       "link": "https://github.com/erfanzar/inferrex",
       "metric": {
         "up": 316,
-        "comments": 96
+        "comments": 97
       },
-      "heat": 0.167,
+      "heat": 0.168,
       "publishedAt": "2026-12-23T13:43:24.000Z"
     },
     {
@@ -522,7 +539,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.158,
+      "heat": 0.155,
       "publishedAt": "2026-12-24T01:50:58.000Z"
     },
     {
@@ -536,10 +553,10 @@
       "url": "https://news.ycombinator.com/item?id=51021542",
       "link": "",
       "metric": {
-        "up": 206,
-        "comments": 123
+        "up": 208,
+        "comments": 127
       },
-      "heat": 0.149,
+      "heat": 0.152,
       "publishedAt": "2026-12-23T11:29:39.000Z"
     },
     {
@@ -555,7 +572,7 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.147,
+      "heat": 0.144,
       "publishedAt": "2026-12-22T08:56:59.000Z"
     },
     {
@@ -570,10 +587,10 @@
       "link": "",
       "metric": {
         "stars": 414,
-        "total": 60535
+        "total": 60544
       },
       "heat": 0.14,
-      "publishedAt": "2026-12-24T06:47:43.558Z"
+      "publishedAt": "2026-12-24T07:17:41.675Z"
     },
     {
       "id": "hn:51027369",
@@ -603,10 +620,10 @@
       "url": "https://news.ycombinator.com/item?id=51028083",
       "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "metric": {
-        "up": 154,
-        "comments": 76
+        "up": 156,
+        "comments": 77
       },
-      "heat": 0.101,
+      "heat": 0.102,
       "publishedAt": "2026-12-23T19:56:25.000Z"
     },
     {
@@ -637,11 +654,28 @@
       "url": "https://news.ycombinator.com/item?id=51028795",
       "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
       "metric": {
-        "up": 95,
+        "up": 96,
         "comments": 86
       },
       "heat": 0.088,
       "publishedAt": "2026-12-23T20:58:30.000Z"
+    },
+    {
+      "id": "hn:51027798",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "titleZh": "二手显卡市场火爆，AI 算力需求见顶了吗？",
+      "why": "网友探讨二手 GPU 市场的反常现象，质疑 AI 算力需求是否正在放缓。",
+      "url": "https://news.ycombinator.com/item?id=51027798",
+      "link": "https://gpumart.com/listings",
+      "metric": {
+        "up": 60,
+        "comments": 96
+      },
+      "heat": 0.083,
+      "publishedAt": "2026-12-23T19:34:22.000Z"
     },
     {
       "id": "v2ex:1267119",
@@ -656,41 +690,8 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.084,
-      "publishedAt": "2026-12-23T18:30:44.000Z"
-    },
-    {
-      "id": "v2ex:1266982",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 解封号",
-      "titleZh": "Claude 账号封禁与使用稳定性探讨",
-      "why": "用户讨论账号解封后的权重表现及订阅 Claude Pro 的长期稳定性。",
-      "url": "https://www.v2ex.com/t/1266982",
-      "link": "",
-      "metric": {
-        "comments": 8
-      },
-      "heat": 0.084,
-      "publishedAt": "2026-12-23T07:29:56.000Z"
-    },
-    {
-      "id": "hn:51027798",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-      "titleZh": "二手显卡市场火爆，AI 算力需求见顶了吗？",
-      "why": "网友探讨二手 GPU 市场的反常现象，质疑 AI 算力需求是否正在放缓。",
-      "url": "https://news.ycombinator.com/item?id=51027798",
-      "link": "https://gpumart.com/listings",
-      "metric": {
-        "up": 60,
-        "comments": 95
-      },
       "heat": 0.082,
-      "publishedAt": "2026-12-23T19:34:22.000Z"
+      "publishedAt": "2026-12-23T18:30:44.000Z"
     }
   ],
   "homeCount": 5
