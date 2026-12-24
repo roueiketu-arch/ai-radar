@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:17:41.675Z",
+  "updatedAt": "2026-12-24T07:47:45.014Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51019938",
       "link": "",
       "metric": {
-        "up": 1599,
-        "comments": 722
+        "up": 1600,
+        "comments": 723
       },
       "heat": 1,
       "publishedAt": "2026-12-23T08:07:08.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1267137",
       "link": "",
       "metric": {
-        "comments": 82
+        "comments": 84
       },
       "heat": 1,
       "publishedAt": "2026-12-24T01:19:53.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2957,
-        "total": 11472
+        "total": 11491
       },
       "heat": 1,
-      "publishedAt": "2026-12-24T07:17:41.675Z"
+      "publishedAt": "2026-12-24T07:47:45.014Z"
     },
     {
       "id": "hf:paper:2612.37536",
@@ -80,7 +80,7 @@
       "url": "https://huggingface.co/papers/2612.37536",
       "link": "",
       "metric": {
-        "up": 65,
+        "up": 69,
         "comments": 3
       },
       "heat": 1,
@@ -97,10 +97,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2575,
-        "trend": 2207
+        "likes": 2579,
+        "trend": 2211
       },
-      "heat": 0.849,
+      "heat": 0.801,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -114,10 +114,10 @@
       "url": "https://huggingface.co/papers/2612.39625",
       "link": "",
       "metric": {
-        "up": 39,
+        "up": 45,
         "comments": 1
       },
-      "heat": 0.6,
+      "heat": 0.652,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1696,
-        "trend": 1424
+        "likes": 1699,
+        "trend": 1427
       },
-      "heat": 0.548,
+      "heat": 0.517,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -151,7 +151,7 @@
         "up": 523,
         "comments": 429
       },
-      "heat": 0.454,
+      "heat": 0.453,
       "publishedAt": "2026-12-23T08:57:45.000Z"
     },
     {
@@ -166,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 1249,
-        "total": 168894
+        "total": 168928
       },
       "heat": 0.422,
-      "publishedAt": "2026-12-24T07:17:41.675Z"
+      "publishedAt": "2026-12-24T07:47:45.014Z"
     },
     {
       "id": "hf:paper:2612.36271",
@@ -185,7 +185,7 @@
         "up": 27,
         "comments": 2
       },
-      "heat": 0.415,
+      "heat": 0.391,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -199,28 +199,11 @@
       "url": "https://huggingface.co/papers/2612.37032",
       "link": "",
       "metric": {
-        "up": 25,
+        "up": 26,
         "comments": 1
       },
-      "heat": 0.385,
+      "heat": 0.377,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
-      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 4897,
-        "trend": 952
-      },
-      "heat": 0.366,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "v2ex:1266902",
@@ -235,8 +218,25 @@
       "metric": {
         "comments": 34
       },
-      "heat": 0.351,
+      "heat": 0.343,
       "publishedAt": "2026-12-23T03:37:32.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
+      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 4899,
+        "trend": 948
+      },
+      "heat": 0.343,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hf:paper:2612.37079",
@@ -249,28 +249,11 @@
       "url": "https://huggingface.co/papers/2612.37079",
       "link": "",
       "metric": {
-        "up": 21,
+        "up": 23,
         "comments": 1
       },
-      "heat": 0.323,
+      "heat": 0.333,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
-      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 11518,
-        "trend": 810
-      },
-      "heat": 0.312,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hn:51022703",
@@ -283,28 +266,11 @@
       "url": "https://news.ycombinator.com/item?id=51022703",
       "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
       "metric": {
-        "up": 575,
+        "up": 579,
         "comments": 185
       },
-      "heat": 0.311,
+      "heat": 0.312,
       "publishedAt": "2026-12-23T13:19:20.000Z"
-    },
-    {
-      "id": "hf:paper:2612.37522",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-      "titleZh": "移动操作机器人全身协调控制研究",
-      "why": "探讨机器人如何通过全身运动协调完成抓取和交互任务，是机器人学核心课题。",
-      "url": "https://huggingface.co/papers/2612.37522",
-      "link": "",
-      "metric": {
-        "up": 20,
-        "comments": 2
-      },
-      "heat": 0.308,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hn:51027707",
@@ -317,10 +283,10 @@
       "url": "https://news.ycombinator.com/item?id=51027707",
       "link": "",
       "metric": {
-        "up": 522,
-        "comments": 206
+        "up": 525,
+        "comments": 208
       },
-      "heat": 0.307,
+      "heat": 0.309,
       "publishedAt": "2026-12-23T19:26:21.000Z"
     },
     {
@@ -334,11 +300,45 @@
       "url": "https://news.ycombinator.com/item?id=51025030",
       "link": "",
       "metric": {
-        "up": 252,
+        "up": 254,
         "comments": 340
       },
-      "heat": 0.306,
+      "heat": 0.307,
       "publishedAt": "2026-12-23T16:13:27.000Z"
+    },
+    {
+      "id": "hf:paper:2612.37522",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "titleZh": "移动操作机器人全身协调控制研究",
+      "why": "探讨机器人如何通过全身运动协调完成抓取和交互任务，是机器人学核心课题。",
+      "url": "https://huggingface.co/papers/2612.37522",
+      "link": "",
+      "metric": {
+        "up": 21,
+        "comments": 2
+      },
+      "heat": 0.304,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
+      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 11520,
+        "trend": 809
+      },
+      "heat": 0.293,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hf:paper:2612.36232",
@@ -351,10 +351,10 @@
       "url": "https://huggingface.co/papers/2612.36232",
       "link": "",
       "metric": {
-        "up": 19,
+        "up": 20,
         "comments": 1
       },
-      "heat": 0.292,
+      "heat": 0.29,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -369,27 +369,10 @@
       "link": "",
       "metric": {
         "stars": 851,
-        "total": 8997
+        "total": 9025
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-24T07:17:41.675Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 957,
-        "trend": 721
-      },
-      "heat": 0.277,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
+      "publishedAt": "2026-12-24T07:47:45.014Z"
     },
     {
       "id": "hn:51022760",
@@ -403,10 +386,61 @@
       "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
       "metric": {
         "up": 195,
-        "comments": 323
+        "comments": 324
       },
-      "heat": 0.276,
+      "heat": 0.277,
       "publishedAt": "2026-12-23T13:24:42.000Z"
+    },
+    {
+      "id": "hn:51026332",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "titleZh": "HN AI 实验室舆情追踪工具上线",
+      "why": "该项目实时汇总 Hacker News 上对各 AI 实验室及模型的讨论与情绪倾向。",
+      "url": "https://news.ycombinator.com/item?id=51026332",
+      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "metric": {
+        "up": 416,
+        "comments": 192
+      },
+      "heat": 0.263,
+      "publishedAt": "2026-12-23T17:46:50.000Z"
+    },
+    {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 959,
+        "trend": 723
+      },
+      "heat": 0.262,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "hf:paper:2612.38306",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+      "titleZh": "WorldRUA：无需训练即可控制机器人的零样本代理",
+      "why": "通过内置世界模型，让大语言模型无需专门机器人训练也能操控实体机器人。",
+      "url": "https://huggingface.co/papers/2612.38306",
+      "link": "",
+      "metric": {
+        "up": 18,
+        "comments": 1
+      },
+      "heat": 0.261,
+      "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -422,59 +456,25 @@
         "likes": 937,
         "trend": 684
       },
-      "heat": 0.263,
+      "heat": 0.248,
       "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
-      "id": "hf:paper:2612.38306",
+      "id": "hf:paper:2612.39200",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-      "titleZh": "WorldRUA：无需训练即可控制机器人的零样本代理",
-      "why": "通过内置世界模型，让大语言模型无需专门机器人训练也能操控实体机器人。",
-      "url": "https://huggingface.co/papers/2612.38306",
+      "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+      "titleZh": "See2Work：评估AI智能体在真实工作环境的表现",
+      "why": "该基准测试旨在衡量AI智能体处理复杂专业任务和生成结构化产物的能力。",
+      "url": "https://huggingface.co/papers/2612.39200",
       "link": "",
       "metric": {
         "up": 17,
         "comments": 1
       },
-      "heat": 0.262,
+      "heat": 0.246,
       "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51026332",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "titleZh": "HN AI 实验室舆情追踪工具上线",
-      "why": "该项目实时汇总 Hacker News 上对各 AI 实验室及模型的讨论与情绪倾向。",
-      "url": "https://news.ycombinator.com/item?id=51026332",
-      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "metric": {
-        "up": 410,
-        "comments": 192
-      },
-      "heat": 0.261,
-      "publishedAt": "2026-12-23T17:46:50.000Z"
-    },
-    {
-      "id": "hf:model:apple/FLiTo",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "apple/FLiTo（image-to-3d）",
-      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
-      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
-      "url": "https://huggingface.co/apple/FLiTo",
-      "link": "",
-      "metric": {
-        "likes": 967,
-        "trend": 626
-      },
-      "heat": 0.241,
-      "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
       "id": "v2ex:1267095",
@@ -489,7 +489,7 @@
       "metric": {
         "comments": 18
       },
-      "heat": 0.186,
+      "heat": 0.182,
       "publishedAt": "2026-12-23T14:17:35.000Z"
     },
     {
@@ -504,10 +504,10 @@
       "link": "",
       "metric": {
         "stars": 526,
-        "total": 129091
+        "total": 129101
       },
       "heat": 0.178,
-      "publishedAt": "2026-12-24T07:17:41.675Z"
+      "publishedAt": "2026-12-24T07:47:45.014Z"
     },
     {
       "id": "hn:51022963",
@@ -523,8 +523,25 @@
         "up": 316,
         "comments": 97
       },
-      "heat": 0.168,
+      "heat": 0.167,
       "publishedAt": "2026-12-23T13:43:24.000Z"
+    },
+    {
+      "id": "hn:51021542",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "titleZh": "社区热议：DeepSeek-V3 推理评估工具的使用体验如何？",
+      "why": "网友发起讨论，征集 DeepSeek-V3 推理评估框架在实际开发中的表现与反馈。",
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "link": "",
+      "metric": {
+        "up": 209,
+        "comments": 127
+      },
+      "heat": 0.152,
+      "publishedAt": "2026-12-23T11:29:39.000Z"
     },
     {
       "id": "v2ex:1267151",
@@ -539,25 +556,8 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.155,
-      "publishedAt": "2026-12-24T01:50:58.000Z"
-    },
-    {
-      "id": "hn:51021542",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: What is your experience with DeepSeek harness?",
-      "titleZh": "社区热议：DeepSeek-V3 推理评估工具的使用体验如何？",
-      "why": "网友发起讨论，征集 DeepSeek-V3 推理评估框架在实际开发中的表现与反馈。",
-      "url": "https://news.ycombinator.com/item?id=51021542",
-      "link": "",
-      "metric": {
-        "up": 208,
-        "comments": 127
-      },
       "heat": 0.152,
-      "publishedAt": "2026-12-23T11:29:39.000Z"
+      "publishedAt": "2026-12-24T01:50:58.000Z"
     },
     {
       "id": "v2ex:1266703",
@@ -572,7 +572,7 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.144,
+      "heat": 0.141,
       "publishedAt": "2026-12-22T08:56:59.000Z"
     },
     {
@@ -587,10 +587,10 @@
       "link": "",
       "metric": {
         "stars": 414,
-        "total": 60544
+        "total": 60553
       },
       "heat": 0.14,
-      "publishedAt": "2026-12-24T07:17:41.675Z"
+      "publishedAt": "2026-12-24T07:47:45.014Z"
     },
     {
       "id": "hn:51027369",
@@ -604,9 +604,9 @@
       "link": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
       "metric": {
         "up": 136,
-        "comments": 133
+        "comments": 135
       },
-      "heat": 0.132,
+      "heat": 0.133,
       "publishedAt": "2026-12-23T19:02:35.000Z"
     },
     {
@@ -620,10 +620,10 @@
       "url": "https://news.ycombinator.com/item?id=51028083",
       "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "metric": {
-        "up": 156,
+        "up": 159,
         "comments": 77
       },
-      "heat": 0.102,
+      "heat": 0.103,
       "publishedAt": "2026-12-23T19:56:25.000Z"
     },
     {
@@ -655,9 +655,9 @@
       "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
       "metric": {
         "up": 96,
-        "comments": 86
+        "comments": 87
       },
-      "heat": 0.088,
+      "heat": 0.089,
       "publishedAt": "2026-12-23T20:58:30.000Z"
     },
     {
@@ -690,7 +690,7 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.082,
+      "heat": 0.081,
       "publishedAt": "2026-12-23T18:30:44.000Z"
     }
   ],
