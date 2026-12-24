@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:48:04.303Z",
+  "updatedAt": "2026-12-24T22:17:41.420Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51036170",
       "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "metric": {
-        "up": 987,
-        "comments": 608
+        "up": 1008,
+        "comments": 619
       },
       "heat": 1,
       "publishedAt": "2026-12-24T11:33:09.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 3015,
-        "total": 210598
+        "total": 210625
       },
       "heat": 1,
-      "publishedAt": "2026-12-24T21:48:04.303Z"
+      "publishedAt": "2026-12-24T22:17:41.420Z"
     },
     {
       "id": "hf:paper:2612.39766",
@@ -81,7 +81,7 @@
       "link": "",
       "metric": {
         "up": 192,
-        "comments": 6
+        "comments": 7
       },
       "heat": 1,
       "publishedAt": "2026-12-22T19:00:00.000Z"
@@ -114,10 +114,10 @@
       "link": "",
       "metric": {
         "stars": 1654,
-        "total": 12188
+        "total": 12208
       },
       "heat": 0.549,
-      "publishedAt": "2026-12-24T21:48:04.303Z"
+      "publishedAt": "2026-12-24T22:17:41.420Z"
     },
     {
       "id": "github:kalil0321/reverse-api-engineer",
@@ -131,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 1391,
-        "total": 9857
+        "total": 9880
       },
       "heat": 0.461,
-      "publishedAt": "2026-12-24T21:48:04.303Z"
+      "publishedAt": "2026-12-24T22:17:41.420Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 1267,
-        "total": 169859
+        "total": 169888
       },
       "heat": 0.42,
-      "publishedAt": "2026-12-24T21:48:04.303Z"
+      "publishedAt": "2026-12-24T22:17:41.420Z"
     },
     {
       "id": "github:pingdotgg/t3code",
@@ -165,10 +165,10 @@
       "link": "",
       "metric": {
         "stars": 1050,
-        "total": 110882
+        "total": 110899
       },
       "heat": 0.348,
-      "publishedAt": "2026-12-24T21:48:04.303Z"
+      "publishedAt": "2026-12-24T22:17:41.420Z"
     },
     {
       "id": "v2ex:1266902",
@@ -197,11 +197,28 @@
       "url": "https://huggingface.co/papers/2612.39625",
       "link": "",
       "metric": {
-        "up": 52,
+        "up": 53,
         "comments": 1
       },
-      "heat": 0.271,
+      "heat": 0.276,
       "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51042083",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "titleZh": "OpenAI Codex 不再支持通过代码创作音乐",
+      "why": "用户发现 Codex 拒绝生成 MIDI 或乐谱格式的原创音乐，引发关于版权保护的讨论。",
+      "url": "https://news.ycombinator.com/item?id=51042083",
+      "link": "https://github.com/openai/codex/issues/70477",
+      "metric": {
+        "up": 300,
+        "comments": 101
+      },
+      "heat": 0.224,
+      "publishedAt": "2026-12-24T20:02:13.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -214,10 +231,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2659,
-        "trend": 1673
+        "likes": 2666,
+        "trend": 1641
       },
-      "heat": 0.218,
+      "heat": 0.214,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -231,10 +248,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1774,
-        "trend": 1486
+        "likes": 1776,
+        "trend": 1487
       },
-      "heat": 0.193,
+      "heat": 0.194,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -249,10 +266,10 @@
       "link": "",
       "metric": {
         "stars": 550,
-        "total": 9316
+        "total": 9328
       },
       "heat": 0.182,
-      "publishedAt": "2026-12-24T21:48:04.303Z"
+      "publishedAt": "2026-12-24T22:17:41.420Z"
     },
     {
       "id": "hn:51039208",
@@ -268,25 +285,8 @@
         "up": 114,
         "comments": 121
       },
-      "heat": 0.162,
+      "heat": 0.159,
       "publishedAt": "2026-12-24T15:58:39.000Z"
-    },
-    {
-      "id": "hn:51033607",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Did OpenAI just ban Codex from composing music through code?",
-      "titleZh": "OpenAI Codex 是否限制了通过代码创作音乐？",
-      "why": "网友讨论 OpenAI 对 Codex 模型在音乐创作功能上的限制及调整。",
-      "url": "https://news.ycombinator.com/item?id=51033607",
-      "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-      "metric": {
-        "up": 198,
-        "comments": 74
-      },
-      "heat": 0.157,
-      "publishedAt": "2026-12-24T05:23:39.000Z"
     },
     {
       "id": "hf:paper:2612.38306",
@@ -306,21 +306,21 @@
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
-      "id": "hn:51042083",
+      "id": "hn:51033607",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "titleZh": "OpenAI Codex 不再支持通过代码创作音乐",
-      "why": "用户发现 Codex 拒绝生成 MIDI 或乐谱格式的原创音乐，引发关于版权保护的讨论。",
-      "url": "https://news.ycombinator.com/item?id=51042083",
-      "link": "https://github.com/openai/codex/issues/70477",
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "titleZh": "OpenAI Codex 是否限制了通过代码创作音乐？",
+      "why": "网友讨论 OpenAI 对 Codex 模型在音乐创作功能上的限制及调整。",
+      "url": "https://news.ycombinator.com/item?id=51033607",
+      "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
       "metric": {
-        "up": 207,
-        "comments": 62
+        "up": 198,
+        "comments": 74
       },
-      "heat": 0.15,
-      "publishedAt": "2026-12-24T20:02:13.000Z"
+      "heat": 0.154,
+      "publishedAt": "2026-12-24T05:23:39.000Z"
     },
     {
       "id": "github:alibaba/open-code-review",
@@ -334,10 +334,10 @@
       "link": "",
       "metric": {
         "stars": 440,
-        "total": 60813
+        "total": 60815
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-24T21:48:04.303Z"
+      "publishedAt": "2026-12-24T22:17:41.420Z"
     },
     {
       "id": "github:earendil-works/pi",
@@ -351,10 +351,10 @@
       "link": "",
       "metric": {
         "stars": 424,
-        "total": 129367
+        "total": 129368
       },
       "heat": 0.141,
-      "publishedAt": "2026-12-24T21:48:04.303Z"
+      "publishedAt": "2026-12-24T22:17:41.420Z"
     },
     {
       "id": "github:anthropics/skills",
@@ -368,10 +368,10 @@
       "link": "",
       "metric": {
         "stars": 417,
-        "total": 211822
+        "total": 211832
       },
       "heat": 0.138,
-      "publishedAt": "2026-12-24T21:48:04.303Z"
+      "publishedAt": "2026-12-24T22:17:41.420Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -385,10 +385,10 @@
       "link": "",
       "metric": {
         "stars": 378,
-        "total": 14110
+        "total": 14116
       },
       "heat": 0.125,
-      "publishedAt": "2026-12-24T21:48:04.303Z"
+      "publishedAt": "2026-12-24T22:17:41.420Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -402,10 +402,10 @@
       "link": "",
       "metric": {
         "stars": 360,
-        "total": 16866
+        "total": 16874
       },
       "heat": 0.119,
-      "publishedAt": "2026-12-24T21:48:04.303Z"
+      "publishedAt": "2026-12-24T22:17:41.420Z"
     },
     {
       "id": "hf:paper:2612.39200",
@@ -435,8 +435,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4972,
-        "trend": 866
+        "likes": 4980,
+        "trend": 867
       },
       "heat": 0.113,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -452,8 +452,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11595,
-        "trend": 767
+        "likes": 11600,
+        "trend": 766
       },
       "heat": 0.1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -469,11 +469,45 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1008,
-        "trend": 754
+        "likes": 1013,
+        "trend": 755
       },
       "heat": 0.098,
       "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "hf:model:zai-org/GLM-5.4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "zai-org/GLM-5.4（text-generation）",
+      "titleZh": "Hugging Face 热门模型：GLM-5.4",
+      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "link": "",
+      "metric": {
+        "likes": 761,
+        "trend": 680
+      },
+      "heat": 0.089,
+      "publishedAt": "2026-12-01T12:44:53.000Z"
+    },
+    {
+      "id": "hf:paper:2612.38888",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+      "titleZh": "LLM后训练真的会导致知识遗忘吗？",
+      "why": "研究探讨了后训练阶段对模型事实性知识储备的影响，引发对模型对齐与能力保留的讨论。",
+      "url": "https://huggingface.co/papers/2612.38888",
+      "link": "",
+      "metric": {
+        "up": 17,
+        "comments": 3
+      },
+      "heat": 0.089,
+      "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
       "id": "github:google/skills",
@@ -487,27 +521,10 @@
       "link": "",
       "metric": {
         "stars": 265,
-        "total": 27398
+        "total": 27403
       },
       "heat": 0.088,
-      "publishedAt": "2026-12-24T21:48:04.303Z"
-    },
-    {
-      "id": "hf:model:zai-org/GLM-5.4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "zai-org/GLM-5.4（text-generation）",
-      "titleZh": "Hugging Face 热门模型：GLM-5.4",
-      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "link": "",
-      "metric": {
-        "likes": 759,
-        "trend": 679
-      },
-      "heat": 0.088,
-      "publishedAt": "2026-12-01T12:44:53.000Z"
+      "publishedAt": "2026-12-24T22:17:41.420Z"
     },
     {
       "id": "v2ex:1267288",
@@ -526,18 +543,18 @@
       "publishedAt": "2026-12-24T07:02:25.000Z"
     },
     {
-      "id": "hf:paper:2612.38888",
+      "id": "hf:paper:2612.38500",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
-      "titleZh": "LLM后训练真的会导致知识遗忘吗？",
-      "why": "研究探讨了后训练阶段对模型事实性知识储备的影响，引发对模型对齐与能力保留的讨论。",
-      "url": "https://huggingface.co/papers/2612.38888",
+      "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+      "titleZh": "Imagining：实现流式多模态交互的纯文本训练方法",
+      "why": "提出了一种新颖的纯文本训练方案，使模型能更高效地处理音频、视频等多模态流式输入。",
+      "url": "https://huggingface.co/papers/2612.38500",
       "link": "",
       "metric": {
         "up": 16,
-        "comments": 2
+        "comments": 1
       },
       "heat": 0.083,
       "publishedAt": "2026-12-22T19:00:00.000Z"
@@ -556,25 +573,8 @@
         "up": 95,
         "comments": 40
       },
-      "heat": 0.079,
-      "publishedAt": "2026-12-24T00:49:37.000Z"
-    },
-    {
-      "id": "hf:paper:2612.38500",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
-      "titleZh": "Imagining：实现流式多模态交互的纯文本训练方法",
-      "why": "提出了一种新颖的纯文本训练方案，使模型能更高效地处理音频、视频等多模态流式输入。",
-      "url": "https://huggingface.co/papers/2612.38500",
-      "link": "",
-      "metric": {
-        "up": 15,
-        "comments": 1
-      },
       "heat": 0.078,
-      "publishedAt": "2026-12-22T19:00:00.000Z"
+      "publishedAt": "2026-12-24T00:49:37.000Z"
     },
     {
       "id": "v2ex:1267119",
@@ -603,8 +603,8 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 980,
-        "trend": 586
+        "likes": 982,
+        "trend": 580
       },
       "heat": 0.076,
       "publishedAt": "2026-12-14T20:22:01.000Z"
@@ -654,10 +654,10 @@
       "link": "",
       "metric": {
         "stars": 146,
-        "total": 181053
+        "total": 181061
       },
       "heat": 0.048,
-      "publishedAt": "2026-12-24T21:48:04.303Z"
+      "publishedAt": "2026-12-24T22:17:41.420Z"
     },
     {
       "id": "github:pydantic/monty",
@@ -671,10 +671,10 @@
       "link": "",
       "metric": {
         "stars": 124,
-        "total": 9830
+        "total": 9832
       },
       "heat": 0.041,
-      "publishedAt": "2026-12-24T21:48:04.303Z"
+      "publishedAt": "2026-12-24T22:17:41.420Z"
     },
     {
       "id": "v2ex:1267221",
