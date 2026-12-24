@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:47:41.483Z",
+  "updatedAt": "2026-12-24T18:17:45.643Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51036170",
       "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "metric": {
-        "up": 784,
-        "comments": 472
+        "up": 832,
+        "comments": 492
       },
       "heat": 1,
       "publishedAt": "2026-12-24T11:33:09.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 3015,
-        "total": 210358
+        "total": 210403
       },
       "heat": 1,
-      "publishedAt": "2026-12-24T17:47:41.483Z"
+      "publishedAt": "2026-12-24T18:17:45.643Z"
     },
     {
       "id": "hf:paper:2612.39766",
@@ -80,28 +80,11 @@
       "url": "https://huggingface.co/papers/2612.39766",
       "link": "",
       "metric": {
-        "up": 136,
+        "up": 187,
         "comments": 5
       },
       "heat": 1,
       "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.37536",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-      "titleZh": "MemoraX：专为AI长短期记忆打造的模型家族",
-      "why": "基于Qwen3.5-9B研发，旨在解决AI代理在处理长期记忆时的信息整合与效率难题。",
-      "url": "https://huggingface.co/papers/2612.37536",
-      "link": "",
-      "metric": {
-        "up": 127,
-        "comments": 4
-      },
-      "heat": 0.934,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "v2ex:1267256",
@@ -120,38 +103,21 @@
       "publishedAt": "2026-12-24T05:39:48.000Z"
     },
     {
-      "id": "hf:paper:2612.37079",
+      "id": "hf:paper:2612.37536",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "Parallelizing Flows for One-Pass Action Generation",
-      "titleZh": "新研究提出单次前向传递机器人动作生成方法",
-      "why": "通过并行去噪技术解决机器人策略生成在实时响应上的瓶颈。",
-      "url": "https://huggingface.co/papers/2612.37079",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "titleZh": "MemoraX：专为AI长短期记忆打造的模型家族",
+      "why": "基于Qwen3.5-9B研发，旨在解决AI代理在处理长期记忆时的信息整合与效率难题。",
+      "url": "https://huggingface.co/papers/2612.37536",
       "link": "",
       "metric": {
-        "up": 91,
-        "comments": 1
+        "up": 131,
+        "comments": 4
       },
-      "heat": 0.669,
+      "heat": 0.701,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51027707",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "titleZh": "网友实测OpenAI模型变笨，即使开启Daybreak功能也拒绝执行任务",
-      "why": "开发者反馈OpenAI模型在处理简单加密任务时表现下滑，引发关于模型“变笨”的广泛讨论。",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "link": "",
-      "metric": {
-        "up": 553,
-        "comments": 220
-      },
-      "heat": 0.575,
-      "publishedAt": "2026-12-23T19:26:21.000Z"
     },
     {
       "id": "github:nvidia/noca",
@@ -165,10 +131,44 @@
       "link": "",
       "metric": {
         "stars": 1654,
-        "total": 12020
+        "total": 12055
       },
       "heat": 0.549,
-      "publishedAt": "2026-12-24T17:47:41.483Z"
+      "publishedAt": "2026-12-24T18:17:45.643Z"
+    },
+    {
+      "id": "hn:51027707",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "titleZh": "网友实测OpenAI模型变笨，即使开启Daybreak功能也拒绝执行任务",
+      "why": "开发者反馈OpenAI模型在处理简单加密任务时表现下滑，引发关于模型“变笨”的广泛讨论。",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "link": "",
+      "metric": {
+        "up": 554,
+        "comments": 220
+      },
+      "heat": 0.547,
+      "publishedAt": "2026-12-23T19:26:21.000Z"
+    },
+    {
+      "id": "hf:paper:2612.37079",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "titleZh": "新研究提出单次前向传递机器人动作生成方法",
+      "why": "通过并行去噪技术解决机器人策略生成在实时响应上的瓶颈。",
+      "url": "https://huggingface.co/papers/2612.37079",
+      "link": "",
+      "metric": {
+        "up": 92,
+        "comments": 1
+      },
+      "heat": 0.492,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -182,44 +182,10 @@
       "link": "",
       "metric": {
         "stars": 1267,
-        "total": 169622
+        "total": 169664
       },
       "heat": 0.42,
-      "publishedAt": "2026-12-24T17:47:41.483Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
-      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 2634,
-        "trend": 2050
-      },
-      "heat": 0.377,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hf:paper:2612.39625",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-      "titleZh": "Agent-Venus：兼顾能力与安全的轻量化Agent框架",
-      "why": "研究者提出了新的混合专家模型Agent，旨在平衡大模型在复杂任务中的执行能力与安全性。",
-      "url": "https://huggingface.co/papers/2612.39625",
-      "link": "",
-      "metric": {
-        "up": 51,
-        "comments": 1
-      },
-      "heat": 0.375,
-      "publishedAt": "2026-12-22T19:00:00.000Z"
+      "publishedAt": "2026-12-24T18:17:45.643Z"
     },
     {
       "id": "github:pingdotgg/t3code",
@@ -233,10 +199,10 @@
       "link": "",
       "metric": {
         "stars": 1050,
-        "total": 110668
+        "total": 110694
       },
       "heat": 0.348,
-      "publishedAt": "2026-12-24T17:47:41.483Z"
+      "publishedAt": "2026-12-24T18:17:45.643Z"
     },
     {
       "id": "v2ex:1266902",
@@ -266,27 +232,44 @@
       "link": "",
       "metric": {
         "stars": 851,
-        "total": 9659
+        "total": 9691
       },
       "heat": 0.282,
-      "publishedAt": "2026-12-24T17:47:41.483Z"
+      "publishedAt": "2026-12-24T18:17:45.643Z"
     },
     {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "id": "hf:paper:2612.39625",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "titleZh": "Agent-Venus：兼顾能力与安全的轻量化Agent框架",
+      "why": "研究者提出了新的混合专家模型Agent，旨在平衡大模型在复杂任务中的执行能力与安全性。",
+      "url": "https://huggingface.co/papers/2612.39625",
+      "link": "",
+      "metric": {
+        "up": 51,
+        "comments": 1
+      },
+      "heat": 0.273,
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
-      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
+      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 1749,
-        "trend": 1474
+        "likes": 2636,
+        "trend": 1989
       },
-      "heat": 0.271,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
+      "heat": 0.266,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hn:51027369",
@@ -302,25 +285,8 @@
         "up": 139,
         "comments": 140
       },
-      "heat": 0.242,
+      "heat": 0.231,
       "publishedAt": "2026-12-23T19:02:35.000Z"
-    },
-    {
-      "id": "hf:paper:2612.37032",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-      "titleZh": "Touch-AoE：机器人手部操作的触觉与几何建模",
-      "why": "该论文提出一种整合触觉与几何信息的方法，旨在提升机器人对手部操作的学习能力。",
-      "url": "https://huggingface.co/papers/2612.37032",
-      "link": "",
-      "metric": {
-        "up": 32,
-        "comments": 1
-      },
-      "heat": 0.235,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hn:51028083",
@@ -336,8 +302,93 @@
         "up": 204,
         "comments": 95
       },
-      "heat": 0.228,
+      "heat": 0.217,
       "publishedAt": "2026-12-23T19:56:25.000Z"
+    },
+    {
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
+      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "",
+      "metric": {
+        "likes": 1751,
+        "trend": 1476
+      },
+      "heat": 0.197,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
+      "id": "github:google-gemini/demolab",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "google-gemini/demolab：Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "titleZh": "Google 官方开源 Gemini 演示案例的提示词与脚本",
+      "why": "谷歌公开了 Gemini 模型演示背后的技术细节、提示词技巧及脚本，方便开发者复现。",
+      "url": "https://github.com/google-gemini/demolab",
+      "link": "",
+      "metric": {
+        "stars": 550,
+        "total": 9222
+      },
+      "heat": 0.182,
+      "publishedAt": "2026-12-24T18:17:45.643Z"
+    },
+    {
+      "id": "hn:51033607",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "titleZh": "OpenAI Codex 是否限制了通过代码创作音乐？",
+      "why": "网友讨论 OpenAI 对 Codex 模型在音乐创作功能上的限制及调整。",
+      "url": "https://news.ycombinator.com/item?id=51033607",
+      "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "metric": {
+        "up": 186,
+        "comments": 70
+      },
+      "heat": 0.18,
+      "publishedAt": "2026-12-24T05:23:39.000Z"
+    },
+    {
+      "id": "hf:paper:2612.37032",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+      "titleZh": "Touch-AoE：机器人手部操作的触觉与几何建模",
+      "why": "该论文提出一种整合触觉与几何信息的方法，旨在提升机器人对手部操作的学习能力。",
+      "url": "https://huggingface.co/papers/2612.37032",
+      "link": "",
+      "metric": {
+        "up": 32,
+        "comments": 1
+      },
+      "heat": 0.171,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51039208",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "titleZh": "AI 硬件算力：买 Apple Studio M5 Ultra 还是订阅云服务？",
+      "why": "用户讨论本地部署高性能硬件与订阅 AI 云服务的成本及性价比差异。",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "link": "",
+      "metric": {
+        "up": 91,
+        "comments": 100
+      },
+      "heat": 0.16,
+      "publishedAt": "2026-12-24T15:58:39.000Z"
     },
     {
       "id": "hf:paper:2612.38306",
@@ -353,59 +404,8 @@
         "up": 30,
         "comments": 1
       },
-      "heat": 0.221,
+      "heat": 0.16,
       "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51033607",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Did OpenAI just ban Codex from composing music through code?",
-      "titleZh": "OpenAI Codex 是否限制了通过代码创作音乐？",
-      "why": "网友讨论 OpenAI 对 Codex 模型在音乐创作功能上的限制及调整。",
-      "url": "https://news.ycombinator.com/item?id=51033607",
-      "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-      "metric": {
-        "up": 184,
-        "comments": 68
-      },
-      "heat": 0.185,
-      "publishedAt": "2026-12-24T05:23:39.000Z"
-    },
-    {
-      "id": "github:google-gemini/demolab",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "google-gemini/demolab：Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "titleZh": "Google 官方开源 Gemini 演示案例的提示词与脚本",
-      "why": "谷歌公开了 Gemini 模型演示背后的技术细节、提示词技巧及脚本，方便开发者复现。",
-      "url": "https://github.com/google-gemini/demolab",
-      "link": "",
-      "metric": {
-        "stars": 550,
-        "total": 9209
-      },
-      "heat": 0.182,
-      "publishedAt": "2026-12-24T17:47:41.483Z"
-    },
-    {
-      "id": "hf:paper:2612.36232",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
-      "titleZh": "Confucius4-T3PO：实现高质量低延迟的同声传译模型",
-      "why": "提出了一种通过帕累托策略优化实现同声传译的新模型，平衡翻译质量与延迟。",
-      "url": "https://huggingface.co/papers/2612.36232",
-      "link": "",
-      "metric": {
-        "up": 23,
-        "comments": 1
-      },
-      "heat": 0.169,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hn:51028795",
@@ -421,8 +421,127 @@
         "up": 100,
         "comments": 93
       },
-      "heat": 0.166,
+      "heat": 0.157,
       "publishedAt": "2026-12-23T20:58:30.000Z"
+    },
+    {
+      "id": "github:alibaba/open-code-review",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "alibaba/open-code-review：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "titleZh": "阿里开源智能代码审查工具 OpenCodeReview",
+      "why": "结合确定性管道与LLM Agent，提供精准代码审查及多语言规则支持。",
+      "url": "https://github.com/alibaba/open-code-review",
+      "link": "",
+      "metric": {
+        "stars": 440,
+        "total": 60754
+      },
+      "heat": 0.146,
+      "publishedAt": "2026-12-24T18:17:45.643Z"
+    },
+    {
+      "id": "github:earendil-works/pi",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "earendil-works/pi：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "titleZh": "Pi：集成了 LLM API 与代理循环的 AI 工具包",
+      "why": "提供统一的 LLM 接口与命令行终端交互，旨在简化 AI 代理开发流程。",
+      "url": "https://github.com/earendil-works/pi",
+      "link": "",
+      "metric": {
+        "stars": 424,
+        "total": 129312
+      },
+      "heat": 0.141,
+      "publishedAt": "2026-12-24T18:17:45.643Z"
+    },
+    {
+      "id": "hn:51027798",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "titleZh": "二手显卡市场火爆，AI 算力需求见顶了吗？",
+      "why": "网友探讨二手 GPU 市场的反常现象，质疑 AI 算力需求是否正在放缓。",
+      "url": "https://news.ycombinator.com/item?id=51027798",
+      "link": "https://gpumart.com/listings",
+      "metric": {
+        "up": 61,
+        "comments": 97
+      },
+      "heat": 0.14,
+      "publishedAt": "2026-12-23T19:34:22.000Z"
+    },
+    {
+      "id": "github:anthropics/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "anthropics/skills：Public repository for Agent Skills",
+      "titleZh": "Anthropic 开源 AI Agent 技能库",
+      "why": "官方发布 AI Agent 常用技能集，旨在帮助开发者更高效地构建具备任务执行能力的智能体。",
+      "url": "https://github.com/anthropics/skills",
+      "link": "",
+      "metric": {
+        "stars": 417,
+        "total": 211726
+      },
+      "heat": 0.138,
+      "publishedAt": "2026-12-24T18:17:45.643Z"
+    },
+    {
+      "id": "hf:paper:2612.36232",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+      "titleZh": "Confucius4-T3PO：实现高质量低延迟的同声传译模型",
+      "why": "提出了一种通过帕累托策略优化实现同声传译的新模型，平衡翻译质量与延迟。",
+      "url": "https://huggingface.co/papers/2612.36232",
+      "link": "",
+      "metric": {
+        "up": 24,
+        "comments": 1
+      },
+      "heat": 0.128,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "id": "github:fastrepl/anarlog",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "fastrepl/anarlog：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "titleZh": "Anarlog：本地优先的开源 AI 会议记事本",
+      "why": "强调隐私保护，使用本地 SQLite 存储，替代在线 AI 笔记工具。",
+      "url": "https://github.com/fastrepl/anarlog",
+      "link": "",
+      "metric": {
+        "stars": 378,
+        "total": 14042
+      },
+      "heat": 0.125,
+      "publishedAt": "2026-12-24T18:17:45.643Z"
+    },
+    {
+      "id": "github:thysrael/horizon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Thysrael/Horizon：📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "titleZh": "开源项目 Horizon：打造你的 AI 新闻雷达",
+      "why": "该工具能自动汇总资讯并生成中英文日报，因其实用性受到开发者关注。",
+      "url": "https://github.com/Thysrael/Horizon",
+      "link": "",
+      "metric": {
+        "stars": 360,
+        "total": 16793
+      },
+      "heat": 0.119,
+      "publishedAt": "2026-12-24T18:17:45.643Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -435,10 +554,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4949,
-        "trend": 895
+        "likes": 4951,
+        "trend": 892
       },
-      "heat": 0.165,
+      "heat": 0.119,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -455,59 +574,8 @@
         "up": 22,
         "comments": 1
       },
-      "heat": 0.162,
+      "heat": 0.118,
       "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51027798",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-      "titleZh": "二手显卡市场火爆，AI 算力需求见顶了吗？",
-      "why": "网友探讨二手 GPU 市场的反常现象，质疑 AI 算力需求是否正在放缓。",
-      "url": "https://news.ycombinator.com/item?id=51027798",
-      "link": "https://gpumart.com/listings",
-      "metric": {
-        "up": 61,
-        "comments": 97
-      },
-      "heat": 0.148,
-      "publishedAt": "2026-12-23T19:34:22.000Z"
-    },
-    {
-      "id": "hn:51039208",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "titleZh": "AI 硬件算力：买 Apple Studio M5 Ultra 还是订阅云服务？",
-      "why": "用户讨论本地部署高性能硬件与订阅 AI 云服务的成本及性价比差异。",
-      "url": "https://news.ycombinator.com/item?id=51039208",
-      "link": "",
-      "metric": {
-        "up": 80,
-        "comments": 87
-      },
-      "heat": 0.147,
-      "publishedAt": "2026-12-24T15:58:39.000Z"
-    },
-    {
-      "id": "github:alibaba/open-code-review",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "alibaba/open-code-review：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "titleZh": "阿里开源智能代码审查工具 OpenCodeReview",
-      "why": "结合确定性管道与LLM Agent，提供精准代码审查及多语言规则支持。",
-      "url": "https://github.com/alibaba/open-code-review",
-      "link": "",
-      "metric": {
-        "stars": 440,
-        "total": 60742
-      },
-      "heat": 0.146,
-      "publishedAt": "2026-12-24T17:47:41.483Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -520,45 +588,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11571,
-        "trend": 779
+        "likes": 11573,
+        "trend": 776
       },
-      "heat": 0.143,
+      "heat": 0.104,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "github:earendil-works/pi",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "earendil-works/pi：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "titleZh": "Pi：集成了 LLM API 与代理循环的 AI 工具包",
-      "why": "提供统一的 LLM 接口与命令行终端交互，旨在简化 AI 代理开发流程。",
-      "url": "https://github.com/earendil-works/pi",
-      "link": "",
-      "metric": {
-        "stars": 424,
-        "total": 129301
-      },
-      "heat": 0.141,
-      "publishedAt": "2026-12-24T17:47:41.483Z"
-    },
-    {
-      "id": "github:anthropics/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "anthropics/skills：Public repository for Agent Skills",
-      "titleZh": "Anthropic 开源 AI Agent 技能库",
-      "why": "官方发布 AI Agent 常用技能集，旨在帮助开发者更高效地构建具备任务执行能力的智能体。",
-      "url": "https://github.com/anthropics/skills",
-      "link": "",
-      "metric": {
-        "stars": 417,
-        "total": 211708
-      },
-      "heat": 0.138,
-      "publishedAt": "2026-12-24T17:47:41.483Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -571,62 +605,11 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 994,
-        "trend": 749
+        "likes": 995,
+        "trend": 750
       },
-      "heat": 0.138,
+      "heat": 0.1,
       "publishedAt": "2026-12-18T05:31:50.000Z"
-    },
-    {
-      "id": "github:fastrepl/anarlog",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "fastrepl/anarlog：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "titleZh": "Anarlog：本地优先的开源 AI 会议记事本",
-      "why": "强调隐私保护，使用本地 SQLite 存储，替代在线 AI 笔记工具。",
-      "url": "https://github.com/fastrepl/anarlog",
-      "link": "",
-      "metric": {
-        "stars": 378,
-        "total": 14032
-      },
-      "heat": 0.125,
-      "publishedAt": "2026-12-24T17:47:41.483Z"
-    },
-    {
-      "id": "hf:model:zai-org/GLM-5.4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "zai-org/GLM-5.4（text-generation）",
-      "titleZh": "Hugging Face 热门模型：GLM-5.4",
-      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "link": "",
-      "metric": {
-        "likes": 728,
-        "trend": 657
-      },
-      "heat": 0.121,
-      "publishedAt": "2026-12-01T12:44:53.000Z"
-    },
-    {
-      "id": "github:thysrael/horizon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Thysrael/Horizon：📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "titleZh": "开源项目 Horizon：打造你的 AI 新闻雷达",
-      "why": "该工具能自动汇总资讯并生成中英文日报，因其实用性受到开发者关注。",
-      "url": "https://github.com/Thysrael/Horizon",
-      "link": "",
-      "metric": {
-        "stars": 360,
-        "total": 16771
-      },
-      "heat": 0.119,
-      "publishedAt": "2026-12-24T17:47:41.483Z"
     },
     {
       "id": "hn:51031390",
@@ -642,8 +625,25 @@
         "up": 95,
         "comments": 39
       },
-      "heat": 0.1,
+      "heat": 0.095,
       "publishedAt": "2026-12-24T00:49:37.000Z"
+    },
+    {
+      "id": "hf:model:zai-org/GLM-5.4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "zai-org/GLM-5.4（text-generation）",
+      "titleZh": "Hugging Face 热门模型：GLM-5.4",
+      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "link": "",
+      "metric": {
+        "likes": 734,
+        "trend": 663
+      },
+      "heat": 0.089,
+      "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
       "id": "github:google/skills",
@@ -657,10 +657,10 @@
       "link": "",
       "metric": {
         "stars": 265,
-        "total": 27322
+        "total": 27336
       },
       "heat": 0.088,
-      "publishedAt": "2026-12-24T17:47:41.483Z"
+      "publishedAt": "2026-12-24T18:17:45.643Z"
     },
     {
       "id": "v2ex:1267288",
