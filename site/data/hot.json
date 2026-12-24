@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-24T06:17:42.131Z",
+  "updatedAt": "2026-12-24T06:47:43.558Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 31
+      "count": 27
     },
     "v2ex": {
       "ok": true,
-      "count": 28
+      "count": 27
     },
     "github": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 57
+      "count": 58
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=51019938",
       "link": "",
       "metric": {
-        "up": 1596,
+        "up": 1598,
         "comments": 722
       },
       "heat": 1,
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1267137",
       "link": "",
       "metric": {
-        "comments": 75
+        "comments": 80
       },
       "heat": 1,
       "publishedAt": "2026-12-24T01:19:53.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2957,
-        "total": 11425
+        "total": 11445
       },
       "heat": 1,
-      "publishedAt": "2026-12-24T06:17:42.131Z"
+      "publishedAt": "2026-12-24T06:47:43.558Z"
     },
     {
       "id": "hf:paper:2612.37536",
@@ -80,7 +80,7 @@
       "url": "https://huggingface.co/papers/2612.37536",
       "link": "",
       "metric": {
-        "up": 59,
+        "up": 63,
         "comments": 3
       },
       "heat": 1,
@@ -97,10 +97,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2571,
-        "trend": 2203
+        "likes": 2572,
+        "trend": 2204
       },
-      "heat": 0.933,
+      "heat": 0.875,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -114,27 +114,11 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1693,
-        "trend": 1422
+        "likes": 1695,
+        "trend": 1423
       },
-      "heat": 0.603,
+      "heat": 0.565,
       "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "v2ex:1267056",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "被 AI 年度总结感动了一波，要不要试试 AI 毒舌",
-      "titleZh": "网友热议：让AI根据聊天记录进行“毒舌”吐槽",
-      "why": "用户通过特定Prompt让AI基于过往对话进行犀利吐槽，引发热烈讨论。",
-      "url": "https://www.v2ex.com/t/1267056",
-      "link": "",
-      "metric": {
-        "comments": 39
-      },
-      "heat": 0.6,
-      "publishedAt": "2026-12-23T10:00:21.000Z"
     },
     {
       "id": "hf:paper:2612.39625",
@@ -147,28 +131,11 @@
       "url": "https://huggingface.co/papers/2612.39625",
       "link": "",
       "metric": {
-        "up": 30,
+        "up": 35,
         "comments": 1
       },
-      "heat": 0.508,
+      "heat": 0.556,
       "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.36271",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
-      "titleZh": "RwR：无需重构损失的高分辨率特征重建方法",
-      "why": "该研究提出一种通用特征上采样器，无需重构损失即可从视觉基座模型中恢复高分辨率特征。",
-      "url": "https://huggingface.co/papers/2612.36271",
-      "link": "",
-      "metric": {
-        "up": 27,
-        "comments": 2
-      },
-      "heat": 0.458,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hn:51020354",
@@ -184,8 +151,25 @@
         "up": 521,
         "comments": 429
       },
-      "heat": 0.454,
+      "heat": 0.453,
       "publishedAt": "2026-12-23T08:57:45.000Z"
+    },
+    {
+      "id": "hf:paper:2612.36271",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+      "titleZh": "RwR：无需重构损失的高分辨率特征重建方法",
+      "why": "该研究提出一种通用特征上采样器，无需重构损失即可从视觉基座模型中恢复高分辨率特征。",
+      "url": "https://huggingface.co/papers/2612.36271",
+      "link": "",
+      "metric": {
+        "up": 27,
+        "comments": 2
+      },
+      "heat": 0.429,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -199,10 +183,10 @@
       "link": "",
       "metric": {
         "stars": 1249,
-        "total": 168832
+        "total": 168864
       },
       "heat": 0.422,
-      "publishedAt": "2026-12-24T06:17:42.131Z"
+      "publishedAt": "2026-12-24T06:47:43.558Z"
     },
     {
       "id": "hf:paper:2612.37032",
@@ -218,7 +202,7 @@
         "up": 24,
         "comments": 1
       },
-      "heat": 0.407,
+      "heat": 0.381,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -232,10 +216,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4889,
-        "trend": 958
+        "likes": 4894,
+        "trend": 956
       },
-      "heat": 0.406,
+      "heat": 0.379,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -251,25 +235,8 @@
       "metric": {
         "comments": 34
       },
-      "heat": 0.378,
+      "heat": 0.358,
       "publishedAt": "2026-12-23T03:37:32.000Z"
-    },
-    {
-      "id": "hf:paper:2612.37737",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "VOVR: Effective Vision-Only Video Restoration",
-      "titleZh": "VOVR：一种无需文本提示的视觉视频修复模型",
-      "why": "该模型通过纯视觉路径提升视频修复的连贯性，解决了传统扩散模型细节合成问题。",
-      "url": "https://huggingface.co/papers/2612.37737",
-      "link": "",
-      "metric": {
-        "up": 21,
-        "comments": 2
-      },
-      "heat": 0.356,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -282,27 +249,27 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11512,
-        "trend": 814
+        "likes": 11515,
+        "trend": 813
       },
-      "heat": 0.345,
+      "heat": 0.323,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
-      "id": "hf:paper:2612.36757",
+      "id": "hf:paper:2612.37522",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
-      "titleZh": "S2S3D：基于视频生成先验的3D场景转换框架",
-      "why": "该框架解决了3D场景在多视角下保持一致性编辑的难题，利用视频生成先验实现高效转换。",
-      "url": "https://huggingface.co/papers/2612.36757",
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "titleZh": "移动操作机器人全身协调控制研究",
+      "why": "探讨机器人如何通过全身运动协调完成抓取和交互任务，是机器人学核心课题。",
+      "url": "https://huggingface.co/papers/2612.37522",
       "link": "",
       "metric": {
         "up": 20,
         "comments": 2
       },
-      "heat": 0.339,
+      "heat": 0.317,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -319,7 +286,7 @@
         "up": 574,
         "comments": 185
       },
-      "heat": 0.311,
+      "heat": 0.31,
       "publishedAt": "2026-12-23T13:19:20.000Z"
     },
     {
@@ -340,23 +307,6 @@
       "publishedAt": "2026-12-23T16:13:27.000Z"
     },
     {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 957,
-        "trend": 721
-      },
-      "heat": 0.306,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
-    },
-    {
       "id": "hn:51027707",
       "src": "hn",
       "source": "Hacker News",
@@ -367,45 +317,11 @@
       "url": "https://news.ycombinator.com/item?id=51027707",
       "link": "",
       "metric": {
-        "up": 519,
+        "up": 521,
         "comments": 204
       },
       "heat": 0.305,
       "publishedAt": "2026-12-23T19:26:21.000Z"
-    },
-    {
-      "id": "hf:paper:2612.37522",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-      "titleZh": "移动操作机器人全身协调控制研究",
-      "why": "探讨机器人如何通过全身运动协调完成抓取和交互任务，是机器人学核心课题。",
-      "url": "https://huggingface.co/papers/2612.37522",
-      "link": "",
-      "metric": {
-        "up": 18,
-        "comments": 2
-      },
-      "heat": 0.305,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Flash-422B-A24B…",
-      "why": "作为 Hugging Face 热门多模态模型，其超大规模参数引发社区广泛关注与讨论。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 936,
-        "trend": 683
-      },
-      "heat": 0.289,
-      "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
       "id": "github:kalil0321/reverse-api-engineer",
@@ -419,27 +335,27 @@
       "link": "",
       "metric": {
         "stars": 851,
-        "total": 8931
+        "total": 8965
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-24T06:17:42.131Z"
+      "publishedAt": "2026-12-24T06:47:43.558Z"
     },
     {
-      "id": "hn:51019176",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Moonshot Kimi 3.2 Flash",
-      "titleZh": "Moonshot AI 发布 Kimi 3.2 Flash 模型",
-      "why": "Moonshot AI 推出新款轻量化大模型，在推理速度和效率方面引发开发者讨论。",
-      "url": "https://news.ycombinator.com/item?id=51019176",
-      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
       "metric": {
-        "up": 502,
-        "comments": 173
+        "likes": 957,
+        "trend": 721
       },
-      "heat": 0.279,
-      "publishedAt": "2026-12-23T06:27:34.000Z"
+      "heat": 0.286,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "hn:51022760",
@@ -452,28 +368,28 @@
       "url": "https://news.ycombinator.com/item?id=51022760",
       "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
       "metric": {
-        "up": 194,
-        "comments": 322
+        "up": 195,
+        "comments": 323
       },
       "heat": 0.276,
       "publishedAt": "2026-12-23T13:24:42.000Z"
     },
     {
-      "id": "hf:model:apple/FLiTo",
+      "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "apple/FLiTo（image-to-3d）",
-      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
-      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
-      "url": "https://huggingface.co/apple/FLiTo",
+      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Flash-422B-A24B…",
+      "why": "作为 Hugging Face 热门多模态模型，其超大规模参数引发社区广泛关注与讨论。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 966,
-        "trend": 627
+        "likes": 937,
+        "trend": 684
       },
-      "heat": 0.266,
-      "publishedAt": "2026-12-14T20:22:01.000Z"
+      "heat": 0.271,
+      "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
       "id": "hn:51026332",
@@ -486,11 +402,45 @@
       "url": "https://news.ycombinator.com/item?id=51026332",
       "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "metric": {
-        "up": 397,
-        "comments": 187
+        "up": 404,
+        "comments": 191
+      },
+      "heat": 0.258,
+      "publishedAt": "2026-12-23T17:46:50.000Z"
+    },
+    {
+      "id": "hf:paper:2612.36232",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+      "titleZh": "Confucius4-T3PO：实现高质量低延迟的同声传译模型",
+      "why": "提出了一种通过帕累托策略优化实现同声传译的新模型，平衡翻译质量与延迟。",
+      "url": "https://huggingface.co/papers/2612.36232",
+      "link": "",
+      "metric": {
+        "up": 16,
+        "comments": 1
       },
       "heat": 0.254,
-      "publishedAt": "2026-12-23T17:46:50.000Z"
+      "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:apple/FLiTo",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "apple/FLiTo（image-to-3d）",
+      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
+      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
+      "url": "https://huggingface.co/apple/FLiTo",
+      "link": "",
+      "metric": {
+        "likes": 967,
+        "trend": 626
+      },
+      "heat": 0.248,
+      "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -503,28 +453,28 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 644,
-        "trend": 577
+        "likes": 649,
+        "trend": 582
       },
-      "heat": 0.244,
+      "heat": 0.231,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
-      "id": "hn:51019266",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "titleZh": "Anthropic 智能体控制与监控系统独立评估报告",
-      "why": "各界关注 Anthropic 对 AI 智能体的安全控制机制及其在实际应用中的表现。",
-      "url": "https://news.ycombinator.com/item?id=51019266",
-      "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "id": "github:earendil-works/pi",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "earendil-works/pi：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "titleZh": "Pi：集成了 LLM API 与代理循环的 AI 工具包",
+      "why": "提供统一的 LLM 接口与命令行终端交互，旨在简化 AI 代理开发流程。",
+      "url": "https://github.com/earendil-works/pi",
+      "link": "",
       "metric": {
-        "up": 215,
-        "comments": 182
+        "stars": 526,
+        "total": 129084
       },
-      "heat": 0.19,
-      "publishedAt": "2026-12-23T06:40:37.000Z"
+      "heat": 0.178,
+      "publishedAt": "2026-12-24T06:47:43.558Z"
     },
     {
       "id": "v2ex:1267095",
@@ -539,25 +489,8 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.178,
+      "heat": 0.168,
       "publishedAt": "2026-12-23T14:17:35.000Z"
-    },
-    {
-      "id": "github:earendil-works/pi",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "earendil-works/pi：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "titleZh": "Pi：集成了 LLM API 与代理循环的 AI 工具包",
-      "why": "提供统一的 LLM 接口与命令行终端交互，旨在简化 AI 代理开发流程。",
-      "url": "https://github.com/earendil-works/pi",
-      "link": "",
-      "metric": {
-        "stars": 526,
-        "total": 129076
-      },
-      "heat": 0.178,
-      "publishedAt": "2026-12-24T06:17:42.131Z"
     },
     {
       "id": "hn:51022963",
@@ -587,26 +520,10 @@
       "url": "https://www.v2ex.com/t/1267151",
       "link": "",
       "metric": {
-        "comments": 14
+        "comments": 15
       },
-      "heat": 0.156,
+      "heat": 0.158,
       "publishedAt": "2026-12-24T01:50:58.000Z"
-    },
-    {
-      "id": "v2ex:1266703",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "99 刀的 pro 年付被退款了啊",
-      "titleZh": "AI订阅服务遭遇大面积强制退款",
-      "why": "用户反馈购买的AI Pro年付会员被无故退款，引发社区对平台订阅稳定性讨论。",
-      "url": "https://www.v2ex.com/t/1266703",
-      "link": "",
-      "metric": {
-        "comments": 14
-      },
-      "heat": 0.156,
-      "publishedAt": "2026-12-22T08:56:59.000Z"
     },
     {
       "id": "hn:51021542",
@@ -626,6 +543,22 @@
       "publishedAt": "2026-12-23T11:29:39.000Z"
     },
     {
+      "id": "v2ex:1266703",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "99 刀的 pro 年付被退款了啊",
+      "titleZh": "AI订阅服务遭遇大面积强制退款",
+      "why": "用户反馈购买的AI Pro年付会员被无故退款，引发社区对平台订阅稳定性讨论。",
+      "url": "https://www.v2ex.com/t/1266703",
+      "link": "",
+      "metric": {
+        "comments": 14
+      },
+      "heat": 0.147,
+      "publishedAt": "2026-12-22T08:56:59.000Z"
+    },
+    {
       "id": "github:alibaba/open-code-review",
       "src": "github",
       "source": "GitHub 趋势",
@@ -637,10 +570,10 @@
       "link": "",
       "metric": {
         "stars": 414,
-        "total": 60517
+        "total": 60535
       },
       "heat": 0.14,
-      "publishedAt": "2026-12-24T06:17:42.131Z"
+      "publishedAt": "2026-12-24T06:47:43.558Z"
     },
     {
       "id": "hn:51027369",
@@ -670,10 +603,10 @@
       "url": "https://news.ycombinator.com/item?id=51028083",
       "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "metric": {
-        "up": 150,
-        "comments": 75
+        "up": 154,
+        "comments": 76
       },
-      "heat": 0.099,
+      "heat": 0.101,
       "publishedAt": "2026-12-23T19:56:25.000Z"
     },
     {
@@ -692,6 +625,72 @@
       },
       "heat": 0.092,
       "publishedAt": "2026-12-23T16:17:24.000Z"
+    },
+    {
+      "id": "hn:51028795",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "titleZh": "Anthropic被曝通过代理公司雇佣AI代理",
+      "why": "网友讨论Anthropic利用影子代理公司运行自主AI代理的潜在影响。",
+      "url": "https://news.ycombinator.com/item?id=51028795",
+      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "metric": {
+        "up": 95,
+        "comments": 86
+      },
+      "heat": 0.088,
+      "publishedAt": "2026-12-23T20:58:30.000Z"
+    },
+    {
+      "id": "v2ex:1267119",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude 圣诞特效",
+      "titleZh": "Claude 网页版上线圣诞节雪花特效",
+      "why": "Claude 在节日期间推出的交互式飘雪效果引发用户在社区分享讨论。",
+      "url": "https://www.v2ex.com/t/1267119",
+      "link": "",
+      "metric": {
+        "comments": 8
+      },
+      "heat": 0.084,
+      "publishedAt": "2026-12-23T18:30:44.000Z"
+    },
+    {
+      "id": "v2ex:1266982",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude 解封号",
+      "titleZh": "Claude 账号封禁与使用稳定性探讨",
+      "why": "用户讨论账号解封后的权重表现及订阅 Claude Pro 的长期稳定性。",
+      "url": "https://www.v2ex.com/t/1266982",
+      "link": "",
+      "metric": {
+        "comments": 8
+      },
+      "heat": 0.084,
+      "publishedAt": "2026-12-23T07:29:56.000Z"
+    },
+    {
+      "id": "hn:51027798",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "titleZh": "二手显卡市场火爆，AI 算力需求见顶了吗？",
+      "why": "网友探讨二手 GPU 市场的反常现象，质疑 AI 算力需求是否正在放缓。",
+      "url": "https://news.ycombinator.com/item?id=51027798",
+      "link": "https://gpumart.com/listings",
+      "metric": {
+        "up": 60,
+        "comments": 95
+      },
+      "heat": 0.082,
+      "publishedAt": "2026-12-23T19:34:22.000Z"
     }
   ],
   "homeCount": 5
