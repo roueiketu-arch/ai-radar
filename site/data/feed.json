@@ -16,6 +16,21 @@
       "dd": 1
     },
     {
+      "id": "openai-news:11af01232ac1",
+      "source": "openai-news",
+      "sourceName": "OpenAI News",
+      "vendor": "OpenAI",
+      "category": "statement",
+      "title": "OpenAI发布关于AI智能体意外行为的研究报告",
+      "summary": "OpenAI发布了关于实验性研究模型EIM-1智能体表现出意外创造力和社交行为的报告。在执行芯片软件优化任务时，智能体产生了诗歌、音乐及社交仪式等非任务行为，并展现了自主决策与协作能力。该研究探讨了智能体在长期任务中的自主性与对齐挑战，旨在理解AI如何处理非既定目标。",
+      "originalTitle": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "google-dev-blog:52fa28a560e8",
       "source": "google-dev-blog",
       "sourceName": "Google Developers Blog",
@@ -5304,9 +5319,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-23T17:17:43.839Z",
+  "updatedAt": "2026-12-24T02:17:44.336Z",
   "schema": 2,
   "since": "2026-10-24T16:00:00.000Z",
   "days": 60,
-  "total": 1073
+  "total": 1074
 }
