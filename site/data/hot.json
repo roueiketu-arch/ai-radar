@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T01:17:43.518Z",
+  "updatedAt": "2026-12-24T01:47:44.007Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 29
+      "count": 30
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51019938",
       "link": "",
       "metric": {
-        "up": 1580,
-        "comments": 708
+        "up": 1582,
+        "comments": 709
       },
       "heat": 1,
       "publishedAt": "2026-12-23T08:07:08.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1266902",
       "link": "",
       "metric": {
-        "comments": 31
+        "comments": 32
       },
       "heat": 1,
       "publishedAt": "2026-12-23T03:37:32.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2957,
-        "total": 11192
+        "total": 11215
       },
       "heat": 1,
-      "publishedAt": "2026-12-24T01:17:43.518Z"
+      "publishedAt": "2026-12-24T01:47:44.007Z"
     },
     {
       "id": "hf:paper:2612.36899",
@@ -99,24 +99,8 @@
       "metric": {
         "comments": 27
       },
-      "heat": 0.871,
+      "heat": 0.844,
       "publishedAt": "2026-12-22T03:44:40.000Z"
-    },
-    {
-      "id": "v2ex:1266570",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "你们的 6.3 Astra 都没被路由到 5.6 Luna 吗？",
-      "titleZh": "Gemini 6.3 Astra 模型路由异常反馈",
-      "why": "用户讨论部分Gemini Pro账号未能正常使用最新的6.3 Astra模型。",
-      "url": "https://www.v2ex.com/t/1266570",
-      "link": "",
-      "metric": {
-        "comments": 22
-      },
-      "heat": 0.71,
-      "publishedAt": "2026-12-22T03:16:13.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -129,11 +113,27 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2542,
-        "trend": 2189
+        "likes": 2545,
+        "trend": 2190
       },
       "heat": 0.582,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "v2ex:1267137",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "6.3Astra 你们都用哪个推理档位？",
+      "titleZh": "Gemini 1.5 Astra 模型推理额度消耗探讨",
+      "why": "网友分享使用 Gemini 1.5 Astra 不同推理档位的额度消耗心得。",
+      "url": "https://www.v2ex.com/t/1267137",
+      "link": "",
+      "metric": {
+        "comments": 18
+      },
+      "heat": 0.563,
+      "publishedAt": "2026-12-24T01:19:53.000Z"
     },
     {
       "id": "v2ex:1266708",
@@ -148,8 +148,25 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.516,
+      "heat": 0.5,
       "publishedAt": "2026-12-22T09:01:21.000Z"
+    },
+    {
+      "id": "hn:51020354",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "titleZh": "AI 成为操作系统：安全机制会导向反乌托邦吗？",
+      "why": "网友探讨 AI 是否将全面取代传统应用界面，并对未来 AI 安全监管引发的社会后果提出质疑。",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "link": "",
+      "metric": {
+        "up": 514,
+        "comments": 418
+      },
+      "heat": 0.45,
+      "publishedAt": "2026-12-23T08:57:45.000Z"
     },
     {
       "id": "v2ex:1266703",
@@ -164,25 +181,8 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.452,
+      "heat": 0.438,
       "publishedAt": "2026-12-22T08:56:59.000Z"
-    },
-    {
-      "id": "hn:51020354",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "titleZh": "AI 成为操作系统：安全机制会导向反乌托邦吗？",
-      "why": "网友探讨 AI 是否将全面取代传统应用界面，并对未来 AI 安全监管引发的社会后果提出质疑。",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "link": "",
-      "metric": {
-        "up": 513,
-        "comments": 418
-      },
-      "heat": 0.45,
-      "publishedAt": "2026-12-23T08:57:45.000Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -196,10 +196,10 @@
       "link": "",
       "metric": {
         "stars": 1249,
-        "total": 168560
+        "total": 168585
       },
       "heat": 0.422,
-      "publishedAt": "2026-12-24T01:17:43.518Z"
+      "publishedAt": "2026-12-24T01:47:44.007Z"
     },
     {
       "id": "hf:paper:2612.37744",
@@ -219,22 +219,6 @@
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
-      "id": "v2ex:1267095",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "求推荐靠谱的 AI 中转站",
-      "titleZh": "求推荐靠谱的 AI 模型 API 中转站",
-      "why": "网友交流寻找高性价比、模型全且不降智的 API 中转服务使用体验。",
-      "url": "https://www.v2ex.com/t/1267095",
-      "link": "",
-      "metric": {
-        "comments": 12
-      },
-      "heat": 0.387,
-      "publishedAt": "2026-12-23T14:17:35.000Z"
-    },
-    {
       "id": "hf:paper:2612.36998",
       "src": "hf",
       "source": "Hugging Face",
@@ -252,6 +236,22 @@
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
+      "id": "v2ex:1267095",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "求推荐靠谱的 AI 中转站",
+      "titleZh": "求推荐靠谱的 AI 模型 API 中转站",
+      "why": "网友交流寻找高性价比、模型全且不降智的 API 中转服务使用体验。",
+      "url": "https://www.v2ex.com/t/1267095",
+      "link": "",
+      "metric": {
+        "comments": 12
+      },
+      "heat": 0.375,
+      "publishedAt": "2026-12-23T14:17:35.000Z"
+    },
+    {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
       "src": "hf",
       "source": "Hugging Face",
@@ -262,27 +262,11 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1653,
-        "trend": 1397
+        "likes": 1657,
+        "trend": 1400
       },
       "heat": 0.372,
       "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "v2ex:1266521",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "防御加强了？无法协助查看 ssh 主机防火墙策略和可疑进程",
-      "titleZh": "AI 拒绝对服务器安全问题提供建议",
-      "why": "用户反映 AI 拒绝协助排查 SSH 防火墙策略及进程，推测是厂商加强了安全合规限制。",
-      "url": "https://www.v2ex.com/t/1266521",
-      "link": "",
-      "metric": {
-        "comments": 11
-      },
-      "heat": 0.355,
-      "publishedAt": "2026-12-22T01:56:48.000Z"
     },
     {
       "id": "hn:51022703",
@@ -295,7 +279,7 @@
       "url": "https://news.ycombinator.com/item?id=51022703",
       "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
       "metric": {
-        "up": 566,
+        "up": 567,
         "comments": 185
       },
       "heat": 0.312,
@@ -329,10 +313,10 @@
       "url": "https://news.ycombinator.com/item?id=51025030",
       "link": "",
       "metric": {
-        "up": 243,
-        "comments": 322
+        "up": 245,
+        "comments": 324
       },
-      "heat": 0.296,
+      "heat": 0.298,
       "publishedAt": "2026-12-23T16:13:27.000Z"
     },
     {
@@ -347,10 +331,10 @@
       "link": "",
       "metric": {
         "stars": 851,
-        "total": 8637
+        "total": 8664
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-24T01:17:43.518Z"
+      "publishedAt": "2026-12-24T01:47:44.007Z"
     },
     {
       "id": "hf:paper:2612.36271",
@@ -380,28 +364,11 @@
       "url": "https://news.ycombinator.com/item?id=51019176",
       "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
       "metric": {
-        "up": 480,
-        "comments": 165
+        "up": 481,
+        "comments": 167
       },
-      "heat": 0.27,
+      "heat": 0.272,
       "publishedAt": "2026-12-23T06:27:34.000Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
-      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 4863,
-        "trend": 992
-      },
-      "heat": 0.264,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hn:51022760",
@@ -414,11 +381,28 @@
       "url": "https://news.ycombinator.com/item?id=51022760",
       "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
       "metric": {
-        "up": 177,
-        "comments": 302
+        "up": 181,
+        "comments": 305
       },
-      "heat": 0.261,
+      "heat": 0.264,
       "publishedAt": "2026-12-23T13:24:42.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
+      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 4867,
+        "trend": 990
+      },
+      "heat": 0.263,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hn:51027707",
@@ -431,11 +415,45 @@
       "url": "https://news.ycombinator.com/item?id=51027707",
       "link": "",
       "metric": {
-        "up": 399,
-        "comments": 169
+        "up": 422,
+        "comments": 175
       },
-      "heat": 0.246,
+      "heat": 0.257,
       "publishedAt": "2026-12-23T19:26:21.000Z"
+    },
+    {
+      "id": "hn:51026332",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "titleZh": "HN AI 实验室舆情追踪工具上线",
+      "why": "该项目实时汇总 Hacker News 上对各 AI 实验室及模型的讨论与情绪倾向。",
+      "url": "https://news.ycombinator.com/item?id=51026332",
+      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "metric": {
+        "up": 345,
+        "comments": 164
+      },
+      "heat": 0.224,
+      "publishedAt": "2026-12-23T17:46:50.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
+      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 11477,
+        "trend": 826
+      },
+      "heat": 0.22,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "v2ex:1266639",
@@ -450,58 +468,8 @@
       "metric": {
         "comments": 7
       },
-      "heat": 0.226,
+      "heat": 0.219,
       "publishedAt": "2026-12-22T06:28:04.000Z"
-    },
-    {
-      "id": "v2ex:1266548",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "skydive 好强，但是很消耗 token",
-      "titleZh": "编码工具skydive表现强劲但极度消耗Token",
-      "why": "用户实测发现skydive能自动化完成代码编写与测试，但额度消耗速度极快。",
-      "url": "https://www.v2ex.com/t/1266548",
-      "link": "",
-      "metric": {
-        "comments": 7
-      },
-      "heat": 0.226,
-      "publishedAt": "2026-12-22T02:46:37.000Z"
-    },
-    {
-      "id": "hn:51026332",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "titleZh": "HN AI 实验室舆情追踪工具上线",
-      "why": "该项目实时汇总 Hacker News 上对各 AI 实验室及模型的讨论与情绪倾向。",
-      "url": "https://news.ycombinator.com/item?id=51026332",
-      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "metric": {
-        "up": 336,
-        "comments": 163
-      },
-      "heat": 0.221,
-      "publishedAt": "2026-12-23T17:46:50.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
-      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 11473,
-        "trend": 829
-      },
-      "heat": 0.22,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hf:paper:2612.37737",
@@ -538,6 +506,23 @@
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 934,
+        "trend": 717
+      },
+      "heat": 0.191,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
       "id": "v2ex:1266982",
       "src": "v2ex",
       "source": "V2EX",
@@ -550,7 +535,7 @@
       "metric": {
         "comments": 6
       },
-      "heat": 0.194,
+      "heat": 0.188,
       "publishedAt": "2026-12-23T07:29:56.000Z"
     },
     {
@@ -566,25 +551,8 @@
       "metric": {
         "comments": 6
       },
-      "heat": 0.194,
+      "heat": 0.188,
       "publishedAt": "2026-12-22T02:49:06.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 932,
-        "trend": 716
-      },
-      "heat": 0.19,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "hn:51019266",
@@ -597,7 +565,7 @@
       "url": "https://news.ycombinator.com/item?id=51019266",
       "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "metric": {
-        "up": 203,
+        "up": 204,
         "comments": 171
       },
       "heat": 0.182,
@@ -614,10 +582,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 922,
-        "trend": 678
+        "likes": 925,
+        "trend": 680
       },
-      "heat": 0.18,
+      "heat": 0.181,
       "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
@@ -632,10 +600,10 @@
       "link": "",
       "metric": {
         "stars": 526,
-        "total": 128979
+        "total": 128990
       },
       "heat": 0.178,
-      "publishedAt": "2026-12-24T01:17:43.518Z"
+      "publishedAt": "2026-12-24T01:47:44.007Z"
     },
     {
       "id": "hf:paper:2612.37522",
@@ -665,11 +633,28 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 939,
-        "trend": 628
+        "likes": 941,
+        "trend": 626
       },
-      "heat": 0.167,
+      "heat": 0.166,
       "publishedAt": "2026-12-14T20:22:01.000Z"
+    },
+    {
+      "id": "hn:51022963",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "titleZh": "Inferrax：基于 Rust 和 Metal 的高性能 LLM 推理引擎",
+      "why": "该引擎实现了在 23GB 显存下流畅运行 95B MoE 模型，引起硬件加速爱好者的关注。",
+      "url": "https://news.ycombinator.com/item?id=51022963",
+      "link": "https://github.com/erfanzar/inferrex",
+      "metric": {
+        "up": 299,
+        "comments": 90
+      },
+      "heat": 0.16,
+      "publishedAt": "2026-12-23T13:43:24.000Z"
     },
     {
       "id": "v2ex:1266746",
@@ -684,8 +669,24 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.161,
+      "heat": 0.156,
       "publishedAt": "2026-12-22T11:57:17.000Z"
+    },
+    {
+      "id": "v2ex:1266799",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "\"I can't give you that tokenizer. \"\r\n-- Claude 变为赛博智子被实锤了，连最基础的分词器都不写了",
+      "titleZh": "Claude 拒绝提供分词器引发争议",
+      "why": "用户讨论 Claude 拒绝提供分词器请求的截图，引发关于 AI 封闭性的讨论。",
+      "url": "https://www.v2ex.com/t/1266799",
+      "link": "",
+      "metric": {
+        "comments": 5
+      },
+      "heat": 0.156,
+      "publishedAt": "2026-12-22T16:53:35.000Z"
     }
   ],
   "homeCount": 5
