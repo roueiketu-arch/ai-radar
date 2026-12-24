@@ -1,16 +1,4 @@
 {
-  "hn:50923471": {
-    "keep": true,
-    "titleZh": "Anthropic发布Undercurrents经济报告",
-    "why": "Anthropic通过大模型分析经济趋势，引起行业对AI辅助宏观经济研究的探讨。",
-    "t": 1797506258637
-  },
-  "github:google-gemini/gemini-skills": {
-    "keep": true,
-    "titleZh": "Google开源Gemini开发技能库",
-    "why": "该仓库汇总了Gemini API和SDK的实用开发技巧，旨在辅助开发者构建智能Agent。",
-    "t": 1797506258637
-  },
   "hn:50933107": {
     "keep": true,
     "titleZh": "Claude Opus 5.5 针对华为 GPU 咨询触发安全拦截",
@@ -2176,5 +2164,47 @@
     "titleZh": "Claude 预训练数据疑似移除批评 Anthropic 的内容",
     "why": "研究称 Claude 训练数据中剔除了批评公司言论，引发关于 AI 审查与客观性的讨论。",
     "t": 1798107464535
+  },
+  "github:stablyai/orca": {
+    "keep": true,
+    "titleZh": "Orca：支持多平台运行各类 AI 智能体的管理工具",
+    "why": "用户可以通过自己的订阅账号，在桌面和移动端统一管理和运行 Claude Code 等多种 AI 机器人。",
+    "t": 1798111064630
+  },
+  "github:pingdotgg/t3code": {
+    "keep": true,
+    "titleZh": "T3Code：跨设备控制 AI 编程助手的便捷方案",
+    "why": "为 Claude Code 和 Codex 等编程助手提供更流畅的跨设备操控体验，广受开发者关注。",
+    "t": 1798111064630
+  },
+  "github:google-gemini/demolab": {
+    "keep": true,
+    "titleZh": "Google 官方开源 Gemini 演示案例的提示词与脚本",
+    "why": "谷歌公开了 Gemini 模型演示背后的技术细节、提示词技巧及脚本，方便开发者复现。",
+    "t": 1798111064630
+  },
+  "github:anthropics/skills": {
+    "keep": true,
+    "titleZh": "Anthropic 开源 AI Agent 技能库",
+    "why": "官方发布 AI Agent 常用技能集，旨在帮助开发者更高效地构建具备任务执行能力的智能体。",
+    "t": 1798111064630
+  },
+  "github:f/prompts.chat": {
+    "keep": true,
+    "titleZh": "Prompts.chat：开源的 AI 提示词分享与管理平台",
+    "why": "提供了一个社区驱动的提示词仓库，并支持企业级私有化部署，解决提示词管理与安全需求。",
+    "t": 1798111064630
+  },
+  "github:pydantic/monty": {
+    "keep": true,
+    "titleZh": "Monty：基于 Rust 的高性能 AI 代码执行沙箱",
+    "why": "Pydantic 团队开发的 Python 沙箱，旨在为 AI 生成的代码提供更安全的运行隔离环境。",
+    "t": 1798111064630
+  },
+  "github:berriai/litellm": {
+    "keep": true,
+    "titleZh": "LiteLLM：兼容 100+ 模型 API 的轻量化网关",
+    "why": "支持将主流 LLM 统一调用格式，内置成本追踪、负载均衡等功能，是开发 AI 应用的热门工具。",
+    "t": 1798111064630
   }
 }
