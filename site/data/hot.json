@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T12:47:43.252Z",
+  "updatedAt": "2026-12-24T13:17:41.985Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 24
+      "count": 25
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 57
+      "count": 58
     }
   },
   "items": [
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 3007,
-        "total": 209786
+        "total": 209858
       },
       "heat": 1,
-      "publishedAt": "2026-12-24T12:47:43.252Z"
+      "publishedAt": "2026-12-24T13:17:41.985Z"
     },
     {
       "id": "hf:paper:2612.37536",
@@ -63,7 +63,7 @@
       "url": "https://huggingface.co/papers/2612.37536",
       "link": "",
       "metric": {
-        "up": 130,
+        "up": 131,
         "comments": 3
       },
       "heat": 1,
@@ -80,10 +80,10 @@
       "url": "https://news.ycombinator.com/item?id=51027707",
       "link": "",
       "metric": {
-        "up": 544,
+        "up": 545,
         "comments": 213
       },
-      "heat": 0.935,
+      "heat": 0.922,
       "publishedAt": "2026-12-23T19:26:21.000Z"
     },
     {
@@ -97,10 +97,10 @@
       "url": "https://news.ycombinator.com/item?id=51025030",
       "link": "",
       "metric": {
-        "up": 255,
+        "up": 256,
         "comments": 355
       },
-      "heat": 0.931,
+      "heat": 0.917,
       "publishedAt": "2026-12-23T16:13:27.000Z"
     },
     {
@@ -117,25 +117,8 @@
         "up": 587,
         "comments": 186
       },
-      "heat": 0.925,
+      "heat": 0.911,
       "publishedAt": "2026-12-23T13:19:20.000Z"
-    },
-    {
-      "id": "hn:51026332",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "titleZh": "HN AI 实验室舆情追踪工具上线",
-      "why": "该项目实时汇总 Hacker News 上对各 AI 实验室及模型的讨论与情绪倾向。",
-      "url": "https://news.ycombinator.com/item?id=51026332",
-      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "metric": {
-        "up": 454,
-        "comments": 212
-      },
-      "heat": 0.847,
-      "publishedAt": "2026-12-23T17:46:50.000Z"
     },
     {
       "id": "v2ex:1267256",
@@ -154,6 +137,23 @@
       "publishedAt": "2026-12-24T05:39:48.000Z"
     },
     {
+      "id": "hn:51026332",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "titleZh": "HN AI 实验室舆情追踪工具上线",
+      "why": "该项目实时汇总 Hacker News 上对各 AI 实验室及模型的讨论与情绪倾向。",
+      "url": "https://news.ycombinator.com/item?id=51026332",
+      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "metric": {
+        "up": 458,
+        "comments": 213
+      },
+      "heat": 0.84,
+      "publishedAt": "2026-12-23T17:46:50.000Z"
+    },
+    {
       "id": "hn:51022760",
       "src": "hn",
       "source": "Hacker News",
@@ -167,7 +167,7 @@
         "up": 200,
         "comments": 332
       },
-      "heat": 0.833,
+      "heat": 0.821,
       "publishedAt": "2026-12-23T13:24:42.000Z"
     },
     {
@@ -181,10 +181,10 @@
       "url": "https://huggingface.co/papers/2612.37079",
       "link": "",
       "metric": {
-        "up": 82,
+        "up": 83,
         "comments": 1
       },
-      "heat": 0.631,
+      "heat": 0.634,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -199,10 +199,27 @@
       "link": "",
       "metric": {
         "stars": 1654,
-        "total": 11741
+        "total": 11764
       },
       "heat": 0.55,
-      "publishedAt": "2026-12-24T12:47:43.252Z"
+      "publishedAt": "2026-12-24T13:17:41.985Z"
+    },
+    {
+      "id": "hn:51036170",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "titleZh": "黄仁勋：NVIDIA 将转型为前沿 AI 模型公司",
+      "why": "黄仁勋公开表示 NVIDIA 不仅卖硬件，也将深入参与前沿 AI 模型的开发。",
+      "url": "https://news.ycombinator.com/item?id=51036170",
+      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "metric": {
+        "up": 238,
+        "comments": 158
+      },
+      "heat": 0.526,
+      "publishedAt": "2026-12-24T11:33:09.000Z"
     },
     {
       "id": "hn:51022963",
@@ -215,10 +232,10 @@
       "url": "https://news.ycombinator.com/item?id=51022963",
       "link": "https://github.com/erfanzar/inferrex",
       "metric": {
-        "up": 322,
+        "up": 323,
         "comments": 98
       },
-      "heat": 0.5,
+      "heat": 0.493,
       "publishedAt": "2026-12-23T13:43:24.000Z"
     },
     {
@@ -232,10 +249,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2610,
-        "trend": 2235
+        "likes": 2613,
+        "trend": 2237
       },
-      "heat": 0.43,
+      "heat": 0.427,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -250,27 +267,10 @@
       "link": "",
       "metric": {
         "stars": 1267,
-        "total": 169208
+        "total": 169253
       },
       "heat": 0.421,
-      "publishedAt": "2026-12-24T12:47:43.252Z"
-    },
-    {
-      "id": "hn:51036170",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "titleZh": "黄仁勋：NVIDIA 将转型为前沿 AI 模型公司",
-      "why": "黄仁勋公开表示 NVIDIA 不仅卖硬件，也将深入参与前沿 AI 模型的开发。",
-      "url": "https://news.ycombinator.com/item?id=51036170",
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "metric": {
-        "up": 180,
-        "comments": 118
-      },
-      "heat": 0.401,
-      "publishedAt": "2026-12-24T11:33:09.000Z"
+      "publishedAt": "2026-12-24T13:17:41.985Z"
     },
     {
       "id": "hn:51027369",
@@ -286,7 +286,7 @@
         "up": 137,
         "comments": 138
       },
-      "heat": 0.398,
+      "heat": 0.392,
       "publishedAt": "2026-12-23T19:02:35.000Z"
     },
     {
@@ -303,7 +303,7 @@
         "up": 51,
         "comments": 1
       },
-      "heat": 0.392,
+      "heat": 0.389,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -317,10 +317,10 @@
       "url": "https://news.ycombinator.com/item?id=51028083",
       "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "metric": {
-        "up": 188,
-        "comments": 89
+        "up": 190,
+        "comments": 90
       },
-      "heat": 0.353,
+      "heat": 0.351,
       "publishedAt": "2026-12-23T19:56:25.000Z"
     },
     {
@@ -335,10 +335,10 @@
       "link": "",
       "metric": {
         "stars": 1050,
-        "total": 110384
+        "total": 110417
       },
       "heat": 0.349,
-      "publishedAt": "2026-12-24T12:47:43.252Z"
+      "publishedAt": "2026-12-24T13:17:41.985Z"
     },
     {
       "id": "v2ex:1266902",
@@ -368,10 +368,10 @@
       "link": "",
       "metric": {
         "stars": 851,
-        "total": 9323
+        "total": 9362
       },
       "heat": 0.283,
-      "publishedAt": "2026-12-24T12:47:43.252Z"
+      "publishedAt": "2026-12-24T13:17:41.985Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -384,10 +384,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1725,
-        "trend": 1454
+        "likes": 1729,
+        "trend": 1458
       },
-      "heat": 0.28,
+      "heat": 0.278,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -404,7 +404,7 @@
         "up": 96,
         "comments": 92
       },
-      "heat": 0.27,
+      "heat": 0.266,
       "publishedAt": "2026-12-23T16:17:24.000Z"
     },
     {
@@ -421,8 +421,25 @@
         "up": 98,
         "comments": 90
       },
-      "heat": 0.268,
+      "heat": 0.264,
       "publishedAt": "2026-12-23T20:58:30.000Z"
+    },
+    {
+      "id": "hf:paper:2612.39766",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "titleZh": "WebsiteBench：评估 AI Agent 复刻网站的能力",
+      "why": "该基准测试考察 AI Agent 通过浏览器交互复刻全栈网站的自动化能力。",
+      "url": "https://huggingface.co/papers/2612.39766",
+      "link": "",
+      "metric": {
+        "up": 33,
+        "comments": 2
+      },
+      "heat": 0.252,
+      "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
       "id": "hn:51027798",
@@ -438,25 +455,8 @@
         "up": 60,
         "comments": 97
       },
-      "heat": 0.245,
+      "heat": 0.241,
       "publishedAt": "2026-12-23T19:34:22.000Z"
-    },
-    {
-      "id": "hf:paper:2612.39766",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-      "titleZh": "WebsiteBench：评估 AI Agent 复刻网站的能力",
-      "why": "该基准测试考察 AI Agent 通过浏览器交互复刻全栈网站的自动化能力。",
-      "url": "https://huggingface.co/papers/2612.39766",
-      "link": "",
-      "metric": {
-        "up": 31,
-        "comments": 2
-      },
-      "heat": 0.238,
-      "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.37032",
@@ -472,7 +472,7 @@
         "up": 31,
         "comments": 1
       },
-      "heat": 0.238,
+      "heat": 0.237,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -489,7 +489,7 @@
         "up": 30,
         "comments": 1
       },
-      "heat": 0.231,
+      "heat": 0.229,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -503,10 +503,10 @@
       "url": "https://news.ycombinator.com/item?id=51033607",
       "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
       "metric": {
-        "up": 131,
-        "comments": 50
+        "up": 135,
+        "comments": 51
       },
-      "heat": 0.223,
+      "heat": 0.225,
       "publishedAt": "2026-12-24T05:23:39.000Z"
     },
     {
@@ -521,10 +521,10 @@
       "link": "",
       "metric": {
         "stars": 550,
-        "total": 8973
+        "total": 8997
       },
       "heat": 0.183,
-      "publishedAt": "2026-12-24T12:47:43.252Z"
+      "publishedAt": "2026-12-24T13:17:41.985Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -537,10 +537,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4932,
-        "trend": 934
+        "likes": 4937,
+        "trend": 929
       },
-      "heat": 0.18,
+      "heat": 0.177,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -557,7 +557,7 @@
         "up": 23,
         "comments": 1
       },
-      "heat": 0.177,
+      "heat": 0.176,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -574,7 +574,7 @@
         "up": 115,
         "comments": 32
       },
-      "heat": 0.173,
+      "heat": 0.17,
       "publishedAt": "2026-12-23T14:17:17.000Z"
     },
     {
@@ -591,7 +591,7 @@
         "up": 22,
         "comments": 1
       },
-      "heat": 0.169,
+      "heat": 0.168,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -605,10 +605,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11559,
-        "trend": 802
+        "likes": 11563,
+        "trend": 800
       },
-      "heat": 0.154,
+      "heat": 0.153,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -623,10 +623,10 @@
       "link": "",
       "metric": {
         "stars": 440,
-        "total": 60643
+        "total": 60652
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-24T12:47:43.252Z"
+      "publishedAt": "2026-12-24T13:17:41.985Z"
     },
     {
       "id": "v2ex:1267151",
@@ -645,23 +645,6 @@
       "publishedAt": "2026-12-24T01:50:58.000Z"
     },
     {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 980,
-        "trend": 738
-      },
-      "heat": 0.142,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
-    },
-    {
       "id": "github:earendil-works/pi",
       "src": "github",
       "source": "GitHub 趋势",
@@ -673,10 +656,27 @@
       "link": "",
       "metric": {
         "stars": 424,
-        "total": 129188
+        "total": 129198
       },
       "heat": 0.141,
-      "publishedAt": "2026-12-24T12:47:43.252Z"
+      "publishedAt": "2026-12-24T13:17:41.985Z"
+    },
+    {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 981,
+        "trend": 739
+      },
+      "heat": 0.141,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "github:anthropics/skills",
@@ -690,10 +690,10 @@
       "link": "",
       "metric": {
         "stars": 417,
-        "total": 211538
+        "total": 211558
       },
       "heat": 0.139,
-      "publishedAt": "2026-12-24T12:47:43.252Z"
+      "publishedAt": "2026-12-24T13:17:41.985Z"
     }
   ],
   "homeCount": 5

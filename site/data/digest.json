@@ -1,22 +1,11 @@
 {
-  "generatedAt": "2026-12-24T00:48:05.894Z",
-  "rangeStart": "2026-12-17T00:48:00.693Z",
-  "rangeEnd": "2026-12-24T00:48:00.693Z",
+  "generatedAt": "2026-12-24T13:19:20.620Z",
+  "rangeStart": "2026-12-17T13:17:41.985Z",
+  "rangeEnd": "2026-12-24T13:17:41.985Z",
   "total": 42,
-  "intro": "本周大模型领域爆发式更新，OpenAI推出GPT-6.3与Voyager系列模型，Anthropic发布Claude 5.6，各大厂商均在模型推理性能、代理能力及企业安全性上完成重要迭代。",
+  "intro": "近期 AI 行业迎来高产期，OpenAI 与 Anthropic 先后发布多款高性能模型与专业应用，智能体与实时交互功能显著增强，且大厂在安全合规与开发流程优化上动作频频。",
   "model": "gemini-3.1-flash-lite",
   "items": [
-    {
-      "id": "claude-release-notes:December 21, 2026:cebe5a5f8d9e",
-      "title": "Anthropic发布Claude Opus 5.6",
-      "summary": "Anthropic推出了专注于长时代理编码与知识工作的Claude Opus 5.6模型。输入价格为4美元/百万token，输出价格为20美元/百万token。现已通过Claude API、AWS Claude Platform及Google Cloud平台提供服务。",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "vendor": "Anthropic",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-21T12:00:00.000Z",
-      "why": "Claude Opus 5.6 发布，强化了长时编码与知识工作能力，是开发者的核心生产力升级。"
-    },
     {
       "id": "openai-news:aeb6ccc70b9b",
       "title": "OpenAI推出GPT-6.3 Astra及金融服务版ChatGPT更新",
@@ -26,7 +15,18 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-22T19:00:00.000Z",
-      "why": "GPT-6.3 Astra 提升金融与推理能力，标志着模型在垂直专业领域的研究进入新阶段。"
+      "why": "GPT-6.3 Astra 刷新了金融推理标杆，结合垂直领域数据，为金融开发场景提供更强效的分析工具。"
+    },
+    {
+      "id": "claude-release-notes:December 21, 2026:cebe5a5f8d9e",
+      "title": "Anthropic发布Claude Opus 5.6",
+      "summary": "Anthropic推出了专注于长时代理编码与知识工作的Claude Opus 5.6模型。输入价格为4美元/百万token，输出价格为20美元/百万token。现已通过Claude API、AWS Claude Platform及Google Cloud平台提供服务。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "vendor": "Anthropic",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "why": "Claude Opus 5.6 深度优化长时代理编码能力，为复杂知识工作提供更具性价比的专业模型选择。"
     },
     {
       "id": "openai-news:3aeade938fba",
@@ -37,7 +37,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-18T08:00:00.000Z",
-      "why": "GPT-Live-1.2 实现原生全双工视频交互，极大提升了实时感知与人机对话的流畅度。"
+      "why": "GPT-Live-1.2 实现原生全双工视频与语音交互，极大拓展了实时 AI 辅助与感知类应用的开发边界。"
     },
     {
       "id": "openrouter:google/gemini-helium",
@@ -48,7 +48,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-18T16:45:38.000Z",
-      "why": "Gemini Helium 提供百万 Token 长上下文与高性价比推理，是处理海量数据的极佳选择。"
+      "why": "Gemini Helium 以百万级上下文支持与高性价比，成为处理长文档及多模态数据分析的高效替代方案。"
     },
     {
       "id": "claude-release-notes:December 22, 2026:4829bafbad94",
@@ -59,7 +59,7 @@
       "category": "feature",
       "importance": 4,
       "publishedAt": "2026-12-22T12:00:00.000Z",
-      "why": "Resumable Messages 功能解决了长文本生成中断难题，显著优化了 API 的调用稳定性。"
+      "why": "Resumable Messages 功能解决了长文本生成中断痛点，显著提升了开发者构建复杂 Agent 的稳定性。"
     }
   ]
 }
