@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:47:42.407Z",
+  "updatedAt": "2026-12-24T15:17:45.737Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://www.v2ex.com/t/1267137",
       "link": "",
       "metric": {
-        "comments": 99
+        "comments": 100
       },
       "heat": 1,
       "publishedAt": "2026-12-24T01:19:53.000Z"
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 3007,
-        "total": 210054
+        "total": 210117
       },
       "heat": 1,
-      "publishedAt": "2026-12-24T14:47:42.407Z"
+      "publishedAt": "2026-12-24T15:17:45.737Z"
     },
     {
       "id": "hf:paper:2612.37536",
@@ -63,28 +63,28 @@
       "url": "https://huggingface.co/papers/2612.37536",
       "link": "",
       "metric": {
-        "up": 98,
+        "up": 102,
         "comments": 3
       },
       "heat": 1,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
-      "id": "hn:51027707",
+      "id": "hn:51036170",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "titleZh": "网友实测OpenAI模型变笨，即使开启Daybreak功能也拒绝执行任务",
-      "why": "开发者反馈OpenAI模型在处理简单加密任务时表现下滑，引发关于模型“变笨”的广泛讨论。",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "link": "",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "titleZh": "黄仁勋：NVIDIA 将转型为前沿 AI 模型公司",
+      "why": "黄仁勋公开表示 NVIDIA 不仅卖硬件，也将深入参与前沿 AI 模型的开发。",
+      "url": "https://news.ycombinator.com/item?id=51036170",
+      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "metric": {
-        "up": 546,
-        "comments": 214
+        "up": 490,
+        "comments": 302
       },
-      "heat": 0.895,
-      "publishedAt": "2026-12-23T19:26:21.000Z"
+      "heat": 0.994,
+      "publishedAt": "2026-12-24T11:33:09.000Z"
     },
     {
       "id": "v2ex:1267256",
@@ -97,10 +97,27 @@
       "url": "https://www.v2ex.com/t/1267256",
       "link": "",
       "metric": {
-        "comments": 87
+        "comments": 88
       },
-      "heat": 0.895,
+      "heat": 0.896,
       "publishedAt": "2026-12-24T05:39:48.000Z"
+    },
+    {
+      "id": "hn:51027707",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "titleZh": "网友实测OpenAI模型变笨，即使开启Daybreak功能也拒绝执行任务",
+      "why": "开发者反馈OpenAI模型在处理简单加密任务时表现下滑，引发关于模型“变笨”的广泛讨论。",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "link": "",
+      "metric": {
+        "up": 547,
+        "comments": 214
+      },
+      "heat": 0.886,
+      "publishedAt": "2026-12-23T19:26:21.000Z"
     },
     {
       "id": "hn:51025030",
@@ -116,25 +133,25 @@
         "up": 256,
         "comments": 356
       },
-      "heat": 0.89,
+      "heat": 0.879,
       "publishedAt": "2026-12-23T16:13:27.000Z"
     },
     {
-      "id": "hn:51036170",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "titleZh": "黄仁勋：NVIDIA 将转型为前沿 AI 模型公司",
-      "why": "黄仁勋公开表示 NVIDIA 不仅卖硬件，也将深入参与前沿 AI 模型的开发。",
-      "url": "https://news.ycombinator.com/item?id=51036170",
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "id": "hf:paper:2612.37079",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "titleZh": "新研究提出单次前向传递机器人动作生成方法",
+      "why": "通过并行去噪技术解决机器人策略生成在实时响应上的瓶颈。",
+      "url": "https://huggingface.co/papers/2612.37079",
+      "link": "",
       "metric": {
-        "up": 430,
-        "comments": 263
+        "up": 84,
+        "comments": 1
       },
-      "heat": 0.879,
-      "publishedAt": "2026-12-24T11:33:09.000Z"
+      "heat": 0.824,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hn:51026332",
@@ -147,10 +164,10 @@
       "url": "https://news.ycombinator.com/item?id=51026332",
       "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "metric": {
-        "up": 466,
+        "up": 468,
         "comments": 217
       },
-      "heat": 0.827,
+      "heat": 0.819,
       "publishedAt": "2026-12-23T17:46:50.000Z"
     },
     {
@@ -164,45 +181,11 @@
       "url": "https://huggingface.co/papers/2612.39766",
       "link": "",
       "metric": {
-        "up": 79,
+        "up": 83,
         "comments": 5
       },
-      "heat": 0.806,
+      "heat": 0.814,
       "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.37079",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Parallelizing Flows for One-Pass Action Generation",
-      "titleZh": "新研究提出单次前向传递机器人动作生成方法",
-      "why": "通过并行去噪技术解决机器人策略生成在实时响应上的瓶颈。",
-      "url": "https://huggingface.co/papers/2612.37079",
-      "link": "",
-      "metric": {
-        "up": 72,
-        "comments": 1
-      },
-      "heat": 0.735,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
-      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 2618,
-        "trend": 2240
-      },
-      "heat": 0.571,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "github:nvidia/noca",
@@ -216,10 +199,27 @@
       "link": "",
       "metric": {
         "stars": 1654,
-        "total": 11854
+        "total": 11896
       },
       "heat": 0.55,
-      "publishedAt": "2026-12-24T14:47:42.407Z"
+      "publishedAt": "2026-12-24T15:17:45.737Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
+      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 2620,
+        "trend": 2242
+      },
+      "heat": 0.55,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hf:paper:2612.39625",
@@ -235,7 +235,7 @@
         "up": 51,
         "comments": 1
       },
-      "heat": 0.52,
+      "heat": 0.5,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -250,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 1267,
-        "total": 169367
+        "total": 169416
       },
       "heat": 0.421,
-      "publishedAt": "2026-12-24T14:47:42.407Z"
+      "publishedAt": "2026-12-24T15:17:45.737Z"
     },
     {
       "id": "hn:51027369",
@@ -269,7 +269,7 @@
         "up": 139,
         "comments": 139
       },
-      "heat": 0.383,
+      "heat": 0.379,
       "publishedAt": "2026-12-23T19:02:35.000Z"
     },
     {
@@ -283,28 +283,11 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1736,
-        "trend": 1463
+        "likes": 1738,
+        "trend": 1464
       },
-      "heat": 0.373,
+      "heat": 0.359,
       "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hn:51028083",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "titleZh": "AI Agent 沙箱技术选型：Firecracker 与 gVisor 对比",
-      "why": "技术社区探讨如何为 AI Agent 构建更安全的运行环境。",
-      "url": "https://news.ycombinator.com/item?id=51028083",
-      "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "metric": {
-        "up": 194,
-        "comments": 93
-      },
-      "heat": 0.349,
-      "publishedAt": "2026-12-23T19:56:25.000Z"
     },
     {
       "id": "github:pingdotgg/t3code",
@@ -318,10 +301,27 @@
       "link": "",
       "metric": {
         "stars": 1050,
-        "total": 110491
+        "total": 110531
       },
       "heat": 0.349,
-      "publishedAt": "2026-12-24T14:47:42.407Z"
+      "publishedAt": "2026-12-24T15:17:45.737Z"
+    },
+    {
+      "id": "hn:51028083",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "titleZh": "AI Agent 沙箱技术选型：Firecracker 与 gVisor 对比",
+      "why": "技术社区探讨如何为 AI Agent 构建更安全的运行环境。",
+      "url": "https://news.ycombinator.com/item?id=51028083",
+      "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "metric": {
+        "up": 197,
+        "comments": 93
+      },
+      "heat": 0.348,
+      "publishedAt": "2026-12-23T19:56:25.000Z"
     },
     {
       "id": "hf:paper:2612.37032",
@@ -337,8 +337,24 @@
         "up": 31,
         "comments": 1
       },
-      "heat": 0.316,
+      "heat": 0.304,
       "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1266902",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude 用不完了",
+      "titleZh": "Claude 3.5 Sonnet 用量倍增后的用户反馈",
+      "why": "Claude 提升了对话额度，用户表示即使高强度使用也难以消耗完毕。",
+      "url": "https://www.v2ex.com/t/1266902",
+      "link": "",
+      "metric": {
+        "comments": 34
+      },
+      "heat": 0.296,
+      "publishedAt": "2026-12-23T03:37:32.000Z"
     },
     {
       "id": "hf:paper:2612.38306",
@@ -354,24 +370,8 @@
         "up": 30,
         "comments": 1
       },
-      "heat": 0.306,
+      "heat": 0.294,
       "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1266902",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 用不完了",
-      "titleZh": "Claude 3.5 Sonnet 用量倍增后的用户反馈",
-      "why": "Claude 提升了对话额度，用户表示即使高强度使用也难以消耗完毕。",
-      "url": "https://www.v2ex.com/t/1266902",
-      "link": "",
-      "metric": {
-        "comments": 34
-      },
-      "heat": 0.298,
-      "publishedAt": "2026-12-23T03:37:32.000Z"
     },
     {
       "id": "github:kalil0321/reverse-api-engineer",
@@ -385,10 +385,27 @@
       "link": "",
       "metric": {
         "stars": 851,
-        "total": 9468
+        "total": 9501
       },
       "heat": 0.283,
-      "publishedAt": "2026-12-24T14:47:42.407Z"
+      "publishedAt": "2026-12-24T15:17:45.737Z"
+    },
+    {
+      "id": "hn:51033607",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "titleZh": "OpenAI Codex 是否限制了通过代码创作音乐？",
+      "why": "网友讨论 OpenAI 对 Codex 模型在音乐创作功能上的限制及调整。",
+      "url": "https://news.ycombinator.com/item?id=51033607",
+      "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "metric": {
+        "up": 165,
+        "comments": 63
+      },
+      "heat": 0.264,
+      "publishedAt": "2026-12-24T05:23:39.000Z"
     },
     {
       "id": "hn:51028795",
@@ -404,7 +421,7 @@
         "up": 99,
         "comments": 92
       },
-      "heat": 0.26,
+      "heat": 0.257,
       "publishedAt": "2026-12-23T20:58:30.000Z"
     },
     {
@@ -421,42 +438,8 @@
         "up": 96,
         "comments": 92
       },
-      "heat": 0.257,
+      "heat": 0.254,
       "publishedAt": "2026-12-23T16:17:24.000Z"
-    },
-    {
-      "id": "hn:51033607",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Did OpenAI just ban Codex from composing music through code?",
-      "titleZh": "OpenAI Codex 是否限制了通过代码创作音乐？",
-      "why": "网友讨论 OpenAI 对 Codex 模型在音乐创作功能上的限制及调整。",
-      "url": "https://news.ycombinator.com/item?id=51033607",
-      "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-      "metric": {
-        "up": 154,
-        "comments": 59
-      },
-      "heat": 0.25,
-      "publishedAt": "2026-12-24T05:23:39.000Z"
-    },
-    {
-      "id": "hf:paper:2612.36232",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
-      "titleZh": "Confucius4-T3PO：实现高质量低延迟的同声传译模型",
-      "why": "提出了一种通过帕累托策略优化实现同声传译的新模型，平衡翻译质量与延迟。",
-      "url": "https://huggingface.co/papers/2612.36232",
-      "link": "",
-      "metric": {
-        "up": 23,
-        "comments": 1
-      },
-      "heat": 0.235,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hn:51027798",
@@ -472,8 +455,25 @@
         "up": 60,
         "comments": 97
       },
-      "heat": 0.233,
+      "heat": 0.231,
       "publishedAt": "2026-12-23T19:34:22.000Z"
+    },
+    {
+      "id": "hf:paper:2612.36232",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+      "titleZh": "Confucius4-T3PO：实现高质量低延迟的同声传译模型",
+      "why": "提出了一种通过帕累托策略优化实现同声传译的新模型，平衡翻译质量与延迟。",
+      "url": "https://huggingface.co/papers/2612.36232",
+      "link": "",
+      "metric": {
+        "up": 23,
+        "comments": 1
+      },
+      "heat": 0.225,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -486,10 +486,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4931,
-        "trend": 913
+        "likes": 4934,
+        "trend": 910
       },
-      "heat": 0.233,
+      "heat": 0.223,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -506,7 +506,7 @@
         "up": 22,
         "comments": 1
       },
-      "heat": 0.224,
+      "heat": 0.216,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -520,28 +520,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11551,
+        "likes": 11555,
         "trend": 791
       },
-      "heat": 0.202,
+      "heat": 0.194,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 982,
-        "trend": 740
-      },
-      "heat": 0.189,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "github:google-gemini/demolab",
@@ -555,10 +538,27 @@
       "link": "",
       "metric": {
         "stars": 550,
-        "total": 9074
+        "total": 9097
       },
       "heat": 0.183,
-      "publishedAt": "2026-12-24T14:47:42.407Z"
+      "publishedAt": "2026-12-24T15:17:45.737Z"
+    },
+    {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 984,
+        "trend": 741
+      },
+      "heat": 0.182,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -574,7 +574,7 @@
         "likes": 943,
         "trend": 685
       },
-      "heat": 0.175,
+      "heat": 0.168,
       "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
@@ -589,7 +589,7 @@
       "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
       "metric": {
         "up": 94,
-        "comments": 36
+        "comments": 37
       },
       "heat": 0.153,
       "publishedAt": "2026-12-24T00:49:37.000Z"
@@ -606,10 +606,10 @@
       "link": "",
       "metric": {
         "stars": 440,
-        "total": 60673
+        "total": 60683
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-24T14:47:42.407Z"
+      "publishedAt": "2026-12-24T15:17:45.737Z"
     },
     {
       "id": "github:earendil-works/pi",
@@ -623,26 +623,10 @@
       "link": "",
       "metric": {
         "stars": 424,
-        "total": 129229
+        "total": 129244
       },
       "heat": 0.141,
-      "publishedAt": "2026-12-24T14:47:42.407Z"
-    },
-    {
-      "id": "v2ex:1267151",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "gemini 和 gpt 哪个额度多？",
-      "titleZh": "Gemini Pro 与 ChatGPT Plus 使用体验对比",
-      "why": "用户讨论两款主流AI工具在日常使用中的额度耐用性与体感差异。",
-      "url": "https://www.v2ex.com/t/1267151",
-      "link": "",
-      "metric": {
-        "comments": 16
-      },
-      "heat": 0.14,
-      "publishedAt": "2026-12-24T01:50:58.000Z"
+      "publishedAt": "2026-12-24T15:17:45.737Z"
     },
     {
       "id": "github:anthropics/skills",
@@ -656,10 +640,10 @@
       "link": "",
       "metric": {
         "stars": 417,
-        "total": 211603
+        "total": 211617
       },
       "heat": 0.139,
-      "publishedAt": "2026-12-24T14:47:42.407Z"
+      "publishedAt": "2026-12-24T15:17:45.737Z"
     },
     {
       "id": "hn:51025904",
@@ -675,7 +659,7 @@
         "up": 112,
         "comments": 14
       },
-      "heat": 0.129,
+      "heat": 0.127,
       "publishedAt": "2026-12-23T17:15:15.000Z"
     },
     {
@@ -690,10 +674,27 @@
       "link": "",
       "metric": {
         "stars": 378,
-        "total": 13967
+        "total": 13980
       },
       "heat": 0.126,
-      "publishedAt": "2026-12-24T14:47:42.407Z"
+      "publishedAt": "2026-12-24T15:17:45.737Z"
+    },
+    {
+      "id": "github:thysrael/horizon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Thysrael/Horizon：📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "titleZh": "开源项目 Horizon：打造你的 AI 新闻雷达",
+      "why": "该工具能自动汇总资讯并生成中英文日报，因其实用性受到开发者关注。",
+      "url": "https://github.com/Thysrael/Horizon",
+      "link": "",
+      "metric": {
+        "stars": 360,
+        "total": 16648
+      },
+      "heat": 0.12,
+      "publishedAt": "2026-12-24T15:17:45.737Z"
     }
   ],
   "homeCount": 5
