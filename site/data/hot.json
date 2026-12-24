@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T11:17:44.630Z",
+  "updatedAt": "2026-12-24T11:47:41.886Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 24
+      "count": 23
     },
     "v2ex": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://www.v2ex.com/t/1267137",
       "link": "",
       "metric": {
-        "comments": 93
+        "comments": 94
       },
       "heat": 1,
       "publishedAt": "2026-12-24T01:19:53.000Z"
@@ -47,10 +47,10 @@
       "link": "",
       "metric": {
         "stars": 3007,
-        "total": 209607
+        "total": 209667
       },
       "heat": 1,
-      "publishedAt": "2026-12-24T11:17:44.630Z"
+      "publishedAt": "2026-12-24T11:47:41.886Z"
     },
     {
       "id": "hf:paper:2612.37536",
@@ -63,28 +63,11 @@
       "url": "https://huggingface.co/papers/2612.37536",
       "link": "",
       "metric": {
-        "up": 123,
+        "up": 126,
         "comments": 3
       },
       "heat": 1,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "github:nvidia/noca",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NVIDIA/NOCA：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "titleZh": "NVIDIA 发布 NOCA：可操控桌面与终端的 AI 智能体",
-      "why": "NVIDIA 推出的开源计算机代理，旨在通过 CLI 实现桌面与浏览器的自动化工作流。",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "link": "",
-      "metric": {
-        "stars": 2957,
-        "total": 11660
-      },
-      "heat": 0.983,
-      "publishedAt": "2026-12-24T11:17:44.630Z"
     },
     {
       "id": "hn:51027707",
@@ -100,7 +83,7 @@
         "up": 542,
         "comments": 213
       },
-      "heat": 0.975,
+      "heat": 0.954,
       "publishedAt": "2026-12-23T19:26:21.000Z"
     },
     {
@@ -117,7 +100,7 @@
         "up": 254,
         "comments": 354
       },
-      "heat": 0.969,
+      "heat": 0.948,
       "publishedAt": "2026-12-23T16:13:27.000Z"
     },
     {
@@ -134,8 +117,25 @@
         "up": 586,
         "comments": 186
       },
-      "heat": 0.965,
+      "heat": 0.944,
       "publishedAt": "2026-12-23T13:19:20.000Z"
+    },
+    {
+      "id": "hn:51026332",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "titleZh": "HN AI 实验室舆情追踪工具上线",
+      "why": "该项目实时汇总 Hacker News 上对各 AI 实验室及模型的讨论与情绪倾向。",
+      "url": "https://news.ycombinator.com/item?id=51026332",
+      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "metric": {
+        "up": 450,
+        "comments": 206
+      },
+      "heat": 0.849,
+      "publishedAt": "2026-12-23T17:46:50.000Z"
     },
     {
       "id": "hn:51022760",
@@ -151,25 +151,8 @@
         "up": 199,
         "comments": 330
       },
-      "heat": 0.865,
+      "heat": 0.846,
       "publishedAt": "2026-12-23T13:24:42.000Z"
-    },
-    {
-      "id": "hn:51026332",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "titleZh": "HN AI 实验室舆情追踪工具上线",
-      "why": "该项目实时汇总 Hacker News 上对各 AI 实验室及模型的讨论与情绪倾向。",
-      "url": "https://news.ycombinator.com/item?id=51026332",
-      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "metric": {
-        "up": 449,
-        "comments": 203
-      },
-      "heat": 0.861,
-      "publishedAt": "2026-12-23T17:46:50.000Z"
     },
     {
       "id": "v2ex:1267256",
@@ -182,9 +165,9 @@
       "url": "https://www.v2ex.com/t/1267256",
       "link": "",
       "metric": {
-        "comments": 71
+        "comments": 72
       },
-      "heat": 0.796,
+      "heat": 0.798,
       "publishedAt": "2026-12-24T05:39:48.000Z"
     },
     {
@@ -198,11 +181,28 @@
       "url": "https://huggingface.co/papers/2612.37079",
       "link": "",
       "metric": {
-        "up": 75,
+        "up": 80,
         "comments": 1
       },
-      "heat": 0.61,
+      "heat": 0.635,
       "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "id": "github:nvidia/noca",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NVIDIA/NOCA：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "titleZh": "NVIDIA 发布 NOCA：可操控桌面与终端的 AI 智能体",
+      "why": "NVIDIA 推出的开源计算机代理，旨在通过 CLI 实现桌面与浏览器的自动化工作流。",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "link": "",
+      "metric": {
+        "stars": 1654,
+        "total": 11683
+      },
+      "heat": 0.55,
+      "publishedAt": "2026-12-24T11:47:41.886Z"
     },
     {
       "id": "hn:51022963",
@@ -215,28 +215,11 @@
       "url": "https://news.ycombinator.com/item?id=51022963",
       "link": "https://github.com/erfanzar/inferrex",
       "metric": {
-        "up": 321,
+        "up": 322,
         "comments": 97
       },
-      "heat": 0.519,
+      "heat": 0.508,
       "publishedAt": "2026-12-23T13:43:24.000Z"
-    },
-    {
-      "id": "hn:51021542",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: What is your experience with DeepSeek harness?",
-      "titleZh": "社区热议：DeepSeek-V3 推理评估工具的使用体验如何？",
-      "why": "网友发起讨论，征集 DeepSeek-V3 推理评估框架在实际开发中的表现与反馈。",
-      "url": "https://news.ycombinator.com/item?id=51021542",
-      "link": "",
-      "metric": {
-        "up": 217,
-        "comments": 128
-      },
-      "heat": 0.476,
-      "publishedAt": "2026-12-23T11:29:39.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -249,10 +232,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2601,
-        "trend": 2227
+        "likes": 2603,
+        "trend": 2229
       },
-      "heat": 0.453,
+      "heat": 0.442,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -266,28 +249,11 @@
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "link": "",
       "metric": {
-        "stars": 1249,
-        "total": 169108
+        "stars": 1267,
+        "total": 169139
       },
-      "heat": 0.415,
-      "publishedAt": "2026-12-24T11:17:44.630Z"
-    },
-    {
-      "id": "hf:paper:2612.39625",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-      "titleZh": "Agent-Venus：兼顾能力与安全的轻量化Agent框架",
-      "why": "研究者提出了新的混合专家模型Agent，旨在平衡大模型在复杂任务中的执行能力与安全性。",
-      "url": "https://huggingface.co/papers/2612.39625",
-      "link": "",
-      "metric": {
-        "up": 51,
-        "comments": 1
-      },
-      "heat": 0.415,
-      "publishedAt": "2026-12-22T19:00:00.000Z"
+      "heat": 0.421,
+      "publishedAt": "2026-12-24T11:47:41.886Z"
     },
     {
       "id": "hn:51027369",
@@ -303,8 +269,25 @@
         "up": 137,
         "comments": 137
       },
-      "heat": 0.414,
+      "heat": 0.405,
       "publishedAt": "2026-12-23T19:02:35.000Z"
+    },
+    {
+      "id": "hf:paper:2612.39625",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "titleZh": "Agent-Venus：兼顾能力与安全的轻量化Agent框架",
+      "why": "研究者提出了新的混合专家模型Agent，旨在平衡大模型在复杂任务中的执行能力与安全性。",
+      "url": "https://huggingface.co/papers/2612.39625",
+      "link": "",
+      "metric": {
+        "up": 51,
+        "comments": 1
+      },
+      "heat": 0.405,
+      "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
       "id": "hn:51028083",
@@ -317,10 +300,10 @@
       "url": "https://news.ycombinator.com/item?id=51028083",
       "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "metric": {
-        "up": 177,
-        "comments": 86
+        "up": 183,
+        "comments": 87
       },
-      "heat": 0.351,
+      "heat": 0.352,
       "publishedAt": "2026-12-23T19:56:25.000Z"
     },
     {
@@ -335,10 +318,10 @@
       "link": "",
       "metric": {
         "stars": 1050,
-        "total": 110307
+        "total": 110336
       },
       "heat": 0.349,
-      "publishedAt": "2026-12-24T11:17:44.630Z"
+      "publishedAt": "2026-12-24T11:47:41.886Z"
     },
     {
       "id": "v2ex:1266902",
@@ -353,7 +336,7 @@
       "metric": {
         "comments": 34
       },
-      "heat": 0.315,
+      "heat": 0.312,
       "publishedAt": "2026-12-23T03:37:32.000Z"
     },
     {
@@ -370,7 +353,7 @@
         "likes": 1720,
         "trend": 1449
       },
-      "heat": 0.295,
+      "heat": 0.288,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -385,10 +368,10 @@
       "link": "",
       "metric": {
         "stars": 851,
-        "total": 9233
+        "total": 9263
       },
       "heat": 0.283,
-      "publishedAt": "2026-12-24T11:17:44.630Z"
+      "publishedAt": "2026-12-24T11:47:41.886Z"
     },
     {
       "id": "hn:51025085",
@@ -404,7 +387,7 @@
         "up": 95,
         "comments": 92
       },
-      "heat": 0.281,
+      "heat": 0.275,
       "publishedAt": "2026-12-23T16:17:24.000Z"
     },
     {
@@ -421,7 +404,7 @@
         "up": 98,
         "comments": 90
       },
-      "heat": 0.28,
+      "heat": 0.274,
       "publishedAt": "2026-12-23T20:58:30.000Z"
     },
     {
@@ -438,7 +421,7 @@
         "up": 60,
         "comments": 97
       },
-      "heat": 0.256,
+      "heat": 0.25,
       "publishedAt": "2026-12-23T19:34:22.000Z"
     },
     {
@@ -455,8 +438,25 @@
         "up": 31,
         "comments": 1
       },
-      "heat": 0.252,
+      "heat": 0.246,
       "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.39766",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "titleZh": "WebsiteBench：评估 AI Agent 复刻网站的能力",
+      "why": "该基准测试考察 AI Agent 通过浏览器交互复刻全栈网站的自动化能力。",
+      "url": "https://huggingface.co/papers/2612.39766",
+      "link": "",
+      "metric": {
+        "up": 29,
+        "comments": 1
+      },
+      "heat": 0.23,
+      "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.38306",
@@ -472,24 +472,7 @@
         "up": 29,
         "comments": 1
       },
-      "heat": 0.236,
-      "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.39766",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-      "titleZh": "WebsiteBench：评估 AI Agent 复刻网站的能力",
-      "why": "该基准测试考察 AI Agent 通过浏览器交互复刻全栈网站的自动化能力。",
-      "url": "https://huggingface.co/papers/2612.39766",
-      "link": "",
-      "metric": {
-        "up": 28,
-        "comments": 1
-      },
-      "heat": 0.228,
+      "heat": 0.23,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -503,28 +486,11 @@
       "url": "https://news.ycombinator.com/item?id=51033607",
       "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
       "metric": {
-        "up": 117,
-        "comments": 48
+        "up": 121,
+        "comments": 50
       },
-      "heat": 0.215,
+      "heat": 0.218,
       "publishedAt": "2026-12-24T05:23:39.000Z"
-    },
-    {
-      "id": "github:fastrepl/anarlog",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "fastrepl/anarlog：Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "titleZh": "Anarlog：本地优先的开源 AI 会议记事本",
-      "why": "强调隐私保护，使用本地 SQLite 存储，替代在线 AI 笔记工具。",
-      "url": "https://github.com/fastrepl/anarlog",
-      "link": "",
-      "metric": {
-        "stars": 640,
-        "total": 13896
-      },
-      "heat": 0.213,
-      "publishedAt": "2026-12-24T11:17:44.630Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -538,10 +504,27 @@
       "link": "",
       "metric": {
         "likes": 4924,
-        "trend": 939
+        "trend": 934
       },
-      "heat": 0.191,
+      "heat": 0.185,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "github:google-gemini/demolab",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "google-gemini/demolab：Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "titleZh": "Google 官方开源 Gemini 演示案例的提示词与脚本",
+      "why": "谷歌公开了 Gemini 模型演示背后的技术细节、提示词技巧及脚本，方便开发者复现。",
+      "url": "https://github.com/google-gemini/demolab",
+      "link": "",
+      "metric": {
+        "stars": 550,
+        "total": 8925
+      },
+      "heat": 0.183,
+      "publishedAt": "2026-12-24T11:47:41.886Z"
     },
     {
       "id": "hf:paper:2612.36232",
@@ -557,25 +540,8 @@
         "up": 23,
         "comments": 1
       },
-      "heat": 0.187,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "github:google-gemini/demolab",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "google-gemini/demolab：Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "titleZh": "Google 官方开源 Gemini 演示案例的提示词与脚本",
-      "why": "谷歌公开了 Gemini 模型演示背后的技术细节、提示词技巧及脚本，方便开发者复现。",
-      "url": "https://github.com/google-gemini/demolab",
-      "link": "",
-      "metric": {
-        "stars": 550,
-        "total": 8905
-      },
       "heat": 0.183,
-      "publishedAt": "2026-12-24T11:17:44.630Z"
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hn:51023360",
@@ -588,28 +554,11 @@
       "url": "https://news.ycombinator.com/item?id=51023360",
       "link": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
       "metric": {
-        "up": 110,
+        "up": 114,
         "comments": 32
       },
       "heat": 0.175,
       "publishedAt": "2026-12-23T14:17:17.000Z"
-    },
-    {
-      "id": "github:earendil-works/pi",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "earendil-works/pi：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "titleZh": "Pi：集成了 LLM API 与代理循环的 AI 工具包",
-      "why": "提供统一的 LLM 接口与命令行终端交互，旨在简化 AI 代理开发流程。",
-      "url": "https://github.com/earendil-works/pi",
-      "link": "",
-      "metric": {
-        "stars": 526,
-        "total": 129162
-      },
-      "heat": 0.175,
-      "publishedAt": "2026-12-24T11:17:44.630Z"
     },
     {
       "id": "hf:paper:2612.39200",
@@ -625,7 +574,7 @@
         "up": 21,
         "comments": 1
       },
-      "heat": 0.171,
+      "heat": 0.167,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -642,7 +591,7 @@
         "up": 21,
         "comments": 2
       },
-      "heat": 0.171,
+      "heat": 0.167,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -656,28 +605,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11552,
-        "trend": 805
+        "likes": 11555,
+        "trend": 804
       },
-      "heat": 0.164,
+      "heat": 0.16,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 972,
-        "trend": 731
-      },
-      "heat": 0.149,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "v2ex:1267151",
@@ -692,8 +624,76 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.148,
+      "heat": 0.147,
       "publishedAt": "2026-12-24T01:50:58.000Z"
+    },
+    {
+      "id": "github:alibaba/open-code-review",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "alibaba/open-code-review：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "titleZh": "阿里开源智能代码审查工具 OpenCodeReview",
+      "why": "结合确定性管道与LLM Agent，提供精准代码审查及多语言规则支持。",
+      "url": "https://github.com/alibaba/open-code-review",
+      "link": "",
+      "metric": {
+        "stars": 440,
+        "total": 60628
+      },
+      "heat": 0.146,
+      "publishedAt": "2026-12-24T11:47:41.886Z"
+    },
+    {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 976,
+        "trend": 735
+      },
+      "heat": 0.146,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "github:earendil-works/pi",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "earendil-works/pi：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "titleZh": "Pi：集成了 LLM API 与代理循环的 AI 工具包",
+      "why": "提供统一的 LLM 接口与命令行终端交互，旨在简化 AI 代理开发流程。",
+      "url": "https://github.com/earendil-works/pi",
+      "link": "",
+      "metric": {
+        "stars": 424,
+        "total": 129172
+      },
+      "heat": 0.141,
+      "publishedAt": "2026-12-24T11:47:41.886Z"
+    },
+    {
+      "id": "github:anthropics/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "anthropics/skills：Public repository for Agent Skills",
+      "titleZh": "Anthropic 开源 AI Agent 技能库",
+      "why": "官方发布 AI Agent 常用技能集，旨在帮助开发者更高效地构建具备任务执行能力的智能体。",
+      "url": "https://github.com/anthropics/skills",
+      "link": "",
+      "metric": {
+        "stars": 417,
+        "total": 211512
+      },
+      "heat": 0.139,
+      "publishedAt": "2026-12-24T11:47:41.886Z"
     }
   ],
   "homeCount": 5
