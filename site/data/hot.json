@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T22:17:41.420Z",
+  "updatedAt": "2026-12-24T22:48:34.722Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 12
+      "count": 13
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51036170",
       "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "metric": {
-        "up": 1008,
-        "comments": 619
+        "up": 1021,
+        "comments": 627
       },
       "heat": 1,
       "publishedAt": "2026-12-24T11:33:09.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 3015,
-        "total": 210625
+        "total": 210653
       },
       "heat": 1,
-      "publishedAt": "2026-12-24T22:17:41.420Z"
+      "publishedAt": "2026-12-24T22:48:34.722Z"
     },
     {
       "id": "hf:paper:2612.39766",
@@ -114,10 +114,10 @@
       "link": "",
       "metric": {
         "stars": 1654,
-        "total": 12208
+        "total": 12224
       },
       "heat": 0.549,
-      "publishedAt": "2026-12-24T22:17:41.420Z"
+      "publishedAt": "2026-12-24T22:48:34.722Z"
     },
     {
       "id": "github:kalil0321/reverse-api-engineer",
@@ -131,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 1391,
-        "total": 9880
+        "total": 9906
       },
       "heat": 0.461,
-      "publishedAt": "2026-12-24T22:17:41.420Z"
+      "publishedAt": "2026-12-24T22:48:34.722Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 1267,
-        "total": 169888
+        "total": 169917
       },
       "heat": 0.42,
-      "publishedAt": "2026-12-24T22:17:41.420Z"
+      "publishedAt": "2026-12-24T22:48:34.722Z"
     },
     {
       "id": "github:pingdotgg/t3code",
@@ -165,10 +165,27 @@
       "link": "",
       "metric": {
         "stars": 1050,
-        "total": 110899
+        "total": 110917
       },
       "heat": 0.348,
-      "publishedAt": "2026-12-24T22:17:41.420Z"
+      "publishedAt": "2026-12-24T22:48:34.722Z"
+    },
+    {
+      "id": "hn:51042083",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "titleZh": "OpenAI Codex 不再支持通过代码创作音乐",
+      "why": "用户发现 Codex 拒绝生成 MIDI 或乐谱格式的原创音乐，引发关于版权保护的讨论。",
+      "url": "https://news.ycombinator.com/item?id=51042083",
+      "link": "https://github.com/openai/codex/issues/70477",
+      "metric": {
+        "up": 382,
+        "comments": 143
+      },
+      "heat": 0.294,
+      "publishedAt": "2026-12-24T20:02:13.000Z"
     },
     {
       "id": "v2ex:1266902",
@@ -204,23 +221,6 @@
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
-      "id": "hn:51042083",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "titleZh": "OpenAI Codex 不再支持通过代码创作音乐",
-      "why": "用户发现 Codex 拒绝生成 MIDI 或乐谱格式的原创音乐，引发关于版权保护的讨论。",
-      "url": "https://news.ycombinator.com/item?id=51042083",
-      "link": "https://github.com/openai/codex/issues/70477",
-      "metric": {
-        "up": 300,
-        "comments": 101
-      },
-      "heat": 0.224,
-      "publishedAt": "2026-12-24T20:02:13.000Z"
-    },
-    {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "src": "hf",
       "source": "Hugging Face",
@@ -231,10 +231,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2666,
-        "trend": 1641
+        "likes": 2668,
+        "trend": 1619
       },
-      "heat": 0.214,
+      "heat": 0.211,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -266,10 +266,10 @@
       "link": "",
       "metric": {
         "stars": 550,
-        "total": 9328
+        "total": 9340
       },
       "heat": 0.182,
-      "publishedAt": "2026-12-24T22:17:41.420Z"
+      "publishedAt": "2026-12-24T22:48:34.722Z"
     },
     {
       "id": "hn:51039208",
@@ -282,10 +282,10 @@
       "url": "https://news.ycombinator.com/item?id=51039208",
       "link": "",
       "metric": {
-        "up": 114,
+        "up": 118,
         "comments": 121
       },
-      "heat": 0.159,
+      "heat": 0.158,
       "publishedAt": "2026-12-24T15:58:39.000Z"
     },
     {
@@ -319,7 +319,7 @@
         "up": 198,
         "comments": 74
       },
-      "heat": 0.154,
+      "heat": 0.152,
       "publishedAt": "2026-12-24T05:23:39.000Z"
     },
     {
@@ -334,10 +334,10 @@
       "link": "",
       "metric": {
         "stars": 440,
-        "total": 60815
+        "total": 60819
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-24T22:17:41.420Z"
+      "publishedAt": "2026-12-24T22:48:34.722Z"
     },
     {
       "id": "github:earendil-works/pi",
@@ -351,10 +351,10 @@
       "link": "",
       "metric": {
         "stars": 424,
-        "total": 129368
+        "total": 129370
       },
       "heat": 0.141,
-      "publishedAt": "2026-12-24T22:17:41.420Z"
+      "publishedAt": "2026-12-24T22:48:34.722Z"
     },
     {
       "id": "github:anthropics/skills",
@@ -368,10 +368,10 @@
       "link": "",
       "metric": {
         "stars": 417,
-        "total": 211832
+        "total": 211843
       },
       "heat": 0.138,
-      "publishedAt": "2026-12-24T22:17:41.420Z"
+      "publishedAt": "2026-12-24T22:48:34.722Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -385,10 +385,10 @@
       "link": "",
       "metric": {
         "stars": 378,
-        "total": 14116
+        "total": 14130
       },
       "heat": 0.125,
-      "publishedAt": "2026-12-24T22:17:41.420Z"
+      "publishedAt": "2026-12-24T22:48:34.722Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -402,10 +402,10 @@
       "link": "",
       "metric": {
         "stars": 360,
-        "total": 16874
+        "total": 16886
       },
       "heat": 0.119,
-      "publishedAt": "2026-12-24T22:17:41.420Z"
+      "publishedAt": "2026-12-24T22:48:34.722Z"
     },
     {
       "id": "hf:paper:2612.39200",
@@ -435,8 +435,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4980,
-        "trend": 867
+        "likes": 4988,
+        "trend": 866
       },
       "heat": 0.113,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -452,8 +452,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11600,
-        "trend": 766
+        "likes": 11606,
+        "trend": 767
       },
       "heat": 0.1,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -469,7 +469,7 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1013,
+        "likes": 1016,
         "trend": 755
       },
       "heat": 0.098,
@@ -486,8 +486,8 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 761,
-        "trend": 680
+        "likes": 764,
+        "trend": 681
       },
       "heat": 0.089,
       "publishedAt": "2026-12-01T12:44:53.000Z"
@@ -521,10 +521,10 @@
       "link": "",
       "metric": {
         "stars": 265,
-        "total": 27403
+        "total": 27410
       },
       "heat": 0.088,
-      "publishedAt": "2026-12-24T22:17:41.420Z"
+      "publishedAt": "2026-12-24T22:48:34.722Z"
     },
     {
       "id": "v2ex:1267288",
@@ -571,7 +571,7 @@
       "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
       "metric": {
         "up": 95,
-        "comments": 40
+        "comments": 41
       },
       "heat": 0.078,
       "publishedAt": "2026-12-24T00:49:37.000Z"
@@ -603,10 +603,10 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 982,
-        "trend": 580
+        "likes": 985,
+        "trend": 576
       },
-      "heat": 0.076,
+      "heat": 0.075,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -654,10 +654,10 @@
       "link": "",
       "metric": {
         "stars": 146,
-        "total": 181061
+        "total": 181071
       },
       "heat": 0.048,
-      "publishedAt": "2026-12-24T22:17:41.420Z"
+      "publishedAt": "2026-12-24T22:48:34.722Z"
     },
     {
       "id": "github:pydantic/monty",
@@ -671,10 +671,10 @@
       "link": "",
       "metric": {
         "stars": 124,
-        "total": 9832
+        "total": 9837
       },
       "heat": 0.041,
-      "publishedAt": "2026-12-24T22:17:41.420Z"
+      "publishedAt": "2026-12-24T22:48:34.722Z"
     },
     {
       "id": "v2ex:1267221",
