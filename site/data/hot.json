@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:17:45.737Z",
+  "updatedAt": "2026-12-24T15:47:43.988Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -19,6 +19,23 @@
     }
   },
   "items": [
+    {
+      "id": "hn:51036170",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "titleZh": "黄仁勋：NVIDIA 将转型为前沿 AI 模型公司",
+      "why": "黄仁勋公开表示 NVIDIA 不仅卖硬件，也将深入参与前沿 AI 模型的开发。",
+      "url": "https://news.ycombinator.com/item?id=51036170",
+      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "metric": {
+        "up": 554,
+        "comments": 335
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-24T11:33:09.000Z"
+    },
     {
       "id": "v2ex:1267137",
       "src": "v2ex",
@@ -47,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 3007,
-        "total": 210117
+        "total": 210182
       },
       "heat": 1,
-      "publishedAt": "2026-12-24T15:17:45.737Z"
+      "publishedAt": "2026-12-24T15:47:43.988Z"
     },
     {
       "id": "hf:paper:2612.37536",
@@ -63,28 +80,11 @@
       "url": "https://huggingface.co/papers/2612.37536",
       "link": "",
       "metric": {
-        "up": 102,
-        "comments": 3
+        "up": 110,
+        "comments": 4
       },
       "heat": 1,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51036170",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "titleZh": "黄仁勋：NVIDIA 将转型为前沿 AI 模型公司",
-      "why": "黄仁勋公开表示 NVIDIA 不仅卖硬件，也将深入参与前沿 AI 模型的开发。",
-      "url": "https://news.ycombinator.com/item?id=51036170",
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "metric": {
-        "up": 490,
-        "comments": 302
-      },
-      "heat": 0.994,
-      "publishedAt": "2026-12-24T11:33:09.000Z"
     },
     {
       "id": "v2ex:1267256",
@@ -113,28 +113,11 @@
       "url": "https://news.ycombinator.com/item?id=51027707",
       "link": "",
       "metric": {
-        "up": 547,
-        "comments": 214
+        "up": 548,
+        "comments": 216
       },
-      "heat": 0.886,
+      "heat": 0.801,
       "publishedAt": "2026-12-23T19:26:21.000Z"
-    },
-    {
-      "id": "hn:51025030",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell HN: Anthropic doesn't need you forever",
-      "titleZh": "Anthropic限制模型预训练用途引发用户不满",
-      "why": "用户因Anthropic限制模型预训练用途感到不满，引发退订潮并转向竞品。",
-      "url": "https://news.ycombinator.com/item?id=51025030",
-      "link": "",
-      "metric": {
-        "up": 256,
-        "comments": 356
-      },
-      "heat": 0.879,
-      "publishedAt": "2026-12-23T16:13:27.000Z"
     },
     {
       "id": "hf:paper:2612.37079",
@@ -147,28 +130,28 @@
       "url": "https://huggingface.co/papers/2612.37079",
       "link": "",
       "metric": {
-        "up": 84,
+        "up": 88,
         "comments": 1
       },
-      "heat": 0.824,
+      "heat": 0.8,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
-      "id": "hn:51026332",
+      "id": "hn:51025030",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "titleZh": "HN AI 实验室舆情追踪工具上线",
-      "why": "该项目实时汇总 Hacker News 上对各 AI 实验室及模型的讨论与情绪倾向。",
-      "url": "https://news.ycombinator.com/item?id=51026332",
-      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "title": "Tell HN: Anthropic doesn't need you forever",
+      "titleZh": "Anthropic限制模型预训练用途引发用户不满",
+      "why": "用户因Anthropic限制模型预训练用途感到不满，引发退订潮并转向竞品。",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "link": "",
       "metric": {
-        "up": 468,
-        "comments": 217
+        "up": 257,
+        "comments": 357
       },
-      "heat": 0.819,
-      "publishedAt": "2026-12-23T17:46:50.000Z"
+      "heat": 0.793,
+      "publishedAt": "2026-12-23T16:13:27.000Z"
     },
     {
       "id": "hf:paper:2612.39766",
@@ -181,11 +164,28 @@
       "url": "https://huggingface.co/papers/2612.39766",
       "link": "",
       "metric": {
-        "up": 83,
+        "up": 84,
         "comments": 5
       },
-      "heat": 0.814,
+      "heat": 0.764,
       "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51026332",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "titleZh": "HN AI 实验室舆情追踪工具上线",
+      "why": "该项目实时汇总 Hacker News 上对各 AI 实验室及模型的讨论与情绪倾向。",
+      "url": "https://news.ycombinator.com/item?id=51026332",
+      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "metric": {
+        "up": 471,
+        "comments": 222
+      },
+      "heat": 0.748,
+      "publishedAt": "2026-12-23T17:46:50.000Z"
     },
     {
       "id": "github:nvidia/noca",
@@ -199,10 +199,10 @@
       "link": "",
       "metric": {
         "stars": 1654,
-        "total": 11896
+        "total": 11928
       },
       "heat": 0.55,
-      "publishedAt": "2026-12-24T15:17:45.737Z"
+      "publishedAt": "2026-12-24T15:47:43.988Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -215,10 +215,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2620,
-        "trend": 2242
+        "likes": 2622,
+        "trend": 2243
       },
-      "heat": 0.55,
+      "heat": 0.51,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -235,7 +235,7 @@
         "up": 51,
         "comments": 1
       },
-      "heat": 0.5,
+      "heat": 0.464,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -250,10 +250,27 @@
       "link": "",
       "metric": {
         "stars": 1267,
-        "total": 169416
+        "total": 169467
       },
       "heat": 0.421,
-      "publishedAt": "2026-12-24T15:17:45.737Z"
+      "publishedAt": "2026-12-24T15:47:43.988Z"
+    },
+    {
+      "id": "github:pingdotgg/t3code",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "pingdotgg/t3code：The best way to control Claude Code, Codex and more from any computer or phone",
+      "titleZh": "T3Code：跨设备控制 AI 编程助手的便捷方案",
+      "why": "为 Claude Code 和 Codex 等编程助手提供更流畅的跨设备操控体验，广受开发者关注。",
+      "url": "https://github.com/pingdotgg/t3code",
+      "link": "",
+      "metric": {
+        "stars": 1050,
+        "total": 110560
+      },
+      "heat": 0.349,
+      "publishedAt": "2026-12-24T15:47:43.988Z"
     },
     {
       "id": "hn:51027369",
@@ -269,7 +286,7 @@
         "up": 139,
         "comments": 139
       },
-      "heat": 0.379,
+      "heat": 0.341,
       "publishedAt": "2026-12-23T19:02:35.000Z"
     },
     {
@@ -286,25 +303,8 @@
         "likes": 1738,
         "trend": 1464
       },
-      "heat": 0.359,
+      "heat": 0.333,
       "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "github:pingdotgg/t3code",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "pingdotgg/t3code：The best way to control Claude Code, Codex and more from any computer or phone",
-      "titleZh": "T3Code：跨设备控制 AI 编程助手的便捷方案",
-      "why": "为 Claude Code 和 Codex 等编程助手提供更流畅的跨设备操控体验，广受开发者关注。",
-      "url": "https://github.com/pingdotgg/t3code",
-      "link": "",
-      "metric": {
-        "stars": 1050,
-        "total": 110531
-      },
-      "heat": 0.349,
-      "publishedAt": "2026-12-24T15:17:45.737Z"
     },
     {
       "id": "hn:51028083",
@@ -320,25 +320,8 @@
         "up": 197,
         "comments": 93
       },
-      "heat": 0.348,
+      "heat": 0.313,
       "publishedAt": "2026-12-23T19:56:25.000Z"
-    },
-    {
-      "id": "hf:paper:2612.37032",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-      "titleZh": "Touch-AoE：机器人手部操作的触觉与几何建模",
-      "why": "该论文提出一种整合触觉与几何信息的方法，旨在提升机器人对手部操作的学习能力。",
-      "url": "https://huggingface.co/papers/2612.37032",
-      "link": "",
-      "metric": {
-        "up": 31,
-        "comments": 1
-      },
-      "heat": 0.304,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "v2ex:1266902",
@@ -357,6 +340,40 @@
       "publishedAt": "2026-12-23T03:37:32.000Z"
     },
     {
+      "id": "github:kalil0321/reverse-api-engineer",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "kalil0321/reverse-api-engineer：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "titleZh": "Reverse API Engineer：将任意网站一键反向工程为 API 客户…",
+      "why": "工具能配合 Cursor 和 Claude Code 使用，将网页逻辑快速转化为类型化 API。",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "link": "",
+      "metric": {
+        "stars": 851,
+        "total": 9534
+      },
+      "heat": 0.283,
+      "publishedAt": "2026-12-24T15:47:43.988Z"
+    },
+    {
+      "id": "hf:paper:2612.37032",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+      "titleZh": "Touch-AoE：机器人手部操作的触觉与几何建模",
+      "why": "该论文提出一种整合触觉与几何信息的方法，旨在提升机器人对手部操作的学习能力。",
+      "url": "https://huggingface.co/papers/2612.37032",
+      "link": "",
+      "metric": {
+        "up": 31,
+        "comments": 1
+      },
+      "heat": 0.282,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
       "id": "hf:paper:2612.38306",
       "src": "hf",
       "source": "Hugging Face",
@@ -370,25 +387,8 @@
         "up": 30,
         "comments": 1
       },
-      "heat": 0.294,
+      "heat": 0.273,
       "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "id": "github:kalil0321/reverse-api-engineer",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "kalil0321/reverse-api-engineer：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "titleZh": "Reverse API Engineer：将任意网站一键反向工程为 API 客户…",
-      "why": "工具能配合 Cursor 和 Claude Code 使用，将网页逻辑快速转化为类型化 API。",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "link": "",
-      "metric": {
-        "stars": 851,
-        "total": 9501
-      },
-      "heat": 0.283,
-      "publishedAt": "2026-12-24T15:17:45.737Z"
     },
     {
       "id": "hn:51033607",
@@ -401,10 +401,10 @@
       "url": "https://news.ycombinator.com/item?id=51033607",
       "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
       "metric": {
-        "up": 165,
-        "comments": 63
+        "up": 170,
+        "comments": 65
       },
-      "heat": 0.264,
+      "heat": 0.245,
       "publishedAt": "2026-12-24T05:23:39.000Z"
     },
     {
@@ -421,7 +421,7 @@
         "up": 99,
         "comments": 92
       },
-      "heat": 0.257,
+      "heat": 0.231,
       "publishedAt": "2026-12-23T20:58:30.000Z"
     },
     {
@@ -438,25 +438,8 @@
         "up": 96,
         "comments": 92
       },
-      "heat": 0.254,
+      "heat": 0.229,
       "publishedAt": "2026-12-23T16:17:24.000Z"
-    },
-    {
-      "id": "hn:51027798",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
-      "titleZh": "二手显卡市场火爆，AI 算力需求见顶了吗？",
-      "why": "网友探讨二手 GPU 市场的反常现象，质疑 AI 算力需求是否正在放缓。",
-      "url": "https://news.ycombinator.com/item?id=51027798",
-      "link": "https://gpumart.com/listings",
-      "metric": {
-        "up": 60,
-        "comments": 97
-      },
-      "heat": 0.231,
-      "publishedAt": "2026-12-23T19:34:22.000Z"
     },
     {
       "id": "hf:paper:2612.36232",
@@ -472,8 +455,25 @@
         "up": 23,
         "comments": 1
       },
-      "heat": 0.225,
+      "heat": 0.209,
       "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51027798",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "titleZh": "二手显卡市场火爆，AI 算力需求见顶了吗？",
+      "why": "网友探讨二手 GPU 市场的反常现象，质疑 AI 算力需求是否正在放缓。",
+      "url": "https://news.ycombinator.com/item?id=51027798",
+      "link": "https://gpumart.com/listings",
+      "metric": {
+        "up": 60,
+        "comments": 97
+      },
+      "heat": 0.208,
+      "publishedAt": "2026-12-23T19:34:22.000Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -486,10 +486,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4934,
-        "trend": 910
+        "likes": 4937,
+        "trend": 909
       },
-      "heat": 0.223,
+      "heat": 0.207,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -506,25 +506,8 @@
         "up": 22,
         "comments": 1
       },
-      "heat": 0.216,
+      "heat": 0.2,
       "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
-      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 11555,
-        "trend": 791
-      },
-      "heat": 0.194,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "github:google-gemini/demolab",
@@ -538,10 +521,27 @@
       "link": "",
       "metric": {
         "stars": 550,
-        "total": 9097
+        "total": 9123
       },
       "heat": 0.183,
-      "publishedAt": "2026-12-24T15:17:45.737Z"
+      "publishedAt": "2026-12-24T15:47:43.988Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
+      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 11559,
+        "trend": 791
+      },
+      "heat": 0.18,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -554,10 +554,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 984,
-        "trend": 741
+        "likes": 987,
+        "trend": 744
       },
-      "heat": 0.182,
+      "heat": 0.169,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -574,25 +574,8 @@
         "likes": 943,
         "trend": 685
       },
-      "heat": 0.168,
+      "heat": 0.156,
       "publishedAt": "2026-12-16T13:27:53.000Z"
-    },
-    {
-      "id": "hn:51031390",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
-      "titleZh": "Nvidia发布Nemotron Dory2.0 4B小模型",
-      "why": "网友讨论该4B小模型在评测中展现出可与Gemma 26B等大型模型媲美的性能。",
-      "url": "https://news.ycombinator.com/item?id=51031390",
-      "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-      "metric": {
-        "up": 94,
-        "comments": 37
-      },
-      "heat": 0.153,
-      "publishedAt": "2026-12-24T00:49:37.000Z"
     },
     {
       "id": "github:alibaba/open-code-review",
@@ -606,10 +589,10 @@
       "link": "",
       "metric": {
         "stars": 440,
-        "total": 60683
+        "total": 60697
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-24T15:17:45.737Z"
+      "publishedAt": "2026-12-24T15:47:43.988Z"
     },
     {
       "id": "github:earendil-works/pi",
@@ -623,10 +606,27 @@
       "link": "",
       "metric": {
         "stars": 424,
-        "total": 129244
+        "total": 129253
       },
       "heat": 0.141,
-      "publishedAt": "2026-12-24T15:17:45.737Z"
+      "publishedAt": "2026-12-24T15:47:43.988Z"
+    },
+    {
+      "id": "hn:51031390",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+      "titleZh": "Nvidia发布Nemotron Dory2.0 4B小模型",
+      "why": "网友讨论该4B小模型在评测中展现出可与Gemma 26B等大型模型媲美的性能。",
+      "url": "https://news.ycombinator.com/item?id=51031390",
+      "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "metric": {
+        "up": 94,
+        "comments": 38
+      },
+      "heat": 0.139,
+      "publishedAt": "2026-12-24T00:49:37.000Z"
     },
     {
       "id": "github:anthropics/skills",
@@ -640,27 +640,10 @@
       "link": "",
       "metric": {
         "stars": 417,
-        "total": 211617
+        "total": 211637
       },
       "heat": 0.139,
-      "publishedAt": "2026-12-24T15:17:45.737Z"
-    },
-    {
-      "id": "hn:51025904",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Inference engineering for decision models",
-      "titleZh": "决策模型的推理工程探讨",
-      "why": "开发者们在讨论如何针对决策模型进行推理工程优化，以提升模型在复杂任务中的表现。",
-      "url": "https://news.ycombinator.com/item?id=51025904",
-      "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-      "metric": {
-        "up": 112,
-        "comments": 14
-      },
-      "heat": 0.127,
-      "publishedAt": "2026-12-23T17:15:15.000Z"
+      "publishedAt": "2026-12-24T15:47:43.988Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -674,10 +657,10 @@
       "link": "",
       "metric": {
         "stars": 378,
-        "total": 13980
+        "total": 13993
       },
       "heat": 0.126,
-      "publishedAt": "2026-12-24T15:17:45.737Z"
+      "publishedAt": "2026-12-24T15:47:43.988Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -691,10 +674,27 @@
       "link": "",
       "metric": {
         "stars": 360,
-        "total": 16648
+        "total": 16677
       },
       "heat": 0.12,
-      "publishedAt": "2026-12-24T15:17:45.737Z"
+      "publishedAt": "2026-12-24T15:47:43.988Z"
+    },
+    {
+      "id": "hn:51025904",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Inference engineering for decision models",
+      "titleZh": "决策模型的推理工程探讨",
+      "why": "开发者们在讨论如何针对决策模型进行推理工程优化，以提升模型在复杂任务中的表现。",
+      "url": "https://news.ycombinator.com/item?id=51025904",
+      "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "metric": {
+        "up": 112,
+        "comments": 15
+      },
+      "heat": 0.116,
+      "publishedAt": "2026-12-23T17:15:15.000Z"
     }
   ],
   "homeCount": 5
