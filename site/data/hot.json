@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-24T02:17:44.336Z",
+  "updatedAt": "2026-12-24T02:47:42.926Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 30
+      "count": 32
     },
     "v2ex": {
       "ok": true,
-      "count": 26
+      "count": 27
     },
     "github": {
       "ok": true,
@@ -30,11 +30,61 @@
       "url": "https://news.ycombinator.com/item?id=51019938",
       "link": "",
       "metric": {
-        "up": 1585,
+        "up": 1586,
         "comments": 711
       },
       "heat": 1,
       "publishedAt": "2026-12-23T08:07:08.000Z"
+    },
+    {
+      "id": "v2ex:1267137",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "6.3Astra 你们都用哪个推理档位？",
+      "titleZh": "Gemini 1.5 Astra 模型推理额度消耗探讨",
+      "why": "网友分享使用 Gemini 1.5 Astra 不同推理档位的额度消耗心得。",
+      "url": "https://www.v2ex.com/t/1267137",
+      "link": "",
+      "metric": {
+        "comments": 43
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-24T01:19:53.000Z"
+    },
+    {
+      "id": "github:nvidia/noca",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NVIDIA/NOCA：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "titleZh": "NVIDIA 发布 NOCA：可操控桌面与终端的 AI 智能体",
+      "why": "NVIDIA 推出的开源计算机代理，旨在通过 CLI 实现桌面与浏览器的自动化工作流。",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "link": "",
+      "metric": {
+        "stars": 2957,
+        "total": 11271
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-24T02:47:42.926Z"
+    },
+    {
+      "id": "hf:paper:2612.36899",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "titleZh": "WorkX：兼顾隐私与成本的本地化桌面AI助手",
+      "why": "研究者提出一种结合本地与云端模型的AI助手方案，旨在解决桌面自动化中的隐私保护与运行成本问题。",
+      "url": "https://huggingface.co/papers/2612.36899",
+      "link": "",
+      "metric": {
+        "up": 97,
+        "comments": 2
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "v2ex:1266902",
@@ -49,42 +99,8 @@
       "metric": {
         "comments": 32
       },
-      "heat": 1,
+      "heat": 0.744,
       "publishedAt": "2026-12-23T03:37:32.000Z"
-    },
-    {
-      "id": "github:nvidia/noca",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NVIDIA/NOCA：NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "titleZh": "NVIDIA 发布 NOCA：可操控桌面与终端的 AI 智能体",
-      "why": "NVIDIA 推出的开源计算机代理，旨在通过 CLI 实现桌面与浏览器的自动化工作流。",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "link": "",
-      "metric": {
-        "stars": 2957,
-        "total": 11245
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-24T02:17:44.336Z"
-    },
-    {
-      "id": "hf:paper:2612.36899",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-      "titleZh": "WorkX：兼顾隐私与成本的本地化桌面AI助手",
-      "why": "研究者提出一种结合本地与云端模型的AI助手方案，旨在解决桌面自动化中的隐私保护与运行成本问题。",
-      "url": "https://huggingface.co/papers/2612.36899",
-      "link": "",
-      "metric": {
-        "up": 95,
-        "comments": 2
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "v2ex:1266583",
@@ -99,24 +115,8 @@
       "metric": {
         "comments": 27
       },
-      "heat": 0.844,
+      "heat": 0.628,
       "publishedAt": "2026-12-22T03:44:40.000Z"
-    },
-    {
-      "id": "v2ex:1267137",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "6.3Astra 你们都用哪个推理档位？",
-      "titleZh": "Gemini 1.5 Astra 模型推理额度消耗探讨",
-      "why": "网友分享使用 Gemini 1.5 Astra 不同推理档位的额度消耗心得。",
-      "url": "https://www.v2ex.com/t/1267137",
-      "link": "",
-      "metric": {
-        "comments": 26
-      },
-      "heat": 0.813,
-      "publishedAt": "2026-12-24T01:19:53.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -129,27 +129,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2548,
-        "trend": 2192
+        "likes": 2552,
+        "trend": 2193
       },
-      "heat": 0.577,
+      "heat": 0.565,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "v2ex:1266708",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "只要涉及安全问题 codex 就躺平不干活了！",
-      "titleZh": "吐槽 AI 在处理安全相关问题时拒绝回复",
-      "why": "用户反馈编程辅助 AI 在触及安全合规问题时常无法正常工作，引起社区讨论。",
-      "url": "https://www.v2ex.com/t/1266708",
-      "link": "",
-      "metric": {
-        "comments": 16
-      },
-      "heat": 0.5,
-      "publishedAt": "2026-12-22T09:01:21.000Z"
     },
     {
       "id": "v2ex:1267144",
@@ -162,9 +146,9 @@
       "url": "https://www.v2ex.com/t/1267144",
       "link": "",
       "metric": {
-        "comments": 15
+        "comments": 20
       },
-      "heat": 0.469,
+      "heat": 0.465,
       "publishedAt": "2026-12-24T01:36:14.000Z"
     },
     {
@@ -178,27 +162,11 @@
       "url": "https://news.ycombinator.com/item?id=51020354",
       "link": "",
       "metric": {
-        "up": 516,
-        "comments": 418
+        "up": 517,
+        "comments": 419
       },
       "heat": 0.45,
       "publishedAt": "2026-12-23T08:57:45.000Z"
-    },
-    {
-      "id": "v2ex:1266703",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "99 刀的 pro 年付被退款了啊",
-      "titleZh": "AI订阅服务遭遇大面积强制退款",
-      "why": "用户反馈购买的AI Pro年付会员被无故退款，引发社区对平台订阅稳定性讨论。",
-      "url": "https://www.v2ex.com/t/1266703",
-      "link": "",
-      "metric": {
-        "comments": 14
-      },
-      "heat": 0.438,
-      "publishedAt": "2026-12-22T08:56:59.000Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -212,10 +180,10 @@
       "link": "",
       "metric": {
         "stars": 1249,
-        "total": 168620
+        "total": 168647
       },
       "heat": 0.422,
-      "publishedAt": "2026-12-24T02:17:44.336Z"
+      "publishedAt": "2026-12-24T02:47:42.926Z"
     },
     {
       "id": "hf:paper:2612.37744",
@@ -231,24 +199,24 @@
         "up": 39,
         "comments": 2
       },
-      "heat": 0.411,
+      "heat": 0.402,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
-      "id": "v2ex:1267095",
+      "id": "v2ex:1266708",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "求推荐靠谱的 AI 中转站",
-      "titleZh": "求推荐靠谱的 AI 模型 API 中转站",
-      "why": "网友交流寻找高性价比、模型全且不降智的 API 中转服务使用体验。",
-      "url": "https://www.v2ex.com/t/1267095",
+      "title": "只要涉及安全问题 codex 就躺平不干活了！",
+      "titleZh": "吐槽 AI 在处理安全相关问题时拒绝回复",
+      "why": "用户反馈编程辅助 AI 在触及安全合规问题时常无法正常工作，引起社区讨论。",
+      "url": "https://www.v2ex.com/t/1266708",
       "link": "",
       "metric": {
-        "comments": 13
+        "comments": 16
       },
-      "heat": 0.406,
-      "publishedAt": "2026-12-23T14:17:35.000Z"
+      "heat": 0.372,
+      "publishedAt": "2026-12-22T09:01:21.000Z"
     },
     {
       "id": "hf:paper:2612.36998",
@@ -264,7 +232,7 @@
         "up": 36,
         "comments": 2
       },
-      "heat": 0.379,
+      "heat": 0.371,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -278,11 +246,43 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1659,
-        "trend": 1401
+        "likes": 1664,
+        "trend": 1403
       },
-      "heat": 0.369,
+      "heat": 0.362,
       "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
+      "id": "v2ex:1267095",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "求推荐靠谱的 AI 中转站",
+      "titleZh": "求推荐靠谱的 AI 模型 API 中转站",
+      "why": "网友交流寻找高性价比、模型全且不降智的 API 中转服务使用体验。",
+      "url": "https://www.v2ex.com/t/1267095",
+      "link": "",
+      "metric": {
+        "comments": 14
+      },
+      "heat": 0.326,
+      "publishedAt": "2026-12-23T14:17:35.000Z"
+    },
+    {
+      "id": "v2ex:1266703",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "99 刀的 pro 年付被退款了啊",
+      "titleZh": "AI订阅服务遭遇大面积强制退款",
+      "why": "用户反馈购买的AI Pro年付会员被无故退款，引发社区对平台订阅稳定性讨论。",
+      "url": "https://www.v2ex.com/t/1266703",
+      "link": "",
+      "metric": {
+        "comments": 14
+      },
+      "heat": 0.326,
+      "publishedAt": "2026-12-22T08:56:59.000Z"
     },
     {
       "id": "hn:51022703",
@@ -302,6 +302,23 @@
       "publishedAt": "2026-12-23T13:19:20.000Z"
     },
     {
+      "id": "hn:51025030",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell HN: Anthropic doesn't need you forever",
+      "titleZh": "Anthropic限制模型预训练用途引发用户不满",
+      "why": "用户因Anthropic限制模型预训练用途感到不满，引发退订潮并转向竞品。",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "link": "",
+      "metric": {
+        "up": 247,
+        "comments": 326
+      },
+      "heat": 0.299,
+      "publishedAt": "2026-12-23T16:13:27.000Z"
+    },
+    {
       "id": "hf:paper:2612.37602",
       "src": "hf",
       "source": "Hugging Face",
@@ -315,25 +332,8 @@
         "up": 29,
         "comments": 2
       },
-      "heat": 0.305,
+      "heat": 0.299,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51025030",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell HN: Anthropic doesn't need you forever",
-      "titleZh": "Anthropic限制模型预训练用途引发用户不满",
-      "why": "用户因Anthropic限制模型预训练用途感到不满，引发退订潮并转向竞品。",
-      "url": "https://news.ycombinator.com/item?id=51025030",
-      "link": "",
-      "metric": {
-        "up": 246,
-        "comments": 325
-      },
-      "heat": 0.298,
-      "publishedAt": "2026-12-23T16:13:27.000Z"
     },
     {
       "id": "github:kalil0321/reverse-api-engineer",
@@ -347,10 +347,26 @@
       "link": "",
       "metric": {
         "stars": 851,
-        "total": 8693
+        "total": 8729
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-24T02:17:44.336Z"
+      "publishedAt": "2026-12-24T02:47:42.926Z"
+    },
+    {
+      "id": "v2ex:1267151",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "gemini 和 gpt 哪个额度多？",
+      "titleZh": "Gemini Pro 与 ChatGPT Plus 使用体验对比",
+      "why": "用户讨论两款主流AI工具在日常使用中的额度耐用性与体感差异。",
+      "url": "https://www.v2ex.com/t/1267151",
+      "link": "",
+      "metric": {
+        "comments": 12
+      },
+      "heat": 0.279,
+      "publishedAt": "2026-12-24T01:50:58.000Z"
     },
     {
       "id": "hf:paper:2612.36271",
@@ -366,8 +382,25 @@
         "up": 27,
         "comments": 2
       },
-      "heat": 0.284,
+      "heat": 0.278,
       "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51027707",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "titleZh": "网友实测OpenAI模型变笨，即使开启Daybreak功能也拒绝执行任务",
+      "why": "开发者反馈OpenAI模型在处理简单加密任务时表现下滑，引发关于模型“变笨”的广泛讨论。",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "link": "",
+      "metric": {
+        "up": 459,
+        "comments": 182
+      },
+      "heat": 0.274,
+      "publishedAt": "2026-12-23T19:26:21.000Z"
     },
     {
       "id": "hn:51019176",
@@ -397,28 +430,11 @@
       "url": "https://news.ycombinator.com/item?id=51022760",
       "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
       "metric": {
-        "up": 184,
-        "comments": 307
+        "up": 185,
+        "comments": 312
       },
-      "heat": 0.265,
+      "heat": 0.269,
       "publishedAt": "2026-12-23T13:24:42.000Z"
-    },
-    {
-      "id": "hn:51027707",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "titleZh": "网友实测OpenAI模型变笨，即使开启Daybreak功能也拒绝执行任务",
-      "why": "开发者反馈OpenAI模型在处理简单加密任务时表现下滑，引发关于模型“变笨”的广泛讨论。",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "link": "",
-      "metric": {
-        "up": 435,
-        "comments": 180
-      },
-      "heat": 0.264,
-      "publishedAt": "2026-12-23T19:26:21.000Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -431,27 +447,11 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4868,
-        "trend": 987
+        "likes": 4873,
+        "trend": 986
       },
-      "heat": 0.26,
+      "heat": 0.254,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "v2ex:1267151",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "gemini 和 gpt 哪个额度多？",
-      "titleZh": "Gemini Pro 与 ChatGPT Plus 使用体验对比",
-      "why": "用户讨论两款主流AI工具在日常使用中的额度耐用性与体感差异。",
-      "url": "https://www.v2ex.com/t/1267151",
-      "link": "",
-      "metric": {
-        "comments": 8
-      },
-      "heat": 0.25,
-      "publishedAt": "2026-12-24T01:50:58.000Z"
     },
     {
       "id": "hn:51026332",
@@ -464,10 +464,10 @@
       "url": "https://news.ycombinator.com/item?id=51026332",
       "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "metric": {
-        "up": 351,
-        "comments": 168
+        "up": 357,
+        "comments": 170
       },
-      "heat": 0.228,
+      "heat": 0.232,
       "publishedAt": "2026-12-23T17:46:50.000Z"
     },
     {
@@ -484,7 +484,7 @@
         "up": 21,
         "comments": 2
       },
-      "heat": 0.221,
+      "heat": 0.216,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -498,10 +498,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11477,
-        "trend": 823
+        "likes": 11479,
+        "trend": 822
       },
-      "heat": 0.217,
+      "heat": 0.212,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -518,7 +518,7 @@
         "up": 20,
         "comments": 2
       },
-      "heat": 0.211,
+      "heat": 0.206,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -532,27 +532,11 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 937,
+        "likes": 943,
         "trend": 718
       },
-      "heat": 0.189,
+      "heat": 0.185,
       "publishedAt": "2026-12-18T05:31:50.000Z"
-    },
-    {
-      "id": "v2ex:1266982",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 解封号",
-      "titleZh": "Claude 账号封禁与使用稳定性探讨",
-      "why": "用户讨论账号解封后的权重表现及订阅 Claude Pro 的长期稳定性。",
-      "url": "https://www.v2ex.com/t/1266982",
-      "link": "",
-      "metric": {
-        "comments": 6
-      },
-      "heat": 0.188,
-      "publishedAt": "2026-12-23T07:29:56.000Z"
     },
     {
       "id": "hn:51019266",
@@ -565,28 +549,11 @@
       "url": "https://news.ycombinator.com/item?id=51019266",
       "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "metric": {
-        "up": 206,
+        "up": 207,
         "comments": 171
       },
-      "heat": 0.182,
+      "heat": 0.183,
       "publishedAt": "2026-12-23T06:40:37.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Flash-422B-A24B…",
-      "why": "作为 Hugging Face 热门多模态模型，其超大规模参数引发社区广泛关注与讨论。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 929,
-        "trend": 680
-      },
-      "heat": 0.179,
-      "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
       "id": "github:earendil-works/pi",
@@ -600,10 +567,27 @@
       "link": "",
       "metric": {
         "stars": 526,
-        "total": 129003
+        "total": 129015
       },
       "heat": 0.178,
-      "publishedAt": "2026-12-24T02:17:44.336Z"
+      "publishedAt": "2026-12-24T02:47:42.926Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Flash-422B-A24B…",
+      "why": "作为 Hugging Face 热门多模态模型，其超大规模参数引发社区广泛关注与讨论。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 930,
+        "trend": 680
+      },
+      "heat": 0.175,
+      "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
       "id": "hf:paper:2612.37522",
@@ -619,25 +603,8 @@
         "up": 16,
         "comments": 2
       },
-      "heat": 0.168,
+      "heat": 0.165,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:apple/FLiTo",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "apple/FLiTo（image-to-3d）",
-      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
-      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
-      "url": "https://huggingface.co/apple/FLiTo",
-      "link": "",
-      "metric": {
-        "likes": 945,
-        "trend": 624
-      },
-      "heat": 0.164,
-      "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
       "id": "hn:51022963",
@@ -650,43 +617,77 @@
       "url": "https://news.ycombinator.com/item?id=51022963",
       "link": "https://github.com/erfanzar/inferrex",
       "metric": {
-        "up": 308,
-        "comments": 90
+        "up": 310,
+        "comments": 91
       },
-      "heat": 0.162,
+      "heat": 0.164,
       "publishedAt": "2026-12-23T13:43:24.000Z"
     },
     {
-      "id": "v2ex:1266746",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "codex 漏洞安全开发",
-      "titleZh": "Codex 在安全开发场景下的防御机制过于敏感",
-      "why": "用户反馈使用Codex进行安全开发时，因安全策略导致合规指令频繁被拒绝。",
-      "url": "https://www.v2ex.com/t/1266746",
+      "id": "hf:model:apple/FLiTo",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "apple/FLiTo（image-to-3d）",
+      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
+      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
+      "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "comments": 5
+        "likes": 950,
+        "trend": 625
       },
-      "heat": 0.156,
-      "publishedAt": "2026-12-22T11:57:17.000Z"
+      "heat": 0.161,
+      "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
-      "id": "v2ex:1266799",
+      "id": "hn:51021542",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "titleZh": "社区热议：DeepSeek-V3 推理评估工具的使用体验如何？",
+      "why": "网友发起讨论，征集 DeepSeek-V3 推理评估框架在实际开发中的表现与反馈。",
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "link": "",
+      "metric": {
+        "up": 201,
+        "comments": 121
+      },
+      "heat": 0.147,
+      "publishedAt": "2026-12-23T11:29:39.000Z"
+    },
+    {
+      "id": "v2ex:1267148",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "\"I can't give you that tokenizer. \"\r\n-- Claude 变为赛博智子被实锤了，连最基础的分词器都不写了",
-      "titleZh": "Claude 拒绝提供分词器引发争议",
-      "why": "用户讨论 Claude 拒绝提供分词器请求的截图，引发关于 AI 封闭性的讨论。",
-      "url": "https://www.v2ex.com/t/1266799",
+      "title": "codex desktop 这几天一直提示有更新",
+      "titleZh": "Codex Desktop 频繁提示更新引发用户讨论",
+      "why": "用户反馈该工具更新频率过高，且强制更新机制影响了查看用量功能。",
+      "url": "https://www.v2ex.com/t/1267148",
       "link": "",
       "metric": {
-        "comments": 5
+        "comments": 6
       },
-      "heat": 0.156,
-      "publishedAt": "2026-12-22T16:53:35.000Z"
+      "heat": 0.14,
+      "publishedAt": "2026-12-24T01:43:35.000Z"
+    },
+    {
+      "id": "v2ex:1267119",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude 圣诞特效",
+      "titleZh": "Claude 网页版上线圣诞节雪花特效",
+      "why": "Claude 在节日期间推出的交互式飘雪效果引发用户在社区分享讨论。",
+      "url": "https://www.v2ex.com/t/1267119",
+      "link": "",
+      "metric": {
+        "comments": 6
+      },
+      "heat": 0.14,
+      "publishedAt": "2026-12-23T18:30:44.000Z"
     }
   ],
   "homeCount": 5
