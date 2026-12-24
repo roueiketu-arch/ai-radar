@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:17:46.826Z",
+  "updatedAt": "2026-12-24T05:47:56.337Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 26
+      "count": 27
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51019938",
       "link": "",
       "metric": {
-        "up": 1593,
-        "comments": 713
+        "up": 1595,
+        "comments": 720
       },
       "heat": 1,
       "publishedAt": "2026-12-23T08:07:08.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1267137",
       "link": "",
       "metric": {
-        "comments": 68
+        "comments": 73
       },
       "heat": 1,
       "publishedAt": "2026-12-24T01:19:53.000Z"
@@ -64,27 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2957,
-        "total": 11387
+        "total": 11402
       },
       "heat": 1,
-      "publishedAt": "2026-12-24T05:17:46.826Z"
-    },
-    {
-      "id": "hf:paper:2612.36899",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-      "titleZh": "WorkX：兼顾隐私与成本的本地化桌面AI助手",
-      "why": "研究者提出一种结合本地与云端模型的AI助手方案，旨在解决桌面自动化中的隐私保护与运行成本问题。",
-      "url": "https://huggingface.co/papers/2612.36899",
-      "link": "",
-      "metric": {
-        "up": 97,
-        "comments": 2
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
+      "publishedAt": "2026-12-24T05:47:56.337Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -97,10 +80,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2567,
-        "trend": 2201
+        "likes": 2569,
+        "trend": 2202
       },
-      "heat": 0.567,
+      "heat": 1,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -114,78 +97,11 @@
       "url": "https://huggingface.co/papers/2612.37536",
       "link": "",
       "metric": {
-        "up": 48,
+        "up": 55,
         "comments": 3
       },
-      "heat": 0.495,
+      "heat": 0.999,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51020354",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "titleZh": "AI 成为操作系统：安全机制会导向反乌托邦吗？",
-      "why": "网友探讨 AI 是否将全面取代传统应用界面，并对未来 AI 安全监管引发的社会后果提出质疑。",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "link": "",
-      "metric": {
-        "up": 520,
-        "comments": 424
-      },
-      "heat": 0.453,
-      "publishedAt": "2026-12-23T08:57:45.000Z"
-    },
-    {
-      "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "titleZh": "UI/UX Pro Max Skill：赋能 AI 进行专业化 UI 设计",
-      "why": "该 AI 技能库提供设计智能，帮助开发者在多平台构建专业的 UI/UX 界面。",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "link": "",
-      "metric": {
-        "stars": 1249,
-        "total": 168784
-      },
-      "heat": 0.422,
-      "publishedAt": "2026-12-24T05:17:46.826Z"
-    },
-    {
-      "id": "hf:paper:2612.37744",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-      "titleZh": "Nested-MoE：无需重新训练即可适配不同内存需求的 MoE 模型",
-      "why": "研究提出一种新架构，允许单个 MoE 模型在不同内存限制下灵活运行，无需为每个场景单独训练。",
-      "url": "https://huggingface.co/papers/2612.37744",
-      "link": "",
-      "metric": {
-        "up": 40,
-        "comments": 2
-      },
-      "heat": 0.412,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1266902",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 用不完了",
-      "titleZh": "Claude 3.5 Sonnet 用量倍增后的用户反馈",
-      "why": "Claude 提升了对话额度，用户表示即使高强度使用也难以消耗完毕。",
-      "url": "https://www.v2ex.com/t/1266902",
-      "link": "",
-      "metric": {
-        "comments": 34
-      },
-      "heat": 0.41,
-      "publishedAt": "2026-12-23T03:37:32.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -198,79 +114,11 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1688,
+        "likes": 1689,
         "trend": 1418
       },
-      "heat": 0.365,
+      "heat": 0.644,
       "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hn:51022703",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "titleZh": "Claude 3.5 Sonnet 的 JSON 输出稳定性遭到用户质疑",
-      "why": "用户反馈新版 API 在生成 JSON 时不再保证格式准确，且失败仍会扣费。",
-      "url": "https://news.ycombinator.com/item?id=51022703",
-      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "metric": {
-        "up": 573,
-        "comments": 185
-      },
-      "heat": 0.312,
-      "publishedAt": "2026-12-23T13:19:20.000Z"
-    },
-    {
-      "id": "hn:51025030",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell HN: Anthropic doesn't need you forever",
-      "titleZh": "Anthropic限制模型预训练用途引发用户不满",
-      "why": "用户因Anthropic限制模型预训练用途感到不满，引发退订潮并转向竞品。",
-      "url": "https://news.ycombinator.com/item?id=51025030",
-      "link": "",
-      "metric": {
-        "up": 249,
-        "comments": 339
-      },
-      "heat": 0.307,
-      "publishedAt": "2026-12-23T16:13:27.000Z"
-    },
-    {
-      "id": "hn:51027707",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "titleZh": "网友实测OpenAI模型变笨，即使开启Daybreak功能也拒绝执行任务",
-      "why": "开发者反馈OpenAI模型在处理简单加密任务时表现下滑，引发关于模型“变笨”的广泛讨论。",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "link": "",
-      "metric": {
-        "up": 511,
-        "comments": 201
-      },
-      "heat": 0.302,
-      "publishedAt": "2026-12-23T19:26:21.000Z"
-    },
-    {
-      "id": "github:kalil0321/reverse-api-engineer",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "kalil0321/reverse-api-engineer：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "titleZh": "Reverse API Engineer：将任意网站一键反向工程为 API 客户…",
-      "why": "工具能配合 Cursor 和 Claude Code 使用，将网页逻辑快速转化为类型化 API。",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "link": "",
-      "metric": {
-        "stars": 851,
-        "total": 8874
-      },
-      "heat": 0.288,
-      "publishedAt": "2026-12-24T05:17:46.826Z"
     },
     {
       "id": "hf:paper:2612.36271",
@@ -286,42 +134,25 @@
         "up": 27,
         "comments": 2
       },
-      "heat": 0.278,
+      "heat": 0.49,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
-      "id": "hn:51019176",
+      "id": "hn:51020354",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Moonshot Kimi 3.2 Flash",
-      "titleZh": "Moonshot AI 发布 Kimi 3.2 Flash 模型",
-      "why": "Moonshot AI 推出新款轻量化大模型，在推理速度和效率方面引发开发者讨论。",
-      "url": "https://news.ycombinator.com/item?id=51019176",
-      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "titleZh": "AI 成为操作系统：安全机制会导向反乌托邦吗？",
+      "why": "网友探讨 AI 是否将全面取代传统应用界面，并对未来 AI 安全监管引发的社会后果提出质疑。",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "link": "",
       "metric": {
-        "up": 496,
-        "comments": 170
+        "up": 520,
+        "comments": 426
       },
-      "heat": 0.277,
-      "publishedAt": "2026-12-23T06:27:34.000Z"
-    },
-    {
-      "id": "hn:51022760",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The great AI freakout is coming",
-      "titleZh": "深度解读：AI 带来的技术焦虑与社会变革",
-      "why": "文章探讨了 AI 快速发展对社会带来的广泛影响与潜在冲突，引发了社区对行业未来的热议。",
-      "url": "https://news.ycombinator.com/item?id=51022760",
-      "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "metric": {
-        "up": 191,
-        "comments": 321
-      },
-      "heat": 0.276,
-      "publishedAt": "2026-12-23T13:24:42.000Z"
+      "heat": 0.452,
+      "publishedAt": "2026-12-23T08:57:45.000Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -335,27 +166,77 @@
       "link": "",
       "metric": {
         "likes": 4889,
-        "trend": 974
+        "trend": 970
       },
-      "heat": 0.251,
+      "heat": 0.441,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
-      "id": "hn:51026332",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "titleZh": "HN AI 实验室舆情追踪工具上线",
-      "why": "该项目实时汇总 Hacker News 上对各 AI 实验室及模型的讨论与情绪倾向。",
-      "url": "https://news.ycombinator.com/item?id=51026332",
-      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "id": "hf:paper:2612.39625",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "titleZh": "Agent-Venus：兼顾能力与安全的轻量化Agent框架",
+      "why": "研究者提出了新的混合专家模型Agent，旨在平衡大模型在复杂任务中的执行能力与安全性。",
+      "url": "https://huggingface.co/papers/2612.39625",
+      "link": "",
       "metric": {
-        "up": 389,
-        "comments": 178
+        "up": 24,
+        "comments": 1
       },
-      "heat": 0.247,
-      "publishedAt": "2026-12-23T17:46:50.000Z"
+      "heat": 0.436,
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "titleZh": "UI/UX Pro Max Skill：赋能 AI 进行专业化 UI 设计",
+      "why": "该 AI 技能库提供设计智能，帮助开发者在多平台构建专业的 UI/UX 界面。",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "link": "",
+      "metric": {
+        "stars": 1249,
+        "total": 168810
+      },
+      "heat": 0.422,
+      "publishedAt": "2026-12-24T05:47:56.337Z"
+    },
+    {
+      "id": "v2ex:1266902",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude 用不完了",
+      "titleZh": "Claude 3.5 Sonnet 用量倍增后的用户反馈",
+      "why": "Claude 提升了对话额度，用户表示即使高强度使用也难以消耗完毕。",
+      "url": "https://www.v2ex.com/t/1266902",
+      "link": "",
+      "metric": {
+        "comments": 34
+      },
+      "heat": 0.386,
+      "publishedAt": "2026-12-23T03:37:32.000Z"
+    },
+    {
+      "id": "hf:paper:2612.37032",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+      "titleZh": "Touch-AoE：机器人手部操作的触觉与几何建模",
+      "why": "该论文提出一种整合触觉与几何信息的方法，旨在提升机器人对手部操作的学习能力。",
+      "url": "https://huggingface.co/papers/2612.37032",
+      "link": "",
+      "metric": {
+        "up": 21,
+        "comments": 1
+      },
+      "heat": 0.381,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.37737",
@@ -371,7 +252,7 @@
         "up": 21,
         "comments": 2
       },
-      "heat": 0.216,
+      "heat": 0.381,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -385,10 +266,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11507,
-        "trend": 818
+        "likes": 11509,
+        "trend": 816
       },
-      "heat": 0.211,
+      "heat": 0.371,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -405,41 +286,8 @@
         "up": 20,
         "comments": 2
       },
-      "heat": 0.206,
+      "heat": 0.363,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1267095",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "求推荐靠谱的 AI 中转站",
-      "titleZh": "求推荐靠谱的 AI 模型 API 中转站",
-      "why": "网友交流寻找高性价比、模型全且不降智的 API 中转服务使用体验。",
-      "url": "https://www.v2ex.com/t/1267095",
-      "link": "",
-      "metric": {
-        "comments": 16
-      },
-      "heat": 0.193,
-      "publishedAt": "2026-12-23T14:17:35.000Z"
-    },
-    {
-      "id": "hn:51019266",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "titleZh": "Anthropic 智能体控制与监控系统独立评估报告",
-      "why": "各界关注 Anthropic 对 AI 智能体的安全控制机制及其在实际应用中的表现。",
-      "url": "https://news.ycombinator.com/item?id=51019266",
-      "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "metric": {
-        "up": 214,
-        "comments": 180
-      },
-      "heat": 0.19,
-      "publishedAt": "2026-12-23T06:40:37.000Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -455,42 +303,42 @@
         "likes": 956,
         "trend": 720
       },
-      "heat": 0.186,
+      "heat": 0.327,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
-      "id": "hf:paper:2612.37032",
+      "id": "hf:paper:2612.37522",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-      "titleZh": "Touch-AoE：机器人手部操作的触觉与几何建模",
-      "why": "该论文提出一种整合触觉与几何信息的方法，旨在提升机器人对手部操作的学习能力。",
-      "url": "https://huggingface.co/papers/2612.37032",
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "titleZh": "移动操作机器人全身协调控制研究",
+      "why": "探讨机器人如何通过全身运动协调完成抓取和交互任务，是机器人学核心课题。",
+      "url": "https://huggingface.co/papers/2612.37522",
       "link": "",
       "metric": {
         "up": 18,
-        "comments": 1
+        "comments": 2
       },
-      "heat": 0.186,
+      "heat": 0.327,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
-      "id": "github:earendil-works/pi",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "earendil-works/pi：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "titleZh": "Pi：集成了 LLM API 与代理循环的 AI 工具包",
-      "why": "提供统一的 LLM 接口与命令行终端交互，旨在简化 AI 代理开发流程。",
-      "url": "https://github.com/earendil-works/pi",
-      "link": "",
+      "id": "hn:51022703",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "titleZh": "Claude 3.5 Sonnet 的 JSON 输出稳定性遭到用户质疑",
+      "why": "用户反馈新版 API 在生成 JSON 时不再保证格式准确，且失败仍会扣费。",
+      "url": "https://news.ycombinator.com/item?id=51022703",
+      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
       "metric": {
-        "stars": 526,
-        "total": 129056
+        "up": 573,
+        "comments": 185
       },
-      "heat": 0.178,
-      "publishedAt": "2026-12-24T05:17:46.826Z"
+      "heat": 0.311,
+      "publishedAt": "2026-12-23T13:19:20.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -506,41 +354,194 @@
         "likes": 935,
         "trend": 682
       },
-      "heat": 0.176,
+      "heat": 0.31,
       "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
-      "id": "hf:paper:2612.37522",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-      "titleZh": "移动操作机器人全身协调控制研究",
-      "why": "探讨机器人如何通过全身运动协调完成抓取和交互任务，是机器人学核心课题。",
-      "url": "https://huggingface.co/papers/2612.37522",
+      "id": "hn:51025030",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell HN: Anthropic doesn't need you forever",
+      "titleZh": "Anthropic限制模型预训练用途引发用户不满",
+      "why": "用户因Anthropic限制模型预训练用途感到不满，引发退订潮并转向竞品。",
+      "url": "https://news.ycombinator.com/item?id=51025030",
       "link": "",
       "metric": {
-        "up": 17,
-        "comments": 2
+        "up": 249,
+        "comments": 339
       },
-      "heat": 0.175,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
+      "heat": 0.305,
+      "publishedAt": "2026-12-23T16:13:27.000Z"
     },
     {
-      "id": "v2ex:1266703",
+      "id": "hn:51027707",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "titleZh": "网友实测OpenAI模型变笨，即使开启Daybreak功能也拒绝执行任务",
+      "why": "开发者反馈OpenAI模型在处理简单加密任务时表现下滑，引发关于模型“变笨”的广泛讨论。",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "link": "",
+      "metric": {
+        "up": 516,
+        "comments": 202
+      },
+      "heat": 0.303,
+      "publishedAt": "2026-12-23T19:26:21.000Z"
+    },
+    {
+      "id": "github:kalil0321/reverse-api-engineer",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "kalil0321/reverse-api-engineer：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "titleZh": "Reverse API Engineer：将任意网站一键反向工程为 API 客户…",
+      "why": "工具能配合 Cursor 和 Claude Code 使用，将网页逻辑快速转化为类型化 API。",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "link": "",
+      "metric": {
+        "stars": 851,
+        "total": 8893
+      },
+      "heat": 0.288,
+      "publishedAt": "2026-12-24T05:47:56.337Z"
+    },
+    {
+      "id": "hf:model:apple/FLiTo",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "apple/FLiTo（image-to-3d）",
+      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
+      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
+      "url": "https://huggingface.co/apple/FLiTo",
+      "link": "",
+      "metric": {
+        "likes": 966,
+        "trend": 629
+      },
+      "heat": 0.286,
+      "publishedAt": "2026-12-14T20:22:01.000Z"
+    },
+    {
+      "id": "hn:51019176",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "titleZh": "Moonshot AI 发布 Kimi 3.2 Flash 模型",
+      "why": "Moonshot AI 推出新款轻量化大模型，在推理速度和效率方面引发开发者讨论。",
+      "url": "https://news.ycombinator.com/item?id=51019176",
+      "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "metric": {
+        "up": 499,
+        "comments": 170
+      },
+      "heat": 0.276,
+      "publishedAt": "2026-12-23T06:27:34.000Z"
+    },
+    {
+      "id": "hn:51022760",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The great AI freakout is coming",
+      "titleZh": "深度解读：AI 带来的技术焦虑与社会变革",
+      "why": "文章探讨了 AI 快速发展对社会带来的广泛影响与潜在冲突，引发了社区对行业未来的热议。",
+      "url": "https://news.ycombinator.com/item?id=51022760",
+      "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "metric": {
+        "up": 192,
+        "comments": 322
+      },
+      "heat": 0.275,
+      "publishedAt": "2026-12-23T13:24:42.000Z"
+    },
+    {
+      "id": "hf:model:zai-org/GLM-5.4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "zai-org/GLM-5.4（text-generation）",
+      "titleZh": "Hugging Face 热门模型：GLM-5.4",
+      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "link": "",
+      "metric": {
+        "likes": 639,
+        "trend": 572
+      },
+      "heat": 0.26,
+      "publishedAt": "2026-12-01T12:44:53.000Z"
+    },
+    {
+      "id": "hn:51026332",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "titleZh": "HN AI 实验室舆情追踪工具上线",
+      "why": "该项目实时汇总 Hacker News 上对各 AI 实验室及模型的讨论与情绪倾向。",
+      "url": "https://news.ycombinator.com/item?id=51026332",
+      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "metric": {
+        "up": 394,
+        "comments": 180
+      },
+      "heat": 0.248,
+      "publishedAt": "2026-12-23T17:46:50.000Z"
+    },
+    {
+      "id": "hn:51019266",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "titleZh": "Anthropic 智能体控制与监控系统独立评估报告",
+      "why": "各界关注 Anthropic 对 AI 智能体的安全控制机制及其在实际应用中的表现。",
+      "url": "https://news.ycombinator.com/item?id=51019266",
+      "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "metric": {
+        "up": 215,
+        "comments": 182
+      },
+      "heat": 0.191,
+      "publishedAt": "2026-12-23T06:40:37.000Z"
+    },
+    {
+      "id": "v2ex:1267095",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "99 刀的 pro 年付被退款了啊",
-      "titleZh": "AI订阅服务遭遇大面积强制退款",
-      "why": "用户反馈购买的AI Pro年付会员被无故退款，引发社区对平台订阅稳定性讨论。",
-      "url": "https://www.v2ex.com/t/1266703",
+      "title": "求推荐靠谱的 AI 中转站",
+      "titleZh": "求推荐靠谱的 AI 模型 API 中转站",
+      "why": "网友交流寻找高性价比、模型全且不降智的 API 中转服务使用体验。",
+      "url": "https://www.v2ex.com/t/1267095",
       "link": "",
       "metric": {
-        "comments": 14
+        "comments": 16
       },
-      "heat": 0.169,
-      "publishedAt": "2026-12-22T08:56:59.000Z"
+      "heat": 0.182,
+      "publishedAt": "2026-12-23T14:17:35.000Z"
+    },
+    {
+      "id": "github:earendil-works/pi",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "earendil-works/pi：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "titleZh": "Pi：集成了 LLM API 与代理循环的 AI 工具包",
+      "why": "提供统一的 LLM 接口与命令行终端交互，旨在简化 AI 代理开发流程。",
+      "url": "https://github.com/earendil-works/pi",
+      "link": "",
+      "metric": {
+        "stars": 526,
+        "total": 129065
+      },
+      "heat": 0.178,
+      "publishedAt": "2026-12-24T05:47:56.337Z"
     },
     {
       "id": "hn:51022963",
@@ -556,25 +557,8 @@
         "up": 315,
         "comments": 96
       },
-      "heat": 0.168,
+      "heat": 0.167,
       "publishedAt": "2026-12-23T13:43:24.000Z"
-    },
-    {
-      "id": "hf:model:apple/FLiTo",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "apple/FLiTo（image-to-3d）",
-      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
-      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
-      "url": "https://huggingface.co/apple/FLiTo",
-      "link": "",
-      "metric": {
-        "likes": 964,
-        "trend": 627
-      },
-      "heat": 0.162,
-      "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
       "id": "v2ex:1267151",
@@ -587,10 +571,26 @@
       "url": "https://www.v2ex.com/t/1267151",
       "link": "",
       "metric": {
-        "comments": 13
+        "comments": 14
       },
-      "heat": 0.157,
+      "heat": 0.159,
       "publishedAt": "2026-12-24T01:50:58.000Z"
+    },
+    {
+      "id": "v2ex:1266703",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "99 刀的 pro 年付被退款了啊",
+      "titleZh": "AI订阅服务遭遇大面积强制退款",
+      "why": "用户反馈购买的AI Pro年付会员被无故退款，引发社区对平台订阅稳定性讨论。",
+      "url": "https://www.v2ex.com/t/1266703",
+      "link": "",
+      "metric": {
+        "comments": 14
+      },
+      "heat": 0.159,
+      "publishedAt": "2026-12-22T08:56:59.000Z"
     },
     {
       "id": "hn:51021542",
@@ -603,7 +603,7 @@
       "url": "https://news.ycombinator.com/item?id=51021542",
       "link": "",
       "metric": {
-        "up": 204,
+        "up": 205,
         "comments": 123
       },
       "heat": 0.149,
@@ -621,10 +621,10 @@
       "link": "",
       "metric": {
         "stars": 414,
-        "total": 60485
+        "total": 60498
       },
       "heat": 0.14,
-      "publishedAt": "2026-12-24T05:17:46.826Z"
+      "publishedAt": "2026-12-24T05:47:56.337Z"
     },
     {
       "id": "hn:51027369",
@@ -640,24 +640,8 @@
         "up": 135,
         "comments": 133
       },
-      "heat": 0.133,
+      "heat": 0.132,
       "publishedAt": "2026-12-23T19:02:35.000Z"
-    },
-    {
-      "id": "v2ex:1266982",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 解封号",
-      "titleZh": "Claude 账号封禁与使用稳定性探讨",
-      "why": "用户讨论账号解封后的权重表现及订阅 Claude Pro 的长期稳定性。",
-      "url": "https://www.v2ex.com/t/1266982",
-      "link": "",
-      "metric": {
-        "comments": 8
-      },
-      "heat": 0.096,
-      "publishedAt": "2026-12-23T07:29:56.000Z"
     },
     {
       "id": "hn:51028083",
@@ -670,10 +654,10 @@
       "url": "https://news.ycombinator.com/item?id=51028083",
       "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "metric": {
-        "up": 140,
-        "comments": 74
+        "up": 146,
+        "comments": 75
       },
-      "heat": 0.095,
+      "heat": 0.098,
       "publishedAt": "2026-12-23T19:56:25.000Z"
     },
     {
@@ -687,11 +671,27 @@
       "url": "https://news.ycombinator.com/item?id=51025085",
       "link": "",
       "metric": {
-        "up": 93,
+        "up": 94,
         "comments": 92
       },
       "heat": 0.092,
       "publishedAt": "2026-12-23T16:17:24.000Z"
+    },
+    {
+      "id": "v2ex:1267119",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude 圣诞特效",
+      "titleZh": "Claude 网页版上线圣诞节雪花特效",
+      "why": "Claude 在节日期间推出的交互式飘雪效果引发用户在社区分享讨论。",
+      "url": "https://www.v2ex.com/t/1267119",
+      "link": "",
+      "metric": {
+        "comments": 8
+      },
+      "heat": 0.091,
+      "publishedAt": "2026-12-23T18:30:44.000Z"
     }
   ],
   "homeCount": 5
