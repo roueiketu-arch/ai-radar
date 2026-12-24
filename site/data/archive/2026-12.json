@@ -2,6 +2,21 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "claude-code-releases:102c55218715",
+      "source": "claude-code-releases",
+      "sourceName": "Claude Code Releases",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "title": "Claude Code v2.1.358 发布",
+      "summary": "Claude Code v2.1.358 优化了 Windows 环境下的自动模式。当 Git Bash 中的 rm 命令目标未写入时，系统现在能更好地识别处理，避免了不必要的询问或拒绝执行。",
+      "originalTitle": "Claude Code v2.1.358",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "publishedAt": "2026-12-24T03:55:01.000Z",
+      "importance": 2,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "openai-news:47c8b3394061",
       "source": "openai-news",
       "sourceName": "OpenAI News",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:47:46.458Z",
+  "updatedAt": "2026-12-24T04:17:43.425Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=51019938",
       "link": "",
       "metric": {
-        "up": 1592,
+        "up": 1593,
         "comments": 712
       },
       "heat": 1,
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1267137",
       "link": "",
       "metric": {
-        "comments": 62
+        "comments": 65
       },
       "heat": 1,
       "publishedAt": "2026-12-24T01:19:53.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2957,
-        "total": 11313
+        "total": 11334
       },
       "heat": 1,
-      "publishedAt": "2026-12-24T03:47:46.458Z"
+      "publishedAt": "2026-12-24T04:17:43.425Z"
     },
     {
       "id": "hf:paper:2612.36899",
@@ -97,10 +97,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2554,
-        "trend": 2194
+        "likes": 2556,
+        "trend": 2195
       },
-      "heat": 0.565,
+      "heat": 0.566,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -114,9 +114,9 @@
       "url": "https://www.v2ex.com/t/1267144",
       "link": "",
       "metric": {
-        "comments": 35
+        "comments": 39
       },
-      "heat": 0.455,
+      "heat": 0.488,
       "publishedAt": "2026-12-24T01:36:14.000Z"
     },
     {
@@ -131,10 +131,27 @@
       "link": "",
       "metric": {
         "up": 518,
-        "comments": 420
+        "comments": 422
       },
-      "heat": 0.45,
+      "heat": 0.451,
       "publishedAt": "2026-12-23T08:57:45.000Z"
+    },
+    {
+      "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "titleZh": "UI/UX Pro Max Skill：赋能 AI 进行专业化 UI 设计",
+      "why": "该 AI 技能库提供设计智能，帮助开发者在多平台构建专业的 UI/UX 界面。",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "link": "",
+      "metric": {
+        "stars": 1249,
+        "total": 168745
+      },
+      "heat": 0.422,
+      "publishedAt": "2026-12-24T04:17:43.425Z"
     },
     {
       "id": "v2ex:1266902",
@@ -149,25 +166,8 @@
       "metric": {
         "comments": 33
       },
-      "heat": 0.429,
+      "heat": 0.413,
       "publishedAt": "2026-12-23T03:37:32.000Z"
-    },
-    {
-      "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "titleZh": "UI/UX Pro Max Skill：赋能 AI 进行专业化 UI 设计",
-      "why": "该 AI 技能库提供设计智能，帮助开发者在多平台构建专业的 UI/UX 界面。",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "link": "",
-      "metric": {
-        "stars": 1249,
-        "total": 168717
-      },
-      "heat": 0.422,
-      "publishedAt": "2026-12-24T03:47:46.458Z"
     },
     {
       "id": "hf:paper:2612.37744",
@@ -197,11 +197,28 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1672,
-        "trend": 1409
+        "likes": 1679,
+        "trend": 1410
       },
       "heat": 0.363,
       "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
+      "id": "hf:paper:2612.37536",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "titleZh": "MemoraX：专为AI长短期记忆打造的模型家族",
+      "why": "基于Qwen3.5-9B研发，旨在解决AI代理在处理长期记忆时的信息整合与效率难题。",
+      "url": "https://huggingface.co/papers/2612.37536",
+      "link": "",
+      "metric": {
+        "up": 31,
+        "comments": 3
+      },
+      "heat": 0.32,
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hn:51022703",
@@ -231,10 +248,10 @@
       "url": "https://news.ycombinator.com/item?id=51025030",
       "link": "",
       "metric": {
-        "up": 248,
-        "comments": 329
+        "up": 249,
+        "comments": 332
       },
-      "heat": 0.3,
+      "heat": 0.303,
       "publishedAt": "2026-12-23T16:13:27.000Z"
     },
     {
@@ -265,10 +282,10 @@
       "url": "https://news.ycombinator.com/item?id=51027707",
       "link": "",
       "metric": {
-        "up": 490,
-        "comments": 192
+        "up": 503,
+        "comments": 196
       },
-      "heat": 0.29,
+      "heat": 0.297,
       "publishedAt": "2026-12-23T19:26:21.000Z"
     },
     {
@@ -283,10 +300,10 @@
       "link": "",
       "metric": {
         "stars": 851,
-        "total": 8793
+        "total": 8821
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-24T03:47:46.458Z"
+      "publishedAt": "2026-12-24T04:17:43.425Z"
     },
     {
       "id": "hf:paper:2612.36271",
@@ -316,10 +333,10 @@
       "url": "https://news.ycombinator.com/item?id=51019176",
       "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
       "metric": {
-        "up": 489,
+        "up": 491,
         "comments": 169
       },
-      "heat": 0.274,
+      "heat": 0.275,
       "publishedAt": "2026-12-23T06:27:34.000Z"
     },
     {
@@ -333,10 +350,10 @@
       "url": "https://news.ycombinator.com/item?id=51022760",
       "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
       "metric": {
-        "up": 189,
-        "comments": 313
+        "up": 190,
+        "comments": 319
       },
-      "heat": 0.27,
+      "heat": 0.274,
       "publishedAt": "2026-12-23T13:24:42.000Z"
     },
     {
@@ -350,8 +367,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4878,
-        "trend": 979
+        "likes": 4884,
+        "trend": 978
       },
       "heat": 0.252,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -367,28 +384,11 @@
       "url": "https://news.ycombinator.com/item?id=51026332",
       "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "metric": {
-        "up": 369,
+        "up": 374,
         "comments": 176
       },
-      "heat": 0.239,
+      "heat": 0.241,
       "publishedAt": "2026-12-23T17:46:50.000Z"
-    },
-    {
-      "id": "hf:paper:2612.37536",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-      "titleZh": "MemoraX：专为AI长短期记忆打造的模型家族",
-      "why": "基于Qwen3.5-9B研发，旨在解决AI代理在处理长期记忆时的信息整合与效率难题。",
-      "url": "https://huggingface.co/papers/2612.37536",
-      "link": "",
-      "metric": {
-        "up": 21,
-        "comments": 3
-      },
-      "heat": 0.216,
-      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.37737",
@@ -418,27 +418,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11484,
-        "trend": 815
+        "likes": 11497,
+        "trend": 813
       },
       "heat": 0.21,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "v2ex:1267095",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "求推荐靠谱的 AI 中转站",
-      "titleZh": "求推荐靠谱的 AI 模型 API 中转站",
-      "why": "网友交流寻找高性价比、模型全且不降智的 API 中转服务使用体验。",
-      "url": "https://www.v2ex.com/t/1267095",
-      "link": "",
-      "metric": {
-        "comments": 16
-      },
-      "heat": 0.208,
-      "publishedAt": "2026-12-23T14:17:35.000Z"
     },
     {
       "id": "hf:paper:2612.36757",
@@ -458,21 +442,20 @@
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "id": "v2ex:1267095",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "求推荐靠谱的 AI 中转站",
+      "titleZh": "求推荐靠谱的 AI 模型 API 中转站",
+      "why": "网友交流寻找高性价比、模型全且不降智的 API 中转服务使用体验。",
+      "url": "https://www.v2ex.com/t/1267095",
       "link": "",
       "metric": {
-        "likes": 948,
-        "trend": 719
+        "comments": 16
       },
-      "heat": 0.185,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
+      "heat": 0.2,
+      "publishedAt": "2026-12-23T14:17:35.000Z"
     },
     {
       "id": "hn:51019266",
@@ -485,11 +468,62 @@
       "url": "https://news.ycombinator.com/item?id=51019266",
       "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "metric": {
-        "up": 209,
-        "comments": 172
+        "up": 212,
+        "comments": 174
       },
-      "heat": 0.183,
+      "heat": 0.186,
       "publishedAt": "2026-12-23T06:40:37.000Z"
+    },
+    {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 954,
+        "trend": 719
+      },
+      "heat": 0.185,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "github:earendil-works/pi",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "earendil-works/pi：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "titleZh": "Pi：集成了 LLM API 与代理循环的 AI 工具包",
+      "why": "提供统一的 LLM 接口与命令行终端交互，旨在简化 AI 代理开发流程。",
+      "url": "https://github.com/earendil-works/pi",
+      "link": "",
+      "metric": {
+        "stars": 526,
+        "total": 129047
+      },
+      "heat": 0.178,
+      "publishedAt": "2026-12-24T04:17:43.425Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Flash-422B-A24B…",
+      "why": "作为 Hugging Face 热门多模态模型，其超大规模参数引发社区广泛关注与讨论。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 935,
+        "trend": 681
+      },
+      "heat": 0.176,
+      "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
       "id": "v2ex:1266703",
@@ -504,42 +538,8 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.182,
+      "heat": 0.175,
       "publishedAt": "2026-12-22T08:56:59.000Z"
-    },
-    {
-      "id": "github:earendil-works/pi",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "earendil-works/pi：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "titleZh": "Pi：集成了 LLM API 与代理循环的 AI 工具包",
-      "why": "提供统一的 LLM 接口与命令行终端交互，旨在简化 AI 代理开发流程。",
-      "url": "https://github.com/earendil-works/pi",
-      "link": "",
-      "metric": {
-        "stars": 526,
-        "total": 129042
-      },
-      "heat": 0.178,
-      "publishedAt": "2026-12-24T03:47:46.458Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Flash-422B-A24B…",
-      "why": "作为 Hugging Face 热门多模态模型，其超大规模参数引发社区广泛关注与讨论。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 932,
-        "trend": 681
-      },
-      "heat": 0.176,
-      "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
       "id": "hf:paper:2612.37522",
@@ -559,6 +559,23 @@
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
+      "id": "hn:51022963",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "titleZh": "Inferrax：基于 Rust 和 Metal 的高性能 LLM 推理引擎",
+      "why": "该引擎实现了在 23GB 显存下流畅运行 95B MoE 模型，引起硬件加速爱好者的关注。",
+      "url": "https://news.ycombinator.com/item?id=51022963",
+      "link": "https://github.com/erfanzar/inferrex",
+      "metric": {
+        "up": 314,
+        "comments": 96
+      },
+      "heat": 0.168,
+      "publishedAt": "2026-12-23T13:43:24.000Z"
+    },
+    {
       "id": "v2ex:1267151",
       "src": "v2ex",
       "source": "V2EX",
@@ -571,25 +588,8 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.169,
+      "heat": 0.163,
       "publishedAt": "2026-12-24T01:50:58.000Z"
-    },
-    {
-      "id": "hn:51022963",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "titleZh": "Inferrax：基于 Rust 和 Metal 的高性能 LLM 推理引擎",
-      "why": "该引擎实现了在 23GB 显存下流畅运行 95B MoE 模型，引起硬件加速爱好者的关注。",
-      "url": "https://news.ycombinator.com/item?id=51022963",
-      "link": "https://github.com/erfanzar/inferrex",
-      "metric": {
-        "up": 313,
-        "comments": 96
-      },
-      "heat": 0.167,
-      "publishedAt": "2026-12-23T13:43:24.000Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -602,10 +602,10 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 954,
-        "trend": 626
+        "likes": 963,
+        "trend": 627
       },
-      "heat": 0.161,
+      "heat": 0.162,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -619,7 +619,7 @@
       "url": "https://news.ycombinator.com/item?id=51021542",
       "link": "",
       "metric": {
-        "up": 203,
+        "up": 204,
         "comments": 123
       },
       "heat": 0.149,
@@ -637,10 +637,10 @@
       "link": "",
       "metric": {
         "stars": 414,
-        "total": 60454
+        "total": 60463
       },
       "heat": 0.14,
-      "publishedAt": "2026-12-24T03:47:46.458Z"
+      "publishedAt": "2026-12-24T04:17:43.425Z"
     },
     {
       "id": "hn:51027369",
@@ -653,10 +653,10 @@
       "url": "https://news.ycombinator.com/item?id=51027369",
       "link": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
       "metric": {
-        "up": 131,
-        "comments": 132
+        "up": 133,
+        "comments": 133
       },
-      "heat": 0.131,
+      "heat": 0.132,
       "publishedAt": "2026-12-23T19:02:35.000Z"
     },
     {
@@ -672,25 +672,25 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.104,
+      "heat": 0.1,
       "publishedAt": "2026-12-23T07:29:56.000Z"
     },
     {
-      "id": "hn:51025085",
+      "id": "hn:51028083",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "OpenAI also becomes unusable – what next?",
-      "titleZh": "OpenAI 服务稳定性引发用户讨论",
-      "why": "用户反馈使用 OpenAI 服务时遇到频繁拒绝和报错，引发了对 AI 工具可靠性的担忧。",
-      "url": "https://news.ycombinator.com/item?id=51025085",
-      "link": "",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "titleZh": "AI Agent 沙箱技术选型：Firecracker 与 gVisor 对比",
+      "why": "技术社区探讨如何为 AI Agent 构建更安全的运行环境。",
+      "url": "https://news.ycombinator.com/item?id=51028083",
+      "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "metric": {
-        "up": 93,
-        "comments": 91
+        "up": 131,
+        "comments": 73
       },
-      "heat": 0.091,
-      "publishedAt": "2026-12-23T16:17:24.000Z"
+      "heat": 0.092,
+      "publishedAt": "2026-12-23T19:56:25.000Z"
     }
   ],
   "homeCount": 5
