@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:48:01.395Z",
+  "updatedAt": "2026-12-24T08:57:10.718Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 26
+      "count": 25
     },
     "github": {
       "ok": true,
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2957,
-        "total": 11546
+        "total": 11553
       },
       "heat": 1,
-      "publishedAt": "2026-12-24T08:48:01.395Z"
+      "publishedAt": "2026-12-24T08:57:10.718Z"
     },
     {
       "id": "hf:paper:2612.37536",
@@ -80,28 +80,11 @@
       "url": "https://huggingface.co/papers/2612.37536",
       "link": "",
       "metric": {
-        "up": 80,
+        "up": 81,
         "comments": 3
       },
       "heat": 1,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
-      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 2582,
-        "trend": 2213
-      },
-      "heat": 0.692,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hn:51022703",
@@ -131,11 +114,28 @@
       "url": "https://news.ycombinator.com/item?id=51027707",
       "link": "",
       "metric": {
-        "up": 531,
+        "up": 533,
         "comments": 208
       },
-      "heat": 0.684,
+      "heat": 0.685,
       "publishedAt": "2026-12-23T19:26:21.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B-Pre…",
+      "why": "Mistral AI 在 Hugging Face 上发布的新预览版模型，受到社区高度关注。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 2584,
+        "trend": 2215
+      },
+      "heat": 0.684,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hn:51025030",
@@ -149,9 +149,9 @@
       "link": "",
       "metric": {
         "up": 254,
-        "comments": 345
+        "comments": 346
       },
-      "heat": 0.682,
+      "heat": 0.683,
       "publishedAt": "2026-12-23T16:13:27.000Z"
     },
     {
@@ -165,9 +165,9 @@
       "url": "https://www.v2ex.com/t/1267256",
       "link": "",
       "metric": {
-        "comments": 50
+        "comments": 52
       },
-      "heat": 0.613,
+      "heat": 0.632,
       "publishedAt": "2026-12-24T05:39:48.000Z"
     },
     {
@@ -181,10 +181,10 @@
       "url": "https://news.ycombinator.com/item?id=51022760",
       "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
       "metric": {
-        "up": 196,
+        "up": 197,
         "comments": 324
       },
-      "heat": 0.609,
+      "heat": 0.61,
       "publishedAt": "2026-12-23T13:24:42.000Z"
     },
     {
@@ -198,10 +198,10 @@
       "url": "https://news.ycombinator.com/item?id=51026332",
       "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "metric": {
-        "up": 428,
+        "up": 430,
         "comments": 195
       },
-      "heat": 0.591,
+      "heat": 0.592,
       "publishedAt": "2026-12-23T17:46:50.000Z"
     },
     {
@@ -218,7 +218,7 @@
         "up": 47,
         "comments": 1
       },
-      "heat": 0.588,
+      "heat": 0.58,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -232,10 +232,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1703,
-        "trend": 1431
+        "likes": 1705,
+        "trend": 1433
       },
-      "heat": 0.447,
+      "heat": 0.442,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -250,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 1249,
-        "total": 168994
+        "total": 168997
       },
       "heat": 0.422,
-      "publishedAt": "2026-12-24T08:48:01.395Z"
+      "publishedAt": "2026-12-24T08:57:10.718Z"
     },
     {
       "id": "hf:paper:2612.37079",
@@ -269,7 +269,7 @@
         "up": 33,
         "comments": 1
       },
-      "heat": 0.413,
+      "heat": 0.407,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -303,25 +303,8 @@
         "up": 29,
         "comments": 1
       },
-      "heat": 0.363,
+      "heat": 0.358,
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.38306",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-      "titleZh": "WorldRUA：无需训练即可控制机器人的零样本代理",
-      "why": "通过内置世界模型，让大语言模型无需专门机器人训练也能操控实体机器人。",
-      "url": "https://huggingface.co/papers/2612.38306",
-      "link": "",
-      "metric": {
-        "up": 27,
-        "comments": 1
-      },
-      "heat": 0.338,
-      "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
       "id": "hn:51021542",
@@ -339,6 +322,23 @@
       },
       "heat": 0.336,
       "publishedAt": "2026-12-23T11:29:39.000Z"
+    },
+    {
+      "id": "hf:paper:2612.38306",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+      "titleZh": "WorldRUA：无需训练即可控制机器人的零样本代理",
+      "why": "通过内置世界模型，让大语言模型无需专门机器人训练也能操控实体机器人。",
+      "url": "https://huggingface.co/papers/2612.38306",
+      "link": "",
+      "metric": {
+        "up": 27,
+        "comments": 1
+      },
+      "heat": 0.333,
+      "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
       "id": "v2ex:1266902",
@@ -384,10 +384,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 4907,
+        "likes": 4910,
         "trend": 943
       },
-      "heat": 0.295,
+      "heat": 0.291,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -402,10 +402,10 @@
       "link": "",
       "metric": {
         "stars": 851,
-        "total": 9081
+        "total": 9089
       },
       "heat": 0.288,
-      "publishedAt": "2026-12-24T08:48:01.395Z"
+      "publishedAt": "2026-12-24T08:57:10.718Z"
     },
     {
       "id": "hf:paper:2612.36232",
@@ -418,10 +418,10 @@
       "url": "https://huggingface.co/papers/2612.36232",
       "link": "",
       "metric": {
-        "up": 22,
+        "up": 23,
         "comments": 1
       },
-      "heat": 0.275,
+      "heat": 0.284,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -438,7 +438,7 @@
         "up": 21,
         "comments": 2
       },
-      "heat": 0.263,
+      "heat": 0.259,
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
@@ -452,10 +452,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11530,
-        "trend": 805
+        "likes": 11533,
+        "trend": 806
       },
-      "heat": 0.252,
+      "heat": 0.249,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -469,10 +469,10 @@
       "url": "https://news.ycombinator.com/item?id=51028083",
       "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "metric": {
-        "up": 162,
+        "up": 164,
         "comments": 78
       },
-      "heat": 0.23,
+      "heat": 0.231,
       "publishedAt": "2026-12-23T19:56:25.000Z"
     },
     {
@@ -486,10 +486,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 962,
-        "trend": 726
+        "likes": 963,
+        "trend": 727
       },
-      "heat": 0.227,
+      "heat": 0.224,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -503,10 +503,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "link": "",
       "metric": {
-        "likes": 938,
-        "trend": 684
+        "likes": 939,
+        "trend": 685
       },
-      "heat": 0.214,
+      "heat": 0.211,
       "publishedAt": "2026-12-16T13:27:53.000Z"
     },
     {
@@ -523,7 +523,7 @@
         "up": 17,
         "comments": 1
       },
-      "heat": 0.213,
+      "heat": 0.21,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -554,10 +554,10 @@
       "url": "https://news.ycombinator.com/item?id=51028795",
       "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
       "metric": {
-        "up": 97,
+        "up": 98,
         "comments": 88
       },
-      "heat": 0.197,
+      "heat": 0.198,
       "publishedAt": "2026-12-23T20:58:30.000Z"
     },
     {
@@ -571,9 +571,9 @@
       "url": "https://www.v2ex.com/t/1267095",
       "link": "",
       "metric": {
-        "comments": 20
+        "comments": 21
       },
-      "heat": 0.189,
+      "heat": 0.198,
       "publishedAt": "2026-12-23T14:17:35.000Z"
     },
     {
@@ -605,10 +605,10 @@
       "link": "",
       "metric": {
         "stars": 526,
-        "total": 129119
+        "total": 129123
       },
       "heat": 0.178,
-      "publishedAt": "2026-12-24T08:48:01.395Z"
+      "publishedAt": "2026-12-24T08:57:10.718Z"
     },
     {
       "id": "v2ex:1267151",
@@ -638,26 +638,10 @@
       "link": "",
       "metric": {
         "stars": 414,
-        "total": 60579
+        "total": 60582
       },
       "heat": 0.14,
-      "publishedAt": "2026-12-24T08:48:01.395Z"
-    },
-    {
-      "id": "v2ex:1266703",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "99 刀的 pro 年付被退款了啊",
-      "titleZh": "AI订阅服务遭遇大面积强制退款",
-      "why": "用户反馈购买的AI Pro年付会员被无故退款，引发社区对平台订阅稳定性讨论。",
-      "url": "https://www.v2ex.com/t/1266703",
-      "link": "",
-      "metric": {
-        "comments": 14
-      },
-      "heat": 0.132,
-      "publishedAt": "2026-12-22T08:56:59.000Z"
+      "publishedAt": "2026-12-24T08:57:10.718Z"
     },
     {
       "id": "v2ex:1267119",
@@ -690,6 +674,22 @@
       },
       "heat": 0.075,
       "publishedAt": "2026-12-23T07:29:56.000Z"
+    },
+    {
+      "id": "v2ex:1267148",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "codex desktop 这几天一直提示有更新",
+      "titleZh": "Codex Desktop 频繁提示更新引发用户讨论",
+      "why": "用户反馈该工具更新频率过高，且强制更新机制影响了查看用量功能。",
+      "url": "https://www.v2ex.com/t/1267148",
+      "link": "",
+      "metric": {
+        "comments": 7
+      },
+      "heat": 0.066,
+      "publishedAt": "2026-12-24T01:43:35.000Z"
     }
   ],
   "homeCount": 5
