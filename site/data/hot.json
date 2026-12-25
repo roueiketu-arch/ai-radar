@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T08:17:46.799Z",
+  "updatedAt": "2026-12-25T08:48:00.853Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51036170",
       "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "metric": {
-        "up": 1182,
-        "comments": 718
+        "up": 1193,
+        "comments": 720
       },
       "heat": 1,
       "publishedAt": "2026-12-24T11:33:09.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1267469",
       "link": "",
       "metric": {
-        "comments": 75
+        "comments": 79
       },
       "heat": 1,
       "publishedAt": "2026-12-25T01:49:58.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 3035,
-        "total": 212037
+        "total": 212134
       },
       "heat": 1,
-      "publishedAt": "2026-12-25T08:17:46.799Z"
+      "publishedAt": "2026-12-25T08:48:00.853Z"
     },
     {
       "id": "hf:paper:2612.39766",
@@ -80,7 +80,7 @@
       "url": "https://huggingface.co/papers/2612.39766",
       "link": "",
       "metric": {
-        "up": 208,
+        "up": 212,
         "comments": 10
       },
       "heat": 1,
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1669,
-        "total": 12620
+        "total": 12643
       },
       "heat": 0.55,
-      "publishedAt": "2026-12-25T08:17:46.799Z"
+      "publishedAt": "2026-12-25T08:48:00.853Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1251,
-        "total": 170713
+        "total": 170776
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-25T08:17:46.799Z"
+      "publishedAt": "2026-12-25T08:48:00.853Z"
     },
     {
       "id": "v2ex:1267442",
@@ -133,7 +133,7 @@
       "metric": {
         "comments": 34
       },
-      "heat": 0.378,
+      "heat": 0.362,
       "publishedAt": "2026-12-25T00:54:57.000Z"
     },
     {
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 1051,
-        "total": 111402
+        "total": 111425
       },
       "heat": 0.346,
-      "publishedAt": "2026-12-25T08:17:46.799Z"
+      "publishedAt": "2026-12-25T08:48:00.853Z"
     },
     {
       "id": "hn:51042083",
@@ -164,8 +164,8 @@
       "url": "https://news.ycombinator.com/item?id=51042083",
       "link": "https://github.com/openai/codex/issues/70477",
       "metric": {
-        "up": 479,
-        "comments": 209
+        "up": 484,
+        "comments": 210
       },
       "heat": 0.343,
       "publishedAt": "2026-12-24T20:02:13.000Z"
@@ -182,10 +182,10 @@
       "link": "",
       "metric": {
         "stars": 986,
-        "total": 10544
+        "total": 10582
       },
       "heat": 0.325,
-      "publishedAt": "2026-12-25T08:17:46.799Z"
+      "publishedAt": "2026-12-25T08:48:00.853Z"
     },
     {
       "id": "hf:paper:2612.39353",
@@ -201,8 +201,25 @@
         "up": 44,
         "comments": 1
       },
-      "heat": 0.212,
+      "heat": 0.208,
       "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "id": "github:google-gemini/demolab",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "google-gemini/demolab：Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "titleZh": "Google 官方开源 Gemini 演示案例的提示词与脚本",
+      "why": "谷歌公开了 Gemini 模型演示背后的技术细节、提示词技巧及脚本，方便开发者复现。",
+      "url": "https://github.com/google-gemini/demolab",
+      "link": "",
+      "metric": {
+        "stars": 560,
+        "total": 9693
+      },
+      "heat": 0.185,
+      "publishedAt": "2026-12-25T08:48:00.853Z"
     },
     {
       "id": "v2ex:1267479",
@@ -217,25 +234,8 @@
       "metric": {
         "comments": 17
       },
-      "heat": 0.189,
+      "heat": 0.181,
       "publishedAt": "2026-12-25T02:19:29.000Z"
-    },
-    {
-      "id": "github:google-gemini/demolab",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "google-gemini/demolab：Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "titleZh": "Google 官方开源 Gemini 演示案例的提示词与脚本",
-      "why": "谷歌公开了 Gemini 模型演示背后的技术细节、提示词技巧及脚本，方便开发者复现。",
-      "url": "https://github.com/google-gemini/demolab",
-      "link": "",
-      "metric": {
-        "stars": 560,
-        "total": 9663
-      },
-      "heat": 0.185,
-      "publishedAt": "2026-12-25T08:17:46.799Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -248,10 +248,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1839,
-        "trend": 1517
+        "likes": 1844,
+        "trend": 1522
       },
-      "heat": 0.182,
+      "heat": 0.179,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -265,10 +265,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2715,
-        "trend": 1321
+        "likes": 2716,
+        "trend": 1303
       },
-      "heat": 0.159,
+      "heat": 0.154,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -285,7 +285,7 @@
         "up": 32,
         "comments": 1
       },
-      "heat": 0.154,
+      "heat": 0.151,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -300,10 +300,10 @@
       "link": "",
       "metric": {
         "stars": 444,
-        "total": 60997
+        "total": 61017
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-25T08:17:46.799Z"
+      "publishedAt": "2026-12-25T08:48:00.853Z"
     },
     {
       "id": "hn:51039208",
@@ -316,7 +316,7 @@
       "url": "https://news.ycombinator.com/item?id=51039208",
       "link": "",
       "metric": {
-        "up": 128,
+        "up": 129,
         "comments": 126
       },
       "heat": 0.145,
@@ -334,10 +334,27 @@
       "link": "",
       "metric": {
         "stars": 422,
-        "total": 129563
+        "total": 129568
       },
       "heat": 0.139,
-      "publishedAt": "2026-12-25T08:17:46.799Z"
+      "publishedAt": "2026-12-25T08:48:00.853Z"
+    },
+    {
+      "id": "hf:paper:2612.31967",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "titleZh": "论文：从自主智能体迈向自演化组织",
+      "why": "探讨如何将AI架构从单一智能体演进为具备协同与自我更新能力的组织形态。",
+      "url": "https://huggingface.co/papers/2612.31967",
+      "link": "",
+      "metric": {
+        "up": 29,
+        "comments": 1
+      },
+      "heat": 0.137,
+      "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
       "id": "github:anthropics/skills",
@@ -351,27 +368,10 @@
       "link": "",
       "metric": {
         "stars": 414,
-        "total": 212062
+        "total": 212074
       },
       "heat": 0.136,
-      "publishedAt": "2026-12-25T08:17:46.799Z"
-    },
-    {
-      "id": "hf:paper:2612.31967",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-      "titleZh": "论文：从自主智能体迈向自演化组织",
-      "why": "探讨如何将AI架构从单一智能体演进为具备协同与自我更新能力的组织形态。",
-      "url": "https://huggingface.co/papers/2612.31967",
-      "link": "",
-      "metric": {
-        "up": 28,
-        "comments": 1
-      },
-      "heat": 0.135,
-      "publishedAt": "2026-12-23T19:00:00.000Z"
+      "publishedAt": "2026-12-25T08:48:00.853Z"
     },
     {
       "id": "v2ex:1267424",
@@ -386,7 +386,7 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.133,
+      "heat": 0.128,
       "publishedAt": "2026-12-24T23:39:49.000Z"
     },
     {
@@ -401,26 +401,27 @@
       "link": "",
       "metric": {
         "stars": 373,
-        "total": 14333
+        "total": 14345
       },
       "heat": 0.123,
-      "publishedAt": "2026-12-25T08:17:46.799Z"
+      "publishedAt": "2026-12-25T08:48:00.853Z"
     },
     {
-      "id": "v2ex:1267458",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "antigravity 圣诞节重置额度不重置时间，这才是好 AI，gpt 好好学学",
-      "titleZh": "AI 工具 antigravity 获好评，用户称其额度重置机制良心",
-      "why": "用户对比 antigravity 与 ChatGPT 的额度策略，认为前者更利于用户使用。",
-      "url": "https://www.v2ex.com/t/1267458",
+      "id": "github:thysrael/horizon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Thysrael/Horizon：📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "titleZh": "开源项目 Horizon：打造你的 AI 新闻雷达",
+      "why": "该工具能自动汇总资讯并生成中英文日报，因其实用性受到开发者关注。",
+      "url": "https://github.com/Thysrael/Horizon",
       "link": "",
       "metric": {
-        "comments": 11
+        "stars": 361,
+        "total": 17339
       },
-      "heat": 0.122,
-      "publishedAt": "2026-12-25T01:32:09.000Z"
+      "heat": 0.119,
+      "publishedAt": "2026-12-25T08:48:00.853Z"
     },
     {
       "id": "hf:paper:2612.41368",
@@ -436,25 +437,24 @@
         "up": 25,
         "comments": 1
       },
-      "heat": 0.12,
+      "heat": 0.118,
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
-      "id": "github:thysrael/horizon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Thysrael/Horizon：📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "titleZh": "开源项目 Horizon：打造你的 AI 新闻雷达",
-      "why": "该工具能自动汇总资讯并生成中英文日报，因其实用性受到开发者关注。",
-      "url": "https://github.com/Thysrael/Horizon",
+      "id": "v2ex:1267458",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "antigravity 圣诞节重置额度不重置时间，这才是好 AI，gpt 好好学学",
+      "titleZh": "AI 工具 antigravity 获好评，用户称其额度重置机制良心",
+      "why": "用户对比 antigravity 与 ChatGPT 的额度策略，认为前者更利于用户使用。",
+      "url": "https://www.v2ex.com/t/1267458",
       "link": "",
       "metric": {
-        "stars": 361,
-        "total": 17303
+        "comments": 11
       },
-      "heat": 0.119,
-      "publishedAt": "2026-12-25T08:17:46.799Z"
+      "heat": 0.117,
+      "publishedAt": "2026-12-25T01:32:09.000Z"
     },
     {
       "id": "hf:paper:2612.39200",
@@ -470,7 +470,7 @@
         "up": 23,
         "comments": 2
       },
-      "heat": 0.111,
+      "heat": 0.108,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -487,7 +487,7 @@
         "up": 21,
         "comments": 1
       },
-      "heat": 0.101,
+      "heat": 0.099,
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
@@ -504,7 +504,7 @@
         "up": 21,
         "comments": 1
       },
-      "heat": 0.101,
+      "heat": 0.099,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -519,9 +519,9 @@
       "link": "",
       "metric": {
         "likes": 5041,
-        "trend": 820
+        "trend": 816
       },
-      "heat": 0.099,
+      "heat": 0.096,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -538,7 +538,7 @@
         "up": 20,
         "comments": 4
       },
-      "heat": 0.096,
+      "heat": 0.094,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -552,10 +552,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1048,
-        "trend": 767
+        "likes": 1050,
+        "trend": 769
       },
-      "heat": 0.092,
+      "heat": 0.091,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -570,10 +570,10 @@
       "link": "",
       "metric": {
         "stars": 267,
-        "total": 27580
+        "total": 27592
       },
       "heat": 0.088,
-      "publishedAt": "2026-12-25T08:17:46.799Z"
+      "publishedAt": "2026-12-25T08:48:00.853Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -586,11 +586,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11647,
-        "trend": 732
+        "likes": 11650,
+        "trend": 731
       },
-      "heat": 0.088,
+      "heat": 0.086,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hf:model:zai-org/GLM-5.4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "zai-org/GLM-5.4（text-generation）",
+      "titleZh": "Hugging Face 热门模型：GLM-5.4",
+      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "link": "",
+      "metric": {
+        "likes": 812,
+        "trend": 707
+      },
+      "heat": 0.083,
+      "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
       "id": "v2ex:1267521",
@@ -605,7 +622,7 @@
       "metric": {
         "comments": 7
       },
-      "heat": 0.078,
+      "heat": 0.074,
       "publishedAt": "2026-12-25T03:46:26.000Z"
     },
     {
@@ -619,9 +636,9 @@
       "url": "https://www.v2ex.com/t/1267600",
       "link": "",
       "metric": {
-        "comments": 5
+        "comments": 6
       },
-      "heat": 0.056,
+      "heat": 0.064,
       "publishedAt": "2026-12-25T07:16:13.000Z"
     },
     {
@@ -636,10 +653,10 @@
       "link": "",
       "metric": {
         "stars": 127,
-        "total": 181381
+        "total": 181394
       },
       "heat": 0.042,
-      "publishedAt": "2026-12-25T08:17:46.799Z"
+      "publishedAt": "2026-12-25T08:48:00.853Z"
     },
     {
       "id": "hn:51041330",
@@ -652,7 +669,7 @@
       "url": "https://news.ycombinator.com/item?id=51041330",
       "link": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
       "metric": {
-        "up": 51,
+        "up": 52,
         "comments": 26
       },
       "heat": 0.039,
@@ -670,27 +687,10 @@
       "link": "",
       "metric": {
         "stars": 118,
-        "total": 9968
+        "total": 9980
       },
       "heat": 0.039,
-      "publishedAt": "2026-12-25T08:17:46.799Z"
-    },
-    {
-      "id": "github:berriai/litellm",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "BerriAI/litellm：The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "titleZh": "LiteLLM：兼容 100+ 模型 API 的轻量化网关",
-      "why": "支持将主流 LLM 统一调用格式，内置成本追踪、负载均衡等功能，是开发 AI 应用的热门工具。",
-      "url": "https://github.com/BerriAI/litellm",
-      "link": "",
-      "metric": {
-        "stars": 75,
-        "total": 65874
-      },
-      "heat": 0.025,
-      "publishedAt": "2026-12-25T08:17:46.799Z"
+      "publishedAt": "2026-12-25T08:48:00.853Z"
     }
   ],
   "homeCount": 5
