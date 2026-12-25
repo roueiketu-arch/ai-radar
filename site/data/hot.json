@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-25T15:17:41.947Z",
+  "updatedAt": "2026-12-25T15:47:57.476Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 7
+      "count": 6
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 60
+      "count": 59
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51042083",
       "link": "https://github.com/openai/codex/issues/70477",
       "metric": {
-        "up": 499,
-        "comments": 222
+        "up": 500,
+        "comments": 223
       },
       "heat": 1,
       "publishedAt": "2026-12-24T20:02:13.000Z"
@@ -64,10 +64,27 @@
       "link": "",
       "metric": {
         "stars": 2386,
-        "total": 76931
+        "total": 77019
       },
       "heat": 1,
-      "publishedAt": "2026-12-25T15:17:41.947Z"
+      "publishedAt": "2026-12-25T15:47:57.476Z"
+    },
+    {
+      "id": "hf:paper:2612.41291",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "titleZh": "3DGameAgentBench：评估AI在动态需求下的游戏开发能力",
+      "why": "该基准测试关注AI智能体在多轮对话中根据持续变化的需求开发3D游戏的能力。",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "link": "",
+      "metric": {
+        "up": 83,
+        "comments": 1
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.31967",
@@ -83,24 +100,7 @@
         "up": 72,
         "comments": 1
       },
-      "heat": 1,
-      "publishedAt": "2026-12-23T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.41291",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-      "titleZh": "3DGameAgentBench：评估AI在动态需求下的游戏开发能力",
-      "why": "该基准测试关注AI智能体在多轮对话中根据持续变化的需求开发3D游戏的能力。",
-      "url": "https://huggingface.co/papers/2612.41291",
-      "link": "",
-      "metric": {
-        "up": 66,
-        "comments": 1
-      },
-      "heat": 0.917,
+      "heat": 0.867,
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1963,
-        "total": 171291
+        "total": 171319
       },
       "heat": 0.823,
-      "publishedAt": "2026-12-25T15:17:41.947Z"
+      "publishedAt": "2026-12-25T15:47:57.476Z"
     },
     {
       "id": "v2ex:1267571",
@@ -131,10 +131,27 @@
       "url": "https://www.v2ex.com/t/1267571",
       "link": "",
       "metric": {
-        "comments": 69
+        "comments": 71
       },
-      "heat": 0.778,
+      "heat": 0.796,
       "publishedAt": "2026-12-25T06:04:09.000Z"
+    },
+    {
+      "id": "github:kalil0321/reverse-api-engineer",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "kalil0321/reverse-api-engineer：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "titleZh": "Reverse API Engineer：将任意网站一键反向工程为 API 客户…",
+      "why": "工具能配合 Cursor 和 Claude Code 使用，将网页逻辑快速转化为类型化 API。",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "link": "",
+      "metric": {
+        "stars": 1522,
+        "total": 11023
+      },
+      "heat": 0.638,
+      "publishedAt": "2026-12-25T15:47:57.476Z"
     },
     {
       "id": "hf:paper:2612.39353",
@@ -150,25 +167,8 @@
         "up": 47,
         "comments": 1
       },
-      "heat": 0.653,
+      "heat": 0.566,
       "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "id": "github:kalil0321/reverse-api-engineer",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "kalil0321/reverse-api-engineer：Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "titleZh": "Reverse API Engineer：将任意网站一键反向工程为 API 客户…",
-      "why": "工具能配合 Cursor 和 Claude Code 使用，将网页逻辑快速转化为类型化 API。",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "link": "",
-      "metric": {
-        "stars": 1522,
-        "total": 10994
-      },
-      "heat": 0.638,
-      "publishedAt": "2026-12-25T15:17:41.947Z"
     },
     {
       "id": "github:pingdotgg/t3code",
@@ -182,10 +182,10 @@
       "link": "",
       "metric": {
         "stars": 1283,
-        "total": 111787
+        "total": 111816
       },
       "heat": 0.538,
-      "publishedAt": "2026-12-25T15:17:41.947Z"
+      "publishedAt": "2026-12-25T15:47:57.476Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -198,10 +198,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1870,
-        "trend": 1543
+        "likes": 1875,
+        "trend": 1546
       },
-      "heat": 0.536,
+      "heat": 0.466,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -218,7 +218,7 @@
         "up": 35,
         "comments": 1
       },
-      "heat": 0.486,
+      "heat": 0.422,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -235,59 +235,8 @@
         "up": 133,
         "comments": 128
       },
-      "heat": 0.413,
+      "heat": 0.411,
       "publishedAt": "2026-12-24T15:58:39.000Z"
-    },
-    {
-      "id": "hf:paper:2612.41368",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "titleZh": "RSI-Galaxy：通用智能体的自我进化框架",
-      "why": "提出了一种递归自我改进框架，旨在提升长序列AI智能体在复杂工具环境下的任务执行力。",
-      "url": "https://huggingface.co/papers/2612.41368",
-      "link": "",
-      "metric": {
-        "up": 29,
-        "comments": 1
-      },
-      "heat": 0.403,
-      "publishedAt": "2026-12-23T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
-      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 2735,
-        "trend": 1137
-      },
-      "heat": 0.395,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hf:paper:2612.38897",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
-      "titleZh": "多模态大模型 LLaVA-OneVision-2.5 发布",
-      "why": "该模型通过提升视觉感知效率，增强了 AI 对视频流的实时理解能力。",
-      "url": "https://huggingface.co/papers/2612.38897",
-      "link": "",
-      "metric": {
-        "up": 27,
-        "comments": 1
-      },
-      "heat": 0.375,
-      "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
       "id": "github:google-gemini/demolab",
@@ -301,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 882,
-        "total": 9914
+        "total": 9935
       },
       "heat": 0.37,
-      "publishedAt": "2026-12-25T15:17:41.947Z"
+      "publishedAt": "2026-12-25T15:47:57.476Z"
     },
     {
       "id": "v2ex:1267442",
@@ -323,6 +272,57 @@
       "publishedAt": "2026-12-25T00:54:57.000Z"
     },
     {
+      "id": "hf:paper:2612.41368",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "titleZh": "RSI-Galaxy：通用智能体的自我进化框架",
+      "why": "提出了一种递归自我改进框架，旨在提升长序列AI智能体在复杂工具环境下的任务执行力。",
+      "url": "https://huggingface.co/papers/2612.41368",
+      "link": "",
+      "metric": {
+        "up": 29,
+        "comments": 1
+      },
+      "heat": 0.349,
+      "publishedAt": "2026-12-23T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
+      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 2737,
+        "trend": 1122
+      },
+      "heat": 0.338,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hf:paper:2612.38897",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "titleZh": "多模态大模型 LLaVA-OneVision-2.5 发布",
+      "why": "该模型通过提升视觉感知效率，增强了 AI 对视频流的实时理解能力。",
+      "url": "https://huggingface.co/papers/2612.38897",
+      "link": "",
+      "metric": {
+        "up": 27,
+        "comments": 1
+      },
+      "heat": 0.325,
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
       "id": "hf:paper:2612.41443",
       "src": "hf",
       "source": "Hugging Face",
@@ -336,7 +336,7 @@
         "up": 24,
         "comments": 1
       },
-      "heat": 0.333,
+      "heat": 0.289,
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
@@ -353,7 +353,7 @@
         "up": 22,
         "comments": 4
       },
-      "heat": 0.306,
+      "heat": 0.265,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -367,10 +367,10 @@
       "url": "https://huggingface.co/papers/2612.41450",
       "link": "",
       "metric": {
-        "up": 20,
+        "up": 21,
         "comments": 1
       },
-      "heat": 0.278,
+      "heat": 0.253,
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
@@ -384,10 +384,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1070,
+        "likes": 1071,
         "trend": 787
       },
-      "heat": 0.273,
+      "heat": 0.237,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -401,10 +401,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5073,
-        "trend": 770
+        "likes": 5079,
+        "trend": 771
       },
-      "heat": 0.267,
+      "heat": 0.232,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -418,10 +418,10 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 829,
-        "trend": 720
+        "likes": 832,
+        "trend": 723
       },
-      "heat": 0.25,
+      "heat": 0.218,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -435,10 +435,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11682,
-        "trend": 708
+        "likes": 11686,
+        "trend": 706
       },
-      "heat": 0.246,
+      "heat": 0.213,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -453,10 +453,10 @@
       "link": "",
       "metric": {
         "stars": 455,
-        "total": 61130
+        "total": 61138
       },
       "heat": 0.191,
-      "publishedAt": "2026-12-25T15:17:41.947Z"
+      "publishedAt": "2026-12-25T15:47:57.476Z"
     },
     {
       "id": "v2ex:1267479",
@@ -503,10 +503,10 @@
       "link": "",
       "metric": {
         "stars": 281,
-        "total": 10085
+        "total": 10092
       },
       "heat": 0.118,
-      "publishedAt": "2026-12-25T15:17:41.947Z"
+      "publishedAt": "2026-12-25T15:47:57.476Z"
     },
     {
       "id": "github:berriai/litellm",
@@ -520,10 +520,10 @@
       "link": "",
       "metric": {
         "stars": 267,
-        "total": 65966
+        "total": 65969
       },
       "heat": 0.112,
-      "publishedAt": "2026-12-25T15:17:41.947Z"
+      "publishedAt": "2026-12-25T15:47:57.476Z"
     },
     {
       "id": "v2ex:1267458",
@@ -558,23 +558,6 @@
       "publishedAt": "2026-12-24T23:39:49.000Z"
     },
     {
-      "id": "hn:51042829",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Local daily drivers – Qwen 4 35B-A3B and Muse Glimmer 1.5",
-      "titleZh": "本地模型 Qwen 2.5 和 Muse Glimmer 1.5 体验",
-      "why": "开发者讨论在个人电脑上运行这些模型作为日常主力工具的实际效果。",
-      "url": "https://news.ycombinator.com/item?id=51042829",
-      "link": "https://devnull.land/qwen4-glimmer-dec",
-      "metric": {
-        "up": 48,
-        "comments": 16
-      },
-      "heat": 0.085,
-      "publishedAt": "2026-12-24T21:12:20.000Z"
-    },
-    {
       "id": "v2ex:1267653",
       "src": "v2ex",
       "source": "V2EX",
@@ -585,10 +568,27 @@
       "url": "https://www.v2ex.com/t/1267653",
       "link": "",
       "metric": {
-        "comments": 9
+        "comments": 10
       },
-      "heat": 0.083,
+      "heat": 0.093,
       "publishedAt": "2026-12-25T09:25:19.000Z"
+    },
+    {
+      "id": "hn:51042829",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Local daily drivers – Qwen 4 35B-A3B and Muse Glimmer 1.5",
+      "titleZh": "本地模型 Qwen 2.5 和 Muse Glimmer 1.5 体验",
+      "why": "开发者讨论在个人电脑上运行这些模型作为日常主力工具的实际效果。",
+      "url": "https://news.ycombinator.com/item?id=51042829",
+      "link": "https://devnull.land/qwen4-glimmer-dec",
+      "metric": {
+        "up": 49,
+        "comments": 16
+      },
+      "heat": 0.086,
+      "publishedAt": "2026-12-24T21:12:20.000Z"
     },
     {
       "id": "v2ex:1267602",
@@ -650,10 +650,10 @@
       "link": "",
       "metric": {
         "stars": 127,
-        "total": 7261
+        "total": 7270
       },
       "heat": 0.053,
-      "publishedAt": "2026-12-25T15:17:41.947Z"
+      "publishedAt": "2026-12-25T15:47:57.476Z"
     },
     {
       "id": "github:mlflow/mlflow",
@@ -667,10 +667,10 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 30178
+        "total": 30187
       },
       "heat": 0.04,
-      "publishedAt": "2026-12-25T15:17:41.947Z"
+      "publishedAt": "2026-12-25T15:47:57.476Z"
     }
   ],
   "homeCount": 5
