@@ -1,16 +1,4 @@
 {
-  "v2ex:1265757": {
-    "keep": true,
-    "titleZh": "DeepSeek 服务疑似出现大规模中断",
-    "why": "用户反馈 DeepSeek 服务无法正常访问，引发对服务器稳定性的讨论。",
-    "t": 1797587264337
-  },
-  "hf:paper:2612.29160": {
-    "keep": true,
-    "titleZh": "ESPA：让消费级设备本地运行万亿参数模型",
-    "why": "论文提出一种优化方法，通过内存层级分配权重，解决移动设备运行大模型的算力瓶颈。",
-    "t": 1797587264337
-  },
   "hn:50948271": {
     "keep": true,
     "titleZh": "机器学习学生现在还应该学什么？",
@@ -2212,5 +2200,17 @@
     "titleZh": "3DGameAgentBench：评估AI在动态需求下的游戏开发能力",
     "why": "该基准测试关注AI智能体在多轮对话中根据持续变化的需求开发3D游戏的能力。",
     "t": 1798192063621
+  },
+  "github:ccch1mneyyy/dsh-go": {
+    "keep": true,
+    "titleZh": "dsh-go：在手机上运行DeepSeek等AI Agent并远程控制电脑",
+    "why": "该工具将多个AI模型Agent集成进手机，支持本地运行并实现远程桌面控制。",
+    "t": 1798193862073
+  },
+  "github:0x0funky/agent-sprite-forge": {
+    "keep": true,
+    "titleZh": "Agent-Sprite-Forge：利用AI Agent一键生成2D游戏素材",
+    "why": "开发者利用AI Agent能力，让用户通过简单的指令就能生成游戏角色、动作及地图。",
+    "t": 1798193862073
   }
 }
