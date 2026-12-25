@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:47:44.033Z",
+  "updatedAt": "2026-12-25T04:17:43.751Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 30
+      "count": 31
     },
     "github": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 57
+      "count": 60
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51036170",
       "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "metric": {
-        "up": 1115,
-        "comments": 682
+        "up": 1127,
+        "comments": 689
       },
       "heat": 1,
       "publishedAt": "2026-12-24T11:33:09.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1267256",
       "link": "",
       "metric": {
-        "comments": 114
+        "comments": 115
       },
       "heat": 1,
       "publishedAt": "2026-12-24T05:39:48.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 3035,
-        "total": 211331
+        "total": 211392
       },
       "heat": 1,
-      "publishedAt": "2026-12-25T03:47:44.033Z"
+      "publishedAt": "2026-12-25T04:17:43.751Z"
     },
     {
       "id": "hf:paper:2612.39766",
@@ -80,7 +80,7 @@
       "url": "https://huggingface.co/papers/2612.39766",
       "link": "",
       "metric": {
-        "up": 201,
+        "up": 204,
         "comments": 10
       },
       "heat": 1,
@@ -97,9 +97,9 @@
       "url": "https://www.v2ex.com/t/1267299",
       "link": "",
       "metric": {
-        "comments": 77
+        "comments": 80
       },
-      "heat": 0.713,
+      "heat": 0.731,
       "publishedAt": "2026-12-24T07:27:07.000Z"
     },
     {
@@ -114,10 +114,10 @@
       "link": "",
       "metric": {
         "stars": 1669,
-        "total": 12436
+        "total": 12452
       },
       "heat": 0.55,
-      "publishedAt": "2026-12-25T03:47:44.033Z"
+      "publishedAt": "2026-12-25T04:17:43.751Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -131,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 1251,
-        "total": 170321
+        "total": 170371
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-25T03:47:44.033Z"
+      "publishedAt": "2026-12-25T04:17:43.751Z"
     },
     {
       "id": "hn:51042083",
@@ -147,10 +147,10 @@
       "url": "https://news.ycombinator.com/item?id=51042083",
       "link": "https://github.com/openai/codex/issues/70477",
       "metric": {
-        "up": 463,
-        "comments": 197
+        "up": 468,
+        "comments": 200
       },
-      "heat": 0.346,
+      "heat": 0.347,
       "publishedAt": "2026-12-24T20:02:13.000Z"
     },
     {
@@ -165,10 +165,10 @@
       "link": "",
       "metric": {
         "stars": 1051,
-        "total": 111170
+        "total": 111194
       },
       "heat": 0.346,
-      "publishedAt": "2026-12-25T03:47:44.033Z"
+      "publishedAt": "2026-12-25T04:17:43.751Z"
     },
     {
       "id": "github:kalil0321/reverse-api-engineer",
@@ -182,10 +182,10 @@
       "link": "",
       "metric": {
         "stars": 986,
-        "total": 10251
+        "total": 10277
       },
       "heat": 0.325,
-      "publishedAt": "2026-12-25T03:47:44.033Z"
+      "publishedAt": "2026-12-25T04:17:43.751Z"
     },
     {
       "id": "hf:paper:2612.39625",
@@ -201,7 +201,7 @@
         "up": 54,
         "comments": 3
       },
-      "heat": 0.269,
+      "heat": 0.265,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -217,25 +217,8 @@
       "metric": {
         "comments": 29
       },
-      "heat": 0.225,
+      "heat": 0.223,
       "publishedAt": "2026-12-25T00:54:57.000Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
-      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 1814,
-        "trend": 1502
-      },
-      "heat": 0.187,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "github:google-gemini/demolab",
@@ -249,10 +232,27 @@
       "link": "",
       "metric": {
         "stars": 560,
-        "total": 9517
+        "total": 9540
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-25T03:47:44.033Z"
+      "publishedAt": "2026-12-25T04:17:43.751Z"
+    },
+    {
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
+      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "",
+      "metric": {
+        "likes": 1817,
+        "trend": 1504
+      },
+      "heat": 0.184,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -265,10 +265,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2702,
-        "trend": 1461
+        "likes": 2703,
+        "trend": 1442
       },
-      "heat": 0.182,
+      "heat": 0.177,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -285,7 +285,7 @@
         "up": 31,
         "comments": 2
       },
-      "heat": 0.154,
+      "heat": 0.152,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -302,7 +302,7 @@
         "up": 121,
         "comments": 122
       },
-      "heat": 0.147,
+      "heat": 0.146,
       "publishedAt": "2026-12-24T15:58:39.000Z"
     },
     {
@@ -317,10 +317,27 @@
       "link": "",
       "metric": {
         "stars": 444,
-        "total": 60910
+        "total": 60922
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-25T03:47:44.033Z"
+      "publishedAt": "2026-12-25T04:17:43.751Z"
+    },
+    {
+      "id": "github:earendil-works/pi",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "earendil-works/pi：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "titleZh": "Pi：集成了 LLM API 与代理循环的 AI 工具包",
+      "why": "提供统一的 LLM 接口与命令行终端交互，旨在简化 AI 代理开发流程。",
+      "url": "https://github.com/earendil-works/pi",
+      "link": "",
+      "metric": {
+        "stars": 422,
+        "total": 129478
+      },
+      "heat": 0.139,
+      "publishedAt": "2026-12-25T04:17:43.751Z"
     },
     {
       "id": "hn:51033607",
@@ -336,25 +353,8 @@
         "up": 198,
         "comments": 74
       },
-      "heat": 0.14,
+      "heat": 0.138,
       "publishedAt": "2026-12-24T05:23:39.000Z"
-    },
-    {
-      "id": "github:earendil-works/pi",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "earendil-works/pi：AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "titleZh": "Pi：集成了 LLM API 与代理循环的 AI 工具包",
-      "why": "提供统一的 LLM 接口与命令行终端交互，旨在简化 AI 代理开发流程。",
-      "url": "https://github.com/earendil-works/pi",
-      "link": "",
-      "metric": {
-        "stars": 422,
-        "total": 129469
-      },
-      "heat": 0.139,
-      "publishedAt": "2026-12-25T03:47:44.033Z"
     },
     {
       "id": "github:anthropics/skills",
@@ -368,10 +368,10 @@
       "link": "",
       "metric": {
         "stars": 414,
-        "total": 211958
+        "total": 211968
       },
       "heat": 0.136,
-      "publishedAt": "2026-12-25T03:47:44.033Z"
+      "publishedAt": "2026-12-25T04:17:43.751Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -385,10 +385,10 @@
       "link": "",
       "metric": {
         "stars": 373,
-        "total": 14241
+        "total": 14248
       },
       "heat": 0.123,
-      "publishedAt": "2026-12-25T03:47:44.033Z"
+      "publishedAt": "2026-12-25T04:17:43.751Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -402,10 +402,27 @@
       "link": "",
       "metric": {
         "stars": 361,
-        "total": 17124
+        "total": 17146
       },
       "heat": 0.119,
-      "publishedAt": "2026-12-25T03:47:44.033Z"
+      "publishedAt": "2026-12-25T04:17:43.751Z"
+    },
+    {
+      "id": "hf:paper:2612.39578",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "titleZh": "WorldVerse：通过生成式世界建模实现 3D 场景漫游",
+      "why": "该研究提出一种新方法，将稀疏观测转换为连贯的 3D 世界，解决多视角合成一致性问题。",
+      "url": "https://huggingface.co/papers/2612.39578",
+      "link": "",
+      "metric": {
+        "up": 23,
+        "comments": 1
+      },
+      "heat": 0.113,
+      "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.39200",
@@ -421,7 +438,7 @@
         "up": 22,
         "comments": 2
       },
-      "heat": 0.109,
+      "heat": 0.108,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -435,28 +452,11 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5027,
-        "trend": 844
+        "likes": 5029,
+        "trend": 842
       },
-      "heat": 0.105,
+      "heat": 0.103,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "hf:paper:2612.39578",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
-      "titleZh": "WorldVerse：通过生成式世界建模实现 3D 场景漫游",
-      "why": "该研究提出一种新方法，将稀疏观测转换为连贯的 3D 世界，解决多视角合成一致性问题。",
-      "url": "https://huggingface.co/papers/2612.39578",
-      "link": "",
-      "metric": {
-        "up": 20,
-        "comments": 1
-      },
-      "heat": 0.1,
-      "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.38888",
@@ -472,7 +472,7 @@
         "up": 20,
         "comments": 4
       },
-      "heat": 0.1,
+      "heat": 0.098,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -486,28 +486,11 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1038,
+        "likes": 1039,
         "trend": 759
       },
-      "heat": 0.094,
+      "heat": 0.093,
       "publishedAt": "2026-12-18T05:31:50.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
-      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 11631,
-        "trend": 756
-      },
-      "heat": 0.094,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "v2ex:1267424",
@@ -522,25 +505,25 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.093,
+      "heat": 0.092,
       "publishedAt": "2026-12-24T23:39:49.000Z"
     },
     {
-      "id": "hf:paper:2612.38500",
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
-      "titleZh": "Imagining：实现流式多模态交互的纯文本训练方法",
-      "why": "提出了一种新颖的纯文本训练方案，使模型能更高效地处理音频、视频等多模态流式输入。",
-      "url": "https://huggingface.co/papers/2612.38500",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
+      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "up": 18,
-        "comments": 2
+        "likes": 11631,
+        "trend": 749
       },
-      "heat": 0.09,
-      "publishedAt": "2026-12-22T19:00:00.000Z"
+      "heat": 0.092,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "github:google/skills",
@@ -554,10 +537,10 @@
       "link": "",
       "metric": {
         "stars": 267,
-        "total": 27505
+        "total": 27514
       },
       "heat": 0.088,
-      "publishedAt": "2026-12-25T03:47:44.033Z"
+      "publishedAt": "2026-12-25T04:17:43.751Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -573,7 +556,7 @@
         "likes": 797,
         "trend": 693
       },
-      "heat": 0.086,
+      "heat": 0.085,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -589,7 +572,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.078,
+      "heat": 0.077,
       "publishedAt": "2026-12-25T02:19:29.000Z"
     },
     {
@@ -605,7 +588,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.07,
+      "heat": 0.069,
       "publishedAt": "2026-12-23T18:30:44.000Z"
     },
     {
@@ -622,7 +605,24 @@
         "up": 14,
         "comments": 2
       },
-      "heat": 0.07,
+      "heat": 0.069,
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.38570",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "titleZh": "新研究：AI 智能体应如何更有效地调用历史记忆？",
+      "why": "研究提出智能体应执行记忆而非仅将其作为文本阅读，以提升决策能力。",
+      "url": "https://huggingface.co/papers/2612.38570",
+      "link": "",
+      "metric": {
+        "up": 14,
+        "comments": 2
+      },
+      "heat": 0.069,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -653,26 +653,10 @@
       "link": "",
       "metric": {
         "stars": 127,
-        "total": 181235
+        "total": 181252
       },
       "heat": 0.042,
-      "publishedAt": "2026-12-25T03:47:44.033Z"
-    },
-    {
-      "id": "v2ex:1267365",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "测试了 GPT 6.3-Astra 官方订阅和两个中转站的回答，感觉中转站都不可信啊",
-      "titleZh": "GPT-4o Astra 官方版与中转站服务质量差异测评",
-      "why": "网友实测发现中转站 API 在逻辑理解与指令遵循能力上与官方原版存在明显差距。",
-      "url": "https://www.v2ex.com/t/1267365",
-      "link": "",
-      "metric": {
-        "comments": 5
-      },
-      "heat": 0.039,
-      "publishedAt": "2026-12-24T10:57:59.000Z"
+      "publishedAt": "2026-12-25T04:17:43.751Z"
     },
     {
       "id": "github:pydantic/monty",
@@ -686,10 +670,27 @@
       "link": "",
       "metric": {
         "stars": 118,
-        "total": 9906
+        "total": 9912
       },
       "heat": 0.039,
-      "publishedAt": "2026-12-25T03:47:44.033Z"
+      "publishedAt": "2026-12-25T04:17:43.751Z"
+    },
+    {
+      "id": "hn:51041330",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "titleZh": "硅谷热议：AI是否应该掌控人类社会",
+      "why": "针对AI治理与未来人类控制权的伦理大讨论引发广泛关注。",
+      "url": "https://news.ycombinator.com/item?id=51041330",
+      "link": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "metric": {
+        "up": 47,
+        "comments": 22
+      },
+      "heat": 0.036,
+      "publishedAt": "2026-12-24T18:55:36.000Z"
     }
   ],
   "homeCount": 5
