@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "openrouter:moonshotai/kimi-k3.2-flash",
+      "source": "openrouter",
+      "sourceName": "OpenRouter 模型列表",
+      "vendor": "Moonshot",
+      "category": "model",
+      "title": "Moonshot AI: Kimi K3.2 Flash 上架 OpenRouter",
+      "summary": "Kimi K3.2 Flash 作为 Moonshot AI 推出的首个 Flash 系列多模态推理模型现已上线 OpenRouter。该模型支持 104 万 tokens 上下文窗口，在处理高吞吐量与低延迟任务时具有成本效益。定价方面，输入价格为每百万 tokens 0.30 美元，输出价格为每百万 tokens 1.20 美元。",
+      "originalTitle": "MoonshotAI: Kimi K3.2 Flash（OpenRouter 上架）",
+      "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+      "publishedAt": "2026-12-25T13:57:46.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "claude-code-releases:102c55218715",
       "source": "claude-code-releases",
       "sourceName": "Claude Code Releases",
@@ -5334,9 +5349,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-24T04:17:43.425Z",
+  "updatedAt": "2026-12-25T14:47:42.868Z",
   "schema": 2,
   "since": "2026-10-25T16:00:00.000Z",
   "days": 60,
-  "total": 1075
+  "total": 1076
 }

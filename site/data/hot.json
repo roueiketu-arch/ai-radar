@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:17:51.312Z",
+  "updatedAt": "2026-12-25T14:47:42.868Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 32
+      "count": 33
     },
     "github": {
       "ok": true,
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2386,
-        "total": 76777
+        "total": 76853
       },
       "heat": 1,
-      "publishedAt": "2026-12-25T14:17:51.312Z"
+      "publishedAt": "2026-12-25T14:47:42.868Z"
     },
     {
       "id": "hf:paper:2612.31967",
@@ -80,10 +80,27 @@
       "url": "https://huggingface.co/papers/2612.31967",
       "link": "",
       "metric": {
-        "up": 71,
+        "up": 72,
         "comments": 1
       },
       "heat": 1,
+      "publishedAt": "2026-12-23T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.41291",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "titleZh": "3DGameAgentBench：评估AI在动态需求下的游戏开发能力",
+      "why": "该基准测试关注AI智能体在多轮对话中根据持续变化的需求开发3D游戏的能力。",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "link": "",
+      "metric": {
+        "up": 61,
+        "comments": 1
+      },
+      "heat": 0.847,
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
@@ -98,27 +115,26 @@
       "link": "",
       "metric": {
         "stars": 1963,
-        "total": 171208
+        "total": 171252
       },
       "heat": 0.823,
-      "publishedAt": "2026-12-25T14:17:51.312Z"
+      "publishedAt": "2026-12-25T14:47:42.868Z"
     },
     {
-      "id": "hf:paper:2612.41291",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-      "titleZh": "3DGameAgentBench：评估AI在动态需求下的游戏开发能力",
-      "why": "该基准测试关注AI智能体在多轮对话中根据持续变化的需求开发3D游戏的能力。",
-      "url": "https://huggingface.co/papers/2612.41291",
+      "id": "v2ex:1267571",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Anthropic 收书、又销毁，到底要干嘛？",
+      "titleZh": "Anthropic 收集并销毁大量书籍引发争议",
+      "why": "网友热议 Anthropic 扫描图书并销毁原件的行为，担忧其版权争议及行业垄断。",
+      "url": "https://www.v2ex.com/t/1267571",
       "link": "",
       "metric": {
-        "up": 50,
-        "comments": 1
+        "comments": 69
       },
-      "heat": 0.704,
-      "publishedAt": "2026-12-23T19:00:00.000Z"
+      "heat": 0.778,
+      "publishedAt": "2026-12-25T06:04:09.000Z"
     },
     {
       "id": "hf:paper:2612.39353",
@@ -134,7 +150,7 @@
         "up": 47,
         "comments": 1
       },
-      "heat": 0.662,
+      "heat": 0.653,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -149,27 +165,10 @@
       "link": "",
       "metric": {
         "stars": 1522,
-        "total": 10916
+        "total": 10949
       },
       "heat": 0.638,
-      "publishedAt": "2026-12-25T14:17:51.312Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
-      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 1866,
-        "trend": 1540
-      },
-      "heat": 0.542,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
+      "publishedAt": "2026-12-25T14:47:42.868Z"
     },
     {
       "id": "github:pingdotgg/t3code",
@@ -183,10 +182,27 @@
       "link": "",
       "metric": {
         "stars": 1283,
-        "total": 111725
+        "total": 111755
       },
       "heat": 0.538,
-      "publishedAt": "2026-12-25T14:17:51.312Z"
+      "publishedAt": "2026-12-25T14:47:42.868Z"
+    },
+    {
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
+      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "",
+      "metric": {
+        "likes": 1869,
+        "trend": 1542
+      },
+      "heat": 0.535,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "hf:paper:2612.39578",
@@ -202,7 +218,7 @@
         "up": 35,
         "comments": 1
       },
-      "heat": 0.493,
+      "heat": 0.486,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -223,23 +239,6 @@
       "publishedAt": "2026-12-24T15:58:39.000Z"
     },
     {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
-      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 2731,
-        "trend": 1160
-      },
-      "heat": 0.408,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
       "id": "hf:paper:2612.41368",
       "src": "hf",
       "source": "Hugging Face",
@@ -253,8 +252,25 @@
         "up": 29,
         "comments": 1
       },
-      "heat": 0.408,
+      "heat": 0.403,
       "publishedAt": "2026-12-23T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
+      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 2735,
+        "trend": 1153
+      },
+      "heat": 0.4,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hf:paper:2612.38897",
@@ -270,7 +286,7 @@
         "up": 27,
         "comments": 1
       },
-      "heat": 0.38,
+      "heat": 0.375,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -285,10 +301,10 @@
       "link": "",
       "metric": {
         "stars": 882,
-        "total": 9865
+        "total": 9889
       },
       "heat": 0.37,
-      "publishedAt": "2026-12-25T14:17:51.312Z"
+      "publishedAt": "2026-12-25T14:47:42.868Z"
     },
     {
       "id": "v2ex:1267442",
@@ -320,7 +336,7 @@
         "up": 24,
         "comments": 1
       },
-      "heat": 0.338,
+      "heat": 0.333,
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
@@ -337,8 +353,25 @@
         "up": 22,
         "comments": 4
       },
-      "heat": 0.31,
+      "heat": 0.306,
       "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.41450",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "titleZh": "AI智能体自我进化研究：RSIBench基准测试",
+      "why": "探讨AI智能体能否通过自我优化改进工具调用与执行能力。",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "link": "",
+      "metric": {
+        "up": 20,
+        "comments": 1
+      },
+      "heat": 0.278,
+      "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -351,10 +384,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1067,
-        "trend": 784
+        "likes": 1069,
+        "trend": 786
       },
-      "heat": 0.276,
+      "heat": 0.273,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -368,28 +401,11 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5066,
-        "trend": 777
+        "likes": 5067,
+        "trend": 775
       },
-      "heat": 0.274,
+      "heat": 0.269,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "hf:paper:2612.41450",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "titleZh": "AI智能体自我进化研究：RSIBench基准测试",
-      "why": "探讨AI智能体能否通过自我优化改进工具调用与执行能力。",
-      "url": "https://huggingface.co/papers/2612.41450",
-      "link": "",
-      "metric": {
-        "up": 19,
-        "comments": 1
-      },
-      "heat": 0.268,
-      "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -402,10 +418,10 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 828,
-        "trend": 719
+        "likes": 829,
+        "trend": 720
       },
-      "heat": 0.253,
+      "heat": 0.25,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -419,10 +435,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11680,
-        "trend": 712
+        "likes": 11681,
+        "trend": 710
       },
-      "heat": 0.251,
+      "heat": 0.247,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -437,10 +453,10 @@
       "link": "",
       "metric": {
         "stars": 455,
-        "total": 61118
+        "total": 61126
       },
       "heat": 0.191,
-      "publishedAt": "2026-12-25T14:17:51.312Z"
+      "publishedAt": "2026-12-25T14:47:42.868Z"
     },
     {
       "id": "v2ex:1267479",
@@ -487,10 +503,10 @@
       "link": "",
       "metric": {
         "stars": 281,
-        "total": 10061
+        "total": 10073
       },
       "heat": 0.118,
-      "publishedAt": "2026-12-25T14:17:51.312Z"
+      "publishedAt": "2026-12-25T14:47:42.868Z"
     },
     {
       "id": "github:berriai/litellm",
@@ -504,10 +520,10 @@
       "link": "",
       "metric": {
         "stars": 267,
-        "total": 65951
+        "total": 65960
       },
       "heat": 0.112,
-      "publishedAt": "2026-12-25T14:17:51.312Z"
+      "publishedAt": "2026-12-25T14:47:42.868Z"
     },
     {
       "id": "v2ex:1267458",
@@ -584,10 +600,10 @@
       "url": "https://news.ycombinator.com/item?id=51042829",
       "link": "https://devnull.land/qwen4-glimmer-dec",
       "metric": {
-        "up": 47,
+        "up": 48,
         "comments": 12
       },
-      "heat": 0.075,
+      "heat": 0.076,
       "publishedAt": "2026-12-24T21:12:20.000Z"
     },
     {
@@ -634,26 +650,10 @@
       "link": "",
       "metric": {
         "stars": 127,
-        "total": 7225
+        "total": 7247
       },
       "heat": 0.053,
-      "publishedAt": "2026-12-25T14:17:51.312Z"
-    },
-    {
-      "id": "v2ex:1267574",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 竟然会主动退款",
-      "titleZh": "Claude 对账号封禁后的退款处理引发讨论",
-      "why": "网友发现被封禁账号后，Claude 竟然能主动按比例退还订阅费用。",
-      "url": "https://www.v2ex.com/t/1267574",
-      "link": "",
-      "metric": {
-        "comments": 5
-      },
-      "heat": 0.046,
-      "publishedAt": "2026-12-25T06:06:25.000Z"
+      "publishedAt": "2026-12-25T14:47:42.868Z"
     },
     {
       "id": "github:mlflow/mlflow",
@@ -667,10 +667,10 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 30148
+        "total": 30166
       },
       "heat": 0.04,
-      "publishedAt": "2026-12-25T14:17:51.312Z"
+      "publishedAt": "2026-12-25T14:47:42.868Z"
     }
   ],
   "homeCount": 5
