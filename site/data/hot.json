@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:39:15.652Z",
+  "updatedAt": "2026-12-25T16:47:41.401Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -31,7 +31,7 @@
       "link": "https://github.com/openai/codex/issues/70477",
       "metric": {
         "up": 501,
-        "comments": 224
+        "comments": 228
       },
       "heat": 1,
       "publishedAt": "2026-12-24T20:02:13.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2386,
-        "total": 77139
+        "total": 77162
       },
       "heat": 1,
-      "publishedAt": "2026-12-25T16:39:15.652Z"
+      "publishedAt": "2026-12-25T16:47:41.401Z"
     },
     {
       "id": "hf:paper:2612.41291",
@@ -97,10 +97,10 @@
       "url": "https://huggingface.co/papers/2612.31967",
       "link": "",
       "metric": {
-        "up": 76,
+        "up": 77,
         "comments": 1
       },
-      "heat": 0.864,
+      "heat": 0.875,
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 1963,
-        "total": 171375
+        "total": 171379
       },
       "heat": 0.823,
-      "publishedAt": "2026-12-25T16:39:15.652Z"
+      "publishedAt": "2026-12-25T16:47:41.401Z"
     },
     {
       "id": "github:kalil0321/reverse-api-engineer",
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 1522,
-        "total": 11087
+        "total": 11096
       },
       "heat": 0.638,
-      "publishedAt": "2026-12-25T16:39:15.652Z"
+      "publishedAt": "2026-12-25T16:47:41.401Z"
     },
     {
       "id": "github:pingdotgg/t3code",
@@ -165,10 +165,10 @@
       "link": "",
       "metric": {
         "stars": 1283,
-        "total": 111868
+        "total": 111879
       },
       "heat": 0.538,
-      "publishedAt": "2026-12-25T16:39:15.652Z"
+      "publishedAt": "2026-12-25T16:47:41.401Z"
     },
     {
       "id": "hf:paper:2612.39353",
@@ -198,10 +198,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1883,
-        "trend": 1553
+        "likes": 1885,
+        "trend": 1555
       },
-      "heat": 0.441,
+      "heat": 0.442,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -233,10 +233,10 @@
       "link": "",
       "metric": {
         "stars": 882,
-        "total": 9968
+        "total": 9973
       },
       "heat": 0.37,
-      "publishedAt": "2026-12-25T16:39:15.652Z"
+      "publishedAt": "2026-12-25T16:47:41.401Z"
     },
     {
       "id": "v2ex:1267442",
@@ -333,10 +333,10 @@
       "url": "https://huggingface.co/papers/2612.41450",
       "link": "",
       "metric": {
-        "up": 22,
+        "up": 23,
         "comments": 1
       },
-      "heat": 0.25,
+      "heat": 0.261,
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
@@ -384,7 +384,7 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5083,
+        "likes": 5084,
         "trend": 769
       },
       "heat": 0.218,
@@ -418,8 +418,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11690,
-        "trend": 700
+        "likes": 11692,
+        "trend": 701
       },
       "heat": 0.199,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -436,10 +436,10 @@
       "link": "",
       "metric": {
         "stars": 455,
-        "total": 61158
+        "total": 61160
       },
       "heat": 0.191,
-      "publishedAt": "2026-12-25T16:39:15.652Z"
+      "publishedAt": "2026-12-25T16:47:41.401Z"
     },
     {
       "id": "v2ex:1267479",
@@ -458,6 +458,23 @@
       "publishedAt": "2026-12-25T02:19:29.000Z"
     },
     {
+      "id": "hn:51050528",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "titleZh": "Anthropic 隐私条款引质疑：禁用数据训练后是否仍用于强化学习？",
+      "why": "用户担忧即便在设置中关闭了模型训练，聊天数据仍可能被用于构建强化学习环境。",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "link": "",
+      "metric": {
+        "up": 55,
+        "comments": 37
+      },
+      "heat": 0.135,
+      "publishedAt": "2026-12-25T15:34:21.000Z"
+    },
+    {
       "id": "hn:51041330",
       "src": "hn",
       "source": "Hacker News",
@@ -471,7 +488,7 @@
         "up": 54,
         "comments": 30
       },
-      "heat": 0.12,
+      "heat": 0.119,
       "publishedAt": "2026-12-24T18:55:36.000Z"
     },
     {
@@ -486,10 +503,10 @@
       "link": "",
       "metric": {
         "stars": 281,
-        "total": 10110
+        "total": 10112
       },
       "heat": 0.118,
-      "publishedAt": "2026-12-25T16:39:15.652Z"
+      "publishedAt": "2026-12-25T16:47:41.401Z"
     },
     {
       "id": "github:berriai/litellm",
@@ -503,27 +520,10 @@
       "link": "",
       "metric": {
         "stars": 267,
-        "total": 65977
+        "total": 65979
       },
       "heat": 0.112,
-      "publishedAt": "2026-12-25T16:39:15.652Z"
-    },
-    {
-      "id": "hn:51050528",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "titleZh": "Anthropic 隐私条款引质疑：禁用数据训练后是否仍用于强化学习？",
-      "why": "用户担忧即便在设置中关闭了模型训练，聊天数据仍可能被用于构建强化学习环境。",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "link": "",
-      "metric": {
-        "up": 43,
-        "comments": 30
-      },
-      "heat": 0.109,
-      "publishedAt": "2026-12-25T15:34:21.000Z"
+      "publishedAt": "2026-12-25T16:47:41.401Z"
     },
     {
       "id": "v2ex:1267458",
@@ -587,7 +587,7 @@
         "up": 52,
         "comments": 16
       },
-      "heat": 0.089,
+      "heat": 0.088,
       "publishedAt": "2026-12-24T21:12:20.000Z"
     },
     {
@@ -623,6 +623,23 @@
       "publishedAt": "2026-12-25T03:46:26.000Z"
     },
     {
+      "id": "hn:51050198",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "titleZh": "The Grug Brained AI-Developer：程序员如何应对 LL…",
+      "why": "文章探讨了软件开发者在 LLM 普及背景下的思维转变与应对之道。",
+      "url": "https://news.ycombinator.com/item?id=51050198",
+      "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "metric": {
+        "up": 40,
+        "comments": 7
+      },
+      "heat": 0.056,
+      "publishedAt": "2026-12-25T14:59:14.000Z"
+    },
+    {
       "id": "v2ex:1267600",
       "src": "v2ex",
       "source": "V2EX",
@@ -650,27 +667,10 @@
       "link": "",
       "metric": {
         "stars": 127,
-        "total": 7287
+        "total": 7289
       },
       "heat": 0.053,
-      "publishedAt": "2026-12-25T16:39:15.652Z"
-    },
-    {
-      "id": "hn:51050198",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-      "titleZh": "The Grug Brained AI-Developer：程序员如何应对 LL…",
-      "why": "文章探讨了软件开发者在 LLM 普及背景下的思维转变与应对之道。",
-      "url": "https://news.ycombinator.com/item?id=51050198",
-      "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "metric": {
-        "up": 38,
-        "comments": 5
-      },
-      "heat": 0.051,
-      "publishedAt": "2026-12-25T14:59:14.000Z"
+      "publishedAt": "2026-12-25T16:47:41.401Z"
     },
     {
       "id": "github:mlflow/mlflow",
@@ -684,10 +684,10 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 30201
+        "total": 30202
       },
       "heat": 0.04,
-      "publishedAt": "2026-12-25T16:39:15.652Z"
+      "publishedAt": "2026-12-25T16:47:41.401Z"
     }
   ],
   "homeCount": 5
