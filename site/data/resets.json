@@ -423,6 +423,17 @@
     },
     {
       "product": "codex",
+      "at": "2026-09-09T18:23:34.000Z",
+      "url": "https://x.com/thsottiaux/status/2097752790177370535",
+      "note": "There was a bit of a kerfuffle this morning with some banked resets not fully applying when used in ChatGPT Work and Codex. Everyone who used one in the affected time window is getting another one and…",
+      "scope": "",
+      "type": "banked",
+      "usableUntil": "",
+      "via": "claude-resets.com",
+      "trackerId": "codex:2097752790177370535"
+    },
+    {
+      "product": "codex",
       "at": "2026-09-08T01:56:57.000Z",
       "url": "https://x.com/thsottiaux/status/2097174560412246215",
       "note": "All reset for everyone. Enjoy the week with Astra.",
@@ -666,7 +677,11 @@
       "note": "Added a banked reset to 500k users of ChatGPT Work and Codex. What’s been happening: - Just released the ability to use a banked reset from web and mobile. Before today you could only do it in the des…",
       "scope": "",
       "via": "claude-resets.com",
-      "trackerId": "codex:2076418567143408112"
+      "trackerId": "codex:2076418567143408112",
+      "alsoIds": [
+        "codex:2076365965915467978"
+      ],
+      "type": "banked"
     },
     {
       "product": "codex",
@@ -780,6 +795,17 @@
       "trackerId": "claude:2065621176735646006"
     },
     {
+      "product": "codex",
+      "at": "2026-06-12T00:11:11.000Z",
+      "url": "https://x.com/OpenAI/status/2065225362544726371",
+      "note": "We heard you wanted to use Codex rate limit resets on your own time. Starting today, we’re rolling out the ability to save rate limit resets to use later. We’re starting Go, Plus, Pro, and Business us…",
+      "scope": "",
+      "type": "banked",
+      "usableUntil": "",
+      "via": "claude-resets.com",
+      "trackerId": "codex:2065225362544726371"
+    },
+    {
       "product": "gemini",
       "at": "2026-06-11T19:47:37.000Z",
       "url": "https://x.com/_anshulr/status/2065159034869830019",
@@ -877,6 +903,17 @@
       "scope": "all paid tiers",
       "via": "claude-resets.com",
       "trackerId": "gemini:2057331857755422922"
+    },
+    {
+      "product": "codex",
+      "at": "2026-05-19T21:34:37.000Z",
+      "url": "https://x.com/thsottiaux/status/2056851041132696025",
+      "note": "At some point I counted one like, so I went and did the thing. Enjoy your Codex usage. We had a few things to celebrate this week",
+      "scope": "",
+      "type": "",
+      "usableUntil": "",
+      "via": "claude-resets.com",
+      "trackerId": "codex:2056851041132696025"
     },
     {
       "product": "codex",
@@ -1075,6 +1112,28 @@
       "scope": "",
       "via": "claude-resets.com",
       "trackerId": "codex:1986166501435711936"
+    },
+    {
+      "product": "codex",
+      "at": "2025-11-02T01:23:30.000Z",
+      "url": "https://x.com/embirico/status/1984793457949622761",
+      "note": "We just reset Codex rate limits for everyone, and refunded all Codex credit usage up until 1p PT Friday. Enjoy! Why: On Thursday we rolled out credits to give users options between our $20 and $200 pl…",
+      "scope": "",
+      "type": "",
+      "usableUntil": "",
+      "via": "claude-resets.com",
+      "trackerId": "codex:1984793457949622761"
+    },
+    {
+      "product": "codex",
+      "at": "2025-10-30T17:59:19.000Z",
+      "url": "https://x.com/OpenAIDevs/status/1983956896852988014",
+      "note": "Introducing credits for Codex on ChatGPT Plus and Pro. Credits give you more usage beyond what’s included in your plan, kicking in when you hit limits. As a bonus, we also reset Codex rate limits for…",
+      "scope": "",
+      "type": "",
+      "usableUntil": "",
+      "via": "claude-resets.com",
+      "trackerId": "codex:1983956896852988014"
     },
     {
       "product": "codex",
