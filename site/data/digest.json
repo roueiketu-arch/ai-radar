@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T13:19:20.620Z",
-  "rangeStart": "2026-12-17T13:17:41.985Z",
-  "rangeEnd": "2026-12-24T13:17:41.985Z",
-  "total": 42,
-  "intro": "近期 AI 行业迎来高产期，OpenAI 与 Anthropic 先后发布多款高性能模型与专业应用，智能体与实时交互功能显著增强，且大厂在安全合规与开发流程优化上动作频频。",
+  "generatedAt": "2026-12-25T01:47:50.217Z",
+  "rangeStart": "2026-12-18T01:47:44.849Z",
+  "rangeEnd": "2026-12-25T01:47:44.849Z",
+  "total": 36,
+  "intro": "本周各大模型厂商全面出击：OpenAI 发布 GPT-6.3 Astra 与 Voyager 系列模型，Anthropic 推出了 Claude 5.6 系列，Google 则推出了 Gemini Helium。AI 领域正从通用推理加速迈向多模态实时交互与专业领域的深度定制化。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,7 +15,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-22T19:00:00.000Z",
-      "why": "GPT-6.3 Astra 刷新了金融推理标杆，结合垂直领域数据，为金融开发场景提供更强效的分析工具。"
+      "why": "GPT-6.3 Astra 在金融分析领域表现突出，不仅大幅降低成本，还提升了专业判断力。"
     },
     {
       "id": "claude-release-notes:December 21, 2026:cebe5a5f8d9e",
@@ -26,18 +26,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-21T12:00:00.000Z",
-      "why": "Claude Opus 5.6 深度优化长时代理编码能力，为复杂知识工作提供更具性价比的专业模型选择。"
-    },
-    {
-      "id": "openai-news:3aeade938fba",
-      "title": "OpenAI发布GPT-Live-1.2，支持实时全双工视频",
-      "summary": "OpenAI推出GPT-Live-1.2模型，首次实现原生全双工视频交互，模型可同时听、说并感知实时视频流或屏幕共享内容。该模型现已向ChatGPT Plus、Pro等付费用户及API开发者开放，支持语音和视频同步处理。此外，OpenAI还同步增加了多语言语音选项，并在模型推理性能与语音自然度方面进行了优化。",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "vendor": "OpenAI",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "why": "GPT-Live-1.2 实现原生全双工视频与语音交互，极大拓展了实时 AI 辅助与感知类应用的开发边界。"
+      "why": "Claude Opus 5.6 强化了长时代理编码能力，为复杂知识工作提供了更强大的底层支持。"
     },
     {
       "id": "openrouter:google/gemini-helium",
@@ -48,7 +37,18 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-18T16:45:38.000Z",
-      "why": "Gemini Helium 以百万级上下文支持与高性价比，成为处理长文档及多模态数据分析的高效替代方案。"
+      "why": "Gemini Helium 提供百万级上下文及全面多模态能力，进一步丰富了开发者的模型选型池。"
+    },
+    {
+      "id": "openai-news:3aeade938fba",
+      "title": "OpenAI发布GPT-Live-1.2，支持实时全双工视频",
+      "summary": "OpenAI推出GPT-Live-1.2模型，首次实现原生全双工视频交互，模型可同时听、说并感知实时视频流或屏幕共享内容。该模型现已向ChatGPT Plus、Pro等付费用户及API开发者开放，支持语音和视频同步处理。此外，OpenAI还同步增加了多语言语音选项，并在模型推理性能与语音自然度方面进行了优化。",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "vendor": "OpenAI",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "why": "GPT-Live-1.2 实现的原生全双工视频交互，极大拓宽了 AI 在实时感知场景的应用边界。"
     },
     {
       "id": "claude-release-notes:December 22, 2026:4829bafbad94",
@@ -59,7 +59,7 @@
       "category": "feature",
       "importance": 4,
       "publishedAt": "2026-12-22T12:00:00.000Z",
-      "why": "Resumable Messages 功能解决了长文本生成中断痛点，显著提升了开发者构建复杂 Agent 的稳定性。"
+      "why": "Resumable Messages 功能解决了长文本中断带来的体验痛点，提升了 API 使用的稳定性。"
     }
   ]
 }
