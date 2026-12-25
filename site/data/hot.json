@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T05:47:42.746Z",
+  "updatedAt": "2026-12-25T06:17:44.937Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 32
+      "count": 33
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51036170",
       "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "metric": {
-        "up": 1150,
-        "comments": 705
+        "up": 1158,
+        "comments": 712
       },
       "heat": 1,
       "publishedAt": "2026-12-24T11:33:09.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 3035,
-        "total": 211569
+        "total": 211665
       },
       "heat": 1,
-      "publishedAt": "2026-12-25T05:47:42.746Z"
+      "publishedAt": "2026-12-25T06:17:44.937Z"
     },
     {
       "id": "hf:paper:2612.39766",
@@ -87,6 +87,22 @@
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
+      "id": "v2ex:1267469",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "你有没有那些之前一个人想做但做不到, 现在有了 AI 实现的东西?",
+      "titleZh": "AI如何助力普通人实现个人开发梦想？",
+      "why": "网友分享通过AI辅助重拾代码项目及零基础开发APP的经历，引发社区对于AI降低开发门槛的讨论。",
+      "url": "https://www.v2ex.com/t/1267469",
+      "link": "",
+      "metric": {
+        "comments": 54
+      },
+      "heat": 0.683,
+      "publishedAt": "2026-12-25T01:49:58.000Z"
+    },
+    {
       "id": "github:nvidia/noca",
       "src": "github",
       "source": "GitHub 趋势",
@@ -98,10 +114,10 @@
       "link": "",
       "metric": {
         "stars": 1669,
-        "total": 12515
+        "total": 12533
       },
       "heat": 0.55,
-      "publishedAt": "2026-12-25T05:47:42.746Z"
+      "publishedAt": "2026-12-25T06:17:44.937Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -115,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 1251,
-        "total": 170486
+        "total": 170526
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-25T05:47:42.746Z"
+      "publishedAt": "2026-12-25T06:17:44.937Z"
     },
     {
       "id": "github:pingdotgg/t3code",
@@ -132,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 1051,
-        "total": 111258
+        "total": 111282
       },
       "heat": 0.346,
-      "publishedAt": "2026-12-25T05:47:42.746Z"
+      "publishedAt": "2026-12-25T06:17:44.937Z"
     },
     {
       "id": "hn:51042083",
@@ -148,10 +164,10 @@
       "url": "https://news.ycombinator.com/item?id=51042083",
       "link": "https://github.com/openai/codex/issues/70477",
       "metric": {
-        "up": 473,
-        "comments": 204
+        "up": 474,
+        "comments": 208
       },
-      "heat": 0.344,
+      "heat": 0.345,
       "publishedAt": "2026-12-24T20:02:13.000Z"
     },
     {
@@ -166,10 +182,10 @@
       "link": "",
       "metric": {
         "stars": 986,
-        "total": 10376
+        "total": 10420
       },
       "heat": 0.325,
-      "publishedAt": "2026-12-25T05:47:42.746Z"
+      "publishedAt": "2026-12-25T06:17:44.937Z"
     },
     {
       "id": "v2ex:1267442",
@@ -182,9 +198,9 @@
       "url": "https://www.v2ex.com/t/1267442",
       "link": "",
       "metric": {
-        "comments": 29
+        "comments": 30
       },
-      "heat": 0.287,
+      "heat": 0.297,
       "publishedAt": "2026-12-25T00:54:57.000Z"
     },
     {
@@ -205,6 +221,23 @@
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
+      "id": "hf:paper:2612.39353",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "titleZh": "Multivac-RSI：实现通用的递归自我改进框架",
+      "why": "提出一套支持算法自我演化和改进的平台，旨在通过统一循环实现通用目标。",
+      "url": "https://huggingface.co/papers/2612.39353",
+      "link": "",
+      "metric": {
+        "up": 41,
+        "comments": 1
+      },
+      "heat": 0.201,
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
       "id": "github:google-gemini/demolab",
       "src": "github",
       "source": "GitHub 趋势",
@@ -216,10 +249,10 @@
       "link": "",
       "metric": {
         "stars": 560,
-        "total": 9579
+        "total": 9594
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-25T05:47:42.746Z"
+      "publishedAt": "2026-12-25T06:17:44.937Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -232,8 +265,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1826,
-        "trend": 1510
+        "likes": 1831,
+        "trend": 1513
       },
       "heat": 0.185,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -249,28 +282,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2710,
-        "trend": 1396
+        "likes": 2711,
+        "trend": 1382
       },
-      "heat": 0.171,
+      "heat": 0.169,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hf:paper:2612.39353",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-      "titleZh": "Multivac-RSI：实现通用的递归自我改进框架",
-      "why": "提出一套支持算法自我演化和改进的平台，旨在通过统一循环实现通用目标。",
-      "url": "https://huggingface.co/papers/2612.39353",
-      "link": "",
-      "metric": {
-        "up": 32,
-        "comments": 1
-      },
-      "heat": 0.157,
-      "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.38306",
@@ -290,6 +306,22 @@
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
+      "id": "v2ex:1267479",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "开发用中转站真的比用官方套餐便宜吗",
+      "titleZh": "开发者探讨：使用 AI API 中转站真的更省钱吗？",
+      "why": "用户反馈使用中转站消耗额度异常，引发社区对 API 计费透明度的讨论。",
+      "url": "https://www.v2ex.com/t/1267479",
+      "link": "",
+      "metric": {
+        "comments": 15
+      },
+      "heat": 0.149,
+      "publishedAt": "2026-12-25T02:19:29.000Z"
+    },
+    {
       "id": "github:alibaba/open-code-review",
       "src": "github",
       "source": "GitHub 趋势",
@@ -301,10 +333,10 @@
       "link": "",
       "metric": {
         "stars": 444,
-        "total": 60941
+        "total": 60945
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-25T05:47:42.746Z"
+      "publishedAt": "2026-12-25T06:17:44.937Z"
     },
     {
       "id": "hn:51039208",
@@ -317,10 +349,10 @@
       "url": "https://news.ycombinator.com/item?id=51039208",
       "link": "",
       "metric": {
-        "up": 124,
+        "up": 125,
         "comments": 124
       },
-      "heat": 0.145,
+      "heat": 0.144,
       "publishedAt": "2026-12-24T15:58:39.000Z"
     },
     {
@@ -335,10 +367,10 @@
       "link": "",
       "metric": {
         "stars": 422,
-        "total": 129505
+        "total": 129514
       },
       "heat": 0.139,
-      "publishedAt": "2026-12-25T05:47:42.746Z"
+      "publishedAt": "2026-12-25T06:17:44.937Z"
     },
     {
       "id": "github:anthropics/skills",
@@ -352,26 +384,10 @@
       "link": "",
       "metric": {
         "stars": 414,
-        "total": 211995
+        "total": 212013
       },
       "heat": 0.136,
-      "publishedAt": "2026-12-25T05:47:42.746Z"
-    },
-    {
-      "id": "v2ex:1267479",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "开发用中转站真的比用官方套餐便宜吗",
-      "titleZh": "开发者探讨：使用 AI API 中转站真的更省钱吗？",
-      "why": "用户反馈使用中转站消耗额度异常，引发社区对 API 计费透明度的讨论。",
-      "url": "https://www.v2ex.com/t/1267479",
-      "link": "",
-      "metric": {
-        "comments": 13
-      },
-      "heat": 0.129,
-      "publishedAt": "2026-12-25T02:19:29.000Z"
+      "publishedAt": "2026-12-25T06:17:44.937Z"
     },
     {
       "id": "hf:paper:2612.39578",
@@ -384,10 +400,10 @@
       "url": "https://huggingface.co/papers/2612.39578",
       "link": "",
       "metric": {
-        "up": 26,
+        "up": 27,
         "comments": 1
       },
-      "heat": 0.127,
+      "heat": 0.132,
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
@@ -402,10 +418,10 @@
       "link": "",
       "metric": {
         "stars": 373,
-        "total": 14276
+        "total": 14289
       },
       "heat": 0.123,
-      "publishedAt": "2026-12-25T05:47:42.746Z"
+      "publishedAt": "2026-12-25T06:17:44.937Z"
     },
     {
       "id": "v2ex:1267424",
@@ -435,10 +451,27 @@
       "link": "",
       "metric": {
         "stars": 361,
-        "total": 17194
+        "total": 17214
       },
       "heat": 0.119,
-      "publishedAt": "2026-12-25T05:47:42.746Z"
+      "publishedAt": "2026-12-25T06:17:44.937Z"
+    },
+    {
+      "id": "hf:paper:2612.31967",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "titleZh": "论文：从自主智能体迈向自演化组织",
+      "why": "探讨如何将AI架构从单一智能体演进为具备协同与自我更新能力的组织形态。",
+      "url": "https://huggingface.co/papers/2612.31967",
+      "link": "",
+      "metric": {
+        "up": 24,
+        "comments": 1
+      },
+      "heat": 0.118,
+      "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.39200",
@@ -468,28 +501,27 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5032,
-        "trend": 837
+        "likes": 5033,
+        "trend": 831
       },
-      "heat": 0.103,
+      "heat": 0.102,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
-      "id": "hf:paper:2612.31967",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-      "titleZh": "论文：从自主智能体迈向自演化组织",
-      "why": "探讨如何将AI架构从单一智能体演进为具备协同与自我更新能力的组织形态。",
-      "url": "https://huggingface.co/papers/2612.31967",
+      "id": "v2ex:1267458",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "antigravity 圣诞节重置额度不重置时间，这才是好 AI，gpt 好好学学",
+      "titleZh": "AI 工具 antigravity 获好评，用户称其额度重置机制良心",
+      "why": "用户对比 antigravity 与 ChatGPT 的额度策略，认为前者更利于用户使用。",
+      "url": "https://www.v2ex.com/t/1267458",
       "link": "",
       "metric": {
-        "up": 20,
-        "comments": 1
+        "comments": 10
       },
-      "heat": 0.098,
-      "publishedAt": "2026-12-23T19:00:00.000Z"
+      "heat": 0.099,
+      "publishedAt": "2026-12-25T01:32:09.000Z"
     },
     {
       "id": "hf:paper:2612.38888",
@@ -526,6 +558,23 @@
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
+      "id": "hf:paper:2612.41443",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "titleZh": "PixRenderer：告别VAE的实时生成式参考渲染技术",
+      "why": "研究者提出一种新架构，解决了现有生成式渲染在实时交互中速度慢且色彩受限的问题。",
+      "url": "https://huggingface.co/papers/2612.41443",
+      "link": "",
+      "metric": {
+        "up": 19,
+        "comments": 1
+      },
+      "heat": 0.093,
+      "publishedAt": "2026-12-23T19:00:00.000Z"
+    },
+    {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
       "src": "hf",
       "source": "Hugging Face",
@@ -536,27 +585,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11636,
+        "likes": 11638,
         "trend": 740
       },
       "heat": 0.091,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "v2ex:1267119",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 圣诞特效",
-      "titleZh": "Claude 网页版上线圣诞节雪花特效",
-      "why": "Claude 在节日期间推出的交互式飘雪效果引发用户在社区分享讨论。",
-      "url": "https://www.v2ex.com/t/1267119",
-      "link": "",
-      "metric": {
-        "comments": 9
-      },
-      "heat": 0.089,
-      "publishedAt": "2026-12-23T18:30:44.000Z"
     },
     {
       "id": "github:google/skills",
@@ -570,43 +603,10 @@
       "link": "",
       "metric": {
         "stars": 267,
-        "total": 27535
+        "total": 27545
       },
       "heat": 0.088,
-      "publishedAt": "2026-12-25T05:47:42.746Z"
-    },
-    {
-      "id": "hf:paper:2612.41443",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-      "titleZh": "PixRenderer：告别VAE的实时生成式参考渲染技术",
-      "why": "研究者提出一种新架构，解决了现有生成式渲染在实时交互中速度慢且色彩受限的问题。",
-      "url": "https://huggingface.co/papers/2612.41443",
-      "link": "",
-      "metric": {
-        "up": 18,
-        "comments": 1
-      },
-      "heat": 0.088,
-      "publishedAt": "2026-12-23T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1267458",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "antigravity 圣诞节重置额度不重置时间，这才是好 AI，gpt 好好学学",
-      "titleZh": "AI 工具 antigravity 获好评，用户称其额度重置机制良心",
-      "why": "用户对比 antigravity 与 ChatGPT 的额度策略，认为前者更利于用户使用。",
-      "url": "https://www.v2ex.com/t/1267458",
-      "link": "",
-      "metric": {
-        "comments": 8
-      },
-      "heat": 0.079,
-      "publishedAt": "2026-12-25T01:32:09.000Z"
+      "publishedAt": "2026-12-25T06:17:44.937Z"
     },
     {
       "id": "v2ex:1267521",
@@ -619,9 +619,9 @@
       "url": "https://www.v2ex.com/t/1267521",
       "link": "",
       "metric": {
-        "comments": 5
+        "comments": 6
       },
-      "heat": 0.05,
+      "heat": 0.059,
       "publishedAt": "2026-12-25T03:46:26.000Z"
     },
     {
@@ -636,10 +636,10 @@
       "link": "",
       "metric": {
         "stars": 127,
-        "total": 181289
+        "total": 181312
       },
       "heat": 0.042,
-      "publishedAt": "2026-12-25T05:47:42.746Z"
+      "publishedAt": "2026-12-25T06:17:44.937Z"
     },
     {
       "id": "github:pydantic/monty",
@@ -653,10 +653,10 @@
       "link": "",
       "metric": {
         "stars": 118,
-        "total": 9927
+        "total": 9936
       },
       "heat": 0.039,
-      "publishedAt": "2026-12-25T05:47:42.746Z"
+      "publishedAt": "2026-12-25T06:17:44.937Z"
     },
     {
       "id": "hn:51041330",
@@ -687,10 +687,10 @@
       "link": "",
       "metric": {
         "stars": 75,
-        "total": 65836
+        "total": 65839
       },
       "heat": 0.025,
-      "publishedAt": "2026-12-25T05:47:42.746Z"
+      "publishedAt": "2026-12-25T06:17:44.937Z"
     }
   ],
   "homeCount": 5
