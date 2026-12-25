@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:17:42.232Z",
+  "updatedAt": "2026-12-25T23:47:43.176Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51050528",
       "link": "",
       "metric": {
-        "up": 229,
-        "comments": 160
+        "up": 235,
+        "comments": 162
       },
       "heat": 1,
       "publishedAt": "2026-12-25T15:34:21.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2386,
-        "total": 77550
+        "total": 77573
       },
       "heat": 1,
-      "publishedAt": "2026-12-25T23:17:42.232Z"
+      "publishedAt": "2026-12-25T23:47:43.176Z"
     },
     {
       "id": "hf:paper:2612.41450",
@@ -97,11 +97,28 @@
       "url": "https://huggingface.co/papers/2612.41291",
       "link": "",
       "metric": {
-        "up": 96,
+        "up": 97,
         "comments": 1
       },
-      "heat": 0.96,
+      "heat": 0.97,
       "publishedAt": "2026-12-23T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51050669",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Inference Cooperative",
+      "titleZh": "Inference Cooperative：让 AI 推理回归用户掌控",
+      "why": "网友探讨如何通过分布式协作实现不受单一巨头公司控制的 AI 模型推理。",
+      "url": "https://news.ycombinator.com/item?id=51050669",
+      "link": "https://docs.inference.coop/",
+      "metric": {
+        "up": 263,
+        "comments": 99
+      },
+      "heat": 0.825,
+      "publishedAt": "2026-12-25T15:49:54.000Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -115,27 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1963,
-        "total": 171697
+        "total": 171733
       },
       "heat": 0.823,
-      "publishedAt": "2026-12-25T23:17:42.232Z"
-    },
-    {
-      "id": "hn:51050669",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Inference Cooperative",
-      "titleZh": "Inference Cooperative：让 AI 推理回归用户掌控",
-      "why": "网友探讨如何通过分布式协作实现不受单一巨头公司控制的 AI 模型推理。",
-      "url": "https://news.ycombinator.com/item?id=51050669",
-      "link": "https://docs.inference.coop/",
-      "metric": {
-        "up": 253,
-        "comments": 95
-      },
-      "heat": 0.807,
-      "publishedAt": "2026-12-25T15:49:54.000Z"
+      "publishedAt": "2026-12-25T23:47:43.176Z"
     },
     {
       "id": "hf:paper:2612.31967",
@@ -166,10 +166,27 @@
       "link": "",
       "metric": {
         "stars": 1522,
-        "total": 11457
+        "total": 11480
       },
       "heat": 0.638,
-      "publishedAt": "2026-12-25T23:17:42.232Z"
+      "publishedAt": "2026-12-25T23:47:43.176Z"
+    },
+    {
+      "id": "hn:51053188",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "titleZh": "Anthropic员工确认Claude 3 Opus过度防御",
+      "why": "网友讨论该模型对规则和安全护栏过于敏感，影响了正常使用。",
+      "url": "https://news.ycombinator.com/item?id=51053188",
+      "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "metric": {
+        "up": 143,
+        "comments": 90
+      },
+      "heat": 0.578,
+      "publishedAt": "2026-12-25T19:58:31.000Z"
     },
     {
       "id": "github:pingdotgg/t3code",
@@ -183,27 +200,10 @@
       "link": "",
       "metric": {
         "stars": 1283,
-        "total": 112198
+        "total": 112223
       },
       "heat": 0.538,
-      "publishedAt": "2026-12-25T23:17:42.232Z"
-    },
-    {
-      "id": "hn:51053188",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "titleZh": "Anthropic员工确认Claude 3 Opus过度防御",
-      "why": "网友讨论该模型对规则和安全护栏过于敏感，影响了正常使用。",
-      "url": "https://news.ycombinator.com/item?id=51053188",
-      "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "metric": {
-        "up": 118,
-        "comments": 76
-      },
-      "heat": 0.492,
-      "publishedAt": "2026-12-25T19:58:31.000Z"
+      "publishedAt": "2026-12-25T23:47:43.176Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -217,10 +217,10 @@
       "link": "",
       "metric": {
         "stars": 1026,
-        "total": 17979
+        "total": 18004
       },
       "heat": 0.43,
-      "publishedAt": "2026-12-25T23:17:42.232Z"
+      "publishedAt": "2026-12-25T23:47:43.176Z"
     },
     {
       "id": "github:google-gemini/demolab",
@@ -234,10 +234,10 @@
       "link": "",
       "metric": {
         "stars": 882,
-        "total": 10155
+        "total": 10169
       },
       "heat": 0.37,
-      "publishedAt": "2026-12-25T23:17:42.232Z"
+      "publishedAt": "2026-12-25T23:47:43.176Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -250,10 +250,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1921,
-        "trend": 1445
+        "likes": 1923,
+        "trend": 1425
       },
-      "heat": 0.361,
+      "heat": 0.356,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -300,10 +300,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2774,
-        "trend": 1027
+        "likes": 2777,
+        "trend": 1019
       },
-      "heat": 0.257,
+      "heat": 0.255,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -337,7 +337,7 @@
         "up": 53,
         "comments": 36
       },
-      "heat": 0.228,
+      "heat": 0.224,
       "publishedAt": "2026-12-25T16:21:01.000Z"
     },
     {
@@ -351,10 +351,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1090,
-        "trend": 801
+        "likes": 1091,
+        "trend": 792
       },
-      "heat": 0.2,
+      "heat": 0.198,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -369,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 455,
-        "total": 61251
+        "total": 61259
       },
       "heat": 0.191,
-      "publishedAt": "2026-12-25T23:17:42.232Z"
+      "publishedAt": "2026-12-25T23:47:43.176Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -385,8 +385,8 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 855,
-        "trend": 746
+        "likes": 857,
+        "trend": 748
       },
       "heat": 0.187,
       "publishedAt": "2026-12-01T12:44:53.000Z"
@@ -402,10 +402,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5098,
-        "trend": 746
+        "likes": 5097,
+        "trend": 738
       },
-      "heat": 0.187,
+      "heat": 0.185,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -419,10 +419,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11718,
-        "trend": 698
+        "likes": 11719,
+        "trend": 697
       },
-      "heat": 0.175,
+      "heat": 0.174,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -439,7 +439,7 @@
         "up": 68,
         "comments": 13
       },
-      "heat": 0.171,
+      "heat": 0.168,
       "publishedAt": "2026-12-25T14:59:14.000Z"
     },
     {
@@ -453,10 +453,27 @@
       "url": "https://www.v2ex.com/t/1267653",
       "link": "",
       "metric": {
-        "comments": 18
+        "comments": 19
       },
-      "heat": 0.157,
+      "heat": 0.165,
       "publishedAt": "2026-12-25T09:25:19.000Z"
+    },
+    {
+      "id": "hf:paper:2612.40964",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "MoRA-World: A World Robots Can Practice In",
+      "titleZh": "MoRA-World：为机器人打造的模拟训练环境",
+      "why": "该研究结合视频生成与 3D 指导，通过混合神经模拟器解决机器人训练数据采集难的问题。",
+      "url": "https://huggingface.co/papers/2612.40964",
+      "link": "",
+      "metric": {
+        "up": 16,
+        "comments": 1
+      },
+      "heat": 0.16,
+      "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
       "id": "v2ex:1267479",
@@ -473,23 +490,6 @@
       },
       "heat": 0.157,
       "publishedAt": "2026-12-25T02:19:29.000Z"
-    },
-    {
-      "id": "hf:paper:2612.40964",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "MoRA-World: A World Robots Can Practice In",
-      "titleZh": "MoRA-World：为机器人打造的模拟训练环境",
-      "why": "该研究结合视频生成与 3D 指导，通过混合神经模拟器解决机器人训练数据采集难的问题。",
-      "url": "https://huggingface.co/papers/2612.40964",
-      "link": "",
-      "metric": {
-        "up": 15,
-        "comments": 1
-      },
-      "heat": 0.15,
-      "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.41441",
@@ -519,10 +519,10 @@
       "url": "https://news.ycombinator.com/item?id=51051890",
       "link": "https://github.com/italianconcerto/roguelm",
       "metric": {
-        "up": 55,
-        "comments": 6
+        "up": 56,
+        "comments": 7
       },
-      "heat": 0.122,
+      "heat": 0.125,
       "publishedAt": "2026-12-25T17:48:18.000Z"
     },
     {
@@ -554,10 +554,10 @@
       "link": "",
       "metric": {
         "stars": 281,
-        "total": 10195
+        "total": 10202
       },
       "heat": 0.118,
-      "publishedAt": "2026-12-25T23:17:42.232Z"
+      "publishedAt": "2026-12-25T23:47:43.176Z"
     },
     {
       "id": "github:berriai/litellm",
@@ -571,10 +571,10 @@
       "link": "",
       "metric": {
         "stars": 267,
-        "total": 66035
+        "total": 66042
       },
       "heat": 0.112,
-      "publishedAt": "2026-12-25T23:17:42.232Z"
+      "publishedAt": "2026-12-25T23:47:43.176Z"
     },
     {
       "id": "v2ex:1267458",
@@ -636,7 +636,7 @@
       "url": "https://news.ycombinator.com/item?id=51050546",
       "link": "https://twitter.com/MistralAI/status/2136113685974421903",
       "metric": {
-        "up": 35,
+        "up": 36,
         "comments": 9
       },
       "heat": 0.097,
@@ -688,7 +688,7 @@
         "up": 33,
         "comments": 1
       },
-      "heat": 0.064,
+      "heat": 0.063,
       "publishedAt": "2026-12-25T17:35:19.000Z"
     }
   ],
