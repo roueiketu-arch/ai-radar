@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:17:44.004Z",
+  "updatedAt": "2026-12-25T12:47:42.771Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=51042083",
       "link": "https://github.com/openai/codex/issues/70477",
       "metric": {
-        "up": 491,
+        "up": 492,
         "comments": 219
       },
       "heat": 1,
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2386,
-        "total": 76509
+        "total": 76580
       },
       "heat": 1,
-      "publishedAt": "2026-12-25T12:17:44.004Z"
+      "publishedAt": "2026-12-25T12:47:42.771Z"
     },
     {
       "id": "hf:paper:2612.31967",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1963,
-        "total": 171086
+        "total": 171112
       },
       "heat": 0.823,
-      "publishedAt": "2026-12-25T12:17:44.004Z"
+      "publishedAt": "2026-12-25T12:47:42.771Z"
     },
     {
       "id": "hf:paper:2612.39353",
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1522,
-        "total": 10798
+        "total": 10827
       },
       "heat": 0.638,
-      "publishedAt": "2026-12-25T12:17:44.004Z"
+      "publishedAt": "2026-12-25T12:47:42.771Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -148,8 +148,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1862,
-        "trend": 1536
+        "likes": 1863,
+        "trend": 1537
       },
       "heat": 0.591,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -166,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 1283,
-        "total": 111607
+        "total": 111631
       },
       "heat": 0.538,
-      "publishedAt": "2026-12-25T12:17:44.004Z"
+      "publishedAt": "2026-12-25T12:47:42.771Z"
     },
     {
       "id": "hf:paper:2612.39578",
@@ -216,11 +216,28 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2724,
-        "trend": 1203
+        "likes": 2725,
+        "trend": 1191
       },
-      "heat": 0.463,
+      "heat": 0.458,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hf:paper:2612.41368",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "titleZh": "RSI-Galaxy：通用智能体的自我进化框架",
+      "why": "提出了一种递归自我改进框架，旨在提升长序列AI智能体在复杂工具环境下的任务执行力。",
+      "url": "https://huggingface.co/papers/2612.41368",
+      "link": "",
+      "metric": {
+        "up": 28,
+        "comments": 1
+      },
+      "heat": 0.431,
+      "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
       "id": "hn:51039208",
@@ -236,25 +253,8 @@
         "up": 133,
         "comments": 127
       },
-      "heat": 0.417,
+      "heat": 0.416,
       "publishedAt": "2026-12-24T15:58:39.000Z"
-    },
-    {
-      "id": "hf:paper:2612.41368",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "titleZh": "RSI-Galaxy：通用智能体的自我进化框架",
-      "why": "提出了一种递归自我改进框架，旨在提升长序列AI智能体在复杂工具环境下的任务执行力。",
-      "url": "https://huggingface.co/papers/2612.41368",
-      "link": "",
-      "metric": {
-        "up": 27,
-        "comments": 1
-      },
-      "heat": 0.415,
-      "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.38897",
@@ -285,10 +285,10 @@
       "link": "",
       "metric": {
         "stars": 882,
-        "total": 9803
+        "total": 9819
       },
       "heat": 0.37,
-      "publishedAt": "2026-12-25T12:17:44.004Z"
+      "publishedAt": "2026-12-25T12:47:42.771Z"
     },
     {
       "id": "hf:paper:2612.41443",
@@ -351,10 +351,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5059,
-        "trend": 797
+        "likes": 5060,
+        "trend": 795
       },
-      "heat": 0.307,
+      "heat": 0.306,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -368,8 +368,8 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1061,
-        "trend": 779
+        "likes": 1062,
+        "trend": 780
       },
       "heat": 0.3,
       "publishedAt": "2026-12-18T05:31:50.000Z"
@@ -386,9 +386,9 @@
       "link": "",
       "metric": {
         "likes": 11672,
-        "trend": 725
+        "trend": 721
       },
-      "heat": 0.279,
+      "heat": 0.277,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -402,8 +402,8 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 824,
-        "trend": 715
+        "likes": 825,
+        "trend": 716
       },
       "heat": 0.275,
       "publishedAt": "2026-12-01T12:44:53.000Z"
@@ -419,10 +419,10 @@
       "url": "https://huggingface.co/papers/2612.41450",
       "link": "",
       "metric": {
-        "up": 16,
+        "up": 17,
         "comments": 1
       },
-      "heat": 0.246,
+      "heat": 0.262,
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
@@ -437,10 +437,10 @@
       "link": "",
       "metric": {
         "stars": 455,
-        "total": 61083
+        "total": 61096
       },
       "heat": 0.191,
-      "publishedAt": "2026-12-25T12:17:44.004Z"
+      "publishedAt": "2026-12-25T12:47:42.771Z"
     },
     {
       "id": "v2ex:1267479",
@@ -487,10 +487,10 @@
       "link": "",
       "metric": {
         "stars": 281,
-        "total": 10028
+        "total": 10036
       },
       "heat": 0.118,
-      "publishedAt": "2026-12-25T12:17:44.004Z"
+      "publishedAt": "2026-12-25T12:47:42.771Z"
     },
     {
       "id": "v2ex:1267458",
@@ -536,10 +536,10 @@
       "link": "",
       "metric": {
         "stars": 267,
-        "total": 65927
+        "total": 65937
       },
       "heat": 0.112,
-      "publishedAt": "2026-12-25T12:17:44.004Z"
+      "publishedAt": "2026-12-25T12:47:42.771Z"
     },
     {
       "id": "v2ex:1267653",
@@ -584,10 +584,10 @@
       "url": "https://news.ycombinator.com/item?id=51042829",
       "link": "https://devnull.land/qwen4-glimmer-dec",
       "metric": {
-        "up": 43,
-        "comments": 10
+        "up": 45,
+        "comments": 12
       },
-      "heat": 0.068,
+      "heat": 0.074,
       "publishedAt": "2026-12-24T21:12:20.000Z"
     },
     {
@@ -634,10 +634,10 @@
       "link": "",
       "metric": {
         "stars": 127,
-        "total": 7185
+        "total": 7190
       },
       "heat": 0.053,
-      "publishedAt": "2026-12-25T12:17:44.004Z"
+      "publishedAt": "2026-12-25T12:47:42.771Z"
     },
     {
       "id": "github:mlflow/mlflow",
@@ -651,10 +651,10 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 30114
+        "total": 30121
       },
       "heat": 0.04,
-      "publishedAt": "2026-12-25T12:17:44.004Z"
+      "publishedAt": "2026-12-25T12:47:42.771Z"
     }
   ],
   "homeCount": 5
