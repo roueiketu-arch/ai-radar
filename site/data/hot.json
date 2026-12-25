@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:54:36.651Z",
+  "updatedAt": "2026-12-25T02:17:43.770Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 28
+      "count": 30
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51036170",
       "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "metric": {
-        "up": 1081,
-        "comments": 664
+        "up": 1090,
+        "comments": 667
       },
       "heat": 1,
       "publishedAt": "2026-12-24T11:33:09.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 3035,
-        "total": 210961
+        "total": 211024
       },
       "heat": 1,
-      "publishedAt": "2026-12-25T01:54:36.651Z"
+      "publishedAt": "2026-12-25T02:17:43.770Z"
     },
     {
       "id": "hf:paper:2612.39766",
@@ -97,9 +97,9 @@
       "url": "https://www.v2ex.com/t/1267299",
       "link": "",
       "metric": {
-        "comments": 71
+        "comments": 73
       },
-      "heat": 0.711,
+      "heat": 0.727,
       "publishedAt": "2026-12-24T07:27:07.000Z"
     },
     {
@@ -114,10 +114,10 @@
       "link": "",
       "metric": {
         "stars": 1669,
-        "total": 12353
+        "total": 12371
       },
       "heat": 0.55,
-      "publishedAt": "2026-12-25T01:54:36.651Z"
+      "publishedAt": "2026-12-25T02:17:43.770Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -131,27 +131,10 @@
       "link": "",
       "metric": {
         "stars": 1251,
-        "total": 170130
+        "total": 170169
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-25T01:54:36.651Z"
-    },
-    {
-      "id": "hn:51042083",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "titleZh": "OpenAI Codex 不再支持通过代码创作音乐",
-      "why": "用户发现 Codex 拒绝生成 MIDI 或乐谱格式的原创音乐，引发关于版权保护的讨论。",
-      "url": "https://news.ycombinator.com/item?id=51042083",
-      "link": "https://github.com/openai/codex/issues/70477",
-      "metric": {
-        "up": 446,
-        "comments": 194
-      },
-      "heat": 0.346,
-      "publishedAt": "2026-12-24T20:02:13.000Z"
+      "publishedAt": "2026-12-25T02:17:43.770Z"
     },
     {
       "id": "github:pingdotgg/t3code",
@@ -165,10 +148,27 @@
       "link": "",
       "metric": {
         "stars": 1051,
-        "total": 111054
+        "total": 111074
       },
       "heat": 0.346,
-      "publishedAt": "2026-12-25T01:54:36.651Z"
+      "publishedAt": "2026-12-25T02:17:43.770Z"
+    },
+    {
+      "id": "hn:51042083",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "titleZh": "OpenAI Codex 不再支持通过代码创作音乐",
+      "why": "用户发现 Codex 拒绝生成 MIDI 或乐谱格式的原创音乐，引发关于版权保护的讨论。",
+      "url": "https://news.ycombinator.com/item?id=51042083",
+      "link": "https://github.com/openai/codex/issues/70477",
+      "metric": {
+        "up": 449,
+        "comments": 194
+      },
+      "heat": 0.345,
+      "publishedAt": "2026-12-24T20:02:13.000Z"
     },
     {
       "id": "github:kalil0321/reverse-api-engineer",
@@ -182,26 +182,10 @@
       "link": "",
       "metric": {
         "stars": 986,
-        "total": 10082
+        "total": 10119
       },
       "heat": 0.325,
-      "publishedAt": "2026-12-25T01:54:36.651Z"
-    },
-    {
-      "id": "v2ex:1266902",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 用不完了",
-      "titleZh": "Claude 3.5 Sonnet 用量倍增后的用户反馈",
-      "why": "Claude 提升了对话额度，用户表示即使高强度使用也难以消耗完毕。",
-      "url": "https://www.v2ex.com/t/1266902",
-      "link": "",
-      "metric": {
-        "comments": 34
-      },
-      "heat": 0.281,
-      "publishedAt": "2026-12-23T03:37:32.000Z"
+      "publishedAt": "2026-12-25T02:17:43.770Z"
     },
     {
       "id": "hf:paper:2612.39625",
@@ -215,7 +199,7 @@
       "link": "",
       "metric": {
         "up": 54,
-        "comments": 2
+        "comments": 3
       },
       "heat": 0.271,
       "publishedAt": "2026-12-22T19:00:00.000Z"
@@ -231,10 +215,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2694,
-        "trend": 1519
+        "likes": 2696,
+        "trend": 1501
       },
-      "heat": 0.191,
+      "heat": 0.189,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -266,10 +250,26 @@
       "link": "",
       "metric": {
         "stars": 560,
-        "total": 9435
+        "total": 9450
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-25T01:54:36.651Z"
+      "publishedAt": "2026-12-25T02:17:43.770Z"
+    },
+    {
+      "id": "v2ex:1267442",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "第一次订阅 Claude，根本用不完",
+      "titleZh": "Claude Pro订阅体验：Opus模型效率高",
+      "why": "用户分享订阅Claude Pro后使用Opus模型的极高性价比体验。",
+      "url": "https://www.v2ex.com/t/1267442",
+      "link": "",
+      "metric": {
+        "comments": 19
+      },
+      "heat": 0.157,
+      "publishedAt": "2026-12-25T00:54:57.000Z"
     },
     {
       "id": "hf:paper:2612.38306",
@@ -302,7 +302,7 @@
         "up": 119,
         "comments": 121
       },
-      "heat": 0.15,
+      "heat": 0.149,
       "publishedAt": "2026-12-24T15:58:39.000Z"
     },
     {
@@ -317,10 +317,10 @@
       "link": "",
       "metric": {
         "stars": 444,
-        "total": 60868
+        "total": 60882
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-25T01:54:36.651Z"
+      "publishedAt": "2026-12-25T02:17:43.770Z"
     },
     {
       "id": "hn:51033607",
@@ -336,7 +336,7 @@
         "up": 198,
         "comments": 74
       },
-      "heat": 0.144,
+      "heat": 0.143,
       "publishedAt": "2026-12-24T05:23:39.000Z"
     },
     {
@@ -351,10 +351,10 @@
       "link": "",
       "metric": {
         "stars": 422,
-        "total": 129417
+        "total": 129423
       },
       "heat": 0.139,
-      "publishedAt": "2026-12-25T01:54:36.651Z"
+      "publishedAt": "2026-12-25T02:17:43.770Z"
     },
     {
       "id": "github:anthropics/skills",
@@ -368,10 +368,10 @@
       "link": "",
       "metric": {
         "stars": 414,
-        "total": 211910
+        "total": 211923
       },
       "heat": 0.136,
-      "publishedAt": "2026-12-25T01:54:36.651Z"
+      "publishedAt": "2026-12-25T02:17:43.770Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -385,10 +385,10 @@
       "link": "",
       "metric": {
         "stars": 373,
-        "total": 14200
+        "total": 14211
       },
       "heat": 0.123,
-      "publishedAt": "2026-12-25T01:54:36.651Z"
+      "publishedAt": "2026-12-25T02:17:43.770Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -402,10 +402,10 @@
       "link": "",
       "metric": {
         "stars": 361,
-        "total": 16999
+        "total": 17026
       },
       "heat": 0.119,
-      "publishedAt": "2026-12-25T01:54:36.651Z"
+      "publishedAt": "2026-12-25T02:17:43.770Z"
     },
     {
       "id": "hf:paper:2612.39200",
@@ -435,8 +435,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5018,
-        "trend": 854
+        "likes": 5021,
+        "trend": 852
       },
       "heat": 0.107,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -458,6 +458,23 @@
       "publishedAt": "2026-12-24T23:39:49.000Z"
     },
     {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 1035,
+        "trend": 758
+      },
+      "heat": 0.095,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
       "src": "hf",
       "source": "Hugging Face",
@@ -469,27 +486,10 @@
       "link": "",
       "metric": {
         "likes": 11626,
-        "trend": 764
-      },
-      "heat": 0.096,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 1032,
         "trend": 757
       },
       "heat": 0.095,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hf:paper:2612.38888",
@@ -537,10 +537,10 @@
       "link": "",
       "metric": {
         "stars": 267,
-        "total": 27468
+        "total": 27475
       },
       "heat": 0.088,
-      "publishedAt": "2026-12-25T01:54:36.651Z"
+      "publishedAt": "2026-12-25T02:17:43.770Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -553,10 +553,10 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 788,
-        "trend": 687
+        "likes": 793,
+        "trend": 691
       },
-      "heat": 0.086,
+      "heat": 0.087,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -653,10 +653,10 @@
       "link": "",
       "metric": {
         "stars": 127,
-        "total": 181147
+        "total": 181163
       },
       "heat": 0.042,
-      "publishedAt": "2026-12-25T01:54:36.651Z"
+      "publishedAt": "2026-12-25T02:17:43.770Z"
     },
     {
       "id": "github:pydantic/monty",
@@ -670,10 +670,10 @@
       "link": "",
       "metric": {
         "stars": 118,
-        "total": 9877
+        "total": 9885
       },
       "heat": 0.039,
-      "publishedAt": "2026-12-25T01:54:36.651Z"
+      "publishedAt": "2026-12-25T02:17:43.770Z"
     },
     {
       "id": "hn:51041330",
