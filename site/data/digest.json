@@ -1,22 +1,11 @@
 {
-  "generatedAt": "2026-12-25T01:47:50.217Z",
-  "rangeStart": "2026-12-18T01:47:44.849Z",
-  "rangeEnd": "2026-12-25T01:47:44.849Z",
-  "total": 36,
-  "intro": "本周各大模型厂商全面出击：OpenAI 发布 GPT-6.3 Astra 与 Voyager 系列模型，Anthropic 推出了 Claude 5.6 系列，Google 则推出了 Gemini Helium。AI 领域正从通用推理加速迈向多模态实时交互与专业领域的深度定制化。",
+  "generatedAt": "2026-12-25T14:18:03.758Z",
+  "rangeStart": "2026-12-18T14:17:51.312Z",
+  "rangeEnd": "2026-12-25T14:17:51.312Z",
+  "total": 30,
+  "intro": "近期AI领域竞争白热化，OpenAI发布Voyager项目及GPT-6.3系列，Anthropic推出Claude 5.6模型，Google更新Gemini Helium，智能体与编码能力实现跨越式升级。",
   "model": "gemini-3.1-flash-lite",
   "items": [
-    {
-      "id": "openai-news:aeb6ccc70b9b",
-      "title": "OpenAI推出GPT-6.3 Astra及金融服务版ChatGPT更新",
-      "summary": "OpenAI发布了GPT-6.3 Astra模型，在金融推理、判断力及搜索能力上显著提升。该模型在内部投行任务评估中表现优于Claude Fable 5.2且成本更低。同时更新了金融服务版ChatGPT，新增了公司筛选工具，并整合了LSEG共识估算与Grata Intelligence私有公司数据，旨在帮助金融专业人士更高效地进行深度分析。",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "vendor": "OpenAI",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-22T19:00:00.000Z",
-      "why": "GPT-6.3 Astra 在金融分析领域表现突出，不仅大幅降低成本，还提升了专业判断力。"
-    },
     {
       "id": "claude-release-notes:December 21, 2026:cebe5a5f8d9e",
       "title": "Anthropic发布Claude Opus 5.6",
@@ -26,7 +15,29 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-21T12:00:00.000Z",
-      "why": "Claude Opus 5.6 强化了长时代理编码能力，为复杂知识工作提供了更强大的底层支持。"
+      "why": "Claude Opus 5.6强化长时代理编码与知识工作，是目前Claude最强主力模型。"
+    },
+    {
+      "id": "openai-news:6c6bf9729b70",
+      "title": "OpenAI 推出 Voyager 项目与首款模型 GPT-Ada",
+      "summary": "OpenAI 推出了名为 Voyager 的新项目，旨在为企业和研究人员提供先进的 AI 能力以解决复杂问题。该项目推出的首款模型 GPT-Ada 在芯片设计、代码优化和游戏开发等任务中展现出了极高的速度和推理能力。目前该项目面向合作伙伴和研究机构开放申请。",
+      "url": "https://openai.com/index/voyager",
+      "vendor": "OpenAI",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "why": "Voyager项目及GPT-Ada在芯片与游戏开发任务表现优异，开启AI自主生产力新篇章。"
+    },
+    {
+      "id": "openai-news:aeb6ccc70b9b",
+      "title": "OpenAI推出GPT-6.3 Astra及金融服务版ChatGPT更新",
+      "summary": "OpenAI发布了GPT-6.3 Astra模型，在金融推理、判断力及搜索能力上显著提升。该模型在内部投行任务评估中表现优于Claude Fable 5.2且成本更低。同时更新了金融服务版ChatGPT，新增了公司筛选工具，并整合了LSEG共识估算与Grata Intelligence私有公司数据，旨在帮助金融专业人士更高效地进行深度分析。",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "vendor": "OpenAI",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "why": "GPT-6.3 Astra在金融推理领域超越竞品，标志着垂直领域AI模型能力的再次进阶。"
     },
     {
       "id": "openrouter:google/gemini-helium",
@@ -37,18 +48,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-18T16:45:38.000Z",
-      "why": "Gemini Helium 提供百万级上下文及全面多模态能力，进一步丰富了开发者的模型选型池。"
-    },
-    {
-      "id": "openai-news:3aeade938fba",
-      "title": "OpenAI发布GPT-Live-1.2，支持实时全双工视频",
-      "summary": "OpenAI推出GPT-Live-1.2模型，首次实现原生全双工视频交互，模型可同时听、说并感知实时视频流或屏幕共享内容。该模型现已向ChatGPT Plus、Pro等付费用户及API开发者开放，支持语音和视频同步处理。此外，OpenAI还同步增加了多语言语音选项，并在模型推理性能与语音自然度方面进行了优化。",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "vendor": "OpenAI",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "why": "GPT-Live-1.2 实现的原生全双工视频交互，极大拓宽了 AI 在实时感知场景的应用边界。"
+      "why": "Gemini Helium支持百万级超长上下文，为开发者提供高性价比的推理与函数调用方案。"
     },
     {
       "id": "claude-release-notes:December 22, 2026:4829bafbad94",
@@ -59,7 +59,7 @@
       "category": "feature",
       "importance": 4,
       "publishedAt": "2026-12-22T12:00:00.000Z",
-      "why": "Resumable Messages 功能解决了长文本中断带来的体验痛点，提升了 API 使用的稳定性。"
+      "why": "Resumable Messages功能允许中断后恢复生成，显著提升了长文本生成的交互体验与容错性。"
     }
   ]
 }
