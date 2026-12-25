@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:17:43.770Z",
+  "updatedAt": "2026-12-25T02:47:44.884Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 30
+      "count": 31
     },
     "github": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 51
+      "count": 53
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51036170",
       "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "metric": {
-        "up": 1090,
-        "comments": 667
+        "up": 1100,
+        "comments": 671
       },
       "heat": 1,
       "publishedAt": "2026-12-24T11:33:09.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1267256",
       "link": "",
       "metric": {
-        "comments": 106
+        "comments": 109
       },
       "heat": 1,
       "publishedAt": "2026-12-24T05:39:48.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 3035,
-        "total": 211024
+        "total": 211120
       },
       "heat": 1,
-      "publishedAt": "2026-12-25T02:17:43.770Z"
+      "publishedAt": "2026-12-25T02:47:44.884Z"
     },
     {
       "id": "hf:paper:2612.39766",
@@ -97,9 +97,9 @@
       "url": "https://www.v2ex.com/t/1267299",
       "link": "",
       "metric": {
-        "comments": 73
+        "comments": 74
       },
-      "heat": 0.727,
+      "heat": 0.718,
       "publishedAt": "2026-12-24T07:27:07.000Z"
     },
     {
@@ -114,10 +114,10 @@
       "link": "",
       "metric": {
         "stars": 1669,
-        "total": 12371
+        "total": 12391
       },
       "heat": 0.55,
-      "publishedAt": "2026-12-25T02:17:43.770Z"
+      "publishedAt": "2026-12-25T02:47:44.884Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -131,10 +131,27 @@
       "link": "",
       "metric": {
         "stars": 1251,
-        "total": 170169
+        "total": 170224
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-25T02:17:43.770Z"
+      "publishedAt": "2026-12-25T02:47:44.884Z"
+    },
+    {
+      "id": "hn:51042083",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "titleZh": "OpenAI Codex 不再支持通过代码创作音乐",
+      "why": "用户发现 Codex 拒绝生成 MIDI 或乐谱格式的原创音乐，引发关于版权保护的讨论。",
+      "url": "https://news.ycombinator.com/item?id=51042083",
+      "link": "https://github.com/openai/codex/issues/70477",
+      "metric": {
+        "up": 458,
+        "comments": 194
+      },
+      "heat": 0.346,
+      "publishedAt": "2026-12-24T20:02:13.000Z"
     },
     {
       "id": "github:pingdotgg/t3code",
@@ -148,27 +165,10 @@
       "link": "",
       "metric": {
         "stars": 1051,
-        "total": 111074
+        "total": 111103
       },
       "heat": 0.346,
-      "publishedAt": "2026-12-25T02:17:43.770Z"
-    },
-    {
-      "id": "hn:51042083",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "titleZh": "OpenAI Codex 不再支持通过代码创作音乐",
-      "why": "用户发现 Codex 拒绝生成 MIDI 或乐谱格式的原创音乐，引发关于版权保护的讨论。",
-      "url": "https://news.ycombinator.com/item?id=51042083",
-      "link": "https://github.com/openai/codex/issues/70477",
-      "metric": {
-        "up": 449,
-        "comments": 194
-      },
-      "heat": 0.345,
-      "publishedAt": "2026-12-24T20:02:13.000Z"
+      "publishedAt": "2026-12-25T02:47:44.884Z"
     },
     {
       "id": "github:kalil0321/reverse-api-engineer",
@@ -182,10 +182,10 @@
       "link": "",
       "metric": {
         "stars": 986,
-        "total": 10119
+        "total": 10176
       },
       "heat": 0.325,
-      "publishedAt": "2026-12-25T02:17:43.770Z"
+      "publishedAt": "2026-12-25T02:47:44.884Z"
     },
     {
       "id": "hf:paper:2612.39625",
@@ -205,21 +205,20 @@
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
-      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "id": "v2ex:1267442",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "第一次订阅 Claude，根本用不完",
+      "titleZh": "Claude Pro订阅体验：Opus模型效率高",
+      "why": "用户分享订阅Claude Pro后使用Opus模型的极高性价比体验。",
+      "url": "https://www.v2ex.com/t/1267442",
       "link": "",
       "metric": {
-        "likes": 2696,
-        "trend": 1501
+        "comments": 25
       },
-      "heat": 0.189,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
+      "heat": 0.202,
+      "publishedAt": "2026-12-25T00:54:57.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -232,11 +231,28 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1801,
+        "likes": 1807,
         "trend": 1497
       },
       "heat": 0.188,
       "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
+      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 2699,
+        "trend": 1487
+      },
+      "heat": 0.187,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "github:google-gemini/demolab",
@@ -250,26 +266,10 @@
       "link": "",
       "metric": {
         "stars": 560,
-        "total": 9450
+        "total": 9481
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-25T02:17:43.770Z"
-    },
-    {
-      "id": "v2ex:1267442",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "第一次订阅 Claude，根本用不完",
-      "titleZh": "Claude Pro订阅体验：Opus模型效率高",
-      "why": "用户分享订阅Claude Pro后使用Opus模型的极高性价比体验。",
-      "url": "https://www.v2ex.com/t/1267442",
-      "link": "",
-      "metric": {
-        "comments": 19
-      },
-      "heat": 0.157,
-      "publishedAt": "2026-12-25T00:54:57.000Z"
+      "publishedAt": "2026-12-25T02:47:44.884Z"
     },
     {
       "id": "hf:paper:2612.38306",
@@ -299,7 +299,7 @@
       "url": "https://news.ycombinator.com/item?id=51039208",
       "link": "",
       "metric": {
-        "up": 119,
+        "up": 121,
         "comments": 121
       },
       "heat": 0.149,
@@ -317,10 +317,10 @@
       "link": "",
       "metric": {
         "stars": 444,
-        "total": 60882
+        "total": 60893
       },
       "heat": 0.146,
-      "publishedAt": "2026-12-25T02:17:43.770Z"
+      "publishedAt": "2026-12-25T02:47:44.884Z"
     },
     {
       "id": "hn:51033607",
@@ -336,7 +336,7 @@
         "up": 198,
         "comments": 74
       },
-      "heat": 0.143,
+      "heat": 0.142,
       "publishedAt": "2026-12-24T05:23:39.000Z"
     },
     {
@@ -351,10 +351,10 @@
       "link": "",
       "metric": {
         "stars": 422,
-        "total": 129423
+        "total": 129443
       },
       "heat": 0.139,
-      "publishedAt": "2026-12-25T02:17:43.770Z"
+      "publishedAt": "2026-12-25T02:47:44.884Z"
     },
     {
       "id": "github:anthropics/skills",
@@ -368,10 +368,10 @@
       "link": "",
       "metric": {
         "stars": 414,
-        "total": 211923
+        "total": 211940
       },
       "heat": 0.136,
-      "publishedAt": "2026-12-25T02:17:43.770Z"
+      "publishedAt": "2026-12-25T02:47:44.884Z"
     },
     {
       "id": "github:fastrepl/anarlog",
@@ -385,10 +385,10 @@
       "link": "",
       "metric": {
         "stars": 373,
-        "total": 14211
+        "total": 14224
       },
       "heat": 0.123,
-      "publishedAt": "2026-12-25T02:17:43.770Z"
+      "publishedAt": "2026-12-25T02:47:44.884Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -402,10 +402,10 @@
       "link": "",
       "metric": {
         "stars": 361,
-        "total": 17026
+        "total": 17069
       },
       "heat": 0.119,
-      "publishedAt": "2026-12-25T02:17:43.770Z"
+      "publishedAt": "2026-12-25T02:47:44.884Z"
     },
     {
       "id": "hf:paper:2612.39200",
@@ -435,8 +435,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5021,
-        "trend": 852
+        "likes": 5025,
+        "trend": 851
       },
       "heat": 0.107,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -454,7 +454,7 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.099,
+      "heat": 0.097,
       "publishedAt": "2026-12-24T23:39:49.000Z"
     },
     {
@@ -468,7 +468,7 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1035,
+        "likes": 1037,
         "trend": 758
       },
       "heat": 0.095,
@@ -485,7 +485,7 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11626,
+        "likes": 11630,
         "trend": 757
       },
       "heat": 0.095,
@@ -537,10 +537,10 @@
       "link": "",
       "metric": {
         "stars": 267,
-        "total": 27475
+        "total": 27486
       },
       "heat": 0.088,
-      "publishedAt": "2026-12-25T02:17:43.770Z"
+      "publishedAt": "2026-12-25T02:47:44.884Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -553,27 +553,11 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 793,
+        "likes": 794,
         "trend": 691
       },
       "heat": 0.087,
       "publishedAt": "2026-12-01T12:44:53.000Z"
-    },
-    {
-      "id": "v2ex:1267288",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "使用 ChatGPT 处理日常生活，感觉一个 Plus+一个 Business 也不够用，是否应该再开另一个账号？",
-      "titleZh": "ChatGPT Plus 加 Business 账号仍不够用该如何处理？",
-      "why": "用户探讨在使用 ChatGPT 处理高频日常任务时，如何平衡额度与成本问题。",
-      "url": "https://www.v2ex.com/t/1267288",
-      "link": "",
-      "metric": {
-        "comments": 10
-      },
-      "heat": 0.083,
-      "publishedAt": "2026-12-24T07:02:25.000Z"
     },
     {
       "id": "v2ex:1267119",
@@ -588,7 +572,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.074,
+      "heat": 0.073,
       "publishedAt": "2026-12-23T18:30:44.000Z"
     },
     {
@@ -604,7 +588,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.074,
+      "heat": 0.073,
       "publishedAt": "2026-12-23T07:29:56.000Z"
     },
     {
@@ -653,10 +637,10 @@
       "link": "",
       "metric": {
         "stars": 127,
-        "total": 181163
+        "total": 181194
       },
       "heat": 0.042,
-      "publishedAt": "2026-12-25T02:17:43.770Z"
+      "publishedAt": "2026-12-25T02:47:44.884Z"
     },
     {
       "id": "github:pydantic/monty",
@@ -670,10 +654,10 @@
       "link": "",
       "metric": {
         "stars": 118,
-        "total": 9885
+        "total": 9891
       },
       "heat": 0.039,
-      "publishedAt": "2026-12-25T02:17:43.770Z"
+      "publishedAt": "2026-12-25T02:47:44.884Z"
     },
     {
       "id": "hn:51041330",
@@ -686,11 +670,28 @@
       "url": "https://news.ycombinator.com/item?id=51041330",
       "link": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
       "metric": {
-        "up": 45,
-        "comments": 20
+        "up": 46,
+        "comments": 22
       },
-      "heat": 0.035,
+      "heat": 0.037,
       "publishedAt": "2026-12-24T18:55:36.000Z"
+    },
+    {
+      "id": "github:berriai/litellm",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "BerriAI/litellm：The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "titleZh": "LiteLLM：兼容 100+ 模型 API 的轻量化网关",
+      "why": "支持将主流 LLM 统一调用格式，内置成本追踪、负载均衡等功能，是开发 AI 应用的热门工具。",
+      "url": "https://github.com/BerriAI/litellm",
+      "link": "",
+      "metric": {
+        "stars": 75,
+        "total": 65799
+      },
+      "heat": 0.025,
+      "publishedAt": "2026-12-25T02:47:44.884Z"
     }
   ],
   "homeCount": 5
