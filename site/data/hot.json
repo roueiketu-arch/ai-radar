@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:47:43.727Z",
+  "updatedAt": "2026-12-25T12:17:44.004Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "github": {
       "ok": true,
-      "count": 11
+      "count": 10
     },
     "hf": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=51042083",
       "link": "https://github.com/openai/codex/issues/70477",
       "metric": {
-        "up": 490,
+        "up": 491,
         "comments": 219
       },
       "heat": 1,
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2386,
-        "total": 76440
+        "total": 76509
       },
       "heat": 1,
-      "publishedAt": "2026-12-25T11:47:43.727Z"
+      "publishedAt": "2026-12-25T12:17:44.004Z"
     },
     {
       "id": "hf:paper:2612.31967",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1963,
-        "total": 171058
+        "total": 171086
       },
       "heat": 0.823,
-      "publishedAt": "2026-12-25T11:47:43.727Z"
+      "publishedAt": "2026-12-25T12:17:44.004Z"
     },
     {
       "id": "hf:paper:2612.39353",
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1522,
-        "total": 10765
+        "total": 10798
       },
       "heat": 0.638,
-      "publishedAt": "2026-12-25T11:47:43.727Z"
+      "publishedAt": "2026-12-25T12:17:44.004Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -148,10 +148,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1859,
-        "trend": 1534
+        "likes": 1862,
+        "trend": 1536
       },
-      "heat": 0.59,
+      "heat": 0.591,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -166,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 1283,
-        "total": 111582
+        "total": 111607
       },
       "heat": 0.538,
-      "publishedAt": "2026-12-25T11:47:43.727Z"
+      "publishedAt": "2026-12-25T12:17:44.004Z"
     },
     {
       "id": "hf:paper:2612.39578",
@@ -189,23 +189,6 @@
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
-      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 2722,
-        "trend": 1210
-      },
-      "heat": 0.465,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
       "id": "hf:paper:2612.41291",
       "src": "hf",
       "source": "Hugging Face",
@@ -216,11 +199,28 @@
       "url": "https://huggingface.co/papers/2612.41291",
       "link": "",
       "metric": {
-        "up": 30,
+        "up": 31,
         "comments": 1
       },
-      "heat": 0.462,
+      "heat": 0.477,
       "publishedAt": "2026-12-23T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
+      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 2724,
+        "trend": 1203
+      },
+      "heat": 0.463,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hn:51039208",
@@ -285,10 +285,10 @@
       "link": "",
       "metric": {
         "stars": 882,
-        "total": 9788
+        "total": 9803
       },
       "heat": 0.37,
-      "publishedAt": "2026-12-25T11:47:43.727Z"
+      "publishedAt": "2026-12-25T12:17:44.004Z"
     },
     {
       "id": "hf:paper:2612.41443",
@@ -352,7 +352,7 @@
       "link": "",
       "metric": {
         "likes": 5059,
-        "trend": 799
+        "trend": 797
       },
       "heat": 0.307,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -385,10 +385,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11670,
-        "trend": 729
+        "likes": 11672,
+        "trend": 725
       },
-      "heat": 0.28,
+      "heat": 0.279,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -402,27 +402,27 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 823,
+        "likes": 824,
         "trend": 715
       },
       "heat": 0.275,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
-      "id": "hf:paper:2612.40964",
+      "id": "hf:paper:2612.41450",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "MoRA-World: A World Robots Can Practice In",
-      "titleZh": "MoRA-World：为机器人打造的模拟训练环境",
-      "why": "该研究结合视频生成与 3D 指导，通过混合神经模拟器解决机器人训练数据采集难的问题。",
-      "url": "https://huggingface.co/papers/2612.40964",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "titleZh": "AI智能体自我进化研究：RSIBench基准测试",
+      "why": "探讨AI智能体能否通过自我优化改进工具调用与执行能力。",
+      "url": "https://huggingface.co/papers/2612.41450",
       "link": "",
       "metric": {
-        "up": 15,
+        "up": 16,
         "comments": 1
       },
-      "heat": 0.231,
+      "heat": 0.246,
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
@@ -437,10 +437,10 @@
       "link": "",
       "metric": {
         "stars": 455,
-        "total": 61077
+        "total": 61083
       },
       "heat": 0.191,
-      "publishedAt": "2026-12-25T11:47:43.727Z"
+      "publishedAt": "2026-12-25T12:17:44.004Z"
     },
     {
       "id": "v2ex:1267479",
@@ -459,23 +459,6 @@
       "publishedAt": "2026-12-25T02:19:29.000Z"
     },
     {
-      "id": "github:thysrael/horizon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Thysrael/Horizon：📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "titleZh": "开源项目 Horizon：打造你的 AI 新闻雷达",
-      "why": "该工具能自动汇总资讯并生成中英文日报，因其实用性受到开发者关注。",
-      "url": "https://github.com/Thysrael/Horizon",
-      "link": "",
-      "metric": {
-        "stars": 361,
-        "total": 17479
-      },
-      "heat": 0.151,
-      "publishedAt": "2026-12-25T11:47:43.727Z"
-    },
-    {
       "id": "hn:51041330",
       "src": "hn",
       "source": "Hacker News",
@@ -486,10 +469,10 @@
       "url": "https://news.ycombinator.com/item?id=51041330",
       "link": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
       "metric": {
-        "up": 53,
+        "up": 54,
         "comments": 30
       },
-      "heat": 0.122,
+      "heat": 0.123,
       "publishedAt": "2026-12-24T18:55:36.000Z"
     },
     {
@@ -504,10 +487,10 @@
       "link": "",
       "metric": {
         "stars": 281,
-        "total": 10020
+        "total": 10028
       },
       "heat": 0.118,
-      "publishedAt": "2026-12-25T11:47:43.727Z"
+      "publishedAt": "2026-12-25T12:17:44.004Z"
     },
     {
       "id": "v2ex:1267458",
@@ -553,27 +536,10 @@
       "link": "",
       "metric": {
         "stars": 267,
-        "total": 65923
+        "total": 65927
       },
       "heat": 0.112,
-      "publishedAt": "2026-12-25T11:47:43.727Z"
-    },
-    {
-      "id": "hn:51042829",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Local daily drivers – Qwen 4 35B-A3B and Muse Glimmer 1.5",
-      "titleZh": "本地模型 Qwen 2.5 和 Muse Glimmer 1.5 体验",
-      "why": "开发者讨论在个人电脑上运行这些模型作为日常主力工具的实际效果。",
-      "url": "https://news.ycombinator.com/item?id=51042829",
-      "link": "https://devnull.land/qwen4-glimmer-dec",
-      "metric": {
-        "up": 40,
-        "comments": 10
-      },
-      "heat": 0.065,
-      "publishedAt": "2026-12-24T21:12:20.000Z"
+      "publishedAt": "2026-12-25T12:17:44.004Z"
     },
     {
       "id": "v2ex:1267653",
@@ -586,10 +552,43 @@
       "url": "https://www.v2ex.com/t/1267653",
       "link": "",
       "metric": {
-        "comments": 7
+        "comments": 8
       },
-      "heat": 0.065,
+      "heat": 0.075,
       "publishedAt": "2026-12-25T09:25:19.000Z"
+    },
+    {
+      "id": "v2ex:1267602",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "一觉醒来 gmx 邮箱的 gpt 账号都被 ban 了？",
+      "titleZh": "ChatGPT大面积封禁GMX邮箱账号",
+      "why": "用户反馈大量使用GMX邮箱注册的ChatGPT账号被批量封禁。",
+      "url": "https://www.v2ex.com/t/1267602",
+      "link": "",
+      "metric": {
+        "comments": 8
+      },
+      "heat": 0.075,
+      "publishedAt": "2026-12-25T07:23:15.000Z"
+    },
+    {
+      "id": "hn:51042829",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Local daily drivers – Qwen 4 35B-A3B and Muse Glimmer 1.5",
+      "titleZh": "本地模型 Qwen 2.5 和 Muse Glimmer 1.5 体验",
+      "why": "开发者讨论在个人电脑上运行这些模型作为日常主力工具的实际效果。",
+      "url": "https://news.ycombinator.com/item?id=51042829",
+      "link": "https://devnull.land/qwen4-glimmer-dec",
+      "metric": {
+        "up": 43,
+        "comments": 10
+      },
+      "heat": 0.068,
+      "publishedAt": "2026-12-24T21:12:20.000Z"
     },
     {
       "id": "v2ex:1267521",
@@ -608,6 +607,22 @@
       "publishedAt": "2026-12-25T03:46:26.000Z"
     },
     {
+      "id": "v2ex:1267600",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "好了好了，这下好了，哈基米都别想用了",
+      "titleZh": "Gemini API 响应极慢，用户吐槽体验糟糕",
+      "why": "网友反馈 Gemini 在节假日期间响应延迟严重，甚至出现几十秒无法输出内容的状况。",
+      "url": "https://www.v2ex.com/t/1267600",
+      "link": "",
+      "metric": {
+        "comments": 6
+      },
+      "heat": 0.056,
+      "publishedAt": "2026-12-25T07:16:13.000Z"
+    },
+    {
       "id": "github:0x0funky/agent-sprite-forge",
       "src": "github",
       "source": "GitHub 趋势",
@@ -619,10 +634,10 @@
       "link": "",
       "metric": {
         "stars": 127,
-        "total": 7172
+        "total": 7185
       },
       "heat": 0.053,
-      "publishedAt": "2026-12-25T11:47:43.727Z"
+      "publishedAt": "2026-12-25T12:17:44.004Z"
     },
     {
       "id": "github:mlflow/mlflow",
@@ -636,10 +651,10 @@
       "link": "",
       "metric": {
         "stars": 95,
-        "total": 30108
+        "total": 30114
       },
       "heat": 0.04,
-      "publishedAt": "2026-12-25T11:47:43.727Z"
+      "publishedAt": "2026-12-25T12:17:44.004Z"
     }
   ],
   "homeCount": 5
