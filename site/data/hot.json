@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T07:17:44.580Z",
+  "updatedAt": "2026-12-26T07:47:43.345Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 17
+      "count": 18
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51053188",
       "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
       "metric": {
-        "up": 323,
-        "comments": 202
+        "up": 340,
+        "comments": 217
       },
       "heat": 1,
       "publishedAt": "2026-12-25T19:58:31.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2375,
-        "total": 78423
+        "total": 78487
       },
       "heat": 1,
-      "publishedAt": "2026-12-26T07:17:44.580Z"
+      "publishedAt": "2026-12-26T07:47:43.345Z"
     },
     {
       "id": "hf:paper:2612.41291",
@@ -80,7 +80,7 @@
       "url": "https://huggingface.co/papers/2612.41291",
       "link": "",
       "metric": {
-        "up": 134,
+        "up": 135,
         "comments": 2
       },
       "heat": 1,
@@ -113,10 +113,10 @@
       "url": "https://news.ycombinator.com/item?id=51050528",
       "link": "",
       "metric": {
-        "up": 290,
-        "comments": 199
+        "up": 298,
+        "comments": 203
       },
-      "heat": 0.946,
+      "heat": 0.91,
       "publishedAt": "2026-12-25T15:34:21.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 1962,
-        "total": 172062
+        "total": 172082
       },
       "heat": 0.826,
-      "publishedAt": "2026-12-26T07:17:44.580Z"
+      "publishedAt": "2026-12-26T07:47:43.345Z"
     },
     {
       "id": "v2ex:1267442",
@@ -153,23 +153,6 @@
       "publishedAt": "2026-12-25T00:54:57.000Z"
     },
     {
-      "id": "hn:51050669",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Inference Cooperative",
-      "titleZh": "Inference Cooperative：让 AI 推理回归用户掌控",
-      "why": "网友探讨如何通过分布式协作实现不受单一巨头公司控制的 AI 模型推理。",
-      "url": "https://news.ycombinator.com/item?id=51050669",
-      "link": "https://docs.inference.coop/",
-      "metric": {
-        "up": 348,
-        "comments": 118
-      },
-      "heat": 0.803,
-      "publishedAt": "2026-12-25T15:49:54.000Z"
-    },
-    {
       "id": "hf:paper:2612.41450",
       "src": "hf",
       "source": "Hugging Face",
@@ -180,27 +163,28 @@
       "url": "https://huggingface.co/papers/2612.41450",
       "link": "",
       "metric": {
-        "up": 104,
+        "up": 105,
         "comments": 2
       },
-      "heat": 0.776,
+      "heat": 0.778,
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
-      "id": "v2ex:1267759",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:51050669",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "2027 年 anthropic 的结局会是怎么样？",
-      "titleZh": "关于Anthropic未来竞争力的社区大讨论",
-      "why": "网友探讨Claude模型迭代与竞品差距，质疑Anthropic能否维持领先地位。",
-      "url": "https://www.v2ex.com/t/1267759",
-      "link": "",
+      "title": "Inference Cooperative",
+      "titleZh": "Inference Cooperative：让 AI 推理回归用户掌控",
+      "why": "网友探讨如何通过分布式协作实现不受单一巨头公司控制的 AI 模型推理。",
+      "url": "https://news.ycombinator.com/item?id=51050669",
+      "link": "https://docs.inference.coop/",
       "metric": {
-        "comments": 24
+        "up": 356,
+        "comments": 119
       },
-      "heat": 0.75,
-      "publishedAt": "2026-12-26T03:44:53.000Z"
+      "heat": 0.767,
+      "publishedAt": "2026-12-25T15:49:54.000Z"
     },
     {
       "id": "github:kalil0321/reverse-api-engineer",
@@ -214,10 +198,10 @@
       "link": "",
       "metric": {
         "stars": 1504,
-        "total": 11882
+        "total": 11907
       },
       "heat": 0.633,
-      "publishedAt": "2026-12-26T07:17:44.580Z"
+      "publishedAt": "2026-12-26T07:47:43.345Z"
     },
     {
       "id": "hf:paper:2612.31967",
@@ -233,7 +217,7 @@
         "up": 79,
         "comments": 2
       },
-      "heat": 0.59,
+      "heat": 0.585,
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
@@ -248,10 +232,10 @@
       "link": "",
       "metric": {
         "stars": 1281,
-        "total": 112576
+        "total": 112600
       },
       "heat": 0.539,
-      "publishedAt": "2026-12-26T07:17:44.580Z"
+      "publishedAt": "2026-12-26T07:47:43.345Z"
     },
     {
       "id": "hn:51054983",
@@ -264,45 +248,27 @@
       "url": "https://news.ycombinator.com/item?id=51054983",
       "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
       "metric": {
-        "up": 164,
-        "comments": 104
+        "up": 172,
+        "comments": 108
       },
-      "heat": 0.512,
+      "heat": 0.501,
       "publishedAt": "2026-12-25T23:17:07.000Z"
     },
     {
-      "id": "hn:51055600",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1267759",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Bash is the only tool a coding agent needs",
-      "titleZh": "为什么说 Bash 是 AI 编程代理的核心工具",
-      "why": "开发者探讨通过 Bash 交互能让 AI 代理更高效地完成编码任务。",
-      "url": "https://news.ycombinator.com/item?id=51055600",
-      "link": "https://ytimesy.com/blog/bash-only",
+      "title": "2027 年 anthropic 的结局会是怎么样？",
+      "titleZh": "关于Anthropic未来竞争力的社区大讨论",
+      "why": "网友探讨Claude模型迭代与竞品差距，质疑Anthropic能否维持领先地位。",
+      "url": "https://www.v2ex.com/t/1267759",
+      "link": "",
       "metric": {
-        "up": 93,
-        "comments": 90
+        "comments": 24
       },
-      "heat": 0.376,
-      "publishedAt": "2026-12-26T00:25:10.000Z"
-    },
-    {
-      "id": "hn:51056347",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "titleZh": "Claude 3.5 Opus 登顶 Artificial Analysis 模…",
-      "why": "Claude 3.5 Opus 在最新行业基准测试中超越其他模型，获得综合评分第一。",
-      "url": "https://news.ycombinator.com/item?id=51056347",
-      "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "metric": {
-        "up": 80,
-        "comments": 93
-      },
-      "heat": 0.366,
-      "publishedAt": "2026-12-26T01:55:21.000Z"
+      "heat": 0.462,
+      "publishedAt": "2026-12-26T03:44:53.000Z"
     },
     {
       "id": "github:google-gemini/demolab",
@@ -316,10 +282,44 @@
       "link": "",
       "metric": {
         "stars": 870,
-        "total": 10348
+        "total": 10359
       },
       "heat": 0.366,
-      "publishedAt": "2026-12-26T07:17:44.580Z"
+      "publishedAt": "2026-12-26T07:47:43.345Z"
+    },
+    {
+      "id": "hn:51055600",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Bash is the only tool a coding agent needs",
+      "titleZh": "为什么说 Bash 是 AI 编程代理的核心工具",
+      "why": "开发者探讨通过 Bash 交互能让 AI 代理更高效地完成编码任务。",
+      "url": "https://news.ycombinator.com/item?id=51055600",
+      "link": "https://ytimesy.com/blog/bash-only",
+      "metric": {
+        "up": 95,
+        "comments": 91
+      },
+      "heat": 0.358,
+      "publishedAt": "2026-12-26T00:25:10.000Z"
+    },
+    {
+      "id": "hn:51056347",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "titleZh": "Claude 3.5 Opus 登顶 Artificial Analysis 模…",
+      "why": "Claude 3.5 Opus 在最新行业基准测试中超越其他模型，获得综合评分第一。",
+      "url": "https://news.ycombinator.com/item?id=51056347",
+      "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "metric": {
+        "up": 84,
+        "comments": 93
+      },
+      "heat": 0.349,
+      "publishedAt": "2026-12-26T01:55:21.000Z"
     },
     {
       "id": "v2ex:1267722",
@@ -332,9 +332,9 @@
       "url": "https://www.v2ex.com/t/1267722",
       "link": "",
       "metric": {
-        "comments": 16
+        "comments": 18
       },
-      "heat": 0.308,
+      "heat": 0.346,
       "publishedAt": "2026-12-25T20:08:13.000Z"
     },
     {
@@ -383,7 +383,7 @@
         "up": 31,
         "comments": 2
       },
-      "heat": 0.231,
+      "heat": 0.23,
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
@@ -398,9 +398,9 @@
       "link": "",
       "metric": {
         "likes": 1950,
-        "trend": 1222
+        "trend": 1210
       },
-      "heat": 0.228,
+      "heat": 0.224,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -415,10 +415,10 @@
       "link": "",
       "metric": {
         "stars": 469,
-        "total": 61377
+        "total": 61386
       },
       "heat": 0.197,
-      "publishedAt": "2026-12-26T07:17:44.580Z"
+      "publishedAt": "2026-12-26T07:47:43.345Z"
     },
     {
       "id": "hn:51050975",
@@ -434,7 +434,7 @@
         "up": 58,
         "comments": 41
       },
-      "heat": 0.193,
+      "heat": 0.181,
       "publishedAt": "2026-12-25T16:21:01.000Z"
     },
     {
@@ -448,10 +448,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2789,
-        "trend": 966
+        "likes": 2790,
+        "trend": 964
       },
-      "heat": 0.18,
+      "heat": 0.179,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -468,25 +468,8 @@
         "up": 24,
         "comments": 2
       },
-      "heat": 0.179,
+      "heat": 0.178,
       "publishedAt": "2026-12-23T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51055881",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit",
-      "titleZh": "特斯拉推送 Grok 语音助手引争议，用户质疑强制安装与隐私",
-      "why": "用户抱怨特斯拉在车机软件更新中集成 Grok 且难以彻底关闭，引发对隐私与强制安装的讨论。",
-      "url": "https://news.ycombinator.com/item?id=51055881",
-      "link": "",
-      "metric": {
-        "up": 44,
-        "comments": 41
-      },
-      "heat": 0.173,
-      "publishedAt": "2026-12-26T00:55:47.000Z"
     },
     {
       "id": "v2ex:1267735",
@@ -505,6 +488,23 @@
       "publishedAt": "2026-12-26T01:41:30.000Z"
     },
     {
+      "id": "hn:51055881",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell HN: Tesla is installing Grok in Tesla cars. I don't want that shit",
+      "titleZh": "特斯拉推送 Grok 语音助手引争议，用户质疑强制安装与隐私",
+      "why": "用户抱怨特斯拉在车机软件更新中集成 Grok 且难以彻底关闭，引发对隐私与强制安装的讨论。",
+      "url": "https://news.ycombinator.com/item?id=51055881",
+      "link": "",
+      "metric": {
+        "up": 44,
+        "comments": 43
+      },
+      "heat": 0.168,
+      "publishedAt": "2026-12-26T00:55:47.000Z"
+    },
+    {
       "id": "hf:model:zai-org/GLM-5.4",
       "src": "hf",
       "source": "Hugging Face",
@@ -515,10 +515,10 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 877,
-        "trend": 765
+        "likes": 879,
+        "trend": 767
       },
-      "heat": 0.143,
+      "heat": 0.142,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -535,42 +535,8 @@
         "up": 74,
         "comments": 14
       },
-      "heat": 0.14,
-      "publishedAt": "2026-12-25T14:59:14.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 1101,
-        "trend": 712
-      },
-      "heat": 0.133,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
-    },
-    {
-      "id": "hn:51051890",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "titleZh": "Rogue：无需利用拒绝向量修改开源大模型",
-      "why": "该工具支持直接编辑开源模型，帮助开发者绕过内置的拒绝响应机制。",
-      "url": "https://news.ycombinator.com/item?id=51051890",
-      "link": "https://github.com/italianconcerto/roguelm",
-      "metric": {
-        "up": 76,
-        "comments": 10
-      },
       "heat": 0.132,
-      "publishedAt": "2026-12-25T17:48:18.000Z"
+      "publishedAt": "2026-12-25T14:59:14.000Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -584,10 +550,27 @@
       "link": "",
       "metric": {
         "likes": 5123,
-        "trend": 708
+        "trend": 707
       },
-      "heat": 0.132,
+      "heat": 0.131,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 1101,
+        "trend": 707
+      },
+      "heat": 0.131,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -600,10 +583,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11746,
-        "trend": 690
+        "likes": 11749,
+        "trend": 692
       },
-      "heat": 0.129,
+      "heat": 0.128,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -620,8 +603,25 @@
         "up": 17,
         "comments": 2
       },
-      "heat": 0.127,
+      "heat": 0.126,
       "publishedAt": "2026-12-23T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51051890",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "titleZh": "Rogue：无需利用拒绝向量修改开源大模型",
+      "why": "该工具支持直接编辑开源模型，帮助开发者绕过内置的拒绝响应机制。",
+      "url": "https://news.ycombinator.com/item?id=51051890",
+      "link": "https://github.com/italianconcerto/roguelm",
+      "metric": {
+        "up": 77,
+        "comments": 10
+      },
+      "heat": 0.125,
+      "publishedAt": "2026-12-25T17:48:18.000Z"
     },
     {
       "id": "github:pydantic/monty",
@@ -635,10 +635,10 @@
       "link": "",
       "metric": {
         "stars": 294,
-        "total": 10312
+        "total": 10322
       },
       "heat": 0.124,
-      "publishedAt": "2026-12-26T07:17:44.580Z"
+      "publishedAt": "2026-12-26T07:47:43.345Z"
     },
     {
       "id": "v2ex:1267574",
@@ -668,10 +668,10 @@
       "link": "",
       "metric": {
         "stars": 271,
-        "total": 66113
+        "total": 66117
       },
       "heat": 0.114,
-      "publishedAt": "2026-12-26T07:17:44.580Z"
+      "publishedAt": "2026-12-26T07:47:43.345Z"
     },
     {
       "id": "hf:paper:2612.41441",
@@ -687,7 +687,7 @@
         "up": 15,
         "comments": 2
       },
-      "heat": 0.112,
+      "heat": 0.111,
       "publishedAt": "2026-12-23T19:00:00.000Z"
     }
   ],
