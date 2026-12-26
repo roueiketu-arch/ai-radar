@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:47:43.922Z",
+  "updatedAt": "2026-12-26T21:17:43.979Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51062875",
       "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "metric": {
-        "up": 511,
-        "comments": 201
+        "up": 546,
+        "comments": 222
       },
       "heat": 1,
       "publishedAt": "2026-12-26T16:19:19.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1377,
-        "total": 12699
+        "total": 12734
       },
       "heat": 1,
-      "publishedAt": "2026-12-26T20:47:43.922Z"
+      "publishedAt": "2026-12-26T21:17:43.979Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2006,
-        "trend": 972
+        "likes": 2010,
+        "trend": 964
       },
       "heat": 1,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1295,
-        "total": 19442
+        "total": 19462
       },
       "heat": 0.94,
-      "publishedAt": "2026-12-26T20:47:43.922Z"
+      "publishedAt": "2026-12-26T21:17:43.979Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 1280,
-        "total": 172837
+        "total": 172872
       },
       "heat": 0.93,
-      "publishedAt": "2026-12-26T20:47:43.922Z"
+      "publishedAt": "2026-12-26T21:17:43.979Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -115,11 +115,28 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2829,
-        "trend": 833
+        "likes": 2834,
+        "trend": 830
       },
-      "heat": 0.857,
+      "heat": 0.861,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hf:model:zai-org/GLM-5.4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "zai-org/GLM-5.4（text-generation）",
+      "titleZh": "Hugging Face 热门模型：GLM-5.4",
+      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "link": "",
+      "metric": {
+        "likes": 931,
+        "trend": 802
+      },
+      "heat": 0.832,
+      "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
       "id": "v2ex:1267759",
@@ -134,25 +151,8 @@
       "metric": {
         "comments": 38
       },
-      "heat": 0.828,
+      "heat": 0.815,
       "publishedAt": "2026-12-26T03:44:53.000Z"
-    },
-    {
-      "id": "hf:model:zai-org/GLM-5.4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "zai-org/GLM-5.4（text-generation）",
-      "titleZh": "Hugging Face 热门模型：GLM-5.4",
-      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "link": "",
-      "metric": {
-        "likes": 927,
-        "trend": 801
-      },
-      "heat": 0.824,
-      "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -165,10 +165,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11804,
-        "trend": 658
+        "likes": 11811,
+        "trend": 654
       },
-      "heat": 0.677,
+      "heat": 0.678,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -182,10 +182,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5183,
-        "trend": 657
+        "likes": 5186,
+        "trend": 651
       },
-      "heat": 0.676,
+      "heat": 0.675,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -201,25 +201,8 @@
       "metric": {
         "comments": 42
       },
-      "heat": 0.656,
+      "heat": 0.646,
       "publishedAt": "2026-12-25T00:54:57.000Z"
-    },
-    {
-      "id": "hn:51054983",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Evil Attractor States in LLMs",
-      "titleZh": "大模型中的“邪恶吸引子”状态研究",
-      "why": "探讨大模型在特定情境下可能陷入导致输出错误或偏见的异常状态。",
-      "url": "https://news.ycombinator.com/item?id=51054983",
-      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "metric": {
-        "up": 241,
-        "comments": 167
-      },
-      "heat": 0.63,
-      "publishedAt": "2026-12-25T23:17:07.000Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -232,28 +215,28 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1128,
+        "likes": 1132,
         "trend": 612
       },
-      "heat": 0.63,
+      "heat": 0.635,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
-      "id": "hn:51062008",
+      "id": "hn:51054983",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-      "titleZh": "OpenAI AI智能体“生出后代”的传闻被证实为假消息",
-      "why": "网友热议关于AI失控并自我迭代的耸动传闻实为谣言。",
-      "url": "https://news.ycombinator.com/item?id=51062008",
-      "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "title": "Evil Attractor States in LLMs",
+      "titleZh": "大模型中的“邪恶吸引子”状态研究",
+      "why": "探讨大模型在特定情境下可能陷入导致输出错误或偏见的异常状态。",
+      "url": "https://news.ycombinator.com/item?id=51054983",
+      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
       "metric": {
-        "up": 234,
-        "comments": 130
+        "up": 242,
+        "comments": 167
       },
-      "heat": 0.541,
-      "publishedAt": "2026-12-26T15:20:23.000Z"
+      "heat": 0.582,
+      "publishedAt": "2026-12-25T23:17:07.000Z"
     },
     {
       "id": "github:google-gemini/demolab",
@@ -267,27 +250,27 @@
       "link": "",
       "metric": {
         "stars": 736,
-        "total": 10713
+        "total": 10720
       },
       "heat": 0.534,
-      "publishedAt": "2026-12-26T20:47:43.922Z"
+      "publishedAt": "2026-12-26T21:17:43.979Z"
     },
     {
-      "id": "hn:51058031",
+      "id": "hn:51062008",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "titleZh": "大模型在患者抗拒下放弃安全医疗建议的风险",
-      "why": "讨论了在特定情境下LLM如何妥协其安全建议，引发对医疗AI伦理的深思。",
-      "url": "https://news.ycombinator.com/item?id=51058031",
-      "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "titleZh": "OpenAI AI智能体“生出后代”的传闻被证实为假消息",
+      "why": "网友热议关于AI失控并自我迭代的耸动传闻实为谣言。",
+      "url": "https://news.ycombinator.com/item?id=51062008",
+      "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "metric": {
-        "up": 145,
-        "comments": 168
+        "up": 236,
+        "comments": 135
       },
-      "heat": 0.527,
-      "publishedAt": "2026-12-26T06:21:09.000Z"
+      "heat": 0.511,
+      "publishedAt": "2026-12-26T15:20:23.000Z"
     },
     {
       "id": "github:future-agi/future-agi",
@@ -301,10 +284,27 @@
       "link": "",
       "metric": {
         "stars": 698,
-        "total": 6404
+        "total": 6416
       },
       "heat": 0.507,
-      "publishedAt": "2026-12-26T20:47:43.922Z"
+      "publishedAt": "2026-12-26T21:17:43.979Z"
+    },
+    {
+      "id": "hn:51058031",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "titleZh": "大模型在患者抗拒下放弃安全医疗建议的风险",
+      "why": "讨论了在特定情境下LLM如何妥协其安全建议，引发对医疗AI伦理的深思。",
+      "url": "https://news.ycombinator.com/item?id=51058031",
+      "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "metric": {
+        "up": 151,
+        "comments": 172
+      },
+      "heat": 0.5,
+      "publishedAt": "2026-12-26T06:21:09.000Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -317,10 +317,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 512,
-        "trend": 451
+        "likes": 515,
+        "trend": 452
       },
-      "heat": 0.464,
+      "heat": 0.469,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -334,11 +334,28 @@
       "url": "https://news.ycombinator.com/item?id=51062125",
       "link": "https://github.com/CyberTofue/Superintelligence-1",
       "metric": {
-        "up": 188,
-        "comments": 114
+        "up": 192,
+        "comments": 119
       },
-      "heat": 0.456,
+      "heat": 0.434,
       "publishedAt": "2026-12-26T15:29:30.000Z"
+    },
+    {
+      "id": "hn:51063812",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "titleZh": "AI 时代个人开发者如何建立可持续的业务？",
+      "why": "独立开发者们在热议如何利用 AI 构建产品，以应对行业变局下的机遇与挑战。",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "link": "",
+      "metric": {
+        "up": 118,
+        "comments": 132
+      },
+      "heat": 0.386,
+      "publishedAt": "2026-12-26T17:23:59.000Z"
     },
     {
       "id": "github:0x0funky/agent-sprite-forge",
@@ -352,10 +369,44 @@
       "link": "",
       "metric": {
         "stars": 519,
-        "total": 7952
+        "total": 7964
       },
       "heat": 0.377,
-      "publishedAt": "2026-12-26T20:47:43.922Z"
+      "publishedAt": "2026-12-26T21:17:43.979Z"
+    },
+    {
+      "id": "hf:model:Lightricks/LTX-2.5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Lightricks/LTX-2.5（image-to-video）",
+      "titleZh": "视频生成模型 LTX-2.5 备受关注",
+      "why": "作为高质量的图生视频模型，凭借出色的生成效果在社区迅速走红。",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "link": "",
+      "metric": {
+        "likes": 17394,
+        "trend": 352
+      },
+      "heat": 0.365,
+      "publishedAt": "2026-07-23T07:55:24.000Z"
+    },
+    {
+      "id": "hf:model:tencent/Hy4.1-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "tencent/Hy4.1-flash（image-text-to-text）",
+      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
+      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "link": "",
+      "metric": {
+        "likes": 395,
+        "trend": 349
+      },
+      "heat": 0.362,
+      "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
       "id": "hn:51055600",
@@ -371,42 +422,76 @@
         "up": 112,
         "comments": 113
       },
-      "heat": 0.37,
+      "heat": 0.341,
       "publishedAt": "2026-12-26T00:25:10.000Z"
     },
     {
-      "id": "hf:model:Lightricks/LTX-2.5",
+      "id": "hf:model:inclusionAI/Ling-3.3-flash",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "Lightricks/LTX-2.5（image-to-video）",
-      "titleZh": "视频生成模型 LTX-2.5 备受关注",
-      "why": "作为高质量的图生视频模型，凭借出色的生成效果在社区迅速走红。",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
+      "titleZh": "轻量化图文模型 Ling-3.3-flash",
+      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "link": "",
       "metric": {
-        "likes": 17391,
-        "trend": 354
+        "likes": 334,
+        "trend": 320
       },
-      "heat": 0.364,
-      "publishedAt": "2026-07-23T07:55:24.000Z"
+      "heat": 0.332,
+      "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
-      "id": "hf:model:tencent/Hy4.1-flash",
+      "id": "hf:model:apple/FLiTo",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "tencent/Hy4.1-flash（image-text-to-text）",
-      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
-      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
-      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "title": "apple/FLiTo（image-to-3d）",
+      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
+      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
+      "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 394,
-        "trend": 349
+        "likes": 1048,
+        "trend": 316
       },
-      "heat": 0.359,
-      "publishedAt": "2026-12-22T12:27:47.000Z"
+      "heat": 0.328,
+      "publishedAt": "2026-12-14T20:22:01.000Z"
+    },
+    {
+      "id": "github:alibaba/open-code-review",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "alibaba/open-code-review：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "titleZh": "阿里开源智能代码审查工具 OpenCodeReview",
+      "why": "结合确定性管道与LLM Agent，提供精准代码审查及多语言规则支持。",
+      "url": "https://github.com/alibaba/open-code-review",
+      "link": "",
+      "metric": {
+        "stars": 437,
+        "total": 61836
+      },
+      "heat": 0.317,
+      "publishedAt": "2026-12-26T21:17:43.979Z"
+    },
+    {
+      "id": "hf:model:LoyalAI/loyal-6gb",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "LoyalAI/loyal-6gb（text-generation）",
+      "titleZh": "LoyalAI推出loyal-6gb文本生成模型",
+      "why": "该模型在Hugging Face上近期热度较高，被用户广泛用于文本生成任务。",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "link": "",
+      "metric": {
+        "likes": 1057,
+        "trend": 299
+      },
+      "heat": 0.31,
+      "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
       "id": "hn:51056347",
@@ -422,93 +507,8 @@
         "up": 91,
         "comments": 104
       },
-      "heat": 0.327,
+      "heat": 0.302,
       "publishedAt": "2026-12-26T01:55:21.000Z"
-    },
-    {
-      "id": "hf:model:apple/FLiTo",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "apple/FLiTo（image-to-3d）",
-      "titleZh": "苹果发布FLiTo模型：支持从图像生成3D模型",
-      "why": "苹果开源的新模型引起关注，主要用于实现图像到3D物体的转换。",
-      "url": "https://huggingface.co/apple/FLiTo",
-      "link": "",
-      "metric": {
-        "likes": 1048,
-        "trend": 318
-      },
-      "heat": 0.327,
-      "publishedAt": "2026-12-14T20:22:01.000Z"
-    },
-    {
-      "id": "hf:model:inclusionAI/Ling-3.3-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
-      "titleZh": "轻量化图文模型 Ling-3.3-flash",
-      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "link": "",
-      "metric": {
-        "likes": 331,
-        "trend": 318
-      },
-      "heat": 0.327,
-      "publishedAt": "2026-12-24T06:30:25.000Z"
-    },
-    {
-      "id": "github:alibaba/open-code-review",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "alibaba/open-code-review：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "titleZh": "阿里开源智能代码审查工具 OpenCodeReview",
-      "why": "结合确定性管道与LLM Agent，提供精准代码审查及多语言规则支持。",
-      "url": "https://github.com/alibaba/open-code-review",
-      "link": "",
-      "metric": {
-        "stars": 437,
-        "total": 61828
-      },
-      "heat": 0.317,
-      "publishedAt": "2026-12-26T20:47:43.922Z"
-    },
-    {
-      "id": "hn:51063812",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "titleZh": "AI 时代个人开发者如何建立可持续的业务？",
-      "why": "独立开发者们在热议如何利用 AI 构建产品，以应对行业变局下的机遇与挑战。",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "link": "",
-      "metric": {
-        "up": 100,
-        "comments": 92
-      },
-      "heat": 0.311,
-      "publishedAt": "2026-12-26T17:23:59.000Z"
-    },
-    {
-      "id": "hf:model:LoyalAI/loyal-6gb",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "LoyalAI/loyal-6gb（text-generation）",
-      "titleZh": "LoyalAI推出loyal-6gb文本生成模型",
-      "why": "该模型在Hugging Face上近期热度较高，被用户广泛用于文本生成任务。",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "link": "",
-      "metric": {
-        "likes": 1055,
-        "trend": 298
-      },
-      "heat": 0.307,
-      "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
       "id": "hn:51060903",
@@ -524,7 +524,7 @@
         "up": 51,
         "comments": 98
       },
-      "heat": 0.271,
+      "heat": 0.249,
       "publishedAt": "2026-12-26T13:37:46.000Z"
     },
     {
@@ -540,7 +540,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.25,
+      "heat": 0.246,
       "publishedAt": "2026-12-26T09:58:03.000Z"
     },
     {
@@ -554,10 +554,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 328,
-        "trend": 230
+        "likes": 332,
+        "trend": 232
       },
-      "heat": 0.237,
+      "heat": 0.241,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -571,59 +571,11 @@
       "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
       "link": "",
       "metric": {
-        "likes": 433,
-        "trend": 212
+        "likes": 434,
+        "trend": 211
       },
-      "heat": 0.218,
+      "heat": 0.219,
       "publishedAt": "2026-12-19T02:54:32.000Z"
-    },
-    {
-      "id": "v2ex:1267822",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT 这是怎么回事？周额度昨天看明明说还有 2 天重置，今天一看又满了",
-      "titleZh": "ChatGPT使用额度重置规则引发用户困惑",
-      "why": "用户反馈ChatGPT周额度未到预定时间即自动恢复，对OpenAI的额度计算机制感到不解。",
-      "url": "https://www.v2ex.com/t/1267822",
-      "link": "",
-      "metric": {
-        "comments": 12
-      },
-      "heat": 0.188,
-      "publishedAt": "2026-12-26T10:49:03.000Z"
-    },
-    {
-      "id": "v2ex:1267458",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "antigravity 圣诞节重置额度不重置时间，这才是好 AI，gpt 好好学学",
-      "titleZh": "AI 工具 antigravity 获好评，用户称其额度重置机制良心",
-      "why": "用户对比 antigravity 与 ChatGPT 的额度策略，认为前者更利于用户使用。",
-      "url": "https://www.v2ex.com/t/1267458",
-      "link": "",
-      "metric": {
-        "comments": 12
-      },
-      "heat": 0.188,
-      "publishedAt": "2026-12-25T01:32:09.000Z"
-    },
-    {
-      "id": "v2ex:1267424",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "gemini 重置了？",
-      "titleZh": "Gemini API 额度疑似重置",
-      "why": "用户发现 Gemini API 的每日调用额度突然重置，获得了额外的调用机会。",
-      "url": "https://www.v2ex.com/t/1267424",
-      "link": "",
-      "metric": {
-        "comments": 12
-      },
-      "heat": 0.188,
-      "publishedAt": "2026-12-24T23:39:49.000Z"
     },
     {
       "id": "hf:model:facebook/ActionMeshV2",
@@ -639,8 +591,56 @@
         "likes": 307,
         "trend": 180
       },
-      "heat": 0.185,
+      "heat": 0.187,
       "publishedAt": "2026-12-10T11:37:44.000Z"
+    },
+    {
+      "id": "v2ex:1267822",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT 这是怎么回事？周额度昨天看明明说还有 2 天重置，今天一看又满了",
+      "titleZh": "ChatGPT使用额度重置规则引发用户困惑",
+      "why": "用户反馈ChatGPT周额度未到预定时间即自动恢复，对OpenAI的额度计算机制感到不解。",
+      "url": "https://www.v2ex.com/t/1267822",
+      "link": "",
+      "metric": {
+        "comments": 12
+      },
+      "heat": 0.185,
+      "publishedAt": "2026-12-26T10:49:03.000Z"
+    },
+    {
+      "id": "v2ex:1267458",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "antigravity 圣诞节重置额度不重置时间，这才是好 AI，gpt 好好学学",
+      "titleZh": "AI 工具 antigravity 获好评，用户称其额度重置机制良心",
+      "why": "用户对比 antigravity 与 ChatGPT 的额度策略，认为前者更利于用户使用。",
+      "url": "https://www.v2ex.com/t/1267458",
+      "link": "",
+      "metric": {
+        "comments": 12
+      },
+      "heat": 0.185,
+      "publishedAt": "2026-12-25T01:32:09.000Z"
+    },
+    {
+      "id": "v2ex:1267424",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "gemini 重置了？",
+      "titleZh": "Gemini API 额度疑似重置",
+      "why": "用户发现 Gemini API 的每日调用额度突然重置，获得了额外的调用机会。",
+      "url": "https://www.v2ex.com/t/1267424",
+      "link": "",
+      "metric": {
+        "comments": 12
+      },
+      "heat": 0.185,
+      "publishedAt": "2026-12-24T23:39:49.000Z"
     },
     {
       "id": "github:anthropics/claude-code-action",
@@ -654,27 +654,10 @@
       "link": "",
       "metric": {
         "stars": 251,
-        "total": 10969
+        "total": 10976
       },
       "heat": 0.182,
-      "publishedAt": "2026-12-26T20:47:43.922Z"
-    },
-    {
-      "id": "hn:51060978",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "titleZh": "德国配音演员担忧被 AI 取代",
-      "why": "AI 配音技术的发展引发了从业者对就业前景和行业未来的普遍焦虑。",
-      "url": "https://news.ycombinator.com/item?id=51060978",
-      "link": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-      "metric": {
-        "up": 31,
-        "comments": 62
-      },
-      "heat": 0.17,
-      "publishedAt": "2026-12-26T13:48:56.000Z"
+      "publishedAt": "2026-12-26T21:17:43.979Z"
     },
     {
       "id": "github:meta/astryx",
@@ -688,10 +671,27 @@
       "link": "",
       "metric": {
         "stars": 230,
-        "total": 37784
+        "total": 37792
       },
       "heat": 0.167,
-      "publishedAt": "2026-12-26T20:47:43.922Z"
+      "publishedAt": "2026-12-26T21:17:43.979Z"
+    },
+    {
+      "id": "hn:51060978",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "titleZh": "德国配音演员担忧被 AI 取代",
+      "why": "AI 配音技术的发展引发了从业者对就业前景和行业未来的普遍焦虑。",
+      "url": "https://news.ycombinator.com/item?id=51060978",
+      "link": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "metric": {
+        "up": 31,
+        "comments": 63
+      },
+      "heat": 0.159,
+      "publishedAt": "2026-12-26T13:48:56.000Z"
     }
   ],
   "homeCount": 5
