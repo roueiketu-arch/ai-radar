@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-26T14:18:02.817Z",
+  "updatedAt": "2026-12-26T14:47:44.037Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 20
+      "count": 21
     },
     "v2ex": {
       "ok": true,
-      "count": 31
+      "count": 32
     },
     "github": {
       "ok": true,
@@ -30,27 +30,11 @@
       "url": "https://news.ycombinator.com/item?id=51053188",
       "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
       "metric": {
-        "up": 419,
-        "comments": 268
+        "up": 423,
+        "comments": 269
       },
       "heat": 1,
       "publishedAt": "2026-12-25T19:58:31.000Z"
-    },
-    {
-      "id": "v2ex:1267759",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "2027 年 anthropic 的结局会是怎么样？",
-      "titleZh": "关于Anthropic未来竞争力的社区大讨论",
-      "why": "网友探讨Claude模型迭代与竞品差距，质疑Anthropic能否维持领先地位。",
-      "url": "https://www.v2ex.com/t/1267759",
-      "link": "",
-      "metric": {
-        "comments": 36
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-26T03:44:53.000Z"
     },
     {
       "id": "github:kalil0321/reverse-api-engineer",
@@ -64,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1377,
-        "total": 12293
+        "total": 12334
       },
       "heat": 1,
-      "publishedAt": "2026-12-26T14:18:02.817Z"
+      "publishedAt": "2026-12-26T14:47:44.037Z"
     },
     {
       "id": "hf:paper:2612.41450",
@@ -98,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1295,
-        "total": 18954
+        "total": 19010
       },
       "heat": 0.94,
-      "publishedAt": "2026-12-26T14:18:02.817Z"
+      "publishedAt": "2026-12-26T14:47:44.037Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -115,10 +99,26 @@
       "link": "",
       "metric": {
         "stars": 1280,
-        "total": 172475
+        "total": 172525
       },
       "heat": 0.93,
-      "publishedAt": "2026-12-26T14:18:02.817Z"
+      "publishedAt": "2026-12-26T14:47:44.037Z"
+    },
+    {
+      "id": "v2ex:1267759",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "2027 年 anthropic 的结局会是怎么样？",
+      "titleZh": "关于Anthropic未来竞争力的社区大讨论",
+      "why": "网友探讨Claude模型迭代与竞品差距，质疑Anthropic能否维持领先地位。",
+      "url": "https://www.v2ex.com/t/1267759",
+      "link": "",
+      "metric": {
+        "comments": 36
+      },
+      "heat": 0.911,
+      "publishedAt": "2026-12-26T03:44:53.000Z"
     },
     {
       "id": "github:future-agi/future-agi",
@@ -132,26 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1180,
-        "total": 6205
+        "total": 6224
       },
       "heat": 0.857,
-      "publishedAt": "2026-12-26T14:18:02.817Z"
-    },
-    {
-      "id": "v2ex:1267442",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "第一次订阅 Claude，根本用不完",
-      "titleZh": "Claude Pro订阅体验：Opus模型效率高",
-      "why": "用户分享订阅Claude Pro后使用Opus模型的极高性价比体验。",
-      "url": "https://www.v2ex.com/t/1267442",
-      "link": "",
-      "metric": {
-        "comments": 42
-      },
-      "heat": 0.824,
-      "publishedAt": "2026-12-25T00:54:57.000Z"
+      "publishedAt": "2026-12-26T14:47:44.037Z"
     },
     {
       "id": "hn:51050528",
@@ -164,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=51050528",
       "link": "",
       "metric": {
-        "up": 333,
+        "up": 334,
         "comments": 226
       },
-      "heat": 0.822,
+      "heat": 0.818,
       "publishedAt": "2026-12-25T15:34:21.000Z"
     },
     {
@@ -188,6 +172,22 @@
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
+      "id": "v2ex:1267442",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "第一次订阅 Claude，根本用不完",
+      "titleZh": "Claude Pro订阅体验：Opus模型效率高",
+      "why": "用户分享订阅Claude Pro后使用Opus模型的极高性价比体验。",
+      "url": "https://www.v2ex.com/t/1267442",
+      "link": "",
+      "metric": {
+        "comments": 42
+      },
+      "heat": 0.75,
+      "publishedAt": "2026-12-25T00:54:57.000Z"
+    },
+    {
       "id": "hn:51050669",
       "src": "hn",
       "source": "Hacker News",
@@ -198,10 +198,10 @@
       "url": "https://news.ycombinator.com/item?id=51050669",
       "link": "https://docs.inference.coop/",
       "metric": {
-        "up": 398,
-        "comments": 134
+        "up": 401,
+        "comments": 135
       },
-      "heat": 0.697,
+      "heat": 0.698,
       "publishedAt": "2026-12-25T15:49:54.000Z"
     },
     {
@@ -215,10 +215,10 @@
       "url": "https://news.ycombinator.com/item?id=51054983",
       "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
       "metric": {
-        "up": 231,
-        "comments": 153
+        "up": 232,
+        "comments": 157
       },
-      "heat": 0.562,
+      "heat": 0.568,
       "publishedAt": "2026-12-25T23:17:07.000Z"
     },
     {
@@ -233,10 +233,10 @@
       "link": "",
       "metric": {
         "stars": 736,
-        "total": 10574
+        "total": 10588
       },
       "heat": 0.534,
-      "publishedAt": "2026-12-26T14:18:02.817Z"
+      "publishedAt": "2026-12-26T14:47:44.037Z"
     },
     {
       "id": "hf:paper:2612.31967",
@@ -266,10 +266,10 @@
       "url": "https://news.ycombinator.com/item?id=51058031",
       "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "metric": {
-        "up": 112,
-        "comments": 129
+        "up": 119,
+        "comments": 134
       },
-      "heat": 0.387,
+      "heat": 0.403,
       "publishedAt": "2026-12-26T06:21:09.000Z"
     },
     {
@@ -284,10 +284,10 @@
       "link": "",
       "metric": {
         "stars": 519,
-        "total": 7768
+        "total": 7787
       },
       "heat": 0.377,
-      "publishedAt": "2026-12-26T14:18:02.817Z"
+      "publishedAt": "2026-12-26T14:47:44.037Z"
     },
     {
       "id": "hn:51055600",
@@ -300,10 +300,10 @@
       "url": "https://news.ycombinator.com/item?id=51055600",
       "link": "https://ytimesy.com/blog/bash-only",
       "metric": {
-        "up": 107,
-        "comments": 108
+        "up": 110,
+        "comments": 109
       },
-      "heat": 0.338,
+      "heat": 0.341,
       "publishedAt": "2026-12-26T00:25:10.000Z"
     },
     {
@@ -318,10 +318,10 @@
       "link": "",
       "metric": {
         "stars": 437,
-        "total": 61598
+        "total": 61622
       },
       "heat": 0.317,
-      "publishedAt": "2026-12-26T14:18:02.817Z"
+      "publishedAt": "2026-12-26T14:47:44.037Z"
     },
     {
       "id": "hn:51056347",
@@ -337,7 +337,7 @@
         "up": 90,
         "comments": 102
       },
-      "heat": 0.308,
+      "heat": 0.306,
       "publishedAt": "2026-12-26T01:55:21.000Z"
     },
     {
@@ -353,7 +353,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.294,
+      "heat": 0.268,
       "publishedAt": "2026-12-26T09:58:03.000Z"
     },
     {
@@ -369,7 +369,7 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.235,
+      "heat": 0.214,
       "publishedAt": "2026-12-25T01:32:09.000Z"
     },
     {
@@ -385,7 +385,7 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.235,
+      "heat": 0.214,
       "publishedAt": "2026-12-24T23:39:49.000Z"
     },
     {
@@ -400,26 +400,10 @@
       "link": "",
       "metric": {
         "stars": 271,
-        "total": 37661
+        "total": 37679
       },
       "heat": 0.197,
-      "publishedAt": "2026-12-26T14:18:02.817Z"
-    },
-    {
-      "id": "v2ex:1267822",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT 这是怎么回事？周额度昨天看明明说还有 2 天重置，今天一看又满了",
-      "titleZh": "ChatGPT使用额度重置规则引发用户困惑",
-      "why": "用户反馈ChatGPT周额度未到预定时间即自动恢复，对OpenAI的额度计算机制感到不解。",
-      "url": "https://www.v2ex.com/t/1267822",
-      "link": "",
-      "metric": {
-        "comments": 10
-      },
-      "heat": 0.196,
-      "publishedAt": "2026-12-26T10:49:03.000Z"
+      "publishedAt": "2026-12-26T14:47:44.037Z"
     },
     {
       "id": "github:anthropics/claude-code-action",
@@ -433,10 +417,10 @@
       "link": "",
       "metric": {
         "stars": 251,
-        "total": 10880
+        "total": 10891
       },
       "heat": 0.182,
-      "publishedAt": "2026-12-26T14:18:02.817Z"
+      "publishedAt": "2026-12-26T14:47:44.037Z"
     },
     {
       "id": "hf:paper:2612.41368",
@@ -456,20 +440,20 @@
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
-      "id": "v2ex:1267735",
+      "id": "v2ex:1267822",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "为什么? chatgpt dot 居然不吃 token",
-      "titleZh": "ChatGPT的Canvas功能为何不消耗Token？",
-      "why": "网友讨论ChatGPT的Canvas功能特性，好奇为何执行某些操作时不消耗Token。",
-      "url": "https://www.v2ex.com/t/1267735",
+      "title": "GPT 这是怎么回事？周额度昨天看明明说还有 2 天重置，今天一看又满了",
+      "titleZh": "ChatGPT使用额度重置规则引发用户困惑",
+      "why": "用户反馈ChatGPT周额度未到预定时间即自动恢复，对OpenAI的额度计算机制感到不解。",
+      "url": "https://www.v2ex.com/t/1267822",
       "link": "",
       "metric": {
-        "comments": 9
+        "comments": 10
       },
-      "heat": 0.176,
-      "publishedAt": "2026-12-26T01:41:30.000Z"
+      "heat": 0.179,
+      "publishedAt": "2026-12-26T10:49:03.000Z"
     },
     {
       "id": "hf:paper:2612.41443",
@@ -489,6 +473,22 @@
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
+      "id": "v2ex:1267735",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "为什么? chatgpt dot 居然不吃 token",
+      "titleZh": "ChatGPT的Canvas功能为何不消耗Token？",
+      "why": "网友讨论ChatGPT的Canvas功能特性，好奇为何执行某些操作时不消耗Token。",
+      "url": "https://www.v2ex.com/t/1267735",
+      "link": "",
+      "metric": {
+        "comments": 9
+      },
+      "heat": 0.161,
+      "publishedAt": "2026-12-26T01:41:30.000Z"
+    },
+    {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
       "src": "hf",
       "source": "Hugging Face",
@@ -499,10 +499,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1980,
-        "trend": 1091
+        "likes": 1975,
+        "trend": 1077
       },
-      "heat": 0.154,
+      "heat": 0.152,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -519,8 +519,25 @@
         "up": 59,
         "comments": 43
       },
-      "heat": 0.152,
+      "heat": 0.151,
       "publishedAt": "2026-12-25T16:21:01.000Z"
+    },
+    {
+      "id": "hn:51060903",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+      "titleZh": "AI 真的会承认自己“不知道”吗？",
+      "why": "网友热议 AI 产生幻觉的问题，探讨模型何时会诚实告知不知道，以及这对应用的关键性。",
+      "url": "https://news.ycombinator.com/item?id=51060903",
+      "link": "",
+      "metric": {
+        "up": 31,
+        "comments": 54
+      },
+      "heat": 0.145,
+      "publishedAt": "2026-12-26T13:37:46.000Z"
     },
     {
       "id": "hn:51055881",
@@ -533,10 +550,10 @@
       "url": "https://news.ycombinator.com/item?id=51055881",
       "link": "",
       "metric": {
-        "up": 49,
+        "up": 50,
         "comments": 44
       },
-      "heat": 0.143,
+      "heat": 0.144,
       "publishedAt": "2026-12-26T00:55:47.000Z"
     },
     {
@@ -550,43 +567,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2803,
-        "trend": 906
+        "likes": 2799,
+        "trend": 894
       },
-      "heat": 0.128,
+      "heat": 0.126,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "v2ex:1267744",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "chatgpt 客户端的 codex 模式，怎么把我的网页对话全合过来了？？",
-      "titleZh": "ChatGPT客户端的Codex模式同步问题讨论",
-      "why": "网友讨论ChatGPT客户端功能更新后，网页版对话记录被意外同步混入的问题。",
-      "url": "https://www.v2ex.com/t/1267744",
-      "link": "",
-      "metric": {
-        "comments": 6
-      },
-      "heat": 0.118,
-      "publishedAt": "2026-12-26T02:35:25.000Z"
-    },
-    {
-      "id": "v2ex:1267574",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 竟然会主动退款",
-      "titleZh": "Claude 对账号封禁后的退款处理引发讨论",
-      "why": "网友发现被封禁账号后，Claude 竟然能主动按比例退还订阅费用。",
-      "url": "https://www.v2ex.com/t/1267574",
-      "link": "",
-      "metric": {
-        "comments": 6
-      },
-      "heat": 0.118,
-      "publishedAt": "2026-12-25T06:06:25.000Z"
     },
     {
       "id": "hn:51051890",
@@ -602,7 +587,7 @@
         "up": 84,
         "comments": 13
       },
-      "heat": 0.115,
+      "heat": 0.114,
       "publishedAt": "2026-12-25T17:48:18.000Z"
     },
     {
@@ -616,28 +601,43 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 899,
-        "trend": 783
+        "likes": 901,
+        "trend": 785
       },
       "heat": 0.111,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
-      "id": "hn:51050198",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1267744",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-      "titleZh": "The Grug Brained AI-Developer：程序员如何应对 LL…",
-      "why": "文章探讨了软件开发者在 LLM 普及背景下的思维转变与应对之道。",
-      "url": "https://news.ycombinator.com/item?id=51050198",
-      "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "title": "chatgpt 客户端的 codex 模式，怎么把我的网页对话全合过来了？？",
+      "titleZh": "ChatGPT客户端的Codex模式同步问题讨论",
+      "why": "网友讨论ChatGPT客户端功能更新后，网页版对话记录被意外同步混入的问题。",
+      "url": "https://www.v2ex.com/t/1267744",
+      "link": "",
       "metric": {
-        "up": 74,
-        "comments": 14
+        "comments": 6
       },
       "heat": 0.107,
-      "publishedAt": "2026-12-25T14:59:14.000Z"
+      "publishedAt": "2026-12-26T02:35:25.000Z"
+    },
+    {
+      "id": "v2ex:1267574",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude 竟然会主动退款",
+      "titleZh": "Claude 对账号封禁后的退款处理引发讨论",
+      "why": "网友发现被封禁账号后，Claude 竟然能主动按比例退还订阅费用。",
+      "url": "https://www.v2ex.com/t/1267574",
+      "link": "",
+      "metric": {
+        "comments": 6
+      },
+      "heat": 0.107,
+      "publishedAt": "2026-12-25T06:06:25.000Z"
     },
     {
       "id": "hf:paper:2612.40964",
@@ -657,38 +657,38 @@
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
-      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
+      "id": "hn:51050198",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "titleZh": "The Grug Brained AI-Developer：程序员如何应对 LL…",
+      "why": "文章探讨了软件开发者在 LLM 普及背景下的思维转变与应对之道。",
+      "url": "https://news.ycombinator.com/item?id=51050198",
+      "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
       "metric": {
-        "likes": 5151,
-        "trend": 686
+        "up": 74,
+        "comments": 14
       },
-      "heat": 0.097,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
+      "heat": 0.106,
+      "publishedAt": "2026-12-25T14:59:14.000Z"
     },
     {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
-      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
+      "id": "hn:51051727",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "titleZh": "Google如何构建数据中心供应链AI平台",
+      "why": "介绍了Google利用ADK和MCP技术框架优化数据中心供应链管理的实践。",
+      "url": "https://news.ycombinator.com/item?id=51051727",
+      "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
       "metric": {
-        "likes": 11778,
-        "trend": 683
+        "up": 77,
+        "comments": 8
       },
-      "heat": 0.096,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
+      "heat": 0.097,
+      "publishedAt": "2026-12-25T17:35:19.000Z"
     }
   ],
   "homeCount": 5
