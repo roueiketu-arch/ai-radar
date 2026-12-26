@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:47:55.882Z",
+  "updatedAt": "2026-12-26T23:07:26.422Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51062875",
       "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "metric": {
-        "up": 634,
-        "comments": 259
+        "up": 661,
+        "comments": 269
       },
       "heat": 1,
       "publishedAt": "2026-12-26T16:19:19.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1377,
-        "total": 12802
+        "total": 12817
       },
       "heat": 1,
-      "publishedAt": "2026-12-26T22:47:55.882Z"
+      "publishedAt": "2026-12-26T23:07:26.422Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2022,
-        "trend": 950
+        "likes": 2023,
+        "trend": 947
       },
       "heat": 1,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1295,
-        "total": 19522
+        "total": 19536
       },
       "heat": 0.94,
-      "publishedAt": "2026-12-26T22:47:55.882Z"
+      "publishedAt": "2026-12-26T23:07:26.422Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 1280,
-        "total": 172922
+        "total": 172935
       },
       "heat": 0.93,
-      "publishedAt": "2026-12-26T22:47:55.882Z"
+      "publishedAt": "2026-12-26T23:07:26.422Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -115,10 +115,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2841,
-        "trend": 818
+        "likes": 2844,
+        "trend": 817
       },
-      "heat": 0.861,
+      "heat": 0.863,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 942,
-        "trend": 805
+        "likes": 944,
+        "trend": 806
       },
-      "heat": 0.847,
+      "heat": 0.851,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -151,7 +151,7 @@
       "metric": {
         "comments": 38
       },
-      "heat": 0.815,
+      "heat": 0.803,
       "publishedAt": "2026-12-26T03:44:53.000Z"
     },
     {
@@ -165,10 +165,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11822,
-        "trend": 656
+        "likes": 11827,
+        "trend": 657
       },
-      "heat": 0.691,
+      "heat": 0.694,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -182,11 +182,28 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5195,
+        "likes": 5201,
         "trend": 646
       },
-      "heat": 0.68,
+      "heat": 0.682,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
+      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 1144,
+        "trend": 609
+      },
+      "heat": 0.643,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "v2ex:1267442",
@@ -201,25 +218,8 @@
       "metric": {
         "comments": 42
       },
-      "heat": 0.646,
+      "heat": 0.636,
       "publishedAt": "2026-12-25T00:54:57.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 1140,
-        "trend": 610
-      },
-      "heat": 0.642,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "github:google-gemini/demolab",
@@ -233,10 +233,10 @@
       "link": "",
       "metric": {
         "stars": 736,
-        "total": 10748
+        "total": 10754
       },
       "heat": 0.534,
-      "publishedAt": "2026-12-26T22:47:55.882Z"
+      "publishedAt": "2026-12-26T23:07:26.422Z"
     },
     {
       "id": "github:future-agi/future-agi",
@@ -250,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 698,
-        "total": 6448
+        "total": 6454
       },
       "heat": 0.507,
-      "publishedAt": "2026-12-26T22:47:55.882Z"
+      "publishedAt": "2026-12-26T23:07:26.422Z"
     },
     {
       "id": "hn:51054983",
@@ -269,7 +269,7 @@
         "up": 245,
         "comments": 168
       },
-      "heat": 0.504,
+      "heat": 0.485,
       "publishedAt": "2026-12-25T23:17:07.000Z"
     },
     {
@@ -283,10 +283,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 523,
+        "likes": 524,
         "trend": 457
       },
-      "heat": 0.481,
+      "heat": 0.483,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -300,10 +300,10 @@
       "url": "https://news.ycombinator.com/item?id=51058031",
       "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "metric": {
-        "up": 167,
-        "comments": 180
+        "up": 169,
+        "comments": 181
       },
-      "heat": 0.457,
+      "heat": 0.443,
       "publishedAt": "2026-12-26T06:21:09.000Z"
     },
     {
@@ -318,9 +318,9 @@
       "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "metric": {
         "up": 241,
-        "comments": 137
+        "comments": 139
       },
-      "heat": 0.447,
+      "heat": 0.433,
       "publishedAt": "2026-12-26T15:20:23.000Z"
     },
     {
@@ -334,10 +334,10 @@
       "url": "https://news.ycombinator.com/item?id=51063812",
       "link": "",
       "metric": {
-        "up": 150,
-        "comments": 175
+        "up": 153,
+        "comments": 180
       },
-      "heat": 0.434,
+      "heat": 0.428,
       "publishedAt": "2026-12-26T17:23:59.000Z"
     },
     {
@@ -351,10 +351,10 @@
       "url": "https://news.ycombinator.com/item?id=51062125",
       "link": "https://github.com/CyberTofue/Superintelligence-1",
       "metric": {
-        "up": 210,
+        "up": 213,
         "comments": 128
       },
-      "heat": 0.405,
+      "heat": 0.391,
       "publishedAt": "2026-12-26T15:29:30.000Z"
     },
     {
@@ -369,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 519,
-        "total": 7993
+        "total": 8001
       },
       "heat": 0.377,
-      "publishedAt": "2026-12-26T22:47:55.882Z"
+      "publishedAt": "2026-12-26T23:07:26.422Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -385,10 +385,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17411,
-        "trend": 353
+        "likes": 17412,
+        "trend": 350
       },
-      "heat": 0.372,
+      "heat": 0.37,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -402,10 +402,10 @@
       "url": "https://huggingface.co/tencent/Hy4.1-flash",
       "link": "",
       "metric": {
-        "likes": 404,
+        "likes": 405,
         "trend": 350
       },
-      "heat": 0.368,
+      "heat": 0.37,
       "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
@@ -419,10 +419,10 @@
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "link": "",
       "metric": {
-        "likes": 347,
+        "likes": 348,
         "trend": 326
       },
-      "heat": 0.343,
+      "heat": 0.344,
       "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
@@ -436,11 +436,28 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 1052,
-        "trend": 317
+        "likes": 1056,
+        "trend": 320
       },
-      "heat": 0.334,
+      "heat": 0.338,
       "publishedAt": "2026-12-14T20:22:01.000Z"
+    },
+    {
+      "id": "hf:model:LoyalAI/loyal-6gb",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "LoyalAI/loyal-6gb（text-generation）",
+      "titleZh": "LoyalAI推出loyal-6gb文本生成模型",
+      "why": "该模型在Hugging Face上近期热度较高，被用户广泛用于文本生成任务。",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "link": "",
+      "metric": {
+        "likes": 1074,
+        "trend": 301
+      },
+      "heat": 0.318,
+      "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
       "id": "github:alibaba/open-code-review",
@@ -454,27 +471,10 @@
       "link": "",
       "metric": {
         "stars": 437,
-        "total": 61857
+        "total": 61862
       },
       "heat": 0.317,
-      "publishedAt": "2026-12-26T22:47:55.882Z"
-    },
-    {
-      "id": "hf:model:LoyalAI/loyal-6gb",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "LoyalAI/loyal-6gb（text-generation）",
-      "titleZh": "LoyalAI推出loyal-6gb文本生成模型",
-      "why": "该模型在Hugging Face上近期热度较高，被用户广泛用于文本生成任务。",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "link": "",
-      "metric": {
-        "likes": 1071,
-        "trend": 301
-      },
-      "heat": 0.317,
-      "publishedAt": "2026-12-16T02:51:33.000Z"
+      "publishedAt": "2026-12-26T23:07:26.422Z"
     },
     {
       "id": "hn:51055600",
@@ -487,10 +487,10 @@
       "url": "https://news.ycombinator.com/item?id=51055600",
       "link": "https://ytimesy.com/blog/bash-only",
       "metric": {
-        "up": 112,
+        "up": 113,
         "comments": 114
       },
-      "heat": 0.295,
+      "heat": 0.284,
       "publishedAt": "2026-12-26T00:25:10.000Z"
     },
     {
@@ -506,7 +506,7 @@
       "metric": {
         "comments": 17
       },
-      "heat": 0.262,
+      "heat": 0.258,
       "publishedAt": "2026-12-26T09:58:03.000Z"
     },
     {
@@ -523,7 +523,7 @@
         "up": 91,
         "comments": 105
       },
-      "heat": 0.261,
+      "heat": 0.251,
       "publishedAt": "2026-12-26T01:55:21.000Z"
     },
     {
@@ -537,10 +537,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 342,
-        "trend": 234
+        "likes": 345,
+        "trend": 235
       },
-      "heat": 0.246,
+      "heat": 0.248,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -554,10 +554,10 @@
       "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
       "link": "",
       "metric": {
-        "likes": 442,
+        "likes": 444,
         "trend": 211
       },
-      "heat": 0.222,
+      "heat": 0.223,
       "publishedAt": "2026-12-19T02:54:32.000Z"
     },
     {
@@ -571,10 +571,10 @@
       "url": "https://news.ycombinator.com/item?id=51060903",
       "link": "",
       "metric": {
-        "up": 52,
+        "up": 53,
         "comments": 100
       },
-      "heat": 0.219,
+      "heat": 0.211,
       "publishedAt": "2026-12-26T13:37:46.000Z"
     },
     {
@@ -588,10 +588,10 @@
       "url": "https://huggingface.co/facebook/ActionMeshV2",
       "link": "",
       "metric": {
-        "likes": 316,
+        "likes": 317,
         "trend": 180
       },
-      "heat": 0.189,
+      "heat": 0.19,
       "publishedAt": "2026-12-10T11:37:44.000Z"
     },
     {
@@ -607,7 +607,7 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.185,
+      "heat": 0.182,
       "publishedAt": "2026-12-26T10:49:03.000Z"
     },
     {
@@ -623,7 +623,7 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.185,
+      "heat": 0.182,
       "publishedAt": "2026-12-25T01:32:09.000Z"
     },
     {
@@ -639,7 +639,7 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.185,
+      "heat": 0.182,
       "publishedAt": "2026-12-24T23:39:49.000Z"
     },
     {
@@ -654,10 +654,10 @@
       "link": "",
       "metric": {
         "stars": 251,
-        "total": 10997
+        "total": 11002
       },
       "heat": 0.182,
-      "publishedAt": "2026-12-26T22:47:55.882Z"
+      "publishedAt": "2026-12-26T23:07:26.422Z"
     },
     {
       "id": "github:meta/astryx",
@@ -671,10 +671,10 @@
       "link": "",
       "metric": {
         "stars": 230,
-        "total": 37808
+        "total": 37815
       },
       "heat": 0.167,
-      "publishedAt": "2026-12-26T22:47:55.882Z"
+      "publishedAt": "2026-12-26T23:07:26.422Z"
     },
     {
       "id": "github:sergebulaev/linkedin-skills",
@@ -688,10 +688,10 @@
       "link": "",
       "metric": {
         "stars": 214,
-        "total": 7230
+        "total": 7242
       },
       "heat": 0.155,
-      "publishedAt": "2026-12-26T22:47:55.882Z"
+      "publishedAt": "2026-12-26T23:07:26.422Z"
     }
   ],
   "homeCount": 5
