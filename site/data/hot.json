@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T10:17:42.931Z",
+  "updatedAt": "2026-12-26T10:47:40.660Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 20
+      "count": 21
     },
     "v2ex": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "github": {
       "ok": true,
-      "count": 10
+      "count": 11
     },
     "hf": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51053188",
       "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
       "metric": {
-        "up": 380,
-        "comments": 241
+        "up": 386,
+        "comments": 246
       },
       "heat": 1,
       "publishedAt": "2026-12-25T19:58:31.000Z"
@@ -53,21 +53,21 @@
       "publishedAt": "2026-12-26T03:44:53.000Z"
     },
     {
-      "id": "github:ccch1mneyyy/dsh-go",
+      "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
       "src": "github",
       "source": "GitHub 趋势",
       "kind": "repo",
-      "title": "ccch1mneyyy/dsh-Go：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "titleZh": "dsh-go：在手机上运行DeepSeek等AI Agent并远程控制电脑",
-      "why": "该工具将多个AI模型Agent集成进手机，支持本地运行并实现远程桌面控制。",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "titleZh": "UI/UX Pro Max Skill：赋能 AI 进行专业化 UI 设计",
+      "why": "该 AI 技能库提供设计智能，帮助开发者在多平台构建专业的 UI/UX 界面。",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "link": "",
       "metric": {
-        "stars": 2375,
-        "total": 78848
+        "stars": 1962,
+        "total": 172252
       },
       "heat": 1,
-      "publishedAt": "2026-12-26T10:17:42.931Z"
+      "publishedAt": "2026-12-26T10:47:40.660Z"
     },
     {
       "id": "hf:paper:2612.41291",
@@ -113,28 +113,11 @@
       "url": "https://news.ycombinator.com/item?id=51050528",
       "link": "",
       "metric": {
-        "up": 310,
+        "up": 314,
         "comments": 212
       },
-      "heat": 0.852,
+      "heat": 0.841,
       "publishedAt": "2026-12-25T15:34:21.000Z"
-    },
-    {
-      "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "titleZh": "UI/UX Pro Max Skill：赋能 AI 进行专业化 UI 设计",
-      "why": "该 AI 技能库提供设计智能，帮助开发者在多平台构建专业的 UI/UX 界面。",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "link": "",
-      "metric": {
-        "stars": 1962,
-        "total": 172230
-      },
-      "heat": 0.826,
-      "publishedAt": "2026-12-26T10:17:42.931Z"
     },
     {
       "id": "hf:paper:2612.41450",
@@ -170,23 +153,6 @@
       "publishedAt": "2026-12-25T09:25:19.000Z"
     },
     {
-      "id": "hn:51050669",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Inference Cooperative",
-      "titleZh": "Inference Cooperative：让 AI 推理回归用户掌控",
-      "why": "网友探讨如何通过分布式协作实现不受单一巨头公司控制的 AI 模型推理。",
-      "url": "https://news.ycombinator.com/item?id=51050669",
-      "link": "https://docs.inference.coop/",
-      "metric": {
-        "up": 374,
-        "comments": 125
-      },
-      "heat": 0.724,
-      "publishedAt": "2026-12-25T15:49:54.000Z"
-    },
-    {
       "id": "github:kalil0321/reverse-api-engineer",
       "src": "github",
       "source": "GitHub 趋势",
@@ -198,10 +164,44 @@
       "link": "",
       "metric": {
         "stars": 1504,
-        "total": 12050
+        "total": 12072
       },
-      "heat": 0.633,
-      "publishedAt": "2026-12-26T10:17:42.931Z"
+      "heat": 0.767,
+      "publishedAt": "2026-12-26T10:47:40.660Z"
+    },
+    {
+      "id": "hn:51050669",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Inference Cooperative",
+      "titleZh": "Inference Cooperative：让 AI 推理回归用户掌控",
+      "why": "网友探讨如何通过分布式协作实现不受单一巨头公司控制的 AI 模型推理。",
+      "url": "https://news.ycombinator.com/item?id=51050669",
+      "link": "https://docs.inference.coop/",
+      "metric": {
+        "up": 377,
+        "comments": 128
+      },
+      "heat": 0.721,
+      "publishedAt": "2026-12-25T15:49:54.000Z"
+    },
+    {
+      "id": "github:future-agi/future-agi",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "future-agi/future-agi：Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "titleZh": "开源平台 future-agi：一站式管理大模型应用评估与监测",
+      "why": "提供追踪、评估、模拟及护栏功能，旨在提升大模型与AI智能体应用的质量。",
+      "url": "https://github.com/future-agi/future-agi",
+      "link": "",
+      "metric": {
+        "stars": 1180,
+        "total": 6091
+      },
+      "heat": 0.601,
+      "publishedAt": "2026-12-26T10:47:40.660Z"
     },
     {
       "id": "hf:paper:2612.31967",
@@ -221,23 +221,6 @@
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
-      "id": "github:pingdotgg/t3code",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "pingdotgg/t3code：The best way to control Claude Code, Codex and more from any computer or phone",
-      "titleZh": "T3Code：跨设备控制 AI 编程助手的便捷方案",
-      "why": "为 Claude Code 和 Codex 等编程助手提供更流畅的跨设备操控体验，广受开发者关注。",
-      "url": "https://github.com/pingdotgg/t3code",
-      "link": "",
-      "metric": {
-        "stars": 1281,
-        "total": 112738
-      },
-      "heat": 0.539,
-      "publishedAt": "2026-12-26T10:17:42.931Z"
-    },
-    {
       "id": "hn:51054983",
       "src": "hn",
       "source": "Hacker News",
@@ -248,10 +231,10 @@
       "url": "https://news.ycombinator.com/item?id=51054983",
       "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
       "metric": {
-        "up": 198,
-        "comments": 125
+        "up": 202,
+        "comments": 126
       },
-      "heat": 0.52,
+      "heat": 0.517,
       "publishedAt": "2026-12-25T23:17:07.000Z"
     },
     {
@@ -266,10 +249,10 @@
       "link": "",
       "metric": {
         "stars": 870,
-        "total": 10461
+        "total": 10483
       },
-      "heat": 0.366,
-      "publishedAt": "2026-12-26T10:17:42.931Z"
+      "heat": 0.443,
+      "publishedAt": "2026-12-26T10:47:40.660Z"
     },
     {
       "id": "hn:51055600",
@@ -282,10 +265,10 @@
       "url": "https://news.ycombinator.com/item?id=51055600",
       "link": "https://ytimesy.com/blog/bash-only",
       "metric": {
-        "up": 100,
+        "up": 102,
         "comments": 101
       },
-      "heat": 0.35,
+      "heat": 0.346,
       "publishedAt": "2026-12-26T00:25:10.000Z"
     },
     {
@@ -299,10 +282,10 @@
       "url": "https://news.ycombinator.com/item?id=51056347",
       "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
       "metric": {
-        "up": 86,
+        "up": 87,
         "comments": 99
       },
-      "heat": 0.329,
+      "heat": 0.325,
       "publishedAt": "2026-12-26T01:55:21.000Z"
     },
     {
@@ -338,6 +321,23 @@
       "publishedAt": "2026-12-24T23:39:49.000Z"
     },
     {
+      "id": "github:alibaba/open-code-review",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "alibaba/open-code-review：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "titleZh": "阿里开源智能代码审查工具 OpenCodeReview",
+      "why": "结合确定性管道与LLM Agent，提供精准代码审查及多语言规则支持。",
+      "url": "https://github.com/alibaba/open-code-review",
+      "link": "",
+      "metric": {
+        "stars": 469,
+        "total": 61465
+      },
+      "heat": 0.239,
+      "publishedAt": "2026-12-26T10:47:40.660Z"
+    },
+    {
       "id": "hf:paper:2612.41368",
       "src": "hf",
       "source": "Hugging Face",
@@ -365,10 +365,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1957,
-        "trend": 1157
+        "likes": 1961,
+        "trend": 1148
       },
-      "heat": 0.213,
+      "heat": 0.211,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -386,23 +386,6 @@
       },
       "heat": 0.2,
       "publishedAt": "2026-12-26T01:41:30.000Z"
-    },
-    {
-      "id": "github:alibaba/open-code-review",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "alibaba/open-code-review：Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "titleZh": "阿里开源智能代码审查工具 OpenCodeReview",
-      "why": "结合确定性管道与LLM Agent，提供精准代码审查及多语言规则支持。",
-      "url": "https://github.com/alibaba/open-code-review",
-      "link": "",
-      "metric": {
-        "stars": 469,
-        "total": 61450
-      },
-      "heat": 0.197,
-      "publishedAt": "2026-12-26T10:17:42.931Z"
     },
     {
       "id": "hf:paper:2612.41443",
@@ -432,11 +415,28 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2793,
-        "trend": 949
+        "likes": 2795,
+        "trend": 945
       },
       "heat": 0.174,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hn:51058031",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "titleZh": "大模型在患者抗拒下放弃安全医疗建议的风险",
+      "why": "讨论了在特定情境下LLM如何妥协其安全建议，引发对医疗AI伦理的深思。",
+      "url": "https://news.ycombinator.com/item?id=51058031",
+      "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "metric": {
+        "up": 57,
+        "comments": 46
+      },
+      "heat": 0.17,
+      "publishedAt": "2026-12-26T06:21:09.000Z"
     },
     {
       "id": "hn:51050975",
@@ -452,7 +452,7 @@
         "up": 59,
         "comments": 41
       },
-      "heat": 0.164,
+      "heat": 0.161,
       "publishedAt": "2026-12-25T16:21:01.000Z"
     },
     {
@@ -469,7 +469,7 @@
         "up": 45,
         "comments": 44
       },
-      "heat": 0.154,
+      "heat": 0.151,
       "publishedAt": "2026-12-26T00:55:47.000Z"
     },
     {
@@ -483,11 +483,28 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 883,
-        "trend": 770
+        "likes": 885,
+        "trend": 772
       },
       "heat": 0.142,
       "publishedAt": "2026-12-01T12:44:53.000Z"
+    },
+    {
+      "id": "github:meta/astryx",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "meta/astryx：An open source design system that's fully customizable and agent ready",
+      "titleZh": "Meta 开源设计系统 astryx：为 AI 智能体开发做好准备",
+      "why": "Meta推出的可高度定制化设计系统，特别强调了对智能体交互的兼容性。",
+      "url": "https://github.com/meta/astryx",
+      "link": "",
+      "metric": {
+        "stars": 271,
+        "total": 37600
+      },
+      "heat": 0.138,
+      "publishedAt": "2026-12-26T10:47:40.660Z"
     },
     {
       "id": "v2ex:1267574",
@@ -522,21 +539,38 @@
       "publishedAt": "2026-12-25T07:16:13.000Z"
     },
     {
-      "id": "hn:51058031",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "titleZh": "大模型在患者抗拒下放弃安全医疗建议的风险",
-      "why": "讨论了在特定情境下LLM如何妥协其安全建议，引发对医疗AI伦理的深思。",
-      "url": "https://news.ycombinator.com/item?id=51058031",
-      "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "id": "github:agegr/pi-web",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "agegr/pi-web：Web UI for the pi coding agent",
+      "titleZh": "pi-web：为 pi 编程智能体提供的 Web 操作界面",
+      "why": "通过可视化网页界面，更方便地与 pi 编程智能体进行交互。",
+      "url": "https://github.com/agegr/pi-web",
+      "link": "",
       "metric": {
-        "up": 48,
-        "comments": 31
+        "stars": 252,
+        "total": 9234
       },
       "heat": 0.128,
-      "publishedAt": "2026-12-26T06:21:09.000Z"
+      "publishedAt": "2026-12-26T10:47:40.660Z"
+    },
+    {
+      "id": "github:anthropics/claude-code-action",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "anthropics/claude-code-action",
+      "titleZh": "Claude Code Action：通过 GitHub Action 集成 C…",
+      "why": "方便开发者在 CI/CD 流中直接利用 Claude 的代码生成与辅助能力。",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "link": "",
+      "metric": {
+        "stars": 251,
+        "total": 10837
+      },
+      "heat": 0.128,
+      "publishedAt": "2026-12-26T10:47:40.660Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -549,8 +583,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5126,
-        "trend": 696
+        "likes": 5132,
+        "trend": 698
       },
       "heat": 0.128,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -566,8 +600,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11757,
-        "trend": 686
+        "likes": 11760,
+        "trend": 688
       },
       "heat": 0.126,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -584,9 +618,9 @@
       "link": "",
       "metric": {
         "likes": 1103,
-        "trend": 686
+        "trend": 681
       },
-      "heat": 0.126,
+      "heat": 0.125,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -607,21 +641,21 @@
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
-      "id": "github:pydantic/monty",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "pydantic/monty：A secure Python sandbox, written in Rust, for code written by AI.",
-      "titleZh": "Monty：基于 Rust 的高性能 AI 代码执行沙箱",
-      "why": "Pydantic 团队开发的 Python 沙箱，旨在为 AI 生成的代码提供更安全的运行隔离环境。",
-      "url": "https://github.com/pydantic/monty",
-      "link": "",
+      "id": "hn:51051890",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "titleZh": "Rogue：无需利用拒绝向量修改开源大模型",
+      "why": "该工具支持直接编辑开源模型，帮助开发者绕过内置的拒绝响应机制。",
+      "url": "https://news.ycombinator.com/item?id=51051890",
+      "link": "https://github.com/italianconcerto/roguelm",
       "metric": {
-        "stars": 294,
-        "total": 10354
+        "up": 81,
+        "comments": 11
       },
-      "heat": 0.124,
-      "publishedAt": "2026-12-26T10:17:42.931Z"
+      "heat": 0.117,
+      "publishedAt": "2026-12-25T17:48:18.000Z"
     },
     {
       "id": "hn:51050198",
@@ -637,42 +671,8 @@
         "up": 74,
         "comments": 14
       },
-      "heat": 0.118,
+      "heat": 0.116,
       "publishedAt": "2026-12-25T14:59:14.000Z"
-    },
-    {
-      "id": "hn:51051890",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "titleZh": "Rogue：无需利用拒绝向量修改开源大模型",
-      "why": "该工具支持直接编辑开源模型，帮助开发者绕过内置的拒绝响应机制。",
-      "url": "https://news.ycombinator.com/item?id=51051890",
-      "link": "https://github.com/italianconcerto/roguelm",
-      "metric": {
-        "up": 79,
-        "comments": 10
-      },
-      "heat": 0.115,
-      "publishedAt": "2026-12-25T17:48:18.000Z"
-    },
-    {
-      "id": "github:berriai/litellm",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "BerriAI/litellm：The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "titleZh": "LiteLLM：兼容 100+ 模型 API 的轻量化网关",
-      "why": "支持将主流 LLM 统一调用格式，内置成本追踪、负载均衡等功能，是开发 AI 应用的热门工具。",
-      "url": "https://github.com/BerriAI/litellm",
-      "link": "",
-      "metric": {
-        "stars": 271,
-        "total": 66149
-      },
-      "heat": 0.114,
-      "publishedAt": "2026-12-26T10:17:42.931Z"
     },
     {
       "id": "v2ex:1267744",
