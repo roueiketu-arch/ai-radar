@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T14:18:03.758Z",
-  "rangeStart": "2026-12-18T14:17:51.312Z",
-  "rangeEnd": "2026-12-25T14:17:51.312Z",
-  "total": 30,
-  "intro": "近期AI领域竞争白热化，OpenAI发布Voyager项目及GPT-6.3系列，Anthropic推出Claude 5.6模型，Google更新Gemini Helium，智能体与编码能力实现跨越式升级。",
+  "generatedAt": "2026-12-26T02:47:46.686Z",
+  "rangeStart": "2026-12-19T02:47:41.728Z",
+  "rangeEnd": "2026-12-26T02:47:41.728Z",
+  "total": 27,
+  "intro": "近期 AI 领域迎来重磅更新，OpenAI 发布了针对金融与安全任务的 GPT-6 系列模型及 Voyager 项目，Anthropic 则推出了性能更强的 Claude 5.6 系列，模型推理与代理任务能力持续演进。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,18 +15,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-21T12:00:00.000Z",
-      "why": "Claude Opus 5.6强化长时代理编码与知识工作，是目前Claude最强主力模型。"
-    },
-    {
-      "id": "openai-news:6c6bf9729b70",
-      "title": "OpenAI 推出 Voyager 项目与首款模型 GPT-Ada",
-      "summary": "OpenAI 推出了名为 Voyager 的新项目，旨在为企业和研究人员提供先进的 AI 能力以解决复杂问题。该项目推出的首款模型 GPT-Ada 在芯片设计、代码优化和游戏开发等任务中展现出了极高的速度和推理能力。目前该项目面向合作伙伴和研究机构开放申请。",
-      "url": "https://openai.com/index/voyager",
-      "vendor": "OpenAI",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "why": "Voyager项目及GPT-Ada在芯片与游戏开发任务表现优异，开启AI自主生产力新篇章。"
+      "why": "Anthropic 推出新一代旗舰 Opus 5.6，针对长时代理与知识工作优化，是开发者升级模型首选。"
     },
     {
       "id": "openai-news:aeb6ccc70b9b",
@@ -37,18 +26,18 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-22T19:00:00.000Z",
-      "why": "GPT-6.3 Astra在金融推理领域超越竞品，标志着垂直领域AI模型能力的再次进阶。"
+      "why": "GPT-6.3 Astra 模型在专业金融推理上表现卓越，为金融行业 AI 深度应用提供了更强底座。"
     },
     {
-      "id": "openrouter:google/gemini-helium",
-      "title": "Google 发布 Gemini Helium 模型",
-      "summary": "Gemini Helium 是 Google Gemini Hydrogen 的继任者，支持文本、图像、音频、PDF 和视频输入。该模型具备推理、函数调用、JSON Schema 输出及 Google 搜索能力，支持 1048576 token 上下文长度。目前已在 OpenRouter 上架，输入价格为 1.50 美元/百万 token，输出价格为 7.50 美元/百万 token。",
-      "url": "https://openrouter.ai/google/gemini-helium",
-      "vendor": "Google",
+      "id": "openai-news:6c6bf9729b70",
+      "title": "OpenAI 推出 Voyager 项目与首款模型 GPT-Ada",
+      "summary": "OpenAI 推出了名为 Voyager 的新项目，旨在为企业和研究人员提供先进的 AI 能力以解决复杂问题。该项目推出的首款模型 GPT-Ada 在芯片设计、代码优化和游戏开发等任务中展现出了极高的速度和推理能力。目前该项目面向合作伙伴和研究机构开放申请。",
+      "url": "https://openai.com/index/voyager",
+      "vendor": "OpenAI",
       "category": "model",
       "importance": 5,
-      "publishedAt": "2026-12-18T16:45:38.000Z",
-      "why": "Gemini Helium支持百万级超长上下文，为开发者提供高性价比的推理与函数调用方案。"
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "why": "Voyager 项目及 GPT-Ada 模型在复杂代码与物理模拟上的表现，显著提升了研发与工程效能。"
     },
     {
       "id": "claude-release-notes:December 22, 2026:4829bafbad94",
@@ -59,7 +48,18 @@
       "category": "feature",
       "importance": 4,
       "publishedAt": "2026-12-22T12:00:00.000Z",
-      "why": "Resumable Messages功能允许中断后恢复生成，显著提升了长文本生成的交互体验与容错性。"
+      "why": "API 新增可恢复消息功能，直接解决了长文本生成因超时中断的痛点，大幅优化交互体验。"
+    },
+    {
+      "id": "openai-news:996a2b0ffaad",
+      "title": "OpenAI发布GPT-6.2 Cyber及Cyber-critical模型",
+      "summary": "OpenAI推出专注于网络安全研究的模型GPT-6.2 Cyber，支持漏洞挖掘、二进制逆向及补丁生成。同时，面向Daybreak Red用户开放GPT-6.3 Astra。这些模型在ExploitBench Plus基准测试中表现出色，具备识别并直接修复软件或固件二进制漏洞的能力，且大幅降低了人工辅助需求。",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "vendor": "OpenAI",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "why": "GPT-6.2 Cyber 专攻网络安全，具备漏洞挖掘与修复能力，极大降低了安全防护的人工辅助需求。"
     }
   ]
 }
