@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T15:21:51.492Z",
+  "updatedAt": "2026-12-26T15:47:41.967Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 20
+      "count": 18
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51053188",
       "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
       "metric": {
-        "up": 428,
-        "comments": 272
+        "up": 432,
+        "comments": 274
       },
       "heat": 1,
       "publishedAt": "2026-12-25T19:58:31.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1377,
-        "total": 12363
+        "total": 12388
       },
       "heat": 1,
-      "publishedAt": "2026-12-26T15:21:51.492Z"
+      "publishedAt": "2026-12-26T15:47:41.967Z"
     },
     {
       "id": "hf:paper:2612.41450",
@@ -65,7 +65,7 @@
       "link": "",
       "metric": {
         "up": 177,
-        "comments": 2
+        "comments": 4
       },
       "heat": 1,
       "publishedAt": "2026-12-23T19:00:00.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1295,
-        "total": 19060
+        "total": 19101
       },
       "heat": 0.94,
-      "publishedAt": "2026-12-26T15:21:51.492Z"
+      "publishedAt": "2026-12-26T15:47:41.967Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -99,10 +99,27 @@
       "link": "",
       "metric": {
         "stars": 1280,
-        "total": 172547
+        "total": 172578
       },
       "heat": 0.93,
-      "publishedAt": "2026-12-26T15:21:51.492Z"
+      "publishedAt": "2026-12-26T15:47:41.967Z"
+    },
+    {
+      "id": "github:future-agi/future-agi",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "future-agi/future-agi：Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "titleZh": "开源平台 future-agi：一站式管理大模型应用评估与监测",
+      "why": "提供追踪、评估、模拟及护栏功能，旨在提升大模型与AI智能体应用的质量。",
+      "url": "https://github.com/future-agi/future-agi",
+      "link": "",
+      "metric": {
+        "stars": 1180,
+        "total": 6262
+      },
+      "heat": 0.857,
+      "publishedAt": "2026-12-26T15:47:41.967Z"
     },
     {
       "id": "v2ex:1267759",
@@ -117,42 +134,8 @@
       "metric": {
         "comments": 36
       },
-      "heat": 0.864,
+      "heat": 0.836,
       "publishedAt": "2026-12-26T03:44:53.000Z"
-    },
-    {
-      "id": "github:future-agi/future-agi",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "future-agi/future-agi：Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-      "titleZh": "开源平台 future-agi：一站式管理大模型应用评估与监测",
-      "why": "提供追踪、评估、模拟及护栏功能，旨在提升大模型与AI智能体应用的质量。",
-      "url": "https://github.com/future-agi/future-agi",
-      "link": "",
-      "metric": {
-        "stars": 1180,
-        "total": 6246
-      },
-      "heat": 0.857,
-      "publishedAt": "2026-12-26T15:21:51.492Z"
-    },
-    {
-      "id": "hn:51050528",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "titleZh": "Anthropic 隐私条款引质疑：禁用数据训练后是否仍用于强化学习？",
-      "why": "用户担忧即便在设置中关闭了模型训练，聊天数据仍可能被用于构建强化学习环境。",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "link": "",
-      "metric": {
-        "up": 336,
-        "comments": 227
-      },
-      "heat": 0.813,
-      "publishedAt": "2026-12-25T15:34:21.000Z"
     },
     {
       "id": "hf:paper:2612.41291",
@@ -172,6 +155,23 @@
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
+      "id": "hn:51050669",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Inference Cooperative",
+      "titleZh": "Inference Cooperative：让 AI 推理回归用户掌控",
+      "why": "网友探讨如何通过分布式协作实现不受单一巨头公司控制的 AI 模型推理。",
+      "url": "https://news.ycombinator.com/item?id=51050669",
+      "link": "https://docs.inference.coop/",
+      "metric": {
+        "up": 405,
+        "comments": 138
+      },
+      "heat": 0.695,
+      "publishedAt": "2026-12-25T15:49:54.000Z"
+    },
+    {
       "id": "v2ex:1267442",
       "src": "v2ex",
       "source": "V2EX",
@@ -184,25 +184,8 @@
       "metric": {
         "comments": 42
       },
-      "heat": 0.712,
+      "heat": 0.689,
       "publishedAt": "2026-12-25T00:54:57.000Z"
-    },
-    {
-      "id": "hn:51050669",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Inference Cooperative",
-      "titleZh": "Inference Cooperative：让 AI 推理回归用户掌控",
-      "why": "网友探讨如何通过分布式协作实现不受单一巨头公司控制的 AI 模型推理。",
-      "url": "https://news.ycombinator.com/item?id=51050669",
-      "link": "https://docs.inference.coop/",
-      "metric": {
-        "up": 403,
-        "comments": 136
-      },
-      "heat": 0.694,
-      "publishedAt": "2026-12-25T15:49:54.000Z"
     },
     {
       "id": "hn:51054983",
@@ -216,9 +199,9 @@
       "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
       "metric": {
         "up": 232,
-        "comments": 159
+        "comments": 160
       },
-      "heat": 0.566,
+      "heat": 0.563,
       "publishedAt": "2026-12-25T23:17:07.000Z"
     },
     {
@@ -233,10 +216,10 @@
       "link": "",
       "metric": {
         "stars": 736,
-        "total": 10603
+        "total": 10615
       },
       "heat": 0.534,
-      "publishedAt": "2026-12-26T15:21:51.492Z"
+      "publishedAt": "2026-12-26T15:47:41.967Z"
     },
     {
       "id": "hn:51058031",
@@ -249,10 +232,10 @@
       "url": "https://news.ycombinator.com/item?id=51058031",
       "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "metric": {
-        "up": 124,
-        "comments": 136
+        "up": 127,
+        "comments": 141
       },
-      "heat": 0.407,
+      "heat": 0.417,
       "publishedAt": "2026-12-26T06:21:09.000Z"
     },
     {
@@ -267,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 519,
-        "total": 7806
+        "total": 7814
       },
       "heat": 0.377,
-      "publishedAt": "2026-12-26T15:21:51.492Z"
+      "publishedAt": "2026-12-26T15:47:41.967Z"
     },
     {
       "id": "hn:51055600",
@@ -284,9 +267,9 @@
       "link": "https://ytimesy.com/blog/bash-only",
       "metric": {
         "up": 110,
-        "comments": 109
+        "comments": 111
       },
-      "heat": 0.337,
+      "heat": 0.339,
       "publishedAt": "2026-12-26T00:25:10.000Z"
     },
     {
@@ -318,10 +301,10 @@
       "link": "",
       "metric": {
         "stars": 437,
-        "total": 61644
+        "total": 61662
       },
       "heat": 0.317,
-      "publishedAt": "2026-12-26T15:21:51.492Z"
+      "publishedAt": "2026-12-26T15:47:41.967Z"
     },
     {
       "id": "hn:51056347",
@@ -334,10 +317,10 @@
       "url": "https://news.ycombinator.com/item?id=51056347",
       "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
       "metric": {
-        "up": 90,
+        "up": 91,
         "comments": 102
       },
-      "heat": 0.302,
+      "heat": 0.301,
       "publishedAt": "2026-12-26T01:55:21.000Z"
     },
     {
@@ -353,8 +336,25 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.271,
+      "heat": 0.262,
       "publishedAt": "2026-12-26T09:58:03.000Z"
+    },
+    {
+      "id": "hn:51060903",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+      "titleZh": "AI 真的会承认自己“不知道”吗？",
+      "why": "网友热议 AI 产生幻觉的问题，探讨模型何时会诚实告知不知道，以及这对应用的关键性。",
+      "url": "https://news.ycombinator.com/item?id=51060903",
+      "link": "",
+      "metric": {
+        "up": 39,
+        "comments": 82
+      },
+      "heat": 0.207,
+      "publishedAt": "2026-12-26T13:37:46.000Z"
     },
     {
       "id": "v2ex:1267458",
@@ -369,7 +369,7 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.203,
+      "heat": 0.197,
       "publishedAt": "2026-12-25T01:32:09.000Z"
     },
     {
@@ -385,41 +385,8 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.203,
-      "publishedAt": "2026-12-24T23:39:49.000Z"
-    },
-    {
-      "id": "github:meta/astryx",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "meta/astryx：An open source design system that's fully customizable and agent ready",
-      "titleZh": "Meta 开源设计系统 astryx：为 AI 智能体开发做好准备",
-      "why": "Meta推出的可高度定制化设计系统，特别强调了对智能体交互的兼容性。",
-      "url": "https://github.com/meta/astryx",
-      "link": "",
-      "metric": {
-        "stars": 271,
-        "total": 37695
-      },
       "heat": 0.197,
-      "publishedAt": "2026-12-26T15:21:51.492Z"
-    },
-    {
-      "id": "v2ex:1267822",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT 这是怎么回事？周额度昨天看明明说还有 2 天重置，今天一看又满了",
-      "titleZh": "ChatGPT使用额度重置规则引发用户困惑",
-      "why": "用户反馈ChatGPT周额度未到预定时间即自动恢复，对OpenAI的额度计算机制感到不解。",
-      "url": "https://www.v2ex.com/t/1267822",
-      "link": "",
-      "metric": {
-        "comments": 11
-      },
-      "heat": 0.186,
-      "publishedAt": "2026-12-26T10:49:03.000Z"
+      "publishedAt": "2026-12-24T23:39:49.000Z"
     },
     {
       "id": "github:anthropics/claude-code-action",
@@ -433,10 +400,10 @@
       "link": "",
       "metric": {
         "stars": 251,
-        "total": 10903
+        "total": 10909
       },
       "heat": 0.182,
-      "publishedAt": "2026-12-26T15:21:51.492Z"
+      "publishedAt": "2026-12-26T15:47:41.967Z"
     },
     {
       "id": "hf:paper:2612.41368",
@@ -456,21 +423,37 @@
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
-      "id": "hn:51060903",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1267822",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
-      "titleZh": "AI 真的会承认自己“不知道”吗？",
-      "why": "网友热议 AI 产生幻觉的问题，探讨模型何时会诚实告知不知道，以及这对应用的关键性。",
-      "url": "https://news.ycombinator.com/item?id=51060903",
+      "title": "GPT 这是怎么回事？周额度昨天看明明说还有 2 天重置，今天一看又满了",
+      "titleZh": "ChatGPT使用额度重置规则引发用户困惑",
+      "why": "用户反馈ChatGPT周额度未到预定时间即自动恢复，对OpenAI的额度计算机制感到不解。",
+      "url": "https://www.v2ex.com/t/1267822",
       "link": "",
       "metric": {
-        "up": 37,
-        "comments": 65
+        "comments": 11
       },
-      "heat": 0.172,
-      "publishedAt": "2026-12-26T13:37:46.000Z"
+      "heat": 0.18,
+      "publishedAt": "2026-12-26T10:49:03.000Z"
+    },
+    {
+      "id": "github:meta/astryx",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "meta/astryx：An open source design system that's fully customizable and agent ready",
+      "titleZh": "Meta 开源设计系统 astryx：为 AI 智能体开发做好准备",
+      "why": "Meta推出的可高度定制化设计系统，特别强调了对智能体交互的兼容性。",
+      "url": "https://github.com/meta/astryx",
+      "link": "",
+      "metric": {
+        "stars": 230,
+        "total": 37702
+      },
+      "heat": 0.167,
+      "publishedAt": "2026-12-26T15:47:41.967Z"
     },
     {
       "id": "hf:paper:2612.41443",
@@ -490,22 +473,6 @@
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
-      "id": "v2ex:1267735",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "为什么? chatgpt dot 居然不吃 token",
-      "titleZh": "ChatGPT的Canvas功能为何不消耗Token？",
-      "why": "网友讨论ChatGPT的Canvas功能特性，好奇为何执行某些操作时不消耗Token。",
-      "url": "https://www.v2ex.com/t/1267735",
-      "link": "",
-      "metric": {
-        "comments": 9
-      },
-      "heat": 0.153,
-      "publishedAt": "2026-12-26T01:41:30.000Z"
-    },
-    {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
       "src": "hf",
       "source": "Hugging Face",
@@ -516,10 +483,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 1978,
-        "trend": 1071
+        "likes": 1984,
+        "trend": 1060
       },
-      "heat": 0.151,
+      "heat": 0.15,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -536,8 +503,24 @@
         "up": 59,
         "comments": 43
       },
-      "heat": 0.149,
+      "heat": 0.148,
       "publishedAt": "2026-12-25T16:21:01.000Z"
+    },
+    {
+      "id": "v2ex:1267735",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "为什么? chatgpt dot 居然不吃 token",
+      "titleZh": "ChatGPT的Canvas功能为何不消耗Token？",
+      "why": "网友讨论ChatGPT的Canvas功能特性，好奇为何执行某些操作时不消耗Token。",
+      "url": "https://www.v2ex.com/t/1267735",
+      "link": "",
+      "metric": {
+        "comments": 9
+      },
+      "heat": 0.148,
+      "publishedAt": "2026-12-26T01:41:30.000Z"
     },
     {
       "id": "hn:51055881",
@@ -550,7 +533,7 @@
       "url": "https://news.ycombinator.com/item?id=51055881",
       "link": "",
       "metric": {
-        "up": 51,
+        "up": 52,
         "comments": 45
       },
       "heat": 0.145,
@@ -567,10 +550,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2799,
-        "trend": 885
+        "likes": 2803,
+        "trend": 881
       },
-      "heat": 0.125,
+      "heat": 0.124,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -587,7 +570,7 @@
         "up": 85,
         "comments": 13
       },
-      "heat": 0.114,
+      "heat": 0.113,
       "publishedAt": "2026-12-25T17:48:18.000Z"
     },
     {
@@ -601,8 +584,8 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 902,
-        "trend": 786
+        "likes": 905,
+        "trend": 788
       },
       "heat": 0.111,
       "publishedAt": "2026-12-01T12:44:53.000Z"
@@ -637,7 +620,7 @@
       "metric": {
         "comments": 6
       },
-      "heat": 0.102,
+      "heat": 0.098,
       "publishedAt": "2026-12-26T02:35:25.000Z"
     },
     {
@@ -653,7 +636,7 @@
       "metric": {
         "comments": 6
       },
-      "heat": 0.102,
+      "heat": 0.098,
       "publishedAt": "2026-12-25T06:06:25.000Z"
     },
     {
@@ -670,8 +653,25 @@
         "up": 77,
         "comments": 8
       },
-      "heat": 0.096,
+      "heat": 0.095,
       "publishedAt": "2026-12-25T17:35:19.000Z"
+    },
+    {
+      "id": "hn:51053043",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+      "titleZh": "如何有效消耗 LLM 订阅剩余的额度？",
+      "why": "网友讨论如何通过智能代理等方式，利用闲置的 API 或会员额度进行知识库整理等探索性任务。",
+      "url": "https://news.ycombinator.com/item?id=51053043",
+      "link": "",
+      "metric": {
+        "up": 39,
+        "comments": 27
+      },
+      "heat": 0.095,
+      "publishedAt": "2026-12-25T19:42:37.000Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -684,10 +684,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5153,
-        "trend": 677
+        "likes": 5155,
+        "trend": 676
       },
-      "heat": 0.096,
+      "heat": 0.095,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     }
   ],
