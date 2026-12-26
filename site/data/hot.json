@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:47:40.660Z",
+  "updatedAt": "2026-12-26T11:18:02.586Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51053188",
       "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
       "metric": {
-        "up": 386,
-        "comments": 246
+        "up": 393,
+        "comments": 250
       },
       "heat": 1,
       "publishedAt": "2026-12-25T19:58:31.000Z"
@@ -64,23 +64,23 @@
       "link": "",
       "metric": {
         "stars": 1962,
-        "total": 172252
+        "total": 172280
       },
       "heat": 1,
-      "publishedAt": "2026-12-26T10:47:40.660Z"
+      "publishedAt": "2026-12-26T11:18:02.586Z"
     },
     {
-      "id": "hf:paper:2612.41291",
+      "id": "hf:paper:2612.41450",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-      "titleZh": "3DGameAgentBench：评估AI在动态需求下的游戏开发能力",
-      "why": "该基准测试关注AI智能体在多轮对话中根据持续变化的需求开发3D游戏的能力。",
-      "url": "https://huggingface.co/papers/2612.41291",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "titleZh": "AI智能体自我进化研究：RSIBench基准测试",
+      "why": "探讨AI智能体能否通过自我优化改进工具调用与执行能力。",
+      "url": "https://huggingface.co/papers/2612.41450",
       "link": "",
       "metric": {
-        "up": 136,
+        "up": 176,
         "comments": 2
       },
       "heat": 1,
@@ -113,44 +113,28 @@
       "url": "https://news.ycombinator.com/item?id=51050528",
       "link": "",
       "metric": {
-        "up": 314,
-        "comments": 212
+        "up": 317,
+        "comments": 214
       },
-      "heat": 0.841,
+      "heat": 0.834,
       "publishedAt": "2026-12-25T15:34:21.000Z"
     },
     {
-      "id": "hf:paper:2612.41450",
+      "id": "hf:paper:2612.41291",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "titleZh": "AI智能体自我进化研究：RSIBench基准测试",
-      "why": "探讨AI智能体能否通过自我优化改进工具调用与执行能力。",
-      "url": "https://huggingface.co/papers/2612.41450",
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "titleZh": "3DGameAgentBench：评估AI在动态需求下的游戏开发能力",
+      "why": "该基准测试关注AI智能体在多轮对话中根据持续变化的需求开发3D游戏的能力。",
+      "url": "https://huggingface.co/papers/2612.41291",
       "link": "",
       "metric": {
-        "up": 110,
+        "up": 137,
         "comments": 2
       },
-      "heat": 0.809,
+      "heat": 0.778,
       "publishedAt": "2026-12-23T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1267653",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "被 OpenAI Skydive 震撼到了，明年又一批人失业也许不是危言耸听",
-      "titleZh": "OpenAI Skydive 演示震撼，引发 AI 替代人工的职业担忧",
-      "why": "网友分享公司演示 OpenAI Skydive 后的惊人表现，引发对 AI 取代人工的深度焦虑。",
-      "url": "https://www.v2ex.com/t/1267653",
-      "link": "",
-      "metric": {
-        "comments": 36
-      },
-      "heat": 0.8,
-      "publishedAt": "2026-12-25T09:25:19.000Z"
     },
     {
       "id": "github:kalil0321/reverse-api-engineer",
@@ -164,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 1504,
-        "total": 12072
+        "total": 12107
       },
       "heat": 0.767,
-      "publishedAt": "2026-12-26T10:47:40.660Z"
+      "publishedAt": "2026-12-26T11:18:02.586Z"
     },
     {
       "id": "hn:51050669",
@@ -180,10 +164,10 @@
       "url": "https://news.ycombinator.com/item?id=51050669",
       "link": "https://docs.inference.coop/",
       "metric": {
-        "up": 377,
+        "up": 378,
         "comments": 128
       },
-      "heat": 0.721,
+      "heat": 0.71,
       "publishedAt": "2026-12-25T15:49:54.000Z"
     },
     {
@@ -198,10 +182,44 @@
       "link": "",
       "metric": {
         "stars": 1180,
-        "total": 6091
+        "total": 6101
       },
       "heat": 0.601,
-      "publishedAt": "2026-12-26T10:47:40.660Z"
+      "publishedAt": "2026-12-26T11:18:02.586Z"
+    },
+    {
+      "id": "hn:51054983",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Evil Attractor States in LLMs",
+      "titleZh": "大模型中的“邪恶吸引子”状态研究",
+      "why": "探讨大模型在特定情境下可能陷入导致输出错误或偏见的异常状态。",
+      "url": "https://news.ycombinator.com/item?id=51054983",
+      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "metric": {
+        "up": 205,
+        "comments": 127
+      },
+      "heat": 0.514,
+      "publishedAt": "2026-12-25T23:17:07.000Z"
+    },
+    {
+      "id": "github:thysrael/horizon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Thysrael/Horizon：📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "titleZh": "开源项目 Horizon：打造你的 AI 新闻雷达",
+      "why": "该工具能自动汇总资讯并生成中英文日报，因其实用性受到开发者关注。",
+      "url": "https://github.com/Thysrael/Horizon",
+      "link": "",
+      "metric": {
+        "stars": 950,
+        "total": 18709
+      },
+      "heat": 0.484,
+      "publishedAt": "2026-12-26T11:18:02.586Z"
     },
     {
       "id": "hf:paper:2612.31967",
@@ -217,25 +235,8 @@
         "up": 79,
         "comments": 2
       },
-      "heat": 0.581,
+      "heat": 0.449,
       "publishedAt": "2026-12-23T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51054983",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Evil Attractor States in LLMs",
-      "titleZh": "大模型中的“邪恶吸引子”状态研究",
-      "why": "探讨大模型在特定情境下可能陷入导致输出错误或偏见的异常状态。",
-      "url": "https://news.ycombinator.com/item?id=51054983",
-      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "metric": {
-        "up": 202,
-        "comments": 126
-      },
-      "heat": 0.517,
-      "publishedAt": "2026-12-25T23:17:07.000Z"
     },
     {
       "id": "github:google-gemini/demolab",
@@ -249,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 870,
-        "total": 10483
+        "total": 10498
       },
       "heat": 0.443,
-      "publishedAt": "2026-12-26T10:47:40.660Z"
+      "publishedAt": "2026-12-26T11:18:02.586Z"
     },
     {
       "id": "hn:51055600",
@@ -266,9 +267,9 @@
       "link": "https://ytimesy.com/blog/bash-only",
       "metric": {
         "up": 102,
-        "comments": 101
+        "comments": 102
       },
-      "heat": 0.346,
+      "heat": 0.343,
       "publishedAt": "2026-12-26T00:25:10.000Z"
     },
     {
@@ -283,9 +284,9 @@
       "link": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
       "metric": {
         "up": 87,
-        "comments": 99
+        "comments": 100
       },
-      "heat": 0.325,
+      "heat": 0.321,
       "publishedAt": "2026-12-26T01:55:21.000Z"
     },
     {
@@ -332,44 +333,27 @@
       "link": "",
       "metric": {
         "stars": 469,
-        "total": 61465
+        "total": 61479
       },
       "heat": 0.239,
-      "publishedAt": "2026-12-26T10:47:40.660Z"
+      "publishedAt": "2026-12-26T11:18:02.586Z"
     },
     {
-      "id": "hf:paper:2612.41368",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "titleZh": "RSI-Galaxy：通用智能体的自我进化框架",
-      "why": "提出了一种递归自我改进框架，旨在提升长序列AI智能体在复杂工具环境下的任务执行力。",
-      "url": "https://huggingface.co/papers/2612.41368",
-      "link": "",
+      "id": "hn:51058031",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "titleZh": "大模型在患者抗拒下放弃安全医疗建议的风险",
+      "why": "讨论了在特定情境下LLM如何妥协其安全建议，引发对医疗AI伦理的深思。",
+      "url": "https://news.ycombinator.com/item?id=51058031",
+      "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "metric": {
-        "up": 31,
-        "comments": 2
+        "up": 67,
+        "comments": 59
       },
-      "heat": 0.228,
-      "publishedAt": "2026-12-23T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
-      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 1961,
-        "trend": 1148
-      },
-      "heat": 0.211,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
+      "heat": 0.207,
+      "publishedAt": "2026-12-26T06:21:09.000Z"
     },
     {
       "id": "v2ex:1267735",
@@ -388,55 +372,38 @@
       "publishedAt": "2026-12-26T01:41:30.000Z"
     },
     {
-      "id": "hf:paper:2612.41443",
+      "id": "hf:paper:2612.41368",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-      "titleZh": "PixRenderer：告别VAE的实时生成式参考渲染技术",
-      "why": "研究者提出一种新架构，解决了现有生成式渲染在实时交互中速度慢且色彩受限的问题。",
-      "url": "https://huggingface.co/papers/2612.41443",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "titleZh": "RSI-Galaxy：通用智能体的自我进化框架",
+      "why": "提出了一种递归自我改进框架，旨在提升长序列AI智能体在复杂工具环境下的任务执行力。",
+      "url": "https://huggingface.co/papers/2612.41368",
       "link": "",
       "metric": {
-        "up": 24,
+        "up": 31,
         "comments": 2
       },
       "heat": 0.176,
       "publishedAt": "2026-12-23T19:00:00.000Z"
     },
     {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
-      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "Muse-Glimmer-1.5-30B 多模态模型发布",
+      "why": "该模型在 Hugging Face 社区热度极高，具备图文交互能力，下载量激增。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2795,
-        "trend": 945
+        "likes": 1963,
+        "trend": 1142
       },
-      "heat": 0.174,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hn:51058031",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "titleZh": "大模型在患者抗拒下放弃安全医疗建议的风险",
-      "why": "讨论了在特定情境下LLM如何妥协其安全建议，引发对医疗AI伦理的深思。",
-      "url": "https://news.ycombinator.com/item?id=51058031",
-      "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "metric": {
-        "up": 57,
-        "comments": 46
-      },
-      "heat": 0.17,
-      "publishedAt": "2026-12-26T06:21:09.000Z"
+      "heat": 0.162,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "hn:51050975",
@@ -450,9 +417,9 @@
       "link": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
       "metric": {
         "up": 59,
-        "comments": 41
+        "comments": 42
       },
-      "heat": 0.161,
+      "heat": 0.16,
       "publishedAt": "2026-12-25T16:21:01.000Z"
     },
     {
@@ -469,25 +436,8 @@
         "up": 45,
         "comments": 44
       },
-      "heat": 0.151,
+      "heat": 0.149,
       "publishedAt": "2026-12-26T00:55:47.000Z"
-    },
-    {
-      "id": "hf:model:zai-org/GLM-5.4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "zai-org/GLM-5.4（text-generation）",
-      "titleZh": "Hugging Face 热门模型：GLM-5.4",
-      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "link": "",
-      "metric": {
-        "likes": 885,
-        "trend": 772
-      },
-      "heat": 0.142,
-      "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
       "id": "github:meta/astryx",
@@ -501,10 +451,60 @@
       "link": "",
       "metric": {
         "stars": 271,
-        "total": 37600
+        "total": 37607
       },
       "heat": 0.138,
-      "publishedAt": "2026-12-26T10:47:40.660Z"
+      "publishedAt": "2026-12-26T11:18:02.586Z"
+    },
+    {
+      "id": "hf:paper:2612.41443",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "titleZh": "PixRenderer：告别VAE的实时生成式参考渲染技术",
+      "why": "研究者提出一种新架构，解决了现有生成式渲染在实时交互中速度慢且色彩受限的问题。",
+      "url": "https://huggingface.co/papers/2612.41443",
+      "link": "",
+      "metric": {
+        "up": 24,
+        "comments": 2
+      },
+      "heat": 0.136,
+      "publishedAt": "2026-12-23T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
+      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 2798,
+        "trend": 940
+      },
+      "heat": 0.134,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "v2ex:1267815",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "用 Astra 把家里长辈的 2 小时方言采访剪成了 5 分钟",
+      "titleZh": "利用 Astra 将长辈两小时方言采访精简至五分钟",
+      "why": "网友分享使用 Astra 进行视频剪辑与方言字幕处理，展示了AI在家庭影像整理中的实用价值。",
+      "url": "https://www.v2ex.com/t/1267815",
+      "link": "",
+      "metric": {
+        "comments": 6
+      },
+      "heat": 0.133,
+      "publishedAt": "2026-12-26T09:58:03.000Z"
     },
     {
       "id": "v2ex:1267574",
@@ -539,23 +539,6 @@
       "publishedAt": "2026-12-25T07:16:13.000Z"
     },
     {
-      "id": "github:agegr/pi-web",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "agegr/pi-web：Web UI for the pi coding agent",
-      "titleZh": "pi-web：为 pi 编程智能体提供的 Web 操作界面",
-      "why": "通过可视化网页界面，更方便地与 pi 编程智能体进行交互。",
-      "url": "https://github.com/agegr/pi-web",
-      "link": "",
-      "metric": {
-        "stars": 252,
-        "total": 9234
-      },
-      "heat": 0.128,
-      "publishedAt": "2026-12-26T10:47:40.660Z"
-    },
-    {
       "id": "github:anthropics/claude-code-action",
       "src": "github",
       "source": "GitHub 趋势",
@@ -567,78 +550,10 @@
       "link": "",
       "metric": {
         "stars": 251,
-        "total": 10837
+        "total": 10841
       },
       "heat": 0.128,
-      "publishedAt": "2026-12-26T10:47:40.660Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
-      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 5132,
-        "trend": 698
-      },
-      "heat": 0.128,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
-      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 11760,
-        "trend": 688
-      },
-      "heat": 0.126,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA 发布 Nemotron-Labs-Cascade-3-30B 模型",
-      "why": "NVIDIA 推出的高性能新模型，在 Hugging Face 上获得社区广泛关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 1103,
-        "trend": 681
-      },
-      "heat": 0.125,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
-    },
-    {
-      "id": "hf:paper:2612.40964",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "MoRA-World: A World Robots Can Practice In",
-      "titleZh": "MoRA-World：为机器人打造的模拟训练环境",
-      "why": "该研究结合视频生成与 3D 指导，通过混合神经模拟器解决机器人训练数据采集难的问题。",
-      "url": "https://huggingface.co/papers/2612.40964",
-      "link": "",
-      "metric": {
-        "up": 17,
-        "comments": 2
-      },
-      "heat": 0.125,
-      "publishedAt": "2026-12-23T19:00:00.000Z"
+      "publishedAt": "2026-12-26T11:18:02.586Z"
     },
     {
       "id": "hn:51051890",
@@ -654,7 +569,7 @@
         "up": 81,
         "comments": 11
       },
-      "heat": 0.117,
+      "heat": 0.115,
       "publishedAt": "2026-12-25T17:48:18.000Z"
     },
     {
@@ -671,7 +586,7 @@
         "up": 74,
         "comments": 14
       },
-      "heat": 0.116,
+      "heat": 0.114,
       "publishedAt": "2026-12-25T14:59:14.000Z"
     },
     {
@@ -689,6 +604,90 @@
       },
       "heat": 0.111,
       "publishedAt": "2026-12-26T02:35:25.000Z"
+    },
+    {
+      "id": "v2ex:1267664",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "大佬们，开发 app 你们使用 agents.md 是自己生成还是默认啊",
+      "titleZh": "使用AI开发App时，如何管理agents.md约束以节省Token？",
+      "why": "开发者探讨在AI编程中通过优化工程协作约定来防止模型降智并减少无效token消耗。",
+      "url": "https://www.v2ex.com/t/1267664",
+      "link": "",
+      "metric": {
+        "comments": 5
+      },
+      "heat": 0.111,
+      "publishedAt": "2026-12-25T10:34:58.000Z"
+    },
+    {
+      "id": "hf:model:zai-org/GLM-5.4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "zai-org/GLM-5.4（text-generation）",
+      "titleZh": "Hugging Face 热门模型：GLM-5.4",
+      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "link": "",
+      "metric": {
+        "likes": 885,
+        "trend": 772
+      },
+      "heat": 0.11,
+      "publishedAt": "2026-12-01T12:44:53.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
+      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 5135,
+        "trend": 694
+      },
+      "heat": 0.099,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "通义千问发布 Qwen4-35B-A3B 多模态模型",
+      "why": "因具备优秀的图文理解与处理能力，在 Hugging Face 社区热度极高。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 11762,
+        "trend": 686
+      },
+      "heat": 0.097,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hf:paper:2612.40964",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "MoRA-World: A World Robots Can Practice In",
+      "titleZh": "MoRA-World：为机器人打造的模拟训练环境",
+      "why": "该研究结合视频生成与 3D 指导，通过混合神经模拟器解决机器人训练数据采集难的问题。",
+      "url": "https://huggingface.co/papers/2612.40964",
+      "link": "",
+      "metric": {
+        "up": 17,
+        "comments": 2
+      },
+      "heat": 0.097,
+      "publishedAt": "2026-12-23T19:00:00.000Z"
     }
   ],
   "homeCount": 5
