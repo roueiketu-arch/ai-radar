@@ -5192,91 +5192,11 @@
       "importance": 4,
       "community": false,
       "dd": 1
-    },
-    {
-      "id": "gemini-changelog:October 27, 2026:739482f17c99",
-      "source": "gemini-changelog",
-      "sourceName": "Gemini API 更新日志",
-      "vendor": "Google",
-      "category": "feature",
-      "title": "Gemini API CLI 测试版发布",
-      "summary": "Google 发布 Gemini API CLI（gemini-api）测试版，这是一个无状态、零依赖的命令行客户端，面向 AI 编程代理、脚本和 CI 流水线。用户可在 Interactions API 上用它生成文本与媒体内容、分析文件，并运行 Gemini 托管代理。",
-      "originalTitle": "Gemini API CLI (gemini-api) beta",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog",
-      "publishedAt": "2026-10-27T12:00:00.000Z",
-      "importance": 3,
-      "community": false,
-      "dd": 1
-    },
-    {
-      "id": "openai-news:a3a879144b29",
-      "source": "openai-news",
-      "sourceName": "OpenAI News",
-      "vendor": "OpenAI",
-      "category": "statement",
-      "title": "OpenAI 与 Oracle 扩大合作",
-      "summary": "OpenAI 与 Oracle 扩大合作，将 Oracle 应用和数据接入 ChatGPT，包括正在开发的 Oracle AI Workspace；同时用 OpenAI 模型驱动 Oracle AI Security Mesh、SMB Bundle 和 App Composer 等新产品。美国 Oracle 客户可通过 Oracle Marketplace 采购 OpenAI API、Codex 和 ChatGPT Work。",
-      "originalTitle": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
-      "url": "https://openai.com/index/oracle-apps-in-chatgpt",
-      "publishedAt": "2026-10-27T07:00:00.000Z",
-      "importance": 3,
-      "community": false,
-      "dd": 1
-    },
-    {
-      "id": "anthropic-news:/news/expanding-partnership-gsa",
-      "source": "anthropic-news",
-      "sourceName": "Anthropic News",
-      "vendor": "Anthropic",
-      "category": "statement",
-      "title": "Anthropic 与 GSA 合作扩至各级政府",
-      "summary": "Anthropic 扩大与 GSA 的合作，为政府客户提供 Claude Enterprise、Claude for Government 和 Claude API 的 40% 折扣，首次覆盖全部产品线并延伸至州、地方、部落和领地政府，预计为政府节省约 10 亿美元。目前约 500 个美国联邦、州和地方政府机构使用 Claude。",
-      "originalTitle": "Expanding our partnership with GSA to bring Claude to all levels of government",
-      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-      "publishedAt": "2026-10-27T00:00:00.000Z",
-      "importance": 4,
-      "community": false,
-      "dd": 1
-    },
-    {
-      "id": "openai-news:1758535ac6be",
-      "source": "openai-news",
-      "sourceName": "OpenAI News",
-      "vendor": "OpenAI",
-      "category": "model",
-      "title": "OpenAI发布GPT-6.1 Terra模型",
-      "summary": "OpenAI发布GPT-6.1 Terra，主打视觉推理与计算机操作，事实性与编程能力较GPT-5.6 Terra明显提升。标准API价格比GPT-5.6 Terra和GPT-6.1 Sol低50%；Terminal-Bench 4.0最高推理档得分50.3%，超过GPT-5.6 Terra的21.5%。已可在ChatGPT Work和Codex中使用。",
-      "originalTitle": "Introducing GPT-6.1 Terra",
-      "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-      "publishedAt": "2026-10-26T18:00:00.000Z",
-      "importance": 5,
-      "community": false,
-      "dd": 1,
-      "also": [
-        {
-          "source": "openrouter",
-          "sourceName": "OpenRouter 模型列表",
-          "url": "https://openrouter.ai/openai/gpt-6.1-terra",
-          "originalTitle": "OpenAI: GPT-6.1 Terra（OpenRouter 上架）",
-          "publishedAt": "2026-10-26T18:13:29.000Z"
-        },
-        {
-          "source": "openrouter",
-          "sourceName": "OpenRouter 模型列表",
-          "url": "https://openrouter.ai/openai/gpt-6.1-terra-pro",
-          "originalTitle": "OpenAI: GPT-6.1 Terra Pro（OpenRouter 上架）",
-          "publishedAt": "2026-10-26T18:15:56.000Z"
-        }
-      ],
-      "mergedIds": [
-        "openrouter:openai/gpt-6.1-terra",
-        "openrouter:openai/gpt-6.1-terra-pro"
-      ]
     }
   ],
   "updatedAt": "2026-12-25T14:47:42.868Z",
   "schema": 2,
-  "since": "2026-10-26T16:00:00.000Z",
+  "since": "2026-10-27T16:00:00.000Z",
   "days": 60,
   "total": 1076
 }
