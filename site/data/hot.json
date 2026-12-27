@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-27T07:47:43.923Z",
+  "updatedAt": "2026-12-27T08:17:44.278Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 12
+      "count": 11
     },
     "v2ex": {
       "ok": true,
-      "count": 24
+      "count": 22
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51062875",
       "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "metric": {
-        "up": 969,
-        "comments": 392
+        "up": 985,
+        "comments": 393
       },
       "heat": 1,
       "publishedAt": "2026-12-26T16:19:19.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1380,
-        "total": 13313
+        "total": 13338
       },
       "heat": 1,
-      "publishedAt": "2026-12-27T07:47:43.923Z"
+      "publishedAt": "2026-12-27T08:17:44.278Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -64,7 +64,7 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2075,
+        "likes": 2078,
         "trend": 886
       },
       "heat": 1,
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1299,
-        "total": 173352
+        "total": 173375
       },
       "heat": 0.941,
-      "publishedAt": "2026-12-27T07:47:43.923Z"
+      "publishedAt": "2026-12-27T08:17:44.278Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 988,
-        "trend": 822
+        "likes": 991,
+        "trend": 825
       },
-      "heat": 0.928,
+      "heat": 0.931,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 1276,
-        "total": 20025
+        "total": 20062
       },
       "heat": 0.925,
-      "publishedAt": "2026-12-27T07:47:43.923Z"
+      "publishedAt": "2026-12-27T08:17:44.278Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -133,9 +133,9 @@
       "link": "",
       "metric": {
         "likes": 2874,
-        "trend": 767
+        "trend": 766
       },
-      "heat": 0.866,
+      "heat": 0.865,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -149,10 +149,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11875,
-        "trend": 641
+        "likes": 11878,
+        "trend": 640
       },
-      "heat": 0.723,
+      "heat": 0.722,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -166,10 +166,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5237,
-        "trend": 615
+        "likes": 5242,
+        "trend": 613
       },
-      "heat": 0.694,
+      "heat": 0.692,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -184,10 +184,10 @@
       "link": "",
       "metric": {
         "stars": 906,
-        "total": 6673
+        "total": 6691
       },
       "heat": 0.657,
-      "publishedAt": "2026-12-27T07:47:43.923Z"
+      "publishedAt": "2026-12-27T08:17:44.278Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -200,11 +200,27 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1170,
-        "trend": 580
+        "likes": 1171,
+        "trend": 578
       },
-      "heat": 0.655,
+      "heat": 0.652,
       "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "v2ex:1267866",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "deepseek harness 越开发问题越多",
+      "titleZh": "DeepSeek 项目开发与界面设计引发社区讨论",
+      "why": "开发者反馈项目存在较多未修复的Bug，且GUI界面设计体验不佳。",
+      "url": "https://www.v2ex.com/t/1267866",
+      "link": "",
+      "metric": {
+        "comments": 32
+      },
+      "heat": 0.547,
+      "publishedAt": "2026-12-26T14:23:20.000Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -217,10 +233,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 560,
-        "trend": 476
+        "likes": 563,
+        "trend": 479
       },
-      "heat": 0.537,
+      "heat": 0.541,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -235,42 +251,10 @@
       "link": "",
       "metric": {
         "stars": 740,
-        "total": 10923
+        "total": 10936
       },
       "heat": 0.536,
-      "publishedAt": "2026-12-27T07:47:43.923Z"
-    },
-    {
-      "id": "v2ex:1267866",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "deepseek harness 越开发问题越多",
-      "titleZh": "DeepSeek 项目开发与界面设计引发社区讨论",
-      "why": "开发者反馈项目存在较多未修复的Bug，且GUI界面设计体验不佳。",
-      "url": "https://www.v2ex.com/t/1267866",
-      "link": "",
-      "metric": {
-        "comments": 29
-      },
-      "heat": 0.524,
-      "publishedAt": "2026-12-26T14:23:20.000Z"
-    },
-    {
-      "id": "v2ex:1267906",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "国内 AI 近几个月好像发展比较缓慢",
-      "titleZh": "社区热议：国内 AI 大模型发展是否进入瓶颈期？",
-      "why": "网友探讨国内大模型在防蒸馏机制和算力限制下的发展现状。",
-      "url": "https://www.v2ex.com/t/1267906",
-      "link": "",
-      "metric": {
-        "comments": 29
-      },
-      "heat": 0.524,
-      "publishedAt": "2026-12-27T02:33:41.000Z"
+      "publishedAt": "2026-12-27T08:17:44.278Z"
     },
     {
       "id": "v2ex:1267759",
@@ -285,7 +269,7 @@
       "metric": {
         "comments": 43
       },
-      "heat": 0.512,
+      "heat": 0.5,
       "publishedAt": "2026-12-26T03:44:53.000Z"
     },
     {
@@ -316,10 +300,10 @@
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "link": "",
       "metric": {
-        "likes": 392,
-        "trend": 351
+        "likes": 393,
+        "trend": 352
       },
-      "heat": 0.396,
+      "heat": 0.397,
       "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
@@ -333,7 +317,7 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17471,
+        "likes": 17474,
         "trend": 343
       },
       "heat": 0.387,
@@ -350,10 +334,10 @@
       "url": "https://news.ycombinator.com/item?id=51063812",
       "link": "",
       "metric": {
-        "up": 178,
-        "comments": 243
+        "up": 181,
+        "comments": 248
       },
-      "heat": 0.379,
+      "heat": 0.382,
       "publishedAt": "2026-12-26T17:23:59.000Z"
     },
     {
@@ -368,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 512,
-        "total": 8279
+        "total": 8309
       },
       "heat": 0.371,
-      "publishedAt": "2026-12-27T07:47:43.923Z"
+      "publishedAt": "2026-12-27T08:17:44.278Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -384,10 +368,10 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 1075,
-        "trend": 306
+        "likes": 1076,
+        "trend": 307
       },
-      "heat": 0.345,
+      "heat": 0.347,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -402,9 +386,9 @@
       "link": "",
       "metric": {
         "likes": 1103,
-        "trend": 305
+        "trend": 302
       },
-      "heat": 0.344,
+      "heat": 0.341,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -419,10 +403,10 @@
       "link": "",
       "metric": {
         "stars": 433,
-        "total": 62019
+        "total": 62026
       },
       "heat": 0.314,
-      "publishedAt": "2026-12-27T07:47:43.923Z"
+      "publishedAt": "2026-12-27T08:17:44.278Z"
     },
     {
       "id": "hn:51062008",
@@ -436,9 +420,9 @@
       "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "metric": {
         "up": 254,
-        "comments": 143
+        "comments": 144
       },
-      "heat": 0.308,
+      "heat": 0.306,
       "publishedAt": "2026-12-26T15:20:23.000Z"
     },
     {
@@ -452,10 +436,10 @@
       "url": "https://news.ycombinator.com/item?id=51062125",
       "link": "https://github.com/CyberTofue/Superintelligence-1",
       "metric": {
-        "up": 230,
+        "up": 232,
         "comments": 148
       },
-      "heat": 0.3,
+      "heat": 0.298,
       "publishedAt": "2026-12-26T15:29:30.000Z"
     },
     {
@@ -469,10 +453,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 385,
-        "trend": 250
+        "likes": 386,
+        "trend": 251
       },
-      "heat": 0.282,
+      "heat": 0.283,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -486,10 +470,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 318,
-        "trend": 196
+        "likes": 319,
+        "trend": 197
       },
-      "heat": 0.221,
+      "heat": 0.222,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -504,9 +488,9 @@
       "link": "",
       "metric": {
         "likes": 466,
-        "trend": 188
+        "trend": 185
       },
-      "heat": 0.212,
+      "heat": 0.209,
       "publishedAt": "2026-12-19T02:54:32.000Z"
     },
     {
@@ -521,10 +505,10 @@
       "link": "",
       "metric": {
         "stars": 253,
-        "total": 11104
+        "total": 11113
       },
       "heat": 0.183,
-      "publishedAt": "2026-12-27T07:47:43.923Z"
+      "publishedAt": "2026-12-27T08:17:44.278Z"
     },
     {
       "id": "v2ex:1267822",
@@ -539,7 +523,7 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.167,
+      "heat": 0.163,
       "publishedAt": "2026-12-26T10:49:03.000Z"
     },
     {
@@ -553,10 +537,10 @@
       "url": "https://news.ycombinator.com/item?id=51060903",
       "link": "",
       "metric": {
-        "up": 55,
+        "up": 56,
         "comments": 105
       },
-      "heat": 0.151,
+      "heat": 0.15,
       "publishedAt": "2026-12-26T13:37:46.000Z"
     },
     {
@@ -570,10 +554,10 @@
       "url": "https://news.ycombinator.com/item?id=51068225",
       "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
       "metric": {
-        "up": 122,
+        "up": 125,
         "comments": 62
       },
-      "heat": 0.14,
+      "heat": 0.141,
       "publishedAt": "2026-12-26T23:38:35.000Z"
     },
     {
@@ -588,10 +572,10 @@
       "link": "",
       "metric": {
         "stars": 183,
-        "total": 37936
+        "total": 37953
       },
       "heat": 0.133,
-      "publishedAt": "2026-12-27T07:47:43.923Z"
+      "publishedAt": "2026-12-27T08:17:44.278Z"
     },
     {
       "id": "github:agegr/pi-web",
@@ -605,44 +589,10 @@
       "link": "",
       "metric": {
         "stars": 157,
-        "total": 9392
+        "total": 9397
       },
       "heat": 0.114,
-      "publishedAt": "2026-12-27T07:47:43.923Z"
-    },
-    {
-      "id": "hn:51060978",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "titleZh": "德国配音演员担忧被 AI 取代",
-      "why": "AI 配音技术的发展引发了从业者对就业前景和行业未来的普遍焦虑。",
-      "url": "https://news.ycombinator.com/item?id=51060978",
-      "link": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-      "metric": {
-        "up": 32,
-        "comments": 69
-      },
-      "heat": 0.097,
-      "publishedAt": "2026-12-26T13:48:56.000Z"
-    },
-    {
-      "id": "hn:51070257",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
-      "titleZh": "OSAI Defense：主打自主可控的 AI 安全防御方案",
-      "why": "用户关注 AI 的控制权问题，讨论如何打造可控的个人 AI 工具。",
-      "url": "https://news.ycombinator.com/item?id=51070257",
-      "link": "https://osaidefense.org/",
-      "metric": {
-        "up": 105,
-        "comments": 20
-      },
-      "heat": 0.083,
-      "publishedAt": "2026-12-27T04:16:32.000Z"
+      "publishedAt": "2026-12-27T08:17:44.278Z"
     },
     {
       "id": "v2ex:1267943",
@@ -655,10 +605,43 @@
       "url": "https://www.v2ex.com/t/1267943",
       "link": "",
       "metric": {
-        "comments": 7
+        "comments": 9
       },
-      "heat": 0.083,
+      "heat": 0.105,
       "publishedAt": "2026-12-27T06:50:43.000Z"
+    },
+    {
+      "id": "hn:51060978",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "titleZh": "德国配音演员担忧被 AI 取代",
+      "why": "AI 配音技术的发展引发了从业者对就业前景和行业未来的普遍焦虑。",
+      "url": "https://news.ycombinator.com/item?id=51060978",
+      "link": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "metric": {
+        "up": 33,
+        "comments": 69
+      },
+      "heat": 0.097,
+      "publishedAt": "2026-12-26T13:48:56.000Z"
+    },
+    {
+      "id": "v2ex:1267934",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "理性讨论，Plus 的周额度/5 小时额度比例是不是太高了",
+      "titleZh": "ChatGPT Plus 与其他模型额度分配讨论",
+      "why": "网友热议不同大模型的使用限额及其在多模型协作场景下的优劣。",
+      "url": "https://www.v2ex.com/t/1267934",
+      "link": "",
+      "metric": {
+        "comments": 6
+      },
+      "heat": 0.07,
+      "publishedAt": "2026-12-27T05:55:02.000Z"
     },
     {
       "id": "hn:51066065",
@@ -674,7 +657,7 @@
         "up": 31,
         "comments": 46
       },
-      "heat": 0.07,
+      "heat": 0.069,
       "publishedAt": "2026-12-26T20:14:06.000Z"
     },
     {
@@ -688,11 +671,28 @@
       "url": "https://news.ycombinator.com/item?id=51070318",
       "link": "https://jeremycai.com/writing/new-model-decay",
       "metric": {
-        "up": 38,
-        "comments": 30
+        "up": 40,
+        "comments": 31
       },
-      "heat": 0.056,
+      "heat": 0.058,
       "publishedAt": "2026-12-27T04:25:33.000Z"
+    },
+    {
+      "id": "hn:51061116",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "If AI is so good, why is no one using it?",
+      "titleZh": "AI 真的有那么好用吗？为何大众普及度遇冷",
+      "why": "网友探讨 AI 虽技术强大，但在实际应用落地中仍面临使用门槛和需求错位的问题。",
+      "url": "https://news.ycombinator.com/item?id=51061116",
+      "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "metric": {
+        "up": 33,
+        "comments": 29
+      },
+      "heat": 0.051,
+      "publishedAt": "2026-12-26T14:04:26.000Z"
     }
   ],
   "homeCount": 5
