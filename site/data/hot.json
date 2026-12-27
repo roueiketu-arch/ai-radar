@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-27T04:17:45.305Z",
+  "updatedAt": "2026-12-27T04:47:42.402Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 9
+      "count": 10
     },
     "v2ex": {
       "ok": true,
-      "count": 26
+      "count": 24
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51062875",
       "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "metric": {
-        "up": 860,
-        "comments": 361
+        "up": 878,
+        "comments": 365
       },
       "heat": 1,
       "publishedAt": "2026-12-26T16:19:19.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1380,
-        "total": 13110
+        "total": 13140
       },
       "heat": 1,
-      "publishedAt": "2026-12-27T04:17:45.305Z"
+      "publishedAt": "2026-12-27T04:47:42.402Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2060,
-        "trend": 907
+        "likes": 2063,
+        "trend": 904
       },
       "heat": 1,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1299,
-        "total": 173160
+        "total": 173188
       },
       "heat": 0.941,
-      "publishedAt": "2026-12-27T04:17:45.305Z"
+      "publishedAt": "2026-12-27T04:47:42.402Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 1276,
-        "total": 19807
+        "total": 19839
       },
       "heat": 0.925,
-      "publishedAt": "2026-12-27T04:17:45.305Z"
+      "publishedAt": "2026-12-27T04:47:42.402Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -115,10 +115,10 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 980,
+        "likes": 981,
         "trend": 818
       },
-      "heat": 0.902,
+      "heat": 0.905,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -133,9 +133,9 @@
       "link": "",
       "metric": {
         "likes": 2865,
-        "trend": 780
+        "trend": 778
       },
-      "heat": 0.86,
+      "heat": 0.861,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -149,10 +149,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11859,
-        "trend": 646
+        "likes": 11861,
+        "trend": 648
       },
-      "heat": 0.712,
+      "heat": 0.717,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -167,9 +167,9 @@
       "link": "",
       "metric": {
         "likes": 5228,
-        "trend": 631
+        "trend": 626
       },
-      "heat": 0.696,
+      "heat": 0.692,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -184,10 +184,10 @@
       "link": "",
       "metric": {
         "stars": 906,
-        "total": 6554
+        "total": 6563
       },
       "heat": 0.657,
-      "publishedAt": "2026-12-27T04:17:45.305Z"
+      "publishedAt": "2026-12-27T04:47:42.402Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -201,9 +201,9 @@
       "link": "",
       "metric": {
         "likes": 1164,
-        "trend": 591
+        "trend": 588
       },
-      "heat": 0.652,
+      "heat": 0.65,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -218,26 +218,10 @@
       "link": "",
       "metric": {
         "stars": 740,
-        "total": 10853
+        "total": 10859
       },
       "heat": 0.536,
-      "publishedAt": "2026-12-27T04:17:45.305Z"
-    },
-    {
-      "id": "v2ex:1267759",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "2027 年 anthropic 的结局会是怎么样？",
-      "titleZh": "关于Anthropic未来竞争力的社区大讨论",
-      "why": "网友探讨Claude模型迭代与竞品差距，质疑Anthropic能否维持领先地位。",
-      "url": "https://www.v2ex.com/t/1267759",
-      "link": "",
-      "metric": {
-        "comments": 42
-      },
-      "heat": 0.519,
-      "publishedAt": "2026-12-26T03:44:53.000Z"
+      "publishedAt": "2026-12-27T04:47:42.402Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -253,8 +237,24 @@
         "likes": 552,
         "trend": 468
       },
-      "heat": 0.516,
+      "heat": 0.518,
       "publishedAt": "2026-12-23T13:48:21.000Z"
+    },
+    {
+      "id": "v2ex:1267759",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "2027 年 anthropic 的结局会是怎么样？",
+      "titleZh": "关于Anthropic未来竞争力的社区大讨论",
+      "why": "网友探讨Claude模型迭代与竞品差距，质疑Anthropic能否维持领先地位。",
+      "url": "https://www.v2ex.com/t/1267759",
+      "link": "",
+      "metric": {
+        "comments": 42
+      },
+      "heat": 0.512,
+      "publishedAt": "2026-12-26T03:44:53.000Z"
     },
     {
       "id": "v2ex:1267866",
@@ -267,43 +267,10 @@
       "url": "https://www.v2ex.com/t/1267866",
       "link": "",
       "metric": {
-        "comments": 22
+        "comments": 23
       },
-      "heat": 0.457,
+      "heat": 0.463,
       "publishedAt": "2026-12-26T14:23:20.000Z"
-    },
-    {
-      "id": "v2ex:1267833",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "学习 ai 编程半年投入 2 万，赚了 500 块。兄弟们都月入万刀了吗",
-      "titleZh": "AI个人开发者的变现之路：入行半年心路历程",
-      "why": "分享了利用AI工具做视频站和内容站的实战经验，引发对AI变现难度的深度讨论。",
-      "url": "https://www.v2ex.com/t/1267833",
-      "link": "",
-      "metric": {
-        "comments": 21
-      },
-      "heat": 0.444,
-      "publishedAt": "2026-12-26T11:36:43.000Z"
-    },
-    {
-      "id": "hn:51063812",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "titleZh": "AI 时代个人开发者如何建立可持续的业务？",
-      "why": "独立开发者们在热议如何利用 AI 构建产品，以应对行业变局下的机遇与挑战。",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "link": "",
-      "metric": {
-        "up": 168,
-        "comments": 229
-      },
-      "heat": 0.396,
-      "publishedAt": "2026-12-26T17:23:59.000Z"
     },
     {
       "id": "hf:model:tencent/Hy4.1-flash",
@@ -316,11 +283,28 @@
       "url": "https://huggingface.co/tencent/Hy4.1-flash",
       "link": "",
       "metric": {
-        "likes": 421,
-        "trend": 354
+        "likes": 422,
+        "trend": 355
       },
-      "heat": 0.39,
+      "heat": 0.393,
       "publishedAt": "2026-12-22T12:27:47.000Z"
+    },
+    {
+      "id": "hn:51063812",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "titleZh": "AI 时代个人开发者如何建立可持续的业务？",
+      "why": "独立开发者们在热议如何利用 AI 构建产品，以应对行业变局下的机遇与挑战。",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "link": "",
+      "metric": {
+        "up": 169,
+        "comments": 230
+      },
+      "heat": 0.391,
+      "publishedAt": "2026-12-26T17:23:59.000Z"
     },
     {
       "id": "hn:51058031",
@@ -333,10 +317,10 @@
       "url": "https://news.ycombinator.com/item?id=51058031",
       "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "metric": {
-        "up": 198,
+        "up": 199,
         "comments": 205
       },
-      "heat": 0.384,
+      "heat": 0.379,
       "publishedAt": "2026-12-26T06:21:09.000Z"
     },
     {
@@ -350,10 +334,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17453,
+        "likes": 17455,
         "trend": 342
       },
-      "heat": 0.377,
+      "heat": 0.378,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -367,10 +351,10 @@
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "link": "",
       "metric": {
-        "likes": 382,
+        "likes": 383,
         "trend": 342
       },
-      "heat": 0.377,
+      "heat": 0.378,
       "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
@@ -385,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 512,
-        "total": 8158
+        "total": 8175
       },
       "heat": 0.371,
-      "publishedAt": "2026-12-27T04:17:45.305Z"
+      "publishedAt": "2026-12-27T04:47:42.402Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -402,7 +386,7 @@
       "link": "",
       "metric": {
         "likes": 1074,
-        "trend": 311
+        "trend": 310
       },
       "heat": 0.343,
       "publishedAt": "2026-12-14T20:22:01.000Z"
@@ -418,10 +402,10 @@
       "url": "https://news.ycombinator.com/item?id=51062008",
       "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "metric": {
-        "up": 250,
+        "up": 252,
         "comments": 144
       },
-      "heat": 0.34,
+      "heat": 0.336,
       "publishedAt": "2026-12-26T15:20:23.000Z"
     },
     {
@@ -436,7 +420,7 @@
       "link": "",
       "metric": {
         "likes": 1097,
-        "trend": 304
+        "trend": 303
       },
       "heat": 0.335,
       "publishedAt": "2026-12-16T02:51:33.000Z"
@@ -452,10 +436,10 @@
       "url": "https://news.ycombinator.com/item?id=51062125",
       "link": "https://github.com/CyberTofue/Superintelligence-1",
       "metric": {
-        "up": 225,
+        "up": 226,
         "comments": 141
       },
-      "heat": 0.32,
+      "heat": 0.316,
       "publishedAt": "2026-12-26T15:29:30.000Z"
     },
     {
@@ -470,10 +454,10 @@
       "link": "",
       "metric": {
         "stars": 433,
-        "total": 61959
+        "total": 61964
       },
       "heat": 0.314,
-      "publishedAt": "2026-12-27T04:17:45.305Z"
+      "publishedAt": "2026-12-27T04:47:42.402Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -486,10 +470,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 377,
-        "trend": 244
+        "likes": 379,
+        "trend": 246
       },
-      "heat": 0.269,
+      "heat": 0.272,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -505,7 +489,7 @@
       "metric": {
         "comments": 18
       },
-      "heat": 0.222,
+      "heat": 0.22,
       "publishedAt": "2026-12-26T09:58:03.000Z"
     },
     {
@@ -554,10 +538,10 @@
       "link": "",
       "metric": {
         "stars": 253,
-        "total": 11056
+        "total": 11058
       },
       "heat": 0.183,
-      "publishedAt": "2026-12-27T04:17:45.305Z"
+      "publishedAt": "2026-12-27T04:47:42.402Z"
     },
     {
       "id": "v2ex:1267822",
@@ -572,7 +556,7 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.173,
+      "heat": 0.171,
       "publishedAt": "2026-12-26T10:49:03.000Z"
     },
     {
@@ -589,7 +573,7 @@
         "up": 54,
         "comments": 104
       },
-      "heat": 0.166,
+      "heat": 0.163,
       "publishedAt": "2026-12-26T13:37:46.000Z"
     },
     {
@@ -603,10 +587,10 @@
       "url": "https://news.ycombinator.com/item?id=51068225",
       "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
       "metric": {
-        "up": 112,
-        "comments": 53
+        "up": 115,
+        "comments": 57
       },
-      "heat": 0.138,
+      "heat": 0.142,
       "publishedAt": "2026-12-26T23:38:35.000Z"
     },
     {
@@ -621,10 +605,10 @@
       "link": "",
       "metric": {
         "stars": 183,
-        "total": 37883
+        "total": 37888
       },
       "heat": 0.133,
-      "publishedAt": "2026-12-27T04:17:45.305Z"
+      "publishedAt": "2026-12-27T04:47:42.402Z"
     },
     {
       "id": "github:agegr/pi-web",
@@ -638,10 +622,10 @@
       "link": "",
       "metric": {
         "stars": 157,
-        "total": 9348
+        "total": 9352
       },
       "heat": 0.114,
-      "publishedAt": "2026-12-27T04:17:45.305Z"
+      "publishedAt": "2026-12-27T04:47:42.402Z"
     },
     {
       "id": "hn:51060978",
@@ -655,9 +639,9 @@
       "link": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
       "metric": {
         "up": 32,
-        "comments": 66
+        "comments": 67
       },
-      "heat": 0.104,
+      "heat": 0.103,
       "publishedAt": "2026-12-26T13:48:56.000Z"
     },
     {
@@ -673,7 +657,7 @@
       "metric": {
         "comments": 6
       },
-      "heat": 0.074,
+      "heat": 0.073,
       "publishedAt": "2026-12-25T06:06:25.000Z"
     },
     {
@@ -689,8 +673,25 @@
       "metric": {
         "comments": 6
       },
-      "heat": 0.074,
+      "heat": 0.073,
       "publishedAt": "2026-12-25T07:16:13.000Z"
+    },
+    {
+      "id": "hn:51061116",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "If AI is so good, why is no one using it?",
+      "titleZh": "AI 真的有那么好用吗？为何大众普及度遇冷",
+      "why": "网友探讨 AI 虽技术强大，但在实际应用落地中仍面临使用门槛和需求错位的问题。",
+      "url": "https://news.ycombinator.com/item?id=51061116",
+      "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "metric": {
+        "up": 33,
+        "comments": 29
+      },
+      "heat": 0.057,
+      "publishedAt": "2026-12-26T14:04:26.000Z"
     }
   ],
   "homeCount": 5
