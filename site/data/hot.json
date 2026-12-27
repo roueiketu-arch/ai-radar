@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-27T13:47:43.551Z",
+  "updatedAt": "2026-12-27T14:17:54.866Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 12
+      "count": 10
     },
     "v2ex": {
       "ok": true,
-      "count": 22
+      "count": 21
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51062875",
       "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "metric": {
-        "up": 1095,
-        "comments": 433
+        "up": 1098,
+        "comments": 435
       },
       "heat": 1,
       "publishedAt": "2026-12-26T16:19:19.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1925,
-        "total": 125923
+        "total": 125978
       },
       "heat": 1,
-      "publishedAt": "2026-12-27T13:47:43.551Z"
+      "publishedAt": "2026-12-27T14:17:54.866Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2105,
-        "trend": 868
+        "likes": 2110,
+        "trend": 867
       },
       "heat": 1,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -84,7 +84,7 @@
         "likes": 1004,
         "trend": 840
       },
-      "heat": 0.968,
+      "heat": 0.969,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2895,
-        "trend": 754
+        "likes": 2897,
+        "trend": 749
       },
-      "heat": 0.869,
+      "heat": 0.864,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 1578,
-        "total": 20423
+        "total": 20470
       },
       "heat": 0.82,
-      "publishedAt": "2026-12-27T13:47:43.551Z"
+      "publishedAt": "2026-12-27T14:17:54.866Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -132,10 +132,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11899,
-        "trend": 616
+        "likes": 11901,
+        "trend": 617
       },
-      "heat": 0.71,
+      "heat": 0.712,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -149,10 +149,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5262,
-        "trend": 602
+        "likes": 5267,
+        "trend": 597
       },
-      "heat": 0.694,
+      "heat": 0.689,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -166,10 +166,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1183,
+        "likes": 1184,
         "trend": 575
       },
-      "heat": 0.662,
+      "heat": 0.663,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -183,9 +183,9 @@
       "url": "https://www.v2ex.com/t/1267866",
       "link": "",
       "metric": {
-        "comments": 48
+        "comments": 49
       },
-      "heat": 0.594,
+      "heat": 0.593,
       "publishedAt": "2026-12-26T14:23:20.000Z"
     },
     {
@@ -199,10 +199,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 578,
-        "trend": 492
+        "likes": 581,
+        "trend": 495
       },
-      "heat": 0.567,
+      "heat": 0.571,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -217,10 +217,44 @@
       "link": "",
       "metric": {
         "stars": 962,
-        "total": 86799
+        "total": 86823
       },
       "heat": 0.5,
-      "publishedAt": "2026-12-27T13:47:43.551Z"
+      "publishedAt": "2026-12-27T14:17:54.866Z"
+    },
+    {
+      "id": "hf:model:tencent/Hy4.1-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "tencent/Hy4.1-flash（image-text-to-text）",
+      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
+      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "link": "",
+      "metric": {
+        "likes": 432,
+        "trend": 364
+      },
+      "heat": 0.42,
+      "publishedAt": "2026-12-22T12:27:47.000Z"
+    },
+    {
+      "id": "hf:model:inclusionAI/Ling-3.3-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
+      "titleZh": "轻量化图文模型 Ling-3.3-flash",
+      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "link": "",
+      "metric": {
+        "likes": 405,
+        "trend": 364
+      },
+      "heat": 0.42,
+      "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
       "id": "v2ex:1267759",
@@ -235,42 +269,8 @@
       "metric": {
         "comments": 45
       },
-      "heat": 0.425,
+      "heat": 0.417,
       "publishedAt": "2026-12-26T03:44:53.000Z"
-    },
-    {
-      "id": "hf:model:tencent/Hy4.1-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "tencent/Hy4.1-flash（image-text-to-text）",
-      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
-      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
-      "url": "https://huggingface.co/tencent/Hy4.1-flash",
-      "link": "",
-      "metric": {
-        "likes": 431,
-        "trend": 364
-      },
-      "heat": 0.419,
-      "publishedAt": "2026-12-22T12:27:47.000Z"
-    },
-    {
-      "id": "hf:model:inclusionAI/Ling-3.3-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
-      "titleZh": "轻量化图文模型 Ling-3.3-flash",
-      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "link": "",
-      "metric": {
-        "likes": 404,
-        "trend": 363
-      },
-      "heat": 0.418,
-      "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
       "id": "hn:51063812",
@@ -283,10 +283,10 @@
       "url": "https://news.ycombinator.com/item?id=51063812",
       "link": "",
       "metric": {
-        "up": 195,
-        "comments": 296
+        "up": 197,
+        "comments": 302
       },
-      "heat": 0.401,
+      "heat": 0.407,
       "publishedAt": "2026-12-26T17:23:59.000Z"
     },
     {
@@ -301,10 +301,10 @@
       "link": "",
       "metric": {
         "stars": 770,
-        "total": 8573
+        "total": 8592
       },
       "heat": 0.4,
-      "publishedAt": "2026-12-27T13:47:43.551Z"
+      "publishedAt": "2026-12-27T14:17:54.866Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -317,10 +317,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17515,
-        "trend": 347
+        "likes": 17521,
+        "trend": 346
       },
-      "heat": 0.4,
+      "heat": 0.399,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -335,10 +335,10 @@
       "link": "",
       "metric": {
         "stars": 679,
-        "total": 7641
+        "total": 7664
       },
       "heat": 0.353,
-      "publishedAt": "2026-12-27T13:47:43.551Z"
+      "publishedAt": "2026-12-27T14:17:54.866Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -354,7 +354,7 @@
         "likes": 1109,
         "trend": 298
       },
-      "heat": 0.343,
+      "heat": 0.344,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -369,9 +369,9 @@
       "link": "",
       "metric": {
         "likes": 1077,
-        "trend": 293
+        "trend": 291
       },
-      "heat": 0.338,
+      "heat": 0.336,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -385,10 +385,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 394,
-        "trend": 269
+        "likes": 400,
+        "trend": 274
       },
-      "heat": 0.31,
+      "heat": 0.316,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -402,10 +402,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 396,
-        "trend": 259
+        "likes": 400,
+        "trend": 261
       },
-      "heat": 0.298,
+      "heat": 0.301,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -419,10 +419,10 @@
       "url": "https://news.ycombinator.com/item?id=51062008",
       "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "metric": {
-        "up": 260,
+        "up": 262,
         "comments": 146
       },
-      "heat": 0.281,
+      "heat": 0.282,
       "publishedAt": "2026-12-26T15:20:23.000Z"
     },
     {
@@ -436,11 +436,28 @@
       "url": "https://news.ycombinator.com/item?id=51062125",
       "link": "https://github.com/CyberTofue/Superintelligence-1",
       "metric": {
-        "up": 238,
+        "up": 239,
         "comments": 153
       },
       "heat": 0.277,
       "publishedAt": "2026-12-26T15:29:30.000Z"
+    },
+    {
+      "id": "hn:51072023",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "titleZh": "日本年度热词选出 \"gyurareru\"，指代被 AI 取代工作",
+      "why": "该词反映了社会对 AI 技术替代人类工作的担忧和讨论。",
+      "url": "https://news.ycombinator.com/item?id=51072023",
+      "link": "https://www.nippon.com/en/articles/-/58275",
+      "metric": {
+        "up": 231,
+        "comments": 157
+      },
+      "heat": 0.277,
+      "publishedAt": "2026-12-27T09:16:39.000Z"
     },
     {
       "id": "github:google-gemini/demolab",
@@ -454,27 +471,10 @@
       "link": "",
       "metric": {
         "stars": 505,
-        "total": 11066
+        "total": 11083
       },
       "heat": 0.262,
-      "publishedAt": "2026-12-27T13:47:43.551Z"
-    },
-    {
-      "id": "hn:51072023",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "titleZh": "日本年度热词选出 \"gyurareru\"，指代被 AI 取代工作",
-      "why": "该词反映了社会对 AI 技术替代人类工作的担忧和讨论。",
-      "url": "https://news.ycombinator.com/item?id=51072023",
-      "link": "https://www.nippon.com/en/articles/-/58275",
-      "metric": {
-        "up": 210,
-        "comments": 142
-      },
-      "heat": 0.252,
-      "publishedAt": "2026-12-27T09:16:39.000Z"
+      "publishedAt": "2026-12-27T14:17:54.866Z"
     },
     {
       "id": "hf:model:facebook/ActionMeshV2",
@@ -504,9 +504,9 @@
       "url": "https://www.v2ex.com/t/1267943",
       "link": "",
       "metric": {
-        "comments": 18
+        "comments": 19
       },
-      "heat": 0.17,
+      "heat": 0.176,
       "publishedAt": "2026-12-27T06:50:43.000Z"
     },
     {
@@ -520,7 +520,7 @@
       "url": "https://news.ycombinator.com/item?id=51068225",
       "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
       "metric": {
-        "up": 128,
+        "up": 129,
         "comments": 68
       },
       "heat": 0.135,
@@ -538,10 +538,10 @@
       "link": "",
       "metric": {
         "stars": 249,
-        "total": 115952
+        "total": 115977
       },
       "heat": 0.129,
-      "publishedAt": "2026-12-27T13:47:43.551Z"
+      "publishedAt": "2026-12-27T14:17:54.866Z"
     },
     {
       "id": "github:nvidia/warp",
@@ -555,10 +555,10 @@
       "link": "",
       "metric": {
         "stars": 208,
-        "total": 7818
+        "total": 7833
       },
       "heat": 0.108,
-      "publishedAt": "2026-12-27T13:47:43.551Z"
+      "publishedAt": "2026-12-27T14:17:54.866Z"
     },
     {
       "id": "github:agegr/pi-web",
@@ -572,27 +572,26 @@
       "link": "",
       "metric": {
         "stars": 196,
-        "total": 9443
+        "total": 9448
       },
       "heat": 0.102,
-      "publishedAt": "2026-12-27T13:47:43.551Z"
+      "publishedAt": "2026-12-27T14:17:54.866Z"
     },
     {
-      "id": "hn:51060978",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1267934",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "titleZh": "德国配音演员担忧被 AI 取代",
-      "why": "AI 配音技术的发展引发了从业者对就业前景和行业未来的普遍焦虑。",
-      "url": "https://news.ycombinator.com/item?id=51060978",
-      "link": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "title": "理性讨论，Plus 的周额度/5 小时额度比例是不是太高了",
+      "titleZh": "ChatGPT Plus 与其他模型额度分配讨论",
+      "why": "网友热议不同大模型的使用限额及其在多模型协作场景下的优劣。",
+      "url": "https://www.v2ex.com/t/1267934",
+      "link": "",
       "metric": {
-        "up": 34,
-        "comments": 70
+        "comments": 9
       },
-      "heat": 0.089,
-      "publishedAt": "2026-12-26T13:48:56.000Z"
+      "heat": 0.083,
+      "publishedAt": "2026-12-27T05:55:02.000Z"
     },
     {
       "id": "v2ex:1267982",
@@ -607,7 +606,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.085,
+      "heat": 0.083,
       "publishedAt": "2026-12-27T11:43:08.000Z"
     },
     {
@@ -623,7 +622,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.085,
+      "heat": 0.083,
       "publishedAt": "2026-12-27T11:36:13.000Z"
     },
     {
@@ -637,27 +636,11 @@
       "url": "https://news.ycombinator.com/item?id=51070459",
       "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "metric": {
-        "up": 76,
-        "comments": 38
+        "up": 81,
+        "comments": 40
       },
-      "heat": 0.078,
+      "heat": 0.082,
       "publishedAt": "2026-12-27T04:46:00.000Z"
-    },
-    {
-      "id": "v2ex:1267934",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "理性讨论，Plus 的周额度/5 小时额度比例是不是太高了",
-      "titleZh": "ChatGPT Plus 与其他模型额度分配讨论",
-      "why": "网友热议不同大模型的使用限额及其在多模型协作场景下的优劣。",
-      "url": "https://www.v2ex.com/t/1267934",
-      "link": "",
-      "metric": {
-        "comments": 8
-      },
-      "heat": 0.075,
-      "publishedAt": "2026-12-27T05:55:02.000Z"
     },
     {
       "id": "hn:51066065",
@@ -692,6 +675,22 @@
       },
       "heat": 0.054,
       "publishedAt": "2026-12-27T04:25:33.000Z"
+    },
+    {
+      "id": "v2ex:1267836",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "今天用 ChatGPT 解决了 极米 H1S 无法投屏和卡顿问题",
+      "titleZh": "实测利用 ChatGPT 修复老旧投影仪并优化系统",
+      "why": "网友通过 ChatGPT 辅助排查旧设备故障，并编写代码优化系统，让老设备焕发新生。",
+      "url": "https://www.v2ex.com/t/1267836",
+      "link": "",
+      "metric": {
+        "comments": 4
+      },
+      "heat": 0.037,
+      "publishedAt": "2026-12-26T11:40:15.000Z"
     }
   ],
   "homeCount": 5
