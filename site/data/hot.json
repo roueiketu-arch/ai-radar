@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-27T07:17:46.946Z",
+  "updatedAt": "2026-12-27T07:47:43.923Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 11
+      "count": 12
     },
     "v2ex": {
       "ok": true,
-      "count": 23
+      "count": 24
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51062875",
       "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "metric": {
-        "up": 957,
-        "comments": 385
+        "up": 969,
+        "comments": 392
       },
       "heat": 1,
       "publishedAt": "2026-12-26T16:19:19.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1380,
-        "total": 13279
+        "total": 13313
       },
       "heat": 1,
-      "publishedAt": "2026-12-27T07:17:46.946Z"
+      "publishedAt": "2026-12-27T07:47:43.923Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2074,
-        "trend": 889
+        "likes": 2075,
+        "trend": 886
       },
       "heat": 1,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -82,10 +82,27 @@
       "link": "",
       "metric": {
         "stars": 1299,
-        "total": 173320
+        "total": 173352
       },
       "heat": 0.941,
-      "publishedAt": "2026-12-27T07:17:46.946Z"
+      "publishedAt": "2026-12-27T07:47:43.923Z"
+    },
+    {
+      "id": "hf:model:zai-org/GLM-5.4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "zai-org/GLM-5.4（text-generation）",
+      "titleZh": "Hugging Face 热门模型：GLM-5.4",
+      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "link": "",
+      "metric": {
+        "likes": 988,
+        "trend": 822
+      },
+      "heat": 0.928,
+      "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -99,27 +116,10 @@
       "link": "",
       "metric": {
         "stars": 1276,
-        "total": 19994
+        "total": 20025
       },
       "heat": 0.925,
-      "publishedAt": "2026-12-27T07:17:46.946Z"
-    },
-    {
-      "id": "hf:model:zai-org/GLM-5.4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "zai-org/GLM-5.4（text-generation）",
-      "titleZh": "Hugging Face 热门模型：GLM-5.4",
-      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "link": "",
-      "metric": {
-        "likes": 986,
-        "trend": 822
-      },
-      "heat": 0.925,
-      "publishedAt": "2026-12-01T12:44:53.000Z"
+      "publishedAt": "2026-12-27T07:47:43.923Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -132,10 +132,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2873,
-        "trend": 768
+        "likes": 2874,
+        "trend": 767
       },
-      "heat": 0.864,
+      "heat": 0.866,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -149,10 +149,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11872,
-        "trend": 644
+        "likes": 11875,
+        "trend": 641
       },
-      "heat": 0.724,
+      "heat": 0.723,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -167,9 +167,9 @@
       "link": "",
       "metric": {
         "likes": 5237,
-        "trend": 619
+        "trend": 615
       },
-      "heat": 0.696,
+      "heat": 0.694,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -184,10 +184,10 @@
       "link": "",
       "metric": {
         "stars": 906,
-        "total": 6659
+        "total": 6673
       },
       "heat": 0.657,
-      "publishedAt": "2026-12-27T07:17:46.946Z"
+      "publishedAt": "2026-12-27T07:47:43.923Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -200,28 +200,11 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1169,
-        "trend": 579
+        "likes": 1170,
+        "trend": 580
       },
-      "heat": 0.651,
+      "heat": 0.655,
       "publishedAt": "2026-12-18T05:31:50.000Z"
-    },
-    {
-      "id": "github:google-gemini/demolab",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "google-gemini/demolab：Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "titleZh": "Google 官方开源 Gemini 演示案例的提示词与脚本",
-      "why": "谷歌公开了 Gemini 模型演示背后的技术细节、提示词技巧及脚本，方便开发者复现。",
-      "url": "https://github.com/google-gemini/demolab",
-      "link": "",
-      "metric": {
-        "stars": 740,
-        "total": 10917
-      },
-      "heat": 0.536,
-      "publishedAt": "2026-12-27T07:17:46.946Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -237,8 +220,25 @@
         "likes": 560,
         "trend": 476
       },
-      "heat": 0.535,
+      "heat": 0.537,
       "publishedAt": "2026-12-23T13:48:21.000Z"
+    },
+    {
+      "id": "github:google-gemini/demolab",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "google-gemini/demolab：Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "titleZh": "Google 官方开源 Gemini 演示案例的提示词与脚本",
+      "why": "谷歌公开了 Gemini 模型演示背后的技术细节、提示词技巧及脚本，方便开发者复现。",
+      "url": "https://github.com/google-gemini/demolab",
+      "link": "",
+      "metric": {
+        "stars": 740,
+        "total": 10923
+      },
+      "heat": 0.536,
+      "publishedAt": "2026-12-27T07:47:43.923Z"
     },
     {
       "id": "v2ex:1267866",
@@ -251,10 +251,26 @@
       "url": "https://www.v2ex.com/t/1267866",
       "link": "",
       "metric": {
-        "comments": 28
+        "comments": 29
       },
       "heat": 0.524,
       "publishedAt": "2026-12-26T14:23:20.000Z"
+    },
+    {
+      "id": "v2ex:1267906",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "国内 AI 近几个月好像发展比较缓慢",
+      "titleZh": "社区热议：国内 AI 大模型发展是否进入瓶颈期？",
+      "why": "网友探讨国内大模型在防蒸馏机制和算力限制下的发展现状。",
+      "url": "https://www.v2ex.com/t/1267906",
+      "link": "",
+      "metric": {
+        "comments": 29
+      },
+      "heat": 0.524,
+      "publishedAt": "2026-12-27T02:33:41.000Z"
     },
     {
       "id": "v2ex:1267759",
@@ -269,24 +285,8 @@
       "metric": {
         "comments": 43
       },
-      "heat": 0.524,
+      "heat": 0.512,
       "publishedAt": "2026-12-26T03:44:53.000Z"
-    },
-    {
-      "id": "v2ex:1267906",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "国内 AI 近几个月好像发展比较缓慢",
-      "titleZh": "社区热议：国内 AI 大模型发展是否进入瓶颈期？",
-      "why": "网友探讨国内大模型在防蒸馏机制和算力限制下的发展现状。",
-      "url": "https://www.v2ex.com/t/1267906",
-      "link": "",
-      "metric": {
-        "comments": 23
-      },
-      "heat": 0.463,
-      "publishedAt": "2026-12-27T02:33:41.000Z"
     },
     {
       "id": "hf:model:tencent/Hy4.1-flash",
@@ -299,10 +299,10 @@
       "url": "https://huggingface.co/tencent/Hy4.1-flash",
       "link": "",
       "metric": {
-        "likes": 428,
-        "trend": 361
+        "likes": 429,
+        "trend": 362
       },
-      "heat": 0.406,
+      "heat": 0.409,
       "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
@@ -316,10 +316,10 @@
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "link": "",
       "metric": {
-        "likes": 391,
-        "trend": 350
+        "likes": 392,
+        "trend": 351
       },
-      "heat": 0.394,
+      "heat": 0.396,
       "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
@@ -333,10 +333,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17465,
-        "trend": 341
+        "likes": 17471,
+        "trend": 343
       },
-      "heat": 0.384,
+      "heat": 0.387,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -350,10 +350,10 @@
       "url": "https://news.ycombinator.com/item?id=51063812",
       "link": "",
       "metric": {
-        "up": 175,
-        "comments": 238
+        "up": 178,
+        "comments": 243
       },
-      "heat": 0.377,
+      "heat": 0.379,
       "publishedAt": "2026-12-26T17:23:59.000Z"
     },
     {
@@ -368,10 +368,10 @@
       "link": "",
       "metric": {
         "stars": 512,
-        "total": 8254
+        "total": 8279
       },
       "heat": 0.371,
-      "publishedAt": "2026-12-27T07:17:46.946Z"
+      "publishedAt": "2026-12-27T07:47:43.923Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -385,7 +385,7 @@
       "link": "",
       "metric": {
         "likes": 1075,
-        "trend": 307
+        "trend": 306
       },
       "heat": 0.345,
       "publishedAt": "2026-12-14T20:22:01.000Z"
@@ -404,7 +404,7 @@
         "likes": 1103,
         "trend": 305
       },
-      "heat": 0.343,
+      "heat": 0.344,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -419,10 +419,10 @@
       "link": "",
       "metric": {
         "stars": 433,
-        "total": 62008
+        "total": 62019
       },
       "heat": 0.314,
-      "publishedAt": "2026-12-27T07:17:46.946Z"
+      "publishedAt": "2026-12-27T07:47:43.923Z"
     },
     {
       "id": "hn:51062008",
@@ -438,7 +438,7 @@
         "up": 254,
         "comments": 143
       },
-      "heat": 0.313,
+      "heat": 0.308,
       "publishedAt": "2026-12-26T15:20:23.000Z"
     },
     {
@@ -455,7 +455,7 @@
         "up": 230,
         "comments": 148
       },
-      "heat": 0.305,
+      "heat": 0.3,
       "publishedAt": "2026-12-26T15:29:30.000Z"
     },
     {
@@ -469,10 +469,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 384,
-        "trend": 249
+        "likes": 385,
+        "trend": 250
       },
-      "heat": 0.28,
+      "heat": 0.282,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -486,10 +486,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 314,
-        "trend": 193
+        "likes": 318,
+        "trend": 196
       },
-      "heat": 0.217,
+      "heat": 0.221,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -503,10 +503,10 @@
       "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
       "link": "",
       "metric": {
-        "likes": 465,
+        "likes": 466,
         "trend": 188
       },
-      "heat": 0.211,
+      "heat": 0.212,
       "publishedAt": "2026-12-19T02:54:32.000Z"
     },
     {
@@ -521,10 +521,10 @@
       "link": "",
       "metric": {
         "stars": 253,
-        "total": 11094
+        "total": 11104
       },
       "heat": 0.183,
-      "publishedAt": "2026-12-27T07:17:46.946Z"
+      "publishedAt": "2026-12-27T07:47:43.923Z"
     },
     {
       "id": "v2ex:1267822",
@@ -539,7 +539,7 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.171,
+      "heat": 0.167,
       "publishedAt": "2026-12-26T10:49:03.000Z"
     },
     {
@@ -553,10 +553,10 @@
       "url": "https://news.ycombinator.com/item?id=51060903",
       "link": "",
       "metric": {
-        "up": 54,
+        "up": 55,
         "comments": 105
       },
-      "heat": 0.153,
+      "heat": 0.151,
       "publishedAt": "2026-12-26T13:37:46.000Z"
     },
     {
@@ -570,8 +570,8 @@
       "url": "https://news.ycombinator.com/item?id=51068225",
       "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
       "metric": {
-        "up": 119,
-        "comments": 61
+        "up": 122,
+        "comments": 62
       },
       "heat": 0.14,
       "publishedAt": "2026-12-26T23:38:35.000Z"
@@ -588,10 +588,10 @@
       "link": "",
       "metric": {
         "stars": 183,
-        "total": 37926
+        "total": 37936
       },
       "heat": 0.133,
-      "publishedAt": "2026-12-27T07:17:46.946Z"
+      "publishedAt": "2026-12-27T07:47:43.923Z"
     },
     {
       "id": "github:agegr/pi-web",
@@ -605,10 +605,10 @@
       "link": "",
       "metric": {
         "stars": 157,
-        "total": 9386
+        "total": 9392
       },
       "heat": 0.114,
-      "publishedAt": "2026-12-27T07:17:46.946Z"
+      "publishedAt": "2026-12-27T07:47:43.923Z"
     },
     {
       "id": "hn:51060978",
@@ -624,24 +624,8 @@
         "up": 32,
         "comments": 69
       },
-      "heat": 0.098,
+      "heat": 0.097,
       "publishedAt": "2026-12-26T13:48:56.000Z"
-    },
-    {
-      "id": "v2ex:1267943",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "说说你现在用的 Claude 是怎么开通的",
-      "titleZh": "Claude 账号注册与支付的经验教训",
-      "why": "网友分享尝试多种途径开通 Claude 会员的血泪史，讨论账号封禁与支付难点。",
-      "url": "https://www.v2ex.com/t/1267943",
-      "link": "",
-      "metric": {
-        "comments": 5
-      },
-      "heat": 0.061,
-      "publishedAt": "2026-12-27T06:50:43.000Z"
     },
     {
       "id": "hn:51070257",
@@ -654,11 +638,44 @@
       "url": "https://news.ycombinator.com/item?id=51070257",
       "link": "https://osaidefense.org/",
       "metric": {
-        "up": 74,
-        "comments": 12
+        "up": 105,
+        "comments": 20
       },
-      "heat": 0.057,
+      "heat": 0.083,
       "publishedAt": "2026-12-27T04:16:32.000Z"
+    },
+    {
+      "id": "v2ex:1267943",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "说说你现在用的 Claude 是怎么开通的",
+      "titleZh": "Claude 账号注册与支付的经验教训",
+      "why": "网友分享尝试多种途径开通 Claude 会员的血泪史，讨论账号封禁与支付难点。",
+      "url": "https://www.v2ex.com/t/1267943",
+      "link": "",
+      "metric": {
+        "comments": 7
+      },
+      "heat": 0.083,
+      "publishedAt": "2026-12-27T06:50:43.000Z"
+    },
+    {
+      "id": "hn:51066065",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
+      "titleZh": "AI 带来的失业危机：忽视它是一种理性策略吗？",
+      "why": "用户讨论在 AI 导致大规模失业的背景下，社会是否应提前布局全民基本收入（UBI）。",
+      "url": "https://news.ycombinator.com/item?id=51066065",
+      "link": "",
+      "metric": {
+        "up": 31,
+        "comments": 46
+      },
+      "heat": 0.07,
+      "publishedAt": "2026-12-26T20:14:06.000Z"
     },
     {
       "id": "hn:51070318",
@@ -671,28 +688,11 @@
       "url": "https://news.ycombinator.com/item?id=51070318",
       "link": "https://jeremycai.com/writing/new-model-decay",
       "metric": {
-        "up": 36,
+        "up": 38,
         "comments": 30
       },
       "heat": 0.056,
       "publishedAt": "2026-12-27T04:25:33.000Z"
-    },
-    {
-      "id": "hn:51061116",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "If AI is so good, why is no one using it?",
-      "titleZh": "AI 真的有那么好用吗？为何大众普及度遇冷",
-      "why": "网友探讨 AI 虽技术强大，但在实际应用落地中仍面临使用门槛和需求错位的问题。",
-      "url": "https://news.ycombinator.com/item?id=51061116",
-      "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "metric": {
-        "up": 33,
-        "comments": 29
-      },
-      "heat": 0.053,
-      "publishedAt": "2026-12-26T14:04:26.000Z"
     }
   ],
   "homeCount": 5
