@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:17:45.058Z",
+  "updatedAt": "2026-12-27T21:47:41.905Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 27
+      "count": 26
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51072023",
       "link": "https://www.nippon.com/en/articles/-/58275",
       "metric": {
-        "up": 454,
-        "comments": 233
+        "up": 464,
+        "comments": 237
       },
       "heat": 1,
       "publishedAt": "2026-12-27T09:16:39.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1925,
-        "total": 126490
+        "total": 126517
       },
       "heat": 1,
-      "publishedAt": "2026-12-27T21:17:45.058Z"
+      "publishedAt": "2026-12-27T21:47:41.905Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1039,
-        "trend": 863
+        "likes": 1044,
+        "trend": 865
       },
       "heat": 1,
       "publishedAt": "2026-12-01T12:44:53.000Z"
@@ -81,28 +81,11 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2145,
-        "trend": 817
+        "likes": 2151,
+        "trend": 815
       },
-      "heat": 0.947,
+      "heat": 0.942,
       "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
-      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 2937,
-        "trend": 711
-      },
-      "heat": 0.824,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -116,10 +99,27 @@
       "link": "",
       "metric": {
         "stars": 1578,
-        "total": 20900
+        "total": 20916
       },
       "heat": 0.82,
-      "publishedAt": "2026-12-27T21:17:45.058Z"
+      "publishedAt": "2026-12-27T21:47:41.905Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
+      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 2940,
+        "trend": 709
+      },
+      "heat": 0.82,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "v2ex:1267759",
@@ -148,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=51073598",
       "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "metric": {
-        "up": 293,
-        "comments": 206
+        "up": 300,
+        "comments": 215
       },
-      "heat": 0.766,
+      "heat": 0.778,
       "publishedAt": "2026-12-27T13:29:24.000Z"
     },
     {
@@ -165,10 +165,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11945,
-        "trend": 610
+        "likes": 11949,
+        "trend": 613
       },
-      "heat": 0.707,
+      "heat": 0.709,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -182,10 +182,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5298,
-        "trend": 578
+        "likes": 5301,
+        "trend": 577
       },
-      "heat": 0.67,
+      "heat": 0.667,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -215,10 +215,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1205,
-        "trend": 521
+        "likes": 1206,
+        "trend": 519
       },
-      "heat": 0.604,
+      "heat": 0.6,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -232,10 +232,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 610,
-        "trend": 516
+        "likes": 614,
+        "trend": 519
       },
-      "heat": 0.598,
+      "heat": 0.6,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -249,10 +249,10 @@
       "url": "https://news.ycombinator.com/item?id=51074534",
       "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "metric": {
-        "up": 153,
-        "comments": 183
+        "up": 158,
+        "comments": 186
       },
-      "heat": 0.564,
+      "heat": 0.565,
       "publishedAt": "2026-12-27T15:01:07.000Z"
     },
     {
@@ -267,10 +267,10 @@
       "link": "",
       "metric": {
         "stars": 962,
-        "total": 87066
+        "total": 87079
       },
       "heat": 0.5,
-      "publishedAt": "2026-12-27T21:17:45.058Z"
+      "publishedAt": "2026-12-27T21:47:41.905Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -283,10 +283,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 543,
-        "trend": 399
+        "likes": 555,
+        "trend": 409
       },
-      "heat": 0.462,
+      "heat": 0.473,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -303,7 +303,7 @@
         "likes": 431,
         "trend": 380
       },
-      "heat": 0.44,
+      "heat": 0.439,
       "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
@@ -317,10 +317,10 @@
       "url": "https://huggingface.co/tencent/Hy4.1-flash",
       "link": "",
       "metric": {
-        "likes": 445,
+        "likes": 446,
         "trend": 370
       },
-      "heat": 0.429,
+      "heat": 0.428,
       "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
@@ -334,10 +334,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17582,
+        "likes": 17588,
         "trend": 350
       },
-      "heat": 0.406,
+      "heat": 0.405,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -352,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 770,
-        "total": 8853
+        "total": 8872
       },
       "heat": 0.4,
-      "publishedAt": "2026-12-27T21:17:45.058Z"
+      "publishedAt": "2026-12-27T21:47:41.905Z"
     },
     {
       "id": "github:sergebulaev/linkedin-skills",
@@ -369,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 679,
-        "total": 7937
+        "total": 7952
       },
       "heat": 0.353,
-      "publishedAt": "2026-12-27T21:17:45.058Z"
+      "publishedAt": "2026-12-27T21:47:41.905Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -385,10 +385,10 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 1124,
+        "likes": 1125,
         "trend": 291
       },
-      "heat": 0.337,
+      "heat": 0.336,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -402,10 +402,10 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 1090,
+        "likes": 1093,
         "trend": 278
       },
-      "heat": 0.322,
+      "heat": 0.321,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -419,7 +419,7 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 422,
+        "likes": 423,
         "trend": 274
       },
       "heat": 0.317,
@@ -436,10 +436,10 @@
       "url": "https://news.ycombinator.com/item?id=51068225",
       "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
       "metric": {
-        "up": 134,
+        "up": 135,
         "comments": 73
       },
-      "heat": 0.304,
+      "heat": 0.3,
       "publishedAt": "2026-12-26T23:38:35.000Z"
     },
     {
@@ -453,11 +453,28 @@
       "url": "https://news.ycombinator.com/item?id=51070459",
       "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "metric": {
-        "up": 132,
+        "up": 135,
         "comments": 66
       },
-      "heat": 0.287,
+      "heat": 0.285,
       "publishedAt": "2026-12-27T04:46:00.000Z"
+    },
+    {
+      "id": "hn:51077159",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Things AI won't do in 2027",
+      "titleZh": "AI 在 2027 年做不到的事",
+      "why": "针对 AI 发展上限的讨论引发热议，社区正探讨哪些人类特质仍无法被替代。",
+      "url": "https://news.ycombinator.com/item?id=51077159",
+      "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "metric": {
+        "up": 89,
+        "comments": 81
+      },
+      "heat": 0.268,
+      "publishedAt": "2026-12-27T19:18:59.000Z"
     },
     {
       "id": "github:google-gemini/demolab",
@@ -471,27 +488,10 @@
       "link": "",
       "metric": {
         "stars": 505,
-        "total": 11235
+        "total": 11244
       },
       "heat": 0.262,
-      "publishedAt": "2026-12-27T21:17:45.058Z"
-    },
-    {
-      "id": "hn:51077159",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Things AI won't do in 2027",
-      "titleZh": "AI 在 2027 年做不到的事",
-      "why": "针对 AI 发展上限的讨论引发热议，社区正探讨哪些人类特质仍无法被替代。",
-      "url": "https://news.ycombinator.com/item?id=51077159",
-      "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-      "metric": {
-        "up": 80,
-        "comments": 76
-      },
-      "heat": 0.252,
-      "publishedAt": "2026-12-27T19:18:59.000Z"
+      "publishedAt": "2026-12-27T21:47:41.905Z"
     },
     {
       "id": "v2ex:1267982",
@@ -536,10 +536,10 @@
       "url": "https://huggingface.co/facebook/ActionMeshV2",
       "link": "",
       "metric": {
-        "likes": 356,
-        "trend": 191
+        "likes": 359,
+        "trend": 192
       },
-      "heat": 0.221,
+      "heat": 0.222,
       "publishedAt": "2026-12-10T11:37:44.000Z"
     },
     {
@@ -556,7 +556,7 @@
         "up": 33,
         "comments": 73
       },
-      "heat": 0.195,
+      "heat": 0.191,
       "publishedAt": "2026-12-26T22:49:13.000Z"
     },
     {
@@ -587,10 +587,10 @@
       "link": "",
       "metric": {
         "stars": 249,
-        "total": 116220
+        "total": 116232
       },
       "heat": 0.129,
-      "publishedAt": "2026-12-27T21:17:45.058Z"
+      "publishedAt": "2026-12-27T21:47:41.905Z"
     },
     {
       "id": "hn:51070318",
@@ -606,7 +606,7 @@
         "up": 41,
         "comments": 37
       },
-      "heat": 0.125,
+      "heat": 0.123,
       "publishedAt": "2026-12-27T04:25:33.000Z"
     },
     {
@@ -621,10 +621,10 @@
       "link": "",
       "metric": {
         "stars": 227,
-        "total": 1083
+        "total": 1092
       },
       "heat": 0.118,
-      "publishedAt": "2026-12-27T21:17:45.058Z"
+      "publishedAt": "2026-12-27T21:47:41.905Z"
     },
     {
       "id": "github:nvidia/warp",
@@ -638,10 +638,10 @@
       "link": "",
       "metric": {
         "stars": 208,
-        "total": 8015
+        "total": 8027
       },
       "heat": 0.108,
-      "publishedAt": "2026-12-27T21:17:45.058Z"
+      "publishedAt": "2026-12-27T21:47:41.905Z"
     },
     {
       "id": "github:agegr/pi-web",
@@ -655,10 +655,10 @@
       "link": "",
       "metric": {
         "stars": 196,
-        "total": 9488
+        "total": 9493
       },
       "heat": 0.102,
-      "publishedAt": "2026-12-27T21:17:45.058Z"
+      "publishedAt": "2026-12-27T21:47:41.905Z"
     },
     {
       "id": "v2ex:1267987",
@@ -688,9 +688,9 @@
       "link": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
       "metric": {
         "up": 31,
-        "comments": 9
+        "comments": 14
       },
-      "heat": 0.053,
+      "heat": 0.063,
       "publishedAt": "2026-12-27T19:57:12.000Z"
     }
   ],
