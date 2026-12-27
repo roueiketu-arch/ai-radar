@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-26T23:47:43.242Z",
+  "updatedAt": "2026-12-27T00:17:54.174Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 13
+      "count": 14
     },
     "v2ex": {
       "ok": true,
-      "count": 30
+      "count": 29
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51062875",
       "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "metric": {
-        "up": 702,
-        "comments": 297
+        "up": 725,
+        "comments": 308
       },
       "heat": 1,
       "publishedAt": "2026-12-26T16:19:19.000Z"
@@ -47,11 +47,11 @@
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "link": "",
       "metric": {
-        "stars": 1377,
-        "total": 12844
+        "stars": 1380,
+        "total": 12873
       },
       "heat": 1,
-      "publishedAt": "2026-12-26T23:47:43.242Z"
+      "publishedAt": "2026-12-27T00:17:54.174Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -64,28 +64,11 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2028,
-        "trend": 942
+        "likes": 2033,
+        "trend": 941
       },
       "heat": 1,
       "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "github:thysrael/horizon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Thysrael/Horizon：📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "titleZh": "开源项目 Horizon：打造你的 AI 新闻雷达",
-      "why": "该工具能自动汇总资讯并生成中英文日报，因其实用性受到开发者关注。",
-      "url": "https://github.com/Thysrael/Horizon",
-      "link": "",
-      "metric": {
-        "stars": 1295,
-        "total": 19560
-      },
-      "heat": 0.94,
-      "publishedAt": "2026-12-26T23:47:43.242Z"
     },
     {
       "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
@@ -98,11 +81,28 @@
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "link": "",
       "metric": {
-        "stars": 1280,
-        "total": 172960
+        "stars": 1299,
+        "total": 172979
       },
-      "heat": 0.93,
-      "publishedAt": "2026-12-26T23:47:43.242Z"
+      "heat": 0.941,
+      "publishedAt": "2026-12-27T00:17:54.174Z"
+    },
+    {
+      "id": "github:thysrael/horizon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Thysrael/Horizon：📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "titleZh": "开源项目 Horizon：打造你的 AI 新闻雷达",
+      "why": "该工具能自动汇总资讯并生成中英文日报，因其实用性受到开发者关注。",
+      "url": "https://github.com/Thysrael/Horizon",
+      "link": "",
+      "metric": {
+        "stars": 1276,
+        "total": 19584
+      },
+      "heat": 0.925,
+      "publishedAt": "2026-12-27T00:17:54.174Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -115,10 +115,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2848,
-        "trend": 812
+        "likes": 2851,
+        "trend": 809
       },
-      "heat": 0.862,
+      "heat": 0.86,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 947,
+        "likes": 949,
         "trend": 807
       },
-      "heat": 0.857,
+      "heat": 0.858,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -151,7 +151,7 @@
       "metric": {
         "comments": 38
       },
-      "heat": 0.791,
+      "heat": 0.779,
       "publishedAt": "2026-12-26T03:44:53.000Z"
     },
     {
@@ -165,10 +165,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11835,
-        "trend": 654
+        "likes": 11840,
+        "trend": 657
       },
-      "heat": 0.694,
+      "heat": 0.698,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -182,11 +182,28 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5208,
-        "trend": 644
+        "likes": 5212,
+        "trend": 645
       },
-      "heat": 0.684,
+      "heat": 0.685,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "github:future-agi/future-agi",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "future-agi/future-agi：Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "titleZh": "开源平台 future-agi：一站式管理大模型应用评估与监测",
+      "why": "提供追踪、评估、模拟及护栏功能，旨在提升大模型与AI智能体应用的质量。",
+      "url": "https://github.com/future-agi/future-agi",
+      "link": "",
+      "metric": {
+        "stars": 906,
+        "total": 6473
+      },
+      "heat": 0.657,
+      "publishedAt": "2026-12-27T00:17:54.174Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -199,10 +216,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1145,
-        "trend": 607
+        "likes": 1149,
+        "trend": 609
       },
-      "heat": 0.644,
+      "heat": 0.647,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -218,7 +235,7 @@
       "metric": {
         "comments": 42
       },
-      "heat": 0.627,
+      "heat": 0.618,
       "publishedAt": "2026-12-25T00:54:57.000Z"
     },
     {
@@ -232,28 +249,11 @@
       "url": "https://github.com/google-gemini/demolab",
       "link": "",
       "metric": {
-        "stars": 736,
-        "total": 10765
+        "stars": 740,
+        "total": 10775
       },
-      "heat": 0.534,
-      "publishedAt": "2026-12-26T23:47:43.242Z"
-    },
-    {
-      "id": "github:future-agi/future-agi",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "future-agi/future-agi：Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-      "titleZh": "开源平台 future-agi：一站式管理大模型应用评估与监测",
-      "why": "提供追踪、评估、模拟及护栏功能，旨在提升大模型与AI智能体应用的质量。",
-      "url": "https://github.com/future-agi/future-agi",
-      "link": "",
-      "metric": {
-        "stars": 698,
-        "total": 6465
-      },
-      "heat": 0.507,
-      "publishedAt": "2026-12-26T23:47:43.242Z"
+      "heat": 0.536,
+      "publishedAt": "2026-12-27T00:17:54.174Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -266,10 +266,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 527,
-        "trend": 458
+        "likes": 531,
+        "trend": 459
       },
-      "heat": 0.486,
+      "heat": 0.488,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -283,10 +283,10 @@
       "url": "https://news.ycombinator.com/item?id=51058031",
       "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "metric": {
-        "up": 175,
-        "comments": 185
+        "up": 178,
+        "comments": 189
       },
-      "heat": 0.421,
+      "heat": 0.415,
       "publishedAt": "2026-12-26T06:21:09.000Z"
     },
     {
@@ -300,10 +300,10 @@
       "url": "https://news.ycombinator.com/item?id=51063812",
       "link": "",
       "metric": {
-        "up": 160,
-        "comments": 190
+        "up": 161,
+        "comments": 195
       },
-      "heat": 0.417,
+      "heat": 0.411,
       "publishedAt": "2026-12-26T17:23:59.000Z"
     },
     {
@@ -320,25 +320,8 @@
         "up": 246,
         "comments": 140
       },
-      "heat": 0.406,
+      "heat": 0.392,
       "publishedAt": "2026-12-26T15:20:23.000Z"
-    },
-    {
-      "id": "github:0x0funky/agent-sprite-forge",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "0x0funky/agent-sprite-forge：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "titleZh": "Agent-Sprite-Forge：利用AI Agent一键生成2D游戏素材",
-      "why": "开发者利用AI Agent能力，让用户通过简单的指令就能生成游戏角色、动作及地图。",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "link": "",
-      "metric": {
-        "stars": 519,
-        "total": 8016
-      },
-      "heat": 0.377,
-      "publishedAt": "2026-12-26T23:47:43.242Z"
     },
     {
       "id": "hf:model:tencent/Hy4.1-flash",
@@ -351,7 +334,7 @@
       "url": "https://huggingface.co/tencent/Hy4.1-flash",
       "link": "",
       "metric": {
-        "likes": 409,
+        "likes": 411,
         "trend": 352
       },
       "heat": 0.374,
@@ -368,11 +351,28 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17419,
-        "trend": 349
+        "likes": 17424,
+        "trend": 350
       },
-      "heat": 0.37,
+      "heat": 0.372,
       "publishedAt": "2026-07-23T07:55:24.000Z"
+    },
+    {
+      "id": "github:0x0funky/agent-sprite-forge",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "0x0funky/agent-sprite-forge：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "titleZh": "Agent-Sprite-Forge：利用AI Agent一键生成2D游戏素材",
+      "why": "开发者利用AI Agent能力，让用户通过简单的指令就能生成游戏角色、动作及地图。",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "link": "",
+      "metric": {
+        "stars": 512,
+        "total": 8029
+      },
+      "heat": 0.371,
+      "publishedAt": "2026-12-27T00:17:54.174Z"
     },
     {
       "id": "hn:51062125",
@@ -386,9 +386,9 @@
       "link": "https://github.com/CyberTofue/Superintelligence-1",
       "metric": {
         "up": 216,
-        "comments": 129
+        "comments": 134
       },
-      "heat": 0.366,
+      "heat": 0.361,
       "publishedAt": "2026-12-26T15:29:30.000Z"
     },
     {
@@ -402,10 +402,10 @@
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "link": "",
       "metric": {
-        "likes": 354,
-        "trend": 326
+        "likes": 359,
+        "trend": 328
       },
-      "heat": 0.346,
+      "heat": 0.349,
       "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
@@ -419,10 +419,10 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 1060,
-        "trend": 320
+        "likes": 1062,
+        "trend": 318
       },
-      "heat": 0.34,
+      "heat": 0.338,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -437,9 +437,9 @@
       "link": "",
       "metric": {
         "likes": 1079,
-        "trend": 302
+        "trend": 299
       },
-      "heat": 0.321,
+      "heat": 0.318,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -453,11 +453,11 @@
       "url": "https://github.com/alibaba/open-code-review",
       "link": "",
       "metric": {
-        "stars": 437,
-        "total": 61875
+        "stars": 433,
+        "total": 61881
       },
-      "heat": 0.317,
-      "publishedAt": "2026-12-26T23:47:43.242Z"
+      "heat": 0.314,
+      "publishedAt": "2026-12-27T00:17:54.174Z"
     },
     {
       "id": "hn:51055600",
@@ -470,11 +470,28 @@
       "url": "https://news.ycombinator.com/item?id=51055600",
       "link": "https://ytimesy.com/blog/bash-only",
       "metric": {
-        "up": 113,
+        "up": 114,
         "comments": 114
       },
-      "heat": 0.263,
+      "heat": 0.255,
       "publishedAt": "2026-12-26T00:25:10.000Z"
+    },
+    {
+      "id": "hf:model:neuphonic/neutts-mini-1",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "neuphonic/neutts-mini-1（text-to-speech）",
+      "titleZh": "语音合成模型 neutts-mini-1",
+      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "link": "",
+      "metric": {
+        "likes": 355,
+        "trend": 237
+      },
+      "heat": 0.252,
+      "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
       "id": "v2ex:1267815",
@@ -489,25 +506,8 @@
       "metric": {
         "comments": 17
       },
-      "heat": 0.254,
+      "heat": 0.25,
       "publishedAt": "2026-12-26T09:58:03.000Z"
-    },
-    {
-      "id": "hf:model:neuphonic/neutts-mini-1",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "neuphonic/neutts-mini-1（text-to-speech）",
-      "titleZh": "语音合成模型 neutts-mini-1",
-      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
-      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-      "link": "",
-      "metric": {
-        "likes": 349,
-        "trend": 237
-      },
-      "heat": 0.252,
-      "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
       "id": "hn:51056347",
@@ -523,7 +523,7 @@
         "up": 91,
         "comments": 105
       },
-      "heat": 0.232,
+      "heat": 0.224,
       "publishedAt": "2026-12-26T01:55:21.000Z"
     },
     {
@@ -537,10 +537,10 @@
       "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
       "link": "",
       "metric": {
-        "likes": 448,
-        "trend": 209
+        "likes": 452,
+        "trend": 207
       },
-      "heat": 0.222,
+      "heat": 0.22,
       "publishedAt": "2026-12-19T02:54:32.000Z"
     },
     {
@@ -554,11 +554,28 @@
       "url": "https://news.ycombinator.com/item?id=51060903",
       "link": "",
       "metric": {
-        "up": 53,
+        "up": 54,
         "comments": 102
       },
-      "heat": 0.198,
+      "heat": 0.192,
       "publishedAt": "2026-12-26T13:37:46.000Z"
+    },
+    {
+      "id": "hf:model:facebook/ActionMeshV2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "facebook/ActionMeshV2（image-to-3d）",
+      "titleZh": "Meta 开源 ActionMeshV2：高性能图像转 3D 模型",
+      "why": "该模型因其出色的图像转 3D 生成能力在社区获得大量点赞和下载。",
+      "url": "https://huggingface.co/facebook/ActionMeshV2",
+      "link": "",
+      "metric": {
+        "likes": 325,
+        "trend": 181
+      },
+      "heat": 0.192,
+      "publishedAt": "2026-12-10T11:37:44.000Z"
     },
     {
       "id": "v2ex:1267822",
@@ -573,25 +590,8 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.194,
-      "publishedAt": "2026-12-26T10:49:03.000Z"
-    },
-    {
-      "id": "hf:model:facebook/ActionMeshV2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "facebook/ActionMeshV2（image-to-3d）",
-      "titleZh": "Meta 开源 ActionMeshV2：高性能图像转 3D 模型",
-      "why": "该模型因其出色的图像转 3D 生成能力在社区获得大量点赞和下载。",
-      "url": "https://huggingface.co/facebook/ActionMeshV2",
-      "link": "",
-      "metric": {
-        "likes": 322,
-        "trend": 180
-      },
       "heat": 0.191,
-      "publishedAt": "2026-12-10T11:37:44.000Z"
+      "publishedAt": "2026-12-26T10:49:03.000Z"
     },
     {
       "id": "github:anthropics/claude-code-action",
@@ -604,11 +604,11 @@
       "url": "https://github.com/anthropics/claude-code-action",
       "link": "",
       "metric": {
-        "stars": 251,
-        "total": 11010
+        "stars": 253,
+        "total": 11014
       },
-      "heat": 0.182,
-      "publishedAt": "2026-12-26T23:47:43.242Z"
+      "heat": 0.183,
+      "publishedAt": "2026-12-27T00:17:54.174Z"
     },
     {
       "id": "v2ex:1267458",
@@ -623,7 +623,7 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.179,
+      "heat": 0.176,
       "publishedAt": "2026-12-25T01:32:09.000Z"
     },
     {
@@ -637,28 +637,11 @@
       "url": "https://github.com/meta/astryx",
       "link": "",
       "metric": {
-        "stars": 230,
-        "total": 37827
+        "stars": 183,
+        "total": 37830
       },
-      "heat": 0.167,
-      "publishedAt": "2026-12-26T23:47:43.242Z"
-    },
-    {
-      "id": "github:sergebulaev/linkedin-skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "sergebulaev/linkedin-skills：Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "titleZh": "LinkedIn 自动化工具集：通过 Claude 终端实现高效职场社交",
-      "why": "基于 Claude Code 提供的脚本，能在终端完成 LinkedIn 动态发布和评论互动。",
-      "url": "https://github.com/sergebulaev/linkedin-skills",
-      "link": "",
-      "metric": {
-        "stars": 214,
-        "total": 7255
-      },
-      "heat": 0.155,
-      "publishedAt": "2026-12-26T23:47:43.242Z"
+      "heat": 0.133,
+      "publishedAt": "2026-12-27T00:17:54.174Z"
     },
     {
       "id": "v2ex:1267735",
@@ -673,7 +656,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.134,
+      "heat": 0.132,
       "publishedAt": "2026-12-26T01:41:30.000Z"
     },
     {
@@ -690,8 +673,25 @@
         "up": 32,
         "comments": 66
       },
-      "heat": 0.127,
+      "heat": 0.122,
       "publishedAt": "2026-12-26T13:48:56.000Z"
+    },
+    {
+      "id": "github:agegr/pi-web",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "agegr/pi-web：Web UI for the pi coding agent",
+      "titleZh": "pi-web：为 pi 编程智能体提供的 Web 操作界面",
+      "why": "通过可视化网页界面，更方便地与 pi 编程智能体进行交互。",
+      "url": "https://github.com/agegr/pi-web",
+      "link": "",
+      "metric": {
+        "stars": 157,
+        "total": 9297
+      },
+      "heat": 0.114,
+      "publishedAt": "2026-12-27T00:17:54.174Z"
     }
   ],
   "homeCount": 5
