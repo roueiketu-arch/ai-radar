@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:17:45.208Z",
+  "updatedAt": "2026-12-27T19:47:45.566Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "github": {
       "ok": true,
-      "count": 10
+      "count": 11
     },
     "hf": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51072023",
       "link": "https://www.nippon.com/en/articles/-/58275",
       "metric": {
-        "up": 415,
-        "comments": 225
+        "up": 424,
+        "comments": 226
       },
       "heat": 1,
       "publishedAt": "2026-12-27T09:16:39.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1925,
-        "total": 126395
+        "total": 126425
       },
       "heat": 1,
-      "publishedAt": "2026-12-27T19:17:45.208Z"
+      "publishedAt": "2026-12-27T19:47:45.566Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -64,7 +64,7 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1025,
+        "likes": 1027,
         "trend": 857
       },
       "heat": 1,
@@ -81,10 +81,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2133,
-        "trend": 826
+        "likes": 2135,
+        "trend": 824
       },
-      "heat": 0.964,
+      "heat": 0.961,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2916,
-        "trend": 721
+        "likes": 2919,
+        "trend": 717
       },
-      "heat": 0.841,
+      "heat": 0.837,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 1578,
-        "total": 20810
+        "total": 20834
       },
       "heat": 0.82,
-      "publishedAt": "2026-12-27T19:17:45.208Z"
+      "publishedAt": "2026-12-27T19:47:45.566Z"
     },
     {
       "id": "v2ex:1267759",
@@ -148,28 +148,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11931,
-        "trend": 616
+        "likes": 11934,
+        "trend": 611
       },
-      "heat": 0.719,
+      "heat": 0.713,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
-      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 5285,
-        "trend": 582
-      },
-      "heat": 0.679,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hn:51073598",
@@ -182,11 +165,28 @@
       "url": "https://news.ycombinator.com/item?id=51073598",
       "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "metric": {
-        "up": 236,
-        "comments": 167
+        "up": 251,
+        "comments": 173
       },
-      "heat": 0.659,
+      "heat": 0.682,
       "publishedAt": "2026-12-27T13:29:24.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "DeepSeek-V4.1-Flash-1214 多模态模型发布",
+      "why": "DeepSeek发布的高性能多模态模型，在Hugging Face上热度极高。",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 5287,
+        "trend": 580
+      },
+      "heat": 0.677,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "v2ex:1267943",
@@ -215,10 +215,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1196,
-        "trend": 536
+        "likes": 1198,
+        "trend": 531
       },
-      "heat": 0.625,
+      "heat": 0.62,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -232,10 +232,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 599,
-        "trend": 511
+        "likes": 601,
+        "trend": 513
       },
-      "heat": 0.596,
+      "heat": 0.599,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -249,10 +249,10 @@
       "url": "https://news.ycombinator.com/item?id=51074534",
       "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "metric": {
-        "up": 133,
-        "comments": 151
+        "up": 136,
+        "comments": 157
       },
-      "heat": 0.503,
+      "heat": 0.514,
       "publishedAt": "2026-12-27T15:01:07.000Z"
     },
     {
@@ -267,10 +267,10 @@
       "link": "",
       "metric": {
         "stars": 962,
-        "total": 87023
+        "total": 87032
       },
       "heat": 0.5,
-      "publishedAt": "2026-12-27T19:17:45.208Z"
+      "publishedAt": "2026-12-27T19:47:45.566Z"
     },
     {
       "id": "hf:model:inclusionAI/Ling-3.3-flash",
@@ -300,10 +300,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 503,
-        "trend": 367
+        "likes": 509,
+        "trend": 372
       },
-      "heat": 0.428,
+      "heat": 0.434,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -334,7 +334,7 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17559,
+        "likes": 17563,
         "trend": 351
       },
       "heat": 0.41,
@@ -352,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 770,
-        "total": 8816
+        "total": 8824
       },
       "heat": 0.4,
-      "publishedAt": "2026-12-27T19:17:45.208Z"
+      "publishedAt": "2026-12-27T19:47:45.566Z"
     },
     {
       "id": "github:sergebulaev/linkedin-skills",
@@ -369,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 679,
-        "total": 7876
+        "total": 7888
       },
       "heat": 0.353,
-      "publishedAt": "2026-12-27T19:17:45.208Z"
+      "publishedAt": "2026-12-27T19:47:45.566Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -385,7 +385,7 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 1116,
+        "likes": 1118,
         "trend": 290
       },
       "heat": 0.338,
@@ -402,10 +402,10 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 1081,
-        "trend": 281
+        "likes": 1082,
+        "trend": 282
       },
-      "heat": 0.328,
+      "heat": 0.329,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -422,7 +422,7 @@
         "up": 134,
         "comments": 73
       },
-      "heat": 0.324,
+      "heat": 0.32,
       "publishedAt": "2026-12-26T23:38:35.000Z"
     },
     {
@@ -436,10 +436,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 410,
-        "trend": 269
+        "likes": 412,
+        "trend": 271
       },
-      "heat": 0.314,
+      "heat": 0.316,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -453,10 +453,10 @@
       "url": "https://news.ycombinator.com/item?id=51070459",
       "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "metric": {
-        "up": 125,
-        "comments": 62
+        "up": 126,
+        "comments": 64
       },
-      "heat": 0.288,
+      "heat": 0.29,
       "publishedAt": "2026-12-27T04:46:00.000Z"
     },
     {
@@ -471,10 +471,10 @@
       "link": "",
       "metric": {
         "stars": 505,
-        "total": 11202
+        "total": 11210
       },
       "heat": 0.262,
-      "publishedAt": "2026-12-27T19:17:45.208Z"
+      "publishedAt": "2026-12-27T19:47:45.566Z"
     },
     {
       "id": "v2ex:1267982",
@@ -519,7 +519,7 @@
       "url": "https://huggingface.co/facebook/ActionMeshV2",
       "link": "",
       "metric": {
-        "likes": 348,
+        "likes": 349,
         "trend": 191
       },
       "heat": 0.223,
@@ -539,7 +539,7 @@
         "up": 32,
         "comments": 72
       },
-      "heat": 0.203,
+      "heat": 0.201,
       "publishedAt": "2026-12-26T22:49:13.000Z"
     },
     {
@@ -572,7 +572,7 @@
         "up": 36,
         "comments": 55
       },
-      "heat": 0.169,
+      "heat": 0.167,
       "publishedAt": "2026-12-26T20:14:06.000Z"
     },
     {
@@ -587,10 +587,10 @@
       "link": "",
       "metric": {
         "stars": 249,
-        "total": 116169
+        "total": 116183
       },
       "heat": 0.129,
-      "publishedAt": "2026-12-27T19:17:45.208Z"
+      "publishedAt": "2026-12-27T19:47:45.566Z"
     },
     {
       "id": "hn:51070318",
@@ -606,7 +606,7 @@
         "up": 41,
         "comments": 35
       },
-      "heat": 0.128,
+      "heat": 0.127,
       "publishedAt": "2026-12-27T04:25:33.000Z"
     },
     {
@@ -621,10 +621,10 @@
       "link": "",
       "metric": {
         "stars": 227,
-        "total": 1040
+        "total": 1051
       },
       "heat": 0.118,
-      "publishedAt": "2026-12-27T19:17:45.208Z"
+      "publishedAt": "2026-12-27T19:47:45.566Z"
     },
     {
       "id": "github:nvidia/warp",
@@ -638,10 +638,27 @@
       "link": "",
       "metric": {
         "stars": 208,
-        "total": 7976
+        "total": 7985
       },
       "heat": 0.108,
-      "publishedAt": "2026-12-27T19:17:45.208Z"
+      "publishedAt": "2026-12-27T19:47:45.566Z"
+    },
+    {
+      "id": "github:agegr/pi-web",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "agegr/pi-web：Web UI for the pi coding agent",
+      "titleZh": "pi-web：为 pi 编程智能体提供的 Web 操作界面",
+      "why": "通过可视化网页界面，更方便地与 pi 编程智能体进行交互。",
+      "url": "https://github.com/agegr/pi-web",
+      "link": "",
+      "metric": {
+        "stars": 196,
+        "total": 9477
+      },
+      "heat": 0.102,
+      "publishedAt": "2026-12-27T19:47:45.566Z"
     },
     {
       "id": "v2ex:1267987",
@@ -674,22 +691,6 @@
       },
       "heat": 0.054,
       "publishedAt": "2026-12-27T04:02:06.000Z"
-    },
-    {
-      "id": "v2ex:1267840",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT 用的人一多就蠢完了",
-      "titleZh": "用户吐槽 ChatGPT 在高峰期表现变“蠢”",
-      "why": "网友反映近期大模型在处理复杂任务时出现漏写需求、逻辑混乱等智力下降现象。",
-      "url": "https://www.v2ex.com/t/1267840",
-      "link": "",
-      "metric": {
-        "comments": 3
-      },
-      "heat": 0.054,
-      "publishedAt": "2026-12-26T12:11:22.000Z"
     }
   ],
   "homeCount": 5
