@@ -1,0 +1,67 @@
+{
+  "generatedAt": "2026-12-27T16:17:48.157Z",
+  "rangeStart": "2026-12-20T16:00:00.000Z",
+  "rangeEnd": "2026-12-27T16:00:00.000Z",
+  "total": 28,
+  "intro": "本周AI领域竞争激烈，OpenAI与Anthropic相继发布旗舰模型，标志着长时代理与专业推理能力进入新阶段。同时，行业对AI安全、智能体自主行为及其数据产权的监管愈发严苛。",
+  "model": "gemini-3.1-flash-lite",
+  "items": [
+    {
+      "id": "claude-release-notes:December 21, 2026:cebe5a5f8d9e",
+      "title": "Anthropic发布Claude Opus 5.6",
+      "summary": "Anthropic推出了专注于长时代理编码与知识工作的Claude Opus 5.6模型。输入价格为4美元/百万token，输出价格为20美元/百万token。现已通过Claude API、AWS Claude Platform及Google Cloud平台提供服务。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "vendor": "Anthropic",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "why": "Anthropic发布Claude Opus 5.6，聚焦长时代理与编码，是开发者构建复杂AI应用的核心模型。"
+    },
+    {
+      "id": "openai-news:aeb6ccc70b9b",
+      "title": "OpenAI推出GPT-6.3 Astra及金融服务版ChatGPT更新",
+      "summary": "OpenAI发布了GPT-6.3 Astra模型，在金融推理、判断力及搜索能力上显著提升。该模型在内部投行任务评估中表现优于Claude Fable 5.2且成本更低。同时更新了金融服务版ChatGPT，新增了公司筛选工具，并整合了LSEG共识估算与Grata Intelligence私有公司数据，旨在帮助金融专业人士更高效地进行深度分析。",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "vendor": "OpenAI",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "why": "GPT-6.3 Astra在金融推理上表现优异，且成本更低，对垂类应用开发者具有极高性价比参考价值。"
+    },
+    {
+      "id": "openai-news:6c6bf9729b70",
+      "title": "OpenAI 推出 Voyager 项目与首款模型 GPT-Ada",
+      "summary": "OpenAI 推出了名为 Voyager 的新项目，旨在为企业和研究人员提供先进的 AI 能力以解决复杂问题。该项目推出的首款模型 GPT-Ada 在芯片设计、代码优化和游戏开发等任务中展现出了极高的速度和推理能力。目前该项目面向合作伙伴和研究机构开放申请。",
+      "url": "https://openai.com/index/voyager",
+      "vendor": "OpenAI",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "why": "Voyager项目及GPT-Ada模型展现了在芯片设计与代码优化领域的极速推理潜力，预示生产力提效新路径。"
+    },
+    {
+      "id": "claude-release-notes:December 22, 2026:4829bafbad94",
+      "title": "Claude API 推出 Resumable Messages 测试版",
+      "summary": "Anthropic 推出 Resumable Messages 功能，允许 Claude 在中断处恢复生成。当响应因 max_tokens、服务器超时或暂停触发停止时，API 将返回一个恢复令牌。客户端可使用该令牌并附带完整块，使模型从停止位置继续输出，旨在提升长文本生成的连续性。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "importance": 4,
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "why": "Claude API引入断点续传功能，大幅提升了长文本生成任务的稳定性和用户体验。"
+    },
+    {
+      "id": "hn:50984048",
+      "title": "Anthropic禁止使用Claude数据训练新AI模型",
+      "summary": "Anthropic发布新规定，明确禁止利用Claude生成的输出内容来预训练其他AI模型。该举措旨在保护其模型产出的知识产权，并规范开发者对其API的使用行为，防止未经授权的模型蒸馏与训练。",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "vendor": "Anthropic",
+      "category": "statement",
+      "importance": 3,
+      "publishedAt": "2026-12-21T01:30:52.000Z",
+      "why": "Anthropic禁止利用Claude输出训练模型，为开发者使用模型产出数据设定了明确的红线。"
+    }
+  ],
+  "issue": 4,
+  "week": "2026-12-21"
+}

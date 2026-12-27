@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T03:47:51.891Z",
-  "rangeStart": "2026-12-20T03:47:46.414Z",
-  "rangeEnd": "2026-12-27T03:47:46.414Z",
-  "total": 27,
-  "intro": "本周AI领域爆发，OpenAI与Anthropic展开激烈的模型迭代竞赛。OpenAI发布GPT-6.3 Astra及Voyager系列，深耕金融、安全与复杂工程任务；Anthropic则推出Claude 5.6系列，强化了长时代理能力与API生态工具，行业竞争格局进一步加剧。",
+  "generatedAt": "2026-12-27T16:17:46.567Z",
+  "rangeStart": "2026-12-20T16:17:42.280Z",
+  "rangeEnd": "2026-12-27T16:17:42.280Z",
+  "total": 28,
+  "intro": "本周AI行业全面爆发，OpenAI与Anthropic展开巅峰对决：OpenAI发布GPT-6.3 Astra及多功能Voyager项目，Anthropic则通过Claude 5.6系列全面强化编码与长时代理能力，整体迈向高度自主化的智能体时代。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,7 +15,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-21T12:00:00.000Z",
-      "why": "Claude Opus 5.6作为旗舰模型，其长时代理编码与知识工作能力是开发者关注核心。"
+      "why": "Claude Opus 5.6正式发布，进一步巩固了其在长时代理与复杂编码任务中的行业地位。"
     },
     {
       "id": "openai-news:aeb6ccc70b9b",
@@ -26,7 +26,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-22T19:00:00.000Z",
-      "why": "GPT-6.3 Astra在金融推理与搜索表现上优于Claude，是金融垂直领域落地的关键参考。"
+      "why": "GPT-6.3 Astra在金融推理与搜索能力上实现突破，显著增强了企业级分析工具的可用性。"
     },
     {
       "id": "openai-news:6c6bf9729b70",
@@ -37,7 +37,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-21T14:00:00.000Z",
-      "why": "GPT-Ada作为Voyager项目首款模型，在代码优化与高难度推理任务中展现了极高效率。"
+      "why": "Voyager项目与GPT-Ada开启了AI辅助芯片与复杂工程设计的新路径，应用潜力巨大。"
     },
     {
       "id": "claude-release-notes:December 22, 2026:4829bafbad94",
@@ -48,18 +48,18 @@
       "category": "feature",
       "importance": 4,
       "publishedAt": "2026-12-22T12:00:00.000Z",
-      "why": "Resumable Messages功能解决了长文本生成中断的痛点，显著优化了API调用体验。"
+      "why": "Resumable Messages功能解决了长文本生成中断痛点，显著提升了大规模API调用的稳定性。"
     },
     {
-      "id": "openai-news:996a2b0ffaad",
-      "title": "OpenAI发布GPT-6.2 Cyber及Cyber-critical模型",
-      "summary": "OpenAI推出专注于网络安全研究的模型GPT-6.2 Cyber，支持漏洞挖掘、二进制逆向及补丁生成。同时，面向Daybreak Red用户开放GPT-6.3 Astra。这些模型在ExploitBench Plus基准测试中表现出色，具备识别并直接修复软件或固件二进制漏洞的能力，且大幅降低了人工辅助需求。",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "vendor": "OpenAI",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "why": "GPT-6.2 Cyber专注于漏洞挖掘与修复，为网络安全领域提供了更强的自动化工具支持。"
+      "id": "claude-code-releases:a89e74b18c04",
+      "title": "Claude Code v2.1.354 发布：引入 5.6 系列模型",
+      "summary": "Claude Code v2.1.354 正式发布，新增支持 Claude Opus 5.6 和 Claude Sonnet 5.6 模型，均提供 100 万 token 上下文。新版本支持本地文件与连接器间的传输功能，并新增快捷键 Shift+Up/Down 用于调整任务努力程度（Effort）。企业版需由管理员启用新模型，部分云端环境的默认模型已更新。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "importance": 3,
+      "publishedAt": "2026-12-21T19:35:06.000Z",
+      "why": "Claude Code支持新模型与快捷调节任务难度，极大优化了开发者使用AI编写代码的体验。"
     }
   ]
 }
