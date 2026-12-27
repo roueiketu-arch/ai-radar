@@ -1,10 +1,16 @@
 {
-  "updatedAt": "2026-12-27T11:17:54.416Z",
+  "updatedAt": "2026-12-27T11:47:43.610Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
       "page": "https://status.claude.com",
       "items": [
+        {
+          "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+          "url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+          "publishedAt": "2026-12-27T11:37:41.000Z",
+          "resolved": false
+        },
         {
           "title": "Some users unable to sign in with Apple on the Claude iOS app",
           "url": "https://status.claude.com/incidents/km1ylh66ddcx",
@@ -49,14 +55,14 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-27T11:17:54.416Z"
+      "fetchedAt": "2026-12-27T11:47:43.610Z"
     },
     "Google": {
       "name": "Google（Gemini）",
       "page": "https://aistudio.google.com/status",
       "items": [],
       "filtered": true,
-      "fetchedAt": "2026-12-27T11:17:54.416Z"
+      "fetchedAt": "2026-12-27T11:47:43.610Z"
     },
     "OpenAI": {
       "name": "OpenAI 状态页",
@@ -208,7 +214,7 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2026-12-27T11:17:54.416Z"
+      "fetchedAt": "2026-12-27T11:47:43.610Z"
     }
   }
 }

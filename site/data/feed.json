@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "status:6c187c91d47d",
+      "source": "status-claude",
+      "sourceName": "Claude 状态页",
+      "vendor": "Anthropic",
+      "category": "status",
+      "title": "Claude Code 与 Claude Cowork 服务故障",
+      "summary": "部分网页版 Claude Code 及 Claude Cowork 会话出现无响应情况。该故障处于处理中状态，可能影响相关工具的正常使用。建议用户关注官方状态页以获取最新的恢复进度更新。",
+      "originalTitle": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+      "url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+      "publishedAt": "2026-12-27T11:37:41.000Z",
+      "importance": 2,
+      "community": false
+    },
+    {
       "id": "openrouter:moonshotai/kimi-k3.2-flash",
       "source": "openrouter",
       "sourceName": "OpenRouter 模型列表",
@@ -5194,9 +5208,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-25T14:47:42.868Z",
+  "updatedAt": "2026-12-27T11:47:43.610Z",
   "schema": 2,
   "since": "2026-10-27T16:00:00.000Z",
   "days": 60,
-  "total": 1076
+  "total": 1077
 }
