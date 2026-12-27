@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:47:41.127Z",
+  "updatedAt": "2026-12-27T17:17:47.352Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 26
+      "count": 27
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51063812",
       "link": "",
       "metric": {
-        "up": 202,
-        "comments": 321
+        "up": 203,
+        "comments": 327
       },
       "heat": 1,
       "publishedAt": "2026-12-26T17:23:59.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1925,
-        "total": 126239
+        "total": 126276
       },
       "heat": 1,
-      "publishedAt": "2026-12-27T16:47:41.127Z"
+      "publishedAt": "2026-12-27T17:17:47.352Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1011,
-        "trend": 845
+        "likes": 1015,
+        "trend": 849
       },
       "heat": 1,
       "publishedAt": "2026-12-01T12:44:53.000Z"
@@ -82,27 +82,10 @@
       "link": "",
       "metric": {
         "likes": 2122,
-        "trend": 841
+        "trend": 838
       },
-      "heat": 0.995,
+      "heat": 0.987,
       "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
-      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 2908,
-        "trend": 734
-      },
-      "heat": 0.869,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hn:51072023",
@@ -115,11 +98,28 @@
       "url": "https://news.ycombinator.com/item?id=51072023",
       "link": "https://www.nippon.com/en/articles/-/58275",
       "metric": {
-        "up": 330,
-        "comments": 197
+        "up": 347,
+        "comments": 203
       },
-      "heat": 0.858,
+      "heat": 0.879,
       "publishedAt": "2026-12-27T09:16:39.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
+      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 2909,
+        "trend": 730
+      },
+      "heat": 0.86,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 1578,
-        "total": 20666
+        "total": 20700
       },
       "heat": 0.82,
-      "publishedAt": "2026-12-27T16:47:41.127Z"
+      "publishedAt": "2026-12-27T17:17:47.352Z"
     },
     {
       "id": "v2ex:1267759",
@@ -165,10 +165,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11919,
-        "trend": 617
+        "likes": 11921,
+        "trend": 616
       },
-      "heat": 0.73,
+      "heat": 0.726,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -183,27 +183,10 @@
       "link": "",
       "metric": {
         "likes": 5278,
-        "trend": 593
+        "trend": 588
       },
-      "heat": 0.702,
+      "heat": 0.693,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA发布Nemotron-Labs-Cascade-3-30B-A3B模…",
-      "why": "NVIDIA推出的最新模型在Hugging Face上热度迅速攀升，引发社区关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 1192,
-        "trend": 560
-      },
-      "heat": 0.663,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "v2ex:1267943",
@@ -222,6 +205,23 @@
       "publishedAt": "2026-12-27T06:50:43.000Z"
     },
     {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA发布Nemotron-Labs-Cascade-3-30B-A3B模…",
+      "why": "NVIDIA推出的最新模型在Hugging Face上热度迅速攀升，引发社区关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 1193,
+        "trend": 550
+      },
+      "heat": 0.648,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
       "id": "hf:model:FermionResearch/Neutrino-2",
       "src": "hf",
       "source": "Hugging Face",
@@ -232,10 +232,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 590,
-        "trend": 504
+        "likes": 595,
+        "trend": 508
       },
-      "heat": 0.596,
+      "heat": 0.598,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -250,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 962,
-        "total": 86943
+        "total": 86962
       },
       "heat": 0.5,
-      "publishedAt": "2026-12-27T16:47:41.127Z"
+      "publishedAt": "2026-12-27T17:17:47.352Z"
     },
     {
       "id": "hf:model:inclusionAI/Ling-3.3-flash",
@@ -266,10 +266,10 @@
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "link": "",
       "metric": {
-        "likes": 411,
-        "trend": 369
+        "likes": 412,
+        "trend": 370
       },
-      "heat": 0.437,
+      "heat": 0.436,
       "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
@@ -286,7 +286,7 @@
         "likes": 433,
         "trend": 365
       },
-      "heat": 0.432,
+      "heat": 0.43,
       "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
@@ -300,10 +300,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17543,
-        "trend": 347
+        "likes": 17550,
+        "trend": 350
       },
-      "heat": 0.411,
+      "heat": 0.412,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -318,10 +318,10 @@
       "link": "",
       "metric": {
         "stars": 770,
-        "total": 8727
+        "total": 8751
       },
       "heat": 0.4,
-      "publishedAt": "2026-12-27T16:47:41.127Z"
+      "publishedAt": "2026-12-27T17:17:47.352Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -334,11 +334,28 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 447,
-        "trend": 319
+        "likes": 458,
+        "trend": 328
       },
-      "heat": 0.378,
+      "heat": 0.386,
       "publishedAt": "2026-12-17T03:48:21.000Z"
+    },
+    {
+      "id": "hn:51074534",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "titleZh": "谷歌为Gemini模型推出密码分析安全保障",
+      "why": "谷歌正加强Gemini在抗密码分析方面的安全性，以防范潜在的安全威胁。",
+      "url": "https://news.ycombinator.com/item?id=51074534",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "metric": {
+        "up": 95,
+        "comments": 116
+      },
+      "heat": 0.382,
+      "publishedAt": "2026-12-27T15:01:07.000Z"
     },
     {
       "id": "github:sergebulaev/linkedin-skills",
@@ -352,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 679,
-        "total": 7782
+        "total": 7811
       },
       "heat": 0.353,
-      "publishedAt": "2026-12-27T16:47:41.127Z"
+      "publishedAt": "2026-12-27T17:17:47.352Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -368,11 +385,28 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 1110,
-        "trend": 293
+        "likes": 1111,
+        "trend": 292
       },
-      "heat": 0.347,
+      "heat": 0.344,
       "publishedAt": "2026-12-16T02:51:33.000Z"
+    },
+    {
+      "id": "hn:51073598",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "titleZh": "Nvidia AI芯片制造消耗全球6-9%的EUV光刻产能",
+      "why": "数据显示Nvidia对先进制程设备需求激增，AI芯片产能占比大幅提升。",
+      "url": "https://news.ycombinator.com/item?id=51073598",
+      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "metric": {
+        "up": 135,
+        "comments": 79
+      },
+      "heat": 0.342,
+      "publishedAt": "2026-12-27T13:29:24.000Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -385,28 +419,11 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 1079,
-        "trend": 287
+        "likes": 1080,
+        "trend": 284
       },
-      "heat": 0.34,
+      "heat": 0.335,
       "publishedAt": "2026-12-14T20:22:01.000Z"
-    },
-    {
-      "id": "hn:51074534",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "titleZh": "谷歌为Gemini模型推出密码分析安全保障",
-      "why": "谷歌正加强Gemini在抗密码分析方面的安全性，以防范潜在的安全威胁。",
-      "url": "https://news.ycombinator.com/item?id=51074534",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "metric": {
-        "up": 87,
-        "comments": 96
-      },
-      "heat": 0.331,
-      "publishedAt": "2026-12-27T15:01:07.000Z"
     },
     {
       "id": "hn:51068225",
@@ -420,9 +437,9 @@
       "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
       "metric": {
         "up": 132,
-        "comments": 72
+        "comments": 73
       },
-      "heat": 0.327,
+      "heat": 0.324,
       "publishedAt": "2026-12-26T23:38:35.000Z"
     },
     {
@@ -436,28 +453,11 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 406,
+        "likes": 408,
         "trend": 267
       },
-      "heat": 0.316,
+      "heat": 0.314,
       "publishedAt": "2026-12-15T14:57:55.000Z"
-    },
-    {
-      "id": "hn:51073598",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "titleZh": "Nvidia AI芯片制造消耗全球6-9%的EUV光刻产能",
-      "why": "数据显示Nvidia对先进制程设备需求激增，AI芯片产能占比大幅提升。",
-      "url": "https://news.ycombinator.com/item?id=51073598",
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "metric": {
-        "up": 115,
-        "comments": 56
-      },
-      "heat": 0.269,
-      "publishedAt": "2026-12-27T13:29:24.000Z"
     },
     {
       "id": "github:google-gemini/demolab",
@@ -471,10 +471,10 @@
       "link": "",
       "metric": {
         "stars": 505,
-        "total": 11142
+        "total": 11156
       },
       "heat": 0.262,
-      "publishedAt": "2026-12-27T16:47:41.127Z"
+      "publishedAt": "2026-12-27T17:17:47.352Z"
     },
     {
       "id": "v2ex:1267982",
@@ -503,10 +503,10 @@
       "url": "https://news.ycombinator.com/item?id=51070459",
       "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "metric": {
-        "up": 102,
+        "up": 107,
         "comments": 53
       },
-      "heat": 0.246,
+      "heat": 0.249,
       "publishedAt": "2026-12-27T04:46:00.000Z"
     },
     {
@@ -539,7 +539,7 @@
         "likes": 346,
         "trend": 189
       },
-      "heat": 0.224,
+      "heat": 0.223,
       "publishedAt": "2026-12-10T11:37:44.000Z"
     },
     {
@@ -556,7 +556,7 @@
         "up": 32,
         "comments": 69
       },
-      "heat": 0.201,
+      "heat": 0.198,
       "publishedAt": "2026-12-26T22:49:13.000Z"
     },
     {
@@ -587,7 +587,7 @@
       "link": "",
       "metric": {
         "up": 35,
-        "comments": 52
+        "comments": 53
       },
       "heat": 0.165,
       "publishedAt": "2026-12-26T20:14:06.000Z"
@@ -604,10 +604,10 @@
       "link": "",
       "metric": {
         "stars": 249,
-        "total": 116075
+        "total": 116090
       },
       "heat": 0.129,
-      "publishedAt": "2026-12-27T16:47:41.127Z"
+      "publishedAt": "2026-12-27T17:17:47.352Z"
     },
     {
       "id": "hn:51070318",
@@ -623,7 +623,7 @@
         "up": 40,
         "comments": 34
       },
-      "heat": 0.128,
+      "heat": 0.126,
       "publishedAt": "2026-12-27T04:25:33.000Z"
     },
     {
@@ -638,10 +638,10 @@
       "link": "",
       "metric": {
         "stars": 208,
-        "total": 7910
+        "total": 7925
       },
       "heat": 0.108,
-      "publishedAt": "2026-12-27T16:47:41.127Z"
+      "publishedAt": "2026-12-27T17:17:47.352Z"
     },
     {
       "id": "v2ex:1267987",
@@ -660,22 +660,6 @@
       "publishedAt": "2026-12-27T11:57:01.000Z"
     },
     {
-      "id": "v2ex:1267836",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "今天用 ChatGPT 解决了 极米 H1S 无法投屏和卡顿问题",
-      "titleZh": "实测利用 ChatGPT 修复老旧投影仪并优化系统",
-      "why": "网友通过 ChatGPT 辅助排查旧设备故障，并编写代码优化系统，让老设备焕发新生。",
-      "url": "https://www.v2ex.com/t/1267836",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.073,
-      "publishedAt": "2026-12-26T11:40:15.000Z"
-    },
-    {
       "id": "v2ex:1267916",
       "src": "v2ex",
       "source": "V2EX",
@@ -690,6 +674,22 @@
       },
       "heat": 0.055,
       "publishedAt": "2026-12-27T04:02:06.000Z"
+    },
+    {
+      "id": "v2ex:1267840",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT 用的人一多就蠢完了",
+      "titleZh": "用户吐槽 ChatGPT 在高峰期表现变“蠢”",
+      "why": "网友反映近期大模型在处理复杂任务时出现漏写需求、逻辑混乱等智力下降现象。",
+      "url": "https://www.v2ex.com/t/1267840",
+      "link": "",
+      "metric": {
+        "comments": 3
+      },
+      "heat": 0.055,
+      "publishedAt": "2026-12-26T12:11:22.000Z"
     }
   ],
   "homeCount": 5
