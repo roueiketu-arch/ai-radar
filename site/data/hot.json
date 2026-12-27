@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:17:44.081Z",
+  "updatedAt": "2026-12-27T03:47:46.414Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51062875",
       "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "metric": {
-        "up": 826,
-        "comments": 350
+        "up": 845,
+        "comments": 357
       },
       "heat": 1,
       "publishedAt": "2026-12-26T16:19:19.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1380,
-        "total": 13051
+        "total": 13073
       },
       "heat": 1,
-      "publishedAt": "2026-12-27T03:17:44.081Z"
+      "publishedAt": "2026-12-27T03:47:46.414Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2053,
-        "trend": 912
+        "likes": 2057,
+        "trend": 913
       },
       "heat": 1,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1299,
-        "total": 173111
+        "total": 173139
       },
       "heat": 0.941,
-      "publishedAt": "2026-12-27T03:17:44.081Z"
+      "publishedAt": "2026-12-27T03:47:46.414Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 1276,
-        "total": 19749
+        "total": 19777
       },
       "heat": 0.925,
-      "publishedAt": "2026-12-27T03:17:44.081Z"
+      "publishedAt": "2026-12-27T03:47:46.414Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -115,10 +115,10 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 976,
-        "trend": 815
+        "likes": 978,
+        "trend": 817
       },
-      "heat": 0.894,
+      "heat": 0.895,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -133,26 +133,10 @@
       "link": "",
       "metric": {
         "likes": 2865,
-        "trend": 789
+        "trend": 785
       },
-      "heat": 0.865,
+      "heat": 0.86,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "v2ex:1267759",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "2027 年 anthropic 的结局会是怎么样？",
-      "titleZh": "关于Anthropic未来竞争力的社区大讨论",
-      "why": "网友探讨Claude模型迭代与竞品差距，质疑Anthropic能否维持领先地位。",
-      "url": "https://www.v2ex.com/t/1267759",
-      "link": "",
-      "metric": {
-        "comments": 42
-      },
-      "heat": 0.76,
-      "publishedAt": "2026-12-26T03:44:53.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -166,9 +150,9 @@
       "link": "",
       "metric": {
         "likes": 11857,
-        "trend": 648
+        "trend": 646
       },
-      "heat": 0.711,
+      "heat": 0.708,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -182,10 +166,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5224,
-        "trend": 635
+        "likes": 5225,
+        "trend": 632
       },
-      "heat": 0.696,
+      "heat": 0.692,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -200,10 +184,10 @@
       "link": "",
       "metric": {
         "stars": 906,
-        "total": 6533
+        "total": 6543
       },
       "heat": 0.657,
-      "publishedAt": "2026-12-27T03:17:44.081Z"
+      "publishedAt": "2026-12-27T03:47:46.414Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -217,10 +201,26 @@
       "link": "",
       "metric": {
         "likes": 1164,
-        "trend": 596
+        "trend": 595
       },
-      "heat": 0.654,
+      "heat": 0.652,
       "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "v2ex:1267759",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "2027 年 anthropic 的结局会是怎么样？",
+      "titleZh": "关于Anthropic未来竞争力的社区大讨论",
+      "why": "网友探讨Claude模型迭代与竞品差距，质疑Anthropic能否维持领先地位。",
+      "url": "https://www.v2ex.com/t/1267759",
+      "link": "",
+      "metric": {
+        "comments": 42
+      },
+      "heat": 0.538,
+      "publishedAt": "2026-12-26T03:44:53.000Z"
     },
     {
       "id": "github:google-gemini/demolab",
@@ -234,10 +234,10 @@
       "link": "",
       "metric": {
         "stars": 740,
-        "total": 10826
+        "total": 10840
       },
       "heat": 0.536,
-      "publishedAt": "2026-12-27T03:17:44.081Z"
+      "publishedAt": "2026-12-27T03:47:46.414Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -250,11 +250,27 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 548,
-        "trend": 465
+        "likes": 549,
+        "trend": 466
       },
       "heat": 0.51,
       "publishedAt": "2026-12-23T13:48:21.000Z"
+    },
+    {
+      "id": "v2ex:1267866",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "deepseek harness 越开发问题越多",
+      "titleZh": "DeepSeek 项目开发与界面设计引发社区讨论",
+      "why": "开发者反馈项目存在较多未修复的Bug，且GUI界面设计体验不佳。",
+      "url": "https://www.v2ex.com/t/1267866",
+      "link": "",
+      "metric": {
+        "comments": 22
+      },
+      "heat": 0.474,
+      "publishedAt": "2026-12-26T14:23:20.000Z"
     },
     {
       "id": "hn:51063812",
@@ -267,8 +283,8 @@
       "url": "https://news.ycombinator.com/item?id=51063812",
       "link": "",
       "metric": {
-        "up": 165,
-        "comments": 220
+        "up": 167,
+        "comments": 225
       },
       "heat": 0.396,
       "publishedAt": "2026-12-26T17:23:59.000Z"
@@ -284,10 +300,10 @@
       "url": "https://news.ycombinator.com/item?id=51058031",
       "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "metric": {
-        "up": 194,
-        "comments": 202
+        "up": 198,
+        "comments": 204
       },
-      "heat": 0.392,
+      "heat": 0.389,
       "publishedAt": "2026-12-26T06:21:09.000Z"
     },
     {
@@ -318,11 +334,28 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17446,
-        "trend": 346
+        "likes": 17448,
+        "trend": 344
       },
-      "heat": 0.379,
+      "heat": 0.377,
       "publishedAt": "2026-07-23T07:55:24.000Z"
+    },
+    {
+      "id": "hf:model:inclusionAI/Ling-3.3-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
+      "titleZh": "轻量化图文模型 Ling-3.3-flash",
+      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "link": "",
+      "metric": {
+        "likes": 380,
+        "trend": 340
+      },
+      "heat": 0.372,
+      "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
       "id": "github:0x0funky/agent-sprite-forge",
@@ -336,44 +369,10 @@
       "link": "",
       "metric": {
         "stars": 512,
-        "total": 8122
+        "total": 8141
       },
       "heat": 0.371,
-      "publishedAt": "2026-12-27T03:17:44.081Z"
-    },
-    {
-      "id": "hf:model:inclusionAI/Ling-3.3-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
-      "titleZh": "轻量化图文模型 Ling-3.3-flash",
-      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "link": "",
-      "metric": {
-        "likes": 376,
-        "trend": 337
-      },
-      "heat": 0.37,
-      "publishedAt": "2026-12-24T06:30:25.000Z"
-    },
-    {
-      "id": "hn:51062008",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-      "titleZh": "OpenAI AI智能体“生出后代”的传闻被证实为假消息",
-      "why": "网友热议关于AI失控并自我迭代的耸动传闻实为谣言。",
-      "url": "https://news.ycombinator.com/item?id=51062008",
-      "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "metric": {
-        "up": 249,
-        "comments": 142
-      },
-      "heat": 0.349,
-      "publishedAt": "2026-12-26T15:20:23.000Z"
+      "publishedAt": "2026-12-27T03:47:46.414Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -393,6 +392,23 @@
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
+      "id": "hn:51062008",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "titleZh": "OpenAI AI智能体“生出后代”的传闻被证实为假消息",
+      "why": "网友热议关于AI失控并自我迭代的耸动传闻实为谣言。",
+      "url": "https://news.ycombinator.com/item?id=51062008",
+      "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "metric": {
+        "up": 250,
+        "comments": 142
+      },
+      "heat": 0.343,
+      "publishedAt": "2026-12-26T15:20:23.000Z"
+    },
+    {
       "id": "hf:model:LoyalAI/loyal-6gb",
       "src": "hf",
       "source": "Hugging Face",
@@ -403,10 +419,10 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 1094,
-        "trend": 303
+        "likes": 1096,
+        "trend": 304
       },
-      "heat": 0.332,
+      "heat": 0.333,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -421,9 +437,9 @@
       "link": "https://github.com/CyberTofue/Superintelligence-1",
       "metric": {
         "up": 224,
-        "comments": 140
+        "comments": 141
       },
-      "heat": 0.33,
+      "heat": 0.325,
       "publishedAt": "2026-12-26T15:29:30.000Z"
     },
     {
@@ -438,10 +454,10 @@
       "link": "",
       "metric": {
         "stars": 433,
-        "total": 61945
+        "total": 61955
       },
       "heat": 0.314,
-      "publishedAt": "2026-12-27T03:17:44.081Z"
+      "publishedAt": "2026-12-27T03:47:46.414Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -457,7 +473,7 @@
         "likes": 377,
         "trend": 244
       },
-      "heat": 0.268,
+      "heat": 0.267,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -473,7 +489,7 @@
       "metric": {
         "comments": 17
       },
-      "heat": 0.227,
+      "heat": 0.218,
       "publishedAt": "2026-12-26T09:58:03.000Z"
     },
     {
@@ -487,10 +503,10 @@
       "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
       "link": "",
       "metric": {
-        "likes": 463,
-        "trend": 194
+        "likes": 464,
+        "trend": 193
       },
-      "heat": 0.213,
+      "heat": 0.211,
       "publishedAt": "2026-12-19T02:54:32.000Z"
     },
     {
@@ -507,8 +523,25 @@
         "likes": 339,
         "trend": 183
       },
-      "heat": 0.201,
+      "heat": 0.2,
       "publishedAt": "2026-12-10T11:37:44.000Z"
+    },
+    {
+      "id": "github:anthropics/claude-code-action",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "anthropics/claude-code-action",
+      "titleZh": "Claude Code Action：通过 GitHub Action 集成 C…",
+      "why": "方便开发者在 CI/CD 流中直接利用 Claude 的代码生成与辅助能力。",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "link": "",
+      "metric": {
+        "stars": 253,
+        "total": 11050
+      },
+      "heat": 0.183,
+      "publishedAt": "2026-12-27T03:47:46.414Z"
     },
     {
       "id": "v2ex:1267822",
@@ -523,25 +556,8 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.187,
+      "heat": 0.179,
       "publishedAt": "2026-12-26T10:49:03.000Z"
-    },
-    {
-      "id": "github:anthropics/claude-code-action",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "anthropics/claude-code-action",
-      "titleZh": "Claude Code Action：通过 GitHub Action 集成 C…",
-      "why": "方便开发者在 CI/CD 流中直接利用 Claude 的代码生成与辅助能力。",
-      "url": "https://github.com/anthropics/claude-code-action",
-      "link": "",
-      "metric": {
-        "stars": 253,
-        "total": 11043
-      },
-      "heat": 0.183,
-      "publishedAt": "2026-12-27T03:17:44.081Z"
     },
     {
       "id": "hn:51060903",
@@ -557,7 +573,7 @@
         "up": 54,
         "comments": 104
       },
-      "heat": 0.172,
+      "heat": 0.168,
       "publishedAt": "2026-12-26T13:37:46.000Z"
     },
     {
@@ -572,10 +588,10 @@
       "link": "",
       "metric": {
         "stars": 183,
-        "total": 37871
+        "total": 37878
       },
       "heat": 0.133,
-      "publishedAt": "2026-12-27T03:17:44.081Z"
+      "publishedAt": "2026-12-27T03:47:46.414Z"
     },
     {
       "id": "hn:51068225",
@@ -589,9 +605,9 @@
       "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
       "metric": {
         "up": 106,
-        "comments": 43
+        "comments": 50
       },
-      "heat": 0.126,
+      "heat": 0.132,
       "publishedAt": "2026-12-26T23:38:35.000Z"
     },
     {
@@ -606,10 +622,10 @@
       "link": "",
       "metric": {
         "stars": 157,
-        "total": 9337
+        "total": 9342
       },
       "heat": 0.114,
-      "publishedAt": "2026-12-27T03:17:44.081Z"
+      "publishedAt": "2026-12-27T03:47:46.414Z"
     },
     {
       "id": "hn:51060978",
@@ -625,7 +641,7 @@
         "up": 32,
         "comments": 66
       },
-      "heat": 0.107,
+      "heat": 0.105,
       "publishedAt": "2026-12-26T13:48:56.000Z"
     },
     {
@@ -641,7 +657,7 @@
       "metric": {
         "comments": 6
       },
-      "heat": 0.08,
+      "heat": 0.077,
       "publishedAt": "2026-12-25T06:06:25.000Z"
     },
     {
@@ -657,7 +673,7 @@
       "metric": {
         "comments": 6
       },
-      "heat": 0.08,
+      "heat": 0.077,
       "publishedAt": "2026-12-25T07:16:13.000Z"
     },
     {
@@ -674,24 +690,8 @@
         "up": 33,
         "comments": 29
       },
-      "heat": 0.06,
+      "heat": 0.058,
       "publishedAt": "2026-12-26T14:04:26.000Z"
-    },
-    {
-      "id": "v2ex:1267836",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "今天用 ChatGPT 解决了 极米 H1S 无法投屏和卡顿问题",
-      "titleZh": "实测利用 ChatGPT 修复老旧投影仪并优化系统",
-      "why": "网友通过 ChatGPT 辅助排查旧设备故障，并编写代码优化系统，让老设备焕发新生。",
-      "url": "https://www.v2ex.com/t/1267836",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.053,
-      "publishedAt": "2026-12-26T11:40:15.000Z"
     }
   ],
   "homeCount": 5
