@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-27T08:17:44.278Z",
+  "updatedAt": "2026-12-27T08:47:43.932Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 11
+      "count": 12
     },
     "v2ex": {
       "ok": true,
-      "count": 22
+      "count": 20
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51062875",
       "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "metric": {
-        "up": 985,
-        "comments": 393
+        "up": 997,
+        "comments": 397
       },
       "heat": 1,
       "publishedAt": "2026-12-26T16:19:19.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1380,
-        "total": 13338
+        "total": 13366
       },
       "heat": 1,
-      "publishedAt": "2026-12-27T08:17:44.278Z"
+      "publishedAt": "2026-12-27T08:47:43.932Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2078,
-        "trend": 886
+        "likes": 2080,
+        "trend": 885
       },
       "heat": 1,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1299,
-        "total": 173375
+        "total": 173391
       },
       "heat": 0.941,
-      "publishedAt": "2026-12-27T08:17:44.278Z"
+      "publishedAt": "2026-12-27T08:47:43.932Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 991,
-        "trend": 825
+        "likes": 992,
+        "trend": 826
       },
-      "heat": 0.931,
+      "heat": 0.933,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 1276,
-        "total": 20062
+        "total": 20096
       },
       "heat": 0.925,
-      "publishedAt": "2026-12-27T08:17:44.278Z"
+      "publishedAt": "2026-12-27T08:47:43.932Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -132,10 +132,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2874,
-        "trend": 766
+        "likes": 2875,
+        "trend": 765
       },
-      "heat": 0.865,
+      "heat": 0.864,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -149,8 +149,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 11878,
-        "trend": 640
+        "likes": 11881,
+        "trend": 639
       },
       "heat": 0.722,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -166,10 +166,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5242,
+        "likes": 5246,
         "trend": 613
       },
-      "heat": 0.692,
+      "heat": 0.693,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -184,10 +184,10 @@
       "link": "",
       "metric": {
         "stars": 906,
-        "total": 6691
+        "total": 6704
       },
       "heat": 0.657,
-      "publishedAt": "2026-12-27T08:17:44.278Z"
+      "publishedAt": "2026-12-27T08:47:43.932Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -200,10 +200,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1171,
+        "likes": 1172,
         "trend": 578
       },
-      "heat": 0.652,
+      "heat": 0.653,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -217,44 +217,10 @@
       "url": "https://www.v2ex.com/t/1267866",
       "link": "",
       "metric": {
-        "comments": 32
+        "comments": 33
       },
-      "heat": 0.547,
+      "heat": 0.623,
       "publishedAt": "2026-12-26T14:23:20.000Z"
-    },
-    {
-      "id": "hf:model:FermionResearch/Neutrino-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "FermionResearch/Neutrino-2（text-generation）",
-      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
-      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "link": "",
-      "metric": {
-        "likes": 563,
-        "trend": 479
-      },
-      "heat": 0.541,
-      "publishedAt": "2026-12-23T13:48:21.000Z"
-    },
-    {
-      "id": "github:google-gemini/demolab",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "google-gemini/demolab：Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "titleZh": "Google 官方开源 Gemini 演示案例的提示词与脚本",
-      "why": "谷歌公开了 Gemini 模型演示背后的技术细节、提示词技巧及脚本，方便开发者复现。",
-      "url": "https://github.com/google-gemini/demolab",
-      "link": "",
-      "metric": {
-        "stars": 740,
-        "total": 10936
-      },
-      "heat": 0.536,
-      "publishedAt": "2026-12-27T08:17:44.278Z"
     },
     {
       "id": "v2ex:1267759",
@@ -269,8 +235,42 @@
       "metric": {
         "comments": 43
       },
-      "heat": 0.5,
+      "heat": 0.558,
       "publishedAt": "2026-12-26T03:44:53.000Z"
+    },
+    {
+      "id": "hf:model:FermionResearch/Neutrino-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "FermionResearch/Neutrino-2（text-generation）",
+      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
+      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "link": "",
+      "metric": {
+        "likes": 564,
+        "trend": 480
+      },
+      "heat": 0.542,
+      "publishedAt": "2026-12-23T13:48:21.000Z"
+    },
+    {
+      "id": "github:google-gemini/demolab",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "google-gemini/demolab：Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "titleZh": "Google 官方开源 Gemini 演示案例的提示词与脚本",
+      "why": "谷歌公开了 Gemini 模型演示背后的技术细节、提示词技巧及脚本，方便开发者复现。",
+      "url": "https://github.com/google-gemini/demolab",
+      "link": "",
+      "metric": {
+        "stars": 740,
+        "total": 10942
+      },
+      "heat": 0.536,
+      "publishedAt": "2026-12-27T08:47:43.932Z"
     },
     {
       "id": "hf:model:tencent/Hy4.1-flash",
@@ -300,28 +300,11 @@
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "link": "",
       "metric": {
-        "likes": 393,
-        "trend": 352
+        "likes": 394,
+        "trend": 353
       },
-      "heat": 0.397,
+      "heat": 0.399,
       "publishedAt": "2026-12-24T06:30:25.000Z"
-    },
-    {
-      "id": "hf:model:Lightricks/LTX-2.5",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Lightricks/LTX-2.5（image-to-video）",
-      "titleZh": "视频生成模型 LTX-2.5 备受关注",
-      "why": "作为高质量的图生视频模型，凭借出色的生成效果在社区迅速走红。",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "link": "",
-      "metric": {
-        "likes": 17474,
-        "trend": 343
-      },
-      "heat": 0.387,
-      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "hn:51063812",
@@ -334,11 +317,28 @@
       "url": "https://news.ycombinator.com/item?id=51063812",
       "link": "",
       "metric": {
-        "up": 181,
-        "comments": 248
+        "up": 186,
+        "comments": 256
       },
-      "heat": 0.382,
+      "heat": 0.39,
       "publishedAt": "2026-12-26T17:23:59.000Z"
+    },
+    {
+      "id": "hf:model:Lightricks/LTX-2.5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Lightricks/LTX-2.5（image-to-video）",
+      "titleZh": "视频生成模型 LTX-2.5 备受关注",
+      "why": "作为高质量的图生视频模型，凭借出色的生成效果在社区迅速走红。",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "link": "",
+      "metric": {
+        "likes": 17475,
+        "trend": 341
+      },
+      "heat": 0.385,
+      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "github:0x0funky/agent-sprite-forge",
@@ -352,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 512,
-        "total": 8309
+        "total": 8330
       },
       "heat": 0.371,
-      "publishedAt": "2026-12-27T08:17:44.278Z"
+      "publishedAt": "2026-12-27T08:47:43.932Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -369,9 +369,9 @@
       "link": "",
       "metric": {
         "likes": 1076,
-        "trend": 307
+        "trend": 305
       },
-      "heat": 0.347,
+      "heat": 0.345,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -385,10 +385,10 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 1103,
-        "trend": 302
+        "likes": 1104,
+        "trend": 301
       },
-      "heat": 0.341,
+      "heat": 0.34,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -403,10 +403,10 @@
       "link": "",
       "metric": {
         "stars": 433,
-        "total": 62026
+        "total": 62035
       },
       "heat": 0.314,
-      "publishedAt": "2026-12-27T08:17:44.278Z"
+      "publishedAt": "2026-12-27T08:47:43.932Z"
     },
     {
       "id": "hn:51062008",
@@ -419,10 +419,10 @@
       "url": "https://news.ycombinator.com/item?id=51062008",
       "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "metric": {
-        "up": 254,
+        "up": 257,
         "comments": 144
       },
-      "heat": 0.306,
+      "heat": 0.304,
       "publishedAt": "2026-12-26T15:20:23.000Z"
     },
     {
@@ -439,7 +439,7 @@
         "up": 232,
         "comments": 148
       },
-      "heat": 0.298,
+      "heat": 0.295,
       "publishedAt": "2026-12-26T15:29:30.000Z"
     },
     {
@@ -456,7 +456,7 @@
         "likes": 386,
         "trend": 251
       },
-      "heat": 0.283,
+      "heat": 0.284,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -470,10 +470,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 319,
-        "trend": 197
+        "likes": 322,
+        "trend": 200
       },
-      "heat": 0.222,
+      "heat": 0.226,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -487,7 +487,7 @@
       "url": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
       "link": "",
       "metric": {
-        "likes": 466,
+        "likes": 467,
         "trend": 185
       },
       "heat": 0.209,
@@ -505,10 +505,10 @@
       "link": "",
       "metric": {
         "stars": 253,
-        "total": 11113
+        "total": 11119
       },
       "heat": 0.183,
-      "publishedAt": "2026-12-27T08:17:44.278Z"
+      "publishedAt": "2026-12-27T08:47:43.932Z"
     },
     {
       "id": "v2ex:1267822",
@@ -523,7 +523,7 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.163,
+      "heat": 0.182,
       "publishedAt": "2026-12-26T10:49:03.000Z"
     },
     {
@@ -540,7 +540,7 @@
         "up": 56,
         "comments": 105
       },
-      "heat": 0.15,
+      "heat": 0.149,
       "publishedAt": "2026-12-26T13:37:46.000Z"
     },
     {
@@ -557,7 +557,7 @@
         "up": 125,
         "comments": 62
       },
-      "heat": 0.141,
+      "heat": 0.139,
       "publishedAt": "2026-12-26T23:38:35.000Z"
     },
     {
@@ -572,27 +572,10 @@
       "link": "",
       "metric": {
         "stars": 183,
-        "total": 37953
+        "total": 37962
       },
       "heat": 0.133,
-      "publishedAt": "2026-12-27T08:17:44.278Z"
-    },
-    {
-      "id": "github:agegr/pi-web",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "agegr/pi-web：Web UI for the pi coding agent",
-      "titleZh": "pi-web：为 pi 编程智能体提供的 Web 操作界面",
-      "why": "通过可视化网页界面，更方便地与 pi 编程智能体进行交互。",
-      "url": "https://github.com/agegr/pi-web",
-      "link": "",
-      "metric": {
-        "stars": 157,
-        "total": 9397
-      },
-      "heat": 0.114,
-      "publishedAt": "2026-12-27T08:17:44.278Z"
+      "publishedAt": "2026-12-27T08:47:43.932Z"
     },
     {
       "id": "v2ex:1267943",
@@ -607,8 +590,25 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.105,
+      "heat": 0.117,
       "publishedAt": "2026-12-27T06:50:43.000Z"
+    },
+    {
+      "id": "github:agegr/pi-web",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "agegr/pi-web：Web UI for the pi coding agent",
+      "titleZh": "pi-web：为 pi 编程智能体提供的 Web 操作界面",
+      "why": "通过可视化网页界面，更方便地与 pi 编程智能体进行交互。",
+      "url": "https://github.com/agegr/pi-web",
+      "link": "",
+      "metric": {
+        "stars": 157,
+        "total": 9406
+      },
+      "heat": 0.114,
+      "publishedAt": "2026-12-27T08:47:43.932Z"
     },
     {
       "id": "hn:51060978",
@@ -622,7 +622,7 @@
       "link": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
       "metric": {
         "up": 33,
-        "comments": 69
+        "comments": 70
       },
       "heat": 0.097,
       "publishedAt": "2026-12-26T13:48:56.000Z"
@@ -640,7 +640,7 @@
       "metric": {
         "comments": 6
       },
-      "heat": 0.07,
+      "heat": 0.078,
       "publishedAt": "2026-12-27T05:55:02.000Z"
     },
     {
@@ -655,9 +655,9 @@
       "link": "",
       "metric": {
         "up": 31,
-        "comments": 46
+        "comments": 47
       },
-      "heat": 0.069,
+      "heat": 0.07,
       "publishedAt": "2026-12-26T20:14:06.000Z"
     },
     {
@@ -674,25 +674,24 @@
         "up": 40,
         "comments": 31
       },
-      "heat": 0.058,
+      "heat": 0.057,
       "publishedAt": "2026-12-27T04:25:33.000Z"
     },
     {
-      "id": "hn:51061116",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1267836",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "If AI is so good, why is no one using it?",
-      "titleZh": "AI 真的有那么好用吗？为何大众普及度遇冷",
-      "why": "网友探讨 AI 虽技术强大，但在实际应用落地中仍面临使用门槛和需求错位的问题。",
-      "url": "https://news.ycombinator.com/item?id=51061116",
-      "link": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "title": "今天用 ChatGPT 解决了 极米 H1S 无法投屏和卡顿问题",
+      "titleZh": "实测利用 ChatGPT 修复老旧投影仪并优化系统",
+      "why": "网友通过 ChatGPT 辅助排查旧设备故障，并编写代码优化系统，让老设备焕发新生。",
+      "url": "https://www.v2ex.com/t/1267836",
+      "link": "",
       "metric": {
-        "up": 33,
-        "comments": 29
+        "comments": 4
       },
-      "heat": 0.051,
-      "publishedAt": "2026-12-26T14:04:26.000Z"
+      "heat": 0.052,
+      "publishedAt": "2026-12-26T11:40:15.000Z"
     }
   ],
   "homeCount": 5
