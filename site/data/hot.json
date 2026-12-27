@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:47:45.566Z",
+  "updatedAt": "2026-12-27T20:17:59.242Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51072023",
       "link": "https://www.nippon.com/en/articles/-/58275",
       "metric": {
-        "up": 424,
-        "comments": 226
+        "up": 439,
+        "comments": 230
       },
       "heat": 1,
       "publishedAt": "2026-12-27T09:16:39.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1925,
-        "total": 126425
+        "total": 126451
       },
       "heat": 1,
-      "publishedAt": "2026-12-27T19:47:45.566Z"
+      "publishedAt": "2026-12-27T20:17:59.242Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1027,
-        "trend": 857
+        "likes": 1031,
+        "trend": 859
       },
       "heat": 1,
       "publishedAt": "2026-12-01T12:44:53.000Z"
@@ -81,10 +81,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2135,
-        "trend": 824
+        "likes": 2136,
+        "trend": 819
       },
-      "heat": 0.961,
+      "heat": 0.953,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2919,
-        "trend": 717
+        "likes": 2925,
+        "trend": 713
       },
-      "heat": 0.837,
+      "heat": 0.83,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 1578,
-        "total": 20834
+        "total": 20851
       },
       "heat": 0.82,
-      "publishedAt": "2026-12-27T19:47:45.566Z"
+      "publishedAt": "2026-12-27T20:17:59.242Z"
     },
     {
       "id": "v2ex:1267759",
@@ -138,23 +138,6 @@
       "publishedAt": "2026-12-26T03:44:53.000Z"
     },
     {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "阿里发布Qwen4-35B-A3B模型",
-      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 11934,
-        "trend": 611
-      },
-      "heat": 0.713,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
       "id": "hn:51073598",
       "src": "hn",
       "source": "Hacker News",
@@ -165,11 +148,28 @@
       "url": "https://news.ycombinator.com/item?id=51073598",
       "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "metric": {
-        "up": 251,
-        "comments": 173
+        "up": 270,
+        "comments": 188
       },
-      "heat": 0.682,
+      "heat": 0.719,
       "publishedAt": "2026-12-27T13:29:24.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "阿里发布Qwen4-35B-A3B模型",
+      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 11936,
+        "trend": 610
+      },
+      "heat": 0.71,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -182,10 +182,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5287,
+        "likes": 5288,
         "trend": 580
       },
-      "heat": 0.677,
+      "heat": 0.675,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -215,10 +215,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1198,
-        "trend": 531
+        "likes": 1199,
+        "trend": 525
       },
-      "heat": 0.62,
+      "heat": 0.611,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -232,10 +232,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 601,
+        "likes": 603,
         "trend": 513
       },
-      "heat": 0.599,
+      "heat": 0.597,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -249,10 +249,10 @@
       "url": "https://news.ycombinator.com/item?id=51074534",
       "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "metric": {
-        "up": 136,
-        "comments": 157
+        "up": 143,
+        "comments": 164
       },
-      "heat": 0.514,
+      "heat": 0.524,
       "publishedAt": "2026-12-27T15:01:07.000Z"
     },
     {
@@ -267,27 +267,10 @@
       "link": "",
       "metric": {
         "stars": 962,
-        "total": 87032
+        "total": 87044
       },
       "heat": 0.5,
-      "publishedAt": "2026-12-27T19:47:45.566Z"
-    },
-    {
-      "id": "hf:model:inclusionAI/Ling-3.3-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
-      "titleZh": "轻量化图文模型 Ling-3.3-flash",
-      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "link": "",
-      "metric": {
-        "likes": 418,
-        "trend": 374
-      },
-      "heat": 0.436,
-      "publishedAt": "2026-12-24T06:30:25.000Z"
+      "publishedAt": "2026-12-27T20:17:59.242Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -300,11 +283,28 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 509,
-        "trend": 372
+        "likes": 517,
+        "trend": 377
       },
-      "heat": 0.434,
+      "heat": 0.439,
       "publishedAt": "2026-12-17T03:48:21.000Z"
+    },
+    {
+      "id": "hf:model:inclusionAI/Ling-3.3-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
+      "titleZh": "轻量化图文模型 Ling-3.3-flash",
+      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "link": "",
+      "metric": {
+        "likes": 423,
+        "trend": 375
+      },
+      "heat": 0.437,
+      "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
       "id": "hf:model:tencent/Hy4.1-flash",
@@ -317,10 +317,10 @@
       "url": "https://huggingface.co/tencent/Hy4.1-flash",
       "link": "",
       "metric": {
-        "likes": 435,
-        "trend": 367
+        "likes": 439,
+        "trend": 369
       },
-      "heat": 0.428,
+      "heat": 0.43,
       "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
@@ -334,10 +334,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17563,
-        "trend": 351
+        "likes": 17568,
+        "trend": 354
       },
-      "heat": 0.41,
+      "heat": 0.412,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -352,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 770,
-        "total": 8824
+        "total": 8829
       },
       "heat": 0.4,
-      "publishedAt": "2026-12-27T19:47:45.566Z"
+      "publishedAt": "2026-12-27T20:17:59.242Z"
     },
     {
       "id": "github:sergebulaev/linkedin-skills",
@@ -369,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 679,
-        "total": 7888
+        "total": 7903
       },
       "heat": 0.353,
-      "publishedAt": "2026-12-27T19:47:45.566Z"
+      "publishedAt": "2026-12-27T20:17:59.242Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -385,10 +385,10 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 1118,
-        "trend": 290
+        "likes": 1120,
+        "trend": 291
       },
-      "heat": 0.338,
+      "heat": 0.339,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -402,11 +402,28 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 1082,
-        "trend": 282
+        "likes": 1084,
+        "trend": 281
       },
-      "heat": 0.329,
+      "heat": 0.327,
       "publishedAt": "2026-12-14T20:22:01.000Z"
+    },
+    {
+      "id": "hf:model:neuphonic/neutts-mini-1",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "neuphonic/neutts-mini-1（text-to-speech）",
+      "titleZh": "语音合成模型 neutts-mini-1",
+      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "link": "",
+      "metric": {
+        "likes": 416,
+        "trend": 272
+      },
+      "heat": 0.317,
+      "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
       "id": "hn:51068225",
@@ -422,25 +439,8 @@
         "up": 134,
         "comments": 73
       },
-      "heat": 0.32,
+      "heat": 0.311,
       "publishedAt": "2026-12-26T23:38:35.000Z"
-    },
-    {
-      "id": "hf:model:neuphonic/neutts-mini-1",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "neuphonic/neutts-mini-1（text-to-speech）",
-      "titleZh": "语音合成模型 neutts-mini-1",
-      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
-      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-      "link": "",
-      "metric": {
-        "likes": 412,
-        "trend": 271
-      },
-      "heat": 0.316,
-      "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
       "id": "hn:51070459",
@@ -453,10 +453,10 @@
       "url": "https://news.ycombinator.com/item?id=51070459",
       "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "metric": {
-        "up": 126,
-        "comments": 64
+        "up": 132,
+        "comments": 66
       },
-      "heat": 0.29,
+      "heat": 0.294,
       "publishedAt": "2026-12-27T04:46:00.000Z"
     },
     {
@@ -471,10 +471,10 @@
       "link": "",
       "metric": {
         "stars": 505,
-        "total": 11210
+        "total": 11219
       },
       "heat": 0.262,
-      "publishedAt": "2026-12-27T19:47:45.566Z"
+      "publishedAt": "2026-12-27T20:17:59.242Z"
     },
     {
       "id": "v2ex:1267982",
@@ -519,10 +519,10 @@
       "url": "https://huggingface.co/facebook/ActionMeshV2",
       "link": "",
       "metric": {
-        "likes": 349,
+        "likes": 351,
         "trend": 191
       },
-      "heat": 0.223,
+      "heat": 0.222,
       "publishedAt": "2026-12-10T11:37:44.000Z"
     },
     {
@@ -539,7 +539,7 @@
         "up": 32,
         "comments": 72
       },
-      "heat": 0.201,
+      "heat": 0.196,
       "publishedAt": "2026-12-26T22:49:13.000Z"
     },
     {
@@ -559,21 +559,21 @@
       "publishedAt": "2026-12-27T05:55:02.000Z"
     },
     {
-      "id": "hn:51066065",
+      "id": "hn:51077159",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
-      "titleZh": "AI 带来的失业危机：忽视它是一种理性策略吗？",
-      "why": "用户讨论在 AI 导致大规模失业的背景下，社会是否应提前布局全民基本收入（UBI）。",
-      "url": "https://news.ycombinator.com/item?id=51066065",
-      "link": "",
+      "title": "Things AI won't do in 2027",
+      "titleZh": "AI 在 2027 年做不到的事",
+      "why": "针对 AI 发展上限的讨论引发热议，社区正探讨哪些人类特质仍无法被替代。",
+      "url": "https://news.ycombinator.com/item?id=51077159",
+      "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
       "metric": {
-        "up": 36,
-        "comments": 55
+        "up": 51,
+        "comments": 34
       },
-      "heat": 0.167,
-      "publishedAt": "2026-12-26T20:14:06.000Z"
+      "heat": 0.132,
+      "publishedAt": "2026-12-27T19:18:59.000Z"
     },
     {
       "id": "github:openai/whisper",
@@ -587,10 +587,10 @@
       "link": "",
       "metric": {
         "stars": 249,
-        "total": 116183
+        "total": 116194
       },
       "heat": 0.129,
-      "publishedAt": "2026-12-27T19:47:45.566Z"
+      "publishedAt": "2026-12-27T20:17:59.242Z"
     },
     {
       "id": "hn:51070318",
@@ -606,7 +606,7 @@
         "up": 41,
         "comments": 35
       },
-      "heat": 0.127,
+      "heat": 0.123,
       "publishedAt": "2026-12-27T04:25:33.000Z"
     },
     {
@@ -621,10 +621,10 @@
       "link": "",
       "metric": {
         "stars": 227,
-        "total": 1051
+        "total": 1059
       },
       "heat": 0.118,
-      "publishedAt": "2026-12-27T19:47:45.566Z"
+      "publishedAt": "2026-12-27T20:17:59.242Z"
     },
     {
       "id": "github:nvidia/warp",
@@ -638,10 +638,10 @@
       "link": "",
       "metric": {
         "stars": 208,
-        "total": 7985
+        "total": 7995
       },
       "heat": 0.108,
-      "publishedAt": "2026-12-27T19:47:45.566Z"
+      "publishedAt": "2026-12-27T20:17:59.242Z"
     },
     {
       "id": "github:agegr/pi-web",
@@ -655,10 +655,10 @@
       "link": "",
       "metric": {
         "stars": 196,
-        "total": 9477
+        "total": 9478
       },
       "heat": 0.102,
-      "publishedAt": "2026-12-27T19:47:45.566Z"
+      "publishedAt": "2026-12-27T20:17:59.242Z"
     },
     {
       "id": "v2ex:1267987",
