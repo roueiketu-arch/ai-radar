@@ -1,6 +1,21 @@
 {
   "items": [
     {
+      "id": "deepmind-blog:7ae5d5093d75",
+      "source": "deepmind-blog",
+      "sourceName": "Google DeepMind Blog",
+      "vendor": "Google",
+      "category": "statement",
+      "title": "Google 更新 Gemini 安全策略，禁止用于密码分析",
+      "summary": "Google 宣布更新其生成式 AI 禁止使用政策，明确禁止利用 Gemini 模型破坏广泛使用的密码体制。该措施针对最新的 Gemini Carbon 和 Neon 模型，旨在防止 AI 辅助密码破解带来的网络安全风险。官方表示已采取措施确保该防御机制不影响正常的网络防御、学术教育及科学研究需求，并将持续优化以减少误判。",
+      "originalTitle": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "importance": 3,
+      "community": false,
+      "dd": 1
+    },
+    {
       "id": "status:6c187c91d47d",
       "source": "status-claude",
       "sourceName": "Claude 状态页",
@@ -5208,9 +5223,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-27T11:47:43.610Z",
+  "updatedAt": "2026-12-27T15:17:43.136Z",
   "schema": 2,
   "since": "2026-10-27T16:00:00.000Z",
   "days": 60,
-  "total": 1077
+  "total": 1078
 }
