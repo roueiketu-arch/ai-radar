@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T14:47:43.653Z",
+  "updatedAt": "2026-12-28T15:17:44.706Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51080837",
       "link": "https://twitter.com/addyosmani/status/2137276318526148657",
       "metric": {
-        "up": 1988,
-        "comments": 563
+        "up": 2038,
+        "comments": 574
       },
       "heat": 1,
       "publishedAt": "2026-12-28T02:32:15.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2228,
-        "total": 128102
+        "total": 128138
       },
       "heat": 1,
-      "publishedAt": "2026-12-28T14:47:43.653Z"
+      "publishedAt": "2026-12-28T15:17:44.706Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -82,10 +82,27 @@
       "link": "",
       "metric": {
         "stars": 1851,
-        "total": 22262
+        "total": 22282
       },
       "heat": 0.831,
-      "publishedAt": "2026-12-28T14:47:43.653Z"
+      "publishedAt": "2026-12-28T15:17:44.706Z"
+    },
+    {
+      "id": "hf:model:TelegramMessenger/TinyASR",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "TelegramMessenger/TinyASR（automatic-speech-recognition）",
+      "titleZh": "Telegram开源轻量级语音识别模型TinyASR",
+      "why": "Telegram发布的轻量化自动语音识别模型，在Hugging Face上获得社区关注。",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "link": "",
+      "metric": {
+        "likes": 918,
+        "trend": 719
+      },
+      "heat": 0.774,
+      "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -99,27 +116,10 @@
       "link": "",
       "metric": {
         "likes": 2244,
-        "trend": 712
-      },
-      "heat": 0.766,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hf:model:TelegramMessenger/TinyASR",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "TelegramMessenger/TinyASR（automatic-speech-recognition）",
-      "titleZh": "Telegram开源轻量级语音识别模型TinyASR",
-      "why": "Telegram发布的轻量化自动语音识别模型，在Hugging Face上获得社区关注。",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-      "link": "",
-      "metric": {
-        "likes": 907,
         "trend": 710
       },
       "heat": 0.764,
-      "publishedAt": "2026-12-17T03:48:21.000Z"
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 1547,
-        "total": 27123
+        "total": 27170
       },
       "heat": 0.694,
-      "publishedAt": "2026-12-28T14:47:43.653Z"
+      "publishedAt": "2026-12-28T15:17:44.706Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -150,9 +150,9 @@
       "link": "",
       "metric": {
         "likes": 3015,
-        "trend": 638
+        "trend": 635
       },
-      "heat": 0.687,
+      "heat": 0.684,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -167,10 +167,10 @@
       "link": "",
       "metric": {
         "stars": 1490,
-        "total": 10186
+        "total": 10230
       },
       "heat": 0.669,
-      "publishedAt": "2026-12-28T14:47:43.653Z"
+      "publishedAt": "2026-12-28T15:17:44.706Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -183,10 +183,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12060,
-        "trend": 604
+        "likes": 12063,
+        "trend": 603
       },
-      "heat": 0.65,
+      "heat": 0.649,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -207,23 +207,6 @@
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
-      "id": "github:thisnick/agent-wechat",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "thisnick/agent-wechat：Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "titleZh": "Agent-WeChat：集成AI智能体能力的开源微信客户端",
-      "why": "该项目旨在提供支持AI智能体调用的微信桌面替代方案。",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "link": "",
-      "metric": {
-        "stars": 1183,
-        "total": 3057
-      },
-      "heat": 0.531,
-      "publishedAt": "2026-12-28T14:47:43.653Z"
-    },
-    {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "src": "hf",
       "source": "Hugging Face",
@@ -234,10 +217,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5378,
-        "trend": 492
+        "likes": 5379,
+        "trend": 484
       },
-      "heat": 0.53,
+      "heat": 0.521,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -252,26 +235,10 @@
       "link": "",
       "metric": {
         "stars": 1076,
-        "total": 87931
+        "total": 87952
       },
       "heat": 0.483,
-      "publishedAt": "2026-12-28T14:47:43.653Z"
-    },
-    {
-      "id": "v2ex:1268040",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Skydive 操作手机淘宝，这也太丝滑了吧",
-      "titleZh": "PhysiClaw：实现AI操控手机的丝滑体验",
-      "why": "开发者展示了通过网页端遥控真实手机执行操作的效果，展现了智能硬件与自动化的结合。",
-      "url": "https://www.v2ex.com/t/1268040",
-      "link": "",
-      "metric": {
-        "comments": 45
-      },
-      "heat": 0.45,
-      "publishedAt": "2026-12-28T01:04:21.000Z"
+      "publishedAt": "2026-12-28T15:17:44.706Z"
     },
     {
       "id": "hf:model:tencent/Hy4.1-flash",
@@ -291,6 +258,22 @@
       "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
+      "id": "v2ex:1268040",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Skydive 操作手机淘宝，这也太丝滑了吧",
+      "titleZh": "PhysiClaw：实现AI操控手机的丝滑体验",
+      "why": "开发者展示了通过网页端遥控真实手机执行操作的效果，展现了智能硬件与自动化的结合。",
+      "url": "https://www.v2ex.com/t/1268040",
+      "link": "",
+      "metric": {
+        "comments": 45
+      },
+      "heat": 0.417,
+      "publishedAt": "2026-12-28T01:04:21.000Z"
+    },
+    {
       "id": "github:lusor-ai/lusor",
       "src": "github",
       "source": "GitHub 趋势",
@@ -302,10 +285,10 @@
       "link": "",
       "metric": {
         "stars": 922,
-        "total": 2309
+        "total": 2327
       },
       "heat": 0.414,
-      "publishedAt": "2026-12-28T14:47:43.653Z"
+      "publishedAt": "2026-12-28T15:17:44.706Z"
     },
     {
       "id": "hf:model:inclusionAI/Ling-3.3-flash",
@@ -318,7 +301,7 @@
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "link": "",
       "metric": {
-        "likes": 475,
+        "likes": 476,
         "trend": 384
       },
       "heat": 0.413,
@@ -336,10 +319,27 @@
       "link": "",
       "metric": {
         "stars": 911,
-        "total": 8596
+        "total": 8612
       },
       "heat": 0.409,
-      "publishedAt": "2026-12-28T14:47:43.653Z"
+      "publishedAt": "2026-12-28T15:17:44.706Z"
+    },
+    {
+      "id": "github:thisnick/agent-wechat",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "thisnick/agent-wechat：Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "titleZh": "Agent-WeChat：集成AI智能体能力的开源微信客户端",
+      "why": "该项目旨在提供支持AI智能体调用的微信桌面替代方案。",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "link": "",
+      "metric": {
+        "stars": 873,
+        "total": 3104
+      },
+      "heat": 0.392,
+      "publishedAt": "2026-12-28T15:17:44.706Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -352,10 +352,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1248,
-        "trend": 366
+        "likes": 1249,
+        "trend": 359
       },
-      "heat": 0.394,
+      "heat": 0.386,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -369,10 +369,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17693,
-        "trend": 343
+        "likes": 17697,
+        "trend": 346
       },
-      "heat": 0.369,
+      "heat": 0.372,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -393,6 +393,23 @@
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
+      "id": "github:nvidia/warp",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NVIDIA/warp：A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "titleZh": "NVIDIA Warp：高性能GPU加速模拟与机器学习框架",
+      "why": "NVIDIA推出的高性能计算库，广泛应用于机器人仿真和机器学习领域。",
+      "url": "https://github.com/NVIDIA/warp",
+      "link": "",
+      "metric": {
+        "stars": 680,
+        "total": 8504
+      },
+      "heat": 0.305,
+      "publishedAt": "2026-12-28T15:17:44.706Z"
+    },
+    {
       "id": "v2ex:1267982",
       "src": "v2ex",
       "source": "V2EX",
@@ -405,25 +422,8 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.31,
+      "heat": 0.287,
       "publishedAt": "2026-12-27T11:43:08.000Z"
-    },
-    {
-      "id": "github:nvidia/warp",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NVIDIA/warp：A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "titleZh": "NVIDIA Warp：高性能GPU加速模拟与机器学习框架",
-      "why": "NVIDIA推出的高性能计算库，广泛应用于机器人仿真和机器学习领域。",
-      "url": "https://github.com/NVIDIA/warp",
-      "link": "",
-      "metric": {
-        "stars": 680,
-        "total": 8492
-      },
-      "heat": 0.305,
-      "publishedAt": "2026-12-28T14:47:43.653Z"
     },
     {
       "id": "v2ex:1268042",
@@ -438,8 +438,25 @@
       "metric": {
         "comments": 30
       },
-      "heat": 0.3,
+      "heat": 0.278,
       "publishedAt": "2026-12-28T01:15:14.000Z"
+    },
+    {
+      "id": "hf:model:LoyalAI/loyal-6gb",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "LoyalAI/loyal-6gb（text-generation）",
+      "titleZh": "LoyalAI 发布 6GB 规模的文本生成模型",
+      "why": "该模型在 Hugging Face 上获得大量关注与下载，表现出色。",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "link": "",
+      "metric": {
+        "likes": 1151,
+        "trend": 252
+      },
+      "heat": 0.271,
+      "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
       "id": "v2ex:1267943",
@@ -454,25 +471,8 @@
       "metric": {
         "comments": 29
       },
-      "heat": 0.29,
+      "heat": 0.269,
       "publishedAt": "2026-12-27T06:50:43.000Z"
-    },
-    {
-      "id": "hf:model:LoyalAI/loyal-6gb",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "LoyalAI/loyal-6gb（text-generation）",
-      "titleZh": "LoyalAI 发布 6GB 规模的文本生成模型",
-      "why": "该模型在 Hugging Face 上获得大量关注与下载，表现出色。",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "link": "",
-      "metric": {
-        "likes": 1151,
-        "trend": 254
-      },
-      "heat": 0.273,
-      "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -485,10 +485,10 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 1126,
-        "trend": 236
+        "likes": 1128,
+        "trend": 238
       },
-      "heat": 0.254,
+      "heat": 0.256,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -509,23 +509,6 @@
       "publishedAt": "2026-12-17T10:29:15.000Z"
     },
     {
-      "id": "hn:51074534",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "titleZh": "谷歌为Gemini模型推出密码分析安全保障",
-      "why": "谷歌正加强Gemini在抗密码分析方面的安全性，以防范潜在的安全威胁。",
-      "url": "https://news.ycombinator.com/item?id=51074534",
-      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "metric": {
-        "up": 181,
-        "comments": 211
-      },
-      "heat": 0.194,
-      "publishedAt": "2026-12-27T15:01:07.000Z"
-    },
-    {
       "id": "v2ex:1268071",
       "src": "v2ex",
       "source": "V2EX",
@@ -536,9 +519,9 @@
       "url": "https://www.v2ex.com/t/1268071",
       "link": "",
       "metric": {
-        "comments": 17
+        "comments": 18
       },
-      "heat": 0.17,
+      "heat": 0.167,
       "publishedAt": "2026-12-28T01:53:03.000Z"
     },
     {
@@ -554,8 +537,25 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.16,
+      "heat": 0.148,
       "publishedAt": "2026-12-27T11:36:13.000Z"
+    },
+    {
+      "id": "hn:51086611",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+      "titleZh": "关于Anthropic封禁研究人员账号的争议",
+      "why": "网友讨论Anthropic被指控未经允许使用研究成果并封禁相关人员账号",
+      "url": "https://news.ycombinator.com/item?id=51086611",
+      "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "metric": {
+        "up": 306,
+        "comments": 75
+      },
+      "heat": 0.143,
+      "publishedAt": "2026-12-28T12:36:17.000Z"
     },
     {
       "id": "v2ex:1268152",
@@ -570,8 +570,25 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.13,
+      "heat": 0.12,
       "publishedAt": "2026-12-28T04:51:30.000Z"
+    },
+    {
+      "id": "hn:51086663",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "titleZh": "SomebodyGPT：用人类反向替代AI的新概念项目",
+      "why": "网友讨论通过人类模拟AI响应来反讽当前AI生成内容泛滥的现象。",
+      "url": "https://news.ycombinator.com/item?id=51086663",
+      "link": "https://somebodygpt.com/",
+      "metric": {
+        "up": 166,
+        "comments": 87
+      },
+      "heat": 0.107,
+      "publishedAt": "2026-12-28T12:39:41.000Z"
     },
     {
       "id": "hn:51077159",
@@ -585,9 +602,9 @@
       "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
       "metric": {
         "up": 115,
-        "comments": 99
+        "comments": 100
       },
-      "heat": 0.101,
+      "heat": 0.099,
       "publishedAt": "2026-12-27T19:18:59.000Z"
     },
     {
@@ -603,25 +620,8 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.09,
+      "heat": 0.083,
       "publishedAt": "2026-12-28T11:35:12.000Z"
-    },
-    {
-      "id": "hn:51086663",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "SomebodyGPT – Humans Replace AI",
-      "titleZh": "SomebodyGPT：用人类反向替代AI的新概念项目",
-      "why": "网友讨论通过人类模拟AI响应来反讽当前AI生成内容泛滥的现象。",
-      "url": "https://news.ycombinator.com/item?id=51086663",
-      "link": "https://somebodygpt.com/",
-      "metric": {
-        "up": 133,
-        "comments": 66
-      },
-      "heat": 0.085,
-      "publishedAt": "2026-12-28T12:39:41.000Z"
     },
     {
       "id": "hn:51078365",
@@ -637,25 +637,8 @@
         "up": 75,
         "comments": 83
       },
-      "heat": 0.077,
+      "heat": 0.076,
       "publishedAt": "2026-12-27T21:24:28.000Z"
-    },
-    {
-      "id": "hn:51086611",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-      "titleZh": "关于Anthropic封禁研究人员账号的争议",
-      "why": "网友讨论Anthropic被指控未经允许使用研究成果并封禁相关人员账号",
-      "url": "https://news.ycombinator.com/item?id=51086611",
-      "link": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "metric": {
-        "up": 153,
-        "comments": 29
-      },
-      "heat": 0.068,
-      "publishedAt": "2026-12-28T12:36:17.000Z"
     },
     {
       "id": "hn:51079731",
@@ -668,7 +651,7 @@
       "url": "https://news.ycombinator.com/item?id=51079731",
       "link": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
       "metric": {
-        "up": 152,
+        "up": 153,
         "comments": 4
       },
       "heat": 0.051,
