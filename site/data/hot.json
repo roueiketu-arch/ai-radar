@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:47:43.778Z",
+  "updatedAt": "2026-12-28T10:17:44.896Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 24
+      "count": 25
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51080837",
       "link": "https://twitter.com/addyosmani/status/2137276318526148657",
       "metric": {
-        "up": 1398,
-        "comments": 394
+        "up": 1464,
+        "comments": 416
       },
       "heat": 1,
       "publishedAt": "2026-12-28T02:32:15.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1913,
-        "total": 127754
+        "total": 127796
       },
       "heat": 1,
-      "publishedAt": "2026-12-28T09:47:43.778Z"
+      "publishedAt": "2026-12-28T10:17:44.896Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1119,
-        "trend": 909
+        "likes": 1121,
+        "trend": 911
       },
       "heat": 1,
       "publishedAt": "2026-12-01T12:44:53.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1579,
-        "total": 21948
+        "total": 21994
       },
       "heat": 0.825,
-      "publishedAt": "2026-12-28T09:47:43.778Z"
+      "publishedAt": "2026-12-28T10:17:44.896Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2220,
-        "trend": 743
+        "likes": 2222,
+        "trend": 738
       },
-      "heat": 0.817,
+      "heat": 0.81,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -115,28 +115,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2991,
-        "trend": 664
+        "likes": 2993,
+        "trend": 660
       },
-      "heat": 0.73,
+      "heat": 0.724,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "阿里发布Qwen4-35B-A3B模型",
-      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 12032,
-        "trend": 610
-      },
-      "heat": 0.671,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -149,27 +132,28 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 785,
-        "trend": 601
+        "likes": 797,
+        "trend": 611
       },
-      "heat": 0.661,
+      "heat": 0.671,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
-      "id": "v2ex:1268040",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Skydive 操作手机淘宝，这也太丝滑了吧",
-      "titleZh": "PhysiClaw：实现AI操控手机的丝滑体验",
-      "why": "开发者展示了通过网页端遥控真实手机执行操作的效果，展现了智能硬件与自动化的结合。",
-      "url": "https://www.v2ex.com/t/1268040",
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "阿里发布Qwen4-35B-A3B模型",
+      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "comments": 40
+        "likes": 12034,
+        "trend": 608
       },
-      "heat": 0.606,
-      "publishedAt": "2026-12-28T01:04:21.000Z"
+      "heat": 0.667,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -185,8 +169,24 @@
         "likes": 654,
         "trend": 542
       },
-      "heat": 0.596,
+      "heat": 0.595,
       "publishedAt": "2026-12-23T13:48:21.000Z"
+    },
+    {
+      "id": "v2ex:1268040",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Skydive 操作手机淘宝，这也太丝滑了吧",
+      "titleZh": "PhysiClaw：实现AI操控手机的丝滑体验",
+      "why": "开发者展示了通过网页端遥控真实手机执行操作的效果，展现了智能硬件与自动化的结合。",
+      "url": "https://www.v2ex.com/t/1268040",
+      "link": "",
+      "metric": {
+        "comments": 42
+      },
+      "heat": 0.568,
+      "publishedAt": "2026-12-28T01:04:21.000Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -199,10 +199,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5357,
-        "trend": 510
+        "likes": 5358,
+        "trend": 507
       },
-      "heat": 0.561,
+      "heat": 0.557,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -217,10 +217,10 @@
       "link": "",
       "metric": {
         "stars": 963,
-        "total": 87687
+        "total": 87708
       },
       "heat": 0.503,
-      "publishedAt": "2026-12-28T09:47:43.778Z"
+      "publishedAt": "2026-12-28T10:17:44.896Z"
     },
     {
       "id": "hn:51073598",
@@ -236,8 +236,42 @@
         "up": 406,
         "comments": 316
       },
-      "heat": 0.475,
+      "heat": 0.452,
       "publishedAt": "2026-12-27T13:29:24.000Z"
+    },
+    {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA发布Nemotron-Labs-Cascade-3-30B-A3B模…",
+      "why": "NVIDIA推出的最新模型在Hugging Face上热度迅速攀升，引发社区关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 1242,
+        "trend": 406
+      },
+      "heat": 0.446,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "hf:model:tencent/Hy4.1-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "tencent/Hy4.1-flash（image-text-to-text）",
+      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
+      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "link": "",
+      "metric": {
+        "likes": 488,
+        "trend": 384
+      },
+      "heat": 0.422,
+      "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
       "id": "v2ex:1267982",
@@ -252,25 +286,42 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.47,
+      "heat": 0.419,
       "publishedAt": "2026-12-27T11:43:08.000Z"
     },
     {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "id": "hf:model:inclusionAI/Ling-3.3-flash",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA发布Nemotron-Labs-Cascade-3-30B-A3B模…",
-      "why": "NVIDIA推出的最新模型在Hugging Face上热度迅速攀升，引发社区关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
+      "titleZh": "轻量化图文模型 Ling-3.3-flash",
+      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "link": "",
       "metric": {
-        "likes": 1241,
-        "trend": 412
+        "likes": 469,
+        "trend": 379
       },
-      "heat": 0.453,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
+      "heat": 0.416,
+      "publishedAt": "2026-12-24T06:30:25.000Z"
+    },
+    {
+      "id": "github:0x0funky/agent-sprite-forge",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "0x0funky/agent-sprite-forge：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "titleZh": "Agent-Sprite-Forge：利用AI Agent一键生成2D游戏素材",
+      "why": "开发者利用AI Agent能力，让用户通过简单的指令就能生成游戏角色、动作及地图。",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "link": "",
+      "metric": {
+        "stars": 770,
+        "total": 9848
+      },
+      "heat": 0.403,
+      "publishedAt": "2026-12-28T10:17:44.896Z"
     },
     {
       "id": "v2ex:1268042",
@@ -285,7 +336,7 @@
       "metric": {
         "comments": 29
       },
-      "heat": 0.439,
+      "heat": 0.392,
       "publishedAt": "2026-12-28T01:15:14.000Z"
     },
     {
@@ -301,59 +352,8 @@
       "metric": {
         "comments": 28
       },
-      "heat": 0.424,
+      "heat": 0.378,
       "publishedAt": "2026-12-27T06:50:43.000Z"
-    },
-    {
-      "id": "hf:model:tencent/Hy4.1-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "tencent/Hy4.1-flash（image-text-to-text）",
-      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
-      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
-      "url": "https://huggingface.co/tencent/Hy4.1-flash",
-      "link": "",
-      "metric": {
-        "likes": 487,
-        "trend": 383
-      },
-      "heat": 0.421,
-      "publishedAt": "2026-12-22T12:27:47.000Z"
-    },
-    {
-      "id": "hf:model:inclusionAI/Ling-3.3-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
-      "titleZh": "轻量化图文模型 Ling-3.3-flash",
-      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "link": "",
-      "metric": {
-        "likes": 467,
-        "trend": 377
-      },
-      "heat": 0.415,
-      "publishedAt": "2026-12-24T06:30:25.000Z"
-    },
-    {
-      "id": "github:0x0funky/agent-sprite-forge",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "0x0funky/agent-sprite-forge：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "titleZh": "Agent-Sprite-Forge：利用AI Agent一键生成2D游戏素材",
-      "why": "开发者利用AI Agent能力，让用户通过简单的指令就能生成游戏角色、动作及地图。",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "link": "",
-      "metric": {
-        "stars": 770,
-        "total": 9807
-      },
-      "heat": 0.403,
-      "publishedAt": "2026-12-28T09:47:43.778Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -366,10 +366,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17658,
-        "trend": 339
+        "likes": 17659,
+        "trend": 337
       },
-      "heat": 0.373,
+      "heat": 0.37,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -384,10 +384,10 @@
       "link": "",
       "metric": {
         "stars": 675,
-        "total": 8418
+        "total": 8434
       },
       "heat": 0.353,
-      "publishedAt": "2026-12-28T09:47:43.778Z"
+      "publishedAt": "2026-12-28T10:17:44.896Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -400,10 +400,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 477,
-        "trend": 302
+        "likes": 479,
+        "trend": 303
       },
-      "heat": 0.332,
+      "heat": 0.333,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -418,10 +418,44 @@
       "link": "",
       "metric": {
         "likes": 1149,
-        "trend": 267
+        "trend": 266
       },
-      "heat": 0.294,
+      "heat": 0.292,
       "publishedAt": "2026-12-16T02:51:33.000Z"
+    },
+    {
+      "id": "hf:model:apple/FLiTo",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "apple/FLiTo（image-to-3d）",
+      "titleZh": "苹果推出 FLiTo 模型，支持图像转 3D 生成",
+      "why": "该模型在 Hugging Face 社区热度极高，专注于图像转 3D 任务。",
+      "url": "https://huggingface.co/apple/FLiTo",
+      "link": "",
+      "metric": {
+        "likes": 1119,
+        "trend": 243
+      },
+      "heat": 0.267,
+      "publishedAt": "2026-12-14T20:22:01.000Z"
+    },
+    {
+      "id": "github:google-gemini/demolab",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "google-gemini/demolab：Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "titleZh": "Google 官方开源 Gemini 演示案例的提示词与脚本",
+      "why": "谷歌公开了 Gemini 模型演示背后的技术细节、提示词技巧及脚本，方便开发者复现。",
+      "url": "https://github.com/google-gemini/demolab",
+      "link": "",
+      "metric": {
+        "stars": 504,
+        "total": 11551
+      },
+      "heat": 0.263,
+      "publishedAt": "2026-12-28T10:17:44.896Z"
     },
     {
       "id": "hn:51074534",
@@ -437,42 +471,8 @@
         "up": 176,
         "comments": 211
       },
-      "heat": 0.274,
+      "heat": 0.26,
       "publishedAt": "2026-12-27T15:01:07.000Z"
-    },
-    {
-      "id": "hf:model:apple/FLiTo",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "apple/FLiTo（image-to-3d）",
-      "titleZh": "苹果推出 FLiTo 模型，支持图像转 3D 生成",
-      "why": "该模型在 Hugging Face 社区热度极高，专注于图像转 3D 任务。",
-      "url": "https://huggingface.co/apple/FLiTo",
-      "link": "",
-      "metric": {
-        "likes": 1119,
-        "trend": 244
-      },
-      "heat": 0.268,
-      "publishedAt": "2026-12-14T20:22:01.000Z"
-    },
-    {
-      "id": "github:google-gemini/demolab",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "google-gemini/demolab：Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "titleZh": "Google 官方开源 Gemini 演示案例的提示词与脚本",
-      "why": "谷歌公开了 Gemini 模型演示背后的技术细节、提示词技巧及脚本，方便开发者复现。",
-      "url": "https://github.com/google-gemini/demolab",
-      "link": "",
-      "metric": {
-        "stars": 504,
-        "total": 11540
-      },
-      "heat": 0.263,
-      "publishedAt": "2026-12-28T09:47:43.778Z"
     },
     {
       "id": "v2ex:1268071",
@@ -487,7 +487,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.242,
+      "heat": 0.216,
       "publishedAt": "2026-12-28T01:53:03.000Z"
     },
     {
@@ -501,9 +501,9 @@
       "url": "https://www.v2ex.com/t/1267981",
       "link": "",
       "metric": {
-        "comments": 15
+        "comments": 16
       },
-      "heat": 0.227,
+      "heat": 0.216,
       "publishedAt": "2026-12-27T11:36:13.000Z"
     },
     {
@@ -536,7 +536,7 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.182,
+      "heat": 0.162,
       "publishedAt": "2026-12-28T04:51:30.000Z"
     },
     {
@@ -553,8 +553,24 @@
         "up": 114,
         "comments": 99
       },
-      "heat": 0.143,
+      "heat": 0.136,
       "publishedAt": "2026-12-27T19:18:59.000Z"
+    },
+    {
+      "id": "v2ex:1268270",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "难怪那么多人被封，新闻来了 ——“Anthropic 承认曾在 Claude 桌面版内置隐藏程序，远程扫描用户电脑”",
+      "titleZh": "Anthropic 回应 Claude 桌面版扫描用户电脑争议",
+      "why": "网友热议 Claude 桌面版疑似存在违规扫描行为，引发隐私安全担忧。",
+      "url": "https://www.v2ex.com/t/1268270",
+      "link": "",
+      "metric": {
+        "comments": 10
+      },
+      "heat": 0.135,
+      "publishedAt": "2026-12-28T09:50:30.000Z"
     },
     {
       "id": "github:nvidia/warp",
@@ -568,10 +584,10 @@
       "link": "",
       "metric": {
         "stars": 230,
-        "total": 8382
+        "total": 8389
       },
       "heat": 0.12,
-      "publishedAt": "2026-12-28T09:47:43.778Z"
+      "publishedAt": "2026-12-28T10:17:44.896Z"
     },
     {
       "id": "github:openai/whisper",
@@ -585,27 +601,10 @@
       "link": "",
       "metric": {
         "stars": 204,
-        "total": 116575
+        "total": 116588
       },
       "heat": 0.107,
-      "publishedAt": "2026-12-28T09:47:43.778Z"
-    },
-    {
-      "id": "hn:51078365",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "US AI Compute to More Than Quintuple by 2028",
-      "titleZh": "预测：到2028年美国AI算力需求将增长五倍以上",
-      "why": "行业分析指出AI基础设施建设需加速以满足爆发式的算力需求。",
-      "url": "https://news.ycombinator.com/item?id=51078365",
-      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-      "metric": {
-        "up": 70,
-        "comments": 80
-      },
-      "heat": 0.105,
-      "publishedAt": "2026-12-27T21:24:28.000Z"
+      "publishedAt": "2026-12-28T10:17:44.896Z"
     },
     {
       "id": "github:agegr/pi-web",
@@ -619,10 +618,27 @@
       "link": "",
       "metric": {
         "stars": 200,
-        "total": 9686
+        "total": 9692
       },
       "heat": 0.105,
-      "publishedAt": "2026-12-28T09:47:43.778Z"
+      "publishedAt": "2026-12-28T10:17:44.896Z"
+    },
+    {
+      "id": "hn:51078365",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "titleZh": "预测：到2028年美国AI算力需求将增长五倍以上",
+      "why": "行业分析指出AI基础设施建设需加速以满足爆发式的算力需求。",
+      "url": "https://news.ycombinator.com/item?id=51078365",
+      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "metric": {
+        "up": 73,
+        "comments": 80
+      },
+      "heat": 0.101,
+      "publishedAt": "2026-12-27T21:24:28.000Z"
     },
     {
       "id": "hn:51079731",
@@ -638,7 +654,7 @@
         "up": 151,
         "comments": 4
       },
-      "heat": 0.073,
+      "heat": 0.069,
       "publishedAt": "2026-12-28T00:07:54.000Z"
     },
     {
@@ -652,10 +668,10 @@
       "url": "https://news.ycombinator.com/item?id=51081563",
       "link": "https://twitter.com/mgrczyk/status/2136614860826067238",
       "metric": {
-        "up": 48,
+        "up": 51,
         "comments": 33
       },
-      "heat": 0.052,
+      "heat": 0.051,
       "publishedAt": "2026-12-28T03:56:36.000Z"
     },
     {
@@ -670,27 +686,10 @@
       "link": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
       "metric": {
         "up": 62,
-        "comments": 4
+        "comments": 5
       },
-      "heat": 0.032,
+      "heat": 0.031,
       "publishedAt": "2026-12-27T22:55:25.000Z"
-    },
-    {
-      "id": "github:lusor-ai/lusor",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "lusor-ai/lusor：Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "titleZh": "Lusor：支持在云端大规模部署移动智能体",
-      "why": "通过云端运行真实手机设备，旨在解决智能体在移动端的部署难题。",
-      "url": "https://github.com/lusor-ai/lusor",
-      "link": "",
-      "metric": {
-        "stars": 58,
-        "total": 2118
-      },
-      "heat": 0.03,
-      "publishedAt": "2026-12-28T09:47:43.778Z"
     }
   ],
   "homeCount": 5
