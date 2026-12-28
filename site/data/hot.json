@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-28T06:17:43.714Z",
+  "updatedAt": "2026-12-28T06:47:42.322Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 17
+      "count": 18
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51080837",
       "link": "https://twitter.com/addyosmani/status/2137276318526148657",
       "metric": {
-        "up": 782,
-        "comments": 215
+        "up": 887,
+        "comments": 246
       },
       "heat": 1,
       "publishedAt": "2026-12-28T02:32:15.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1913,
-        "total": 127363
+        "total": 127437
       },
       "heat": 1,
-      "publishedAt": "2026-12-28T06:17:43.714Z"
+      "publishedAt": "2026-12-28T06:47:42.322Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -64,28 +64,11 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1096,
-        "trend": 892
+        "likes": 1100,
+        "trend": 894
       },
       "heat": 1,
       "publishedAt": "2026-12-01T12:44:53.000Z"
-    },
-    {
-      "id": "hn:51072023",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "titleZh": "日本年度热词选出 \"gyurareru\"，指代被 AI 取代工作",
-      "why": "该词反映了社会对 AI 技术替代人类工作的担忧和讨论。",
-      "url": "https://news.ycombinator.com/item?id=51072023",
-      "link": "https://www.nippon.com/en/articles/-/58275",
-      "metric": {
-        "up": 541,
-        "comments": 266
-      },
-      "heat": 0.885,
-      "publishedAt": "2026-12-27T09:16:39.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -98,10 +81,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2207,
-        "trend": 763
+        "likes": 2209,
+        "trend": 756
       },
-      "heat": 0.855,
+      "heat": 0.846,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -116,27 +99,27 @@
       "link": "",
       "metric": {
         "stars": 1579,
-        "total": 21583
+        "total": 21640
       },
       "heat": 0.825,
-      "publishedAt": "2026-12-28T06:17:43.714Z"
+      "publishedAt": "2026-12-28T06:47:42.322Z"
     },
     {
-      "id": "hn:51073598",
+      "id": "hn:51072023",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "titleZh": "Nvidia AI芯片制造消耗全球6-9%的EUV光刻产能",
-      "why": "数据显示Nvidia对先进制程设备需求激增，AI芯片产能占比大幅提升。",
-      "url": "https://news.ycombinator.com/item?id=51073598",
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "titleZh": "日本年度热词选出 \"gyurareru\"，指代被 AI 取代工作",
+      "why": "该词反映了社会对 AI 技术替代人类工作的担忧和讨论。",
+      "url": "https://news.ycombinator.com/item?id=51072023",
+      "link": "https://www.nippon.com/en/articles/-/58275",
       "metric": {
-        "up": 390,
-        "comments": 302
+        "up": 542,
+        "comments": 267
       },
-      "heat": 0.82,
-      "publishedAt": "2026-12-27T13:29:24.000Z"
+      "heat": 0.78,
+      "publishedAt": "2026-12-27T09:16:39.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -150,10 +133,27 @@
       "link": "",
       "metric": {
         "likes": 2987,
-        "trend": 681
+        "trend": 680
       },
-      "heat": 0.763,
+      "heat": 0.761,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hn:51073598",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "titleZh": "Nvidia AI芯片制造消耗全球6-9%的EUV光刻产能",
+      "why": "数据显示Nvidia对先进制程设备需求激增，AI芯片产能占比大幅提升。",
+      "url": "https://news.ycombinator.com/item?id=51073598",
+      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "metric": {
+        "up": 393,
+        "comments": 304
+      },
+      "heat": 0.726,
+      "publishedAt": "2026-12-27T13:29:24.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -166,11 +166,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12008,
-        "trend": 610
+        "likes": 12011,
+        "trend": 611
       },
-      "heat": 0.684,
+      "heat": 0.683,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hf:model:TelegramMessenger/TinyASR",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "TelegramMessenger/TinyASR（automatic-speech-recognition）",
+      "titleZh": "Telegram开源轻量级语音识别模型TinyASR",
+      "why": "Telegram发布的轻量化自动语音识别模型，在Hugging Face上获得社区关注。",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "link": "",
+      "metric": {
+        "likes": 719,
+        "trend": 541
+      },
+      "heat": 0.605,
+      "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -183,8 +200,8 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 646,
-        "trend": 536
+        "likes": 647,
+        "trend": 537
       },
       "heat": 0.601,
       "publishedAt": "2026-12-23T13:48:21.000Z"
@@ -201,27 +218,10 @@
       "link": "",
       "metric": {
         "likes": 5346,
-        "trend": 532
+        "trend": 528
       },
-      "heat": 0.596,
+      "heat": 0.591,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "hf:model:TelegramMessenger/TinyASR",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "TelegramMessenger/TinyASR（automatic-speech-recognition）",
-      "titleZh": "Telegram开源轻量级语音识别模型TinyASR",
-      "why": "Telegram发布的轻量化自动语音识别模型，在Hugging Face上获得社区关注。",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-      "link": "",
-      "metric": {
-        "likes": 709,
-        "trend": 532
-      },
-      "heat": 0.596,
-      "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
       "id": "github:opendatalab/mineru",
@@ -235,10 +235,10 @@
       "link": "",
       "metric": {
         "stars": 963,
-        "total": 87500
+        "total": 87536
       },
       "heat": 0.503,
-      "publishedAt": "2026-12-28T06:17:43.714Z"
+      "publishedAt": "2026-12-28T06:47:42.322Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -252,10 +252,26 @@
       "link": "",
       "metric": {
         "likes": 1238,
-        "trend": 447
+        "trend": 441
       },
-      "heat": 0.501,
+      "heat": 0.493,
       "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "v2ex:1268040",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Skydive 操作手机淘宝，这也太丝滑了吧",
+      "titleZh": "PhysiClaw：实现AI操控手机的丝滑体验",
+      "why": "开发者展示了通过网页端遥控真实手机执行操作的效果，展现了智能硬件与自动化的结合。",
+      "url": "https://www.v2ex.com/t/1268040",
+      "link": "",
+      "metric": {
+        "comments": 36
+      },
+      "heat": 0.48,
+      "publishedAt": "2026-12-28T01:04:21.000Z"
     },
     {
       "id": "hn:51074534",
@@ -271,24 +287,8 @@
         "up": 175,
         "comments": 211
       },
-      "heat": 0.493,
+      "heat": 0.433,
       "publishedAt": "2026-12-27T15:01:07.000Z"
-    },
-    {
-      "id": "v2ex:1268040",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Skydive 操作手机淘宝，这也太丝滑了吧",
-      "titleZh": "PhysiClaw：实现AI操控手机的丝滑体验",
-      "why": "开发者展示了通过网页端遥控真实手机执行操作的效果，展现了智能硬件与自动化的结合。",
-      "url": "https://www.v2ex.com/t/1268040",
-      "link": "",
-      "metric": {
-        "comments": 36
-      },
-      "heat": 0.493,
-      "publishedAt": "2026-12-28T01:04:21.000Z"
     },
     {
       "id": "hf:model:inclusionAI/Ling-3.3-flash",
@@ -321,7 +321,7 @@
         "likes": 482,
         "trend": 379
       },
-      "heat": 0.425,
+      "heat": 0.424,
       "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
@@ -336,10 +336,10 @@
       "link": "",
       "metric": {
         "stars": 770,
-        "total": 9502
+        "total": 9556
       },
       "heat": 0.403,
-      "publishedAt": "2026-12-28T06:17:43.714Z"
+      "publishedAt": "2026-12-28T06:47:42.322Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -352,8 +352,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17635,
-        "trend": 343
+        "likes": 17637,
+        "trend": 344
       },
       "heat": 0.385,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -371,7 +371,7 @@
       "metric": {
         "comments": 28
       },
-      "heat": 0.384,
+      "heat": 0.373,
       "publishedAt": "2026-12-27T06:50:43.000Z"
     },
     {
@@ -387,7 +387,7 @@
       "metric": {
         "comments": 27
       },
-      "heat": 0.37,
+      "heat": 0.36,
       "publishedAt": "2026-12-27T11:43:08.000Z"
     },
     {
@@ -402,10 +402,10 @@
       "link": "",
       "metric": {
         "stars": 675,
-        "total": 8285
+        "total": 8306
       },
       "heat": 0.353,
-      "publishedAt": "2026-12-28T06:17:43.714Z"
+      "publishedAt": "2026-12-28T06:47:42.322Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -418,10 +418,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 461,
-        "trend": 290
+        "likes": 464,
+        "trend": 293
       },
-      "heat": 0.325,
+      "heat": 0.328,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -438,24 +438,8 @@
         "likes": 1147,
         "trend": 279
       },
-      "heat": 0.313,
+      "heat": 0.312,
       "publishedAt": "2026-12-16T02:51:33.000Z"
-    },
-    {
-      "id": "v2ex:1268042",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "帮你们试了一下, GPT Pro100 的周额度应该是 10 亿 token, 周日用了 80%, 显示消耗 7.8 亿",
-      "titleZh": "实测发现GPT Pro 100周额度高达10亿Token",
-      "why": "网友通过实测揭示了GPT高级会员的超大额度限制，引起了关于使用上限的讨论。",
-      "url": "https://www.v2ex.com/t/1268042",
-      "link": "",
-      "metric": {
-        "comments": 21
-      },
-      "heat": 0.288,
-      "publishedAt": "2026-12-28T01:15:14.000Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -471,8 +455,24 @@
         "likes": 1118,
         "trend": 254
       },
-      "heat": 0.285,
+      "heat": 0.284,
       "publishedAt": "2026-12-14T20:22:01.000Z"
+    },
+    {
+      "id": "v2ex:1268042",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "帮你们试了一下, GPT Pro100 的周额度应该是 10 亿 token, 周日用了 80%, 显示消耗 7.8 亿",
+      "titleZh": "实测发现GPT Pro 100周额度高达10亿Token",
+      "why": "网友通过实测揭示了GPT高级会员的超大额度限制，引起了关于使用上限的讨论。",
+      "url": "https://www.v2ex.com/t/1268042",
+      "link": "",
+      "metric": {
+        "comments": 21
+      },
+      "heat": 0.28,
+      "publishedAt": "2026-12-28T01:15:14.000Z"
     },
     {
       "id": "github:google-gemini/demolab",
@@ -486,27 +486,10 @@
       "link": "",
       "metric": {
         "stars": 504,
-        "total": 11452
+        "total": 11467
       },
       "heat": 0.263,
-      "publishedAt": "2026-12-28T06:17:43.714Z"
-    },
-    {
-      "id": "hn:51077159",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Things AI won't do in 2027",
-      "titleZh": "AI 在 2027 年做不到的事",
-      "why": "针对 AI 发展上限的讨论引发热议，社区正探讨哪些人类特质仍无法被替代。",
-      "url": "https://news.ycombinator.com/item?id=51077159",
-      "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-      "metric": {
-        "up": 107,
-        "comments": 98
-      },
-      "heat": 0.25,
-      "publishedAt": "2026-12-27T19:18:59.000Z"
+      "publishedAt": "2026-12-28T06:47:42.322Z"
     },
     {
       "id": "hf:model:facebook/ActionMeshV2",
@@ -522,8 +505,25 @@
         "likes": 384,
         "trend": 198
       },
-      "heat": 0.222,
+      "heat": 0.221,
       "publishedAt": "2026-12-10T11:37:44.000Z"
+    },
+    {
+      "id": "hn:51077159",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Things AI won't do in 2027",
+      "titleZh": "AI 在 2027 年做不到的事",
+      "why": "针对 AI 发展上限的讨论引发热议，社区正探讨哪些人类特质仍无法被替代。",
+      "url": "https://news.ycombinator.com/item?id=51077159",
+      "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "metric": {
+        "up": 108,
+        "comments": 98
+      },
+      "heat": 0.22,
+      "publishedAt": "2026-12-27T19:18:59.000Z"
     },
     {
       "id": "v2ex:1268071",
@@ -538,7 +538,7 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.192,
+      "heat": 0.187,
       "publishedAt": "2026-12-28T01:53:03.000Z"
     },
     {
@@ -554,7 +554,7 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.192,
+      "heat": 0.187,
       "publishedAt": "2026-12-27T11:36:13.000Z"
     },
     {
@@ -569,9 +569,9 @@
       "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
       "metric": {
         "up": 68,
-        "comments": 77
+        "comments": 78
       },
-      "heat": 0.183,
+      "heat": 0.162,
       "publishedAt": "2026-12-27T21:24:28.000Z"
     },
     {
@@ -587,8 +587,42 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.137,
+      "heat": 0.133,
       "publishedAt": "2026-12-27T05:55:02.000Z"
+    },
+    {
+      "id": "github:nvidia/warp",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NVIDIA/warp：A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "titleZh": "NVIDIA Warp：高性能GPU加速模拟与机器学习框架",
+      "why": "NVIDIA推出的高性能计算库，广泛应用于机器人仿真和机器学习领域。",
+      "url": "https://github.com/NVIDIA/warp",
+      "link": "",
+      "metric": {
+        "stars": 230,
+        "total": 8231
+      },
+      "heat": 0.12,
+      "publishedAt": "2026-12-28T06:47:42.322Z"
+    },
+    {
+      "id": "github:yushui2022/moltskin-browser",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "yushui2022/Moltskin-Browser：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "titleZh": "Moltskin-Browser：面向 AI 智能体的开源指纹浏览器",
+      "why": "基于 Chromium 开发，为 Claude 和 GPT 等智能体提供隔离环境和代理支持。",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "link": "",
+      "metric": {
+        "stars": 227,
+        "total": 1393
+      },
+      "heat": 0.119,
+      "publishedAt": "2026-12-28T06:47:42.322Z"
     },
     {
       "id": "hn:51079731",
@@ -604,42 +638,8 @@
         "up": 150,
         "comments": 4
       },
-      "heat": 0.13,
+      "heat": 0.115,
       "publishedAt": "2026-12-28T00:07:54.000Z"
-    },
-    {
-      "id": "github:nvidia/warp",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NVIDIA/warp：A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "titleZh": "NVIDIA Warp：高性能GPU加速模拟与机器学习框架",
-      "why": "NVIDIA推出的高性能计算库，广泛应用于机器人仿真和机器学习领域。",
-      "url": "https://github.com/NVIDIA/warp",
-      "link": "",
-      "metric": {
-        "stars": 230,
-        "total": 8216
-      },
-      "heat": 0.12,
-      "publishedAt": "2026-12-28T06:17:43.714Z"
-    },
-    {
-      "id": "github:yushui2022/moltskin-browser",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "yushui2022/Moltskin-Browser：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "titleZh": "Moltskin-Browser：面向 AI 智能体的开源指纹浏览器",
-      "why": "基于 Chromium 开发，为 Claude 和 GPT 等智能体提供隔离环境和代理支持。",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "link": "",
-      "metric": {
-        "stars": 227,
-        "total": 1367
-      },
-      "heat": 0.119,
-      "publishedAt": "2026-12-28T06:17:43.714Z"
     },
     {
       "id": "github:openai/whisper",
@@ -653,10 +653,10 @@
       "link": "",
       "metric": {
         "stars": 204,
-        "total": 116495
+        "total": 116512
       },
       "heat": 0.107,
-      "publishedAt": "2026-12-28T06:17:43.714Z"
+      "publishedAt": "2026-12-28T06:47:42.322Z"
     },
     {
       "id": "github:agegr/pi-web",
@@ -670,10 +670,10 @@
       "link": "",
       "metric": {
         "stars": 200,
-        "total": 9626
+        "total": 9639
       },
       "heat": 0.105,
-      "publishedAt": "2026-12-28T06:17:43.714Z"
+      "publishedAt": "2026-12-28T06:47:42.322Z"
     },
     {
       "id": "v2ex:1267987",
@@ -688,7 +688,7 @@
       "metric": {
         "comments": 6
       },
-      "heat": 0.082,
+      "heat": 0.08,
       "publishedAt": "2026-12-27T11:57:01.000Z"
     }
   ],
