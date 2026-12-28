@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:47:42.322Z",
+  "updatedAt": "2026-12-28T07:17:43.618Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 21
+      "count": 22
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51080837",
       "link": "https://twitter.com/addyosmani/status/2137276318526148657",
       "metric": {
-        "up": 887,
-        "comments": 246
+        "up": 969,
+        "comments": 271
       },
       "heat": 1,
       "publishedAt": "2026-12-28T02:32:15.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1913,
-        "total": 127437
+        "total": 127492
       },
       "heat": 1,
-      "publishedAt": "2026-12-28T06:47:42.322Z"
+      "publishedAt": "2026-12-28T07:17:43.618Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1100,
-        "trend": 894
+        "likes": 1103,
+        "trend": 895
       },
       "heat": 1,
       "publishedAt": "2026-12-01T12:44:53.000Z"
@@ -82,9 +82,9 @@
       "link": "",
       "metric": {
         "likes": 2209,
-        "trend": 756
+        "trend": 755
       },
-      "heat": 0.846,
+      "heat": 0.844,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -99,27 +99,10 @@
       "link": "",
       "metric": {
         "stars": 1579,
-        "total": 21640
+        "total": 21695
       },
       "heat": 0.825,
-      "publishedAt": "2026-12-28T06:47:42.322Z"
-    },
-    {
-      "id": "hn:51072023",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "titleZh": "日本年度热词选出 \"gyurareru\"，指代被 AI 取代工作",
-      "why": "该词反映了社会对 AI 技术替代人类工作的担忧和讨论。",
-      "url": "https://news.ycombinator.com/item?id=51072023",
-      "link": "https://www.nippon.com/en/articles/-/58275",
-      "metric": {
-        "up": 542,
-        "comments": 267
-      },
-      "heat": 0.78,
-      "publishedAt": "2026-12-27T09:16:39.000Z"
+      "publishedAt": "2026-12-28T07:17:43.618Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -132,28 +115,28 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2987,
-        "trend": 680
+        "likes": 2988,
+        "trend": 677
       },
-      "heat": 0.761,
+      "heat": 0.756,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
-      "id": "hn:51073598",
+      "id": "hn:51072023",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "titleZh": "Nvidia AI芯片制造消耗全球6-9%的EUV光刻产能",
-      "why": "数据显示Nvidia对先进制程设备需求激增，AI芯片产能占比大幅提升。",
-      "url": "https://news.ycombinator.com/item?id=51073598",
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "titleZh": "日本年度热词选出 \"gyurareru\"，指代被 AI 取代工作",
+      "why": "该词反映了社会对 AI 技术替代人类工作的担忧和讨论。",
+      "url": "https://news.ycombinator.com/item?id=51072023",
+      "link": "https://www.nippon.com/en/articles/-/58275",
       "metric": {
-        "up": 393,
-        "comments": 304
+        "up": 545,
+        "comments": 267
       },
-      "heat": 0.726,
-      "publishedAt": "2026-12-27T13:29:24.000Z"
+      "heat": 0.714,
+      "publishedAt": "2026-12-27T09:16:39.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -166,11 +149,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12011,
+        "likes": 12015,
         "trend": 611
       },
       "heat": 0.683,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:51073598",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "titleZh": "Nvidia AI芯片制造消耗全球6-9%的EUV光刻产能",
+      "why": "数据显示Nvidia对先进制程设备需求激增，AI芯片产能占比大幅提升。",
+      "url": "https://news.ycombinator.com/item?id=51073598",
+      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "metric": {
+        "up": 398,
+        "comments": 307
+      },
+      "heat": 0.67,
+      "publishedAt": "2026-12-27T13:29:24.000Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -183,10 +183,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 719,
-        "trend": 541
+        "likes": 734,
+        "trend": 555
       },
-      "heat": 0.605,
+      "heat": 0.62,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -200,8 +200,8 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 647,
-        "trend": 537
+        "likes": 649,
+        "trend": 538
       },
       "heat": 0.601,
       "publishedAt": "2026-12-23T13:48:21.000Z"
@@ -217,8 +217,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5346,
-        "trend": 528
+        "likes": 5349,
+        "trend": 529
       },
       "heat": 0.591,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -235,10 +235,10 @@
       "link": "",
       "metric": {
         "stars": 963,
-        "total": 87536
+        "total": 87559
       },
       "heat": 0.503,
-      "publishedAt": "2026-12-28T06:47:42.322Z"
+      "publishedAt": "2026-12-28T07:17:43.618Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -252,9 +252,9 @@
       "link": "",
       "metric": {
         "likes": 1238,
-        "trend": 441
+        "trend": 434
       },
-      "heat": 0.493,
+      "heat": 0.485,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -270,8 +270,75 @@
       "metric": {
         "comments": 36
       },
-      "heat": 0.48,
+      "heat": 0.468,
       "publishedAt": "2026-12-28T01:04:21.000Z"
+    },
+    {
+      "id": "hf:model:inclusionAI/Ling-3.3-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
+      "titleZh": "轻量化图文模型 Ling-3.3-flash",
+      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "link": "",
+      "metric": {
+        "likes": 459,
+        "trend": 388
+      },
+      "heat": 0.434,
+      "publishedAt": "2026-12-24T06:30:25.000Z"
+    },
+    {
+      "id": "hf:model:tencent/Hy4.1-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "tencent/Hy4.1-flash（image-text-to-text）",
+      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
+      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "link": "",
+      "metric": {
+        "likes": 483,
+        "trend": 380
+      },
+      "heat": 0.425,
+      "publishedAt": "2026-12-22T12:27:47.000Z"
+    },
+    {
+      "id": "v2ex:1267982",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有没有什么允许写爬虫的模型？",
+      "titleZh": "求推荐可辅助编写爬虫代码的AI模型",
+      "why": "开发者寻求能绕过反爬机制的模型，讨论各主流大模型在处理爬虫任务时的合规拒绝策略。",
+      "url": "https://www.v2ex.com/t/1267982",
+      "link": "",
+      "metric": {
+        "comments": 31
+      },
+      "heat": 0.403,
+      "publishedAt": "2026-12-27T11:43:08.000Z"
+    },
+    {
+      "id": "github:0x0funky/agent-sprite-forge",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "0x0funky/agent-sprite-forge：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "titleZh": "Agent-Sprite-Forge：利用AI Agent一键生成2D游戏素材",
+      "why": "开发者利用AI Agent能力，让用户通过简单的指令就能生成游戏角色、动作及地图。",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "link": "",
+      "metric": {
+        "stars": 770,
+        "total": 9593
+      },
+      "heat": 0.403,
+      "publishedAt": "2026-12-28T07:17:43.618Z"
     },
     {
       "id": "hn:51074534",
@@ -287,59 +354,8 @@
         "up": 175,
         "comments": 211
       },
-      "heat": 0.433,
+      "heat": 0.395,
       "publishedAt": "2026-12-27T15:01:07.000Z"
-    },
-    {
-      "id": "hf:model:inclusionAI/Ling-3.3-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
-      "titleZh": "轻量化图文模型 Ling-3.3-flash",
-      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "link": "",
-      "metric": {
-        "likes": 455,
-        "trend": 384
-      },
-      "heat": 0.43,
-      "publishedAt": "2026-12-24T06:30:25.000Z"
-    },
-    {
-      "id": "hf:model:tencent/Hy4.1-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "tencent/Hy4.1-flash（image-text-to-text）",
-      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
-      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
-      "url": "https://huggingface.co/tencent/Hy4.1-flash",
-      "link": "",
-      "metric": {
-        "likes": 482,
-        "trend": 379
-      },
-      "heat": 0.424,
-      "publishedAt": "2026-12-22T12:27:47.000Z"
-    },
-    {
-      "id": "github:0x0funky/agent-sprite-forge",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "0x0funky/agent-sprite-forge：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "titleZh": "Agent-Sprite-Forge：利用AI Agent一键生成2D游戏素材",
-      "why": "开发者利用AI Agent能力，让用户通过简单的指令就能生成游戏角色、动作及地图。",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "link": "",
-      "metric": {
-        "stars": 770,
-        "total": 9556
-      },
-      "heat": 0.403,
-      "publishedAt": "2026-12-28T06:47:42.322Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -352,10 +368,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17637,
-        "trend": 344
+        "likes": 17641,
+        "trend": 343
       },
-      "heat": 0.385,
+      "heat": 0.383,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -371,24 +387,8 @@
       "metric": {
         "comments": 28
       },
-      "heat": 0.373,
+      "heat": 0.364,
       "publishedAt": "2026-12-27T06:50:43.000Z"
-    },
-    {
-      "id": "v2ex:1267982",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有没有什么允许写爬虫的模型？",
-      "titleZh": "求推荐可辅助编写爬虫代码的AI模型",
-      "why": "开发者寻求能绕过反爬机制的模型，讨论各主流大模型在处理爬虫任务时的合规拒绝策略。",
-      "url": "https://www.v2ex.com/t/1267982",
-      "link": "",
-      "metric": {
-        "comments": 27
-      },
-      "heat": 0.36,
-      "publishedAt": "2026-12-27T11:43:08.000Z"
     },
     {
       "id": "github:sergebulaev/linkedin-skills",
@@ -402,10 +402,10 @@
       "link": "",
       "metric": {
         "stars": 675,
-        "total": 8306
+        "total": 8318
       },
       "heat": 0.353,
-      "publishedAt": "2026-12-28T06:47:42.322Z"
+      "publishedAt": "2026-12-28T07:17:43.618Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -418,8 +418,8 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 464,
-        "trend": 293
+        "likes": 466,
+        "trend": 294
       },
       "heat": 0.328,
       "publishedAt": "2026-12-15T14:57:55.000Z"
@@ -435,11 +435,27 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 1147,
-        "trend": 279
+        "likes": 1148,
+        "trend": 278
       },
-      "heat": 0.312,
+      "heat": 0.311,
       "publishedAt": "2026-12-16T02:51:33.000Z"
+    },
+    {
+      "id": "v2ex:1268042",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "帮你们试了一下, GPT Pro100 的周额度应该是 10 亿 token, 周日用了 80%, 显示消耗 7.8 亿",
+      "titleZh": "实测发现GPT Pro 100周额度高达10亿Token",
+      "why": "网友通过实测揭示了GPT高级会员的超大额度限制，引起了关于使用上限的讨论。",
+      "url": "https://www.v2ex.com/t/1268042",
+      "link": "",
+      "metric": {
+        "comments": 23
+      },
+      "heat": 0.299,
+      "publishedAt": "2026-12-28T01:15:14.000Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -453,26 +469,10 @@
       "link": "",
       "metric": {
         "likes": 1118,
-        "trend": 254
+        "trend": 252
       },
-      "heat": 0.284,
+      "heat": 0.282,
       "publishedAt": "2026-12-14T20:22:01.000Z"
-    },
-    {
-      "id": "v2ex:1268042",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "帮你们试了一下, GPT Pro100 的周额度应该是 10 亿 token, 周日用了 80%, 显示消耗 7.8 亿",
-      "titleZh": "实测发现GPT Pro 100周额度高达10亿Token",
-      "why": "网友通过实测揭示了GPT高级会员的超大额度限制，引起了关于使用上限的讨论。",
-      "url": "https://www.v2ex.com/t/1268042",
-      "link": "",
-      "metric": {
-        "comments": 21
-      },
-      "heat": 0.28,
-      "publishedAt": "2026-12-28T01:15:14.000Z"
     },
     {
       "id": "github:google-gemini/demolab",
@@ -486,10 +486,10 @@
       "link": "",
       "metric": {
         "stars": 504,
-        "total": 11467
+        "total": 11479
       },
       "heat": 0.263,
-      "publishedAt": "2026-12-28T06:47:42.322Z"
+      "publishedAt": "2026-12-28T07:17:43.618Z"
     },
     {
       "id": "hf:model:facebook/ActionMeshV2",
@@ -519,11 +519,27 @@
       "url": "https://news.ycombinator.com/item?id=51077159",
       "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
       "metric": {
-        "up": 108,
-        "comments": 98
+        "up": 109,
+        "comments": 99
       },
-      "heat": 0.22,
+      "heat": 0.203,
       "publishedAt": "2026-12-27T19:18:59.000Z"
+    },
+    {
+      "id": "v2ex:1267981",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "deepseek 这次真的站起来了！",
+      "titleZh": "DeepSeek 1214版本发布，用户称体验大为改观",
+      "why": "网友实测发现最新版本在处理工作任务时表现优异，对比此前版本有显著提升。",
+      "url": "https://www.v2ex.com/t/1267981",
+      "link": "",
+      "metric": {
+        "comments": 15
+      },
+      "heat": 0.195,
+      "publishedAt": "2026-12-27T11:36:13.000Z"
     },
     {
       "id": "v2ex:1268071",
@@ -538,24 +554,8 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.187,
+      "heat": 0.182,
       "publishedAt": "2026-12-28T01:53:03.000Z"
-    },
-    {
-      "id": "v2ex:1267981",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "deepseek 这次真的站起来了！",
-      "titleZh": "DeepSeek 1214版本发布，用户称体验大为改观",
-      "why": "网友实测发现最新版本在处理工作任务时表现优异，对比此前版本有显著提升。",
-      "url": "https://www.v2ex.com/t/1267981",
-      "link": "",
-      "metric": {
-        "comments": 14
-      },
-      "heat": 0.187,
-      "publishedAt": "2026-12-27T11:36:13.000Z"
     },
     {
       "id": "hn:51078365",
@@ -569,26 +569,10 @@
       "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
       "metric": {
         "up": 68,
-        "comments": 78
+        "comments": 79
       },
-      "heat": 0.162,
+      "heat": 0.15,
       "publishedAt": "2026-12-27T21:24:28.000Z"
-    },
-    {
-      "id": "v2ex:1267934",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "理性讨论，Plus 的周额度/5 小时额度比例是不是太高了",
-      "titleZh": "ChatGPT Plus 与其他模型额度分配讨论",
-      "why": "网友热议不同大模型的使用限额及其在多模型协作场景下的优劣。",
-      "url": "https://www.v2ex.com/t/1267934",
-      "link": "",
-      "metric": {
-        "comments": 10
-      },
-      "heat": 0.133,
-      "publishedAt": "2026-12-27T05:55:02.000Z"
     },
     {
       "id": "github:nvidia/warp",
@@ -602,10 +586,10 @@
       "link": "",
       "metric": {
         "stars": 230,
-        "total": 8231
+        "total": 8233
       },
       "heat": 0.12,
-      "publishedAt": "2026-12-28T06:47:42.322Z"
+      "publishedAt": "2026-12-28T07:17:43.618Z"
     },
     {
       "id": "github:yushui2022/moltskin-browser",
@@ -619,27 +603,10 @@
       "link": "",
       "metric": {
         "stars": 227,
-        "total": 1393
+        "total": 1415
       },
       "heat": 0.119,
-      "publishedAt": "2026-12-28T06:47:42.322Z"
-    },
-    {
-      "id": "hn:51079731",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-      "titleZh": "Anthropic工程师探讨Claude是否应具备有条件杀伤决策权",
-      "why": "该观点引发了关于AI伦理、安全边界以及大模型在关键决策中作用的激烈讨论。",
-      "url": "https://news.ycombinator.com/item?id=51079731",
-      "link": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-      "metric": {
-        "up": 150,
-        "comments": 4
-      },
-      "heat": 0.115,
-      "publishedAt": "2026-12-28T00:07:54.000Z"
+      "publishedAt": "2026-12-28T07:17:43.618Z"
     },
     {
       "id": "github:openai/whisper",
@@ -653,10 +620,27 @@
       "link": "",
       "metric": {
         "stars": 204,
-        "total": 116512
+        "total": 116524
       },
       "heat": 0.107,
-      "publishedAt": "2026-12-28T06:47:42.322Z"
+      "publishedAt": "2026-12-28T07:17:43.618Z"
+    },
+    {
+      "id": "hn:51079731",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "titleZh": "Anthropic工程师探讨Claude是否应具备有条件杀伤决策权",
+      "why": "该观点引发了关于AI伦理、安全边界以及大模型在关键决策中作用的激烈讨论。",
+      "url": "https://news.ycombinator.com/item?id=51079731",
+      "link": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "metric": {
+        "up": 151,
+        "comments": 4
+      },
+      "heat": 0.105,
+      "publishedAt": "2026-12-28T00:07:54.000Z"
     },
     {
       "id": "github:agegr/pi-web",
@@ -670,10 +654,10 @@
       "link": "",
       "metric": {
         "stars": 200,
-        "total": 9639
+        "total": 9645
       },
       "heat": 0.105,
-      "publishedAt": "2026-12-28T06:47:42.322Z"
+      "publishedAt": "2026-12-28T07:17:43.618Z"
     },
     {
       "id": "v2ex:1267987",
@@ -688,8 +672,25 @@
       "metric": {
         "comments": 6
       },
-      "heat": 0.08,
+      "heat": 0.078,
       "publishedAt": "2026-12-27T11:57:01.000Z"
+    },
+    {
+      "id": "hn:51081563",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
+      "titleZh": "Anthropic 工程师：掌控未来的精英可能不是人类",
+      "why": "针对 AI 发展方向的言论引发热议，探讨了超级智能可能取代人类精英治理社会的观点。",
+      "url": "https://news.ycombinator.com/item?id=51081563",
+      "link": "https://twitter.com/mgrczyk/status/2136614860826067238",
+      "metric": {
+        "up": 46,
+        "comments": 30
+      },
+      "heat": 0.07,
+      "publishedAt": "2026-12-28T03:56:36.000Z"
     }
   ],
   "homeCount": 5
