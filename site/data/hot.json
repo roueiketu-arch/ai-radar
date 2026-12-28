@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:21:43.327Z",
+  "updatedAt": "2026-12-28T08:47:40.897Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51080837",
       "link": "https://twitter.com/addyosmani/status/2137276318526148657",
       "metric": {
-        "up": 1137,
-        "comments": 323
+        "up": 1219,
+        "comments": 343
       },
       "heat": 1,
       "publishedAt": "2026-12-28T02:32:15.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1913,
-        "total": 127623
+        "total": 127668
       },
       "heat": 1,
-      "publishedAt": "2026-12-28T08:21:43.327Z"
+      "publishedAt": "2026-12-28T08:47:40.897Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -82,9 +82,9 @@
       "link": "",
       "metric": {
         "likes": 2211,
-        "trend": 751
+        "trend": 746
       },
-      "heat": 0.835,
+      "heat": 0.83,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 1579,
-        "total": 21810
+        "total": 21851
       },
       "heat": 0.825,
-      "publishedAt": "2026-12-28T08:21:43.327Z"
+      "publishedAt": "2026-12-28T08:47:40.897Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -116,9 +116,9 @@
       "link": "",
       "metric": {
         "likes": 2989,
-        "trend": 674
+        "trend": 670
       },
-      "heat": 0.75,
+      "heat": 0.745,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -132,7 +132,7 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12022,
+        "likes": 12025,
         "trend": 612
       },
       "heat": 0.681,
@@ -149,28 +149,28 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 762,
-        "trend": 581
+        "likes": 768,
+        "trend": 587
       },
-      "heat": 0.646,
+      "heat": 0.653,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
-      "id": "hn:51072023",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "titleZh": "日本年度热词选出 \"gyurareru\"，指代被 AI 取代工作",
-      "why": "该词反映了社会对 AI 技术替代人类工作的担忧和讨论。",
-      "url": "https://news.ycombinator.com/item?id=51072023",
-      "link": "https://www.nippon.com/en/articles/-/58275",
+      "id": "hf:model:FermionResearch/Neutrino-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "FermionResearch/Neutrino-2（text-generation）",
+      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
+      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "link": "",
       "metric": {
-        "up": 548,
-        "comments": 268
+        "likes": 651,
+        "trend": 540
       },
-      "heat": 0.608,
-      "publishedAt": "2026-12-27T09:16:39.000Z"
+      "heat": 0.601,
+      "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
       "id": "v2ex:1268040",
@@ -185,25 +185,8 @@
       "metric": {
         "comments": 38
       },
-      "heat": 0.603,
+      "heat": 0.594,
       "publishedAt": "2026-12-28T01:04:21.000Z"
-    },
-    {
-      "id": "hf:model:FermionResearch/Neutrino-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "FermionResearch/Neutrino-2（text-generation）",
-      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
-      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "link": "",
-      "metric": {
-        "likes": 650,
-        "trend": 539
-      },
-      "heat": 0.6,
-      "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -216,11 +199,28 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5352,
-        "trend": 522
+        "likes": 5354,
+        "trend": 520
       },
-      "heat": 0.581,
+      "heat": 0.578,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "hn:51072023",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "titleZh": "日本年度热词选出 \"gyurareru\"，指代被 AI 取代工作",
+      "why": "该词反映了社会对 AI 技术替代人类工作的担忧和讨论。",
+      "url": "https://news.ycombinator.com/item?id=51072023",
+      "link": "https://www.nippon.com/en/articles/-/58275",
+      "metric": {
+        "up": 548,
+        "comments": 272
+      },
+      "heat": 0.573,
+      "publishedAt": "2026-12-27T09:16:39.000Z"
     },
     {
       "id": "hn:51073598",
@@ -234,9 +234,9 @@
       "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "metric": {
         "up": 402,
-        "comments": 310
+        "comments": 312
       },
-      "heat": 0.573,
+      "heat": 0.539,
       "publishedAt": "2026-12-27T13:29:24.000Z"
     },
     {
@@ -251,10 +251,10 @@
       "link": "",
       "metric": {
         "stars": 963,
-        "total": 87625
+        "total": 87653
       },
       "heat": 0.503,
-      "publishedAt": "2026-12-28T08:21:43.327Z"
+      "publishedAt": "2026-12-28T08:47:40.897Z"
     },
     {
       "id": "v2ex:1267982",
@@ -269,7 +269,7 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.492,
+      "heat": 0.484,
       "publishedAt": "2026-12-27T11:43:08.000Z"
     },
     {
@@ -283,11 +283,27 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1238,
-        "trend": 422
+        "likes": 1239,
+        "trend": 419
       },
-      "heat": 0.469,
+      "heat": 0.466,
       "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "v2ex:1268042",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "帮你们试了一下, GPT Pro100 的周额度应该是 10 亿 token, 周日用了 80%, 显示消耗 7.8 亿",
+      "titleZh": "实测发现GPT Pro 100周额度高达10亿Token",
+      "why": "网友通过实测揭示了GPT高级会员的超大额度限制，引起了关于使用上限的讨论。",
+      "url": "https://www.v2ex.com/t/1268042",
+      "link": "",
+      "metric": {
+        "comments": 28
+      },
+      "heat": 0.438,
+      "publishedAt": "2026-12-28T01:15:14.000Z"
     },
     {
       "id": "v2ex:1267943",
@@ -302,41 +318,8 @@
       "metric": {
         "comments": 28
       },
-      "heat": 0.444,
+      "heat": 0.438,
       "publishedAt": "2026-12-27T06:50:43.000Z"
-    },
-    {
-      "id": "hf:model:inclusionAI/Ling-3.3-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
-      "titleZh": "轻量化图文模型 Ling-3.3-flash",
-      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "link": "",
-      "metric": {
-        "likes": 462,
-        "trend": 391
-      },
-      "heat": 0.435,
-      "publishedAt": "2026-12-24T06:30:25.000Z"
-    },
-    {
-      "id": "v2ex:1268042",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "帮你们试了一下, GPT Pro100 的周额度应该是 10 亿 token, 周日用了 80%, 显示消耗 7.8 亿",
-      "titleZh": "实测发现GPT Pro 100周额度高达10亿Token",
-      "why": "网友通过实测揭示了GPT高级会员的超大额度限制，引起了关于使用上限的讨论。",
-      "url": "https://www.v2ex.com/t/1268042",
-      "link": "",
-      "metric": {
-        "comments": 27
-      },
-      "heat": 0.429,
-      "publishedAt": "2026-12-28T01:15:14.000Z"
     },
     {
       "id": "hf:model:tencent/Hy4.1-flash",
@@ -349,11 +332,28 @@
       "url": "https://huggingface.co/tencent/Hy4.1-flash",
       "link": "",
       "metric": {
-        "likes": 483,
-        "trend": 380
+        "likes": 484,
+        "trend": 381
       },
-      "heat": 0.423,
+      "heat": 0.424,
       "publishedAt": "2026-12-22T12:27:47.000Z"
+    },
+    {
+      "id": "hf:model:inclusionAI/Ling-3.3-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
+      "titleZh": "轻量化图文模型 Ling-3.3-flash",
+      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "link": "",
+      "metric": {
+        "likes": 464,
+        "trend": 375
+      },
+      "heat": 0.417,
+      "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
       "id": "github:0x0funky/agent-sprite-forge",
@@ -367,10 +367,10 @@
       "link": "",
       "metric": {
         "stars": 770,
-        "total": 9683
+        "total": 9729
       },
       "heat": 0.403,
-      "publishedAt": "2026-12-28T08:21:43.327Z"
+      "publishedAt": "2026-12-28T08:47:40.897Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -383,10 +383,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17649,
-        "trend": 342
+        "likes": 17653,
+        "trend": 338
       },
-      "heat": 0.38,
+      "heat": 0.376,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -401,10 +401,27 @@
       "link": "",
       "metric": {
         "stars": 675,
-        "total": 8372
+        "total": 8388
       },
       "heat": 0.353,
-      "publishedAt": "2026-12-28T08:21:43.327Z"
+      "publishedAt": "2026-12-28T08:47:40.897Z"
+    },
+    {
+      "id": "hf:model:neuphonic/neutts-mini-1",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "neuphonic/neutts-mini-1（text-to-speech）",
+      "titleZh": "语音合成模型 neutts-mini-1",
+      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "link": "",
+      "metric": {
+        "likes": 474,
+        "trend": 300
+      },
+      "heat": 0.334,
+      "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
       "id": "hn:51074534",
@@ -420,25 +437,8 @@
         "up": 176,
         "comments": 211
       },
-      "heat": 0.335,
+      "heat": 0.314,
       "publishedAt": "2026-12-27T15:01:07.000Z"
-    },
-    {
-      "id": "hf:model:neuphonic/neutts-mini-1",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "neuphonic/neutts-mini-1（text-to-speech）",
-      "titleZh": "语音合成模型 neutts-mini-1",
-      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
-      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-      "link": "",
-      "metric": {
-        "likes": 473,
-        "trend": 299
-      },
-      "heat": 0.333,
-      "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -486,10 +486,10 @@
       "link": "",
       "metric": {
         "stars": 504,
-        "total": 11503
+        "total": 11512
       },
       "heat": 0.263,
-      "publishedAt": "2026-12-28T08:21:43.327Z"
+      "publishedAt": "2026-12-28T08:47:40.897Z"
     },
     {
       "id": "v2ex:1268071",
@@ -502,9 +502,9 @@
       "url": "https://www.v2ex.com/t/1268071",
       "link": "",
       "metric": {
-        "comments": 15
+        "comments": 16
       },
-      "heat": 0.238,
+      "heat": 0.25,
       "publishedAt": "2026-12-28T01:53:03.000Z"
     },
     {
@@ -520,7 +520,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.238,
+      "heat": 0.234,
       "publishedAt": "2026-12-27T11:36:13.000Z"
     },
     {
@@ -535,9 +535,9 @@
       "link": "",
       "metric": {
         "likes": 384,
-        "trend": 196
+        "trend": 195
       },
-      "heat": 0.218,
+      "heat": 0.217,
       "publishedAt": "2026-12-10T11:37:44.000Z"
     },
     {
@@ -551,11 +551,27 @@
       "url": "https://news.ycombinator.com/item?id=51077159",
       "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
       "metric": {
-        "up": 112,
+        "up": 113,
         "comments": 99
       },
-      "heat": 0.174,
+      "heat": 0.163,
       "publishedAt": "2026-12-27T19:18:59.000Z"
+    },
+    {
+      "id": "v2ex:1268152",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "喜闻乐见。用了一年多的号被验证了",
+      "titleZh": "ChatGPT账号被验证与Claude Code隐私担忧",
+      "why": "用户反馈ChatGPT账号被限制，同时讨论了Claude Code因权限配置可能导致的数据读取风险。",
+      "url": "https://www.v2ex.com/t/1268152",
+      "link": "",
+      "metric": {
+        "comments": 10
+      },
+      "heat": 0.156,
+      "publishedAt": "2026-12-28T04:51:30.000Z"
     },
     {
       "id": "hn:51078365",
@@ -571,24 +587,8 @@
         "up": 69,
         "comments": 80
       },
-      "heat": 0.128,
+      "heat": 0.12,
       "publishedAt": "2026-12-27T21:24:28.000Z"
-    },
-    {
-      "id": "v2ex:1268152",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "喜闻乐见。用了一年多的号被验证了",
-      "titleZh": "ChatGPT账号被验证与Claude Code隐私担忧",
-      "why": "用户反馈ChatGPT账号被限制，同时讨论了Claude Code因权限配置可能导致的数据读取风险。",
-      "url": "https://www.v2ex.com/t/1268152",
-      "link": "",
-      "metric": {
-        "comments": 8
-      },
-      "heat": 0.127,
-      "publishedAt": "2026-12-28T04:51:30.000Z"
     },
     {
       "id": "github:nvidia/warp",
@@ -602,10 +602,10 @@
       "link": "",
       "metric": {
         "stars": 230,
-        "total": 8353
+        "total": 8365
       },
       "heat": 0.12,
-      "publishedAt": "2026-12-28T08:21:43.327Z"
+      "publishedAt": "2026-12-28T08:47:40.897Z"
     },
     {
       "id": "github:yushui2022/moltskin-browser",
@@ -619,10 +619,10 @@
       "link": "",
       "metric": {
         "stars": 227,
-        "total": 1462
+        "total": 1480
       },
       "heat": 0.119,
-      "publishedAt": "2026-12-28T08:21:43.327Z"
+      "publishedAt": "2026-12-28T08:47:40.897Z"
     },
     {
       "id": "github:openai/whisper",
@@ -636,10 +636,10 @@
       "link": "",
       "metric": {
         "stars": 204,
-        "total": 116553
+        "total": 116560
       },
       "heat": 0.107,
-      "publishedAt": "2026-12-28T08:21:43.327Z"
+      "publishedAt": "2026-12-28T08:47:40.897Z"
     },
     {
       "id": "github:agegr/pi-web",
@@ -653,10 +653,10 @@
       "link": "",
       "metric": {
         "stars": 200,
-        "total": 9661
+        "total": 9674
       },
       "heat": 0.105,
-      "publishedAt": "2026-12-28T08:21:43.327Z"
+      "publishedAt": "2026-12-28T08:47:40.897Z"
     },
     {
       "id": "v2ex:1267987",
@@ -671,7 +671,7 @@
       "metric": {
         "comments": 6
       },
-      "heat": 0.095,
+      "heat": 0.094,
       "publishedAt": "2026-12-27T11:57:01.000Z"
     },
     {
@@ -688,7 +688,7 @@
         "up": 151,
         "comments": 4
       },
-      "heat": 0.089,
+      "heat": 0.083,
       "publishedAt": "2026-12-28T00:07:54.000Z"
     }
   ],
