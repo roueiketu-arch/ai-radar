@@ -1,22 +1,11 @@
 {
-  "generatedAt": "2026-12-27T16:17:46.567Z",
-  "rangeStart": "2026-12-20T16:17:42.280Z",
-  "rangeEnd": "2026-12-27T16:17:42.280Z",
-  "total": 28,
-  "intro": "本周AI行业全面爆发，OpenAI与Anthropic展开巅峰对决：OpenAI发布GPT-6.3 Astra及多功能Voyager项目，Anthropic则通过Claude 5.6系列全面强化编码与长时代理能力，整体迈向高度自主化的智能体时代。",
+  "generatedAt": "2026-12-28T04:17:52.177Z",
+  "rangeStart": "2026-12-21T04:17:46.574Z",
+  "rangeEnd": "2026-12-28T04:17:46.574Z",
+  "total": 25,
+  "intro": "本周AI圈迎来爆发：OpenAI推出GPT-6.3与Voyager系列模型，Anthropic发布Claude 5.6旗舰系列，各大厂商在模型性能、代理任务与安全治理上展开激烈角逐。",
   "model": "gemini-3.1-flash-lite",
   "items": [
-    {
-      "id": "claude-release-notes:December 21, 2026:cebe5a5f8d9e",
-      "title": "Anthropic发布Claude Opus 5.6",
-      "summary": "Anthropic推出了专注于长时代理编码与知识工作的Claude Opus 5.6模型。输入价格为4美元/百万token，输出价格为20美元/百万token。现已通过Claude API、AWS Claude Platform及Google Cloud平台提供服务。",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "vendor": "Anthropic",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-21T12:00:00.000Z",
-      "why": "Claude Opus 5.6正式发布，进一步巩固了其在长时代理与复杂编码任务中的行业地位。"
-    },
     {
       "id": "openai-news:aeb6ccc70b9b",
       "title": "OpenAI推出GPT-6.3 Astra及金融服务版ChatGPT更新",
@@ -26,7 +15,18 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-22T19:00:00.000Z",
-      "why": "GPT-6.3 Astra在金融推理与搜索能力上实现突破，显著增强了企业级分析工具的可用性。"
+      "why": "GPT-6.3 Astra在金融推理领域表现强劲，且成本更低，是金融开发者的新利器。"
+    },
+    {
+      "id": "claude-release-notes:December 21, 2026:cebe5a5f8d9e",
+      "title": "Anthropic发布Claude Opus 5.6",
+      "summary": "Anthropic推出了专注于长时代理编码与知识工作的Claude Opus 5.6模型。输入价格为4美元/百万token，输出价格为20美元/百万token。现已通过Claude API、AWS Claude Platform及Google Cloud平台提供服务。",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "vendor": "Anthropic",
+      "category": "model",
+      "importance": 5,
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "why": "Claude Opus 5.6发布，专攻长时代理任务，性能与价格竞争力显著提升。"
     },
     {
       "id": "openai-news:6c6bf9729b70",
@@ -37,7 +37,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-21T14:00:00.000Z",
-      "why": "Voyager项目与GPT-Ada开启了AI辅助芯片与复杂工程设计的新路径，应用潜力巨大。"
+      "why": "Voyager项目下的GPT-Ada模型在芯片设计与代码优化方面展现极致推理能力。"
     },
     {
       "id": "claude-release-notes:December 22, 2026:4829bafbad94",
@@ -48,18 +48,18 @@
       "category": "feature",
       "importance": 4,
       "publishedAt": "2026-12-22T12:00:00.000Z",
-      "why": "Resumable Messages功能解决了长文本生成中断痛点，显著提升了大规模API调用的稳定性。"
+      "why": "Resumable Messages功能允许断点续传，大幅优化了长文本生成的开发体验。"
     },
     {
-      "id": "claude-code-releases:a89e74b18c04",
-      "title": "Claude Code v2.1.354 发布：引入 5.6 系列模型",
-      "summary": "Claude Code v2.1.354 正式发布，新增支持 Claude Opus 5.6 和 Claude Sonnet 5.6 模型，均提供 100 万 token 上下文。新版本支持本地文件与连接器间的传输功能，并新增快捷键 Shift+Up/Down 用于调整任务努力程度（Effort）。企业版需由管理员启用新模型，部分云端环境的默认模型已更新。",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-      "vendor": "Anthropic",
-      "category": "feature",
+      "id": "openrouter:moonshotai/kimi-k3.2-flash",
+      "title": "Moonshot AI: Kimi K3.2 Flash 上架 OpenRouter",
+      "summary": "Kimi K3.2 Flash 作为 Moonshot AI 推出的首个 Flash 系列多模态推理模型现已上线 OpenRouter。该模型支持 104 万 tokens 上下文窗口，在处理高吞吐量与低延迟任务时具有成本效益。定价方面，输入价格为每百万 tokens 0.30 美元，输出价格为每百万 tokens 1.20 美元。",
+      "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+      "vendor": "Moonshot",
+      "category": "model",
       "importance": 3,
-      "publishedAt": "2026-12-21T19:35:06.000Z",
-      "why": "Claude Code支持新模型与快捷调节任务难度，极大优化了开发者使用AI编写代码的体验。"
+      "publishedAt": "2026-12-25T13:57:46.000Z",
+      "why": "Kimi K3.2 Flash以极具竞争力的价格和百万上下文窗口登陆OpenRouter，适合高吞吐场景。"
     }
   ]
 }
