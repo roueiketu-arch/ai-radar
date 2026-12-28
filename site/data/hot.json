@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:17:44.137Z",
+  "updatedAt": "2026-12-28T09:47:43.778Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 23
+      "count": 24
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51080837",
       "link": "https://twitter.com/addyosmani/status/2137276318526148657",
       "metric": {
-        "up": 1316,
-        "comments": 366
+        "up": 1398,
+        "comments": 394
       },
       "heat": 1,
       "publishedAt": "2026-12-28T02:32:15.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1913,
-        "total": 127713
+        "total": 127754
       },
       "heat": 1,
-      "publishedAt": "2026-12-28T09:17:44.137Z"
+      "publishedAt": "2026-12-28T09:47:43.778Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1116,
-        "trend": 906
+        "likes": 1119,
+        "trend": 909
       },
       "heat": 1,
       "publishedAt": "2026-12-01T12:44:53.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1579,
-        "total": 21900
+        "total": 21948
       },
       "heat": 0.825,
-      "publishedAt": "2026-12-28T09:17:44.137Z"
+      "publishedAt": "2026-12-28T09:47:43.778Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2217,
-        "trend": 745
+        "likes": 2220,
+        "trend": 743
       },
-      "heat": 0.822,
+      "heat": 0.817,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -115,10 +115,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2990,
-        "trend": 667
+        "likes": 2991,
+        "trend": 664
       },
-      "heat": 0.736,
+      "heat": 0.73,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12030,
-        "trend": 611
+        "likes": 12032,
+        "trend": 610
       },
-      "heat": 0.674,
+      "heat": 0.671,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -149,11 +149,27 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 775,
-        "trend": 593
+        "likes": 785,
+        "trend": 601
       },
-      "heat": 0.655,
+      "heat": 0.661,
       "publishedAt": "2026-12-17T03:48:21.000Z"
+    },
+    {
+      "id": "v2ex:1268040",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Skydive 操作手机淘宝，这也太丝滑了吧",
+      "titleZh": "PhysiClaw：实现AI操控手机的丝滑体验",
+      "why": "开发者展示了通过网页端遥控真实手机执行操作的效果，展现了智能硬件与自动化的结合。",
+      "url": "https://www.v2ex.com/t/1268040",
+      "link": "",
+      "metric": {
+        "comments": 40
+      },
+      "heat": 0.606,
+      "publishedAt": "2026-12-28T01:04:21.000Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -169,24 +185,8 @@
         "likes": 654,
         "trend": 542
       },
-      "heat": 0.598,
+      "heat": 0.596,
       "publishedAt": "2026-12-23T13:48:21.000Z"
-    },
-    {
-      "id": "v2ex:1268040",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Skydive 操作手机淘宝，这也太丝滑了吧",
-      "titleZh": "PhysiClaw：实现AI操控手机的丝滑体验",
-      "why": "开发者展示了通过网页端遥控真实手机执行操作的效果，展现了智能硬件与自动化的结合。",
-      "url": "https://www.v2ex.com/t/1268040",
-      "link": "",
-      "metric": {
-        "comments": 38
-      },
-      "heat": 0.594,
-      "publishedAt": "2026-12-28T01:04:21.000Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -200,27 +200,10 @@
       "link": "",
       "metric": {
         "likes": 5357,
-        "trend": 513
+        "trend": 510
       },
-      "heat": 0.566,
+      "heat": 0.561,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "hn:51073598",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "titleZh": "Nvidia AI芯片制造消耗全球6-9%的EUV光刻产能",
-      "why": "数据显示Nvidia对先进制程设备需求激增，AI芯片产能占比大幅提升。",
-      "url": "https://news.ycombinator.com/item?id=51073598",
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "metric": {
-        "up": 405,
-        "comments": 314
-      },
-      "heat": 0.504,
-      "publishedAt": "2026-12-27T13:29:24.000Z"
     },
     {
       "id": "github:opendatalab/mineru",
@@ -234,10 +217,27 @@
       "link": "",
       "metric": {
         "stars": 963,
-        "total": 87670
+        "total": 87687
       },
       "heat": 0.503,
-      "publishedAt": "2026-12-28T09:17:44.137Z"
+      "publishedAt": "2026-12-28T09:47:43.778Z"
+    },
+    {
+      "id": "hn:51073598",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "titleZh": "Nvidia AI芯片制造消耗全球6-9%的EUV光刻产能",
+      "why": "数据显示Nvidia对先进制程设备需求激增，AI芯片产能占比大幅提升。",
+      "url": "https://news.ycombinator.com/item?id=51073598",
+      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "metric": {
+        "up": 406,
+        "comments": 316
+      },
+      "heat": 0.475,
+      "publishedAt": "2026-12-27T13:29:24.000Z"
     },
     {
       "id": "v2ex:1267982",
@@ -252,7 +252,7 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.484,
+      "heat": 0.47,
       "publishedAt": "2026-12-27T11:43:08.000Z"
     },
     {
@@ -266,10 +266,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1240,
-        "trend": 417
+        "likes": 1241,
+        "trend": 412
       },
-      "heat": 0.46,
+      "heat": 0.453,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -283,9 +283,9 @@
       "url": "https://www.v2ex.com/t/1268042",
       "link": "",
       "metric": {
-        "comments": 28
+        "comments": 29
       },
-      "heat": 0.438,
+      "heat": 0.439,
       "publishedAt": "2026-12-28T01:15:14.000Z"
     },
     {
@@ -301,7 +301,7 @@
       "metric": {
         "comments": 28
       },
-      "heat": 0.438,
+      "heat": 0.424,
       "publishedAt": "2026-12-27T06:50:43.000Z"
     },
     {
@@ -318,7 +318,7 @@
         "likes": 487,
         "trend": 383
       },
-      "heat": 0.423,
+      "heat": 0.421,
       "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
@@ -335,7 +335,7 @@
         "likes": 467,
         "trend": 377
       },
-      "heat": 0.416,
+      "heat": 0.415,
       "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
@@ -350,10 +350,10 @@
       "link": "",
       "metric": {
         "stars": 770,
-        "total": 9767
+        "total": 9807
       },
       "heat": 0.403,
-      "publishedAt": "2026-12-28T09:17:44.137Z"
+      "publishedAt": "2026-12-28T09:47:43.778Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -366,10 +366,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17656,
+        "likes": 17658,
         "trend": 339
       },
-      "heat": 0.374,
+      "heat": 0.373,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -384,10 +384,10 @@
       "link": "",
       "metric": {
         "stars": 675,
-        "total": 8404
+        "total": 8418
       },
       "heat": 0.353,
-      "publishedAt": "2026-12-28T09:17:44.137Z"
+      "publishedAt": "2026-12-28T09:47:43.778Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -400,10 +400,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 475,
-        "trend": 300
+        "likes": 477,
+        "trend": 302
       },
-      "heat": 0.331,
+      "heat": 0.332,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -418,9 +418,9 @@
       "link": "",
       "metric": {
         "likes": 1149,
-        "trend": 271
+        "trend": 267
       },
-      "heat": 0.299,
+      "heat": 0.294,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -437,7 +437,7 @@
         "up": 176,
         "comments": 211
       },
-      "heat": 0.292,
+      "heat": 0.274,
       "publishedAt": "2026-12-27T15:01:07.000Z"
     },
     {
@@ -452,9 +452,9 @@
       "link": "",
       "metric": {
         "likes": 1119,
-        "trend": 246
+        "trend": 244
       },
-      "heat": 0.272,
+      "heat": 0.268,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -469,10 +469,10 @@
       "link": "",
       "metric": {
         "stars": 504,
-        "total": 11526
+        "total": 11540
       },
       "heat": 0.263,
-      "publishedAt": "2026-12-28T09:17:44.137Z"
+      "publishedAt": "2026-12-28T09:47:43.778Z"
     },
     {
       "id": "v2ex:1268071",
@@ -487,7 +487,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.25,
+      "heat": 0.242,
       "publishedAt": "2026-12-28T01:53:03.000Z"
     },
     {
@@ -503,7 +503,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.234,
+      "heat": 0.227,
       "publishedAt": "2026-12-27T11:36:13.000Z"
     },
     {
@@ -518,9 +518,9 @@
       "link": "",
       "metric": {
         "likes": 385,
-        "trend": 195
+        "trend": 194
       },
-      "heat": 0.215,
+      "heat": 0.213,
       "publishedAt": "2026-12-10T11:37:44.000Z"
     },
     {
@@ -536,7 +536,7 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.188,
+      "heat": 0.182,
       "publishedAt": "2026-12-28T04:51:30.000Z"
     },
     {
@@ -550,10 +550,10 @@
       "url": "https://news.ycombinator.com/item?id=51077159",
       "link": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
       "metric": {
-        "up": 113,
+        "up": 114,
         "comments": 99
       },
-      "heat": 0.152,
+      "heat": 0.143,
       "publishedAt": "2026-12-27T19:18:59.000Z"
     },
     {
@@ -568,27 +568,10 @@
       "link": "",
       "metric": {
         "stars": 230,
-        "total": 8375
+        "total": 8382
       },
       "heat": 0.12,
-      "publishedAt": "2026-12-28T09:17:44.137Z"
-    },
-    {
-      "id": "hn:51078365",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "US AI Compute to More Than Quintuple by 2028",
-      "titleZh": "预测：到2028年美国AI算力需求将增长五倍以上",
-      "why": "行业分析指出AI基础设施建设需加速以满足爆发式的算力需求。",
-      "url": "https://news.ycombinator.com/item?id=51078365",
-      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-      "metric": {
-        "up": 69,
-        "comments": 80
-      },
-      "heat": 0.112,
-      "publishedAt": "2026-12-27T21:24:28.000Z"
+      "publishedAt": "2026-12-28T09:47:43.778Z"
     },
     {
       "id": "github:openai/whisper",
@@ -602,10 +585,27 @@
       "link": "",
       "metric": {
         "stars": 204,
-        "total": 116567
+        "total": 116575
       },
       "heat": 0.107,
-      "publishedAt": "2026-12-28T09:17:44.137Z"
+      "publishedAt": "2026-12-28T09:47:43.778Z"
+    },
+    {
+      "id": "hn:51078365",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "titleZh": "预测：到2028年美国AI算力需求将增长五倍以上",
+      "why": "行业分析指出AI基础设施建设需加速以满足爆发式的算力需求。",
+      "url": "https://news.ycombinator.com/item?id=51078365",
+      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "metric": {
+        "up": 70,
+        "comments": 80
+      },
+      "heat": 0.105,
+      "publishedAt": "2026-12-27T21:24:28.000Z"
     },
     {
       "id": "github:agegr/pi-web",
@@ -619,26 +619,10 @@
       "link": "",
       "metric": {
         "stars": 200,
-        "total": 9680
+        "total": 9686
       },
       "heat": 0.105,
-      "publishedAt": "2026-12-28T09:17:44.137Z"
-    },
-    {
-      "id": "v2ex:1267987",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "为什么 deepseek 还是会说自己是 Claude code?",
-      "titleZh": "DeepSeek被曝偶尔自称Claude Code",
-      "why": "开发者发现DeepSeek API在对话中误认自己是Claude Code，引发关于模型蒸馏训练影响的讨论。",
-      "url": "https://www.v2ex.com/t/1267987",
-      "link": "",
-      "metric": {
-        "comments": 6
-      },
-      "heat": 0.094,
-      "publishedAt": "2026-12-27T11:57:01.000Z"
+      "publishedAt": "2026-12-28T09:47:43.778Z"
     },
     {
       "id": "hn:51079731",
@@ -654,7 +638,7 @@
         "up": 151,
         "comments": 4
       },
-      "heat": 0.078,
+      "heat": 0.073,
       "publishedAt": "2026-12-28T00:07:54.000Z"
     },
     {
@@ -671,25 +655,42 @@
         "up": 48,
         "comments": 33
       },
-      "heat": 0.056,
+      "heat": 0.052,
       "publishedAt": "2026-12-28T03:56:36.000Z"
     },
     {
-      "id": "hn:51077529",
+      "id": "hn:51079145",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "You Had No Taste Before AI",
-      "titleZh": "AI 时代是否重塑了人类的审美观？",
-      "why": "网友探讨 AI 生成内容如何改变我们对艺术及个人品味的定义。",
-      "url": "https://news.ycombinator.com/item?id=51077529",
-      "link": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "titleZh": "DeepSeek-v4.1-Flash-1214 单卡 GB10 推理优化方案",
+      "why": "开发者分享了在单张 GB10 显卡上部署和优化 DeepSeek 最新模型的技术实测。",
+      "url": "https://news.ycombinator.com/item?id=51079145",
+      "link": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
       "metric": {
-        "up": 34,
-        "comments": 17
+        "up": 62,
+        "comments": 4
       },
-      "heat": 0.033,
-      "publishedAt": "2026-12-27T19:57:12.000Z"
+      "heat": 0.032,
+      "publishedAt": "2026-12-27T22:55:25.000Z"
+    },
+    {
+      "id": "github:lusor-ai/lusor",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "lusor-ai/lusor：Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "titleZh": "Lusor：支持在云端大规模部署移动智能体",
+      "why": "通过云端运行真实手机设备，旨在解决智能体在移动端的部署难题。",
+      "url": "https://github.com/lusor-ai/lusor",
+      "link": "",
+      "metric": {
+        "stars": 58,
+        "total": 2118
+      },
+      "heat": 0.03,
+      "publishedAt": "2026-12-28T09:47:43.778Z"
     }
   ],
   "homeCount": 5
