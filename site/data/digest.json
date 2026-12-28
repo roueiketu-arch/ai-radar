@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T04:17:52.177Z",
-  "rangeStart": "2026-12-21T04:17:46.574Z",
-  "rangeEnd": "2026-12-28T04:17:46.574Z",
-  "total": 25,
-  "intro": "本周AI圈迎来爆发：OpenAI推出GPT-6.3与Voyager系列模型，Anthropic发布Claude 5.6旗舰系列，各大厂商在模型性能、代理任务与安全治理上展开激烈角逐。",
+  "generatedAt": "2026-12-28T16:47:55.940Z",
+  "rangeStart": "2026-12-21T16:47:45.456Z",
+  "rangeEnd": "2026-12-28T16:47:45.456Z",
+  "total": 15,
+  "intro": "本周AI领域创新密集。OpenAI发布GPT-6.3 Astra及多模态创作模型，Anthropic强化Claude API长文本生成与代码开发工具，Google与Mistral则聚焦于智能体安全监管与前沿科学研究。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,29 +15,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-22T19:00:00.000Z",
-      "why": "GPT-6.3 Astra在金融推理领域表现强劲，且成本更低，是金融开发者的新利器。"
-    },
-    {
-      "id": "claude-release-notes:December 21, 2026:cebe5a5f8d9e",
-      "title": "Anthropic发布Claude Opus 5.6",
-      "summary": "Anthropic推出了专注于长时代理编码与知识工作的Claude Opus 5.6模型。输入价格为4美元/百万token，输出价格为20美元/百万token。现已通过Claude API、AWS Claude Platform及Google Cloud平台提供服务。",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "vendor": "Anthropic",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-21T12:00:00.000Z",
-      "why": "Claude Opus 5.6发布，专攻长时代理任务，性能与价格竞争力显著提升。"
-    },
-    {
-      "id": "openai-news:6c6bf9729b70",
-      "title": "OpenAI 推出 Voyager 项目与首款模型 GPT-Ada",
-      "summary": "OpenAI 推出了名为 Voyager 的新项目，旨在为企业和研究人员提供先进的 AI 能力以解决复杂问题。该项目推出的首款模型 GPT-Ada 在芯片设计、代码优化和游戏开发等任务中展现出了极高的速度和推理能力。目前该项目面向合作伙伴和研究机构开放申请。",
-      "url": "https://openai.com/index/voyager",
-      "vendor": "OpenAI",
-      "category": "model",
-      "importance": 5,
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "why": "Voyager项目下的GPT-Ada模型在芯片设计与代码优化方面展现极致推理能力。"
+      "why": "GPT-6.3 Astra在专业推理与金融领域表现更优，为开发者提供高性价比的高性能模型新选择。"
     },
     {
       "id": "claude-release-notes:December 22, 2026:4829bafbad94",
@@ -48,7 +26,18 @@
       "category": "feature",
       "importance": 4,
       "publishedAt": "2026-12-22T12:00:00.000Z",
-      "why": "Resumable Messages功能允许断点续传，大幅优化了长文本生成的开发体验。"
+      "why": "Resumable Messages功能解决长文本生成中断痛点，显著提升API集成的连续性与开发效率。"
+    },
+    {
+      "id": "claude-code-releases:a89e74b18c04",
+      "title": "Claude Code v2.1.354 发布：引入 5.6 系列模型",
+      "summary": "Claude Code v2.1.354 正式发布，新增支持 Claude Opus 5.6 和 Claude Sonnet 5.6 模型，均提供 100 万 token 上下文。新版本支持本地文件与连接器间的传输功能，并新增快捷键 Shift+Up/Down 用于调整任务努力程度（Effort）。企业版需由管理员启用新模型，部分云端环境的默认模型已更新。",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "importance": 3,
+      "publishedAt": "2026-12-21T19:35:06.000Z",
+      "why": "Claude Code支持最新5.6模型且升级上下文能力，进一步强化了开发者在本地的AI编程体验。"
     },
     {
       "id": "openrouter:moonshotai/kimi-k3.2-flash",
@@ -59,7 +48,18 @@
       "category": "model",
       "importance": 3,
       "publishedAt": "2026-12-25T13:57:46.000Z",
-      "why": "Kimi K3.2 Flash以极具竞争力的价格和百万上下文窗口登陆OpenRouter，适合高吞吐场景。"
+      "why": "Kimi K3.2 Flash上线OpenRouter，凭借超长上下文与极具竞争力的价格，优化高吞吐量任务成本。"
+    },
+    {
+      "id": "deepmind-blog:f3e7113f70ed",
+      "title": "Google DeepMind发布AI智能体实时安全监督代理",
+      "summary": "Google DeepMind推出了内置的安全监督代理，旨在通过结合AI推理与经典安全规则，保护自主AI智能体免受提示词注入等攻击。该防御机制在智能体执行任务前审查其行为，目前已应用于Google内部开发环境及Gemini应用的代码执行场景。测试显示，该系统能显著降低攻击成功率，且能保持99%的正常工作流不受干扰。",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "vendor": "Google",
+      "category": "statement",
+      "importance": 3,
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "why": "Google引入实时安全监督代理，为智能体在代码执行等敏感环境下的安全性提供了重要保障。"
     }
   ]
 }
