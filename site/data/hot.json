@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-28T08:47:40.897Z",
+  "updatedAt": "2026-12-28T09:17:44.137Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 19
+      "count": 18
     },
     "v2ex": {
       "ok": true,
@@ -11,7 +11,7 @@
     },
     "github": {
       "ok": true,
-      "count": 11
+      "count": 10
     },
     "hf": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51080837",
       "link": "https://twitter.com/addyosmani/status/2137276318526148657",
       "metric": {
-        "up": 1219,
-        "comments": 343
+        "up": 1316,
+        "comments": 366
       },
       "heat": 1,
       "publishedAt": "2026-12-28T02:32:15.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1913,
-        "total": 127668
+        "total": 127713
       },
       "heat": 1,
-      "publishedAt": "2026-12-28T08:47:40.897Z"
+      "publishedAt": "2026-12-28T09:17:44.137Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -64,28 +64,11 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1108,
-        "trend": 899
+        "likes": 1116,
+        "trend": 906
       },
       "heat": 1,
       "publishedAt": "2026-12-01T12:44:53.000Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "多模态模型 Muse-Glimmer-1.5-30B 走红 Hugging Fa…",
-      "why": "该模型在Hugging Face上热度极高，凭借强大的图文理解能力获得大量关注。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 2211,
-        "trend": 746
-      },
-      "heat": 0.83,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -99,10 +82,27 @@
       "link": "",
       "metric": {
         "stars": 1579,
-        "total": 21851
+        "total": 21900
       },
       "heat": 0.825,
-      "publishedAt": "2026-12-28T08:47:40.897Z"
+      "publishedAt": "2026-12-28T09:17:44.137Z"
+    },
+    {
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "多模态模型 Muse-Glimmer-1.5-30B 走红 Hugging Fa…",
+      "why": "该模型在Hugging Face上热度极高，凭借强大的图文理解能力获得大量关注。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "",
+      "metric": {
+        "likes": 2217,
+        "trend": 745
+      },
+      "heat": 0.822,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -115,10 +115,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 2989,
-        "trend": 670
+        "likes": 2990,
+        "trend": 667
       },
-      "heat": 0.745,
+      "heat": 0.736,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12025,
-        "trend": 612
+        "likes": 12030,
+        "trend": 611
       },
-      "heat": 0.681,
+      "heat": 0.674,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -149,10 +149,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 768,
-        "trend": 587
+        "likes": 775,
+        "trend": 593
       },
-      "heat": 0.653,
+      "heat": 0.655,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -166,10 +166,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 651,
-        "trend": 540
+        "likes": 654,
+        "trend": 542
       },
-      "heat": 0.601,
+      "heat": 0.598,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -199,28 +199,11 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5354,
-        "trend": 520
+        "likes": 5357,
+        "trend": 513
       },
-      "heat": 0.578,
+      "heat": 0.566,
       "publishedAt": "2026-12-12T15:40:56.000Z"
-    },
-    {
-      "id": "hn:51072023",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "titleZh": "日本年度热词选出 \"gyurareru\"，指代被 AI 取代工作",
-      "why": "该词反映了社会对 AI 技术替代人类工作的担忧和讨论。",
-      "url": "https://news.ycombinator.com/item?id=51072023",
-      "link": "https://www.nippon.com/en/articles/-/58275",
-      "metric": {
-        "up": 548,
-        "comments": 272
-      },
-      "heat": 0.573,
-      "publishedAt": "2026-12-27T09:16:39.000Z"
     },
     {
       "id": "hn:51073598",
@@ -233,10 +216,10 @@
       "url": "https://news.ycombinator.com/item?id=51073598",
       "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "metric": {
-        "up": 402,
-        "comments": 312
+        "up": 405,
+        "comments": 314
       },
-      "heat": 0.539,
+      "heat": 0.504,
       "publishedAt": "2026-12-27T13:29:24.000Z"
     },
     {
@@ -251,10 +234,10 @@
       "link": "",
       "metric": {
         "stars": 963,
-        "total": 87653
+        "total": 87670
       },
       "heat": 0.503,
-      "publishedAt": "2026-12-28T08:47:40.897Z"
+      "publishedAt": "2026-12-28T09:17:44.137Z"
     },
     {
       "id": "v2ex:1267982",
@@ -283,10 +266,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1239,
-        "trend": 419
+        "likes": 1240,
+        "trend": 417
       },
-      "heat": 0.466,
+      "heat": 0.46,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -332,10 +315,10 @@
       "url": "https://huggingface.co/tencent/Hy4.1-flash",
       "link": "",
       "metric": {
-        "likes": 484,
-        "trend": 381
+        "likes": 487,
+        "trend": 383
       },
-      "heat": 0.424,
+      "heat": 0.423,
       "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
@@ -349,10 +332,10 @@
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "link": "",
       "metric": {
-        "likes": 464,
-        "trend": 375
+        "likes": 467,
+        "trend": 377
       },
-      "heat": 0.417,
+      "heat": 0.416,
       "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
@@ -367,10 +350,10 @@
       "link": "",
       "metric": {
         "stars": 770,
-        "total": 9729
+        "total": 9767
       },
       "heat": 0.403,
-      "publishedAt": "2026-12-28T08:47:40.897Z"
+      "publishedAt": "2026-12-28T09:17:44.137Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -383,10 +366,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17653,
-        "trend": 338
+        "likes": 17656,
+        "trend": 339
       },
-      "heat": 0.376,
+      "heat": 0.374,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -401,10 +384,10 @@
       "link": "",
       "metric": {
         "stars": 675,
-        "total": 8388
+        "total": 8404
       },
       "heat": 0.353,
-      "publishedAt": "2026-12-28T08:47:40.897Z"
+      "publishedAt": "2026-12-28T09:17:44.137Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -417,11 +400,28 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 474,
+        "likes": 475,
         "trend": 300
       },
-      "heat": 0.334,
+      "heat": 0.331,
       "publishedAt": "2026-12-15T14:57:55.000Z"
+    },
+    {
+      "id": "hf:model:LoyalAI/loyal-6gb",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "LoyalAI/loyal-6gb（text-generation）",
+      "titleZh": "LoyalAI 发布 6GB 规模的文本生成模型",
+      "why": "该模型在 Hugging Face 上获得大量关注与下载，表现出色。",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "link": "",
+      "metric": {
+        "likes": 1149,
+        "trend": 271
+      },
+      "heat": 0.299,
+      "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
       "id": "hn:51074534",
@@ -437,25 +437,8 @@
         "up": 176,
         "comments": 211
       },
-      "heat": 0.314,
+      "heat": 0.292,
       "publishedAt": "2026-12-27T15:01:07.000Z"
-    },
-    {
-      "id": "hf:model:LoyalAI/loyal-6gb",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "LoyalAI/loyal-6gb（text-generation）",
-      "titleZh": "LoyalAI 发布 6GB 规模的文本生成模型",
-      "why": "该模型在 Hugging Face 上获得大量关注与下载，表现出色。",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "link": "",
-      "metric": {
-        "likes": 1148,
-        "trend": 274
-      },
-      "heat": 0.305,
-      "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -468,10 +451,10 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 1118,
-        "trend": 247
+        "likes": 1119,
+        "trend": 246
       },
-      "heat": 0.275,
+      "heat": 0.272,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -486,10 +469,10 @@
       "link": "",
       "metric": {
         "stars": 504,
-        "total": 11512
+        "total": 11526
       },
       "heat": 0.263,
-      "publishedAt": "2026-12-28T08:47:40.897Z"
+      "publishedAt": "2026-12-28T09:17:44.137Z"
     },
     {
       "id": "v2ex:1268071",
@@ -534,11 +517,27 @@
       "url": "https://huggingface.co/facebook/ActionMeshV2",
       "link": "",
       "metric": {
-        "likes": 384,
+        "likes": 385,
         "trend": 195
       },
-      "heat": 0.217,
+      "heat": 0.215,
       "publishedAt": "2026-12-10T11:37:44.000Z"
+    },
+    {
+      "id": "v2ex:1268152",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "喜闻乐见。用了一年多的号被验证了",
+      "titleZh": "ChatGPT账号被验证与Claude Code隐私担忧",
+      "why": "用户反馈ChatGPT账号被限制，同时讨论了Claude Code因权限配置可能导致的数据读取风险。",
+      "url": "https://www.v2ex.com/t/1268152",
+      "link": "",
+      "metric": {
+        "comments": 12
+      },
+      "heat": 0.188,
+      "publishedAt": "2026-12-28T04:51:30.000Z"
     },
     {
       "id": "hn:51077159",
@@ -554,24 +553,25 @@
         "up": 113,
         "comments": 99
       },
-      "heat": 0.163,
+      "heat": 0.152,
       "publishedAt": "2026-12-27T19:18:59.000Z"
     },
     {
-      "id": "v2ex:1268152",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "喜闻乐见。用了一年多的号被验证了",
-      "titleZh": "ChatGPT账号被验证与Claude Code隐私担忧",
-      "why": "用户反馈ChatGPT账号被限制，同时讨论了Claude Code因权限配置可能导致的数据读取风险。",
-      "url": "https://www.v2ex.com/t/1268152",
+      "id": "github:nvidia/warp",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NVIDIA/warp：A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "titleZh": "NVIDIA Warp：高性能GPU加速模拟与机器学习框架",
+      "why": "NVIDIA推出的高性能计算库，广泛应用于机器人仿真和机器学习领域。",
+      "url": "https://github.com/NVIDIA/warp",
       "link": "",
       "metric": {
-        "comments": 10
+        "stars": 230,
+        "total": 8375
       },
-      "heat": 0.156,
-      "publishedAt": "2026-12-28T04:51:30.000Z"
+      "heat": 0.12,
+      "publishedAt": "2026-12-28T09:17:44.137Z"
     },
     {
       "id": "hn:51078365",
@@ -587,42 +587,8 @@
         "up": 69,
         "comments": 80
       },
-      "heat": 0.12,
+      "heat": 0.112,
       "publishedAt": "2026-12-27T21:24:28.000Z"
-    },
-    {
-      "id": "github:nvidia/warp",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NVIDIA/warp：A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "titleZh": "NVIDIA Warp：高性能GPU加速模拟与机器学习框架",
-      "why": "NVIDIA推出的高性能计算库，广泛应用于机器人仿真和机器学习领域。",
-      "url": "https://github.com/NVIDIA/warp",
-      "link": "",
-      "metric": {
-        "stars": 230,
-        "total": 8365
-      },
-      "heat": 0.12,
-      "publishedAt": "2026-12-28T08:47:40.897Z"
-    },
-    {
-      "id": "github:yushui2022/moltskin-browser",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "yushui2022/Moltskin-Browser：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "titleZh": "Moltskin-Browser：面向 AI 智能体的开源指纹浏览器",
-      "why": "基于 Chromium 开发，为 Claude 和 GPT 等智能体提供隔离环境和代理支持。",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "link": "",
-      "metric": {
-        "stars": 227,
-        "total": 1480
-      },
-      "heat": 0.119,
-      "publishedAt": "2026-12-28T08:47:40.897Z"
     },
     {
       "id": "github:openai/whisper",
@@ -636,10 +602,10 @@
       "link": "",
       "metric": {
         "stars": 204,
-        "total": 116560
+        "total": 116567
       },
       "heat": 0.107,
-      "publishedAt": "2026-12-28T08:47:40.897Z"
+      "publishedAt": "2026-12-28T09:17:44.137Z"
     },
     {
       "id": "github:agegr/pi-web",
@@ -653,10 +619,10 @@
       "link": "",
       "metric": {
         "stars": 200,
-        "total": 9674
+        "total": 9680
       },
       "heat": 0.105,
-      "publishedAt": "2026-12-28T08:47:40.897Z"
+      "publishedAt": "2026-12-28T09:17:44.137Z"
     },
     {
       "id": "v2ex:1267987",
@@ -688,8 +654,42 @@
         "up": 151,
         "comments": 4
       },
-      "heat": 0.083,
+      "heat": 0.078,
       "publishedAt": "2026-12-28T00:07:54.000Z"
+    },
+    {
+      "id": "hn:51081563",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
+      "titleZh": "Anthropic 工程师：掌控未来的精英可能不是人类",
+      "why": "针对 AI 发展方向的言论引发热议，探讨了超级智能可能取代人类精英治理社会的观点。",
+      "url": "https://news.ycombinator.com/item?id=51081563",
+      "link": "https://twitter.com/mgrczyk/status/2136614860826067238",
+      "metric": {
+        "up": 48,
+        "comments": 33
+      },
+      "heat": 0.056,
+      "publishedAt": "2026-12-28T03:56:36.000Z"
+    },
+    {
+      "id": "hn:51077529",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "You Had No Taste Before AI",
+      "titleZh": "AI 时代是否重塑了人类的审美观？",
+      "why": "网友探讨 AI 生成内容如何改变我们对艺术及个人品味的定义。",
+      "url": "https://news.ycombinator.com/item?id=51077529",
+      "link": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+      "metric": {
+        "up": 34,
+        "comments": 17
+      },
+      "heat": 0.033,
+      "publishedAt": "2026-12-27T19:57:12.000Z"
     }
   ],
   "homeCount": 5
