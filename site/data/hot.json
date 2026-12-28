@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:17:43.581Z",
+  "updatedAt": "2026-12-28T17:47:42.278Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51080837",
       "link": "https://twitter.com/addyosmani/status/2137276318526148657",
       "metric": {
-        "up": 2243,
-        "comments": 632
+        "up": 2283,
+        "comments": 645
       },
       "heat": 1,
       "publishedAt": "2026-12-28T02:32:15.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2228,
-        "total": 128292
+        "total": 128319
       },
       "heat": 1,
-      "publishedAt": "2026-12-28T17:17:43.581Z"
+      "publishedAt": "2026-12-28T17:47:42.278Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -64,7 +64,7 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1155,
+        "likes": 1156,
         "trend": 937
       },
       "heat": 1,
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1851,
-        "total": 22377
+        "total": 22392
       },
       "heat": 0.831,
-      "publishedAt": "2026-12-28T17:17:43.581Z"
+      "publishedAt": "2026-12-28T17:47:42.278Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 969,
-        "trend": 765
+        "likes": 981,
+        "trend": 777
       },
-      "heat": 0.816,
+      "heat": 0.829,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -116,9 +116,9 @@
       "link": "",
       "metric": {
         "likes": 2250,
-        "trend": 698
+        "trend": 693
       },
-      "heat": 0.745,
+      "heat": 0.74,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 1547,
-        "total": 27412
+        "total": 27466
       },
       "heat": 0.694,
-      "publishedAt": "2026-12-28T17:17:43.581Z"
+      "publishedAt": "2026-12-28T17:47:42.278Z"
     },
     {
       "id": "github:0x0funky/agent-sprite-forge",
@@ -150,10 +150,10 @@
       "link": "",
       "metric": {
         "stars": 1490,
-        "total": 10377
+        "total": 10409
       },
       "heat": 0.669,
-      "publishedAt": "2026-12-28T17:17:43.581Z"
+      "publishedAt": "2026-12-28T17:47:42.278Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -166,10 +166,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 3022,
-        "trend": 625
+        "likes": 3023,
+        "trend": 621
       },
-      "heat": 0.667,
+      "heat": 0.663,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -183,10 +183,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12079,
-        "trend": 602
+        "likes": 12082,
+        "trend": 603
       },
-      "heat": 0.642,
+      "heat": 0.644,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -200,10 +200,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 670,
-        "trend": 557
+        "likes": 671,
+        "trend": 558
       },
-      "heat": 0.594,
+      "heat": 0.596,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -217,10 +217,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5386,
-        "trend": 473
+        "likes": 5387,
+        "trend": 474
       },
-      "heat": 0.505,
+      "heat": 0.506,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -235,27 +235,10 @@
       "link": "",
       "metric": {
         "stars": 1076,
-        "total": 88044
+        "total": 88059
       },
       "heat": 0.483,
-      "publishedAt": "2026-12-28T17:17:43.581Z"
-    },
-    {
-      "id": "hf:model:tencent/Hy4.1-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "tencent/Hy4.1-flash（image-text-to-text）",
-      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
-      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
-      "url": "https://huggingface.co/tencent/Hy4.1-flash",
-      "link": "",
-      "metric": {
-        "likes": 495,
-        "trend": 391
-      },
-      "heat": 0.417,
-      "publishedAt": "2026-12-22T12:27:47.000Z"
+      "publishedAt": "2026-12-28T17:47:42.278Z"
     },
     {
       "id": "hn:51086611",
@@ -268,11 +251,28 @@
       "url": "https://news.ycombinator.com/item?id=51086611",
       "link": "https://twitter.com/centendwiz/status/2137249654743941211",
       "metric": {
-        "up": 906,
-        "comments": 276
+        "up": 1008,
+        "comments": 305
       },
-      "heat": 0.416,
+      "heat": 0.453,
       "publishedAt": "2026-12-28T12:36:17.000Z"
+    },
+    {
+      "id": "hf:model:tencent/Hy4.1-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "tencent/Hy4.1-flash（image-text-to-text）",
+      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
+      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "link": "",
+      "metric": {
+        "likes": 496,
+        "trend": 391
+      },
+      "heat": 0.417,
+      "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
       "id": "github:lusor-ai/lusor",
@@ -286,10 +286,10 @@
       "link": "",
       "metric": {
         "stars": 922,
-        "total": 2389
+        "total": 2406
       },
       "heat": 0.414,
-      "publishedAt": "2026-12-28T17:17:43.581Z"
+      "publishedAt": "2026-12-28T17:47:42.278Z"
     },
     {
       "id": "v2ex:1268040",
@@ -336,10 +336,10 @@
       "link": "",
       "metric": {
         "stars": 911,
-        "total": 8678
+        "total": 8694
       },
       "heat": 0.409,
-      "publishedAt": "2026-12-28T17:17:43.581Z"
+      "publishedAt": "2026-12-28T17:47:42.278Z"
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -353,10 +353,10 @@
       "link": "",
       "metric": {
         "stars": 873,
-        "total": 3295
+        "total": 3316
       },
       "heat": 0.392,
-      "publishedAt": "2026-12-28T17:17:43.581Z"
+      "publishedAt": "2026-12-28T17:47:42.278Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -369,11 +369,28 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17719,
-        "trend": 349
+        "likes": 17723,
+        "trend": 350
       },
-      "heat": 0.372,
+      "heat": 0.374,
       "publishedAt": "2026-07-23T07:55:24.000Z"
+    },
+    {
+      "id": "hf:model:neuphonic/neutts-mini-1",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "neuphonic/neutts-mini-1（text-to-speech）",
+      "titleZh": "语音合成模型 neutts-mini-1",
+      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "link": "",
+      "metric": {
+        "likes": 513,
+        "trend": 329
+      },
+      "heat": 0.351,
+      "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -387,27 +404,10 @@
       "link": "",
       "metric": {
         "likes": 1251,
-        "trend": 333
-      },
-      "heat": 0.355,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
-    },
-    {
-      "id": "hf:model:neuphonic/neutts-mini-1",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "neuphonic/neutts-mini-1（text-to-speech）",
-      "titleZh": "语音合成模型 neutts-mini-1",
-      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
-      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-      "link": "",
-      "metric": {
-        "likes": 511,
         "trend": 327
       },
       "heat": 0.349,
-      "publishedAt": "2026-12-15T14:57:55.000Z"
+      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "github:nvidia/warp",
@@ -421,10 +421,10 @@
       "link": "",
       "metric": {
         "stars": 680,
-        "total": 8545
+        "total": 8553
       },
       "heat": 0.305,
-      "publishedAt": "2026-12-28T17:17:43.581Z"
+      "publishedAt": "2026-12-28T17:47:42.278Z"
     },
     {
       "id": "v2ex:1267982",
@@ -459,6 +459,23 @@
       "publishedAt": "2026-12-28T01:15:14.000Z"
     },
     {
+      "id": "hf:model:LoyalAI/loyal-6gb",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "LoyalAI/loyal-6gb（text-generation）",
+      "titleZh": "LoyalAI 发布 6GB 规模的文本生成模型",
+      "why": "该模型在 Hugging Face 上获得大量关注与下载，表现出色。",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "link": "",
+      "metric": {
+        "likes": 1156,
+        "trend": 250
+      },
+      "heat": 0.267,
+      "publishedAt": "2026-12-16T02:51:33.000Z"
+    },
+    {
       "id": "v2ex:1267943",
       "src": "v2ex",
       "source": "V2EX",
@@ -475,23 +492,6 @@
       "publishedAt": "2026-12-27T06:50:43.000Z"
     },
     {
-      "id": "hf:model:LoyalAI/loyal-6gb",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "LoyalAI/loyal-6gb（text-generation）",
-      "titleZh": "LoyalAI 发布 6GB 规模的文本生成模型",
-      "why": "该模型在 Hugging Face 上获得大量关注与下载，表现出色。",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "link": "",
-      "metric": {
-        "likes": 1153,
-        "trend": 249
-      },
-      "heat": 0.266,
-      "publishedAt": "2026-12-16T02:51:33.000Z"
-    },
-    {
       "id": "hf:model:apple/FLiTo",
       "src": "hf",
       "source": "Hugging Face",
@@ -503,9 +503,9 @@
       "link": "",
       "metric": {
         "likes": 1129,
-        "trend": 232
+        "trend": 231
       },
-      "heat": 0.248,
+      "heat": 0.247,
       "publishedAt": "2026-12-14T20:22:01.000Z"
     },
     {
@@ -536,10 +536,10 @@
       "url": "https://news.ycombinator.com/item?id=51086663",
       "link": "https://somebodygpt.com/",
       "metric": {
-        "up": 309,
-        "comments": 144
+        "up": 315,
+        "comments": 151
       },
-      "heat": 0.17,
+      "heat": 0.173,
       "publishedAt": "2026-12-28T12:39:41.000Z"
     },
     {
@@ -620,7 +620,7 @@
         "up": 115,
         "comments": 100
       },
-      "heat": 0.09,
+      "heat": 0.088,
       "publishedAt": "2026-12-27T19:18:59.000Z"
     },
     {
@@ -653,8 +653,25 @@
         "up": 75,
         "comments": 83
       },
-      "heat": 0.069,
+      "heat": 0.067,
       "publishedAt": "2026-12-27T21:24:28.000Z"
+    },
+    {
+      "id": "hn:51086720",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "titleZh": "FastAPI 正式支持 MCP 协议，通过 FastMCP 库即可调用",
+      "why": "FastAPI 引入对 MCP 协议的支持，大幅简化了开发 AI Agent 的过程。",
+      "url": "https://news.ycombinator.com/item?id=51086720",
+      "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "metric": {
+        "up": 113,
+        "comments": 31
+      },
+      "heat": 0.049,
+      "publishedAt": "2026-12-28T12:43:26.000Z"
     },
     {
       "id": "hn:51079731",
@@ -670,25 +687,8 @@
         "up": 154,
         "comments": 4
       },
-      "heat": 0.046,
-      "publishedAt": "2026-12-28T00:07:54.000Z"
-    },
-    {
-      "id": "hn:51086720",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "FastAPI now supports MCP (powered by FastMCP)",
-      "titleZh": "FastAPI 正式支持 MCP 协议，通过 FastMCP 库即可调用",
-      "why": "FastAPI 引入对 MCP 协议的支持，大幅简化了开发 AI Agent 的过程。",
-      "url": "https://news.ycombinator.com/item?id=51086720",
-      "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "metric": {
-        "up": 100,
-        "comments": 29
-      },
       "heat": 0.045,
-      "publishedAt": "2026-12-28T12:43:26.000Z"
+      "publishedAt": "2026-12-28T00:07:54.000Z"
     }
   ],
   "homeCount": 5
