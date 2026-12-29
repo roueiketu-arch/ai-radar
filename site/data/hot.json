@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:17:45.799Z",
+  "updatedAt": "2026-12-29T18:48:00.855Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51097445",
       "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "metric": {
-        "up": 1028,
-        "comments": 723
+        "up": 1041,
+        "comments": 727
       },
       "heat": 1,
       "publishedAt": "2026-12-29T01:18:53.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2514,
-        "total": 29904
+        "total": 29944
       },
       "heat": 1,
-      "publishedAt": "2026-12-29T18:17:45.799Z"
+      "publishedAt": "2026-12-29T18:48:00.855Z"
     },
     {
       "id": "hf:paper:2612.44721",
@@ -87,6 +87,23 @@
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
+      "id": "hn:51104011",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "titleZh": "Google称Gemini模型核心代码遭窃取",
+      "why": "报道称攻击者非法获取了Gemini相关模型代码，引发对AI安全与数据泄露的担忧。",
+      "url": "https://news.ycombinator.com/item?id=51104011",
+      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "metric": {
+        "up": 984,
+        "comments": 551
+      },
+      "heat": 0.836,
+      "publishedAt": "2026-12-29T14:16:35.000Z"
+    },
+    {
       "id": "github:0x0funky/agent-sprite-forge",
       "src": "github",
       "source": "GitHub 趋势",
@@ -98,44 +115,10 @@
       "link": "",
       "metric": {
         "stars": 2028,
-        "total": 12675
+        "total": 12702
       },
       "heat": 0.807,
-      "publishedAt": "2026-12-29T18:17:45.799Z"
-    },
-    {
-      "id": "hn:51104011",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "titleZh": "Google称Gemini模型核心代码遭窃取",
-      "why": "报道称攻击者非法获取了Gemini相关模型代码，引发对AI安全与数据泄露的担忧。",
-      "url": "https://news.ycombinator.com/item?id=51104011",
-      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "metric": {
-        "up": 907,
-        "comments": 521
-      },
-      "heat": 0.788,
-      "publishedAt": "2026-12-29T14:16:35.000Z"
-    },
-    {
-      "id": "hn:51093851",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "titleZh": "检查你的设备是否运行了 Claude 相关的后门程序",
-      "why": "用户讨论近期流传的 Claude 相关安全性问题，引发对设备执行风险的关注。",
-      "url": "https://news.ycombinator.com/item?id=51093851",
-      "link": "https://github.com/LayoutXML/Umber-Finch-check",
-      "metric": {
-        "up": 1106,
-        "comments": 373
-      },
-      "heat": 0.749,
-      "publishedAt": "2026-12-28T20:36:56.000Z"
+      "publishedAt": "2026-12-29T18:48:00.855Z"
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -149,10 +132,27 @@
       "link": "",
       "metric": {
         "stars": 1875,
-        "total": 5026
+        "total": 5035
       },
       "heat": 0.746,
-      "publishedAt": "2026-12-29T18:17:45.799Z"
+      "publishedAt": "2026-12-29T18:48:00.855Z"
+    },
+    {
+      "id": "hn:51093851",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "titleZh": "检查你的设备是否运行了 Claude 相关的后门程序",
+      "why": "用户讨论近期流传的 Claude 相关安全性问题，引发对设备执行风险的关注。",
+      "url": "https://news.ycombinator.com/item?id=51093851",
+      "link": "https://github.com/LayoutXML/Umber-Finch-check",
+      "metric": {
+        "up": 1109,
+        "comments": 374
+      },
+      "heat": 0.744,
+      "publishedAt": "2026-12-28T20:36:56.000Z"
     },
     {
       "id": "github:panniantong/agent-reach",
@@ -166,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 1682,
-        "total": 129992
+        "total": 130014
       },
       "heat": 0.669,
-      "publishedAt": "2026-12-29T18:17:45.799Z"
+      "publishedAt": "2026-12-29T18:48:00.855Z"
     },
     {
       "id": "hn:51093131",
@@ -182,10 +182,10 @@
       "url": "https://news.ycombinator.com/item?id=51093131",
       "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "metric": {
-        "up": 841,
-        "comments": 405
+        "up": 848,
+        "comments": 406
       },
-      "heat": 0.667,
+      "heat": 0.665,
       "publishedAt": "2026-12-28T19:51:59.000Z"
     },
     {
@@ -199,10 +199,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 1673,
-        "trend": 1351
+        "likes": 1698,
+        "trend": 1375
       },
-      "heat": 0.572,
+      "heat": 0.583,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -234,10 +234,10 @@
       "link": "",
       "metric": {
         "stars": 1223,
-        "total": 23582
+        "total": 23591
       },
       "heat": 0.486,
-      "publishedAt": "2026-12-29T18:17:45.799Z"
+      "publishedAt": "2026-12-29T18:48:00.855Z"
     },
     {
       "id": "hn:51102198",
@@ -250,11 +250,28 @@
       "url": "https://news.ycombinator.com/item?id=51102198",
       "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "metric": {
-        "up": 540,
-        "comments": 301
+        "up": 562,
+        "comments": 312
       },
-      "heat": 0.462,
+      "heat": 0.475,
       "publishedAt": "2026-12-29T11:37:46.000Z"
+    },
+    {
+      "id": "hn:51104148",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "titleZh": "与 Claude 对话的法律隐忧：用户调侃需要律师在场",
+      "why": "网友讨论 AI 是否会利用对话内容进行法律合规性审计，引发关于隐私与权力的担忧。",
+      "url": "https://news.ycombinator.com/item?id=51104148",
+      "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "metric": {
+        "up": 585,
+        "comments": 258
+      },
+      "heat": 0.441,
+      "publishedAt": "2026-12-29T14:26:54.000Z"
     },
     {
       "id": "hn:51097527",
@@ -267,10 +284,10 @@
       "url": "https://news.ycombinator.com/item?id=51097527",
       "link": "https://openuncensored.com",
       "metric": {
-        "up": 636,
-        "comments": 211
+        "up": 645,
+        "comments": 214
       },
-      "heat": 0.428,
+      "heat": 0.43,
       "publishedAt": "2026-12-29T01:30:04.000Z"
     },
     {
@@ -285,10 +302,10 @@
       "link": "",
       "metric": {
         "stars": 1073,
-        "total": 360506
+        "total": 360529
       },
       "heat": 0.427,
-      "publishedAt": "2026-12-29T18:17:45.799Z"
+      "publishedAt": "2026-12-29T18:48:00.855Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -301,45 +318,11 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1285,
-        "trend": 1001
+        "likes": 1288,
+        "trend": 1002
       },
-      "heat": 0.424,
+      "heat": 0.425,
       "publishedAt": "2026-12-01T12:44:53.000Z"
-    },
-    {
-      "id": "hn:51104148",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "titleZh": "与 Claude 对话的法律隐忧：用户调侃需要律师在场",
-      "why": "网友讨论 AI 是否会利用对话内容进行法律合规性审计，引发关于隐私与权力的担忧。",
-      "url": "https://news.ycombinator.com/item?id=51104148",
-      "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "metric": {
-        "up": 530,
-        "comments": 219
-      },
-      "heat": 0.391,
-      "publishedAt": "2026-12-29T14:26:54.000Z"
-    },
-    {
-      "id": "hn:51098769",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Every \"rogue AI\" incident was prompted to go rogue",
-      "titleZh": "深度解析：所谓的“AI失控”事件多由提示词引导造成",
-      "why": "文章通过案例指出，许多被热议的AI失控表现实际上是用户刻意引导的结果。",
-      "url": "https://news.ycombinator.com/item?id=51098769",
-      "link": "https://emeraldbook.org/news/dec-2526-2/",
-      "metric": {
-        "up": 431,
-        "comments": 213
-      },
-      "heat": 0.346,
-      "publishedAt": "2026-12-29T04:13:21.000Z"
     },
     {
       "id": "hn:51101985",
@@ -352,11 +335,28 @@
       "url": "https://news.ycombinator.com/item?id=51101985",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "metric": {
-        "up": 470,
-        "comments": 187
+        "up": 493,
+        "comments": 198
       },
-      "heat": 0.341,
+      "heat": 0.356,
       "publishedAt": "2026-12-29T11:12:53.000Z"
+    },
+    {
+      "id": "hn:51098769",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "titleZh": "深度解析：所谓的“AI失控”事件多由提示词引导造成",
+      "why": "文章通过案例指出，许多被热议的AI失控表现实际上是用户刻意引导的结果。",
+      "url": "https://news.ycombinator.com/item?id=51098769",
+      "link": "https://emeraldbook.org/news/dec-2526-2/",
+      "metric": {
+        "up": 434,
+        "comments": 213
+      },
+      "heat": 0.345,
+      "publishedAt": "2026-12-29T04:13:21.000Z"
     },
     {
       "id": "v2ex:1268544",
@@ -375,6 +375,23 @@
       "publishedAt": "2026-12-29T09:09:25.000Z"
     },
     {
+      "id": "hf:model:FermionResearch/Neutrino-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "FermionResearch/Neutrino-2（text-generation）",
+      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
+      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "link": "",
+      "metric": {
+        "likes": 884,
+        "trend": 624
+      },
+      "heat": 0.264,
+      "publishedAt": "2026-12-23T13:48:21.000Z"
+    },
+    {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
       "src": "hf",
       "source": "Hugging Face",
@@ -386,27 +403,10 @@
       "link": "",
       "metric": {
         "likes": 2357,
-        "trend": 623
+        "trend": 622
       },
       "heat": 0.264,
       "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hf:model:FermionResearch/Neutrino-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "FermionResearch/Neutrino-2（text-generation）",
-      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
-      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "link": "",
-      "metric": {
-        "likes": 861,
-        "trend": 623
-      },
-      "heat": 0.264,
-      "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
       "id": "v2ex:1268315",
@@ -435,28 +435,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12251,
-        "trend": 576
+        "likes": 12253,
+        "trend": 571
       },
-      "heat": 0.244,
+      "heat": 0.242,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
-      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 3138,
-        "trend": 523
-      },
-      "heat": 0.222,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hf:paper:2612.44332",
@@ -493,6 +476,23 @@
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
+      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 3139,
+        "trend": 519
+      },
+      "heat": 0.22,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
       "id": "github:pbakaus/impeccable",
       "src": "github",
       "source": "GitHub 趋势",
@@ -504,10 +504,10 @@
       "link": "",
       "metric": {
         "stars": 528,
-        "total": 132782
+        "total": 132795
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-29T18:17:45.799Z"
+      "publishedAt": "2026-12-29T18:48:00.855Z"
     },
     {
       "id": "hf:paper:2612.45136",
@@ -537,8 +537,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5526,
-        "trend": 446
+        "likes": 5527,
+        "trend": 445
       },
       "heat": 0.189,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -571,7 +571,7 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 703,
+        "likes": 704,
         "trend": 436
       },
       "heat": 0.185,
@@ -604,11 +604,28 @@
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "link": "",
       "metric": {
-        "likes": 561,
-        "trend": 418
+        "likes": 562,
+        "trend": 419
       },
-      "heat": 0.177,
+      "heat": 0.178,
       "publishedAt": "2026-12-24T06:30:25.000Z"
+    },
+    {
+      "id": "hn:51105330",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "titleZh": "仅2.6GB的Marlin-4B模型性能超越Mistral 24B和Gemma…",
+      "why": "该模型凭借超高推理速度和强悍性能引发热议，展现了小参数模型的巨大潜力。",
+      "url": "https://news.ycombinator.com/item?id=51105330",
+      "link": "https://github.com/simeronAI/marlin",
+      "metric": {
+        "up": 248,
+        "comments": 68
+      },
+      "heat": 0.154,
+      "publishedAt": "2026-12-29T15:45:09.000Z"
     },
     {
       "id": "v2ex:1268152",
@@ -638,27 +655,10 @@
       "link": "",
       "metric": {
         "stars": 365,
-        "total": 277351
+        "total": 277358
       },
       "heat": 0.145,
-      "publishedAt": "2026-12-29T18:17:45.799Z"
-    },
-    {
-      "id": "hn:51105330",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "titleZh": "仅2.6GB的Marlin-4B模型性能超越Mistral 24B和Gemma…",
-      "why": "该模型凭借超高推理速度和强悍性能引发热议，展现了小参数模型的巨大潜力。",
-      "url": "https://news.ycombinator.com/item?id=51105330",
-      "link": "https://github.com/simeronAI/marlin",
-      "metric": {
-        "up": 213,
-        "comments": 61
-      },
-      "heat": 0.135,
-      "publishedAt": "2026-12-29T15:45:09.000Z"
+      "publishedAt": "2026-12-29T18:48:00.855Z"
     },
     {
       "id": "hn:51099528",
@@ -674,7 +674,7 @@
         "up": 151,
         "comments": 80
       },
-      "heat": 0.126,
+      "heat": 0.125,
       "publishedAt": "2026-12-29T05:47:47.000Z"
     },
     {
@@ -689,9 +689,9 @@
       "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
       "metric": {
         "up": 68,
-        "comments": 109
+        "comments": 110
       },
-      "heat": 0.116,
+      "heat": 0.115,
       "publishedAt": "2026-12-29T10:41:16.000Z"
     }
   ],
