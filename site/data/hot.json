@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T15:48:00.717Z",
+  "updatedAt": "2026-12-29T16:17:42.366Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 24
+      "count": 25
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 41
+      "count": 42
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51097445",
       "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "metric": {
-        "up": 955,
-        "comments": 675
+        "up": 978,
+        "comments": 685
       },
       "heat": 1,
       "publishedAt": "2026-12-29T01:18:53.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2514,
-        "total": 29663
+        "total": 29712
       },
       "heat": 1,
-      "publishedAt": "2026-12-29T15:48:00.717Z"
+      "publishedAt": "2026-12-29T16:17:42.366Z"
     },
     {
       "id": "hf:paper:2612.44721",
@@ -80,7 +80,7 @@
       "url": "https://huggingface.co/papers/2612.44721",
       "link": "",
       "metric": {
-        "up": 54,
+        "up": 57,
         "comments": 1
       },
       "heat": 1,
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 2028,
-        "total": 12457
+        "total": 12505
       },
       "heat": 0.807,
-      "publishedAt": "2026-12-29T15:48:00.717Z"
+      "publishedAt": "2026-12-29T16:17:42.366Z"
     },
     {
       "id": "hn:51093851",
@@ -114,10 +114,10 @@
       "url": "https://news.ycombinator.com/item?id=51093851",
       "link": "https://github.com/LayoutXML/Umber-Finch-check",
       "metric": {
-        "up": 1075,
-        "comments": 359
+        "up": 1082,
+        "comments": 361
       },
-      "heat": 0.778,
+      "heat": 0.768,
       "publishedAt": "2026-12-28T20:36:56.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1875,
-        "total": 4950
+        "total": 4973
       },
       "heat": 0.746,
-      "publishedAt": "2026-12-29T15:48:00.717Z"
+      "publishedAt": "2026-12-29T16:17:42.366Z"
     },
     {
       "id": "hn:51093131",
@@ -148,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=51093131",
       "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "metric": {
-        "up": 801,
-        "comments": 375
+        "up": 806,
+        "comments": 383
       },
-      "heat": 0.673,
+      "heat": 0.67,
       "publishedAt": "2026-12-28T19:51:59.000Z"
     },
     {
@@ -166,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 1682,
-        "total": 129836
+        "total": 129868
       },
       "heat": 0.669,
-      "publishedAt": "2026-12-29T15:48:00.717Z"
+      "publishedAt": "2026-12-29T16:17:42.366Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -182,11 +182,28 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 1547,
-        "trend": 1240
+        "likes": 1565,
+        "trend": 1256
       },
-      "heat": 0.574,
+      "heat": 0.551,
       "publishedAt": "2026-12-17T03:48:21.000Z"
+    },
+    {
+      "id": "hn:51104011",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "titleZh": "Google称Gemini模型核心代码遭窃取",
+      "why": "报道称攻击者非法获取了Gemini相关模型代码，引发对AI安全与数据泄露的担忧。",
+      "url": "https://news.ycombinator.com/item?id=51104011",
+      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "metric": {
+        "up": 544,
+        "comments": 298
+      },
+      "heat": 0.486,
+      "publishedAt": "2026-12-29T14:16:35.000Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -200,10 +217,10 @@
       "link": "",
       "metric": {
         "stars": 1223,
-        "total": 23445
+        "total": 23477
       },
       "heat": 0.486,
-      "publishedAt": "2026-12-29T15:48:00.717Z"
+      "publishedAt": "2026-12-29T16:17:42.366Z"
     },
     {
       "id": "hf:paper:2612.45387",
@@ -216,10 +233,10 @@
       "url": "https://huggingface.co/papers/2612.45387",
       "link": "",
       "metric": {
-        "up": 26,
+        "up": 27,
         "comments": 2
       },
-      "heat": 0.481,
+      "heat": 0.474,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -236,7 +253,7 @@
         "likes": 1280,
         "trend": 998
       },
-      "heat": 0.462,
+      "heat": 0.438,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -251,10 +268,10 @@
       "link": "",
       "metric": {
         "stars": 1073,
-        "total": 360372
+        "total": 360409
       },
       "heat": 0.427,
-      "publishedAt": "2026-12-29T15:48:00.717Z"
+      "publishedAt": "2026-12-29T16:17:42.366Z"
     },
     {
       "id": "hn:51097527",
@@ -267,28 +284,11 @@
       "url": "https://news.ycombinator.com/item?id=51097527",
       "link": "https://openuncensored.com",
       "metric": {
-        "up": 558,
-        "comments": 186
+        "up": 570,
+        "comments": 194
       },
-      "heat": 0.403,
+      "heat": 0.408,
       "publishedAt": "2026-12-29T01:30:04.000Z"
-    },
-    {
-      "id": "hn:51104011",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "titleZh": "Google称Gemini模型核心代码遭窃取",
-      "why": "报道称攻击者非法获取了Gemini相关模型代码，引发对AI安全与数据泄露的担忧。",
-      "url": "https://news.ycombinator.com/item?id=51104011",
-      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "metric": {
-        "up": 422,
-        "comments": 248
-      },
-      "heat": 0.398,
-      "publishedAt": "2026-12-29T14:16:35.000Z"
     },
     {
       "id": "hn:51102198",
@@ -301,10 +301,10 @@
       "url": "https://news.ycombinator.com/item?id=51102198",
       "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "metric": {
-        "up": 406,
-        "comments": 225
+        "up": 436,
+        "comments": 234
       },
-      "heat": 0.371,
+      "heat": 0.385,
       "publishedAt": "2026-12-29T11:37:46.000Z"
     },
     {
@@ -318,62 +318,11 @@
       "url": "https://news.ycombinator.com/item?id=51098769",
       "link": "https://emeraldbook.org/news/dec-2526-2/",
       "metric": {
-        "up": 414,
-        "comments": 208
+        "up": 419,
+        "comments": 210
       },
-      "heat": 0.36,
+      "heat": 0.357,
       "publishedAt": "2026-12-29T04:13:21.000Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "多模态模型 Muse-Glimmer-1.5-30B 走红 Hugging Fa…",
-      "why": "该模型在Hugging Face上热度极高，凭借强大的图文理解能力获得大量关注。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 2350,
-        "trend": 629
-      },
-      "heat": 0.291,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hf:model:FermionResearch/Neutrino-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "FermionResearch/Neutrino-2（text-generation）",
-      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
-      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "link": "",
-      "metric": {
-        "likes": 773,
-        "trend": 616
-      },
-      "heat": 0.285,
-      "publishedAt": "2026-12-23T13:48:21.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "阿里发布Qwen4-35B-A3B模型",
-      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 12239,
-        "trend": 583
-      },
-      "heat": 0.27,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "v2ex:1268544",
@@ -386,9 +335,9 @@
       "url": "https://www.v2ex.com/t/1268544",
       "link": "",
       "metric": {
-        "comments": 25
+        "comments": 26
       },
-      "heat": 0.269,
+      "heat": 0.28,
       "publishedAt": "2026-12-29T09:09:25.000Z"
     },
     {
@@ -402,11 +351,45 @@
       "url": "https://news.ycombinator.com/item?id=51101985",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "metric": {
-        "up": 342,
-        "comments": 126
+        "up": 376,
+        "comments": 139
       },
-      "heat": 0.258,
+      "heat": 0.279,
       "publishedAt": "2026-12-29T11:12:53.000Z"
+    },
+    {
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "多模态模型 Muse-Glimmer-1.5-30B 走红 Hugging Fa…",
+      "why": "该模型在Hugging Face上热度极高，凭借强大的图文理解能力获得大量关注。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "",
+      "metric": {
+        "likes": 2350,
+        "trend": 625
+      },
+      "heat": 0.274,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
+      "id": "hf:model:FermionResearch/Neutrino-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "FermionResearch/Neutrino-2（text-generation）",
+      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
+      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "link": "",
+      "metric": {
+        "likes": 780,
+        "trend": 616
+      },
+      "heat": 0.27,
+      "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
       "id": "v2ex:1268315",
@@ -425,6 +408,23 @@
       "publishedAt": "2026-12-28T14:29:46.000Z"
     },
     {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "阿里发布Qwen4-35B-A3B模型",
+      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 12241,
+        "trend": 582
+      },
+      "heat": 0.255,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "src": "hf",
       "source": "Hugging Face",
@@ -436,9 +436,9 @@
       "link": "",
       "metric": {
         "likes": 3127,
-        "trend": 533
+        "trend": 529
       },
-      "heat": 0.247,
+      "heat": 0.232,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -455,7 +455,7 @@
         "up": 12,
         "comments": 1
       },
-      "heat": 0.222,
+      "heat": 0.211,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -470,10 +470,10 @@
       "link": "",
       "metric": {
         "stars": 528,
-        "total": 132669
+        "total": 132689
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-29T15:48:00.717Z"
+      "publishedAt": "2026-12-29T16:17:42.366Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -486,10 +486,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5511,
+        "likes": 5513,
         "trend": 453
       },
-      "heat": 0.21,
+      "heat": 0.199,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -506,7 +506,7 @@
         "up": 11,
         "comments": 1
       },
-      "heat": 0.204,
+      "heat": 0.193,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -523,7 +523,7 @@
         "up": 11,
         "comments": 1
       },
-      "heat": 0.204,
+      "heat": 0.193,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -537,45 +537,11 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 689,
-        "trend": 435
+        "likes": 691,
+        "trend": 434
       },
-      "heat": 0.201,
+      "heat": 0.19,
       "publishedAt": "2026-12-15T14:57:55.000Z"
-    },
-    {
-      "id": "hf:model:inclusionAI/Ling-3.3-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
-      "titleZh": "轻量化图文模型 Ling-3.3-flash",
-      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "link": "",
-      "metric": {
-        "likes": 561,
-        "trend": 418
-      },
-      "heat": 0.194,
-      "publishedAt": "2026-12-24T06:30:25.000Z"
-    },
-    {
-      "id": "hf:model:tencent/Hy4.1-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "tencent/Hy4.1-flash（image-text-to-text）",
-      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
-      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
-      "url": "https://huggingface.co/tencent/Hy4.1-flash",
-      "link": "",
-      "metric": {
-        "likes": 554,
-        "trend": 409
-      },
-      "heat": 0.189,
-      "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
       "id": "v2ex:1268502",
@@ -594,20 +560,55 @@
       "publishedAt": "2026-12-29T07:03:41.000Z"
     },
     {
-      "id": "v2ex:1268285",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "人在外面，Codex 等待批准？现在打开微信就能处理了！",
-      "titleZh": "微信桥 0.3.9 支持手机端审批 Codex 任务请求",
-      "why": "开发者通过微信实现了远程管理 Codex 权限审批，让用户外出时也能处理 AI 任务确认。",
-      "url": "https://www.v2ex.com/t/1268285",
+      "id": "hf:model:inclusionAI/Ling-3.3-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
+      "titleZh": "轻量化图文模型 Ling-3.3-flash",
+      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "link": "",
       "metric": {
-        "comments": 14
+        "likes": 561,
+        "trend": 418
       },
-      "heat": 0.151,
-      "publishedAt": "2026-12-28T11:35:12.000Z"
+      "heat": 0.183,
+      "publishedAt": "2026-12-24T06:30:25.000Z"
+    },
+    {
+      "id": "hf:model:tencent/Hy4.1-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "tencent/Hy4.1-flash（image-text-to-text）",
+      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
+      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "link": "",
+      "metric": {
+        "likes": 554,
+        "trend": 409
+      },
+      "heat": 0.179,
+      "publishedAt": "2026-12-22T12:27:47.000Z"
+    },
+    {
+      "id": "hn:51104148",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "titleZh": "与 Claude 对话的法律隐忧：用户调侃需要律师在场",
+      "why": "网友讨论 AI 是否会利用对话内容进行法律合规性审计，引发关于隐私与权力的担忧。",
+      "url": "https://news.ycombinator.com/item?id=51104148",
+      "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "metric": {
+        "up": 202,
+        "comments": 83
+      },
+      "heat": 0.157,
+      "publishedAt": "2026-12-29T14:26:54.000Z"
     },
     {
       "id": "v2ex:1268152",
@@ -637,10 +638,10 @@
       "link": "",
       "metric": {
         "stars": 365,
-        "total": 277261
+        "total": 277278
       },
       "heat": 0.145,
-      "publishedAt": "2026-12-29T15:48:00.717Z"
+      "publishedAt": "2026-12-29T16:17:42.366Z"
     },
     {
       "id": "hn:51099528",
@@ -653,10 +654,10 @@
       "url": "https://news.ycombinator.com/item?id=51099528",
       "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
       "metric": {
-        "up": 148,
+        "up": 150,
         "comments": 78
       },
-      "heat": 0.132,
+      "heat": 0.13,
       "publishedAt": "2026-12-29T05:47:47.000Z"
     },
     {
@@ -670,10 +671,10 @@
       "url": "https://news.ycombinator.com/item?id=51101734",
       "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
       "metric": {
-        "up": 61,
-        "comments": 96
+        "up": 62,
+        "comments": 99
       },
-      "heat": 0.11,
+      "heat": 0.111,
       "publishedAt": "2026-12-29T10:41:16.000Z"
     },
     {
@@ -688,10 +689,10 @@
       "link": "",
       "metric": {
         "stars": 273,
-        "total": 96486
+        "total": 96496
       },
       "heat": 0.109,
-      "publishedAt": "2026-12-29T15:48:00.717Z"
+      "publishedAt": "2026-12-29T16:17:42.366Z"
     }
   ],
   "homeCount": 5
