@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:47:57.916Z",
+  "updatedAt": "2026-12-29T10:05:55.229Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=51086611",
       "link": "https://twitter.com/centendwiz/status/2137249654743941211",
       "metric": {
-        "up": 1979,
+        "up": 1984,
         "comments": 571
       },
       "heat": 1,
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1268337",
       "link": "",
       "metric": {
-        "comments": 60
+        "comments": 61
       },
       "heat": 1,
       "publishedAt": "2026-12-28T22:49:55.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2232,
-        "total": 129410
+        "total": 129430
       },
       "heat": 1,
-      "publishedAt": "2026-12-29T09:47:57.916Z"
+      "publishedAt": "2026-12-29T10:05:55.229Z"
     },
     {
       "id": "hf:paper:2612.44721",
@@ -80,7 +80,7 @@
       "url": "https://huggingface.co/papers/2612.44721",
       "link": "",
       "metric": {
-        "up": 36,
+        "up": 37,
         "comments": 1
       },
       "heat": 1,
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1853,
-        "total": 23178
+        "total": 23192
       },
       "heat": 0.83,
-      "publishedAt": "2026-12-29T09:47:57.916Z"
+      "publishedAt": "2026-12-29T10:05:55.229Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -114,10 +114,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 1327,
-        "trend": 1047
+        "likes": 1333,
+        "trend": 1053
       },
-      "heat": 0.727,
+      "heat": 0.711,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -132,27 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1546,
-        "total": 29059
+        "total": 29079
       },
       "heat": 0.693,
-      "publishedAt": "2026-12-29T09:47:57.916Z"
-    },
-    {
-      "id": "hf:model:zai-org/GLM-5.4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "zai-org/GLM-5.4（text-generation）",
-      "titleZh": "Hugging Face 热门模型：GLM-5.4",
-      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "link": "",
-      "metric": {
-        "likes": 1257,
-        "trend": 979
-      },
-      "heat": 0.68,
-      "publishedAt": "2026-12-01T12:44:53.000Z"
+      "publishedAt": "2026-12-29T10:05:55.229Z"
     },
     {
       "id": "github:0x0funky/agent-sprite-forge",
@@ -166,10 +149,27 @@
       "link": "",
       "metric": {
         "stars": 1492,
-        "total": 11809
+        "total": 11830
       },
       "heat": 0.668,
-      "publishedAt": "2026-12-29T09:47:57.916Z"
+      "publishedAt": "2026-12-29T10:05:55.229Z"
+    },
+    {
+      "id": "hf:model:zai-org/GLM-5.4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "zai-org/GLM-5.4（text-generation）",
+      "titleZh": "Hugging Face 热门模型：GLM-5.4",
+      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "link": "",
+      "metric": {
+        "likes": 1258,
+        "trend": 979
+      },
+      "heat": 0.661,
+      "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
       "id": "hn:51093851",
@@ -182,11 +182,28 @@
       "url": "https://news.ycombinator.com/item?id=51093851",
       "link": "https://github.com/LayoutXML/Umber-Finch-check",
       "metric": {
-        "up": 947,
+        "up": 953,
         "comments": 327
       },
-      "heat": 0.513,
+      "heat": 0.514,
       "publishedAt": "2026-12-28T20:36:56.000Z"
+    },
+    {
+      "id": "hn:51097445",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Removing a fraud prevention test from Claude",
+      "titleZh": "Claude移除防欺诈测试机制",
+      "why": "网友讨论Claude在其客户端中移除特定防欺诈测试机制引发的争议。",
+      "url": "https://news.ycombinator.com/item?id=51097445",
+      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "metric": {
+        "up": 637,
+        "comments": 436
+      },
+      "heat": 0.483,
+      "publishedAt": "2026-12-29T01:18:53.000Z"
     },
     {
       "id": "github:opendatalab/mineru",
@@ -200,27 +217,10 @@
       "link": "",
       "metric": {
         "stars": 1071,
-        "total": 88817
+        "total": 88835
       },
       "heat": 0.48,
-      "publishedAt": "2026-12-29T09:47:57.916Z"
-    },
-    {
-      "id": "hn:51097445",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Removing a fraud prevention test from Claude",
-      "titleZh": "Claude移除防欺诈测试机制",
-      "why": "网友讨论Claude在其客户端中移除特定防欺诈测试机制引发的争议。",
-      "url": "https://news.ycombinator.com/item?id=51097445",
-      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "metric": {
-        "up": 604,
-        "comments": 415
-      },
-      "heat": 0.459,
-      "publishedAt": "2026-12-29T01:18:53.000Z"
+      "publishedAt": "2026-12-29T10:05:55.229Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -234,27 +234,27 @@
       "link": "",
       "metric": {
         "likes": 2329,
-        "trend": 653
+        "trend": 652
       },
-      "heat": 0.453,
+      "heat": 0.441,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
-      "id": "hf:model:FermionResearch/Neutrino-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "FermionResearch/Neutrino-2（text-generation）",
-      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
-      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "id": "github:lusor-ai/lusor",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "lusor-ai/lusor：Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "titleZh": "Lusor：支持在云端大规模部署移动智能体",
+      "why": "通过云端运行真实手机设备，旨在解决智能体在移动端的部署难题。",
+      "url": "https://github.com/lusor-ai/lusor",
       "link": "",
       "metric": {
-        "likes": 756,
-        "trend": 600
+        "stars": 920,
+        "total": 2969
       },
-      "heat": 0.417,
-      "publishedAt": "2026-12-23T13:48:21.000Z"
+      "heat": 0.412,
+      "publishedAt": "2026-12-29T10:05:55.229Z"
     },
     {
       "id": "v2ex:1267982",
@@ -269,25 +269,8 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.413,
+      "heat": 0.408,
       "publishedAt": "2026-12-27T11:43:08.000Z"
-    },
-    {
-      "id": "github:lusor-ai/lusor",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "lusor-ai/lusor：Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "titleZh": "Lusor：支持在云端大规模部署移动智能体",
-      "why": "通过云端运行真实手机设备，旨在解决智能体在移动端的部署难题。",
-      "url": "https://github.com/lusor-ai/lusor",
-      "link": "",
-      "metric": {
-        "stars": 920,
-        "total": 2959
-      },
-      "heat": 0.412,
-      "publishedAt": "2026-12-29T09:47:57.916Z"
     },
     {
       "id": "github:sergebulaev/linkedin-skills",
@@ -301,10 +284,27 @@
       "link": "",
       "metric": {
         "stars": 910,
-        "total": 9255
+        "total": 9264
       },
       "heat": 0.408,
-      "publishedAt": "2026-12-29T09:47:57.916Z"
+      "publishedAt": "2026-12-29T10:05:55.229Z"
+    },
+    {
+      "id": "hf:model:FermionResearch/Neutrino-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "FermionResearch/Neutrino-2（text-generation）",
+      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
+      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "link": "",
+      "metric": {
+        "likes": 757,
+        "trend": 601
+      },
+      "heat": 0.406,
+      "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -317,11 +317,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12206,
-        "trend": 586
+        "likes": 12208,
+        "trend": 585
       },
-      "heat": 0.407,
+      "heat": 0.395,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:51093131",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Mind of a DeepSeek Engineer",
+      "titleZh": "深度解析 DeepSeek 工程师的思维方式",
+      "why": "网友热议 DeepSeek 工程师团队的工作逻辑与技术决策风格。",
+      "url": "https://news.ycombinator.com/item?id=51093131",
+      "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "metric": {
+        "up": 611,
+        "comments": 294
+      },
+      "heat": 0.384,
+      "publishedAt": "2026-12-28T19:51:59.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -337,25 +354,8 @@
         "likes": 3113,
         "trend": 559
       },
-      "heat": 0.388,
+      "heat": 0.378,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hn:51093131",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The Mind of a DeepSeek Engineer",
-      "titleZh": "深度解析 DeepSeek 工程师的思维方式",
-      "why": "网友热议 DeepSeek 工程师团队的工作逻辑与技术决策风格。",
-      "url": "https://news.ycombinator.com/item?id=51093131",
-      "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "metric": {
-        "up": 600,
-        "comments": 291
-      },
-      "heat": 0.379,
-      "publishedAt": "2026-12-28T19:51:59.000Z"
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -369,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 841,
-        "total": 4577
+        "total": 4599
       },
       "heat": 0.377,
-      "publishedAt": "2026-12-29T09:47:57.916Z"
+      "publishedAt": "2026-12-29T10:05:55.229Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -385,11 +385,28 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5493,
+        "likes": 5495,
         "trend": 464
       },
-      "heat": 0.322,
+      "heat": 0.314,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "github:nvidia/warp",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NVIDIA/warp：A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "titleZh": "NVIDIA Warp：高性能GPU加速模拟与机器学习框架",
+      "why": "NVIDIA推出的高性能计算库，广泛应用于机器人仿真和机器学习领域。",
+      "url": "https://github.com/NVIDIA/warp",
+      "link": "",
+      "metric": {
+        "stars": 680,
+        "total": 8900
+      },
+      "heat": 0.305,
+      "publishedAt": "2026-12-29T10:05:55.229Z"
     },
     {
       "id": "v2ex:1268315",
@@ -404,25 +421,8 @@
       "metric": {
         "comments": 23
       },
-      "heat": 0.307,
+      "heat": 0.303,
       "publishedAt": "2026-12-28T14:29:46.000Z"
-    },
-    {
-      "id": "github:nvidia/warp",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NVIDIA/warp：A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "titleZh": "NVIDIA Warp：高性能GPU加速模拟与机器学习框架",
-      "why": "NVIDIA推出的高性能计算库，广泛应用于机器人仿真和机器学习领域。",
-      "url": "https://github.com/NVIDIA/warp",
-      "link": "",
-      "metric": {
-        "stars": 680,
-        "total": 8898
-      },
-      "heat": 0.305,
-      "publishedAt": "2026-12-29T09:47:57.916Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -435,10 +435,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 654,
-        "trend": 413
+        "likes": 656,
+        "trend": 415
       },
-      "heat": 0.287,
+      "heat": 0.28,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -452,10 +452,10 @@
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "link": "",
       "metric": {
-        "likes": 553,
-        "trend": 409
+        "likes": 554,
+        "trend": 410
       },
-      "heat": 0.284,
+      "heat": 0.277,
       "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
@@ -472,8 +472,25 @@
         "likes": 549,
         "trend": 403
       },
-      "heat": 0.28,
+      "heat": 0.272,
       "publishedAt": "2026-12-22T12:27:47.000Z"
+    },
+    {
+      "id": "hf:paper:2612.45387",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "titleZh": "多机器人协作新框架：共享预测大脑实现高效操控",
+      "why": "提出了一种新方法，平衡了多机器人系统中的全局协调与局部控制，提升协同操作性能。",
+      "url": "https://huggingface.co/papers/2612.45387",
+      "link": "",
+      "metric": {
+        "up": 10,
+        "comments": 1
+      },
+      "heat": 0.27,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -486,10 +503,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17853,
-        "trend": 361
+        "likes": 17855,
+        "trend": 363
       },
-      "heat": 0.251,
+      "heat": 0.245,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -506,24 +523,7 @@
         "up": 9,
         "comments": 1
       },
-      "heat": 0.25,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.45387",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-      "titleZh": "多机器人协作新框架：共享预测大脑实现高效操控",
-      "why": "提出了一种新方法，平衡了多机器人系统中的全局协调与局部控制，提升协同操作性能。",
-      "url": "https://huggingface.co/papers/2612.45387",
-      "link": "",
-      "metric": {
-        "up": 9,
-        "comments": 1
-      },
-      "heat": 0.25,
+      "heat": 0.243,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -555,10 +555,10 @@
       "link": "",
       "metric": {
         "stars": 532,
-        "total": 1955
+        "total": 1960
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-29T09:47:57.916Z"
+      "publishedAt": "2026-12-29T10:05:55.229Z"
     },
     {
       "id": "hf:model:sand-ai/MAGI-2",
@@ -571,10 +571,10 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 385,
-        "trend": 333
+        "likes": 388,
+        "trend": 336
       },
-      "heat": 0.231,
+      "heat": 0.227,
       "publishedAt": "2026-12-20T10:55:29.000Z"
     },
     {
@@ -588,11 +588,27 @@
       "url": "https://news.ycombinator.com/item?id=51098769",
       "link": "https://emeraldbook.org/news/dec-2526-2/",
       "metric": {
-        "up": 342,
-        "comments": 166
+        "up": 345,
+        "comments": 171
       },
-      "heat": 0.216,
+      "heat": 0.22,
       "publishedAt": "2026-12-29T04:13:21.000Z"
+    },
+    {
+      "id": "v2ex:1268502",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "快 2027 年了，大家现在都是怎么写代码的？",
+      "titleZh": "开发者探讨：全面使用 AI Agent 的辅助编程工作流",
+      "why": "用户分享了使用 ChatGPT、Claude 等工具构建的全流程 AI 自动化开发体验。",
+      "url": "https://www.v2ex.com/t/1268502",
+      "link": "",
+      "metric": {
+        "comments": 16
+      },
+      "heat": 0.211,
+      "publishedAt": "2026-12-29T07:03:41.000Z"
     },
     {
       "id": "v2ex:1267981",
@@ -607,24 +623,8 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.213,
+      "heat": 0.211,
       "publishedAt": "2026-12-27T11:36:13.000Z"
-    },
-    {
-      "id": "v2ex:1268502",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "快 2027 年了，大家现在都是怎么写代码的？",
-      "titleZh": "开发者探讨：全面使用 AI Agent 的辅助编程工作流",
-      "why": "用户分享了使用 ChatGPT、Claude 等工具构建的全流程 AI 自动化开发体验。",
-      "url": "https://www.v2ex.com/t/1268502",
-      "link": "",
-      "metric": {
-        "comments": 14
-      },
-      "heat": 0.187,
-      "publishedAt": "2026-12-29T07:03:41.000Z"
     },
     {
       "id": "v2ex:1268152",
@@ -639,8 +639,25 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.187,
+      "heat": 0.184,
       "publishedAt": "2026-12-28T04:51:30.000Z"
+    },
+    {
+      "id": "hn:51097527",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "OpenRouter for Uncensored Models",
+      "titleZh": "OpenRouter 开放无审查 AI 模型调用",
+      "why": "用户讨论通过 OpenRouter 平台便捷调用各类无审查 AI 模型的需求和体验。",
+      "url": "https://news.ycombinator.com/item?id=51097527",
+      "link": "https://openuncensored.com",
+      "metric": {
+        "up": 307,
+        "comments": 116
+      },
+      "heat": 0.172,
+      "publishedAt": "2026-12-29T01:30:04.000Z"
     },
     {
       "id": "v2ex:1268285",
@@ -655,25 +672,8 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.173,
+      "heat": 0.171,
       "publishedAt": "2026-12-28T11:35:12.000Z"
-    },
-    {
-      "id": "hn:51097527",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "OpenRouter for Uncensored Models",
-      "titleZh": "OpenRouter 开放无审查 AI 模型调用",
-      "why": "用户讨论通过 OpenRouter 平台便捷调用各类无审查 AI 模型的需求和体验。",
-      "url": "https://news.ycombinator.com/item?id=51097527",
-      "link": "https://openuncensored.com",
-      "metric": {
-        "up": 287,
-        "comments": 113
-      },
-      "heat": 0.164,
-      "publishedAt": "2026-12-29T01:30:04.000Z"
     },
     {
       "id": "hn:51086720",
@@ -686,7 +686,7 @@
       "url": "https://news.ycombinator.com/item?id=51086720",
       "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
       "metric": {
-        "up": 208,
+        "up": 210,
         "comments": 47
       },
       "heat": 0.097,
