@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-29T01:47:41.562Z",
+  "updatedAt": "2026-12-29T02:37:29.471Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 17
+      "count": 18
     },
     "v2ex": {
       "ok": true,
-      "count": 24
+      "count": 25
     },
     "github": {
       "ok": true,
@@ -20,21 +20,21 @@
   },
   "items": [
     {
-      "id": "hn:51080837",
+      "id": "hn:51086611",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "titleZh": "Anthropic工程师回应Claude Desktop内置特洛伊木马争议",
-      "why": "网友热议Claude桌面端存在的特定功能代码，引发安全担忧。",
-      "url": "https://news.ycombinator.com/item?id=51080837",
-      "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "titleZh": "关于Anthropic封禁研究人员账号的争议",
+      "why": "网友讨论Anthropic被指控未经允许使用研究成果并封禁相关人员账号",
+      "url": "https://news.ycombinator.com/item?id=51086611",
+      "link": "https://twitter.com/centendwiz/status/2137249654743941211",
       "metric": {
-        "up": 2919,
-        "comments": 761
+        "up": 1858,
+        "comments": 542
       },
       "heat": 1,
-      "publishedAt": "2026-12-28T02:32:15.000Z"
+      "publishedAt": "2026-12-28T12:36:17.000Z"
     },
     {
       "id": "github:panniantong/agent-reach",
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2232,
-        "total": 128700
+        "total": 128784
       },
       "heat": 1,
-      "publishedAt": "2026-12-29T01:47:41.562Z"
+      "publishedAt": "2026-12-29T02:37:29.471Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1216,
-        "trend": 959
+        "likes": 1226,
+        "trend": 966
       },
       "heat": 1,
       "publishedAt": "2026-12-01T12:44:53.000Z"
@@ -81,10 +81,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 1133,
-        "trend": 884
+        "likes": 1150,
+        "trend": 900
       },
-      "heat": 0.922,
+      "heat": 0.932,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 1853,
-        "total": 22710
+        "total": 22772
       },
       "heat": 0.83,
-      "publishedAt": "2026-12-29T01:47:41.562Z"
+      "publishedAt": "2026-12-29T02:37:29.471Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -115,10 +115,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2295,
-        "trend": 674
+        "likes": 2296,
+        "trend": 671
       },
-      "heat": 0.703,
+      "heat": 0.695,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -133,26 +133,10 @@
       "link": "",
       "metric": {
         "stars": 1546,
-        "total": 28337
+        "total": 28418
       },
       "heat": 0.693,
-      "publishedAt": "2026-12-29T01:47:41.562Z"
-    },
-    {
-      "id": "v2ex:1268040",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Skydive 操作手机淘宝，这也太丝滑了吧",
-      "titleZh": "PhysiClaw：实现AI操控手机的丝滑体验",
-      "why": "开发者展示了通过网页端遥控真实手机执行操作的效果，展现了智能硬件与自动化的结合。",
-      "url": "https://www.v2ex.com/t/1268040",
-      "link": "",
-      "metric": {
-        "comments": 47
-      },
-      "heat": 0.691,
-      "publishedAt": "2026-12-28T01:04:21.000Z"
+      "publishedAt": "2026-12-29T02:37:29.471Z"
     },
     {
       "id": "github:0x0funky/agent-sprite-forge",
@@ -166,27 +150,10 @@
       "link": "",
       "metric": {
         "stars": 1492,
-        "total": 10875
+        "total": 10991
       },
       "heat": 0.668,
-      "publishedAt": "2026-12-29T01:47:41.562Z"
-    },
-    {
-      "id": "hn:51086611",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "titleZh": "关于Anthropic封禁研究人员账号的争议",
-      "why": "网友讨论Anthropic被指控未经允许使用研究成果并封禁相关人员账号",
-      "url": "https://news.ycombinator.com/item?id=51086611",
-      "link": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "metric": {
-        "up": 1820,
-        "comments": 532
-      },
-      "heat": 0.649,
-      "publishedAt": "2026-12-28T12:36:17.000Z"
+      "publishedAt": "2026-12-29T02:37:29.471Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -199,10 +166,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12155,
+        "likes": 12164,
         "trend": 595
       },
-      "heat": 0.62,
+      "heat": 0.616,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -216,10 +183,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 3079,
-        "trend": 587
+        "likes": 3083,
+        "trend": 582
       },
-      "heat": 0.612,
+      "heat": 0.602,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -233,10 +200,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 718,
-        "trend": 577
+        "likes": 722,
+        "trend": 578
       },
-      "heat": 0.602,
+      "heat": 0.598,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -250,10 +217,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5443,
-        "trend": 472
+        "likes": 5447,
+        "trend": 469
       },
-      "heat": 0.492,
+      "heat": 0.486,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -268,26 +235,10 @@
       "link": "",
       "metric": {
         "stars": 1071,
-        "total": 88377
+        "total": 88426
       },
       "heat": 0.48,
-      "publishedAt": "2026-12-29T01:47:41.562Z"
-    },
-    {
-      "id": "v2ex:1268042",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "帮你们试了一下, GPT Pro100 的周额度应该是 10 亿 token, 周日用了 80%, 显示消耗 7.8 亿",
-      "titleZh": "实测发现GPT Pro 100周额度高达10亿Token",
-      "why": "网友通过实测揭示了GPT高级会员的超大额度限制，引起了关于使用上限的讨论。",
-      "url": "https://www.v2ex.com/t/1268042",
-      "link": "",
-      "metric": {
-        "comments": 31
-      },
-      "heat": 0.456,
-      "publishedAt": "2026-12-28T01:15:14.000Z"
+      "publishedAt": "2026-12-29T02:37:29.471Z"
     },
     {
       "id": "v2ex:1267982",
@@ -302,8 +253,25 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.456,
+      "heat": 0.449,
       "publishedAt": "2026-12-27T11:43:08.000Z"
+    },
+    {
+      "id": "hn:51093851",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "titleZh": "检查你的设备是否运行了 Claude 相关的后门程序",
+      "why": "用户讨论近期流传的 Claude 相关安全性问题，引发对设备执行风险的关注。",
+      "url": "https://news.ycombinator.com/item?id=51093851",
+      "link": "https://github.com/LayoutXML/Umber-Finch-check",
+      "metric": {
+        "up": 719,
+        "comments": 252
+      },
+      "heat": 0.416,
+      "publishedAt": "2026-12-28T20:36:56.000Z"
     },
     {
       "id": "hf:model:tencent/Hy4.1-flash",
@@ -316,10 +284,10 @@
       "url": "https://huggingface.co/tencent/Hy4.1-flash",
       "link": "",
       "metric": {
-        "likes": 532,
+        "likes": 533,
         "trend": 399
       },
-      "heat": 0.416,
+      "heat": 0.413,
       "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
@@ -334,10 +302,27 @@
       "link": "",
       "metric": {
         "stars": 920,
-        "total": 2637
+        "total": 2671
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-29T01:47:41.562Z"
+      "publishedAt": "2026-12-29T02:37:29.471Z"
+    },
+    {
+      "id": "github:sergebulaev/linkedin-skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "sergebulaev/linkedin-skills：Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "titleZh": "LinkedIn 自动化工具集：通过 Claude 终端实现高效职场社交",
+      "why": "基于 Claude Code 提供的脚本，能在终端完成 LinkedIn 动态发布和评论互动。",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "link": "",
+      "metric": {
+        "stars": 910,
+        "total": 8995
+      },
+      "heat": 0.408,
+      "publishedAt": "2026-12-29T02:37:29.471Z"
     },
     {
       "id": "hf:model:inclusionAI/Ling-3.3-flash",
@@ -353,25 +338,25 @@
         "likes": 525,
         "trend": 394
       },
-      "heat": 0.411,
+      "heat": 0.408,
       "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
-      "id": "github:sergebulaev/linkedin-skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "sergebulaev/linkedin-skills：Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "titleZh": "LinkedIn 自动化工具集：通过 Claude 终端实现高效职场社交",
-      "why": "基于 Claude Code 提供的脚本，能在终端完成 LinkedIn 动态发布和评论互动。",
-      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "id": "hf:model:neuphonic/neutts-mini-1",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "neuphonic/neutts-mini-1（text-to-speech）",
+      "titleZh": "语音合成模型 neutts-mini-1",
+      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "stars": 910,
-        "total": 8965
+        "likes": 580,
+        "trend": 366
       },
-      "heat": 0.408,
-      "publishedAt": "2026-12-29T01:47:41.562Z"
+      "heat": 0.379,
+      "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -385,27 +370,26 @@
       "link": "",
       "metric": {
         "stars": 841,
-        "total": 3654
+        "total": 3786
       },
       "heat": 0.377,
-      "publishedAt": "2026-12-29T01:47:41.562Z"
+      "publishedAt": "2026-12-29T02:37:29.471Z"
     },
     {
-      "id": "hf:model:neuphonic/neutts-mini-1",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "neuphonic/neutts-mini-1（text-to-speech）",
-      "titleZh": "语音合成模型 neutts-mini-1",
-      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
-      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "id": "v2ex:1268337",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "A/ 在其 claude desktop 中植入过木马模块: umber-finch.bin",
+      "titleZh": "Claude Desktop 的 Umber Finch 隐私争议始末",
+      "why": "网友热议 Claude 桌面端内置系统检测模块，质疑其过度采集用户设备数据。",
+      "url": "https://www.v2ex.com/t/1268337",
       "link": "",
       "metric": {
-        "likes": 565,
-        "trend": 353
+        "comments": 25
       },
-      "heat": 0.368,
-      "publishedAt": "2026-12-15T14:57:55.000Z"
+      "heat": 0.362,
+      "publishedAt": "2026-12-28T22:49:55.000Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -418,11 +402,28 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17792,
-        "trend": 350
+        "likes": 17800,
+        "trend": 349
       },
-      "heat": 0.365,
+      "heat": 0.361,
       "publishedAt": "2026-07-23T07:55:24.000Z"
+    },
+    {
+      "id": "github:nvidia/warp",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NVIDIA/warp：A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "titleZh": "NVIDIA Warp：高性能GPU加速模拟与机器学习框架",
+      "why": "NVIDIA推出的高性能计算库，广泛应用于机器人仿真和机器学习领域。",
+      "url": "https://github.com/NVIDIA/warp",
+      "link": "",
+      "metric": {
+        "stars": 680,
+        "total": 8741
+      },
+      "heat": 0.305,
+      "publishedAt": "2026-12-29T02:37:29.471Z"
     },
     {
       "id": "v2ex:1268071",
@@ -437,25 +438,8 @@
       "metric": {
         "comments": 21
       },
-      "heat": 0.309,
+      "heat": 0.304,
       "publishedAt": "2026-12-28T01:53:03.000Z"
-    },
-    {
-      "id": "github:nvidia/warp",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NVIDIA/warp：A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "titleZh": "NVIDIA Warp：高性能GPU加速模拟与机器学习框架",
-      "why": "NVIDIA推出的高性能计算库，广泛应用于机器人仿真和机器学习领域。",
-      "url": "https://github.com/NVIDIA/warp",
-      "link": "",
-      "metric": {
-        "stars": 680,
-        "total": 8715
-      },
-      "heat": 0.305,
-      "publishedAt": "2026-12-29T01:47:41.562Z"
     },
     {
       "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -468,44 +452,28 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1288,
-        "trend": 290
+        "likes": 1292,
+        "trend": 288
       },
-      "heat": 0.302,
+      "heat": 0.298,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
-      "id": "v2ex:1268337",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "A/ 在其 claude desktop 中植入过木马模块: umber-finch.bin",
-      "titleZh": "Claude Desktop 的 Umber Finch 隐私争议始末",
-      "why": "网友热议 Claude 桌面端内置系统检测模块，质疑其过度采集用户设备数据。",
-      "url": "https://www.v2ex.com/t/1268337",
-      "link": "",
-      "metric": {
-        "comments": 20
-      },
-      "heat": 0.294,
-      "publishedAt": "2026-12-28T22:49:55.000Z"
-    },
-    {
-      "id": "hn:51093851",
+      "id": "hn:51086663",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Check if Claude's trojan ran on your device",
-      "titleZh": "检查你的设备是否运行了 Claude 相关的后门程序",
-      "why": "用户讨论近期流传的 Claude 相关安全性问题，引发对设备执行风险的关注。",
-      "url": "https://news.ycombinator.com/item?id=51093851",
-      "link": "https://github.com/LayoutXML/Umber-Finch-check",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "titleZh": "SomebodyGPT：用人类反向替代AI的新概念项目",
+      "why": "网友讨论通过人类模拟AI响应来反讽当前AI生成内容泛滥的现象。",
+      "url": "https://news.ycombinator.com/item?id=51086663",
+      "link": "https://somebodygpt.com/",
       "metric": {
-        "up": 675,
-        "comments": 227
+        "up": 383,
+        "comments": 176
       },
-      "heat": 0.254,
-      "publishedAt": "2026-12-28T20:36:56.000Z"
+      "heat": 0.25,
+      "publishedAt": "2026-12-28T12:39:41.000Z"
     },
     {
       "id": "hf:model:LoyalAI/loyal-6gb",
@@ -518,10 +486,10 @@
       "url": "https://huggingface.co/LoyalAI/loyal-6gb",
       "link": "",
       "metric": {
-        "likes": 1195,
+        "likes": 1201,
         "trend": 240
       },
-      "heat": 0.25,
+      "heat": 0.248,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -536,10 +504,10 @@
       "link": "",
       "metric": {
         "stars": 532,
-        "total": 1721
+        "total": 1751
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-29T01:47:41.562Z"
+      "publishedAt": "2026-12-29T02:37:29.471Z"
     },
     {
       "id": "v2ex:1268315",
@@ -554,7 +522,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.235,
+      "heat": 0.232,
       "publishedAt": "2026-12-28T14:29:46.000Z"
     },
     {
@@ -570,7 +538,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.235,
+      "heat": 0.232,
       "publishedAt": "2026-12-27T11:36:13.000Z"
     },
     {
@@ -584,11 +552,28 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 238,
-        "trend": 204
+        "likes": 251,
+        "trend": 217
       },
-      "heat": 0.213,
+      "heat": 0.225,
       "publishedAt": "2026-12-20T10:55:29.000Z"
+    },
+    {
+      "id": "hn:51093131",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Mind of a DeepSeek Engineer",
+      "titleZh": "深度解析 DeepSeek 工程师的思维方式",
+      "why": "网友热议 DeepSeek 工程师团队的工作逻辑与技术决策风格。",
+      "url": "https://news.ycombinator.com/item?id=51093131",
+      "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "metric": {
+        "up": 308,
+        "comments": 171
+      },
+      "heat": 0.221,
+      "publishedAt": "2026-12-28T19:51:59.000Z"
     },
     {
       "id": "hf:model:apple/FLiTo",
@@ -601,11 +586,27 @@
       "url": "https://huggingface.co/apple/FLiTo",
       "link": "",
       "metric": {
-        "likes": 1166,
+        "likes": 1168,
         "trend": 197
       },
-      "heat": 0.205,
+      "heat": 0.204,
       "publishedAt": "2026-12-14T20:22:01.000Z"
+    },
+    {
+      "id": "v2ex:1268285",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "人在外面，Codex 等待批准？现在打开微信就能处理了！",
+      "titleZh": "微信桥 0.3.9 支持手机端审批 Codex 任务请求",
+      "why": "开发者通过微信实现了远程管理 Codex 权限审批，让用户外出时也能处理 AI 任务确认。",
+      "url": "https://www.v2ex.com/t/1268285",
+      "link": "",
+      "metric": {
+        "comments": 13
+      },
+      "heat": 0.188,
+      "publishedAt": "2026-12-28T11:35:12.000Z"
     },
     {
       "id": "v2ex:1268152",
@@ -620,58 +621,24 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.191,
+      "heat": 0.188,
       "publishedAt": "2026-12-28T04:51:30.000Z"
     },
     {
-      "id": "v2ex:1268285",
+      "id": "v2ex:1267987",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "人在外面，Codex 等待批准？现在打开微信就能处理了！",
-      "titleZh": "微信桥 0.3.9 支持手机端审批 Codex 任务请求",
-      "why": "开发者通过微信实现了远程管理 Codex 权限审批，让用户外出时也能处理 AI 任务确认。",
-      "url": "https://www.v2ex.com/t/1268285",
+      "title": "为什么 deepseek 还是会说自己是 Claude code?",
+      "titleZh": "DeepSeek被曝偶尔自称Claude Code",
+      "why": "开发者发现DeepSeek API在对话中误认自己是Claude Code，引发关于模型蒸馏训练影响的讨论。",
+      "url": "https://www.v2ex.com/t/1267987",
       "link": "",
       "metric": {
-        "comments": 12
+        "comments": 7
       },
-      "heat": 0.176,
-      "publishedAt": "2026-12-28T11:35:12.000Z"
-    },
-    {
-      "id": "hn:51086663",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "SomebodyGPT – Humans Replace AI",
-      "titleZh": "SomebodyGPT：用人类反向替代AI的新概念项目",
-      "why": "网友讨论通过人类模拟AI响应来反讽当前AI生成内容泛滥的现象。",
-      "url": "https://news.ycombinator.com/item?id=51086663",
-      "link": "https://somebodygpt.com/",
-      "metric": {
-        "up": 378,
-        "comments": 177
-      },
-      "heat": 0.165,
-      "publishedAt": "2026-12-28T12:39:41.000Z"
-    },
-    {
-      "id": "hn:51093131",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The Mind of a DeepSeek Engineer",
-      "titleZh": "深度解析 DeepSeek 工程师的思维方式",
-      "why": "网友热议 DeepSeek 工程师团队的工作逻辑与技术决策风格。",
-      "url": "https://news.ycombinator.com/item?id=51093131",
-      "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "metric": {
-        "up": 281,
-        "comments": 160
-      },
-      "heat": 0.135,
-      "publishedAt": "2026-12-28T19:51:59.000Z"
+      "heat": 0.101,
+      "publishedAt": "2026-12-27T11:57:01.000Z"
     },
     {
       "id": "hn:51086720",
@@ -684,11 +651,44 @@
       "url": "https://news.ycombinator.com/item?id=51086720",
       "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
       "metric": {
-        "up": 197,
+        "up": 200,
         "comments": 45
       },
-      "heat": 0.065,
+      "heat": 0.099,
       "publishedAt": "2026-12-28T12:43:26.000Z"
+    },
+    {
+      "id": "v2ex:1268279",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "6.3 Astra 的上下文窗口你们设置的的多大？会双倍计费吗？",
+      "titleZh": "关于Astra上下文窗口设置及计费讨论",
+      "why": "用户讨论Astra模型上下文窗口大小变化及潜在的双倍计费机制。",
+      "url": "https://www.v2ex.com/t/1268279",
+      "link": "",
+      "metric": {
+        "comments": 5
+      },
+      "heat": 0.072,
+      "publishedAt": "2026-12-28T10:44:10.000Z"
+    },
+    {
+      "id": "hn:51091536",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "titleZh": "Mistral AI 遭数据泄露，官方呼吁用户重置凭证",
+      "why": "Mistral AI 确认发生安全漏洞，提醒用户更新账户信息以保障安全。",
+      "url": "https://news.ycombinator.com/item?id=51091536",
+      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "metric": {
+        "up": 148,
+        "comments": 24
+      },
+      "heat": 0.067,
+      "publishedAt": "2026-12-28T18:06:20.000Z"
     }
   ],
   "homeCount": 5
