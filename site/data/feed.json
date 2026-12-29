@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "hn:51104011",
+      "source": "hn",
+      "sourceName": "Hacker News 热门讨论",
+      "vendor": "Google",
+      "category": "statement",
+      "title": "Google 确认攻击者窃取了 Gemini 4 部分代码",
+      "summary": "Google 发布官方公告，证实有外部攻击者未经授权访问了其测试环境，并窃取了正在研发的 Gemini 4 Hydrogen 和 Carbon 版本的源代码。目前 Google 已经加强了安全措施，该事件主要影响研发安全，未涉及用户数据泄露。",
+      "originalTitle": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "publishedAt": "2026-12-29T14:16:35.000Z",
+      "importance": 4,
+      "community": true
+    },
+    {
       "id": "hn:51101985",
       "source": "hn",
       "sourceName": "Hacker News 热门讨论",
@@ -5116,9 +5130,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-29T13:47:44.553Z",
+  "updatedAt": "2026-12-29T15:17:41.953Z",
   "schema": 2,
   "since": "2026-10-29T16:00:00.000Z",
   "days": 60,
-  "total": 1080
+  "total": 1081
 }

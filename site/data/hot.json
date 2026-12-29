@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:47:44.528Z",
+  "updatedAt": "2026-12-29T15:17:41.953Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 40
+      "count": 41
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51097445",
       "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "metric": {
-        "up": 912,
-        "comments": 651
+        "up": 928,
+        "comments": 659
       },
       "heat": 1,
       "publishedAt": "2026-12-29T01:18:53.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2514,
-        "total": 29573
+        "total": 29615
       },
       "heat": 1,
-      "publishedAt": "2026-12-29T14:47:44.528Z"
+      "publishedAt": "2026-12-29T15:17:41.953Z"
     },
     {
       "id": "hf:paper:2612.44721",
@@ -80,7 +80,7 @@
       "url": "https://huggingface.co/papers/2612.44721",
       "link": "",
       "metric": {
-        "up": 51,
+        "up": 53,
         "comments": 1
       },
       "heat": 1,
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 2028,
-        "total": 12357
+        "total": 12398
       },
       "heat": 0.807,
-      "publishedAt": "2026-12-29T14:47:44.528Z"
+      "publishedAt": "2026-12-29T15:17:41.953Z"
     },
     {
       "id": "hn:51093851",
@@ -114,10 +114,10 @@
       "url": "https://news.ycombinator.com/item?id=51093851",
       "link": "https://github.com/LayoutXML/Umber-Finch-check",
       "metric": {
-        "up": 1055,
-        "comments": 350
+        "up": 1066,
+        "comments": 353
       },
-      "heat": 0.793,
+      "heat": 0.789,
       "publishedAt": "2026-12-28T20:36:56.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1875,
-        "total": 4903
+        "total": 4928
       },
       "heat": 0.746,
-      "publishedAt": "2026-12-29T14:47:44.528Z"
+      "publishedAt": "2026-12-29T15:17:41.953Z"
     },
     {
       "id": "hn:51093131",
@@ -148,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=51093131",
       "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "metric": {
-        "up": 775,
-        "comments": 361
+        "up": 788,
+        "comments": 368
       },
-      "heat": 0.676,
+      "heat": 0.679,
       "publishedAt": "2026-12-28T19:51:59.000Z"
     },
     {
@@ -166,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 1682,
-        "total": 129762
+        "total": 129793
       },
       "heat": 0.669,
-      "publishedAt": "2026-12-29T14:47:44.528Z"
+      "publishedAt": "2026-12-29T15:17:41.953Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -182,11 +182,28 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 1482,
-        "trend": 1179
+        "likes": 1524,
+        "trend": 1217
       },
-      "heat": 0.578,
+      "heat": 0.574,
       "publishedAt": "2026-12-17T03:48:21.000Z"
+    },
+    {
+      "id": "github:thysrael/horizon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Thysrael/Horizon：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "titleZh": "开源项目 Horizon：打造你的 AI 新闻雷达",
+      "why": "该工具能自动汇总资讯并生成中英文日报，因其实用性受到开发者关注。",
+      "url": "https://github.com/Thysrael/Horizon",
+      "link": "",
+      "metric": {
+        "stars": 1223,
+        "total": 23416
+      },
+      "heat": 0.486,
+      "publishedAt": "2026-12-29T15:17:41.953Z"
     },
     {
       "id": "hf:paper:2612.45387",
@@ -202,7 +219,7 @@
         "up": 25,
         "comments": 2
       },
-      "heat": 0.49,
+      "heat": 0.472,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -216,28 +233,11 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1279,
+        "likes": 1280,
         "trend": 997
       },
-      "heat": 0.489,
+      "heat": 0.47,
       "publishedAt": "2026-12-01T12:44:53.000Z"
-    },
-    {
-      "id": "github:thysrael/horizon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Thysrael/Horizon：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "titleZh": "开源项目 Horizon：打造你的 AI 新闻雷达",
-      "why": "该工具能自动汇总资讯并生成中英文日报，因其实用性受到开发者关注。",
-      "url": "https://github.com/Thysrael/Horizon",
-      "link": "",
-      "metric": {
-        "stars": 1223,
-        "total": 23386
-      },
-      "heat": 0.486,
-      "publishedAt": "2026-12-29T14:47:44.528Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -251,10 +251,10 @@
       "link": "",
       "metric": {
         "stars": 1073,
-        "total": 360285
+        "total": 360329
       },
       "heat": 0.427,
-      "publishedAt": "2026-12-29T14:47:44.528Z"
+      "publishedAt": "2026-12-29T15:17:41.953Z"
     },
     {
       "id": "hn:51097527",
@@ -267,10 +267,10 @@
       "url": "https://news.ycombinator.com/item?id=51097527",
       "link": "https://openuncensored.com",
       "metric": {
-        "up": 521,
-        "comments": 176
+        "up": 534,
+        "comments": 184
       },
-      "heat": 0.394,
+      "heat": 0.402,
       "publishedAt": "2026-12-29T01:30:04.000Z"
     },
     {
@@ -284,8 +284,8 @@
       "url": "https://news.ycombinator.com/item?id=51098769",
       "link": "https://emeraldbook.org/news/dec-2526-2/",
       "metric": {
-        "up": 401,
-        "comments": 205
+        "up": 409,
+        "comments": 206
       },
       "heat": 0.366,
       "publishedAt": "2026-12-29T04:13:21.000Z"
@@ -301,10 +301,10 @@
       "url": "https://news.ycombinator.com/item?id=51102198",
       "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "metric": {
-        "up": 339,
-        "comments": 198
+        "up": 380,
+        "comments": 210
       },
-      "heat": 0.332,
+      "heat": 0.356,
       "publishedAt": "2026-12-29T11:37:46.000Z"
     },
     {
@@ -318,10 +318,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2349,
-        "trend": 631
+        "likes": 2354,
+        "trend": 635
       },
-      "heat": 0.309,
+      "heat": 0.3,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -335,10 +335,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 773,
-        "trend": 615
+        "likes": 775,
+        "trend": 617
       },
-      "heat": 0.301,
+      "heat": 0.291,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -352,28 +352,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12242,
-        "trend": 584
+        "likes": 12250,
+        "trend": 585
       },
-      "heat": 0.286,
+      "heat": 0.276,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
-      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 3129,
-        "trend": 538
-      },
-      "heat": 0.264,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "v2ex:1268544",
@@ -386,10 +369,27 @@
       "url": "https://www.v2ex.com/t/1268544",
       "link": "",
       "metric": {
-        "comments": 23
+        "comments": 25
       },
-      "heat": 0.253,
+      "heat": 0.275,
       "publishedAt": "2026-12-29T09:09:25.000Z"
+    },
+    {
+      "id": "hn:51104011",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "titleZh": "Google称Gemini模型核心代码遭窃取",
+      "why": "报道称攻击者非法获取了Gemini相关模型代码，引发对AI安全与数据泄露的担忧。",
+      "url": "https://news.ycombinator.com/item?id=51104011",
+      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "metric": {
+        "up": 286,
+        "comments": 154
+      },
+      "heat": 0.264,
+      "publishedAt": "2026-12-29T14:16:35.000Z"
     },
     {
       "id": "v2ex:1268315",
@@ -402,10 +402,44 @@
       "url": "https://www.v2ex.com/t/1268315",
       "link": "",
       "metric": {
-        "comments": 23
+        "comments": 24
+      },
+      "heat": 0.264,
+      "publishedAt": "2026-12-28T14:29:46.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
+      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 3131,
+        "trend": 536
       },
       "heat": 0.253,
-      "publishedAt": "2026-12-28T14:29:46.000Z"
+      "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hn:51101985",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "titleZh": "Anthropic下架自动扫描本地设备的Claude功能",
+      "why": "用户对该功能的隐私安全性表示担忧，Anthropic在舆论压力下迅速做出了移除调整。",
+      "url": "https://news.ycombinator.com/item?id=51101985",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "metric": {
+        "up": 313,
+        "comments": 116
+      },
+      "heat": 0.243,
+      "publishedAt": "2026-12-29T11:12:53.000Z"
     },
     {
       "id": "hf:paper:2612.44391",
@@ -421,7 +455,7 @@
         "up": 12,
         "comments": 1
       },
-      "heat": 0.235,
+      "heat": 0.226,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -435,11 +469,28 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5515,
-        "trend": 461
+        "likes": 5520,
+        "trend": 459
       },
-      "heat": 0.226,
+      "heat": 0.217,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "github:pbakaus/impeccable",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "pbakaus/impeccable：The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "titleZh": "Impeccable：AI 代码审查与润色框架",
+      "why": "为 AI 编码代理提供设计词汇表，帮助开发者优化 AI 生成的代码质量并减少冗余。",
+      "url": "https://github.com/pbakaus/impeccable",
+      "link": "",
+      "metric": {
+        "stars": 528,
+        "total": 132648
+      },
+      "heat": 0.21,
+      "publishedAt": "2026-12-29T15:17:41.953Z"
     },
     {
       "id": "hf:paper:2612.44332",
@@ -455,7 +506,24 @@
         "up": 11,
         "comments": 1
       },
-      "heat": 0.216,
+      "heat": 0.208,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.44940",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+      "titleZh": "GIFGen-Bench：首个针对GIF动画生成的测评基准",
+      "why": "研究者推出基准测试，用于评估AI根据指令将静态图像转化为GIF动画的能力。",
+      "url": "https://huggingface.co/papers/2612.44940",
+      "link": "",
+      "metric": {
+        "up": 11,
+        "comments": 1
+      },
+      "heat": 0.208,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -469,45 +537,11 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 684,
-        "trend": 436
+        "likes": 686,
+        "trend": 435
       },
-      "heat": 0.214,
+      "heat": 0.205,
       "publishedAt": "2026-12-15T14:57:55.000Z"
-    },
-    {
-      "id": "hn:51101985",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "titleZh": "Anthropic下架自动扫描本地设备的Claude功能",
-      "why": "用户对该功能的隐私安全性表示担忧，Anthropic在舆论压力下迅速做出了移除调整。",
-      "url": "https://news.ycombinator.com/item?id=51101985",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "metric": {
-        "up": 269,
-        "comments": 100
-      },
-      "heat": 0.212,
-      "publishedAt": "2026-12-29T11:12:53.000Z"
-    },
-    {
-      "id": "github:pbakaus/impeccable",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "pbakaus/impeccable：The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "titleZh": "Impeccable：AI 代码审查与润色框架",
-      "why": "为 AI 编码代理提供设计词汇表，帮助开发者优化 AI 生成的代码质量并减少冗余。",
-      "url": "https://github.com/pbakaus/impeccable",
-      "link": "",
-      "metric": {
-        "stars": 528,
-        "total": 132617
-      },
-      "heat": 0.21,
-      "publishedAt": "2026-12-29T14:47:44.528Z"
     },
     {
       "id": "hf:model:inclusionAI/Ling-3.3-flash",
@@ -520,10 +554,10 @@
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "link": "",
       "metric": {
-        "likes": 560,
-        "trend": 415
+        "likes": 563,
+        "trend": 418
       },
-      "heat": 0.203,
+      "heat": 0.197,
       "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
@@ -537,10 +571,10 @@
       "url": "https://huggingface.co/tencent/Hy4.1-flash",
       "link": "",
       "metric": {
-        "likes": 554,
-        "trend": 407
+        "likes": 555,
+        "trend": 408
       },
-      "heat": 0.2,
+      "heat": 0.192,
       "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
@@ -558,23 +592,6 @@
       },
       "heat": 0.187,
       "publishedAt": "2026-12-29T07:03:41.000Z"
-    },
-    {
-      "id": "hf:model:sand-ai/MAGI-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "sand-ai/MAGI-2（text-to-video）",
-      "titleZh": "AI 视频生成模型 MAGI-2 在 Hugging Face 走红",
-      "why": "作为近期热门的文本生成视频模型，吸引了大量用户关注与点赞。",
-      "url": "https://huggingface.co/sand-ai/MAGI-2",
-      "link": "",
-      "metric": {
-        "likes": 425,
-        "trend": 372
-      },
-      "heat": 0.182,
-      "publishedAt": "2026-12-20T10:55:29.000Z"
     },
     {
       "id": "v2ex:1268285",
@@ -620,10 +637,10 @@
       "link": "",
       "metric": {
         "stars": 365,
-        "total": 277229
+        "total": 277243
       },
       "heat": 0.145,
-      "publishedAt": "2026-12-29T14:47:44.528Z"
+      "publishedAt": "2026-12-29T15:17:41.953Z"
     },
     {
       "id": "hn:51099528",
@@ -636,28 +653,28 @@
       "url": "https://news.ycombinator.com/item?id=51099528",
       "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
       "metric": {
-        "up": 143,
+        "up": 146,
         "comments": 77
       },
       "heat": 0.134,
       "publishedAt": "2026-12-29T05:47:47.000Z"
     },
     {
-      "id": "hn:51104011",
+      "id": "hn:51101734",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "titleZh": "Google称Gemini模型核心代码遭窃取",
-      "why": "报道称攻击者非法获取了Gemini相关模型代码，引发对AI安全与数据泄露的担忧。",
-      "url": "https://news.ycombinator.com/item?id=51104011",
-      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "title": "UK jobs being 'devoured' by AI",
+      "titleZh": "英国就业市场正受到 AI 的巨大冲击",
+      "why": "网友探讨 AI 对就业环境的广泛影响及失业风险。",
+      "url": "https://news.ycombinator.com/item?id=51101734",
+      "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
       "metric": {
-        "up": 144,
-        "comments": 72
+        "up": 60,
+        "comments": 93
       },
-      "heat": 0.13,
-      "publishedAt": "2026-12-29T14:16:35.000Z"
+      "heat": 0.11,
+      "publishedAt": "2026-12-29T10:41:16.000Z"
     },
     {
       "id": "github:infiniflow/ragflow",
@@ -671,27 +688,10 @@
       "link": "",
       "metric": {
         "stars": 273,
-        "total": 96463
+        "total": 96476
       },
       "heat": 0.109,
-      "publishedAt": "2026-12-29T14:47:44.528Z"
-    },
-    {
-      "id": "hn:51101734",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "UK jobs being 'devoured' by AI",
-      "titleZh": "英国就业市场正受到 AI 的巨大冲击",
-      "why": "网友探讨 AI 对就业环境的广泛影响及失业风险。",
-      "url": "https://news.ycombinator.com/item?id=51101734",
-      "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-      "metric": {
-        "up": 58,
-        "comments": 88
-      },
-      "heat": 0.106,
-      "publishedAt": "2026-12-29T10:41:16.000Z"
+      "publishedAt": "2026-12-29T15:17:41.953Z"
     }
   ],
   "homeCount": 5
