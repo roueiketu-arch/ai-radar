@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T17:17:45.029Z",
+  "updatedAt": "2026-12-29T17:47:44.569Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 26
+      "count": 27
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51097445",
       "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "metric": {
-        "up": 1013,
-        "comments": 705
+        "up": 1020,
+        "comments": 717
       },
       "heat": 1,
       "publishedAt": "2026-12-29T01:18:53.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2514,
-        "total": 29821
+        "total": 29877
       },
       "heat": 1,
-      "publishedAt": "2026-12-29T17:17:45.029Z"
+      "publishedAt": "2026-12-29T17:47:44.569Z"
     },
     {
       "id": "hf:paper:2612.44721",
@@ -80,7 +80,7 @@
       "url": "https://huggingface.co/papers/2612.44721",
       "link": "",
       "metric": {
-        "up": 57,
+        "up": 58,
         "comments": 1
       },
       "heat": 1,
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 2028,
-        "total": 12603
+        "total": 12644
       },
       "heat": 0.807,
-      "publishedAt": "2026-12-29T17:17:45.029Z"
+      "publishedAt": "2026-12-29T17:47:44.569Z"
     },
     {
       "id": "hn:51093851",
@@ -114,10 +114,10 @@
       "url": "https://news.ycombinator.com/item?id=51093851",
       "link": "https://github.com/LayoutXML/Umber-Finch-check",
       "metric": {
-        "up": 1095,
+        "up": 1099,
         "comments": 372
       },
-      "heat": 0.759,
+      "heat": 0.751,
       "publishedAt": "2026-12-28T20:36:56.000Z"
     },
     {
@@ -132,10 +132,27 @@
       "link": "",
       "metric": {
         "stars": 1875,
-        "total": 5009
+        "total": 5014
       },
       "heat": 0.746,
-      "publishedAt": "2026-12-29T17:17:45.029Z"
+      "publishedAt": "2026-12-29T17:47:44.569Z"
+    },
+    {
+      "id": "hn:51104011",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "titleZh": "Google称Gemini模型核心代码遭窃取",
+      "why": "报道称攻击者非法获取了Gemini相关模型代码，引发对AI安全与数据泄露的担忧。",
+      "url": "https://news.ycombinator.com/item?id=51104011",
+      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "metric": {
+        "up": 820,
+        "comments": 463
+      },
+      "heat": 0.711,
+      "publishedAt": "2026-12-29T14:16:35.000Z"
     },
     {
       "id": "hn:51093131",
@@ -148,8 +165,8 @@
       "url": "https://news.ycombinator.com/item?id=51093131",
       "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "metric": {
-        "up": 831,
-        "comments": 397
+        "up": 840,
+        "comments": 403
       },
       "heat": 0.671,
       "publishedAt": "2026-12-28T19:51:59.000Z"
@@ -166,27 +183,10 @@
       "link": "",
       "metric": {
         "stars": 1682,
-        "total": 129939
+        "total": 129964
       },
       "heat": 0.669,
-      "publishedAt": "2026-12-29T17:17:45.029Z"
-    },
-    {
-      "id": "hn:51104011",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "titleZh": "Google称Gemini模型核心代码遭窃取",
-      "why": "报道称攻击者非法获取了Gemini相关模型代码，引发对AI安全与数据泄露的担忧。",
-      "url": "https://news.ycombinator.com/item?id=51104011",
-      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "metric": {
-        "up": 739,
-        "comments": 416
-      },
-      "heat": 0.648,
-      "publishedAt": "2026-12-29T14:16:35.000Z"
+      "publishedAt": "2026-12-29T17:47:44.569Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -199,11 +199,28 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 1607,
-        "trend": 1293
+        "likes": 1650,
+        "trend": 1329
       },
-      "heat": 0.567,
+      "heat": 0.573,
       "publishedAt": "2026-12-17T03:48:21.000Z"
+    },
+    {
+      "id": "hf:paper:2612.45387",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "titleZh": "多机器人协作新框架：共享预测大脑实现高效操控",
+      "why": "提出了一种新方法，平衡了多机器人系统中的全局协调与局部控制，提升协同操作性能。",
+      "url": "https://huggingface.co/papers/2612.45387",
+      "link": "",
+      "metric": {
+        "up": 29,
+        "comments": 2
+      },
+      "heat": 0.5,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -217,27 +234,27 @@
       "link": "",
       "metric": {
         "stars": 1223,
-        "total": 23534
+        "total": 23559
       },
       "heat": 0.486,
-      "publishedAt": "2026-12-29T17:17:45.029Z"
+      "publishedAt": "2026-12-29T17:47:44.569Z"
     },
     {
-      "id": "hf:paper:2612.45387",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-      "titleZh": "多机器人协作新框架：共享预测大脑实现高效操控",
-      "why": "提出了一种新方法，平衡了多机器人系统中的全局协调与局部控制，提升协同操作性能。",
-      "url": "https://huggingface.co/papers/2612.45387",
-      "link": "",
+      "id": "hn:51102198",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "titleZh": "索尼更新PlayStation隐私条款，引入不可退出的AI规则",
+      "why": "索尼在隐私政策中加入了涉及AI训练的数据使用条款，引发用户关于隐私权的广泛讨论。",
+      "url": "https://news.ycombinator.com/item?id=51102198",
+      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "metric": {
-        "up": 27,
-        "comments": 2
+        "up": 519,
+        "comments": 280
       },
-      "heat": 0.474,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
+      "heat": 0.44,
+      "publishedAt": "2026-12-29T11:37:46.000Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -250,10 +267,10 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1284,
+        "likes": 1285,
         "trend": 1001
       },
-      "heat": 0.439,
+      "heat": 0.431,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -268,27 +285,10 @@
       "link": "",
       "metric": {
         "stars": 1073,
-        "total": 360461
+        "total": 360484
       },
       "heat": 0.427,
-      "publishedAt": "2026-12-29T17:17:45.029Z"
-    },
-    {
-      "id": "hn:51102198",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "titleZh": "索尼更新PlayStation隐私条款，引入不可退出的AI规则",
-      "why": "索尼在隐私政策中加入了涉及AI训练的数据使用条款，引发用户关于隐私权的广泛讨论。",
-      "url": "https://news.ycombinator.com/item?id=51102198",
-      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "metric": {
-        "up": 493,
-        "comments": 263
-      },
-      "heat": 0.421,
-      "publishedAt": "2026-12-29T11:37:46.000Z"
+      "publishedAt": "2026-12-29T17:47:44.569Z"
     },
     {
       "id": "hn:51097527",
@@ -301,11 +301,28 @@
       "url": "https://news.ycombinator.com/item?id=51097527",
       "link": "https://openuncensored.com",
       "metric": {
-        "up": 609,
-        "comments": 202
+        "up": 623,
+        "comments": 205
       },
-      "heat": 0.418,
+      "heat": 0.421,
       "publishedAt": "2026-12-29T01:30:04.000Z"
+    },
+    {
+      "id": "hn:51104148",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "titleZh": "与 Claude 对话的法律隐忧：用户调侃需要律师在场",
+      "why": "网友讨论 AI 是否会利用对话内容进行法律合规性审计，引发关于隐私与权力的担忧。",
+      "url": "https://news.ycombinator.com/item?id=51104148",
+      "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "metric": {
+        "up": 466,
+        "comments": 200
+      },
+      "heat": 0.353,
+      "publishedAt": "2026-12-29T14:26:54.000Z"
     },
     {
       "id": "hn:51098769",
@@ -318,10 +335,10 @@
       "url": "https://news.ycombinator.com/item?id=51098769",
       "link": "https://emeraldbook.org/news/dec-2526-2/",
       "metric": {
-        "up": 425,
+        "up": 429,
         "comments": 212
       },
-      "heat": 0.35,
+      "heat": 0.348,
       "publishedAt": "2026-12-29T04:13:21.000Z"
     },
     {
@@ -335,9 +352,9 @@
       "url": "https://www.v2ex.com/t/1268544",
       "link": "",
       "metric": {
-        "comments": 30
+        "comments": 31
       },
-      "heat": 0.323,
+      "heat": 0.333,
       "publishedAt": "2026-12-29T09:09:25.000Z"
     },
     {
@@ -351,28 +368,28 @@
       "url": "https://news.ycombinator.com/item?id=51101985",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "metric": {
-        "up": 415,
-        "comments": 155
+        "up": 441,
+        "comments": 173
       },
-      "heat": 0.299,
+      "heat": 0.321,
       "publishedAt": "2026-12-29T11:12:53.000Z"
     },
     {
-      "id": "hn:51104148",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "titleZh": "与 Claude 对话的法律隐忧：用户调侃需要律师在场",
-      "why": "网友讨论 AI 是否会利用对话内容进行法律合规性审计，引发关于隐私与权力的担忧。",
-      "url": "https://news.ycombinator.com/item?id=51104148",
-      "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "id": "hf:model:FermionResearch/Neutrino-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "FermionResearch/Neutrino-2（text-generation）",
+      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
+      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "link": "",
       "metric": {
-        "up": 367,
-        "comments": 172
+        "likes": 841,
+        "trend": 622
       },
-      "heat": 0.293,
-      "publishedAt": "2026-12-29T14:26:54.000Z"
+      "heat": 0.268,
+      "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -386,27 +403,10 @@
       "link": "",
       "metric": {
         "likes": 2354,
-        "trend": 623
-      },
-      "heat": 0.273,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hf:model:FermionResearch/Neutrino-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "FermionResearch/Neutrino-2（text-generation）",
-      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
-      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "link": "",
-      "metric": {
-        "likes": 819,
         "trend": 620
       },
-      "heat": 0.272,
-      "publishedAt": "2026-12-23T13:48:21.000Z"
+      "heat": 0.267,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "v2ex:1268315",
@@ -435,10 +435,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12246,
-        "trend": 580
+        "likes": 12248,
+        "trend": 581
       },
-      "heat": 0.254,
+      "heat": 0.25,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -452,11 +452,28 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 3131,
-        "trend": 530
+        "likes": 3133,
+        "trend": 525
       },
-      "heat": 0.232,
+      "heat": 0.226,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hf:paper:2612.44332",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+      "titleZh": "C2A-Kernel-Bench：CUDA 到昇腾平台的算子迁移评测",
+      "why": "提出一套基准测试用于衡量 AI 智能体自动迁移和优化 CUDA 内核的能力。",
+      "url": "https://huggingface.co/papers/2612.44332",
+      "link": "",
+      "metric": {
+        "up": 13,
+        "comments": 1
+      },
+      "heat": 0.224,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.44391",
@@ -472,24 +489,7 @@
         "up": 13,
         "comments": 1
       },
-      "heat": 0.228,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.44332",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
-      "titleZh": "C2A-Kernel-Bench：CUDA 到昇腾平台的算子迁移评测",
-      "why": "提出一套基准测试用于衡量 AI 智能体自动迁移和优化 CUDA 内核的能力。",
-      "url": "https://huggingface.co/papers/2612.44332",
-      "link": "",
-      "metric": {
-        "up": 12,
-        "comments": 1
-      },
-      "heat": 0.211,
+      "heat": 0.224,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -504,27 +504,10 @@
       "link": "",
       "metric": {
         "stars": 528,
-        "total": 132735
+        "total": 132759
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-29T17:17:45.029Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "DeepSeek-V4.1-Flash-1214模型发布",
-      "why": "DeepSeek推出的多模态大模型，因其极高的人气和下载量在Hugging Face引发关注",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 5521,
-        "trend": 447
-      },
-      "heat": 0.196,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
+      "publishedAt": "2026-12-29T17:47:44.569Z"
     },
     {
       "id": "hf:paper:2612.45136",
@@ -537,11 +520,28 @@
       "url": "https://huggingface.co/papers/2612.45136",
       "link": "",
       "metric": {
-        "up": 11,
+        "up": 12,
         "comments": 1
       },
-      "heat": 0.193,
+      "heat": 0.207,
       "publishedAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "DeepSeek-V4.1-Flash-1214模型发布",
+      "why": "DeepSeek推出的多模态大模型，因其极高的人气和下载量在Hugging Face引发关注",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 5525,
+        "trend": 445
+      },
+      "heat": 0.192,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hf:paper:2612.44940",
@@ -557,7 +557,7 @@
         "up": 11,
         "comments": 1
       },
-      "heat": 0.193,
+      "heat": 0.19,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -571,10 +571,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 695,
-        "trend": 434
+        "likes": 698,
+        "trend": 436
       },
-      "heat": 0.19,
+      "heat": 0.188,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -607,7 +607,7 @@
         "likes": 561,
         "trend": 418
       },
-      "heat": 0.183,
+      "heat": 0.18,
       "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
@@ -638,10 +638,10 @@
       "link": "",
       "metric": {
         "stars": 365,
-        "total": 277319
+        "total": 277333
       },
       "heat": 0.145,
-      "publishedAt": "2026-12-29T17:17:45.029Z"
+      "publishedAt": "2026-12-29T17:47:44.569Z"
     },
     {
       "id": "hn:51099528",
@@ -657,7 +657,7 @@
         "up": 151,
         "comments": 79
       },
-      "heat": 0.128,
+      "heat": 0.126,
       "publishedAt": "2026-12-29T05:47:47.000Z"
     },
     {
@@ -671,28 +671,28 @@
       "url": "https://news.ycombinator.com/item?id=51101734",
       "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
       "metric": {
-        "up": 65,
-        "comments": 106
+        "up": 66,
+        "comments": 107
       },
       "heat": 0.114,
       "publishedAt": "2026-12-29T10:41:16.000Z"
     },
     {
-      "id": "github:infiniflow/ragflow",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "infiniflow/ragflow：RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "titleZh": "RAGFlow：基于代理原生架构的 RAG 引擎",
-      "why": "作为深度的 RAG 基础设施，能够有效提升 AI 代理的上下文检索能力和生成质量。",
-      "url": "https://github.com/infiniflow/ragflow",
-      "link": "",
+      "id": "hn:51105330",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "titleZh": "仅2.6GB的Marlin-4B模型性能超越Mistral 24B和Gemma…",
+      "why": "该模型凭借超高推理速度和强悍性能引发热议，展现了小参数模型的巨大潜力。",
+      "url": "https://news.ycombinator.com/item?id=51105330",
+      "link": "https://github.com/simeronAI/marlin",
       "metric": {
-        "stars": 273,
-        "total": 96519
+        "up": 168,
+        "comments": 50
       },
       "heat": 0.109,
-      "publishedAt": "2026-12-29T17:17:45.029Z"
+      "publishedAt": "2026-12-29T15:45:09.000Z"
     }
   ],
   "homeCount": 5

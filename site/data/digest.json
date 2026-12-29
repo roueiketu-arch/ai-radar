@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T05:17:47.948Z",
-  "rangeStart": "2026-12-22T05:17:42.864Z",
-  "rangeEnd": "2026-12-29T05:17:42.864Z",
-  "total": 14,
-  "intro": "本周AI行业全面进化，GPT-6.3 Astra发布提升金融任务表现，Anthropic推出的Claude API续传功能极大优化了长文本生成开发体验，同时各厂商在AI安全性与智能体管控上持续发力。",
+  "generatedAt": "2026-12-29T17:47:51.004Z",
+  "rangeStart": "2026-12-22T17:47:44.569Z",
+  "rangeEnd": "2026-12-29T17:47:44.569Z",
+  "total": 10,
+  "intro": "本周AI领域变动频繁：OpenAI发布强悍的GPT-6.3 Astra及Voyager系列，Google遭遇Gemini源代码泄露，厂商在隐私安全与合规性方面的动作也显著增加。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,18 +15,18 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-22T19:00:00.000Z",
-      "why": "GPT-6.3 Astra提升了金融推理能力，是当前最强模型之一，值得关注其性能表现。"
+      "why": "GPT-6.3 Astra在金融推理能力上更进一步，对垂直领域专业任务具有参考价值。"
     },
     {
-      "id": "claude-release-notes:December 22, 2026:4829bafbad94",
-      "title": "Claude API 推出 Resumable Messages 测试版",
-      "summary": "Anthropic 推出 Resumable Messages 功能，允许 Claude 在中断处恢复生成。当响应因 max_tokens、服务器超时或暂停触发停止时，API 将返回一个恢复令牌。客户端可使用该令牌并附带完整块，使模型从停止位置继续输出，旨在提升长文本生成的连续性。",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "vendor": "Anthropic",
-      "category": "feature",
+      "id": "hn:51104011",
+      "title": "Google 确认攻击者窃取了 Gemini 4 部分代码",
+      "summary": "Google 发布官方公告，证实有外部攻击者未经授权访问了其测试环境，并窃取了正在研发的 Gemini 4 Hydrogen 和 Carbon 版本的源代码。目前 Google 已经加强了安全措施，该事件主要影响研发安全，未涉及用户数据泄露。",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "vendor": "Google",
+      "category": "statement",
       "importance": 4,
-      "publishedAt": "2026-12-22T12:00:00.000Z",
-      "why": "API支持断点续传，解决了长文本生成中途断连的痛点，显著提升了开发稳定性。"
+      "publishedAt": "2026-12-29T14:16:35.000Z",
+      "why": "Gemini核心代码遭窃，提醒开发者关注大模型研发环境的安全风险与合规边界。"
     },
     {
       "id": "openai-news:47c8b3394061",
@@ -37,7 +37,18 @@
       "category": "model",
       "importance": 4,
       "publishedAt": "2026-12-23T00:00:00.000Z",
-      "why": "Voyager模型引入了精细化3D创作控制，为开发者提供了新的多模态工作流工具。"
+      "why": "Voyager系列开启了AI控制3D专业软件的新范式，有望改变动画与开发的工作流。"
+    },
+    {
+      "id": "hn:51101985",
+      "title": "Anthropic下架Claude的设备扫描功能",
+      "summary": "Anthropic移除了Claude的一项名为Umber Finch的模块，该功能此前会静默扫描用户设备。此举是在引起隐私担忧后做出的调整，旨在取消这一后台扫描机制，以增强产品的安全性与用户隐私保护。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "importance": 3,
+      "publishedAt": "2026-12-29T11:12:53.000Z",
+      "why": "Anthropic因隐私争议移除后台扫描功能，反映出行业对模型端侧行为监控的收紧。"
     },
     {
       "id": "openrouter:moonshotai/kimi-k3.2-flash",
@@ -48,18 +59,7 @@
       "category": "model",
       "importance": 3,
       "publishedAt": "2026-12-25T13:57:46.000Z",
-      "why": "Kimi Flash模型上线OpenRouter，凭借超长上下文与高性价比，是高频任务的高效选择。"
-    },
-    {
-      "id": "deepmind-blog:f3e7113f70ed",
-      "title": "Google DeepMind发布AI智能体实时安全监督代理",
-      "summary": "Google DeepMind推出了内置的安全监督代理，旨在通过结合AI推理与经典安全规则，保护自主AI智能体免受提示词注入等攻击。该防御机制在智能体执行任务前审查其行为，目前已应用于Google内部开发环境及Gemini应用的代码执行场景。测试显示，该系统能显著降低攻击成功率，且能保持99%的正常工作流不受干扰。",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "vendor": "Google",
-      "category": "statement",
-      "importance": 3,
-      "publishedAt": "2026-12-22T14:02:46.000Z",
-      "why": "实时安全监督代理能有效防御提示词注入，为AI智能体落地生产环境提供了参考架构。"
+      "why": "Kimi K3.2 Flash以百万级上下文和极具竞争力的价格，为长文本处理提供高性价比方案。"
     }
   ]
 }
