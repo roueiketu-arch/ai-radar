@@ -44,6 +44,20 @@
       "community": true
     },
     {
+      "id": "hn:51094636",
+      "source": "hn",
+      "sourceName": "Hacker News 热门讨论",
+      "vendor": "Meta",
+      "category": "model",
+      "title": "Meta 发布全新音乐音源分离模型 Stem Fission",
+      "summary": "Meta 开源了名为 Stem Fission 的音乐音源分离模型，该模型可将歌曲拆分为人声、鼓、贝斯及其他乐器轨道。研究表明其在 MUSDB18-HQ 基准测试中达到了行业领先水平，且在盲听测试中表现与原始母带音轨相当。目前模型权重及推理代码已在 MIT 协议下开源，开发者可直接使用。",
+      "originalTitle": "Show HN: Stem Fission, a new music source separation model",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "publishedAt": "2026-12-28T21:28:47.000Z",
+      "importance": 3,
+      "community": true
+    },
+    {
       "id": "hn:51074534",
       "source": "hn",
       "sourceName": "Hacker News 热门讨论",
@@ -5040,9 +5054,9 @@
       "dd": 1
     }
   ],
-  "updatedAt": "2026-12-29T18:07:27.309Z",
+  "updatedAt": "2026-12-29T22:17:43.971Z",
   "schema": 2,
   "since": "2026-10-30T16:00:00.000Z",
   "days": 60,
-  "total": 1082
+  "total": 1083
 }
