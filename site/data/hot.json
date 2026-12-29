@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:47:58.514Z",
+  "updatedAt": "2026-12-29T09:17:42.962Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 29
+      "count": 32
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=51086611",
       "link": "https://twitter.com/centendwiz/status/2137249654743941211",
       "metric": {
-        "up": 1972,
+        "up": 1975,
         "comments": 571
       },
       "heat": 1,
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1268337",
       "link": "",
       "metric": {
-        "comments": 59
+        "comments": 60
       },
       "heat": 1,
       "publishedAt": "2026-12-28T22:49:55.000Z"
@@ -64,10 +64,44 @@
       "link": "",
       "metric": {
         "stars": 2232,
-        "total": 129326
+        "total": 129365
       },
       "heat": 1,
-      "publishedAt": "2026-12-29T08:47:58.514Z"
+      "publishedAt": "2026-12-29T09:17:42.962Z"
+    },
+    {
+      "id": "hf:paper:2612.44721",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "titleZh": "开源模型 LLaDA3.0-Live：实现实时全双工语音交互",
+      "why": "这是一款支持实时对话、能够处理停顿和打断的端到端语音大模型。",
+      "url": "https://huggingface.co/papers/2612.44721",
+      "link": "",
+      "metric": {
+        "up": 34,
+        "comments": 1
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "id": "github:thysrael/horizon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Thysrael/Horizon：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "titleZh": "开源项目 Horizon：打造你的 AI 新闻雷达",
+      "why": "该工具能自动汇总资讯并生成中英文日报，因其实用性受到开发者关注。",
+      "url": "https://github.com/Thysrael/Horizon",
+      "link": "",
+      "metric": {
+        "stars": 1853,
+        "total": 23129
+      },
+      "heat": 0.83,
+      "publishedAt": "2026-12-29T09:17:42.962Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -80,10 +114,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 1292,
-        "trend": 1016
+        "likes": 1308,
+        "trend": 1030
       },
-      "heat": 1,
+      "heat": 0.757,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -100,42 +134,8 @@
         "likes": 1255,
         "trend": 977
       },
-      "heat": 0.962,
+      "heat": 0.718,
       "publishedAt": "2026-12-01T12:44:53.000Z"
-    },
-    {
-      "id": "hf:paper:2612.44721",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
-      "titleZh": "开源模型 LLaDA3.0-Live：实现实时全双工语音交互",
-      "why": "这是一款支持实时对话、能够处理停顿和打断的端到端语音大模型。",
-      "url": "https://huggingface.co/papers/2612.44721",
-      "link": "",
-      "metric": {
-        "up": 23,
-        "comments": 1
-      },
-      "heat": 0.906,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "github:thysrael/horizon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Thysrael/Horizon：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "titleZh": "开源项目 Horizon：打造你的 AI 新闻雷达",
-      "why": "该工具能自动汇总资讯并生成中英文日报，因其实用性受到开发者关注。",
-      "url": "https://github.com/Thysrael/Horizon",
-      "link": "",
-      "metric": {
-        "stars": 1853,
-        "total": 23107
-      },
-      "heat": 0.83,
-      "publishedAt": "2026-12-29T08:47:58.514Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -149,10 +149,10 @@
       "link": "",
       "metric": {
         "stars": 1546,
-        "total": 28950
+        "total": 29004
       },
       "heat": 0.693,
-      "publishedAt": "2026-12-29T08:47:58.514Z"
+      "publishedAt": "2026-12-29T09:17:42.962Z"
     },
     {
       "id": "github:0x0funky/agent-sprite-forge",
@@ -166,78 +166,10 @@
       "link": "",
       "metric": {
         "stars": 1492,
-        "total": 11706
+        "total": 11760
       },
       "heat": 0.668,
-      "publishedAt": "2026-12-29T08:47:58.514Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "多模态模型 Muse-Glimmer-1.5-30B 走红 Hugging Fa…",
-      "why": "该模型在Hugging Face上热度极高，凭借强大的图文理解能力获得大量关注。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 2325,
-        "trend": 654
-      },
-      "heat": 0.644,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hf:model:FermionResearch/Neutrino-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "FermionResearch/Neutrino-2（text-generation）",
-      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
-      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "link": "",
-      "metric": {
-        "likes": 755,
-        "trend": 599
-      },
-      "heat": 0.59,
-      "publishedAt": "2026-12-23T13:48:21.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "阿里发布Qwen4-35B-A3B模型",
-      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 12202,
-        "trend": 587
-      },
-      "heat": 0.578,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
-      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 3111,
-        "trend": 558
-      },
-      "heat": 0.549,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
+      "publishedAt": "2026-12-29T09:17:42.962Z"
     },
     {
       "id": "hn:51093851",
@@ -250,10 +182,10 @@
       "url": "https://news.ycombinator.com/item?id=51093851",
       "link": "https://github.com/LayoutXML/Umber-Finch-check",
       "metric": {
-        "up": 927,
-        "comments": 322
+        "up": 940,
+        "comments": 326
       },
-      "heat": 0.504,
+      "heat": 0.511,
       "publishedAt": "2026-12-28T20:36:56.000Z"
     },
     {
@@ -268,27 +200,78 @@
       "link": "",
       "metric": {
         "stars": 1071,
-        "total": 88758
+        "total": 88783
       },
       "heat": 0.48,
-      "publishedAt": "2026-12-29T08:47:58.514Z"
+      "publishedAt": "2026-12-29T09:17:42.962Z"
     },
     {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "DeepSeek-V4.1-Flash-1214模型发布",
-      "why": "DeepSeek推出的多模态大模型，因其极高的人气和下载量在Hugging Face引发关注",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "多模态模型 Muse-Glimmer-1.5-30B 走红 Hugging Fa…",
+      "why": "该模型在Hugging Face上热度极高，凭借强大的图文理解能力获得大量关注。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 5489,
-        "trend": 461
+        "likes": 2326,
+        "trend": 652
       },
-      "heat": 0.454,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
+      "heat": 0.479,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
+      "id": "hf:model:FermionResearch/Neutrino-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "FermionResearch/Neutrino-2（text-generation）",
+      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
+      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "link": "",
+      "metric": {
+        "likes": 756,
+        "trend": 600
+      },
+      "heat": 0.441,
+      "publishedAt": "2026-12-23T13:48:21.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "阿里发布Qwen4-35B-A3B模型",
+      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 12204,
+        "trend": 588
+      },
+      "heat": 0.432,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:51097445",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Removing a fraud prevention test from Claude",
+      "titleZh": "Claude移除防欺诈测试机制",
+      "why": "网友讨论Claude在其客户端中移除特定防欺诈测试机制引发的争议。",
+      "url": "https://news.ycombinator.com/item?id=51097445",
+      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "metric": {
+        "up": 563,
+        "comments": 381
+      },
+      "heat": 0.425,
+      "publishedAt": "2026-12-29T01:18:53.000Z"
     },
     {
       "id": "v2ex:1267982",
@@ -303,7 +286,7 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.419,
+      "heat": 0.413,
       "publishedAt": "2026-12-27T11:43:08.000Z"
     },
     {
@@ -318,10 +301,27 @@
       "link": "",
       "metric": {
         "stars": 920,
-        "total": 2920
+        "total": 2940
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-29T08:47:58.514Z"
+      "publishedAt": "2026-12-29T09:17:42.962Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
+      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 3112,
+        "trend": 558
+      },
+      "heat": 0.41,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "github:sergebulaev/linkedin-skills",
@@ -335,78 +335,10 @@
       "link": "",
       "metric": {
         "stars": 910,
-        "total": 9216
+        "total": 9233
       },
       "heat": 0.408,
-      "publishedAt": "2026-12-29T08:47:58.514Z"
-    },
-    {
-      "id": "hf:model:neuphonic/neutts-mini-1",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "neuphonic/neutts-mini-1（text-to-speech）",
-      "titleZh": "语音合成模型 neutts-mini-1",
-      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
-      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-      "link": "",
-      "metric": {
-        "likes": 649,
-        "trend": 409
-      },
-      "heat": 0.403,
-      "publishedAt": "2026-12-15T14:57:55.000Z"
-    },
-    {
-      "id": "hn:51097445",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Removing a fraud prevention test from Claude",
-      "titleZh": "Claude移除防欺诈测试机制",
-      "why": "网友讨论Claude在其客户端中移除特定防欺诈测试机制引发的争议。",
-      "url": "https://news.ycombinator.com/item?id=51097445",
-      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "metric": {
-        "up": 533,
-        "comments": 357
-      },
-      "heat": 0.4,
-      "publishedAt": "2026-12-29T01:18:53.000Z"
-    },
-    {
-      "id": "hf:model:inclusionAI/Ling-3.3-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
-      "titleZh": "轻量化图文模型 Ling-3.3-flash",
-      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "link": "",
-      "metric": {
-        "likes": 549,
-        "trend": 406
-      },
-      "heat": 0.4,
-      "publishedAt": "2026-12-24T06:30:25.000Z"
-    },
-    {
-      "id": "hf:model:tencent/Hy4.1-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "tencent/Hy4.1-flash（image-text-to-text）",
-      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
-      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
-      "url": "https://huggingface.co/tencent/Hy4.1-flash",
-      "link": "",
-      "metric": {
-        "likes": 548,
-        "trend": 402
-      },
-      "heat": 0.396,
-      "publishedAt": "2026-12-22T12:27:47.000Z"
+      "publishedAt": "2026-12-29T09:17:42.962Z"
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -420,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 841,
-        "total": 4477
+        "total": 4524
       },
       "heat": 0.377,
-      "publishedAt": "2026-12-29T08:47:58.514Z"
+      "publishedAt": "2026-12-29T09:17:42.962Z"
     },
     {
       "id": "hn:51093131",
@@ -436,45 +368,44 @@
       "url": "https://news.ycombinator.com/item?id=51093131",
       "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "metric": {
-        "up": 560,
-        "comments": 272
+        "up": 581,
+        "comments": 277
       },
-      "heat": 0.355,
+      "heat": 0.364,
       "publishedAt": "2026-12-28T19:51:59.000Z"
     },
     {
-      "id": "hf:model:Lightricks/LTX-2.5",
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "Lightricks/LTX-2.5（image-to-video）",
-      "titleZh": "视频生成模型LTX-2.5火爆上线",
-      "why": "LTX-2.5作为高性能图像转视频模型，在社区中下载量与讨论度极高。",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "DeepSeek-V4.1-Flash-1214模型发布",
+      "why": "DeepSeek推出的多模态大模型，因其极高的人气和下载量在Hugging Face引发关注",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 17848,
-        "trend": 358
+        "likes": 5491,
+        "trend": 463
       },
-      "heat": 0.352,
-      "publishedAt": "2026-07-23T07:55:24.000Z"
+      "heat": 0.34,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
-      "id": "hf:model:sand-ai/MAGI-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "sand-ai/MAGI-2（text-to-video）",
-      "titleZh": "AI 视频生成模型 MAGI-2 在 Hugging Face 走红",
-      "why": "作为近期热门的文本生成视频模型，吸引了大量用户关注与点赞。",
-      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "id": "v2ex:1268315",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "离谱的 Claude 账号被封经历",
+      "titleZh": "Claude 账号突遭永久封禁，用户怀疑与自动化任务有关",
+      "why": "用户反馈使用了三年的付费账号被封，猜测与挂机运行的 Claude Code 自动化任务触发了系统风控有关。",
+      "url": "https://www.v2ex.com/t/1268315",
       "link": "",
       "metric": {
-        "likes": 378,
-        "trend": 326
+        "comments": 23
       },
-      "heat": 0.321,
-      "publishedAt": "2026-12-20T10:55:29.000Z"
+      "heat": 0.307,
+      "publishedAt": "2026-12-28T14:29:46.000Z"
     },
     {
       "id": "github:nvidia/warp",
@@ -488,43 +419,95 @@
       "link": "",
       "metric": {
         "stars": 680,
-        "total": 8878
+        "total": 8885
       },
       "heat": 0.305,
-      "publishedAt": "2026-12-29T08:47:58.514Z"
+      "publishedAt": "2026-12-29T09:17:42.962Z"
     },
     {
-      "id": "v2ex:1268315",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "离谱的 Claude 账号被封经历",
-      "titleZh": "Claude 账号突遭永久封禁，用户怀疑与自动化任务有关",
-      "why": "用户反馈使用了三年的付费账号被封，猜测与挂机运行的 Claude Code 自动化任务触发了系统风控有关。",
-      "url": "https://www.v2ex.com/t/1268315",
-      "link": "",
-      "metric": {
-        "comments": 22
-      },
-      "heat": 0.297,
-      "publishedAt": "2026-12-28T14:29:46.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "id": "hf:model:neuphonic/neutts-mini-1",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA发布Nemotron-Labs-Cascade-3-30B-A3B模…",
-      "why": "NVIDIA推出的最新模型在Hugging Face上热度迅速攀升，引发社区关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "title": "neuphonic/neutts-mini-1（text-to-speech）",
+      "titleZh": "语音合成模型 neutts-mini-1",
+      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 1310,
-        "trend": 271
+        "likes": 651,
+        "trend": 410
       },
-      "heat": 0.267,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
+      "heat": 0.301,
+      "publishedAt": "2026-12-15T14:57:55.000Z"
+    },
+    {
+      "id": "hf:model:inclusionAI/Ling-3.3-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
+      "titleZh": "轻量化图文模型 Ling-3.3-flash",
+      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "link": "",
+      "metric": {
+        "likes": 551,
+        "trend": 407
+      },
+      "heat": 0.299,
+      "publishedAt": "2026-12-24T06:30:25.000Z"
+    },
+    {
+      "id": "hf:model:tencent/Hy4.1-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "tencent/Hy4.1-flash（image-text-to-text）",
+      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
+      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "link": "",
+      "metric": {
+        "likes": 549,
+        "trend": 403
+      },
+      "heat": 0.296,
+      "publishedAt": "2026-12-22T12:27:47.000Z"
+    },
+    {
+      "id": "hf:model:Lightricks/LTX-2.5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Lightricks/LTX-2.5（image-to-video）",
+      "titleZh": "视频生成模型LTX-2.5火爆上线",
+      "why": "LTX-2.5作为高性能图像转视频模型，在社区中下载量与讨论度极高。",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "link": "",
+      "metric": {
+        "likes": 17851,
+        "trend": 360
+      },
+      "heat": 0.265,
+      "publishedAt": "2026-07-23T07:55:24.000Z"
+    },
+    {
+      "id": "hf:model:sand-ai/MAGI-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "sand-ai/MAGI-2（text-to-video）",
+      "titleZh": "AI 视频生成模型 MAGI-2 在 Hugging Face 走红",
+      "why": "作为近期热门的文本生成视频模型，吸引了大量用户关注与点赞。",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "link": "",
+      "metric": {
+        "likes": 383,
+        "trend": 331
+      },
+      "heat": 0.243,
+      "publishedAt": "2026-12-20T10:55:29.000Z"
     },
     {
       "id": "hn:51086663",
@@ -555,27 +538,10 @@
       "link": "",
       "metric": {
         "stars": 532,
-        "total": 1930
+        "total": 1944
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-29T08:47:58.514Z"
-    },
-    {
-      "id": "hf:model:LoyalAI/loyal-6gb",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "LoyalAI/loyal-6gb（text-generation）",
-      "titleZh": "LoyalAI 发布 6GB 规模的文本生成模型",
-      "why": "该模型在 Hugging Face 上获得大量关注与下载，表现出色。",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "link": "",
-      "metric": {
-        "likes": 1208,
-        "trend": 221
-      },
-      "heat": 0.218,
-      "publishedAt": "2026-12-16T02:51:33.000Z"
+      "publishedAt": "2026-12-29T09:17:42.962Z"
     },
     {
       "id": "v2ex:1267981",
@@ -590,7 +556,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.216,
+      "heat": 0.213,
       "publishedAt": "2026-12-27T11:36:13.000Z"
     },
     {
@@ -604,11 +570,44 @@
       "url": "https://news.ycombinator.com/item?id=51098769",
       "link": "https://emeraldbook.org/news/dec-2526-2/",
       "metric": {
-        "up": 312,
-        "comments": 148
+        "up": 334,
+        "comments": 162
       },
-      "heat": 0.195,
+      "heat": 0.211,
       "publishedAt": "2026-12-29T04:13:21.000Z"
+    },
+    {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA发布Nemotron-Labs-Cascade-3-30B-A3B模…",
+      "why": "NVIDIA推出的最新模型在Hugging Face上热度迅速攀升，引发社区关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 1310,
+        "trend": 271
+      },
+      "heat": 0.199,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
+    },
+    {
+      "id": "v2ex:1268502",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "快 2027 年了，大家现在都是怎么写代码的？",
+      "titleZh": "开发者探讨：全面使用 AI Agent 的辅助编程工作流",
+      "why": "用户分享了使用 ChatGPT、Claude 等工具构建的全流程 AI 自动化开发体验。",
+      "url": "https://www.v2ex.com/t/1268502",
+      "link": "",
+      "metric": {
+        "comments": 14
+      },
+      "heat": 0.187,
+      "publishedAt": "2026-12-29T07:03:41.000Z"
     },
     {
       "id": "v2ex:1268152",
@@ -623,7 +622,7 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.189,
+      "heat": 0.187,
       "publishedAt": "2026-12-28T04:51:30.000Z"
     },
     {
@@ -639,8 +638,25 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.176,
+      "heat": 0.173,
       "publishedAt": "2026-12-28T11:35:12.000Z"
+    },
+    {
+      "id": "hf:model:LoyalAI/loyal-6gb",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "LoyalAI/loyal-6gb（text-generation）",
+      "titleZh": "LoyalAI 发布 6GB 规模的文本生成模型",
+      "why": "该模型在 Hugging Face 上获得大量关注与下载，表现出色。",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "link": "",
+      "metric": {
+        "likes": 1208,
+        "trend": 219
+      },
+      "heat": 0.161,
+      "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
       "id": "hn:51097527",
@@ -653,10 +669,10 @@
       "url": "https://news.ycombinator.com/item?id=51097527",
       "link": "https://openuncensored.com",
       "metric": {
-        "up": 222,
-        "comments": 96
+        "up": 257,
+        "comments": 108
       },
-      "heat": 0.133,
+      "heat": 0.152,
       "publishedAt": "2026-12-29T01:30:04.000Z"
     },
     {
@@ -675,22 +691,6 @@
       },
       "heat": 0.097,
       "publishedAt": "2026-12-28T12:43:26.000Z"
-    },
-    {
-      "id": "v2ex:1268477",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "开源：给 Codex 写了个 GEO Skill，研究一下用户怎么问 AI，AI 又怎么搜",
-      "titleZh": "开源项目 aeo-prompt-research：研究用户如何提问 AI",
-      "why": "开发者分享工具，用于分析用户如何向 AI 提问并研究 AI 的检索行为。",
-      "url": "https://www.v2ex.com/t/1268477",
-      "link": "",
-      "metric": {
-        "comments": 7
-      },
-      "heat": 0.095,
-      "publishedAt": "2026-12-29T06:13:37.000Z"
     }
   ],
   "homeCount": 5
