@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T09:17:42.962Z",
+  "updatedAt": "2026-12-29T09:47:57.916Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 20
+      "count": 21
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 32
+      "count": 33
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=51086611",
       "link": "https://twitter.com/centendwiz/status/2137249654743941211",
       "metric": {
-        "up": 1975,
+        "up": 1979,
         "comments": 571
       },
       "heat": 1,
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2232,
-        "total": 129365
+        "total": 129410
       },
       "heat": 1,
-      "publishedAt": "2026-12-29T09:17:42.962Z"
+      "publishedAt": "2026-12-29T09:47:57.916Z"
     },
     {
       "id": "hf:paper:2612.44721",
@@ -80,7 +80,7 @@
       "url": "https://huggingface.co/papers/2612.44721",
       "link": "",
       "metric": {
-        "up": 34,
+        "up": 36,
         "comments": 1
       },
       "heat": 1,
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 1853,
-        "total": 23129
+        "total": 23178
       },
       "heat": 0.83,
-      "publishedAt": "2026-12-29T09:17:42.962Z"
+      "publishedAt": "2026-12-29T09:47:57.916Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -114,28 +114,11 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 1308,
-        "trend": 1030
+        "likes": 1327,
+        "trend": 1047
       },
-      "heat": 0.757,
+      "heat": 0.727,
       "publishedAt": "2026-12-17T03:48:21.000Z"
-    },
-    {
-      "id": "hf:model:zai-org/GLM-5.4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "zai-org/GLM-5.4（text-generation）",
-      "titleZh": "Hugging Face 热门模型：GLM-5.4",
-      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "link": "",
-      "metric": {
-        "likes": 1255,
-        "trend": 977
-      },
-      "heat": 0.718,
-      "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -149,10 +132,27 @@
       "link": "",
       "metric": {
         "stars": 1546,
-        "total": 29004
+        "total": 29059
       },
       "heat": 0.693,
-      "publishedAt": "2026-12-29T09:17:42.962Z"
+      "publishedAt": "2026-12-29T09:47:57.916Z"
+    },
+    {
+      "id": "hf:model:zai-org/GLM-5.4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "zai-org/GLM-5.4（text-generation）",
+      "titleZh": "Hugging Face 热门模型：GLM-5.4",
+      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "link": "",
+      "metric": {
+        "likes": 1257,
+        "trend": 979
+      },
+      "heat": 0.68,
+      "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
       "id": "github:0x0funky/agent-sprite-forge",
@@ -166,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 1492,
-        "total": 11760
+        "total": 11809
       },
       "heat": 0.668,
-      "publishedAt": "2026-12-29T09:17:42.962Z"
+      "publishedAt": "2026-12-29T09:47:57.916Z"
     },
     {
       "id": "hn:51093851",
@@ -182,10 +182,10 @@
       "url": "https://news.ycombinator.com/item?id=51093851",
       "link": "https://github.com/LayoutXML/Umber-Finch-check",
       "metric": {
-        "up": 940,
-        "comments": 326
+        "up": 947,
+        "comments": 327
       },
-      "heat": 0.511,
+      "heat": 0.513,
       "publishedAt": "2026-12-28T20:36:56.000Z"
     },
     {
@@ -200,10 +200,27 @@
       "link": "",
       "metric": {
         "stars": 1071,
-        "total": 88783
+        "total": 88817
       },
       "heat": 0.48,
-      "publishedAt": "2026-12-29T09:17:42.962Z"
+      "publishedAt": "2026-12-29T09:47:57.916Z"
+    },
+    {
+      "id": "hn:51097445",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Removing a fraud prevention test from Claude",
+      "titleZh": "Claude移除防欺诈测试机制",
+      "why": "网友讨论Claude在其客户端中移除特定防欺诈测试机制引发的争议。",
+      "url": "https://news.ycombinator.com/item?id=51097445",
+      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "metric": {
+        "up": 604,
+        "comments": 415
+      },
+      "heat": 0.459,
+      "publishedAt": "2026-12-29T01:18:53.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -216,10 +233,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2326,
-        "trend": 652
+        "likes": 2329,
+        "trend": 653
       },
-      "heat": 0.479,
+      "heat": 0.453,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -236,42 +253,8 @@
         "likes": 756,
         "trend": 600
       },
-      "heat": 0.441,
+      "heat": 0.417,
       "publishedAt": "2026-12-23T13:48:21.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "阿里发布Qwen4-35B-A3B模型",
-      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 12204,
-        "trend": 588
-      },
-      "heat": 0.432,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hn:51097445",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Removing a fraud prevention test from Claude",
-      "titleZh": "Claude移除防欺诈测试机制",
-      "why": "网友讨论Claude在其客户端中移除特定防欺诈测试机制引发的争议。",
-      "url": "https://news.ycombinator.com/item?id=51097445",
-      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "metric": {
-        "up": 563,
-        "comments": 381
-      },
-      "heat": 0.425,
-      "publishedAt": "2026-12-29T01:18:53.000Z"
     },
     {
       "id": "v2ex:1267982",
@@ -301,27 +284,10 @@
       "link": "",
       "metric": {
         "stars": 920,
-        "total": 2940
+        "total": 2959
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-29T09:17:42.962Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
-      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 3112,
-        "trend": 558
-      },
-      "heat": 0.41,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
+      "publishedAt": "2026-12-29T09:47:57.916Z"
     },
     {
       "id": "github:sergebulaev/linkedin-skills",
@@ -335,10 +301,61 @@
       "link": "",
       "metric": {
         "stars": 910,
-        "total": 9233
+        "total": 9255
       },
       "heat": 0.408,
-      "publishedAt": "2026-12-29T09:17:42.962Z"
+      "publishedAt": "2026-12-29T09:47:57.916Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "阿里发布Qwen4-35B-A3B模型",
+      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 12206,
+        "trend": 586
+      },
+      "heat": 0.407,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
+      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 3113,
+        "trend": 559
+      },
+      "heat": 0.388,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hn:51093131",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Mind of a DeepSeek Engineer",
+      "titleZh": "深度解析 DeepSeek 工程师的思维方式",
+      "why": "网友热议 DeepSeek 工程师团队的工作逻辑与技术决策风格。",
+      "url": "https://news.ycombinator.com/item?id=51093131",
+      "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "metric": {
+        "up": 600,
+        "comments": 291
+      },
+      "heat": 0.379,
+      "publishedAt": "2026-12-28T19:51:59.000Z"
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -352,27 +369,10 @@
       "link": "",
       "metric": {
         "stars": 841,
-        "total": 4524
+        "total": 4577
       },
       "heat": 0.377,
-      "publishedAt": "2026-12-29T09:17:42.962Z"
-    },
-    {
-      "id": "hn:51093131",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The Mind of a DeepSeek Engineer",
-      "titleZh": "深度解析 DeepSeek 工程师的思维方式",
-      "why": "网友热议 DeepSeek 工程师团队的工作逻辑与技术决策风格。",
-      "url": "https://news.ycombinator.com/item?id=51093131",
-      "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "metric": {
-        "up": 581,
-        "comments": 277
-      },
-      "heat": 0.364,
-      "publishedAt": "2026-12-28T19:51:59.000Z"
+      "publishedAt": "2026-12-29T09:47:57.916Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -385,10 +385,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5491,
-        "trend": 463
+        "likes": 5493,
+        "trend": 464
       },
-      "heat": 0.34,
+      "heat": 0.322,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -419,10 +419,10 @@
       "link": "",
       "metric": {
         "stars": 680,
-        "total": 8885
+        "total": 8898
       },
       "heat": 0.305,
-      "publishedAt": "2026-12-29T09:17:42.962Z"
+      "publishedAt": "2026-12-29T09:47:57.916Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -435,10 +435,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 651,
-        "trend": 410
+        "likes": 654,
+        "trend": 413
       },
-      "heat": 0.301,
+      "heat": 0.287,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -452,10 +452,10 @@
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "link": "",
       "metric": {
-        "likes": 551,
-        "trend": 407
+        "likes": 553,
+        "trend": 409
       },
-      "heat": 0.299,
+      "heat": 0.284,
       "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
@@ -472,7 +472,7 @@
         "likes": 549,
         "trend": 403
       },
-      "heat": 0.296,
+      "heat": 0.28,
       "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
@@ -486,28 +486,45 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17851,
-        "trend": 360
+        "likes": 17853,
+        "trend": 361
       },
-      "heat": 0.265,
+      "heat": 0.251,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
-      "id": "hf:model:sand-ai/MAGI-2",
+      "id": "hf:paper:2612.44391",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "model",
-      "title": "sand-ai/MAGI-2（text-to-video）",
-      "titleZh": "AI 视频生成模型 MAGI-2 在 Hugging Face 走红",
-      "why": "作为近期热门的文本生成视频模型，吸引了大量用户关注与点赞。",
-      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "kind": "paper",
+      "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+      "titleZh": "Codar-DNA-Bench：评估DNA大模型对基因组的处理能力",
+      "why": "研究者发布了专门评估DNA语言模型在复杂基因组区域识别和区分能力的基准测试。",
+      "url": "https://huggingface.co/papers/2612.44391",
       "link": "",
       "metric": {
-        "likes": 383,
-        "trend": 331
+        "up": 9,
+        "comments": 1
       },
-      "heat": 0.243,
-      "publishedAt": "2026-12-20T10:55:29.000Z"
+      "heat": 0.25,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.45387",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "titleZh": "多机器人协作新框架：共享预测大脑实现高效操控",
+      "why": "提出了一种新方法，平衡了多机器人系统中的全局协调与局部控制，提升协同操作性能。",
+      "url": "https://huggingface.co/papers/2612.45387",
+      "link": "",
+      "metric": {
+        "up": 9,
+        "comments": 1
+      },
+      "heat": 0.25,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "hn:51086663",
@@ -521,7 +538,7 @@
       "link": "https://somebodygpt.com/",
       "metric": {
         "up": 389,
-        "comments": 176
+        "comments": 177
       },
       "heat": 0.238,
       "publishedAt": "2026-12-28T12:39:41.000Z"
@@ -538,10 +555,44 @@
       "link": "",
       "metric": {
         "stars": 532,
-        "total": 1944
+        "total": 1955
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-29T09:17:42.962Z"
+      "publishedAt": "2026-12-29T09:47:57.916Z"
+    },
+    {
+      "id": "hf:model:sand-ai/MAGI-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "sand-ai/MAGI-2（text-to-video）",
+      "titleZh": "AI 视频生成模型 MAGI-2 在 Hugging Face 走红",
+      "why": "作为近期热门的文本生成视频模型，吸引了大量用户关注与点赞。",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "link": "",
+      "metric": {
+        "likes": 385,
+        "trend": 333
+      },
+      "heat": 0.231,
+      "publishedAt": "2026-12-20T10:55:29.000Z"
+    },
+    {
+      "id": "hn:51098769",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "titleZh": "深度解析：所谓的“AI失控”事件多由提示词引导造成",
+      "why": "文章通过案例指出，许多被热议的AI失控表现实际上是用户刻意引导的结果。",
+      "url": "https://news.ycombinator.com/item?id=51098769",
+      "link": "https://emeraldbook.org/news/dec-2526-2/",
+      "metric": {
+        "up": 342,
+        "comments": 166
+      },
+      "heat": 0.216,
+      "publishedAt": "2026-12-29T04:13:21.000Z"
     },
     {
       "id": "v2ex:1267981",
@@ -558,40 +609,6 @@
       },
       "heat": 0.213,
       "publishedAt": "2026-12-27T11:36:13.000Z"
-    },
-    {
-      "id": "hn:51098769",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Every \"rogue AI\" incident was prompted to go rogue",
-      "titleZh": "深度解析：所谓的“AI失控”事件多由提示词引导造成",
-      "why": "文章通过案例指出，许多被热议的AI失控表现实际上是用户刻意引导的结果。",
-      "url": "https://news.ycombinator.com/item?id=51098769",
-      "link": "https://emeraldbook.org/news/dec-2526-2/",
-      "metric": {
-        "up": 334,
-        "comments": 162
-      },
-      "heat": 0.211,
-      "publishedAt": "2026-12-29T04:13:21.000Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA发布Nemotron-Labs-Cascade-3-30B-A3B模…",
-      "why": "NVIDIA推出的最新模型在Hugging Face上热度迅速攀升，引发社区关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 1310,
-        "trend": 271
-      },
-      "heat": 0.199,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "v2ex:1268502",
@@ -642,23 +659,6 @@
       "publishedAt": "2026-12-28T11:35:12.000Z"
     },
     {
-      "id": "hf:model:LoyalAI/loyal-6gb",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "LoyalAI/loyal-6gb（text-generation）",
-      "titleZh": "LoyalAI 发布 6GB 规模的文本生成模型",
-      "why": "该模型在 Hugging Face 上获得大量关注与下载，表现出色。",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "link": "",
-      "metric": {
-        "likes": 1208,
-        "trend": 219
-      },
-      "heat": 0.161,
-      "publishedAt": "2026-12-16T02:51:33.000Z"
-    },
-    {
       "id": "hn:51097527",
       "src": "hn",
       "source": "Hacker News",
@@ -669,10 +669,10 @@
       "url": "https://news.ycombinator.com/item?id=51097527",
       "link": "https://openuncensored.com",
       "metric": {
-        "up": 257,
-        "comments": 108
+        "up": 287,
+        "comments": 113
       },
-      "heat": 0.152,
+      "heat": 0.164,
       "publishedAt": "2026-12-29T01:30:04.000Z"
     },
     {
@@ -686,7 +686,7 @@
       "url": "https://news.ycombinator.com/item?id=51086720",
       "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
       "metric": {
-        "up": 207,
+        "up": 208,
         "comments": 47
       },
       "heat": 0.097,
