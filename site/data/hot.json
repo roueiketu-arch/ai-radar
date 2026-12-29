@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:47:46.737Z",
+  "updatedAt": "2026-12-29T11:17:43.644Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 34
+      "count": 37
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=51086611",
       "link": "https://twitter.com/centendwiz/status/2137249654743941211",
       "metric": {
-        "up": 1988,
+        "up": 1989,
         "comments": 572
       },
       "heat": 1,
@@ -53,21 +53,21 @@
       "publishedAt": "2026-12-28T22:49:55.000Z"
     },
     {
-      "id": "github:panniantong/agent-reach",
+      "id": "github:bittersecurity/decepticon",
       "src": "github",
       "source": "GitHub 趋势",
       "kind": "repo",
-      "title": "Panniantong/Agent-Reach：Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "titleZh": "Agent-Reach：为AI智能体提供全网搜索能力的工具",
-      "why": "开发者可以通过该工具让智能体免费搜索社交媒体和技术社区信息。",
-      "url": "https://github.com/Panniantong/Agent-Reach",
+      "title": "BitterSecurity/Decepticon：Autonomous Hacking Agent for Red Team",
+      "titleZh": "Decepticon：红队专用的自动化黑客智能体",
+      "why": "开发者利用AI智能体实现自动化漏洞挖掘和红队渗透测试。",
+      "url": "https://github.com/BitterSecurity/Decepticon",
       "link": "",
       "metric": {
-        "stars": 2232,
-        "total": 129470
+        "stars": 2514,
+        "total": 29194
       },
       "heat": 1,
-      "publishedAt": "2026-12-29T10:47:46.737Z"
+      "publishedAt": "2026-12-29T11:17:43.644Z"
     },
     {
       "id": "hf:paper:2612.44721",
@@ -80,62 +80,11 @@
       "url": "https://huggingface.co/papers/2612.44721",
       "link": "",
       "metric": {
-        "up": 38,
+        "up": 40,
         "comments": 1
       },
       "heat": 1,
       "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "github:thysrael/horizon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Thysrael/Horizon：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "titleZh": "开源项目 Horizon：打造你的 AI 新闻雷达",
-      "why": "该工具能自动汇总资讯并生成中英文日报，因其实用性受到开发者关注。",
-      "url": "https://github.com/Thysrael/Horizon",
-      "link": "",
-      "metric": {
-        "stars": 1853,
-        "total": 23219
-      },
-      "heat": 0.83,
-      "publishedAt": "2026-12-29T10:47:46.737Z"
-    },
-    {
-      "id": "hf:model:TelegramMessenger/TinyASR",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "TelegramMessenger/TinyASR（automatic-speech-recognition）",
-      "titleZh": "Telegram开源轻量级语音识别模型TinyASR",
-      "why": "Telegram发布的轻量化自动语音识别模型，在Hugging Face上获得社区关注。",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-      "link": "",
-      "metric": {
-        "likes": 1358,
-        "trend": 1075
-      },
-      "heat": 0.707,
-      "publishedAt": "2026-12-17T03:48:21.000Z"
-    },
-    {
-      "id": "github:bittersecurity/decepticon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "BitterSecurity/Decepticon：Autonomous Hacking Agent for Red Team",
-      "titleZh": "Decepticon：红队专用的自动化黑客智能体",
-      "why": "开发者利用AI智能体实现自动化漏洞挖掘和红队渗透测试。",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "link": "",
-      "metric": {
-        "stars": 1546,
-        "total": 29141
-      },
-      "heat": 0.693,
-      "publishedAt": "2026-12-29T10:47:46.737Z"
     },
     {
       "id": "github:0x0funky/agent-sprite-forge",
@@ -148,11 +97,62 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "link": "",
       "metric": {
-        "stars": 1492,
-        "total": 11885
+        "stars": 2028,
+        "total": 11928
       },
-      "heat": 0.668,
-      "publishedAt": "2026-12-29T10:47:46.737Z"
+      "heat": 0.807,
+      "publishedAt": "2026-12-29T11:17:43.644Z"
+    },
+    {
+      "id": "github:thisnick/agent-wechat",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "thisnick/agent-wechat：Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "titleZh": "Agent-WeChat：集成AI智能体能力的开源微信客户端",
+      "why": "该项目旨在提供支持AI智能体调用的微信桌面替代方案。",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "link": "",
+      "metric": {
+        "stars": 1875,
+        "total": 4677
+      },
+      "heat": 0.746,
+      "publishedAt": "2026-12-29T11:17:43.644Z"
+    },
+    {
+      "id": "hf:model:TelegramMessenger/TinyASR",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "TelegramMessenger/TinyASR（automatic-speech-recognition）",
+      "titleZh": "Telegram开源轻量级语音识别模型TinyASR",
+      "why": "Telegram发布的轻量化自动语音识别模型，在Hugging Face上获得社区关注。",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "link": "",
+      "metric": {
+        "likes": 1373,
+        "trend": 1087
+      },
+      "heat": 0.679,
+      "publishedAt": "2026-12-17T03:48:21.000Z"
+    },
+    {
+      "id": "github:panniantong/agent-reach",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Panniantong/Agent-Reach：Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "titleZh": "Agent-Reach：为AI智能体提供全网搜索能力的工具",
+      "why": "开发者可以通过该工具让智能体免费搜索社交媒体和技术社区信息。",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "link": "",
+      "metric": {
+        "stars": 1682,
+        "total": 129501
+      },
+      "heat": 0.669,
+      "publishedAt": "2026-12-29T11:17:43.644Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -165,10 +165,10 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1260,
-        "trend": 980
+        "likes": 1263,
+        "trend": 982
       },
-      "heat": 0.645,
+      "heat": 0.614,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -182,10 +182,10 @@
       "url": "https://news.ycombinator.com/item?id=51097445",
       "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "metric": {
-        "up": 691,
-        "comments": 485
+        "up": 727,
+        "comments": 520
       },
-      "heat": 0.53,
+      "heat": 0.564,
       "publishedAt": "2026-12-29T01:18:53.000Z"
     },
     {
@@ -199,11 +199,28 @@
       "url": "https://news.ycombinator.com/item?id=51093851",
       "link": "https://github.com/LayoutXML/Umber-Finch-check",
       "metric": {
-        "up": 966,
-        "comments": 332
+        "up": 981,
+        "comments": 336
       },
-      "heat": 0.52,
+      "heat": 0.528,
       "publishedAt": "2026-12-28T20:36:56.000Z"
+    },
+    {
+      "id": "github:thysrael/horizon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Thysrael/Horizon：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "titleZh": "开源项目 Horizon：打造你的 AI 新闻雷达",
+      "why": "该工具能自动汇总资讯并生成中英文日报，因其实用性受到开发者关注。",
+      "url": "https://github.com/Thysrael/Horizon",
+      "link": "",
+      "metric": {
+        "stars": 1223,
+        "total": 23242
+      },
+      "heat": 0.486,
+      "publishedAt": "2026-12-29T11:17:43.644Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -217,10 +234,27 @@
       "link": "",
       "metric": {
         "stars": 1073,
-        "total": 359956
+        "total": 359987
       },
-      "heat": 0.481,
-      "publishedAt": "2026-12-29T10:47:46.737Z"
+      "heat": 0.427,
+      "publishedAt": "2026-12-29T11:17:43.644Z"
+    },
+    {
+      "id": "hn:51093131",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Mind of a DeepSeek Engineer",
+      "titleZh": "深度解析 DeepSeek 工程师的思维方式",
+      "why": "网友热议 DeepSeek 工程师团队的工作逻辑与技术决策风格。",
+      "url": "https://news.ycombinator.com/item?id=51093131",
+      "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "metric": {
+        "up": 656,
+        "comments": 308
+      },
+      "heat": 0.406,
+      "publishedAt": "2026-12-28T19:51:59.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -233,10 +267,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2331,
-        "trend": 650
+        "likes": 2335,
+        "trend": 649
       },
-      "heat": 0.428,
+      "heat": 0.406,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -253,76 +287,8 @@
         "likes": 761,
         "trend": 604
       },
-      "heat": 0.397,
+      "heat": 0.378,
       "publishedAt": "2026-12-23T13:48:21.000Z"
-    },
-    {
-      "id": "hn:51093131",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The Mind of a DeepSeek Engineer",
-      "titleZh": "深度解析 DeepSeek 工程师的思维方式",
-      "why": "网友热议 DeepSeek 工程师团队的工作逻辑与技术决策风格。",
-      "url": "https://news.ycombinator.com/item?id=51093131",
-      "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "metric": {
-        "up": 634,
-        "comments": 303
-      },
-      "heat": 0.396,
-      "publishedAt": "2026-12-28T19:51:59.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "阿里发布Qwen4-35B-A3B模型",
-      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 12216,
-        "trend": 587
-      },
-      "heat": 0.386,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "github:thisnick/agent-wechat",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "thisnick/agent-wechat：Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "titleZh": "Agent-WeChat：集成AI智能体能力的开源微信客户端",
-      "why": "该项目旨在提供支持AI智能体调用的微信桌面替代方案。",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "link": "",
-      "metric": {
-        "stars": 841,
-        "total": 4645
-      },
-      "heat": 0.377,
-      "publishedAt": "2026-12-29T10:47:46.737Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
-      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 3115,
-        "trend": 556
-      },
-      "heat": 0.366,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hf:paper:2612.45387",
@@ -335,28 +301,45 @@
       "url": "https://huggingface.co/papers/2612.45387",
       "link": "",
       "metric": {
-        "up": 13,
+        "up": 15,
         "comments": 1
       },
-      "heat": 0.342,
+      "heat": 0.375,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "DeepSeek-V4.1-Flash-1214模型发布",
-      "why": "DeepSeek推出的多模态大模型，因其极高的人气和下载量在Hugging Face引发关注",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "阿里发布Qwen4-35B-A3B模型",
+      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 5498,
-        "trend": 461
+        "likes": 12220,
+        "trend": 588
       },
-      "heat": 0.303,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
+      "heat": 0.368,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
+      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 3116,
+        "trend": 548
+      },
+      "heat": 0.343,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "v2ex:1268315",
@@ -375,6 +358,23 @@
       "publishedAt": "2026-12-28T14:29:46.000Z"
     },
     {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "DeepSeek-V4.1-Flash-1214模型发布",
+      "why": "DeepSeek推出的多模态大模型，因其极高的人气和下载量在Hugging Face引发关注",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 5501,
+        "trend": 462
+      },
+      "heat": 0.289,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
       "id": "hf:model:neuphonic/neutts-mini-1",
       "src": "hf",
       "source": "Hugging Face",
@@ -385,10 +385,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 659,
-        "trend": 418
+        "likes": 663,
+        "trend": 422
       },
-      "heat": 0.275,
+      "heat": 0.264,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -405,7 +405,7 @@
         "likes": 556,
         "trend": 412
       },
-      "heat": 0.271,
+      "heat": 0.258,
       "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
@@ -422,25 +422,8 @@
         "likes": 549,
         "trend": 403
       },
-      "heat": 0.265,
+      "heat": 0.252,
       "publishedAt": "2026-12-22T12:27:47.000Z"
-    },
-    {
-      "id": "hf:model:Lightricks/LTX-2.5",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Lightricks/LTX-2.5（image-to-video）",
-      "titleZh": "视频生成模型LTX-2.5火爆上线",
-      "why": "LTX-2.5作为高性能图像转视频模型，在社区中下载量与讨论度极高。",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "link": "",
-      "metric": {
-        "likes": 17858,
-        "trend": 364
-      },
-      "heat": 0.239,
-      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "hn:51086663",
@@ -456,25 +439,42 @@
         "up": 390,
         "comments": 177
       },
-      "heat": 0.238,
+      "heat": 0.237,
       "publishedAt": "2026-12-28T12:39:41.000Z"
     },
     {
-      "id": "github:pbakaus/impeccable",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "pbakaus/impeccable：The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "titleZh": "Impeccable：AI 代码审查与润色框架",
-      "why": "为 AI 编码代理提供设计词汇表，帮助开发者优化 AI 生成的代码质量并减少冗余。",
-      "url": "https://github.com/pbakaus/impeccable",
+      "id": "hn:51098769",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "titleZh": "深度解析：所谓的“AI失控”事件多由提示词引导造成",
+      "why": "文章通过案例指出，许多被热议的AI失控表现实际上是用户刻意引导的结果。",
+      "url": "https://news.ycombinator.com/item?id=51098769",
+      "link": "https://emeraldbook.org/news/dec-2526-2/",
+      "metric": {
+        "up": 362,
+        "comments": 182
+      },
+      "heat": 0.232,
+      "publishedAt": "2026-12-29T04:13:21.000Z"
+    },
+    {
+      "id": "hf:model:Lightricks/LTX-2.5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Lightricks/LTX-2.5（image-to-video）",
+      "titleZh": "视频生成模型LTX-2.5火爆上线",
+      "why": "LTX-2.5作为高性能图像转视频模型，在社区中下载量与讨论度极高。",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "stars": 528,
-        "total": 132426
+        "likes": 17862,
+        "trend": 362
       },
-      "heat": 0.237,
-      "publishedAt": "2026-12-29T10:47:46.737Z"
+      "heat": 0.226,
+      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "hf:paper:2612.44391",
@@ -490,42 +490,8 @@
         "up": 9,
         "comments": 1
       },
-      "heat": 0.237,
+      "heat": 0.225,
       "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51098769",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Every \"rogue AI\" incident was prompted to go rogue",
-      "titleZh": "深度解析：所谓的“AI失控”事件多由提示词引导造成",
-      "why": "文章通过案例指出，许多被热议的AI失控表现实际上是用户刻意引导的结果。",
-      "url": "https://news.ycombinator.com/item?id=51098769",
-      "link": "https://emeraldbook.org/news/dec-2526-2/",
-      "metric": {
-        "up": 352,
-        "comments": 180
-      },
-      "heat": 0.227,
-      "publishedAt": "2026-12-29T04:13:21.000Z"
-    },
-    {
-      "id": "hf:model:sand-ai/MAGI-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "sand-ai/MAGI-2（text-to-video）",
-      "titleZh": "AI 视频生成模型 MAGI-2 在 Hugging Face 走红",
-      "why": "作为近期热门的文本生成视频模型，吸引了大量用户关注与点赞。",
-      "url": "https://huggingface.co/sand-ai/MAGI-2",
-      "link": "",
-      "metric": {
-        "likes": 396,
-        "trend": 344
-      },
-      "heat": 0.226,
-      "publishedAt": "2026-12-20T10:55:29.000Z"
     },
     {
       "id": "v2ex:1268502",
@@ -538,10 +504,44 @@
       "url": "https://www.v2ex.com/t/1268502",
       "link": "",
       "metric": {
-        "comments": 16
+        "comments": 17
       },
-      "heat": 0.205,
+      "heat": 0.218,
       "publishedAt": "2026-12-29T07:03:41.000Z"
+    },
+    {
+      "id": "hf:model:sand-ai/MAGI-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "sand-ai/MAGI-2（text-to-video）",
+      "titleZh": "AI 视频生成模型 MAGI-2 在 Hugging Face 走红",
+      "why": "作为近期热门的文本生成视频模型，吸引了大量用户关注与点赞。",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "link": "",
+      "metric": {
+        "likes": 398,
+        "trend": 346
+      },
+      "heat": 0.216,
+      "publishedAt": "2026-12-20T10:55:29.000Z"
+    },
+    {
+      "id": "github:pbakaus/impeccable",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "pbakaus/impeccable：The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "titleZh": "Impeccable：AI 代码审查与润色框架",
+      "why": "为 AI 编码代理提供设计词汇表，帮助开发者优化 AI 生成的代码质量并减少冗余。",
+      "url": "https://github.com/pbakaus/impeccable",
+      "link": "",
+      "metric": {
+        "stars": 528,
+        "total": 132450
+      },
+      "heat": 0.21,
+      "publishedAt": "2026-12-29T11:17:43.644Z"
     },
     {
       "id": "v2ex:1267981",
@@ -570,10 +570,10 @@
       "url": "https://news.ycombinator.com/item?id=51097527",
       "link": "https://openuncensored.com",
       "metric": {
-        "up": 346,
-        "comments": 128
+        "up": 372,
+        "comments": 132
       },
-      "heat": 0.192,
+      "heat": 0.203,
       "publishedAt": "2026-12-29T01:30:04.000Z"
     },
     {
@@ -604,10 +604,10 @@
       "link": "",
       "metric": {
         "stars": 365,
-        "total": 277117
+        "total": 277132
       },
-      "heat": 0.164,
-      "publishedAt": "2026-12-29T10:47:46.737Z"
+      "heat": 0.145,
+      "publishedAt": "2026-12-29T11:17:43.644Z"
     },
     {
       "id": "github:infiniflow/ragflow",
@@ -621,27 +621,10 @@
       "link": "",
       "metric": {
         "stars": 273,
-        "total": 96362
+        "total": 96366
       },
-      "heat": 0.122,
-      "publishedAt": "2026-12-29T10:47:46.737Z"
-    },
-    {
-      "id": "github:shinyobjectz/raea",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "shinyobjectz/raea：Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-      "titleZh": "RAEA：支持生成视频与游戏的 AI 渲染引擎",
-      "why": "通过 React 和 TypeScript 指令即可调用 GPU 渲染 3D、视频及游戏内容，极大简化创作流程。",
-      "url": "https://github.com/shinyobjectz/raea",
-      "link": "",
-      "metric": {
-        "stars": 222,
-        "total": 6995
-      },
-      "heat": 0.099,
-      "publishedAt": "2026-12-29T10:47:46.737Z"
+      "heat": 0.109,
+      "publishedAt": "2026-12-29T11:17:43.644Z"
     },
     {
       "id": "hn:51086720",
@@ -654,7 +637,7 @@
       "url": "https://news.ycombinator.com/item?id=51086720",
       "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
       "metric": {
-        "up": 210,
+        "up": 211,
         "comments": 47
       },
       "heat": 0.097,
@@ -691,6 +674,23 @@
       },
       "heat": 0.09,
       "publishedAt": "2026-12-27T11:57:01.000Z"
+    },
+    {
+      "id": "hn:51099528",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI is making everything sound the same",
+      "titleZh": "AI 正在让所有内容变得同质化",
+      "why": "网友讨论生成式 AI 泛滥导致内容风格趋同的现象与困境。",
+      "url": "https://news.ycombinator.com/item?id=51099528",
+      "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "metric": {
+        "up": 131,
+        "comments": 72
+      },
+      "heat": 0.088,
+      "publishedAt": "2026-12-29T05:47:47.000Z"
     }
   ],
   "homeCount": 5
