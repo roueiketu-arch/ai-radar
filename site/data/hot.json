@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:47:44.403Z",
+  "updatedAt": "2026-12-29T06:17:42.309Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 25
+      "count": 26
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51086611",
       "link": "https://twitter.com/centendwiz/status/2137249654743941211",
       "metric": {
-        "up": 1938,
-        "comments": 564
+        "up": 1959,
+        "comments": 567
       },
       "heat": 1,
       "publishedAt": "2026-12-28T12:36:17.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2232,
-        "total": 129031
+        "total": 129080
       },
       "heat": 1,
-      "publishedAt": "2026-12-29T05:47:44.403Z"
+      "publishedAt": "2026-12-29T06:17:42.309Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1234,
-        "trend": 971
+        "likes": 1248,
+        "trend": 973
       },
       "heat": 1,
       "publishedAt": "2026-12-01T12:44:53.000Z"
@@ -81,11 +81,27 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 1206,
-        "trend": 951
+        "likes": 1225,
+        "trend": 956
       },
-      "heat": 0.979,
+      "heat": 0.983,
       "publishedAt": "2026-12-17T03:48:21.000Z"
+    },
+    {
+      "id": "v2ex:1268337",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "A/ 在其 claude desktop 中植入过木马模块: umber-finch.bin",
+      "titleZh": "Claude Desktop 的 Umber Finch 隐私争议始末",
+      "why": "网友热议 Claude 桌面端内置系统检测模块，质疑其过度采集用户设备数据。",
+      "url": "https://www.v2ex.com/t/1268337",
+      "link": "",
+      "metric": {
+        "comments": 49
+      },
+      "heat": 0.853,
+      "publishedAt": "2026-12-28T22:49:55.000Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -99,26 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1853,
-        "total": 22934
+        "total": 22968
       },
       "heat": 0.83,
-      "publishedAt": "2026-12-29T05:47:44.403Z"
-    },
-    {
-      "id": "v2ex:1268337",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "A/ 在其 claude desktop 中植入过木马模块: umber-finch.bin",
-      "titleZh": "Claude Desktop 的 Umber Finch 隐私争议始末",
-      "why": "网友热议 Claude 桌面端内置系统检测模块，质疑其过度采集用户设备数据。",
-      "url": "https://www.v2ex.com/t/1268337",
-      "link": "",
-      "metric": {
-        "comments": 42
-      },
-      "heat": 0.77,
-      "publishedAt": "2026-12-28T22:49:55.000Z"
+      "publishedAt": "2026-12-29T06:17:42.309Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1546,
-        "total": 28689
+        "total": 28726
       },
       "heat": 0.693,
-      "publishedAt": "2026-12-29T05:47:44.403Z"
+      "publishedAt": "2026-12-29T06:17:42.309Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -148,10 +148,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2302,
-        "trend": 660
+        "likes": 2315,
+        "trend": 658
       },
-      "heat": 0.68,
+      "heat": 0.676,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -166,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 1492,
-        "total": 11341
+        "total": 11396
       },
       "heat": 0.668,
-      "publishedAt": "2026-12-29T05:47:44.403Z"
+      "publishedAt": "2026-12-29T06:17:42.309Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -182,10 +182,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12176,
-        "trend": 596
+        "likes": 12187,
+        "trend": 592
       },
-      "heat": 0.614,
+      "heat": 0.608,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -199,10 +199,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 729,
-        "trend": 585
+        "likes": 743,
+        "trend": 587
       },
-      "heat": 0.602,
+      "heat": 0.603,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -216,10 +216,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 3086,
+        "likes": 3105,
         "trend": 567
       },
-      "heat": 0.584,
+      "heat": 0.583,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -234,10 +234,10 @@
       "link": "",
       "metric": {
         "stars": 1071,
-        "total": 88578
+        "total": 88604
       },
       "heat": 0.48,
-      "publishedAt": "2026-12-29T05:47:44.403Z"
+      "publishedAt": "2026-12-29T06:17:42.309Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -250,10 +250,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5459,
-        "trend": 464
+        "likes": 5476,
+        "trend": 460
       },
-      "heat": 0.478,
+      "heat": 0.473,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -267,11 +267,28 @@
       "url": "https://news.ycombinator.com/item?id=51093851",
       "link": "https://github.com/LayoutXML/Umber-Finch-check",
       "metric": {
-        "up": 837,
-        "comments": 297
+        "up": 854,
+        "comments": 299
       },
-      "heat": 0.467,
+      "heat": 0.469,
       "publishedAt": "2026-12-28T20:36:56.000Z"
+    },
+    {
+      "id": "hf:model:inclusionAI/Ling-3.3-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
+      "titleZh": "轻量化图文模型 Ling-3.3-flash",
+      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "link": "",
+      "metric": {
+        "likes": 546,
+        "trend": 403
+      },
+      "heat": 0.414,
+      "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
       "id": "v2ex:1267982",
@@ -286,42 +303,8 @@
       "metric": {
         "comments": 31
       },
-      "heat": 0.419,
+      "heat": 0.413,
       "publishedAt": "2026-12-27T11:43:08.000Z"
-    },
-    {
-      "id": "hf:model:tencent/Hy4.1-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "tencent/Hy4.1-flash（image-text-to-text）",
-      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
-      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
-      "url": "https://huggingface.co/tencent/Hy4.1-flash",
-      "link": "",
-      "metric": {
-        "likes": 535,
-        "trend": 401
-      },
-      "heat": 0.413,
-      "publishedAt": "2026-12-22T12:27:47.000Z"
-    },
-    {
-      "id": "hf:model:inclusionAI/Ling-3.3-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
-      "titleZh": "轻量化图文模型 Ling-3.3-flash",
-      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "link": "",
-      "metric": {
-        "likes": 532,
-        "trend": 401
-      },
-      "heat": 0.413,
-      "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
       "id": "github:lusor-ai/lusor",
@@ -335,10 +318,27 @@
       "link": "",
       "metric": {
         "stars": 920,
-        "total": 2784
+        "total": 2811
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-29T05:47:44.403Z"
+      "publishedAt": "2026-12-29T06:17:42.309Z"
+    },
+    {
+      "id": "hf:model:tencent/Hy4.1-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "tencent/Hy4.1-flash（image-text-to-text）",
+      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
+      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "link": "",
+      "metric": {
+        "likes": 546,
+        "trend": 401
+      },
+      "heat": 0.412,
+      "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
       "id": "github:sergebulaev/linkedin-skills",
@@ -352,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 910,
-        "total": 9100
+        "total": 9118
       },
       "heat": 0.408,
-      "publishedAt": "2026-12-29T05:47:44.403Z"
+      "publishedAt": "2026-12-29T06:17:42.309Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -368,10 +368,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 611,
-        "trend": 391
+        "likes": 630,
+        "trend": 393
       },
-      "heat": 0.403,
+      "heat": 0.404,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -386,10 +386,10 @@
       "link": "",
       "metric": {
         "stars": 841,
-        "total": 4138
+        "total": 4201
       },
       "heat": 0.377,
-      "publishedAt": "2026-12-29T05:47:44.403Z"
+      "publishedAt": "2026-12-29T06:17:42.309Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -402,10 +402,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17821,
+        "likes": 17835,
         "trend": 355
       },
-      "heat": 0.366,
+      "heat": 0.365,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -420,10 +420,10 @@
       "link": "",
       "metric": {
         "stars": 680,
-        "total": 8808
+        "total": 8820
       },
       "heat": 0.305,
-      "publishedAt": "2026-12-29T05:47:44.403Z"
+      "publishedAt": "2026-12-29T06:17:42.309Z"
     },
     {
       "id": "hf:model:sand-ai/MAGI-2",
@@ -436,10 +436,10 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 318,
-        "trend": 281
+        "likes": 346,
+        "trend": 294
       },
-      "heat": 0.289,
+      "heat": 0.302,
       "publishedAt": "2026-12-20T10:55:29.000Z"
     },
     {
@@ -453,10 +453,10 @@
       "url": "https://news.ycombinator.com/item?id=51093131",
       "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "metric": {
-        "up": 428,
-        "comments": 226
+        "up": 448,
+        "comments": 232
       },
-      "heat": 0.287,
+      "heat": 0.295,
       "publishedAt": "2026-12-28T19:51:59.000Z"
     },
     {
@@ -470,10 +470,10 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "link": "",
       "metric": {
-        "likes": 1292,
-        "trend": 279
+        "likes": 1309,
+        "trend": 278
       },
-      "heat": 0.287,
+      "heat": 0.286,
       "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
@@ -489,8 +489,25 @@
       "metric": {
         "comments": 19
       },
-      "heat": 0.257,
+      "heat": 0.253,
       "publishedAt": "2026-12-28T14:29:46.000Z"
+    },
+    {
+      "id": "hn:51097445",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Removing a fraud prevention test from Claude",
+      "titleZh": "Claude移除防欺诈测试机制",
+      "why": "网友讨论Claude在其客户端中移除特定防欺诈测试机制引发的争议。",
+      "url": "https://news.ycombinator.com/item?id=51097445",
+      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "metric": {
+        "up": 323,
+        "comments": 224
+      },
+      "heat": 0.249,
+      "publishedAt": "2026-12-29T01:18:53.000Z"
     },
     {
       "id": "hn:51086663",
@@ -506,25 +523,8 @@
         "up": 387,
         "comments": 176
       },
-      "heat": 0.241,
-      "publishedAt": "2026-12-28T12:39:41.000Z"
-    },
-    {
-      "id": "hf:model:LoyalAI/loyal-6gb",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "LoyalAI/loyal-6gb（text-generation）",
-      "titleZh": "LoyalAI 发布 6GB 规模的文本生成模型",
-      "why": "该模型在 Hugging Face 上获得大量关注与下载，表现出色。",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "link": "",
-      "metric": {
-        "likes": 1201,
-        "trend": 232
-      },
       "heat": 0.239,
-      "publishedAt": "2026-12-16T02:51:33.000Z"
+      "publishedAt": "2026-12-28T12:39:41.000Z"
     },
     {
       "id": "github:yushui2022/moltskin-browser",
@@ -538,10 +538,27 @@
       "link": "",
       "metric": {
         "stars": 532,
-        "total": 1840
+        "total": 1856
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-29T05:47:44.403Z"
+      "publishedAt": "2026-12-29T06:17:42.309Z"
+    },
+    {
+      "id": "hf:model:LoyalAI/loyal-6gb",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "LoyalAI/loyal-6gb（text-generation）",
+      "titleZh": "LoyalAI 发布 6GB 规模的文本生成模型",
+      "why": "该模型在 Hugging Face 上获得大量关注与下载，表现出色。",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "link": "",
+      "metric": {
+        "likes": 1208,
+        "trend": 232
+      },
+      "heat": 0.238,
+      "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
       "id": "v2ex:1267981",
@@ -556,25 +573,8 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.216,
+      "heat": 0.213,
       "publishedAt": "2026-12-27T11:36:13.000Z"
-    },
-    {
-      "id": "hn:51097445",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Removing a fraud prevention test from Claude",
-      "titleZh": "Claude移除防欺诈测试机制",
-      "why": "网友讨论Claude在其客户端中移除特定防欺诈测试机制引发的争议。",
-      "url": "https://news.ycombinator.com/item?id=51097445",
-      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "metric": {
-        "up": 272,
-        "comments": 192
-      },
-      "heat": 0.214,
-      "publishedAt": "2026-12-29T01:18:53.000Z"
     },
     {
       "id": "hf:model:Zyphra/ZONOS3-Small",
@@ -587,7 +587,7 @@
       "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
       "link": "",
       "metric": {
-        "likes": 328,
+        "likes": 337,
         "trend": 200
       },
       "heat": 0.206,
@@ -606,7 +606,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.176,
+      "heat": 0.173,
       "publishedAt": "2026-12-28T11:35:12.000Z"
     },
     {
@@ -622,8 +622,25 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.176,
+      "heat": 0.173,
       "publishedAt": "2026-12-28T04:51:30.000Z"
+    },
+    {
+      "id": "hn:51098769",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "titleZh": "深度解析：所谓的“AI失控”事件多由提示词引导造成",
+      "why": "文章通过案例指出，许多被热议的AI失控表现实际上是用户刻意引导的结果。",
+      "url": "https://news.ycombinator.com/item?id=51098769",
+      "link": "https://emeraldbook.org/news/dec-2526-2/",
+      "metric": {
+        "up": 202,
+        "comments": 111
+      },
+      "heat": 0.137,
+      "publishedAt": "2026-12-29T04:13:21.000Z"
     },
     {
       "id": "hn:51086720",
@@ -636,10 +653,10 @@
       "url": "https://news.ycombinator.com/item?id=51086720",
       "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
       "metric": {
-        "up": 203,
+        "up": 204,
         "comments": 45
       },
-      "heat": 0.096,
+      "heat": 0.095,
       "publishedAt": "2026-12-28T12:43:26.000Z"
     },
     {
@@ -655,25 +672,8 @@
       "metric": {
         "comments": 7
       },
-      "heat": 0.095,
+      "heat": 0.093,
       "publishedAt": "2026-12-27T11:57:01.000Z"
-    },
-    {
-      "id": "hn:51098769",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
-      "titleZh": "深度解析：所谓的“AI失控”事件多由提示词引导造成",
-      "why": "文章通过案例指出，许多被热议的AI失控表现实际上是用户刻意引导的结果。",
-      "url": "https://news.ycombinator.com/item?id=51098769",
-      "link": "https://emeraldbook.org/news/dec-2526-2/",
-      "metric": {
-        "up": 140,
-        "comments": 69
-      },
-      "heat": 0.091,
-      "publishedAt": "2026-12-29T04:13:21.000Z"
     },
     {
       "id": "hn:51091536",
@@ -689,7 +689,7 @@
         "up": 155,
         "comments": 26
       },
-      "heat": 0.068,
+      "heat": 0.067,
       "publishedAt": "2026-12-28T18:06:20.000Z"
     }
   ],
