@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T14:17:41.573Z",
+  "updatedAt": "2026-12-29T14:47:44.528Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 21
+      "count": 22
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 39
+      "count": 40
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51097445",
       "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "metric": {
-        "up": 886,
-        "comments": 637
+        "up": 912,
+        "comments": 651
       },
       "heat": 1,
       "publishedAt": "2026-12-29T01:18:53.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1268337",
       "link": "",
       "metric": {
-        "comments": 75
+        "comments": 76
       },
       "heat": 1,
       "publishedAt": "2026-12-28T22:49:55.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2514,
-        "total": 29517
+        "total": 29573
       },
       "heat": 1,
-      "publishedAt": "2026-12-29T14:17:41.573Z"
+      "publishedAt": "2026-12-29T14:47:44.528Z"
     },
     {
       "id": "hf:paper:2612.44721",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 2028,
-        "total": 12304
+        "total": 12357
       },
       "heat": 0.807,
-      "publishedAt": "2026-12-29T14:17:41.573Z"
+      "publishedAt": "2026-12-29T14:47:44.528Z"
     },
     {
       "id": "hn:51093851",
@@ -114,10 +114,10 @@
       "url": "https://news.ycombinator.com/item?id=51093851",
       "link": "https://github.com/LayoutXML/Umber-Finch-check",
       "metric": {
-        "up": 1041,
-        "comments": 348
+        "up": 1055,
+        "comments": 350
       },
-      "heat": 0.804,
+      "heat": 0.793,
       "publishedAt": "2026-12-28T20:36:56.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1875,
-        "total": 4877
+        "total": 4903
       },
       "heat": 0.746,
-      "publishedAt": "2026-12-29T14:17:41.573Z"
+      "publishedAt": "2026-12-29T14:47:44.528Z"
     },
     {
       "id": "hn:51093131",
@@ -148,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=51093131",
       "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "metric": {
-        "up": 760,
-        "comments": 348
+        "up": 775,
+        "comments": 361
       },
-      "heat": 0.674,
+      "heat": 0.676,
       "publishedAt": "2026-12-28T19:51:59.000Z"
     },
     {
@@ -166,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 1682,
-        "total": 129715
+        "total": 129762
       },
       "heat": 0.669,
-      "publishedAt": "2026-12-29T14:17:41.573Z"
+      "publishedAt": "2026-12-29T14:47:44.528Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -182,11 +182,45 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 1445,
-        "trend": 1147
+        "likes": 1482,
+        "trend": 1179
       },
-      "heat": 0.562,
+      "heat": 0.578,
       "publishedAt": "2026-12-17T03:48:21.000Z"
+    },
+    {
+      "id": "hf:paper:2612.45387",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "titleZh": "多机器人协作新框架：共享预测大脑实现高效操控",
+      "why": "提出了一种新方法，平衡了多机器人系统中的全局协调与局部控制，提升协同操作性能。",
+      "url": "https://huggingface.co/papers/2612.45387",
+      "link": "",
+      "metric": {
+        "up": 25,
+        "comments": 2
+      },
+      "heat": 0.49,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:zai-org/GLM-5.4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "zai-org/GLM-5.4（text-generation）",
+      "titleZh": "Hugging Face 热门模型：GLM-5.4",
+      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "link": "",
+      "metric": {
+        "likes": 1279,
+        "trend": 997
+      },
+      "heat": 0.489,
+      "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -200,44 +234,10 @@
       "link": "",
       "metric": {
         "stars": 1223,
-        "total": 23357
+        "total": 23386
       },
       "heat": 0.486,
-      "publishedAt": "2026-12-29T14:17:41.573Z"
-    },
-    {
-      "id": "hf:model:zai-org/GLM-5.4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "zai-org/GLM-5.4（text-generation）",
-      "titleZh": "Hugging Face 热门模型：GLM-5.4",
-      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "link": "",
-      "metric": {
-        "likes": 1274,
-        "trend": 992
-      },
-      "heat": 0.486,
-      "publishedAt": "2026-12-01T12:44:53.000Z"
-    },
-    {
-      "id": "hf:paper:2612.45387",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-      "titleZh": "多机器人协作新框架：共享预测大脑实现高效操控",
-      "why": "提出了一种新方法，平衡了多机器人系统中的全局协调与局部控制，提升协同操作性能。",
-      "url": "https://huggingface.co/papers/2612.45387",
-      "link": "",
-      "metric": {
-        "up": 22,
-        "comments": 2
-      },
-      "heat": 0.431,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
+      "publishedAt": "2026-12-29T14:47:44.528Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -251,10 +251,10 @@
       "link": "",
       "metric": {
         "stars": 1073,
-        "total": 360236
+        "total": 360285
       },
       "heat": 0.427,
-      "publishedAt": "2026-12-29T14:17:41.573Z"
+      "publishedAt": "2026-12-29T14:47:44.528Z"
     },
     {
       "id": "hn:51097527",
@@ -267,8 +267,8 @@
       "url": "https://news.ycombinator.com/item?id=51097527",
       "link": "https://openuncensored.com",
       "metric": {
-        "up": 505,
-        "comments": 173
+        "up": 521,
+        "comments": 176
       },
       "heat": 0.394,
       "publishedAt": "2026-12-29T01:30:04.000Z"
@@ -284,11 +284,28 @@
       "url": "https://news.ycombinator.com/item?id=51098769",
       "link": "https://emeraldbook.org/news/dec-2526-2/",
       "metric": {
-        "up": 399,
-        "comments": 201
+        "up": 401,
+        "comments": 205
       },
-      "heat": 0.371,
+      "heat": 0.366,
       "publishedAt": "2026-12-29T04:13:21.000Z"
+    },
+    {
+      "id": "hn:51102198",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "titleZh": "索尼更新PlayStation隐私条款，引入不可退出的AI规则",
+      "why": "索尼在隐私政策中加入了涉及AI训练的数据使用条款，引发用户关于隐私权的广泛讨论。",
+      "url": "https://news.ycombinator.com/item?id=51102198",
+      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "metric": {
+        "up": 339,
+        "comments": 198
+      },
+      "heat": 0.332,
+      "publishedAt": "2026-12-29T11:37:46.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -301,10 +318,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2344,
-        "trend": 635
+        "likes": 2349,
+        "trend": 631
       },
-      "heat": 0.311,
+      "heat": 0.309,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -325,23 +342,6 @@
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
-      "id": "hn:51102198",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "titleZh": "索尼更新PlayStation隐私条款，引入不可退出的AI规则",
-      "why": "索尼在隐私政策中加入了涉及AI训练的数据使用条款，引发用户关于隐私权的广泛讨论。",
-      "url": "https://news.ycombinator.com/item?id=51102198",
-      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "metric": {
-        "up": 294,
-        "comments": 170
-      },
-      "heat": 0.294,
-      "publishedAt": "2026-12-29T11:37:46.000Z"
-    },
-    {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
       "src": "hf",
       "source": "Hugging Face",
@@ -352,8 +352,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12240,
-        "trend": 583
+        "likes": 12242,
+        "trend": 584
       },
       "heat": 0.286,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -369,8 +369,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 3126,
-        "trend": 539
+        "likes": 3129,
+        "trend": 538
       },
       "heat": 0.264,
       "publishedAt": "2026-12-16T13:29:19.000Z"
@@ -388,7 +388,7 @@
       "metric": {
         "comments": 23
       },
-      "heat": 0.256,
+      "heat": 0.253,
       "publishedAt": "2026-12-29T09:09:25.000Z"
     },
     {
@@ -404,7 +404,7 @@
       "metric": {
         "comments": 23
       },
-      "heat": 0.256,
+      "heat": 0.253,
       "publishedAt": "2026-12-28T14:29:46.000Z"
     },
     {
@@ -435,7 +435,7 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5514,
+        "likes": 5515,
         "trend": 461
       },
       "heat": 0.226,
@@ -469,11 +469,28 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 681,
-        "trend": 434
+        "likes": 684,
+        "trend": 436
       },
-      "heat": 0.213,
+      "heat": 0.214,
       "publishedAt": "2026-12-15T14:57:55.000Z"
+    },
+    {
+      "id": "hn:51101985",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "titleZh": "Anthropic下架自动扫描本地设备的Claude功能",
+      "why": "用户对该功能的隐私安全性表示担忧，Anthropic在舆论压力下迅速做出了移除调整。",
+      "url": "https://news.ycombinator.com/item?id=51101985",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "metric": {
+        "up": 269,
+        "comments": 100
+      },
+      "heat": 0.212,
+      "publishedAt": "2026-12-29T11:12:53.000Z"
     },
     {
       "id": "github:pbakaus/impeccable",
@@ -487,10 +504,10 @@
       "link": "",
       "metric": {
         "stars": 528,
-        "total": 132585
+        "total": 132617
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-29T14:17:41.573Z"
+      "publishedAt": "2026-12-29T14:47:44.528Z"
     },
     {
       "id": "hf:model:inclusionAI/Ling-3.3-flash",
@@ -539,25 +556,8 @@
       "metric": {
         "comments": 17
       },
-      "heat": 0.189,
-      "publishedAt": "2026-12-29T07:03:41.000Z"
-    },
-    {
-      "id": "hn:51101985",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "titleZh": "Anthropic下架自动扫描本地设备的Claude功能",
-      "why": "用户对该功能的隐私安全性表示担忧，Anthropic在舆论压力下迅速做出了移除调整。",
-      "url": "https://news.ycombinator.com/item?id=51101985",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "metric": {
-        "up": 233,
-        "comments": 85
-      },
       "heat": 0.187,
-      "publishedAt": "2026-12-29T11:12:53.000Z"
+      "publishedAt": "2026-12-29T07:03:41.000Z"
     },
     {
       "id": "hf:model:sand-ai/MAGI-2",
@@ -570,10 +570,10 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 420,
-        "trend": 368
+        "likes": 425,
+        "trend": 372
       },
-      "heat": 0.18,
+      "heat": 0.182,
       "publishedAt": "2026-12-20T10:55:29.000Z"
     },
     {
@@ -589,7 +589,7 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.156,
+      "heat": 0.154,
       "publishedAt": "2026-12-28T11:35:12.000Z"
     },
     {
@@ -605,7 +605,7 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.156,
+      "heat": 0.154,
       "publishedAt": "2026-12-28T04:51:30.000Z"
     },
     {
@@ -620,10 +620,10 @@
       "link": "",
       "metric": {
         "stars": 365,
-        "total": 277215
+        "total": 277229
       },
       "heat": 0.145,
-      "publishedAt": "2026-12-29T14:17:41.573Z"
+      "publishedAt": "2026-12-29T14:47:44.528Z"
     },
     {
       "id": "hn:51099528",
@@ -636,11 +636,28 @@
       "url": "https://news.ycombinator.com/item?id=51099528",
       "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
       "metric": {
-        "up": 141,
-        "comments": 76
+        "up": 143,
+        "comments": 77
       },
-      "heat": 0.136,
+      "heat": 0.134,
       "publishedAt": "2026-12-29T05:47:47.000Z"
+    },
+    {
+      "id": "hn:51104011",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "titleZh": "Google称Gemini模型核心代码遭窃取",
+      "why": "报道称攻击者非法获取了Gemini相关模型代码，引发对AI安全与数据泄露的担忧。",
+      "url": "https://news.ycombinator.com/item?id=51104011",
+      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "metric": {
+        "up": 144,
+        "comments": 72
+      },
+      "heat": 0.13,
+      "publishedAt": "2026-12-29T14:16:35.000Z"
     },
     {
       "id": "github:infiniflow/ragflow",
@@ -654,10 +671,10 @@
       "link": "",
       "metric": {
         "stars": 273,
-        "total": 96449
+        "total": 96463
       },
       "heat": 0.109,
-      "publishedAt": "2026-12-29T14:17:41.573Z"
+      "publishedAt": "2026-12-29T14:47:44.528Z"
     },
     {
       "id": "hn:51101734",
@@ -670,28 +687,11 @@
       "url": "https://news.ycombinator.com/item?id=51101734",
       "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
       "metric": {
-        "up": 57,
-        "comments": 86
+        "up": 58,
+        "comments": 88
       },
       "heat": 0.106,
       "publishedAt": "2026-12-29T10:41:16.000Z"
-    },
-    {
-      "id": "hn:51091536",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "titleZh": "Mistral AI 遭数据泄露，官方呼吁用户重置凭证",
-      "why": "Mistral AI 确认发生安全漏洞，提醒用户更新账户信息以保障安全。",
-      "url": "https://news.ycombinator.com/item?id=51091536",
-      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "metric": {
-        "up": 166,
-        "comments": 27
-      },
-      "heat": 0.102,
-      "publishedAt": "2026-12-28T18:06:20.000Z"
     }
   ],
   "homeCount": 5
