@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:17:42.864Z",
+  "updatedAt": "2026-12-29T05:47:44.403Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51086611",
       "link": "https://twitter.com/centendwiz/status/2137249654743941211",
       "metric": {
-        "up": 1930,
-        "comments": 562
+        "up": 1938,
+        "comments": 564
       },
       "heat": 1,
       "publishedAt": "2026-12-28T12:36:17.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2232,
-        "total": 128997
+        "total": 129031
       },
       "heat": 1,
-      "publishedAt": "2026-12-29T05:17:42.864Z"
+      "publishedAt": "2026-12-29T05:47:44.403Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1232,
-        "trend": 969
+        "likes": 1234,
+        "trend": 971
       },
       "heat": 1,
       "publishedAt": "2026-12-01T12:44:53.000Z"
@@ -81,10 +81,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 1195,
-        "trend": 942
+        "likes": 1206,
+        "trend": 951
       },
-      "heat": 0.972,
+      "heat": 0.979,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -99,10 +99,26 @@
       "link": "",
       "metric": {
         "stars": 1853,
-        "total": 22906
+        "total": 22934
       },
       "heat": 0.83,
-      "publishedAt": "2026-12-29T05:17:42.864Z"
+      "publishedAt": "2026-12-29T05:47:44.403Z"
+    },
+    {
+      "id": "v2ex:1268337",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "A/ 在其 claude desktop 中植入过木马模块: umber-finch.bin",
+      "titleZh": "Claude Desktop 的 Umber Finch 隐私争议始末",
+      "why": "网友热议 Claude 桌面端内置系统检测模块，质疑其过度采集用户设备数据。",
+      "url": "https://www.v2ex.com/t/1268337",
+      "link": "",
+      "metric": {
+        "comments": 42
+      },
+      "heat": 0.77,
+      "publishedAt": "2026-12-28T22:49:55.000Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -116,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1546,
-        "total": 28648
+        "total": 28689
       },
       "heat": 0.693,
-      "publishedAt": "2026-12-29T05:17:42.864Z"
+      "publishedAt": "2026-12-29T05:47:44.403Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -132,8 +148,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2301,
-        "trend": 659
+        "likes": 2302,
+        "trend": 660
       },
       "heat": 0.68,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -150,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 1492,
-        "total": 11295
+        "total": 11341
       },
       "heat": 0.668,
-      "publishedAt": "2026-12-29T05:17:42.864Z"
+      "publishedAt": "2026-12-29T05:47:44.403Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -166,10 +182,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12174,
-        "trend": 597
+        "likes": 12176,
+        "trend": 596
       },
-      "heat": 0.616,
+      "heat": 0.614,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -186,7 +202,7 @@
         "likes": 729,
         "trend": 585
       },
-      "heat": 0.604,
+      "heat": 0.602,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -200,44 +216,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 3085,
+        "likes": 3086,
         "trend": 567
       },
-      "heat": 0.585,
+      "heat": 0.584,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "v2ex:1268337",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "A/ 在其 claude desktop 中植入过木马模块: umber-finch.bin",
-      "titleZh": "Claude Desktop 的 Umber Finch 隐私争议始末",
-      "why": "网友热议 Claude 桌面端内置系统检测模块，质疑其过度采集用户设备数据。",
-      "url": "https://www.v2ex.com/t/1268337",
-      "link": "",
-      "metric": {
-        "comments": 39
-      },
-      "heat": 0.527,
-      "publishedAt": "2026-12-28T22:49:55.000Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "DeepSeek-V4.1-Flash-1214模型发布",
-      "why": "DeepSeek推出的多模态大模型，因其极高的人气和下载量在Hugging Face引发关注",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 5458,
-        "trend": 466
-      },
-      "heat": 0.481,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "github:opendatalab/mineru",
@@ -251,10 +234,27 @@
       "link": "",
       "metric": {
         "stars": 1071,
-        "total": 88556
+        "total": 88578
       },
       "heat": 0.48,
-      "publishedAt": "2026-12-29T05:17:42.864Z"
+      "publishedAt": "2026-12-29T05:47:44.403Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "DeepSeek-V4.1-Flash-1214模型发布",
+      "why": "DeepSeek推出的多模态大模型，因其极高的人气和下载量在Hugging Face引发关注",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 5459,
+        "trend": 464
+      },
+      "heat": 0.478,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hn:51093851",
@@ -267,10 +267,10 @@
       "url": "https://news.ycombinator.com/item?id=51093851",
       "link": "https://github.com/LayoutXML/Umber-Finch-check",
       "metric": {
-        "up": 822,
-        "comments": 292
+        "up": 837,
+        "comments": 297
       },
-      "heat": 0.46,
+      "heat": 0.467,
       "publishedAt": "2026-12-28T20:36:56.000Z"
     },
     {
@@ -303,7 +303,7 @@
         "likes": 535,
         "trend": 401
       },
-      "heat": 0.414,
+      "heat": 0.413,
       "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
@@ -317,8 +317,8 @@
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "link": "",
       "metric": {
-        "likes": 531,
-        "trend": 400
+        "likes": 532,
+        "trend": 401
       },
       "heat": 0.413,
       "publishedAt": "2026-12-24T06:30:25.000Z"
@@ -335,10 +335,10 @@
       "link": "",
       "metric": {
         "stars": 920,
-        "total": 2769
+        "total": 2784
       },
       "heat": 0.412,
-      "publishedAt": "2026-12-29T05:17:42.864Z"
+      "publishedAt": "2026-12-29T05:47:44.403Z"
     },
     {
       "id": "github:sergebulaev/linkedin-skills",
@@ -352,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 910,
-        "total": 9081
+        "total": 9100
       },
       "heat": 0.408,
-      "publishedAt": "2026-12-29T05:17:42.864Z"
+      "publishedAt": "2026-12-29T05:47:44.403Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -368,10 +368,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 607,
-        "trend": 388
+        "likes": 611,
+        "trend": 391
       },
-      "heat": 0.4,
+      "heat": 0.403,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -386,10 +386,10 @@
       "link": "",
       "metric": {
         "stars": 841,
-        "total": 4081
+        "total": 4138
       },
       "heat": 0.377,
-      "publishedAt": "2026-12-29T05:17:42.864Z"
+      "publishedAt": "2026-12-29T05:47:44.403Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -402,10 +402,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 17817,
-        "trend": 353
+        "likes": 17821,
+        "trend": 355
       },
-      "heat": 0.364,
+      "heat": 0.366,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -420,27 +420,10 @@
       "link": "",
       "metric": {
         "stars": 680,
-        "total": 8798
+        "total": 8808
       },
       "heat": 0.305,
-      "publishedAt": "2026-12-29T05:17:42.864Z"
-    },
-    {
-      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
-      "titleZh": "NVIDIA发布Nemotron-Labs-Cascade-3-30B-A3B模…",
-      "why": "NVIDIA推出的最新模型在Hugging Face上热度迅速攀升，引发社区关注。",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 1293,
-        "trend": 280
-      },
-      "heat": 0.289,
-      "publishedAt": "2026-12-18T05:31:50.000Z"
+      "publishedAt": "2026-12-29T05:47:44.403Z"
     },
     {
       "id": "hf:model:sand-ai/MAGI-2",
@@ -453,10 +436,10 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 313,
-        "trend": 276
+        "likes": 318,
+        "trend": 281
       },
-      "heat": 0.285,
+      "heat": 0.289,
       "publishedAt": "2026-12-20T10:55:29.000Z"
     },
     {
@@ -470,11 +453,28 @@
       "url": "https://news.ycombinator.com/item?id=51093131",
       "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "metric": {
-        "up": 408,
-        "comments": 215
+        "up": 428,
+        "comments": 226
       },
-      "heat": 0.274,
+      "heat": 0.287,
       "publishedAt": "2026-12-28T19:51:59.000Z"
+    },
+    {
+      "id": "hf:model:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B（text-generation）",
+      "titleZh": "NVIDIA发布Nemotron-Labs-Cascade-3-30B-A3B模…",
+      "why": "NVIDIA推出的最新模型在Hugging Face上热度迅速攀升，引发社区关注。",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 1292,
+        "trend": 279
+      },
+      "heat": 0.287,
+      "publishedAt": "2026-12-18T05:31:50.000Z"
     },
     {
       "id": "v2ex:1268315",
@@ -503,7 +503,7 @@
       "url": "https://news.ycombinator.com/item?id=51086663",
       "link": "https://somebodygpt.com/",
       "metric": {
-        "up": 385,
+        "up": 387,
         "comments": 176
       },
       "heat": 0.241,
@@ -521,9 +521,9 @@
       "link": "",
       "metric": {
         "likes": 1201,
-        "trend": 234
+        "trend": 232
       },
-      "heat": 0.241,
+      "heat": 0.239,
       "publishedAt": "2026-12-16T02:51:33.000Z"
     },
     {
@@ -538,10 +538,10 @@
       "link": "",
       "metric": {
         "stars": 532,
-        "total": 1823
+        "total": 1840
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-29T05:17:42.864Z"
+      "publishedAt": "2026-12-29T05:47:44.403Z"
     },
     {
       "id": "v2ex:1267981",
@@ -560,6 +560,23 @@
       "publishedAt": "2026-12-27T11:36:13.000Z"
     },
     {
+      "id": "hn:51097445",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Removing a fraud prevention test from Claude",
+      "titleZh": "Claude移除防欺诈测试机制",
+      "why": "网友讨论Claude在其客户端中移除特定防欺诈测试机制引发的争议。",
+      "url": "https://news.ycombinator.com/item?id=51097445",
+      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "metric": {
+        "up": 272,
+        "comments": 192
+      },
+      "heat": 0.214,
+      "publishedAt": "2026-12-29T01:18:53.000Z"
+    },
+    {
       "id": "hf:model:Zyphra/ZONOS3-Small",
       "src": "hf",
       "source": "Hugging Face",
@@ -575,23 +592,6 @@
       },
       "heat": 0.206,
       "publishedAt": "2026-12-17T10:29:15.000Z"
-    },
-    {
-      "id": "hn:51097445",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Removing a fraud prevention test from Claude",
-      "titleZh": "Claude移除防欺诈测试机制",
-      "why": "网友讨论Claude在其客户端中移除特定防欺诈测试机制引发的争议。",
-      "url": "https://news.ycombinator.com/item?id=51097445",
-      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "metric": {
-        "up": 228,
-        "comments": 172
-      },
-      "heat": 0.187,
-      "publishedAt": "2026-12-29T01:18:53.000Z"
     },
     {
       "id": "v2ex:1268285",
@@ -636,7 +636,7 @@
       "url": "https://news.ycombinator.com/item?id=51086720",
       "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
       "metric": {
-        "up": 202,
+        "up": 203,
         "comments": 45
       },
       "heat": 0.096,
@@ -659,20 +659,21 @@
       "publishedAt": "2026-12-27T11:57:01.000Z"
     },
     {
-      "id": "v2ex:1268279",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:51098769",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "6.3 Astra 的上下文窗口你们设置的的多大？会双倍计费吗？",
-      "titleZh": "关于Astra上下文窗口设置及计费讨论",
-      "why": "用户讨论Astra模型上下文窗口大小变化及潜在的双倍计费机制。",
-      "url": "https://www.v2ex.com/t/1268279",
-      "link": "",
+      "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+      "titleZh": "深度解析：所谓的“AI失控”事件多由提示词引导造成",
+      "why": "文章通过案例指出，许多被热议的AI失控表现实际上是用户刻意引导的结果。",
+      "url": "https://news.ycombinator.com/item?id=51098769",
+      "link": "https://emeraldbook.org/news/dec-2526-2/",
       "metric": {
-        "comments": 5
+        "up": 140,
+        "comments": 69
       },
-      "heat": 0.068,
-      "publishedAt": "2026-12-28T10:44:10.000Z"
+      "heat": 0.091,
+      "publishedAt": "2026-12-29T04:13:21.000Z"
     },
     {
       "id": "hn:51091536",
@@ -685,10 +686,10 @@
       "url": "https://news.ycombinator.com/item?id=51091536",
       "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
       "metric": {
-        "up": 154,
+        "up": 155,
         "comments": 26
       },
-      "heat": 0.067,
+      "heat": 0.068,
       "publishedAt": "2026-12-28T18:06:20.000Z"
     }
   ],
