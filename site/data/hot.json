@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:17:44.542Z",
+  "updatedAt": "2026-12-30T03:47:46.421Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 49
+      "count": 50
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51104148",
       "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "metric": {
-        "up": 913,
-        "comments": 408
+        "up": 917,
+        "comments": 411
       },
       "heat": 1,
       "publishedAt": "2026-12-29T14:26:54.000Z"
@@ -47,26 +47,10 @@
       "url": "https://www.v2ex.com/t/1268544",
       "link": "",
       "metric": {
-        "comments": 65
+        "comments": 70
       },
       "heat": 1,
       "publishedAt": "2026-12-29T09:09:25.000Z"
-    },
-    {
-      "id": "v2ex:1268337",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "A/ 在其 claude desktop 中植入过木马模块: umber-finch.bin",
-      "titleZh": "Claude Desktop 的 Umber Finch 隐私争议始末",
-      "why": "网友热议 Claude 桌面端内置系统检测模块，质疑其过度采集用户设备数据。",
-      "url": "https://www.v2ex.com/t/1268337",
-      "link": "",
-      "metric": {
-        "comments": 80
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-28T22:49:55.000Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -80,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2508,
-        "total": 30597
+        "total": 30637
       },
       "heat": 1,
-      "publishedAt": "2026-12-30T03:17:44.542Z"
+      "publishedAt": "2026-12-30T03:47:46.421Z"
     },
     {
       "id": "hf:paper:2612.44721",
@@ -103,6 +87,22 @@
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
+      "id": "v2ex:1268337",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "A/ 在其 claude desktop 中植入过木马模块: umber-finch.bin",
+      "titleZh": "Claude Desktop 的 Umber Finch 隐私争议始末",
+      "why": "网友热议 Claude 桌面端内置系统检测模块，质疑其过度采集用户设备数据。",
+      "url": "https://www.v2ex.com/t/1268337",
+      "link": "",
+      "metric": {
+        "comments": 80
+      },
+      "heat": 0.941,
+      "publishedAt": "2026-12-28T22:49:55.000Z"
+    },
+    {
       "id": "hn:51102198",
       "src": "hn",
       "source": "Hacker News",
@@ -113,10 +113,10 @@
       "url": "https://news.ycombinator.com/item?id=51102198",
       "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "metric": {
-        "up": 698,
-        "comments": 397
+        "up": 700,
+        "comments": 403
       },
-      "heat": 0.863,
+      "heat": 0.866,
       "publishedAt": "2026-12-29T11:37:46.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 2086,
-        "total": 13330
+        "total": 13399
       },
       "heat": 0.832,
-      "publishedAt": "2026-12-30T03:17:44.542Z"
+      "publishedAt": "2026-12-30T03:47:46.421Z"
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 1877,
-        "total": 5288
+        "total": 5324
       },
       "heat": 0.748,
-      "publishedAt": "2026-12-30T03:17:44.542Z"
+      "publishedAt": "2026-12-30T03:47:46.421Z"
     },
     {
       "id": "github:panniantong/agent-reach",
@@ -165,10 +165,10 @@
       "link": "",
       "metric": {
         "stars": 1676,
-        "total": 130455
+        "total": 130492
       },
       "heat": 0.668,
-      "publishedAt": "2026-12-30T03:17:44.542Z"
+      "publishedAt": "2026-12-30T03:47:46.421Z"
     },
     {
       "id": "hn:51101985",
@@ -181,10 +181,10 @@
       "url": "https://news.ycombinator.com/item?id=51101985",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "metric": {
-        "up": 629,
+        "up": 632,
         "comments": 254
       },
-      "heat": 0.658,
+      "heat": 0.656,
       "publishedAt": "2026-12-29T11:12:53.000Z"
     },
     {
@@ -198,10 +198,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 2041,
-        "trend": 1652
+        "likes": 2059,
+        "trend": 1668
       },
-      "heat": 0.626,
+      "heat": 0.632,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -215,10 +215,10 @@
       "url": "https://news.ycombinator.com/item?id=51098769",
       "link": "https://emeraldbook.org/news/dec-2526-2/",
       "metric": {
-        "up": 462,
+        "up": 463,
         "comments": 234
       },
-      "heat": 0.538,
+      "heat": 0.535,
       "publishedAt": "2026-12-29T04:13:21.000Z"
     },
     {
@@ -250,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 1197,
-        "total": 23940
+        "total": 23974
       },
       "heat": 0.477,
-      "publishedAt": "2026-12-30T03:17:44.542Z"
+      "publishedAt": "2026-12-30T03:47:46.421Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -267,10 +267,10 @@
       "link": "",
       "metric": {
         "stars": 1134,
-        "total": 361021
+        "total": 361061
       },
       "heat": 0.452,
-      "publishedAt": "2026-12-30T03:17:44.542Z"
+      "publishedAt": "2026-12-30T03:47:46.421Z"
     },
     {
       "id": "hn:51105330",
@@ -283,10 +283,10 @@
       "url": "https://news.ycombinator.com/item?id=51105330",
       "link": "https://github.com/simeronAI/marlin",
       "metric": {
-        "up": 463,
-        "comments": 118
+        "up": 471,
+        "comments": 121
       },
-      "heat": 0.404,
+      "heat": 0.41,
       "publishedAt": "2026-12-29T15:45:09.000Z"
     },
     {
@@ -300,11 +300,28 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1347,
-        "trend": 1021
+        "likes": 1348,
+        "trend": 1022
       },
       "heat": 0.387,
       "publishedAt": "2026-12-01T12:44:53.000Z"
+    },
+    {
+      "id": "hf:paper:2612.45409",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "titleZh": "YiMu：支持实时控制的交互式视频生成模型",
+      "why": "该模型通过多模态控制信号实现实时视频生成，可用于数字人交互与影视制作。",
+      "url": "https://huggingface.co/papers/2612.45409",
+      "link": "",
+      "metric": {
+        "up": 21,
+        "comments": 1
+      },
+      "heat": 0.318,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "v2ex:1268315",
@@ -319,7 +336,7 @@
       "metric": {
         "comments": 24
       },
-      "heat": 0.3,
+      "heat": 0.282,
       "publishedAt": "2026-12-28T14:29:46.000Z"
     },
     {
@@ -340,39 +357,6 @@
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
-      "id": "hf:paper:2612.45409",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-      "titleZh": "YiMu：支持实时控制的交互式视频生成模型",
-      "why": "该模型通过多模态控制信号实现实时视频生成，可用于数字人交互与影视制作。",
-      "url": "https://huggingface.co/papers/2612.45409",
-      "link": "",
-      "metric": {
-        "up": 17,
-        "comments": 1
-      },
-      "heat": 0.258,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1268502",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "快 2027 年了，大家现在都是怎么写代码的？",
-      "titleZh": "开发者探讨：全面使用 AI Agent 的辅助编程工作流",
-      "why": "用户分享了使用 ChatGPT、Claude 等工具构建的全流程 AI 自动化开发体验。",
-      "url": "https://www.v2ex.com/t/1268502",
-      "link": "",
-      "metric": {
-        "comments": 20
-      },
-      "heat": 0.25,
-      "publishedAt": "2026-12-29T07:03:41.000Z"
-    },
-    {
       "id": "hf:model:FermionResearch/Neutrino-2",
       "src": "hf",
       "source": "Hugging Face",
@@ -388,6 +372,22 @@
       },
       "heat": 0.247,
       "publishedAt": "2026-12-23T13:48:21.000Z"
+    },
+    {
+      "id": "v2ex:1268502",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "快 2027 年了，大家现在都是怎么写代码的？",
+      "titleZh": "开发者探讨：全面使用 AI Agent 的辅助编程工作流",
+      "why": "用户分享了使用 ChatGPT、Claude 等工具构建的全流程 AI 自动化开发体验。",
+      "url": "https://www.v2ex.com/t/1268502",
+      "link": "",
+      "metric": {
+        "comments": 20
+      },
+      "heat": 0.235,
+      "publishedAt": "2026-12-29T07:03:41.000Z"
     },
     {
       "id": "hf:paper:2612.44332",
@@ -417,7 +417,7 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2420,
+        "likes": 2423,
         "trend": 593
       },
       "heat": 0.225,
@@ -435,10 +435,10 @@
       "link": "",
       "metric": {
         "stars": 561,
-        "total": 133146
+        "total": 133158
       },
       "heat": 0.224,
-      "publishedAt": "2026-12-30T03:17:44.542Z"
+      "publishedAt": "2026-12-30T03:47:46.421Z"
     },
     {
       "id": "hn:51104266",
@@ -452,7 +452,7 @@
       "link": "https://kantiai.com/",
       "metric": {
         "up": 215,
-        "comments": 77
+        "comments": 78
       },
       "heat": 0.213,
       "publishedAt": "2026-12-29T14:34:56.000Z"
@@ -468,10 +468,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12323,
-        "trend": 560
+        "likes": 12326,
+        "trend": 562
       },
-      "heat": 0.212,
+      "heat": 0.213,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -509,6 +509,40 @@
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
+      "id": "hn:51108165",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: What is the end game of AI?",
+      "titleZh": "Hacker News热议：AI最终会取代人类所有工作吗？",
+      "why": "网友探讨AI模型能力不断提升后，人类劳动价值及未来生存状态的深度思考。",
+      "url": "https://news.ycombinator.com/item?id=51108165",
+      "link": "",
+      "metric": {
+        "up": 61,
+        "comments": 139
+      },
+      "heat": 0.195,
+      "publishedAt": "2026-12-29T18:59:30.000Z"
+    },
+    {
+      "id": "hn:51112813",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "ChatGPT is not your friend",
+      "titleZh": "深度反思：为什么说 ChatGPT 并非你的朋友",
+      "why": "文章探讨了 AI 作为商业产品对用户隐私与决策的影响，引发社区关于 AI 依赖的深入讨论。",
+      "url": "https://news.ycombinator.com/item?id=51112813",
+      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "metric": {
+        "up": 107,
+        "comments": 115
+      },
+      "heat": 0.194,
+      "publishedAt": "2026-12-30T01:09:28.000Z"
+    },
+    {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "src": "hf",
       "source": "Hugging Face",
@@ -520,27 +554,10 @@
       "link": "",
       "metric": {
         "likes": 3182,
-        "trend": 506
-      },
-      "heat": 0.192,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hn:51108165",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: What is the end game of AI?",
-      "titleZh": "Hacker News热议：AI最终会取代人类所有工作吗？",
-      "why": "网友探讨AI模型能力不断提升后，人类劳动价值及未来生存状态的深度思考。",
-      "url": "https://news.ycombinator.com/item?id=51108165",
-      "link": "",
-      "metric": {
-        "up": 59,
-        "comments": 136
+        "trend": 503
       },
       "heat": 0.191,
-      "publishedAt": "2026-12-29T18:59:30.000Z"
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hn:51099528",
@@ -556,7 +573,7 @@
         "up": 154,
         "comments": 81
       },
-      "heat": 0.183,
+      "heat": 0.182,
       "publishedAt": "2026-12-29T05:47:47.000Z"
     },
     {
@@ -573,7 +590,7 @@
         "up": 73,
         "comments": 116
       },
-      "heat": 0.176,
+      "heat": 0.175,
       "publishedAt": "2026-12-29T10:41:16.000Z"
     },
     {
@@ -590,7 +607,7 @@
         "up": 246,
         "comments": 27
       },
-      "heat": 0.174,
+      "heat": 0.173,
       "publishedAt": "2026-12-29T16:30:26.000Z"
     },
     {
@@ -604,42 +621,25 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 791,
-        "trend": 448
+        "likes": 794,
+        "trend": 449
       },
       "heat": 0.17,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
-      "id": "hn:51112813",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "ChatGPT is not your friend",
-      "titleZh": "深度反思：为什么说 ChatGPT 并非你的朋友",
-      "why": "文章探讨了 AI 作为商业产品对用户隐私与决策的影响，引发社区关于 AI 依赖的深入讨论。",
-      "url": "https://news.ycombinator.com/item?id=51112813",
-      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-      "metric": {
-        "up": 97,
-        "comments": 97
-      },
-      "heat": 0.168,
-      "publishedAt": "2026-12-30T01:09:28.000Z"
-    },
-    {
-      "id": "hf:paper:2612.44265",
+      "id": "hf:paper:2612.45408",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
-      "titleZh": "Gamma-Zero：人形机器人全身动作控制模型",
-      "why": "提出一种粗到细的世界行动模型，旨在解决人形机器人在复杂环境下的运动与操作协作难题。",
-      "url": "https://huggingface.co/papers/2612.44265",
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "titleZh": "GWM-Elysium-v1：面向实时全能交互的智能体世界模型",
+      "why": "该模型通过融合智能体规划与连续内容生成，旨在解决交互式场景中实时推理与视听连贯性的挑战。",
+      "url": "https://huggingface.co/papers/2612.45408",
       "link": "",
       "metric": {
         "up": 11,
-        "comments": 2
+        "comments": 1
       },
       "heat": 0.167,
       "publishedAt": "2026-12-27T19:00:00.000Z"
@@ -656,10 +656,27 @@
       "link": "",
       "metric": {
         "stars": 390,
-        "total": 277594
+        "total": 277607
       },
       "heat": 0.156,
-      "publishedAt": "2026-12-30T03:17:44.542Z"
+      "publishedAt": "2026-12-30T03:47:46.421Z"
+    },
+    {
+      "id": "hn:51104907",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+      "titleZh": "Claude 被指包含隐藏指纹识别机制 Glistening Summit",
+      "why": "网友通过分析发现 Claude 可能存在未公开的指纹追踪技术，引发社区关于隐私的讨论。",
+      "url": "https://news.ycombinator.com/item?id=51104907",
+      "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "metric": {
+        "up": 191,
+        "comments": 27
+      },
+      "heat": 0.141,
+      "publishedAt": "2026-12-29T15:18:47.000Z"
     },
     {
       "id": "v2ex:1268590",
@@ -674,25 +691,8 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.15,
-      "publishedAt": "2026-12-29T12:41:02.000Z"
-    },
-    {
-      "id": "hn:51104907",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
-      "titleZh": "Claude 被指包含隐藏指纹识别机制 Glistening Summit",
-      "why": "网友通过分析发现 Claude 可能存在未公开的指纹追踪技术，引发社区关于隐私的讨论。",
-      "url": "https://news.ycombinator.com/item?id=51104907",
-      "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-      "metric": {
-        "up": 190,
-        "comments": 27
-      },
       "heat": 0.141,
-      "publishedAt": "2026-12-29T15:18:47.000Z"
+      "publishedAt": "2026-12-29T12:41:02.000Z"
     }
   ],
   "homeCount": 5
