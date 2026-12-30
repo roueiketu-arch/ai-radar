@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T13:17:42.329Z",
+  "updatedAt": "2026-12-30T13:48:04.252Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 19
+      "count": 21
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51104148",
       "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "metric": {
-        "up": 970,
-        "comments": 427
+        "up": 974,
+        "comments": 431
       },
       "heat": 1,
       "publishedAt": "2026-12-29T14:26:54.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2631,
-        "total": 31738
+        "total": 31799
       },
       "heat": 1,
-      "publishedAt": "2026-12-30T13:17:42.329Z"
+      "publishedAt": "2026-12-30T13:48:04.252Z"
     },
     {
       "id": "hf:paper:2612.44245",
@@ -80,7 +80,7 @@
       "url": "https://huggingface.co/papers/2612.44245",
       "link": "",
       "metric": {
-        "up": 75,
+        "up": 76,
         "comments": 2
       },
       "heat": 1,
@@ -116,7 +116,7 @@
         "up": 66,
         "comments": 1
       },
-      "heat": 0.88,
+      "heat": 0.868,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 2252,
-        "total": 14340
+        "total": 14369
       },
       "heat": 0.856,
-      "publishedAt": "2026-12-30T13:17:42.329Z"
+      "publishedAt": "2026-12-30T13:48:04.252Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -148,27 +148,10 @@
       "link": "",
       "metric": {
         "stars": 2028,
-        "total": 31367
+        "total": 31403
       },
       "heat": 0.771,
-      "publishedAt": "2026-12-30T13:17:42.329Z"
-    },
-    {
-      "id": "hf:paper:2612.45409",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-      "titleZh": "YiMu：支持实时控制的交互式视频生成模型",
-      "why": "该模型通过多模态控制信号实现实时视频生成，可用于数字人交互与影视制作。",
-      "url": "https://huggingface.co/papers/2612.45409",
-      "link": "",
-      "metric": {
-        "up": 56,
-        "comments": 1
-      },
-      "heat": 0.747,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
+      "publishedAt": "2026-12-30T13:48:04.252Z"
     },
     {
       "id": "hn:51114459",
@@ -181,11 +164,28 @@
       "url": "https://news.ycombinator.com/item?id=51114459",
       "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "metric": {
-        "up": 742,
-        "comments": 298
+        "up": 791,
+        "comments": 307
       },
-      "heat": 0.734,
+      "heat": 0.765,
       "publishedAt": "2026-12-30T04:39:27.000Z"
+    },
+    {
+      "id": "hf:paper:2612.45409",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "titleZh": "YiMu：支持实时控制的交互式视频生成模型",
+      "why": "该模型通过多模态控制信号实现实时视频生成，可用于数字人交互与影视制作。",
+      "url": "https://huggingface.co/papers/2612.45409",
+      "link": "",
+      "metric": {
+        "up": 57,
+        "comments": 1
+      },
+      "heat": 0.75,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -198,10 +198,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 2523,
-        "trend": 2076
+        "likes": 2559,
+        "trend": 2109
       },
-      "heat": 0.692,
+      "heat": 0.694,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -216,10 +216,10 @@
       "link": "",
       "metric": {
         "stars": 1703,
-        "total": 361779
+        "total": 361824
       },
       "heat": 0.647,
-      "publishedAt": "2026-12-30T13:17:42.329Z"
+      "publishedAt": "2026-12-30T13:48:04.252Z"
     },
     {
       "id": "hn:51105330",
@@ -232,11 +232,27 @@
       "url": "https://news.ycombinator.com/item?id=51105330",
       "link": "https://github.com/simeronAI/marlin",
       "metric": {
-        "up": 551,
-        "comments": 138
+        "up": 560,
+        "comments": 140
       },
-      "heat": 0.453,
+      "heat": 0.458,
       "publishedAt": "2026-12-29T15:45:09.000Z"
+    },
+    {
+      "id": "v2ex:1268809",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT 额度大幅下降",
+      "titleZh": "ChatGPT Plus 用户反馈 API 或插件额度大幅缩减",
+      "why": "网友反映GPT的额度大幅下降，完成简单任务消耗迅速，引发对使用成本的讨论。",
+      "url": "https://www.v2ex.com/t/1268809",
+      "link": "",
+      "metric": {
+        "comments": 37
+      },
+      "heat": 0.44,
+      "publishedAt": "2026-12-30T07:46:38.000Z"
     },
     {
       "id": "hf:paper:2612.45443",
@@ -252,24 +268,8 @@
         "up": 32,
         "comments": 2
       },
-      "heat": 0.427,
+      "heat": 0.421,
       "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1268809",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT 额度大幅下降",
-      "titleZh": "ChatGPT Plus 用户反馈 API 或插件额度大幅缩减",
-      "why": "网友反映GPT的额度大幅下降，完成简单任务消耗迅速，引发对使用成本的讨论。",
-      "url": "https://www.v2ex.com/t/1268809",
-      "link": "",
-      "metric": {
-        "comments": 35
-      },
-      "heat": 0.417,
-      "publishedAt": "2026-12-30T07:46:38.000Z"
     },
     {
       "id": "github:pbakaus/impeccable",
@@ -283,10 +283,10 @@
       "link": "",
       "metric": {
         "stars": 1077,
-        "total": 133564
+        "total": 133584
       },
       "heat": 0.409,
-      "publishedAt": "2026-12-30T13:17:42.329Z"
+      "publishedAt": "2026-12-30T13:48:04.252Z"
     },
     {
       "id": "hn:51112813",
@@ -299,10 +299,10 @@
       "url": "https://news.ycombinator.com/item?id=51112813",
       "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
       "metric": {
-        "up": 228,
-        "comments": 255
+        "up": 229,
+        "comments": 256
       },
-      "heat": 0.405,
+      "heat": 0.404,
       "publishedAt": "2026-12-30T01:09:28.000Z"
     },
     {
@@ -319,7 +319,7 @@
         "up": 30,
         "comments": 1
       },
-      "heat": 0.4,
+      "heat": 0.395,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -334,10 +334,10 @@
       "link": "",
       "metric": {
         "stars": 1025,
-        "total": 89338
+        "total": 89355
       },
       "heat": 0.39,
-      "publishedAt": "2026-12-30T13:17:42.329Z"
+      "publishedAt": "2026-12-30T13:48:04.252Z"
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -351,10 +351,10 @@
       "link": "",
       "metric": {
         "stars": 978,
-        "total": 5709
+        "total": 5717
       },
       "heat": 0.372,
-      "publishedAt": "2026-12-30T13:17:42.329Z"
+      "publishedAt": "2026-12-30T13:48:04.252Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -367,10 +367,10 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1382,
-        "trend": 1046
+        "likes": 1384,
+        "trend": 1048
       },
-      "heat": 0.349,
+      "heat": 0.345,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -385,10 +385,10 @@
       "link": "",
       "metric": {
         "stars": 779,
-        "total": 277911
+        "total": 277920
       },
       "heat": 0.296,
-      "publishedAt": "2026-12-30T13:17:42.329Z"
+      "publishedAt": "2026-12-30T13:48:04.252Z"
     },
     {
       "id": "v2ex:1268315",
@@ -420,7 +420,7 @@
         "up": 21,
         "comments": 1
       },
-      "heat": 0.28,
+      "heat": 0.276,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -437,7 +437,7 @@
         "up": 20,
         "comments": 1
       },
-      "heat": 0.267,
+      "heat": 0.263,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -486,7 +486,7 @@
         "up": 19,
         "comments": 1
       },
-      "heat": 0.253,
+      "heat": 0.25,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -501,10 +501,10 @@
       "link": "",
       "metric": {
         "stars": 626,
-        "total": 97025
+        "total": 97032
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-30T13:17:42.329Z"
+      "publishedAt": "2026-12-30T13:48:04.252Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -517,10 +517,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1069,
-        "trend": 688
+        "likes": 1071,
+        "trend": 690
       },
-      "heat": 0.229,
+      "heat": 0.227,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -535,10 +535,10 @@
       "link": "",
       "metric": {
         "stars": 584,
-        "total": 345852
+        "total": 345867
       },
       "heat": 0.222,
-      "publishedAt": "2026-12-30T13:17:42.329Z"
+      "publishedAt": "2026-12-30T13:48:04.252Z"
     },
     {
       "id": "hn:51104266",
@@ -551,10 +551,10 @@
       "url": "https://news.ycombinator.com/item?id=51104266",
       "link": "https://kantiai.com/",
       "metric": {
-        "up": 236,
+        "up": 237,
         "comments": 80
       },
-      "heat": 0.217,
+      "heat": 0.216,
       "publishedAt": "2026-12-29T14:34:56.000Z"
     },
     {
@@ -571,7 +571,7 @@
         "up": 16,
         "comments": 3
       },
-      "heat": 0.213,
+      "heat": 0.211,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -586,7 +586,7 @@
       "link": "",
       "metric": {
         "up": 63,
-        "comments": 159
+        "comments": 160
       },
       "heat": 0.209,
       "publishedAt": "2026-12-29T18:59:30.000Z"
@@ -618,11 +618,28 @@
       "url": "https://news.ycombinator.com/item?id=51106023",
       "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
       "metric": {
-        "up": 282,
+        "up": 283,
         "comments": 38
       },
       "heat": 0.196,
       "publishedAt": "2026-12-29T16:30:26.000Z"
+    },
+    {
+      "id": "github:firecrawl/firecrawl",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "firecrawl/firecrawl：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "titleZh": "Firecrawl：为 AI Agent 提供网络数据基础设施",
+      "why": "该工具能将网页内容转化为大模型友好的格式，大幅提升 Agent 的联网处理能力。",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "link": "",
+      "metric": {
+        "stars": 504,
+        "total": 225887
+      },
+      "heat": 0.192,
+      "publishedAt": "2026-12-30T13:48:04.252Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -638,25 +655,8 @@
         "likes": 2459,
         "trend": 578
       },
-      "heat": 0.193,
+      "heat": 0.19,
       "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "github:firecrawl/firecrawl",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "firecrawl/firecrawl：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "titleZh": "Firecrawl：为 AI Agent 提供网络数据基础设施",
-      "why": "该工具能将网页内容转化为大模型友好的格式，大幅提升 Agent 的联网处理能力。",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "link": "",
-      "metric": {
-        "stars": 504,
-        "total": 225854
-      },
-      "heat": 0.192,
-      "publishedAt": "2026-12-30T13:17:42.329Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -669,10 +669,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12399,
-        "trend": 567
+        "likes": 12401,
+        "trend": 565
       },
-      "heat": 0.189,
+      "heat": 0.186,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -687,10 +687,10 @@
       "link": "",
       "metric": {
         "stars": 480,
-        "total": 2560
+        "total": 2572
       },
       "heat": 0.182,
-      "publishedAt": "2026-12-30T13:17:42.329Z"
+      "publishedAt": "2026-12-30T13:48:04.252Z"
     }
   ],
   "homeCount": 5
