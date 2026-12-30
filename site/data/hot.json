@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:17:44.686Z",
+  "updatedAt": "2026-12-30T08:47:50.243Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51104148",
       "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "metric": {
-        "up": 943,
-        "comments": 419
+        "up": 946,
+        "comments": 420
       },
       "heat": 1,
       "publishedAt": "2026-12-29T14:26:54.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1268544",
       "link": "",
       "metric": {
-        "comments": 81
+        "comments": 83
       },
       "heat": 1,
       "publishedAt": "2026-12-29T09:09:25.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2508,
-        "total": 30996
+        "total": 31028
       },
       "heat": 1,
-      "publishedAt": "2026-12-30T08:17:44.686Z"
+      "publishedAt": "2026-12-30T08:47:50.243Z"
     },
     {
       "id": "hf:paper:2612.44721",
@@ -97,11 +97,62 @@
       "url": "https://news.ycombinator.com/item?id=51102198",
       "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "metric": {
-        "up": 707,
+        "up": 708,
         "comments": 408
       },
-      "heat": 0.855,
+      "heat": 0.853,
       "publishedAt": "2026-12-29T11:37:46.000Z"
+    },
+    {
+      "id": "hf:paper:2612.44245",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "When Agents Can Rewrite Model Weights",
+      "titleZh": "研究发现：AI Agent可以直接修改模型权重",
+      "why": "研究探讨了智能体通过直接编辑模型权重来优化性能的可能性与局限性。",
+      "url": "https://huggingface.co/papers/2612.44245",
+      "link": "",
+      "metric": {
+        "up": 63,
+        "comments": 1
+      },
+      "heat": 0.851,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.45408",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "titleZh": "GWM-Elysium-v1：面向实时全能交互的智能体世界模型",
+      "why": "该模型通过融合智能体规划与连续内容生成，旨在解决交互式场景中实时推理与视听连贯性的挑战。",
+      "url": "https://huggingface.co/papers/2612.45408",
+      "link": "",
+      "metric": {
+        "up": 63,
+        "comments": 1
+      },
+      "heat": 0.851,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "id": "github:0x0funky/agent-sprite-forge",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "0x0funky/agent-sprite-forge：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "titleZh": "Agent-Sprite-Forge：利用AI Agent一键生成2D游戏素材",
+      "why": "开发者利用AI Agent能力，让用户通过简单的指令就能生成游戏角色、动作及地图。",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "link": "",
+      "metric": {
+        "stars": 2086,
+        "total": 13948
+      },
+      "heat": 0.832,
+      "publishedAt": "2026-12-30T08:47:50.243Z"
     },
     {
       "id": "v2ex:1268337",
@@ -116,59 +167,8 @@
       "metric": {
         "comments": 81
       },
-      "heat": 0.844,
+      "heat": 0.827,
       "publishedAt": "2026-12-28T22:49:55.000Z"
-    },
-    {
-      "id": "github:0x0funky/agent-sprite-forge",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "0x0funky/agent-sprite-forge：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "titleZh": "Agent-Sprite-Forge：利用AI Agent一键生成2D游戏素材",
-      "why": "开发者利用AI Agent能力，让用户通过简单的指令就能生成游戏角色、动作及地图。",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "link": "",
-      "metric": {
-        "stars": 2086,
-        "total": 13892
-      },
-      "heat": 0.832,
-      "publishedAt": "2026-12-30T08:17:44.686Z"
-    },
-    {
-      "id": "hf:paper:2612.45408",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-      "titleZh": "GWM-Elysium-v1：面向实时全能交互的智能体世界模型",
-      "why": "该模型通过融合智能体规划与连续内容生成，旨在解决交互式场景中实时推理与视听连贯性的挑战。",
-      "url": "https://huggingface.co/papers/2612.45408",
-      "link": "",
-      "metric": {
-        "up": 61,
-        "comments": 1
-      },
-      "heat": 0.824,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.44245",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "When Agents Can Rewrite Model Weights",
-      "titleZh": "研究发现：AI Agent可以直接修改模型权重",
-      "why": "研究探讨了智能体通过直接编辑模型权重来优化性能的可能性与局限性。",
-      "url": "https://huggingface.co/papers/2612.44245",
-      "link": "",
-      "metric": {
-        "up": 60,
-        "comments": 1
-      },
-      "heat": 0.811,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -182,10 +182,10 @@
       "link": "",
       "metric": {
         "stars": 1877,
-        "total": 5570
+        "total": 5595
       },
       "heat": 0.748,
-      "publishedAt": "2026-12-30T08:17:44.686Z"
+      "publishedAt": "2026-12-30T08:47:50.243Z"
     },
     {
       "id": "hf:paper:2612.45409",
@@ -216,10 +216,10 @@
       "link": "",
       "metric": {
         "stars": 1676,
-        "total": 130783
+        "total": 130815
       },
       "heat": 0.668,
-      "publishedAt": "2026-12-30T08:17:44.686Z"
+      "publishedAt": "2026-12-30T08:47:50.243Z"
     },
     {
       "id": "hn:51101985",
@@ -235,7 +235,7 @@
         "up": 645,
         "comments": 256
       },
-      "heat": 0.65,
+      "heat": 0.648,
       "publishedAt": "2026-12-29T11:12:53.000Z"
     },
     {
@@ -249,10 +249,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 2263,
-        "trend": 1851
+        "likes": 2286,
+        "trend": 1874
       },
-      "heat": 0.625,
+      "heat": 0.633,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -267,10 +267,10 @@
       "link": "",
       "metric": {
         "stars": 1197,
-        "total": 24216
+        "total": 24236
       },
       "heat": 0.477,
-      "publishedAt": "2026-12-30T08:17:44.686Z"
+      "publishedAt": "2026-12-30T08:47:50.243Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -284,10 +284,10 @@
       "link": "",
       "metric": {
         "stars": 1134,
-        "total": 361404
+        "total": 361437
       },
       "heat": 0.452,
-      "publishedAt": "2026-12-30T08:17:44.686Z"
+      "publishedAt": "2026-12-30T08:47:50.243Z"
     },
     {
       "id": "hf:paper:2612.45387",
@@ -317,10 +317,10 @@
       "url": "https://news.ycombinator.com/item?id=51105330",
       "link": "https://github.com/simeronAI/marlin",
       "metric": {
-        "up": 510,
+        "up": 515,
         "comments": 133
       },
-      "heat": 0.436,
+      "heat": 0.437,
       "publishedAt": "2026-12-29T15:45:09.000Z"
     },
     {
@@ -341,21 +341,21 @@
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
-      "id": "hf:model:zai-org/GLM-5.4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "zai-org/GLM-5.4（text-generation）",
-      "titleZh": "Hugging Face 热门模型：GLM-5.4",
-      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "link": "",
+      "id": "hn:51114459",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "titleZh": "用户反馈 Claude 3.5 Opus 拒绝执行任务，称涉及伦理争议",
+      "why": "有开发者发现模型因自身伦理判断拒绝修改项目代码，引发关于模型过度审查的讨论。",
+      "url": "https://news.ycombinator.com/item?id=51114459",
+      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "metric": {
-        "likes": 1364,
-        "trend": 1034
+        "up": 361,
+        "comments": 163
       },
-      "heat": 0.349,
-      "publishedAt": "2026-12-01T12:44:53.000Z"
+      "heat": 0.385,
+      "publishedAt": "2026-12-30T04:39:27.000Z"
     },
     {
       "id": "hn:51112813",
@@ -368,28 +368,28 @@
       "url": "https://news.ycombinator.com/item?id=51112813",
       "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
       "metric": {
-        "up": 190,
-        "comments": 204
+        "up": 204,
+        "comments": 217
       },
-      "heat": 0.336,
+      "heat": 0.357,
       "publishedAt": "2026-12-30T01:09:28.000Z"
     },
     {
-      "id": "hn:51114459",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "titleZh": "用户反馈 Claude 3.5 Opus 拒绝执行任务，称涉及伦理争议",
-      "why": "有开发者发现模型因自身伦理判断拒绝修改项目代码，引发关于模型过度审查的讨论。",
-      "url": "https://news.ycombinator.com/item?id=51114459",
-      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "id": "hf:model:zai-org/GLM-5.4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "zai-org/GLM-5.4（text-generation）",
+      "titleZh": "Hugging Face 热门模型：GLM-5.4",
+      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "link": "",
       "metric": {
-        "up": 303,
-        "comments": 147
+        "likes": 1366,
+        "trend": 1035
       },
-      "heat": 0.335,
-      "publishedAt": "2026-12-30T04:39:27.000Z"
+      "heat": 0.35,
+      "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
       "id": "hf:paper:2612.45348",
@@ -406,6 +406,23 @@
         "comments": 1
       },
       "heat": 0.284,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.45136",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+      "titleZh": "Code2Pref：利用视觉代码构建多模态偏好模型",
+      "why": "研究提出通过视觉代码优化多模态模型偏好数据的获取，提升评估与对齐质量。",
+      "url": "https://huggingface.co/papers/2612.45136",
+      "link": "",
+      "metric": {
+        "up": 20,
+        "comments": 1
+      },
+      "heat": 0.27,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -426,23 +443,6 @@
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
-      "id": "hf:paper:2612.45136",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
-      "titleZh": "Code2Pref：利用视觉代码构建多模态偏好模型",
-      "why": "研究提出通过视觉代码优化多模态模型偏好数据的获取，提升评估与对齐质量。",
-      "url": "https://huggingface.co/papers/2612.45136",
-      "link": "",
-      "metric": {
-        "up": 19,
-        "comments": 1
-      },
-      "heat": 0.257,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
       "id": "v2ex:1268315",
       "src": "v2ex",
       "source": "V2EX",
@@ -455,7 +455,7 @@
       "metric": {
         "comments": 24
       },
-      "heat": 0.25,
+      "heat": 0.245,
       "publishedAt": "2026-12-28T14:29:46.000Z"
     },
     {
@@ -487,10 +487,10 @@
       "link": "",
       "metric": {
         "stars": 561,
-        "total": 133342
+        "total": 133366
       },
       "heat": 0.224,
-      "publishedAt": "2026-12-30T08:17:44.686Z"
+      "publishedAt": "2026-12-30T08:47:50.243Z"
     },
     {
       "id": "hn:51104266",
@@ -503,7 +503,7 @@
       "url": "https://news.ycombinator.com/item?id=51104266",
       "link": "https://kantiai.com/",
       "metric": {
-        "up": 224,
+        "up": 225,
         "comments": 79
       },
       "heat": 0.214,
@@ -521,7 +521,7 @@
       "link": "",
       "metric": {
         "up": 61,
-        "comments": 151
+        "comments": 152
       },
       "heat": 0.204,
       "publishedAt": "2026-12-29T18:59:30.000Z"
@@ -554,10 +554,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2435,
-        "trend": 585
+        "likes": 2436,
+        "trend": 582
       },
-      "heat": 0.198,
+      "heat": 0.197,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -571,10 +571,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12364,
-        "trend": 572
+        "likes": 12366,
+        "trend": 569
       },
-      "heat": 0.193,
+      "heat": 0.192,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -588,10 +588,10 @@
       "url": "https://news.ycombinator.com/item?id=51106023",
       "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
       "metric": {
-        "up": 266,
+        "up": 268,
         "comments": 33
       },
-      "heat": 0.186,
+      "heat": 0.187,
       "publishedAt": "2026-12-29T16:30:26.000Z"
     },
     {
@@ -624,24 +624,25 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.167,
+      "heat": 0.163,
       "publishedAt": "2026-12-30T02:12:57.000Z"
     },
     {
-      "id": "v2ex:1268643",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:51113632",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "Google Gemimi 代码被盗",
-      "titleZh": "Google Gemini 代码被泄露讨论",
-      "why": "针对近期Gemini部分代码遭泄露及安全性引发网友质疑。",
-      "url": "https://www.v2ex.com/t/1268643",
-      "link": "",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "titleZh": "Spotify 上的 AI 音乐热度大减",
+      "why": "数据显示头部 AI 生成音乐人的听众数量在半年内下滑了 68%。",
+      "url": "https://news.ycombinator.com/item?id=51113632",
+      "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
       "metric": {
-        "comments": 15
+        "up": 90,
+        "comments": 99
       },
-      "heat": 0.156,
-      "publishedAt": "2026-12-30T01:01:40.000Z"
+      "heat": 0.161,
+      "publishedAt": "2026-12-30T02:47:06.000Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -655,27 +656,26 @@
       "link": "",
       "metric": {
         "stars": 390,
-        "total": 277763
+        "total": 277772
       },
       "heat": 0.156,
-      "publishedAt": "2026-12-30T08:17:44.686Z"
+      "publishedAt": "2026-12-30T08:47:50.243Z"
     },
     {
-      "id": "hn:51113632",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1268809",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "titleZh": "Spotify 上的 AI 音乐热度大减",
-      "why": "数据显示头部 AI 生成音乐人的听众数量在半年内下滑了 68%。",
-      "url": "https://news.ycombinator.com/item?id=51113632",
-      "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "title": "GPT 额度大幅下降",
+      "titleZh": "ChatGPT Plus 用户反馈 API 或插件额度大幅缩减",
+      "why": "网友反映GPT的额度大幅下降，完成简单任务消耗迅速，引发对使用成本的讨论。",
+      "url": "https://www.v2ex.com/t/1268809",
+      "link": "",
       "metric": {
-        "up": 86,
-        "comments": 91
+        "comments": 15
       },
-      "heat": 0.15,
-      "publishedAt": "2026-12-30T02:47:06.000Z"
+      "heat": 0.153,
+      "publishedAt": "2026-12-30T07:46:38.000Z"
     },
     {
       "id": "v2ex:1268653",
@@ -688,9 +688,9 @@
       "url": "https://www.v2ex.com/t/1268653",
       "link": "",
       "metric": {
-        "comments": 14
+        "comments": 15
       },
-      "heat": 0.146,
+      "heat": 0.153,
       "publishedAt": "2026-12-30T01:33:49.000Z"
     }
   ],
