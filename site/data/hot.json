@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T06:47:41.490Z",
+  "updatedAt": "2026-12-30T07:17:43.771Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 24
+      "count": 23
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 56
+      "count": 57
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=51104148",
       "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "metric": {
-        "up": 933,
+        "up": 934,
         "comments": 413
       },
       "heat": 1,
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1268544",
       "link": "",
       "metric": {
-        "comments": 73
+        "comments": 78
       },
       "heat": 1,
       "publishedAt": "2026-12-29T09:09:25.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2508,
-        "total": 30851
+        "total": 30888
       },
       "heat": 1,
-      "publishedAt": "2026-12-30T06:47:41.490Z"
+      "publishedAt": "2026-12-30T07:17:43.771Z"
     },
     {
       "id": "hf:paper:2612.44721",
@@ -99,7 +99,7 @@
       "metric": {
         "comments": 81
       },
-      "heat": 0.92,
+      "heat": 0.871,
       "publishedAt": "2026-12-28T22:49:55.000Z"
     },
     {
@@ -114,9 +114,9 @@
       "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "metric": {
         "up": 704,
-        "comments": 406
+        "comments": 407
       },
-      "heat": 0.862,
+      "heat": 0.863,
       "publishedAt": "2026-12-29T11:37:46.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 2086,
-        "total": 13691
+        "total": 13752
       },
       "heat": 0.832,
-      "publishedAt": "2026-12-30T06:47:41.490Z"
+      "publishedAt": "2026-12-30T07:17:43.771Z"
     },
     {
       "id": "hf:paper:2612.45408",
@@ -147,10 +147,10 @@
       "url": "https://huggingface.co/papers/2612.45408",
       "link": "",
       "metric": {
-        "up": 57,
+        "up": 59,
         "comments": 1
       },
-      "heat": 0.77,
+      "heat": 0.797,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -165,10 +165,10 @@
       "link": "",
       "metric": {
         "stars": 1877,
-        "total": 5466
+        "total": 5499
       },
       "heat": 0.748,
-      "publishedAt": "2026-12-30T06:47:41.490Z"
+      "publishedAt": "2026-12-30T07:17:43.771Z"
     },
     {
       "id": "github:panniantong/agent-reach",
@@ -182,27 +182,10 @@
       "link": "",
       "metric": {
         "stars": 1676,
-        "total": 130687
+        "total": 130715
       },
       "heat": 0.668,
-      "publishedAt": "2026-12-30T06:47:41.490Z"
-    },
-    {
-      "id": "hn:51101985",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "titleZh": "Anthropic下架自动扫描本地设备的Claude功能",
-      "why": "用户对该功能的隐私安全性表示担忧，Anthropic在舆论压力下迅速做出了移除调整。",
-      "url": "https://news.ycombinator.com/item?id=51101985",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "metric": {
-        "up": 642,
-        "comments": 254
-      },
-      "heat": 0.654,
-      "publishedAt": "2026-12-29T11:12:53.000Z"
+      "publishedAt": "2026-12-30T07:17:43.771Z"
     },
     {
       "id": "hf:paper:2612.44245",
@@ -215,28 +198,11 @@
       "url": "https://huggingface.co/papers/2612.44245",
       "link": "",
       "metric": {
-        "up": 46,
+        "up": 49,
         "comments": 1
       },
-      "heat": 0.622,
+      "heat": 0.662,
       "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:TelegramMessenger/TinyASR",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "TelegramMessenger/TinyASR（automatic-speech-recognition）",
-      "titleZh": "Telegram开源轻量级语音识别模型TinyASR",
-      "why": "Telegram发布的轻量化自动语音识别模型，在Hugging Face上获得社区关注。",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-      "link": "",
-      "metric": {
-        "likes": 2184,
-        "trend": 1784
-      },
-      "heat": 0.603,
-      "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
       "id": "hf:paper:2612.45409",
@@ -249,11 +215,45 @@
       "url": "https://huggingface.co/papers/2612.45409",
       "link": "",
       "metric": {
-        "up": 43,
+        "up": 49,
         "comments": 1
       },
-      "heat": 0.581,
+      "heat": 0.662,
       "publishedAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51101985",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "titleZh": "Anthropic下架自动扫描本地设备的Claude功能",
+      "why": "用户对该功能的隐私安全性表示担忧，Anthropic在舆论压力下迅速做出了移除调整。",
+      "url": "https://news.ycombinator.com/item?id=51101985",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "metric": {
+        "up": 644,
+        "comments": 256
+      },
+      "heat": 0.657,
+      "publishedAt": "2026-12-29T11:12:53.000Z"
+    },
+    {
+      "id": "hf:model:TelegramMessenger/TinyASR",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "TelegramMessenger/TinyASR（automatic-speech-recognition）",
+      "titleZh": "Telegram开源轻量级语音识别模型TinyASR",
+      "why": "Telegram发布的轻量化自动语音识别模型，在Hugging Face上获得社区关注。",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "link": "",
+      "metric": {
+        "likes": 2206,
+        "trend": 1805
+      },
+      "heat": 0.61,
+      "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -267,10 +267,10 @@
       "link": "",
       "metric": {
         "stars": 1197,
-        "total": 24119
+        "total": 24152
       },
       "heat": 0.477,
-      "publishedAt": "2026-12-30T06:47:41.490Z"
+      "publishedAt": "2026-12-30T07:17:43.771Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -284,10 +284,10 @@
       "link": "",
       "metric": {
         "stars": 1134,
-        "total": 361282
+        "total": 361318
       },
       "heat": 0.452,
-      "publishedAt": "2026-12-30T06:47:41.490Z"
+      "publishedAt": "2026-12-30T07:17:43.771Z"
     },
     {
       "id": "hf:paper:2612.45387",
@@ -317,10 +317,10 @@
       "url": "https://news.ycombinator.com/item?id=51105330",
       "link": "https://github.com/simeronAI/marlin",
       "metric": {
-        "up": 497,
+        "up": 502,
         "comments": 126
       },
-      "heat": 0.426,
+      "heat": 0.428,
       "publishedAt": "2026-12-29T15:45:09.000Z"
     },
     {
@@ -351,7 +351,7 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1357,
+        "likes": 1358,
         "trend": 1030
       },
       "heat": 0.348,
@@ -368,11 +368,28 @@
       "url": "https://news.ycombinator.com/item?id=51112813",
       "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
       "metric": {
-        "up": 166,
-        "comments": 180
+        "up": 172,
+        "comments": 184
       },
-      "heat": 0.299,
+      "heat": 0.307,
       "publishedAt": "2026-12-30T01:09:28.000Z"
+    },
+    {
+      "id": "hf:paper:2612.45348",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+      "titleZh": "CodeWorld-Bench：代码生成视频效果评测基准",
+      "why": "该基准测试全面评估从场景构建到视频合成的代码生成模型能力。",
+      "url": "https://huggingface.co/papers/2612.45348",
+      "link": "",
+      "metric": {
+        "up": 21,
+        "comments": 1
+      },
+      "heat": 0.284,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "v2ex:1268315",
@@ -387,25 +404,8 @@
       "metric": {
         "comments": 24
       },
-      "heat": 0.273,
+      "heat": 0.258,
       "publishedAt": "2026-12-28T14:29:46.000Z"
-    },
-    {
-      "id": "hf:paper:2612.45348",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
-      "titleZh": "CodeWorld-Bench：代码生成视频效果评测基准",
-      "why": "该基准测试全面评估从场景构建到视频合成的代码生成模型能力。",
-      "url": "https://huggingface.co/papers/2612.45348",
-      "link": "",
-      "metric": {
-        "up": 20,
-        "comments": 1
-      },
-      "heat": 0.27,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.45136",
@@ -425,22 +425,6 @@
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
-      "id": "v2ex:1268502",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "快 2027 年了，大家现在都是怎么写代码的？",
-      "titleZh": "开发者探讨：全面使用 AI Agent 的辅助编程工作流",
-      "why": "用户分享了使用 ChatGPT、Claude 等工具构建的全流程 AI 自动化开发体验。",
-      "url": "https://www.v2ex.com/t/1268502",
-      "link": "",
-      "metric": {
-        "comments": 20
-      },
-      "heat": 0.227,
-      "publishedAt": "2026-12-29T07:03:41.000Z"
-    },
-    {
       "id": "github:pbakaus/impeccable",
       "src": "github",
       "source": "GitHub 趋势",
@@ -452,10 +436,10 @@
       "link": "",
       "metric": {
         "stars": 561,
-        "total": 133269
+        "total": 133290
       },
       "heat": 0.224,
-      "publishedAt": "2026-12-30T06:47:41.490Z"
+      "publishedAt": "2026-12-30T07:17:43.771Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -468,28 +452,11 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1038,
-        "trend": 662
+        "likes": 1039,
+        "trend": 663
       },
       "heat": 0.224,
       "publishedAt": "2026-12-23T13:48:21.000Z"
-    },
-    {
-      "id": "hn:51104266",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "titleZh": "Kanti TTS：仅254KB的开源超轻量级语音合成模型",
-      "why": "因其极小的体积和仅依赖CPU运行的特性，在低功耗设备上表现出色。",
-      "url": "https://news.ycombinator.com/item?id=51104266",
-      "link": "https://kantiai.com/",
-      "metric": {
-        "up": 217,
-        "comments": 79
-      },
-      "heat": 0.213,
-      "publishedAt": "2026-12-29T14:34:56.000Z"
     },
     {
       "id": "hf:paper:2612.47147",
@@ -502,11 +469,61 @@
       "url": "https://huggingface.co/papers/2612.47147",
       "link": "",
       "metric": {
-        "up": 15,
+        "up": 16,
         "comments": 1
       },
-      "heat": 0.203,
+      "heat": 0.216,
       "publishedAt": "2026-12-28T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51104266",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "titleZh": "Kanti TTS：仅254KB的开源超轻量级语音合成模型",
+      "why": "因其极小的体积和仅依赖CPU运行的特性，在低功耗设备上表现出色。",
+      "url": "https://news.ycombinator.com/item?id=51104266",
+      "link": "https://kantiai.com/",
+      "metric": {
+        "up": 221,
+        "comments": 79
+      },
+      "heat": 0.215,
+      "publishedAt": "2026-12-29T14:34:56.000Z"
+    },
+    {
+      "id": "v2ex:1268502",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "快 2027 年了，大家现在都是怎么写代码的？",
+      "titleZh": "开发者探讨：全面使用 AI Agent 的辅助编程工作流",
+      "why": "用户分享了使用 ChatGPT、Claude 等工具构建的全流程 AI 自动化开发体验。",
+      "url": "https://www.v2ex.com/t/1268502",
+      "link": "",
+      "metric": {
+        "comments": 20
+      },
+      "heat": 0.215,
+      "publishedAt": "2026-12-29T07:03:41.000Z"
+    },
+    {
+      "id": "hn:51108165",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: What is the end game of AI?",
+      "titleZh": "Hacker News热议：AI最终会取代人类所有工作吗？",
+      "why": "网友探讨AI模型能力不断提升后，人类劳动价值及未来生存状态的深度思考。",
+      "url": "https://news.ycombinator.com/item?id=51108165",
+      "link": "",
+      "metric": {
+        "up": 61,
+        "comments": 148
+      },
+      "heat": 0.203,
+      "publishedAt": "2026-12-29T18:59:30.000Z"
     },
     {
       "id": "hf:paper:2612.44332",
@@ -526,21 +543,21 @@
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
-      "id": "hn:51108165",
+      "id": "hn:51114459",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Ask HN: What is the end game of AI?",
-      "titleZh": "Hacker News热议：AI最终会取代人类所有工作吗？",
-      "why": "网友探讨AI模型能力不断提升后，人类劳动价值及未来生存状态的深度思考。",
-      "url": "https://news.ycombinator.com/item?id=51108165",
-      "link": "",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "titleZh": "用户反馈 Claude 3.5 Opus 拒绝执行任务，称涉及伦理争议",
+      "why": "有开发者发现模型因自身伦理判断拒绝修改项目代码，引发关于模型过度审查的讨论。",
+      "url": "https://news.ycombinator.com/item?id=51114459",
+      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "metric": {
-        "up": 61,
-        "comments": 146
+        "up": 189,
+        "comments": 81
       },
-      "heat": 0.201,
-      "publishedAt": "2026-12-29T18:59:30.000Z"
+      "heat": 0.199,
+      "publishedAt": "2026-12-30T04:39:27.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -554,9 +571,9 @@
       "link": "",
       "metric": {
         "likes": 2431,
-        "trend": 586
+        "trend": 584
       },
-      "heat": 0.198,
+      "heat": 0.197,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -570,10 +587,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12349,
-        "trend": 566
+        "likes": 12354,
+        "trend": 569
       },
-      "heat": 0.191,
+      "heat": 0.192,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -587,10 +604,10 @@
       "url": "https://news.ycombinator.com/item?id=51106023",
       "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
       "metric": {
-        "up": 258,
-        "comments": 32
+        "up": 261,
+        "comments": 33
       },
-      "heat": 0.183,
+      "heat": 0.186,
       "publishedAt": "2026-12-29T16:30:26.000Z"
     },
     {
@@ -607,7 +624,7 @@
         "up": 75,
         "comments": 116
       },
-      "heat": 0.175,
+      "heat": 0.174,
       "publishedAt": "2026-12-29T10:41:16.000Z"
     },
     {
@@ -623,7 +640,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.17,
+      "heat": 0.161,
       "publishedAt": "2026-12-30T02:12:57.000Z"
     },
     {
@@ -639,24 +656,8 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.17,
+      "heat": 0.161,
       "publishedAt": "2026-12-30T01:01:40.000Z"
-    },
-    {
-      "id": "v2ex:1268590",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "claude 被封后，我怎么应对戒断反应的",
-      "titleZh": "Claude 账号被封后的替代工具使用心得",
-      "why": "分享了 Claude 账号受限后尝试 ChatGPT、MiniMax 等模型的对比体验。",
-      "url": "https://www.v2ex.com/t/1268590",
-      "link": "",
-      "metric": {
-        "comments": 14
-      },
-      "heat": 0.159,
-      "publishedAt": "2026-12-29T12:41:02.000Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -670,10 +671,10 @@
       "link": "",
       "metric": {
         "stars": 390,
-        "total": 277708
+        "total": 277723
       },
       "heat": 0.156,
-      "publishedAt": "2026-12-30T06:47:41.490Z"
+      "publishedAt": "2026-12-30T07:17:43.771Z"
     },
     {
       "id": "v2ex:1268653",
@@ -686,9 +687,9 @@
       "url": "https://www.v2ex.com/t/1268653",
       "link": "",
       "metric": {
-        "comments": 13
+        "comments": 14
       },
-      "heat": 0.148,
+      "heat": 0.151,
       "publishedAt": "2026-12-30T01:33:49.000Z"
     }
   ],
