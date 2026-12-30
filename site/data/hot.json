@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T04:17:48.830Z",
+  "updatedAt": "2026-12-30T04:47:45.269Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 52
+      "count": 53
     }
   },
   "items": [
@@ -31,7 +31,7 @@
       "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "metric": {
         "up": 922,
-        "comments": 412
+        "comments": 413
       },
       "heat": 1,
       "publishedAt": "2026-12-29T14:26:54.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1268544",
       "link": "",
       "metric": {
-        "comments": 70
+        "comments": 71
       },
       "heat": 1,
       "publishedAt": "2026-12-29T09:09:25.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2508,
-        "total": 30679
+        "total": 30719
       },
       "heat": 1,
-      "publishedAt": "2026-12-30T04:17:48.830Z"
+      "publishedAt": "2026-12-30T04:47:45.269Z"
     },
     {
       "id": "hf:paper:2612.44721",
@@ -80,7 +80,7 @@
       "url": "https://huggingface.co/papers/2612.44721",
       "link": "",
       "metric": {
-        "up": 66,
+        "up": 67,
         "comments": 1
       },
       "heat": 1,
@@ -97,9 +97,9 @@
       "url": "https://www.v2ex.com/t/1268337",
       "link": "",
       "metric": {
-        "comments": 80
+        "comments": 81
       },
-      "heat": 0.941,
+      "heat": 0.942,
       "publishedAt": "2026-12-28T22:49:55.000Z"
     },
     {
@@ -113,10 +113,10 @@
       "url": "https://news.ycombinator.com/item?id=51102198",
       "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "metric": {
-        "up": 701,
-        "comments": 404
+        "up": 702,
+        "comments": 405
       },
-      "heat": 0.864,
+      "heat": 0.865,
       "publishedAt": "2026-12-29T11:37:46.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 2086,
-        "total": 13452
+        "total": 13482
       },
       "heat": 0.832,
-      "publishedAt": "2026-12-30T04:17:48.830Z"
+      "publishedAt": "2026-12-30T04:47:45.269Z"
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 1877,
-        "total": 5347
+        "total": 5359
       },
       "heat": 0.748,
-      "publishedAt": "2026-12-30T04:17:48.830Z"
+      "publishedAt": "2026-12-30T04:47:45.269Z"
     },
     {
       "id": "github:panniantong/agent-reach",
@@ -165,10 +165,10 @@
       "link": "",
       "metric": {
         "stars": 1676,
-        "total": 130519
+        "total": 130542
       },
       "heat": 0.668,
-      "publishedAt": "2026-12-30T04:17:48.830Z"
+      "publishedAt": "2026-12-30T04:47:45.269Z"
     },
     {
       "id": "hn:51101985",
@@ -181,10 +181,10 @@
       "url": "https://news.ycombinator.com/item?id=51101985",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "metric": {
-        "up": 638,
+        "up": 640,
         "comments": 254
       },
-      "heat": 0.656,
+      "heat": 0.657,
       "publishedAt": "2026-12-29T11:12:53.000Z"
     },
     {
@@ -198,10 +198,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 2068,
-        "trend": 1678
+        "likes": 2087,
+        "trend": 1694
       },
-      "heat": 0.636,
+      "heat": 0.632,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -218,7 +218,7 @@
         "up": 33,
         "comments": 2
       },
-      "heat": 0.5,
+      "heat": 0.493,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -233,10 +233,27 @@
       "link": "",
       "metric": {
         "stars": 1197,
-        "total": 23995
+        "total": 24015
       },
       "heat": 0.477,
-      "publishedAt": "2026-12-30T04:17:48.830Z"
+      "publishedAt": "2026-12-30T04:47:45.269Z"
+    },
+    {
+      "id": "hf:paper:2612.45408",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "titleZh": "GWM-Elysium-v1：面向实时全能交互的智能体世界模型",
+      "why": "该模型通过融合智能体规划与连续内容生成，旨在解决交互式场景中实时推理与视听连贯性的挑战。",
+      "url": "https://huggingface.co/papers/2612.45408",
+      "link": "",
+      "metric": {
+        "up": 31,
+        "comments": 1
+      },
+      "heat": 0.463,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -250,10 +267,10 @@
       "link": "",
       "metric": {
         "stars": 1134,
-        "total": 361103
+        "total": 361127
       },
       "heat": 0.452,
-      "publishedAt": "2026-12-30T04:17:48.830Z"
+      "publishedAt": "2026-12-30T04:47:45.269Z"
     },
     {
       "id": "hn:51105330",
@@ -266,27 +283,27 @@
       "url": "https://news.ycombinator.com/item?id=51105330",
       "link": "https://github.com/simeronAI/marlin",
       "metric": {
-        "up": 477,
+        "up": 482,
         "comments": 123
       },
-      "heat": 0.414,
+      "heat": 0.416,
       "publishedAt": "2026-12-29T15:45:09.000Z"
     },
     {
-      "id": "hf:paper:2612.45408",
+      "id": "hf:paper:2612.45409",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-      "titleZh": "GWM-Elysium-v1：面向实时全能交互的智能体世界模型",
-      "why": "该模型通过融合智能体规划与连续内容生成，旨在解决交互式场景中实时推理与视听连贯性的挑战。",
-      "url": "https://huggingface.co/papers/2612.45408",
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "titleZh": "YiMu：支持实时控制的交互式视频生成模型",
+      "why": "该模型通过多模态控制信号实现实时视频生成，可用于数字人交互与影视制作。",
+      "url": "https://huggingface.co/papers/2612.45409",
       "link": "",
       "metric": {
-        "up": 26,
+        "up": 27,
         "comments": 1
       },
-      "heat": 0.394,
+      "heat": 0.403,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -300,28 +317,11 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1348,
-        "trend": 1022
+        "likes": 1351,
+        "trend": 1025
       },
-      "heat": 0.387,
+      "heat": 0.382,
       "publishedAt": "2026-12-01T12:44:53.000Z"
-    },
-    {
-      "id": "hf:paper:2612.45409",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-      "titleZh": "YiMu：支持实时控制的交互式视频生成模型",
-      "why": "该模型通过多模态控制信号实现实时视频生成，可用于数字人交互与影视制作。",
-      "url": "https://huggingface.co/papers/2612.45409",
-      "link": "",
-      "metric": {
-        "up": 23,
-        "comments": 1
-      },
-      "heat": 0.348,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "v2ex:1268315",
@@ -336,7 +336,7 @@
       "metric": {
         "comments": 24
       },
-      "heat": 0.282,
+      "heat": 0.279,
       "publishedAt": "2026-12-28T14:29:46.000Z"
     },
     {
@@ -353,8 +353,25 @@
         "up": 18,
         "comments": 1
       },
-      "heat": 0.273,
+      "heat": 0.269,
       "publishedAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51112813",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "ChatGPT is not your friend",
+      "titleZh": "深度反思：为什么说 ChatGPT 并非你的朋友",
+      "why": "文章探讨了 AI 作为商业产品对用户隐私与决策的影响，引发社区关于 AI 依赖的深入讨论。",
+      "url": "https://news.ycombinator.com/item?id=51112813",
+      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "metric": {
+        "up": 135,
+        "comments": 146
+      },
+      "heat": 0.244,
+      "publishedAt": "2026-12-30T01:09:28.000Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -367,11 +384,28 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1026,
-        "trend": 653
+        "likes": 1030,
+        "trend": 655
       },
-      "heat": 0.247,
+      "heat": 0.244,
       "publishedAt": "2026-12-23T13:48:21.000Z"
+    },
+    {
+      "id": "hf:paper:2612.44245",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "When Agents Can Rewrite Model Weights",
+      "titleZh": "研究发现：AI Agent可以直接修改模型权重",
+      "why": "研究探讨了智能体通过直接编辑模型权重来优化性能的可能性与局限性。",
+      "url": "https://huggingface.co/papers/2612.44245",
+      "link": "",
+      "metric": {
+        "up": 16,
+        "comments": 1
+      },
+      "heat": 0.239,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "v2ex:1268502",
@@ -386,25 +420,42 @@
       "metric": {
         "comments": 20
       },
-      "heat": 0.235,
+      "heat": 0.233,
       "publishedAt": "2026-12-29T07:03:41.000Z"
     },
     {
-      "id": "hn:51112813",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "ChatGPT is not your friend",
-      "titleZh": "深度反思：为什么说 ChatGPT 并非你的朋友",
-      "why": "文章探讨了 AI 作为商业产品对用户隐私与决策的影响，引发社区关于 AI 依赖的深入讨论。",
-      "url": "https://news.ycombinator.com/item?id=51112813",
-      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "id": "github:pbakaus/impeccable",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "pbakaus/impeccable：The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "titleZh": "Impeccable：AI 代码审查与润色框架",
+      "why": "为 AI 编码代理提供设计词汇表，帮助开发者优化 AI 生成的代码质量并减少冗余。",
+      "url": "https://github.com/pbakaus/impeccable",
+      "link": "",
       "metric": {
-        "up": 126,
-        "comments": 135
+        "stars": 561,
+        "total": 133192
       },
-      "heat": 0.227,
-      "publishedAt": "2026-12-30T01:09:28.000Z"
+      "heat": 0.224,
+      "publishedAt": "2026-12-30T04:47:45.269Z"
+    },
+    {
+      "id": "hf:paper:2612.45443",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+      "titleZh": "HandCrafter：通过多视角视频扩散先验实现单目3D手部动作重建",
+      "why": "该框架解决了手物交互视频中因遮挡导致的3D手部动作重建难题。",
+      "url": "https://huggingface.co/papers/2612.45443",
+      "link": "",
+      "metric": {
+        "up": 15,
+        "comments": 2
+      },
+      "heat": 0.224,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.44332",
@@ -420,25 +471,8 @@
         "up": 15,
         "comments": 3
       },
-      "heat": 0.227,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "github:pbakaus/impeccable",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "pbakaus/impeccable：The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "titleZh": "Impeccable：AI 代码审查与润色框架",
-      "why": "为 AI 编码代理提供设计词汇表，帮助开发者优化 AI 生成的代码质量并减少冗余。",
-      "url": "https://github.com/pbakaus/impeccable",
-      "link": "",
-      "metric": {
-        "stars": 561,
-        "total": 133179
-      },
       "heat": 0.224,
-      "publishedAt": "2026-12-30T04:17:48.830Z"
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -451,28 +485,11 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2423,
+        "likes": 2425,
         "trend": 589
       },
-      "heat": 0.223,
+      "heat": 0.22,
       "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "阿里发布Qwen4-35B-A3B模型",
-      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 12331,
-        "trend": 565
-      },
-      "heat": 0.214,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hn:51104266",
@@ -492,6 +509,23 @@
       "publishedAt": "2026-12-29T14:34:56.000Z"
     },
     {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "阿里发布Qwen4-35B-A3B模型",
+      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 12334,
+        "trend": 565
+      },
+      "heat": 0.211,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
       "id": "hf:paper:2612.44391",
       "src": "hf",
       "source": "Hugging Face",
@@ -505,24 +539,7 @@
         "up": 14,
         "comments": 2
       },
-      "heat": 0.212,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.44940",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
-      "titleZh": "GIFGen-Bench：首个针对GIF动画生成的测评基准",
-      "why": "研究者推出基准测试，用于评估AI根据指令将静态图像转化为GIF动画的能力。",
-      "url": "https://huggingface.co/papers/2612.44940",
-      "link": "",
-      "metric": {
-        "up": 13,
-        "comments": 1
-      },
-      "heat": 0.197,
+      "heat": 0.209,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -543,37 +560,20 @@
       "publishedAt": "2026-12-29T18:59:30.000Z"
     },
     {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
-      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 3184,
-        "trend": 502
-      },
-      "heat": 0.19,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hf:paper:2612.45443",
+      "id": "hf:paper:2612.44940",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
-      "titleZh": "HandCrafter：通过多视角视频扩散先验实现单目3D手部动作重建",
-      "why": "该框架解决了手物交互视频中因遮挡导致的3D手部动作重建难题。",
-      "url": "https://huggingface.co/papers/2612.45443",
+      "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+      "titleZh": "GIFGen-Bench：首个针对GIF动画生成的测评基准",
+      "why": "研究者推出基准测试，用于评估AI根据指令将静态图像转化为GIF动画的能力。",
+      "url": "https://huggingface.co/papers/2612.44940",
       "link": "",
       "metric": {
-        "up": 12,
-        "comments": 2
+        "up": 13,
+        "comments": 1
       },
-      "heat": 0.182,
+      "heat": 0.194,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -621,7 +621,7 @@
       "url": "https://news.ycombinator.com/item?id=51106023",
       "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
       "metric": {
-        "up": 248,
+        "up": 249,
         "comments": 27
       },
       "heat": 0.173,
@@ -639,27 +639,10 @@
       "link": "",
       "metric": {
         "stars": 390,
-        "total": 277621
+        "total": 277643
       },
       "heat": 0.156,
-      "publishedAt": "2026-12-30T04:17:48.830Z"
-    },
-    {
-      "id": "hn:51104907",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
-      "titleZh": "Claude 被指包含隐藏指纹识别机制 Glistening Summit",
-      "why": "网友通过分析发现 Claude 可能存在未公开的指纹追踪技术，引发社区关于隐私的讨论。",
-      "url": "https://news.ycombinator.com/item?id=51104907",
-      "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-      "metric": {
-        "up": 194,
-        "comments": 27
-      },
-      "heat": 0.142,
-      "publishedAt": "2026-12-29T15:18:47.000Z"
+      "publishedAt": "2026-12-30T04:47:45.269Z"
     },
     {
       "id": "v2ex:1268653",
@@ -672,10 +655,27 @@
       "url": "https://www.v2ex.com/t/1268653",
       "link": "",
       "metric": {
-        "comments": 12
+        "comments": 13
       },
-      "heat": 0.141,
+      "heat": 0.151,
       "publishedAt": "2026-12-30T01:33:49.000Z"
+    },
+    {
+      "id": "hn:51104907",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+      "titleZh": "Claude 被指包含隐藏指纹识别机制 Glistening Summit",
+      "why": "网友通过分析发现 Claude 可能存在未公开的指纹追踪技术，引发社区关于隐私的讨论。",
+      "url": "https://news.ycombinator.com/item?id=51104907",
+      "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "metric": {
+        "up": 196,
+        "comments": 27
+      },
+      "heat": 0.143,
+      "publishedAt": "2026-12-29T15:18:47.000Z"
     },
     {
       "id": "v2ex:1268590",
@@ -690,7 +690,7 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.141,
+      "heat": 0.14,
       "publishedAt": "2026-12-29T12:41:02.000Z"
     }
   ],
