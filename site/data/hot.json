@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:47:43.958Z",
+  "updatedAt": "2026-12-30T10:17:48.903Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 27
+      "count": 26
     },
     "github": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 58
+      "count": 57
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51104148",
       "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "metric": {
-        "up": 954,
-        "comments": 420
+        "up": 955,
+        "comments": 424
       },
       "heat": 1,
       "publishedAt": "2026-12-29T14:26:54.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2508,
-        "total": 31104
+        "total": 31147
       },
       "heat": 1,
-      "publishedAt": "2026-12-30T09:47:43.958Z"
+      "publishedAt": "2026-12-30T10:17:48.903Z"
     },
     {
       "id": "hf:paper:2612.44245",
@@ -80,7 +80,7 @@
       "url": "https://huggingface.co/papers/2612.44245",
       "link": "",
       "metric": {
-        "up": 68,
+        "up": 69,
         "comments": 1
       },
       "heat": 1,
@@ -116,7 +116,7 @@
         "up": 63,
         "comments": 1
       },
-      "heat": 0.926,
+      "heat": 0.913,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -133,7 +133,7 @@
         "up": 708,
         "comments": 408
       },
-      "heat": 0.849,
+      "heat": 0.845,
       "publishedAt": "2026-12-29T11:37:46.000Z"
     },
     {
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 2086,
-        "total": 14084
+        "total": 14139
       },
       "heat": 0.832,
-      "publishedAt": "2026-12-30T09:47:43.958Z"
+      "publishedAt": "2026-12-30T10:17:48.903Z"
     },
     {
       "id": "hf:paper:2612.45409",
@@ -167,7 +167,7 @@
         "up": 56,
         "comments": 1
       },
-      "heat": 0.824,
+      "heat": 0.812,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -175,17 +175,17 @@
       "src": "github",
       "source": "GitHub 趋势",
       "kind": "repo",
-      "title": "thisnick/agent-wechat：Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "title": "thisnick/agent-wechat：Paused. Updates: thisnick.me/updates",
       "titleZh": "Agent-WeChat：集成AI智能体能力的开源微信客户端",
       "why": "该项目旨在提供支持AI智能体调用的微信桌面替代方案。",
       "url": "https://github.com/thisnick/agent-wechat",
       "link": "",
       "metric": {
         "stars": 1877,
-        "total": 5653
+        "total": 5672
       },
       "heat": 0.748,
-      "publishedAt": "2026-12-30T09:47:43.958Z"
+      "publishedAt": "2026-12-30T10:17:48.903Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -198,8 +198,8 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 2333,
-        "trend": 1918
+        "likes": 2362,
+        "trend": 1945
       },
       "heat": 0.705,
       "publishedAt": "2026-12-17T03:48:21.000Z"
@@ -216,10 +216,10 @@
       "link": "",
       "metric": {
         "stars": 1676,
-        "total": 130889
+        "total": 130923
       },
       "heat": 0.668,
-      "publishedAt": "2026-12-30T09:47:43.958Z"
+      "publishedAt": "2026-12-30T10:17:48.903Z"
     },
     {
       "id": "hn:51101985",
@@ -235,8 +235,25 @@
         "up": 648,
         "comments": 256
       },
-      "heat": 0.647,
+      "heat": 0.643,
       "publishedAt": "2026-12-29T11:12:53.000Z"
+    },
+    {
+      "id": "hn:51114459",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "titleZh": "用户反馈 Claude 3.5 Opus 拒绝执行任务，称涉及伦理争议",
+      "why": "有开发者发现模型因自身伦理判断拒绝修改项目代码，引发关于模型过度审查的讨论。",
+      "url": "https://news.ycombinator.com/item?id=51114459",
+      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "metric": {
+        "up": 491,
+        "comments": 208
+      },
+      "heat": 0.503,
+      "publishedAt": "2026-12-30T04:39:27.000Z"
     },
     {
       "id": "github:thysrael/horizon",
@@ -250,27 +267,27 @@
       "link": "",
       "metric": {
         "stars": 1197,
-        "total": 24286
+        "total": 24315
       },
       "heat": 0.477,
-      "publishedAt": "2026-12-30T09:47:43.958Z"
+      "publishedAt": "2026-12-30T10:17:48.903Z"
     },
     {
-      "id": "hn:51114459",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "titleZh": "用户反馈 Claude 3.5 Opus 拒绝执行任务，称涉及伦理争议",
-      "why": "有开发者发现模型因自身伦理判断拒绝修改项目代码，引发关于模型过度审查的讨论。",
-      "url": "https://news.ycombinator.com/item?id=51114459",
-      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "id": "github:mattpocock/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
+      "titleZh": "mattpocock/skills：AI 工程师的实用工具库",
+      "why": "提供了一系列经过实战验证的 AI 代理技能，帮助开发者更好地构建自动化工作流。",
+      "url": "https://github.com/mattpocock/skills",
+      "link": "",
       "metric": {
-        "up": 446,
-        "comments": 196
+        "stars": 1134,
+        "total": 361551
       },
-      "heat": 0.467,
-      "publishedAt": "2026-12-30T04:39:27.000Z"
+      "heat": 0.452,
+      "publishedAt": "2026-12-30T10:17:48.903Z"
     },
     {
       "id": "hf:paper:2612.45443",
@@ -286,25 +303,8 @@
         "up": 31,
         "comments": 2
       },
-      "heat": 0.456,
+      "heat": 0.449,
       "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "github:mattpocock/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
-      "titleZh": "mattpocock/skills：AI 工程师的实用工具库",
-      "why": "提供了一系列经过实战验证的 AI 代理技能，帮助开发者更好地构建自动化工作流。",
-      "url": "https://github.com/mattpocock/skills",
-      "link": "",
-      "metric": {
-        "stars": 1134,
-        "total": 361517
-      },
-      "heat": 0.452,
-      "publishedAt": "2026-12-30T09:47:43.958Z"
     },
     {
       "id": "hn:51105330",
@@ -317,28 +317,11 @@
       "url": "https://news.ycombinator.com/item?id=51105330",
       "link": "https://github.com/simeronAI/marlin",
       "metric": {
-        "up": 528,
+        "up": 530,
         "comments": 135
       },
-      "heat": 0.445,
+      "heat": 0.444,
       "publishedAt": "2026-12-29T15:45:09.000Z"
-    },
-    {
-      "id": "hf:model:zai-org/GLM-5.4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "zai-org/GLM-5.4（text-generation）",
-      "titleZh": "Hugging Face 热门模型：GLM-5.4",
-      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "link": "",
-      "metric": {
-        "likes": 1370,
-        "trend": 1039
-      },
-      "heat": 0.382,
-      "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
       "id": "hn:51112813",
@@ -351,11 +334,44 @@
       "url": "https://news.ycombinator.com/item?id=51112813",
       "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
       "metric": {
-        "up": 215,
-        "comments": 229
+        "up": 216,
+        "comments": 235
       },
-      "heat": 0.375,
+      "heat": 0.38,
       "publishedAt": "2026-12-30T01:09:28.000Z"
+    },
+    {
+      "id": "hf:model:zai-org/GLM-5.4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "zai-org/GLM-5.4（text-generation）",
+      "titleZh": "Hugging Face 热门模型：GLM-5.4",
+      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "link": "",
+      "metric": {
+        "likes": 1372,
+        "trend": 1040
+      },
+      "heat": 0.377,
+      "publishedAt": "2026-12-01T12:44:53.000Z"
+    },
+    {
+      "id": "v2ex:1268809",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT 额度大幅下降",
+      "titleZh": "ChatGPT Plus 用户反馈 API 或插件额度大幅缩减",
+      "why": "网友反映GPT的额度大幅下降，完成简单任务消耗迅速，引发对使用成本的讨论。",
+      "url": "https://www.v2ex.com/t/1268809",
+      "link": "",
+      "metric": {
+        "comments": 28
+      },
+      "heat": 0.337,
+      "publishedAt": "2026-12-30T07:46:38.000Z"
     },
     {
       "id": "hf:paper:2612.45348",
@@ -371,24 +387,8 @@
         "up": 21,
         "comments": 1
       },
-      "heat": 0.309,
+      "heat": 0.304,
       "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1268809",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT 额度大幅下降",
-      "titleZh": "ChatGPT Plus 用户反馈 API 或插件额度大幅缩减",
-      "why": "网友反映GPT的额度大幅下降，完成简单任务消耗迅速，引发对使用成本的讨论。",
-      "url": "https://www.v2ex.com/t/1268809",
-      "link": "",
-      "metric": {
-        "comments": 25
-      },
-      "heat": 0.301,
-      "publishedAt": "2026-12-30T07:46:38.000Z"
     },
     {
       "id": "hf:paper:2612.45136",
@@ -404,7 +404,7 @@
         "up": 20,
         "comments": 1
       },
-      "heat": 0.294,
+      "heat": 0.29,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -437,7 +437,24 @@
         "up": 19,
         "comments": 1
       },
-      "heat": 0.279,
+      "heat": 0.275,
+      "publishedAt": "2026-12-28T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.43893",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "titleZh": "HyperCLOVA X OMNI：多模态代理模型赋能现实服务",
+      "why": "这是一款能处理多种媒体并执行工具调用的智能体模型，在真实网页任务中表现出色。",
+      "url": "https://huggingface.co/papers/2612.43893",
+      "link": "",
+      "metric": {
+        "up": 17,
+        "comments": 1
+      },
+      "heat": 0.246,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -454,7 +471,7 @@
         "likes": 1049,
         "trend": 671
       },
-      "heat": 0.247,
+      "heat": 0.243,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -471,7 +488,7 @@
         "up": 16,
         "comments": 3
       },
-      "heat": 0.235,
+      "heat": 0.232,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -486,27 +503,10 @@
       "link": "",
       "metric": {
         "stars": 561,
-        "total": 133409
+        "total": 133428
       },
       "heat": 0.224,
-      "publishedAt": "2026-12-30T09:47:43.958Z"
-    },
-    {
-      "id": "hn:51104266",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "titleZh": "Kanti TTS：仅254KB的开源超轻量级语音合成模型",
-      "why": "因其极小的体积和仅依赖CPU运行的特性，在低功耗设备上表现出色。",
-      "url": "https://news.ycombinator.com/item?id=51104266",
-      "link": "https://kantiai.com/",
-      "metric": {
-        "up": 229,
-        "comments": 80
-      },
-      "heat": 0.217,
-      "publishedAt": "2026-12-29T14:34:56.000Z"
+      "publishedAt": "2026-12-30T10:17:48.903Z"
     },
     {
       "id": "v2ex:1268767",
@@ -525,6 +525,23 @@
       "publishedAt": "2026-12-30T06:18:37.000Z"
     },
     {
+      "id": "hn:51104266",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "titleZh": "Kanti TTS：仅254KB的开源超轻量级语音合成模型",
+      "why": "因其极小的体积和仅依赖CPU运行的特性，在低功耗设备上表现出色。",
+      "url": "https://news.ycombinator.com/item?id=51104266",
+      "link": "https://kantiai.com/",
+      "metric": {
+        "up": 230,
+        "comments": 80
+      },
+      "heat": 0.216,
+      "publishedAt": "2026-12-29T14:34:56.000Z"
+    },
+    {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
       "src": "hf",
       "source": "Hugging Face",
@@ -535,62 +552,11 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2441,
-        "trend": 578
+        "likes": 2444,
+        "trend": 580
       },
-      "heat": 0.213,
+      "heat": 0.21,
       "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "阿里发布Qwen4-35B-A3B模型",
-      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 12373,
-        "trend": 566
-      },
-      "heat": 0.208,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hf:paper:2612.44391",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
-      "titleZh": "Codar-DNA-Bench：评估DNA大模型对基因组的处理能力",
-      "why": "研究者发布了专门评估DNA语言模型在复杂基因组区域识别和区分能力的基准测试。",
-      "url": "https://huggingface.co/papers/2612.44391",
-      "link": "",
-      "metric": {
-        "up": 14,
-        "comments": 2
-      },
-      "heat": 0.206,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.44940",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
-      "titleZh": "GIFGen-Bench：首个针对GIF动画生成的测评基准",
-      "why": "研究者推出基准测试，用于评估AI根据指令将静态图像转化为GIF动画的能力。",
-      "url": "https://huggingface.co/papers/2612.44940",
-      "link": "",
-      "metric": {
-        "up": 14,
-        "comments": 1
-      },
-      "heat": 0.206,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "hn:51108165",
@@ -604,10 +570,26 @@
       "link": "",
       "metric": {
         "up": 61,
-        "comments": 153
+        "comments": 155
+      },
+      "heat": 0.206,
+      "publishedAt": "2026-12-29T18:59:30.000Z"
+    },
+    {
+      "id": "v2ex:1268680",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude 客户端有 Umber Finch 监测模块，居然在这里没有帖子？",
+      "titleZh": "Claude客户端被曝存在Umber Finch监测模块",
+      "why": "官方确认客户端曾存在监测模块并承诺移除，引发用户隐私担忧。",
+      "url": "https://www.v2ex.com/t/1268680",
+      "link": "",
+      "metric": {
+        "comments": 17
       },
       "heat": 0.205,
-      "publishedAt": "2026-12-29T18:59:30.000Z"
+      "publishedAt": "2026-12-30T02:12:57.000Z"
     },
     {
       "id": "v2ex:1268653",
@@ -626,20 +608,38 @@
       "publishedAt": "2026-12-30T01:33:49.000Z"
     },
     {
-      "id": "v2ex:1268680",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 客户端有 Umber Finch 监测模块，居然在这里没有帖子？",
-      "titleZh": "Claude客户端被曝存在Umber Finch监测模块",
-      "why": "官方确认客户端曾存在监测模块并承诺移除，引发用户隐私担忧。",
-      "url": "https://www.v2ex.com/t/1268680",
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "阿里发布Qwen4-35B-A3B模型",
+      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "comments": 16
+        "likes": 12373,
+        "trend": 566
       },
-      "heat": 0.193,
-      "publishedAt": "2026-12-30T02:12:57.000Z"
+      "heat": 0.205,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hf:paper:2612.44391",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+      "titleZh": "Codar-DNA-Bench：评估DNA大模型对基因组的处理能力",
+      "why": "研究者发布了专门评估DNA语言模型在复杂基因组区域识别和区分能力的基准测试。",
+      "url": "https://huggingface.co/papers/2612.44391",
+      "link": "",
+      "metric": {
+        "up": 14,
+        "comments": 2
+      },
+      "heat": 0.203,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "hn:51106023",
@@ -652,7 +652,7 @@
       "url": "https://news.ycombinator.com/item?id=51106023",
       "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
       "metric": {
-        "up": 270,
+        "up": 272,
         "comments": 33
       },
       "heat": 0.187,
@@ -688,7 +688,7 @@
         "up": 75,
         "comments": 116
       },
-      "heat": 0.171,
+      "heat": 0.17,
       "publishedAt": "2026-12-29T10:41:16.000Z"
     }
   ],
