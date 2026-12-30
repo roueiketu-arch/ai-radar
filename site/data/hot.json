@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T20:17:55.360Z",
+  "updatedAt": "2026-12-30T20:47:43.305Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 19
+      "count": 17
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51114459",
       "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "metric": {
-        "up": 1302,
-        "comments": 548
+        "up": 1323,
+        "comments": 552
       },
       "heat": 1,
       "publishedAt": "2026-12-30T04:39:27.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2631,
-        "total": 32437
+        "total": 32461
       },
       "heat": 1,
-      "publishedAt": "2026-12-30T20:17:55.360Z"
+      "publishedAt": "2026-12-30T20:47:43.305Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 2908,
-        "trend": 2395
+        "likes": 2935,
+        "trend": 2414
       },
       "heat": 1,
       "publishedAt": "2026-12-17T03:48:21.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 2252,
-        "total": 14649
+        "total": 14661
       },
       "heat": 0.856,
-      "publishedAt": "2026-12-30T20:17:55.360Z"
+      "publishedAt": "2026-12-30T20:47:43.305Z"
     },
     {
       "id": "v2ex:1268337",
@@ -131,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 2028,
-        "total": 31868
+        "total": 31892
       },
       "heat": 0.771,
-      "publishedAt": "2026-12-30T20:17:55.360Z"
+      "publishedAt": "2026-12-30T20:47:43.305Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 1703,
-        "total": 362208
+        "total": 362227
       },
       "heat": 0.647,
-      "publishedAt": "2026-12-30T20:17:55.360Z"
+      "publishedAt": "2026-12-30T20:47:43.305Z"
     },
     {
       "id": "hf:paper:2612.43893",
@@ -167,7 +167,7 @@
         "up": 32,
         "comments": 1
       },
-      "heat": 0.534,
+      "heat": 0.53,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -182,10 +182,10 @@
       "link": "",
       "metric": {
         "stars": 1077,
-        "total": 133860
+        "total": 133878
       },
       "heat": 0.409,
-      "publishedAt": "2026-12-30T20:17:55.360Z"
+      "publishedAt": "2026-12-30T20:47:43.305Z"
     },
     {
       "id": "v2ex:1268809",
@@ -218,7 +218,7 @@
         "total": 5764
       },
       "heat": 0.372,
-      "publishedAt": "2026-12-30T20:17:55.360Z"
+      "publishedAt": "2026-12-30T20:47:43.305Z"
     },
     {
       "id": "hn:51112813",
@@ -232,9 +232,9 @@
       "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
       "metric": {
         "up": 252,
-        "comments": 286
+        "comments": 288
       },
-      "heat": 0.344,
+      "heat": 0.341,
       "publishedAt": "2026-12-30T01:09:28.000Z"
     },
     {
@@ -251,7 +251,7 @@
         "up": 20,
         "comments": 1
       },
-      "heat": 0.334,
+      "heat": 0.331,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -266,10 +266,10 @@
       "link": "",
       "metric": {
         "stars": 779,
-        "total": 278113
+        "total": 278123
       },
       "heat": 0.296,
-      "publishedAt": "2026-12-30T20:17:55.360Z"
+      "publishedAt": "2026-12-30T20:47:43.305Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -282,28 +282,11 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1118,
-        "trend": 691
+        "likes": 1127,
+        "trend": 690
       },
-      "heat": 0.289,
+      "heat": 0.286,
       "publishedAt": "2026-12-23T13:48:21.000Z"
-    },
-    {
-      "id": "hf:model:zai-org/GLM-5.4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "zai-org/GLM-5.4（text-generation）",
-      "titleZh": "Hugging Face 热门模型：GLM-5.4",
-      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "link": "",
-      "metric": {
-        "likes": 1398,
-        "trend": 638
-      },
-      "heat": 0.266,
-      "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
       "id": "hf:paper:2612.46746",
@@ -316,11 +299,45 @@
       "url": "https://huggingface.co/papers/2612.46746",
       "link": "",
       "metric": {
-        "up": 15,
+        "up": 16,
         "comments": 1
       },
-      "heat": 0.251,
+      "heat": 0.265,
       "publishedAt": "2026-12-28T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:zai-org/GLM-5.4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "zai-org/GLM-5.4（text-generation）",
+      "titleZh": "Hugging Face 热门模型：GLM-5.4",
+      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "link": "",
+      "metric": {
+        "likes": 1399,
+        "trend": 630
+      },
+      "heat": 0.261,
+      "publishedAt": "2026-12-01T12:44:53.000Z"
+    },
+    {
+      "id": "hn:51121955",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "SpaceX covertly used Anthropic AI to train Grok",
+      "titleZh": "传闻：SpaceX 被曝使用 Anthropic 模型训练 Grok",
+      "why": "关于 SpaceX 利用 Anthropic 技术辅助 Grok 训练的报道引发社区热议，关注大模型合规与数据来源。",
+      "url": "https://news.ycombinator.com/item?id=51121955",
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "metric": {
+        "up": 267,
+        "comments": 173
+      },
+      "heat": 0.253,
+      "publishedAt": "2026-12-30T18:09:34.000Z"
     },
     {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
@@ -333,11 +350,28 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 677,
-        "trend": 589
+        "likes": 684,
+        "trend": 592
       },
-      "heat": 0.246,
+      "heat": 0.245,
       "publishedAt": "2026-12-28T07:14:29.000Z"
+    },
+    {
+      "id": "hn:51120884",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "titleZh": "大模型运作原理解析：直观且可视化的指南",
+      "why": "这篇指南通过直观的可视化方式解释LLM工作原理，适合初学者理解底层逻辑。",
+      "url": "https://news.ycombinator.com/item?id=51120884",
+      "link": "https://www.jonathanlhuang.com/llms/",
+      "metric": {
+        "up": 427,
+        "comments": 81
+      },
+      "heat": 0.243,
+      "publishedAt": "2026-12-30T16:38:29.000Z"
     },
     {
       "id": "v2ex:1268767",
@@ -367,10 +401,10 @@
       "link": "",
       "metric": {
         "stars": 626,
-        "total": 97148
+        "total": 97151
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-30T20:17:55.360Z"
+      "publishedAt": "2026-12-30T20:47:43.305Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -383,28 +417,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12456,
-        "trend": 569
+        "likes": 12461,
+        "trend": 571
       },
-      "heat": 0.238,
+      "heat": 0.237,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "多模态模型 Muse-Glimmer-1.5-30B 走红 Hugging Fa…",
-      "why": "该模型在Hugging Face上热度极高，凭借强大的图文理解能力获得大量关注。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 2489,
-        "trend": 561
-      },
-      "heat": 0.234,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "v2ex:1268680",
@@ -423,6 +440,23 @@
       "publishedAt": "2026-12-30T02:12:57.000Z"
     },
     {
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "多模态模型 Muse-Glimmer-1.5-30B 走红 Hugging Fa…",
+      "why": "该模型在Hugging Face上热度极高，凭借强大的图文理解能力获得大量关注。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "",
+      "metric": {
+        "likes": 2495,
+        "trend": 559
+      },
+      "heat": 0.232,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
       "id": "github:yushui2022/moltskin-browser",
       "src": "github",
       "source": "GitHub 趋势",
@@ -434,10 +468,10 @@
       "link": "",
       "metric": {
         "stars": 600,
-        "total": 2736
+        "total": 2746
       },
       "heat": 0.228,
-      "publishedAt": "2026-12-30T20:17:55.360Z"
+      "publishedAt": "2026-12-30T20:47:43.305Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -451,10 +485,10 @@
       "link": "",
       "metric": {
         "stars": 584,
-        "total": 346027
+        "total": 346038
       },
       "heat": 0.222,
-      "publishedAt": "2026-12-30T20:17:55.360Z"
+      "publishedAt": "2026-12-30T20:47:43.305Z"
     },
     {
       "id": "hf:paper:2612.45943",
@@ -470,42 +504,8 @@
         "up": 13,
         "comments": 1
       },
-      "heat": 0.217,
+      "heat": 0.215,
       "publishedAt": "2026-12-28T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51120884",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "titleZh": "大模型运作原理解析：直观且可视化的指南",
-      "why": "这篇指南通过直观的可视化方式解释LLM工作原理，适合初学者理解底层逻辑。",
-      "url": "https://news.ycombinator.com/item?id=51120884",
-      "link": "https://www.jonathanlhuang.com/llms/",
-      "metric": {
-        "up": 385,
-        "comments": 67
-      },
-      "heat": 0.216,
-      "publishedAt": "2026-12-30T16:38:29.000Z"
-    },
-    {
-      "id": "hn:51121955",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "SpaceX covertly used Anthropic AI to train Grok",
-      "titleZh": "传闻：SpaceX 被曝使用 Anthropic 模型训练 Grok",
-      "why": "关于 SpaceX 利用 Anthropic 技术辅助 Grok 训练的报道引发社区热议，关注大模型合规与数据来源。",
-      "url": "https://news.ycombinator.com/item?id=51121955",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "metric": {
-        "up": 218,
-        "comments": 143
-      },
-      "heat": 0.21,
-      "publishedAt": "2026-12-30T18:09:34.000Z"
     },
     {
       "id": "hf:model:sand-ai/MAGI-2",
@@ -518,11 +518,28 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 594,
-        "trend": 485
+        "likes": 601,
+        "trend": 487
       },
-      "heat": 0.203,
+      "heat": 0.202,
       "publishedAt": "2026-12-20T10:55:29.000Z"
+    },
+    {
+      "id": "hf:paper:2612.32781",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+      "titleZh": "ChangeJEPA：专注关键变化的智能规划世界模型",
+      "why": "该研究提出通过聚焦对目标达成有影响的场景变化，提升世界模型在智能体规划任务中的表现。",
+      "url": "https://huggingface.co/papers/2612.32781",
+      "link": "",
+      "metric": {
+        "up": 12,
+        "comments": 1
+      },
+      "heat": 0.199,
+      "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -535,10 +552,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 891,
-        "trend": 478
+        "likes": 893,
+        "trend": 475
       },
-      "heat": 0.2,
+      "heat": 0.197,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -552,10 +569,10 @@
       "url": "https://news.ycombinator.com/item?id=51115249",
       "link": "https://trinkle23897.github.io/beating-neural-nets/",
       "metric": {
-        "up": 287,
-        "comments": 90
+        "up": 289,
+        "comments": 91
       },
-      "heat": 0.195,
+      "heat": 0.194,
       "publishedAt": "2026-12-30T06:35:19.000Z"
     },
     {
@@ -570,10 +587,10 @@
       "link": "",
       "metric": {
         "stars": 504,
-        "total": 226217
+        "total": 226239
       },
       "heat": 0.192,
-      "publishedAt": "2026-12-30T20:17:55.360Z"
+      "publishedAt": "2026-12-30T20:47:43.305Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -586,10 +603,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 3234,
-        "trend": 454
+        "likes": 3237,
+        "trend": 453
       },
-      "heat": 0.19,
+      "heat": 0.188,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -606,7 +623,7 @@
         "likes": 716,
         "trend": 448
       },
-      "heat": 0.187,
+      "heat": 0.186,
       "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
@@ -621,27 +638,10 @@
       "link": "",
       "metric": {
         "stars": 487,
-        "total": 89577
+        "total": 89590
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-30T20:17:55.360Z"
-    },
-    {
-      "id": "hf:paper:2612.32781",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
-      "titleZh": "ChangeJEPA：专注关键变化的智能规划世界模型",
-      "why": "该研究提出通过聚焦对目标达成有影响的场景变化，提升世界模型在智能体规划任务中的表现。",
-      "url": "https://huggingface.co/papers/2612.32781",
-      "link": "",
-      "metric": {
-        "up": 11,
-        "comments": 1
-      },
-      "heat": 0.184,
-      "publishedAt": "2026-12-28T19:00:00.000Z"
+      "publishedAt": "2026-12-30T20:47:43.305Z"
     },
     {
       "id": "v2ex:1268653",
@@ -687,10 +687,10 @@
       "link": "",
       "metric": {
         "stars": 409,
-        "total": 69828
+        "total": 69838
       },
       "heat": 0.155,
-      "publishedAt": "2026-12-30T20:17:55.360Z"
+      "publishedAt": "2026-12-30T20:47:43.305Z"
     }
   ],
   "homeCount": 5
