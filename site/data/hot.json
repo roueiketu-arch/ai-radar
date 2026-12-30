@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T22:17:59.526Z",
+  "updatedAt": "2026-12-30T22:47:43.444Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 19
+      "count": 17
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51114459",
       "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "metric": {
-        "up": 1342,
-        "comments": 564
+        "up": 1346,
+        "comments": 567
       },
       "heat": 1,
       "publishedAt": "2026-12-30T04:39:27.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1268544",
       "link": "",
       "metric": {
-        "comments": 95
+        "comments": 96
       },
       "heat": 1,
       "publishedAt": "2026-12-29T09:09:25.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2631,
-        "total": 32523
+        "total": 32543
       },
       "heat": 1,
-      "publishedAt": "2026-12-30T22:17:59.526Z"
+      "publishedAt": "2026-12-30T22:47:43.444Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 2994,
-        "trend": 2448
+        "likes": 3010,
+        "trend": 2456
       },
       "heat": 1,
       "publishedAt": "2026-12-17T03:48:21.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 2252,
-        "total": 14695
+        "total": 14712
       },
       "heat": 0.856,
-      "publishedAt": "2026-12-30T22:17:59.526Z"
+      "publishedAt": "2026-12-30T22:47:43.444Z"
     },
     {
       "id": "v2ex:1268337",
@@ -116,7 +116,7 @@
       "metric": {
         "comments": 81
       },
-      "heat": 0.853,
+      "heat": 0.844,
       "publishedAt": "2026-12-28T22:49:55.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 2028,
-        "total": 31963
+        "total": 31996
       },
       "heat": 0.771,
-      "publishedAt": "2026-12-30T22:17:59.526Z"
+      "publishedAt": "2026-12-30T22:47:43.444Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 1703,
-        "total": 362278
+        "total": 362301
       },
       "heat": 0.647,
-      "publishedAt": "2026-12-30T22:17:59.526Z"
+      "publishedAt": "2026-12-30T22:47:43.444Z"
     },
     {
       "id": "hf:paper:2612.43893",
@@ -167,8 +167,25 @@
         "up": 32,
         "comments": 1
       },
-      "heat": 0.523,
+      "heat": 0.521,
       "publishedAt": "2026-12-28T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51121955",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "titleZh": "传闻：SpaceX 被曝使用 Anthropic 模型训练 Grok",
+      "why": "关于 SpaceX 利用 Anthropic 技术辅助 Grok 训练的报道引发社区热议，关注大模型合规与数据来源。",
+      "url": "https://news.ycombinator.com/item?id=51121955",
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "metric": {
+        "up": 396,
+        "comments": 330
+      },
+      "heat": 0.426,
+      "publishedAt": "2026-12-30T18:09:34.000Z"
     },
     {
       "id": "github:pbakaus/impeccable",
@@ -182,10 +199,10 @@
       "link": "",
       "metric": {
         "stars": 1077,
-        "total": 133923
+        "total": 133940
       },
       "heat": 0.409,
-      "publishedAt": "2026-12-30T22:17:59.526Z"
+      "publishedAt": "2026-12-30T22:47:43.444Z"
     },
     {
       "id": "v2ex:1268809",
@@ -200,25 +217,8 @@
       "metric": {
         "comments": 38
       },
-      "heat": 0.4,
+      "heat": 0.396,
       "publishedAt": "2026-12-30T07:46:38.000Z"
-    },
-    {
-      "id": "hn:51121955",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "titleZh": "传闻：SpaceX 被曝使用 Anthropic 模型训练 Grok",
-      "why": "关于 SpaceX 利用 Anthropic 技术辅助 Grok 训练的报道引发社区热议，关注大模型合规与数据来源。",
-      "url": "https://news.ycombinator.com/item?id=51121955",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "metric": {
-        "up": 373,
-        "comments": 286
-      },
-      "heat": 0.383,
-      "publishedAt": "2026-12-30T18:09:34.000Z"
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -232,10 +232,10 @@
       "link": "",
       "metric": {
         "stars": 978,
-        "total": 5768
+        "total": 5767
       },
       "heat": 0.372,
-      "publishedAt": "2026-12-30T22:17:59.526Z"
+      "publishedAt": "2026-12-30T22:47:43.444Z"
     },
     {
       "id": "hn:51112813",
@@ -249,10 +249,27 @@
       "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
       "metric": {
         "up": 255,
-        "comments": 292
+        "comments": 294
       },
       "heat": 0.34,
       "publishedAt": "2026-12-30T01:09:28.000Z"
+    },
+    {
+      "id": "hn:51120884",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "titleZh": "大模型运作原理解析：直观且可视化的指南",
+      "why": "这篇指南通过直观的可视化方式解释LLM工作原理，适合初学者理解底层逻辑。",
+      "url": "https://news.ycombinator.com/item?id=51120884",
+      "link": "https://www.jonathanlhuang.com/llms/",
+      "metric": {
+        "up": 588,
+        "comments": 117
+      },
+      "heat": 0.331,
+      "publishedAt": "2026-12-30T16:38:29.000Z"
     },
     {
       "id": "hf:paper:2612.47147",
@@ -268,25 +285,8 @@
         "up": 20,
         "comments": 1
       },
-      "heat": 0.327,
+      "heat": 0.326,
       "publishedAt": "2026-12-28T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51120884",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "titleZh": "大模型运作原理解析：直观且可视化的指南",
-      "why": "这篇指南通过直观的可视化方式解释LLM工作原理，适合初学者理解底层逻辑。",
-      "url": "https://news.ycombinator.com/item?id=51120884",
-      "link": "https://www.jonathanlhuang.com/llms/",
-      "metric": {
-        "up": 544,
-        "comments": 111
-      },
-      "heat": 0.31,
-      "publishedAt": "2026-12-30T16:38:29.000Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -300,10 +300,10 @@
       "link": "",
       "metric": {
         "stars": 779,
-        "total": 278155
+        "total": 278168
       },
       "heat": 0.296,
-      "publishedAt": "2026-12-30T22:17:59.526Z"
+      "publishedAt": "2026-12-30T22:47:43.444Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -316,10 +316,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1147,
+        "likes": 1152,
         "trend": 691
       },
-      "heat": 0.282,
+      "heat": 0.281,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -340,23 +340,6 @@
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
-      "id": "hf:model:zai-org/GLM-5.4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "zai-org/GLM-5.4（text-generation）",
-      "titleZh": "Hugging Face 热门模型：GLM-5.4",
-      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "link": "",
-      "metric": {
-        "likes": 1410,
-        "trend": 608
-      },
-      "heat": 0.248,
-      "publishedAt": "2026-12-01T12:44:53.000Z"
-    },
-    {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
       "src": "hf",
       "source": "Hugging Face",
@@ -367,11 +350,28 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 697,
-        "trend": 598
+        "likes": 705,
+        "trend": 605
       },
-      "heat": 0.244,
+      "heat": 0.246,
       "publishedAt": "2026-12-28T07:14:29.000Z"
+    },
+    {
+      "id": "hf:model:zai-org/GLM-5.4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "zai-org/GLM-5.4（text-generation）",
+      "titleZh": "Hugging Face 热门模型：GLM-5.4",
+      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "link": "",
+      "metric": {
+        "likes": 1416,
+        "trend": 597
+      },
+      "heat": 0.243,
+      "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
       "id": "v2ex:1268767",
@@ -386,7 +386,7 @@
       "metric": {
         "comments": 23
       },
-      "heat": 0.242,
+      "heat": 0.24,
       "publishedAt": "2026-12-30T06:18:37.000Z"
     },
     {
@@ -401,10 +401,27 @@
       "link": "",
       "metric": {
         "stars": 626,
-        "total": 97170
+        "total": 97175
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-30T22:17:59.526Z"
+      "publishedAt": "2026-12-30T22:47:43.444Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "阿里发布Qwen4-35B-A3B模型",
+      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 12478,
+        "trend": 565
+      },
+      "heat": 0.23,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "v2ex:1268680",
@@ -419,25 +436,25 @@
       "metric": {
         "comments": 22
       },
-      "heat": 0.232,
+      "heat": 0.229,
       "publishedAt": "2026-12-30T02:12:57.000Z"
     },
     {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "阿里发布Qwen4-35B-A3B模型",
-      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "id": "github:yushui2022/moltskin-browser",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "yushui2022/Moltskin-Browser：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "titleZh": "Moltskin-Browser：面向 AI 智能体的开源指纹浏览器",
+      "why": "基于 Chromium 开发，为 Claude 和 GPT 等智能体提供隔离环境和代理支持。",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
       "link": "",
       "metric": {
-        "likes": 12474,
-        "trend": 569
+        "stars": 600,
+        "total": 2781
       },
-      "heat": 0.232,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
+      "heat": 0.228,
+      "publishedAt": "2026-12-30T22:47:43.444Z"
     },
     {
       "id": "hf:paper:2612.45943",
@@ -453,25 +470,8 @@
         "up": 14,
         "comments": 1
       },
-      "heat": 0.229,
-      "publishedAt": "2026-12-28T19:00:00.000Z"
-    },
-    {
-      "id": "github:yushui2022/moltskin-browser",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "yushui2022/Moltskin-Browser：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "titleZh": "Moltskin-Browser：面向 AI 智能体的开源指纹浏览器",
-      "why": "基于 Chromium 开发，为 Claude 和 GPT 等智能体提供隔离环境和代理支持。",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "link": "",
-      "metric": {
-        "stars": 600,
-        "total": 2775
-      },
       "heat": 0.228,
-      "publishedAt": "2026-12-30T22:17:59.526Z"
+      "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -484,8 +484,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2510,
-        "trend": 555
+        "likes": 2516,
+        "trend": 557
       },
       "heat": 0.227,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -502,10 +502,10 @@
       "link": "",
       "metric": {
         "stars": 584,
-        "total": 346069
+        "total": 346073
       },
       "heat": 0.222,
-      "publishedAt": "2026-12-30T22:17:59.526Z"
+      "publishedAt": "2026-12-30T22:47:43.444Z"
     },
     {
       "id": "hn:51115249",
@@ -518,10 +518,10 @@
       "url": "https://news.ycombinator.com/item?id=51115249",
       "link": "https://trinkle23897.github.io/beating-neural-nets/",
       "metric": {
-        "up": 309,
-        "comments": 96
+        "up": 311,
+        "comments": 97
       },
-      "heat": 0.203,
+      "heat": 0.204,
       "publishedAt": "2026-12-30T06:35:19.000Z"
     },
     {
@@ -535,8 +535,8 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 611,
-        "trend": 489
+        "likes": 612,
+        "trend": 490
       },
       "heat": 0.2,
       "publishedAt": "2026-12-20T10:55:29.000Z"
@@ -555,7 +555,7 @@
         "up": 12,
         "comments": 1
       },
-      "heat": 0.196,
+      "heat": 0.195,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -569,7 +569,7 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 905,
+        "likes": 906,
         "trend": 473
       },
       "heat": 0.193,
@@ -587,10 +587,10 @@
       "link": "",
       "metric": {
         "stars": 504,
-        "total": 226304
+        "total": 226323
       },
       "heat": 0.192,
-      "publishedAt": "2026-12-30T22:17:59.526Z"
+      "publishedAt": "2026-12-30T22:47:43.444Z"
     },
     {
       "id": "github:opendatalab/mineru",
@@ -604,10 +604,10 @@
       "link": "",
       "metric": {
         "stars": 487,
-        "total": 89633
+        "total": 89650
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-30T22:17:59.526Z"
+      "publishedAt": "2026-12-30T22:47:43.444Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -620,10 +620,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 3246,
+        "likes": 3248,
         "trend": 453
       },
-      "heat": 0.185,
+      "heat": 0.184,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -637,7 +637,7 @@
       "url": "https://huggingface.co/tencent/Hy4.1-flash",
       "link": "",
       "metric": {
-        "likes": 723,
+        "likes": 726,
         "trend": 449
       },
       "heat": 0.183,
@@ -656,8 +656,25 @@
       "metric": {
         "comments": 17
       },
-      "heat": 0.179,
+      "heat": 0.177,
       "publishedAt": "2026-12-30T01:33:49.000Z"
+    },
+    {
+      "id": "hn:51123733",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Nobody asked for this AI future",
+      "titleZh": "为什么大众对当前的AI发展方向感到不满？",
+      "why": "网友深度探讨AI产品与用户真实需求错位，引发对未来发展方向的质疑。",
+      "url": "https://news.ycombinator.com/item?id=51123733",
+      "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "metric": {
+        "up": 144,
+        "comments": 125
+      },
+      "heat": 0.159,
+      "publishedAt": "2026-12-30T20:14:05.000Z"
     },
     {
       "id": "v2ex:1268643",
@@ -672,25 +689,8 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.158,
+      "heat": 0.156,
       "publishedAt": "2026-12-30T01:01:40.000Z"
-    },
-    {
-      "id": "github:coreyhaines31/marketingskills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "coreyhaines31/marketingskills：Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "titleZh": "Marketing Skills：Claude Code 的市场营销技能库",
-      "why": "为 AI Agent 提供 SEO 和文案等专业技能，旨在增强 Claude Code 的实战表现。",
-      "url": "https://github.com/coreyhaines31/marketingskills",
-      "link": "",
-      "metric": {
-        "stars": 409,
-        "total": 69870
-      },
-      "heat": 0.155,
-      "publishedAt": "2026-12-30T22:17:59.526Z"
     }
   ],
   "homeCount": 5
