@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T00:17:43.569Z",
+  "updatedAt": "2026-12-30T00:48:03.138Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 25
+      "count": 24
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 44
+      "count": 43
     }
   },
   "items": [
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=51097445",
       "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "metric": {
-        "up": 1085,
+        "up": 1086,
         "comments": 756
       },
       "heat": 1,
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2508,
-        "total": 30366
+        "total": 30399
       },
       "heat": 1,
-      "publishedAt": "2026-12-30T00:17:43.569Z"
+      "publishedAt": "2026-12-30T00:48:03.138Z"
     },
     {
       "id": "hf:paper:2612.44721",
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 2086,
-        "total": 12983
+        "total": 13026
       },
       "heat": 0.832,
-      "publishedAt": "2026-12-30T00:17:43.569Z"
+      "publishedAt": "2026-12-30T00:48:03.138Z"
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 1877,
-        "total": 5114
+        "total": 5129
       },
       "heat": 0.748,
-      "publishedAt": "2026-12-30T00:17:43.569Z"
+      "publishedAt": "2026-12-30T00:48:03.138Z"
     },
     {
       "id": "github:panniantong/agent-reach",
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 1676,
-        "total": 130228
+        "total": 130256
       },
       "heat": 0.668,
-      "publishedAt": "2026-12-30T00:17:43.569Z"
+      "publishedAt": "2026-12-30T00:48:03.138Z"
     },
     {
       "id": "hn:51104148",
@@ -148,10 +148,10 @@
       "url": "https://news.ycombinator.com/item?id=51104148",
       "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "metric": {
-        "up": 888,
-        "comments": 396
+        "up": 892,
+        "comments": 397
       },
-      "heat": 0.647,
+      "heat": 0.649,
       "publishedAt": "2026-12-29T14:26:54.000Z"
     },
     {
@@ -165,10 +165,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 1928,
-        "trend": 1557
+        "likes": 1946,
+        "trend": 1569
       },
-      "heat": 0.618,
+      "heat": 0.623,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -182,11 +182,27 @@
       "url": "https://news.ycombinator.com/item?id=51102198",
       "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "metric": {
-        "up": 687,
-        "comments": 388
+        "up": 689,
+        "comments": 389
       },
-      "heat": 0.563,
+      "heat": 0.565,
       "publishedAt": "2026-12-29T11:37:46.000Z"
+    },
+    {
+      "id": "v2ex:1268544",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "虽然我也痛恨 anthropic，但悲观的觉得，A/的地位可能会越来越稳",
+      "titleZh": "为什么Anthropic在负面舆论下地位反而更稳？",
+      "why": "社区探讨Anthropic面临的隐私争议，认为强大的技术实力可能使其在舆论风波中反而占据更有利地位。",
+      "url": "https://www.v2ex.com/t/1268544",
+      "link": "",
+      "metric": {
+        "comments": 40
+      },
+      "heat": 0.513,
+      "publishedAt": "2026-12-29T09:09:25.000Z"
     },
     {
       "id": "hf:paper:2612.45387",
@@ -217,26 +233,10 @@
       "link": "",
       "metric": {
         "stars": 1197,
-        "total": 23756
+        "total": 23782
       },
       "heat": 0.477,
-      "publishedAt": "2026-12-30T00:17:43.569Z"
-    },
-    {
-      "id": "v2ex:1268544",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "虽然我也痛恨 anthropic，但悲观的觉得，A/的地位可能会越来越稳",
-      "titleZh": "为什么Anthropic在负面舆论下地位反而更稳？",
-      "why": "社区探讨Anthropic面临的隐私争议，认为强大的技术实力可能使其在舆论风波中反而占据更有利地位。",
-      "url": "https://www.v2ex.com/t/1268544",
-      "link": "",
-      "metric": {
-        "comments": 36
-      },
-      "heat": 0.462,
-      "publishedAt": "2026-12-29T09:09:25.000Z"
+      "publishedAt": "2026-12-30T00:48:03.138Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -250,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 1134,
-        "total": 360772
+        "total": 360799
       },
       "heat": 0.452,
-      "publishedAt": "2026-12-30T00:17:43.569Z"
+      "publishedAt": "2026-12-30T00:48:03.138Z"
     },
     {
       "id": "hn:51097527",
@@ -266,7 +266,7 @@
       "url": "https://news.ycombinator.com/item?id=51097527",
       "link": "https://openuncensored.com",
       "metric": {
-        "up": 694,
+        "up": 695,
         "comments": 236
       },
       "heat": 0.449,
@@ -300,10 +300,10 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1326,
-        "trend": 1014
+        "likes": 1331,
+        "trend": 1015
       },
-      "heat": 0.402,
+      "heat": 0.403,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -318,9 +318,9 @@
       "link": "https://emeraldbook.org/news/dec-2526-2/",
       "metric": {
         "up": 457,
-        "comments": 230
+        "comments": 232
       },
-      "heat": 0.353,
+      "heat": 0.355,
       "publishedAt": "2026-12-29T04:13:21.000Z"
     },
     {
@@ -340,23 +340,6 @@
       "publishedAt": "2026-12-28T14:29:46.000Z"
     },
     {
-      "id": "hf:model:FermionResearch/Neutrino-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "FermionResearch/Neutrino-2（text-generation）",
-      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
-      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "link": "",
-      "metric": {
-        "likes": 1013,
-        "trend": 645
-      },
-      "heat": 0.256,
-      "publishedAt": "2026-12-23T13:48:21.000Z"
-    },
-    {
       "id": "hf:paper:2612.45136",
       "src": "hf",
       "source": "Hugging Face",
@@ -367,11 +350,28 @@
       "url": "https://huggingface.co/papers/2612.45136",
       "link": "",
       "metric": {
-        "up": 16,
+        "up": 17,
         "comments": 1
       },
-      "heat": 0.254,
+      "heat": 0.27,
       "publishedAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:FermionResearch/Neutrino-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "FermionResearch/Neutrino-2（text-generation）",
+      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
+      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "link": "",
+      "metric": {
+        "likes": 1016,
+        "trend": 647
+      },
+      "heat": 0.257,
+      "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
       "id": "hn:51105330",
@@ -384,28 +384,11 @@
       "url": "https://news.ycombinator.com/item?id=51105330",
       "link": "https://github.com/simeronAI/marlin",
       "metric": {
-        "up": 428,
-        "comments": 112
+        "up": 436,
+        "comments": 113
       },
-      "heat": 0.251,
+      "heat": 0.255,
       "publishedAt": "2026-12-29T15:45:09.000Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "多模态模型 Muse-Glimmer-1.5-30B 走红 Hugging Fa…",
-      "why": "该模型在Hugging Face上热度极高，凭借强大的图文理解能力获得大量关注。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 2401,
-        "trend": 601
-      },
-      "heat": 0.238,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "hf:paper:2612.44332",
@@ -425,6 +408,23 @@
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "多模态模型 Muse-Glimmer-1.5-30B 走红 Hugging Fa…",
+      "why": "该模型在Hugging Face上热度极高，凭借强大的图文理解能力获得大量关注。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "",
+      "metric": {
+        "likes": 2403,
+        "trend": 599
+      },
+      "heat": 0.238,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
       "src": "hf",
       "source": "Hugging Face",
@@ -435,8 +435,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12305,
-        "trend": 566
+        "likes": 12309,
+        "trend": 567
       },
       "heat": 0.225,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -453,10 +453,10 @@
       "link": "",
       "metric": {
         "stars": 561,
-        "total": 132997
+        "total": 133015
       },
       "heat": 0.224,
-      "publishedAt": "2026-12-30T00:17:43.569Z"
+      "publishedAt": "2026-12-30T00:48:03.138Z"
     },
     {
       "id": "hf:paper:2612.44391",
@@ -519,10 +519,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 3172,
-        "trend": 512
+        "likes": 3176,
+        "trend": 508
       },
-      "heat": 0.203,
+      "heat": 0.202,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -552,10 +552,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 763,
-        "trend": 439
+        "likes": 768,
+        "trend": 440
       },
-      "heat": 0.174,
+      "heat": 0.175,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -569,7 +569,7 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5556,
+        "likes": 5560,
         "trend": 435
       },
       "heat": 0.173,
@@ -586,7 +586,7 @@
       "url": "https://huggingface.co/tencent/Hy4.1-flash",
       "link": "",
       "metric": {
-        "likes": 678,
+        "likes": 681,
         "trend": 427
       },
       "heat": 0.169,
@@ -604,10 +604,10 @@
       "link": "",
       "metric": {
         "stars": 390,
-        "total": 277501
+        "total": 277512
       },
       "heat": 0.156,
-      "publishedAt": "2026-12-30T00:17:43.569Z"
+      "publishedAt": "2026-12-30T00:48:03.138Z"
     },
     {
       "id": "hn:51104266",
@@ -620,7 +620,7 @@
       "url": "https://news.ycombinator.com/item?id=51104266",
       "link": "https://kantiai.com/",
       "metric": {
-        "up": 211,
+        "up": 212,
         "comments": 77
       },
       "heat": 0.141,
@@ -655,10 +655,10 @@
       "link": "",
       "metric": {
         "stars": 295,
-        "total": 7757
+        "total": 7786
       },
       "heat": 0.118,
-      "publishedAt": "2026-12-30T00:17:43.569Z"
+      "publishedAt": "2026-12-30T00:48:03.138Z"
     },
     {
       "id": "hn:51101734",
@@ -672,9 +672,9 @@
       "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
       "metric": {
         "up": 73,
-        "comments": 112
+        "comments": 114
       },
-      "heat": 0.114,
+      "heat": 0.116,
       "publishedAt": "2026-12-29T10:41:16.000Z"
     },
     {
@@ -689,10 +689,10 @@
       "link": "",
       "metric": {
         "stars": 280,
-        "total": 96659
+        "total": 96670
       },
       "heat": 0.112,
-      "publishedAt": "2026-12-30T00:17:43.569Z"
+      "publishedAt": "2026-12-30T00:48:03.138Z"
     }
   ],
   "homeCount": 5
