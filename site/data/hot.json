@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:47:58.938Z",
+  "updatedAt": "2026-12-30T08:17:44.686Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 25
+      "count": 26
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51104148",
       "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "metric": {
-        "up": 937,
-        "comments": 415
+        "up": 943,
+        "comments": 419
       },
       "heat": 1,
       "publishedAt": "2026-12-29T14:26:54.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1268544",
       "link": "",
       "metric": {
-        "comments": 78
+        "comments": 81
       },
       "heat": 1,
       "publishedAt": "2026-12-29T09:09:25.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2508,
-        "total": 30938
+        "total": 30996
       },
       "heat": 1,
-      "publishedAt": "2026-12-30T07:47:58.938Z"
+      "publishedAt": "2026-12-30T08:17:44.686Z"
     },
     {
       "id": "hf:paper:2612.44721",
@@ -87,6 +87,23 @@
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
+      "id": "hn:51102198",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "titleZh": "索尼更新PlayStation隐私条款，引入不可退出的AI规则",
+      "why": "索尼在隐私政策中加入了涉及AI训练的数据使用条款，引发用户关于隐私权的广泛讨论。",
+      "url": "https://news.ycombinator.com/item?id=51102198",
+      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "metric": {
+        "up": 707,
+        "comments": 408
+      },
+      "heat": 0.855,
+      "publishedAt": "2026-12-29T11:37:46.000Z"
+    },
+    {
       "id": "v2ex:1268337",
       "src": "v2ex",
       "source": "V2EX",
@@ -99,25 +116,8 @@
       "metric": {
         "comments": 81
       },
-      "heat": 0.871,
+      "heat": 0.844,
       "publishedAt": "2026-12-28T22:49:55.000Z"
-    },
-    {
-      "id": "hn:51102198",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "titleZh": "索尼更新PlayStation隐私条款，引入不可退出的AI规则",
-      "why": "索尼在隐私政策中加入了涉及AI训练的数据使用条款，引发用户关于隐私权的广泛讨论。",
-      "url": "https://news.ycombinator.com/item?id=51102198",
-      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "metric": {
-        "up": 705,
-        "comments": 407
-      },
-      "heat": 0.86,
-      "publishedAt": "2026-12-29T11:37:46.000Z"
     },
     {
       "id": "github:0x0funky/agent-sprite-forge",
@@ -131,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 2086,
-        "total": 13824
+        "total": 13892
       },
       "heat": 0.832,
-      "publishedAt": "2026-12-30T07:47:58.938Z"
+      "publishedAt": "2026-12-30T08:17:44.686Z"
     },
     {
       "id": "hf:paper:2612.45408",
@@ -164,10 +164,10 @@
       "url": "https://huggingface.co/papers/2612.44245",
       "link": "",
       "metric": {
-        "up": 57,
+        "up": 60,
         "comments": 1
       },
-      "heat": 0.77,
+      "heat": 0.811,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -182,10 +182,10 @@
       "link": "",
       "metric": {
         "stars": 1877,
-        "total": 5539
+        "total": 5570
       },
       "heat": 0.748,
-      "publishedAt": "2026-12-30T07:47:58.938Z"
+      "publishedAt": "2026-12-30T08:17:44.686Z"
     },
     {
       "id": "hf:paper:2612.45409",
@@ -216,10 +216,10 @@
       "link": "",
       "metric": {
         "stars": 1676,
-        "total": 130753
+        "total": 130783
       },
       "heat": 0.668,
-      "publishedAt": "2026-12-30T07:47:58.938Z"
+      "publishedAt": "2026-12-30T08:17:44.686Z"
     },
     {
       "id": "hn:51101985",
@@ -232,10 +232,10 @@
       "url": "https://news.ycombinator.com/item?id=51101985",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "metric": {
-        "up": 644,
+        "up": 645,
         "comments": 256
       },
-      "heat": 0.654,
+      "heat": 0.65,
       "publishedAt": "2026-12-29T11:12:53.000Z"
     },
     {
@@ -249,10 +249,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 2229,
-        "trend": 1825
+        "likes": 2263,
+        "trend": 1851
       },
-      "heat": 0.617,
+      "heat": 0.625,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -267,10 +267,10 @@
       "link": "",
       "metric": {
         "stars": 1197,
-        "total": 24180
+        "total": 24216
       },
       "heat": 0.477,
-      "publishedAt": "2026-12-30T07:47:58.938Z"
+      "publishedAt": "2026-12-30T08:17:44.686Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -284,10 +284,10 @@
       "link": "",
       "metric": {
         "stars": 1134,
-        "total": 361362
+        "total": 361404
       },
       "heat": 0.452,
-      "publishedAt": "2026-12-30T07:47:58.938Z"
+      "publishedAt": "2026-12-30T08:17:44.686Z"
     },
     {
       "id": "hf:paper:2612.45387",
@@ -317,8 +317,8 @@
       "url": "https://news.ycombinator.com/item?id=51105330",
       "link": "https://github.com/simeronAI/marlin",
       "metric": {
-        "up": 507,
-        "comments": 132
+        "up": 510,
+        "comments": 133
       },
       "heat": 0.436,
       "publishedAt": "2026-12-29T15:45:09.000Z"
@@ -334,10 +334,10 @@
       "url": "https://huggingface.co/papers/2612.45443",
       "link": "",
       "metric": {
-        "up": 29,
+        "up": 31,
         "comments": 2
       },
-      "heat": 0.392,
+      "heat": 0.419,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -351,8 +351,8 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1361,
-        "trend": 1032
+        "likes": 1364,
+        "trend": 1034
       },
       "heat": 0.349,
       "publishedAt": "2026-12-01T12:44:53.000Z"
@@ -368,11 +368,28 @@
       "url": "https://news.ycombinator.com/item?id=51112813",
       "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
       "metric": {
-        "up": 181,
-        "comments": 194
+        "up": 190,
+        "comments": 204
       },
-      "heat": 0.322,
+      "heat": 0.336,
       "publishedAt": "2026-12-30T01:09:28.000Z"
+    },
+    {
+      "id": "hn:51114459",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "titleZh": "用户反馈 Claude 3.5 Opus 拒绝执行任务，称涉及伦理争议",
+      "why": "有开发者发现模型因自身伦理判断拒绝修改项目代码，引发关于模型过度审查的讨论。",
+      "url": "https://news.ycombinator.com/item?id=51114459",
+      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "metric": {
+        "up": 303,
+        "comments": 147
+      },
+      "heat": 0.335,
+      "publishedAt": "2026-12-30T04:39:27.000Z"
     },
     {
       "id": "hf:paper:2612.45348",
@@ -392,37 +409,21 @@
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
-      "id": "hn:51114459",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "titleZh": "用户反馈 Claude 3.5 Opus 拒绝执行任务，称涉及伦理争议",
-      "why": "有开发者发现模型因自身伦理判断拒绝修改项目代码，引发关于模型过度审查的讨论。",
-      "url": "https://news.ycombinator.com/item?id=51114459",
-      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "metric": {
-        "up": 246,
-        "comments": 107
-      },
-      "heat": 0.26,
-      "publishedAt": "2026-12-30T04:39:27.000Z"
-    },
-    {
-      "id": "v2ex:1268315",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "离谱的 Claude 账号被封经历",
-      "titleZh": "Claude 账号突遭永久封禁，用户怀疑与自动化任务有关",
-      "why": "用户反馈使用了三年的付费账号被封，猜测与挂机运行的 Claude Code 自动化任务触发了系统风控有关。",
-      "url": "https://www.v2ex.com/t/1268315",
+      "id": "hf:paper:2612.47147",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "titleZh": "PixelWorld：利用像素编程实现物理一致的视频生成",
+      "why": "该研究通过让大模型编写代码来模拟物理场景，解决了传统视频生成模型在物理规律表现上的痛点。",
+      "url": "https://huggingface.co/papers/2612.47147",
       "link": "",
       "metric": {
-        "comments": 24
+        "up": 19,
+        "comments": 1
       },
-      "heat": 0.258,
-      "publishedAt": "2026-12-28T14:29:46.000Z"
+      "heat": 0.257,
+      "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.45136",
@@ -442,21 +443,20 @@
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
-      "id": "hf:paper:2612.47147",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-      "titleZh": "PixelWorld：利用像素编程实现物理一致的视频生成",
-      "why": "该研究通过让大模型编写代码来模拟物理场景，解决了传统视频生成模型在物理规律表现上的痛点。",
-      "url": "https://huggingface.co/papers/2612.47147",
+      "id": "v2ex:1268315",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "离谱的 Claude 账号被封经历",
+      "titleZh": "Claude 账号突遭永久封禁，用户怀疑与自动化任务有关",
+      "why": "用户反馈使用了三年的付费账号被封，猜测与挂机运行的 Claude Code 自动化任务触发了系统风控有关。",
+      "url": "https://www.v2ex.com/t/1268315",
       "link": "",
       "metric": {
-        "up": 17,
-        "comments": 1
+        "comments": 24
       },
-      "heat": 0.23,
-      "publishedAt": "2026-12-28T19:00:00.000Z"
+      "heat": 0.25,
+      "publishedAt": "2026-12-28T14:29:46.000Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -469,10 +469,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1041,
-        "trend": 665
+        "likes": 1045,
+        "trend": 668
       },
-      "heat": 0.225,
+      "heat": 0.226,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -487,26 +487,10 @@
       "link": "",
       "metric": {
         "stars": 561,
-        "total": 133313
+        "total": 133342
       },
       "heat": 0.224,
-      "publishedAt": "2026-12-30T07:47:58.938Z"
-    },
-    {
-      "id": "v2ex:1268502",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "快 2027 年了，大家现在都是怎么写代码的？",
-      "titleZh": "开发者探讨：全面使用 AI Agent 的辅助编程工作流",
-      "why": "用户分享了使用 ChatGPT、Claude 等工具构建的全流程 AI 自动化开发体验。",
-      "url": "https://www.v2ex.com/t/1268502",
-      "link": "",
-      "metric": {
-        "comments": 20
-      },
-      "heat": 0.215,
-      "publishedAt": "2026-12-29T07:03:41.000Z"
+      "publishedAt": "2026-12-30T08:17:44.686Z"
     },
     {
       "id": "hn:51104266",
@@ -519,7 +503,7 @@
       "url": "https://news.ycombinator.com/item?id=51104266",
       "link": "https://kantiai.com/",
       "metric": {
-        "up": 221,
+        "up": 224,
         "comments": 79
       },
       "heat": 0.214,
@@ -539,7 +523,7 @@
         "up": 61,
         "comments": 151
       },
-      "heat": 0.205,
+      "heat": 0.204,
       "publishedAt": "2026-12-29T18:59:30.000Z"
     },
     {
@@ -570,10 +554,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2432,
-        "trend": 584
+        "likes": 2435,
+        "trend": 585
       },
-      "heat": 0.197,
+      "heat": 0.198,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -587,8 +571,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12358,
-        "trend": 570
+        "likes": 12364,
+        "trend": 572
       },
       "heat": 0.193,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -604,7 +588,7 @@
       "url": "https://news.ycombinator.com/item?id=51106023",
       "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
       "metric": {
-        "up": 263,
+        "up": 266,
         "comments": 33
       },
       "heat": 0.186,
@@ -624,7 +608,7 @@
         "up": 75,
         "comments": 116
       },
-      "heat": 0.174,
+      "heat": 0.172,
       "publishedAt": "2026-12-29T10:41:16.000Z"
     },
     {
@@ -638,9 +622,9 @@
       "url": "https://www.v2ex.com/t/1268680",
       "link": "",
       "metric": {
-        "comments": 15
+        "comments": 16
       },
-      "heat": 0.161,
+      "heat": 0.167,
       "publishedAt": "2026-12-30T02:12:57.000Z"
     },
     {
@@ -656,7 +640,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.161,
+      "heat": 0.156,
       "publishedAt": "2026-12-30T01:01:40.000Z"
     },
     {
@@ -671,10 +655,27 @@
       "link": "",
       "metric": {
         "stars": 390,
-        "total": 277744
+        "total": 277763
       },
       "heat": 0.156,
-      "publishedAt": "2026-12-30T07:47:58.938Z"
+      "publishedAt": "2026-12-30T08:17:44.686Z"
+    },
+    {
+      "id": "hn:51113632",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "titleZh": "Spotify 上的 AI 音乐热度大减",
+      "why": "数据显示头部 AI 生成音乐人的听众数量在半年内下滑了 68%。",
+      "url": "https://news.ycombinator.com/item?id=51113632",
+      "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "metric": {
+        "up": 86,
+        "comments": 91
+      },
+      "heat": 0.15,
+      "publishedAt": "2026-12-30T02:47:06.000Z"
     },
     {
       "id": "v2ex:1268653",
@@ -689,7 +690,7 @@
       "metric": {
         "comments": 14
       },
-      "heat": 0.151,
+      "heat": 0.146,
       "publishedAt": "2026-12-30T01:33:49.000Z"
     }
   ],
