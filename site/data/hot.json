@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:18:00.571Z",
+  "updatedAt": "2026-12-30T17:47:44.169Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51114459",
       "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "metric": {
-        "up": 1124,
-        "comments": 494
+        "up": 1171,
+        "comments": 507
       },
       "heat": 1,
       "publishedAt": "2026-12-30T04:39:27.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2631,
-        "total": 32247
+        "total": 32297
       },
       "heat": 1,
-      "publishedAt": "2026-12-30T17:18:00.571Z"
+      "publishedAt": "2026-12-30T17:47:44.169Z"
     },
     {
       "id": "hf:paper:2612.45409",
@@ -97,10 +97,10 @@
       "url": "https://huggingface.co/papers/2612.44245",
       "link": "",
       "metric": {
-        "up": 82,
+        "up": 83,
         "comments": 2
       },
-      "heat": 0.965,
+      "heat": 0.976,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 2252,
-        "total": 14548
+        "total": 14570
       },
       "heat": 0.856,
-      "publishedAt": "2026-12-30T17:18:00.571Z"
+      "publishedAt": "2026-12-30T17:47:44.169Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -165,10 +165,10 @@
       "link": "",
       "metric": {
         "stars": 2028,
-        "total": 31674
+        "total": 31706
       },
       "heat": 0.771,
-      "publishedAt": "2026-12-30T17:18:00.571Z"
+      "publishedAt": "2026-12-30T17:47:44.169Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -181,10 +181,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 2754,
-        "trend": 2273
+        "likes": 2788,
+        "trend": 2303
       },
-      "heat": 0.669,
+      "heat": 0.677,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -199,10 +199,10 @@
       "link": "",
       "metric": {
         "stars": 1703,
-        "total": 362060
+        "total": 362085
       },
       "heat": 0.647,
-      "publishedAt": "2026-12-30T17:18:00.571Z"
+      "publishedAt": "2026-12-30T17:47:44.169Z"
     },
     {
       "id": "github:pbakaus/impeccable",
@@ -216,10 +216,10 @@
       "link": "",
       "metric": {
         "stars": 1077,
-        "total": 133757
+        "total": 133774
       },
       "heat": 0.409,
-      "publishedAt": "2026-12-30T17:18:00.571Z"
+      "publishedAt": "2026-12-30T17:47:44.169Z"
     },
     {
       "id": "v2ex:1268809",
@@ -238,21 +238,21 @@
       "publishedAt": "2026-12-30T07:46:38.000Z"
     },
     {
-      "id": "hn:51112813",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "ChatGPT is not your friend",
-      "titleZh": "深度反思：为什么说 ChatGPT 并非你的朋友",
-      "why": "文章探讨了 AI 作为商业产品对用户隐私与决策的影响，引发社区关于 AI 依赖的深入讨论。",
-      "url": "https://news.ycombinator.com/item?id=51112813",
-      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "id": "hf:paper:2612.45443",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+      "titleZh": "HandCrafter：通过多视角视频扩散先验实现单目3D手部动作重建",
+      "why": "该框架解决了手物交互视频中因遮挡导致的3D手部动作重建难题。",
+      "url": "https://huggingface.co/papers/2612.45443",
+      "link": "",
       "metric": {
-        "up": 246,
-        "comments": 281
+        "up": 33,
+        "comments": 2
       },
-      "heat": 0.383,
-      "publishedAt": "2026-12-30T01:09:28.000Z"
+      "heat": 0.388,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.43893",
@@ -272,23 +272,6 @@
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
-      "id": "hf:paper:2612.45443",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
-      "titleZh": "HandCrafter：通过多视角视频扩散先验实现单目3D手部动作重建",
-      "why": "该框架解决了手物交互视频中因遮挡导致的3D手部动作重建难题。",
-      "url": "https://huggingface.co/papers/2612.45443",
-      "link": "",
-      "metric": {
-        "up": 32,
-        "comments": 2
-      },
-      "heat": 0.376,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
       "id": "github:thisnick/agent-wechat",
       "src": "github",
       "source": "GitHub 趋势",
@@ -300,10 +283,27 @@
       "link": "",
       "metric": {
         "stars": 978,
-        "total": 5759
+        "total": 5760
       },
       "heat": 0.372,
-      "publishedAt": "2026-12-30T17:18:00.571Z"
+      "publishedAt": "2026-12-30T17:47:44.169Z"
+    },
+    {
+      "id": "hn:51112813",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "ChatGPT is not your friend",
+      "titleZh": "深度反思：为什么说 ChatGPT 并非你的朋友",
+      "why": "文章探讨了 AI 作为商业产品对用户隐私与决策的影响，引发社区关于 AI 依赖的深入讨论。",
+      "url": "https://news.ycombinator.com/item?id=51112813",
+      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "metric": {
+        "up": 247,
+        "comments": 282
+      },
+      "heat": 0.371,
+      "publishedAt": "2026-12-30T01:09:28.000Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -317,10 +317,10 @@
       "link": "",
       "metric": {
         "stars": 779,
-        "total": 278027
+        "total": 278040
       },
       "heat": 0.296,
-      "publishedAt": "2026-12-30T17:18:00.571Z"
+      "publishedAt": "2026-12-30T17:47:44.169Z"
     },
     {
       "id": "hf:paper:2612.45348",
@@ -367,10 +367,10 @@
       "link": "",
       "metric": {
         "stars": 626,
-        "total": 97097
+        "total": 97105
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-30T17:18:00.571Z"
+      "publishedAt": "2026-12-30T17:47:44.169Z"
     },
     {
       "id": "hf:paper:2612.45136",
@@ -417,10 +417,10 @@
       "link": "",
       "metric": {
         "stars": 600,
-        "total": 2676
+        "total": 2688
       },
       "heat": 0.228,
-      "publishedAt": "2026-12-30T17:18:00.571Z"
+      "publishedAt": "2026-12-30T17:47:44.169Z"
     },
     {
       "id": "hf:paper:2612.47147",
@@ -451,10 +451,10 @@
       "link": "",
       "metric": {
         "stars": 584,
-        "total": 345963
+        "total": 345978
       },
       "heat": 0.222,
-      "publishedAt": "2026-12-30T17:18:00.571Z"
+      "publishedAt": "2026-12-30T17:47:44.169Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -468,9 +468,9 @@
       "link": "",
       "metric": {
         "likes": 1390,
-        "trend": 743
+        "trend": 720
       },
-      "heat": 0.219,
+      "heat": 0.212,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -484,10 +484,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1094,
-        "trend": 707
+        "likes": 1097,
+        "trend": 704
       },
-      "heat": 0.208,
+      "heat": 0.207,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -501,10 +501,10 @@
       "url": "https://news.ycombinator.com/item?id=51115249",
       "link": "https://trinkle23897.github.io/beating-neural-nets/",
       "metric": {
-        "up": 248,
-        "comments": 84
+        "up": 257,
+        "comments": 85
       },
-      "heat": 0.197,
+      "heat": 0.195,
       "publishedAt": "2026-12-30T06:35:19.000Z"
     },
     {
@@ -519,27 +519,10 @@
       "link": "",
       "metric": {
         "stars": 504,
-        "total": 226090
+        "total": 226112
       },
       "heat": 0.192,
-      "publishedAt": "2026-12-30T17:18:00.571Z"
-    },
-    {
-      "id": "hn:51108165",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: What is the end game of AI?",
-      "titleZh": "Hacker News热议：AI最终会取代人类所有工作吗？",
-      "why": "网友探讨AI模型能力不断提升后，人类劳动价值及未来生存状态的深度思考。",
-      "url": "https://news.ycombinator.com/item?id=51108165",
-      "link": "",
-      "metric": {
-        "up": 65,
-        "comments": 164
-      },
-      "heat": 0.186,
-      "publishedAt": "2026-12-29T18:59:30.000Z"
+      "publishedAt": "2026-12-30T17:47:44.169Z"
     },
     {
       "id": "github:opendatalab/mineru",
@@ -553,10 +536,27 @@
       "link": "",
       "metric": {
         "stars": 487,
-        "total": 89481
+        "total": 89494
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-30T17:18:00.571Z"
+      "publishedAt": "2026-12-30T17:47:44.169Z"
+    },
+    {
+      "id": "hn:51108165",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: What is the end game of AI?",
+      "titleZh": "Hacker News热议：AI最终会取代人类所有工作吗？",
+      "why": "网友探讨AI模型能力不断提升后，人类劳动价值及未来生存状态的深度思考。",
+      "url": "https://news.ycombinator.com/item?id=51108165",
+      "link": "",
+      "metric": {
+        "up": 65,
+        "comments": 166
+      },
+      "heat": 0.182,
+      "publishedAt": "2026-12-29T18:59:30.000Z"
     },
     {
       "id": "v2ex:1268653",
@@ -602,8 +602,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12432,
-        "trend": 576
+        "likes": 12433,
+        "trend": 573
       },
       "heat": 0.169,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -619,28 +619,11 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2471,
-        "trend": 567
-      },
-      "heat": 0.167,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hn:51113632",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "titleZh": "Spotify 上的 AI 音乐热度大减",
-      "why": "数据显示头部 AI 生成音乐人的听众数量在半年内下滑了 68%。",
-      "url": "https://news.ycombinator.com/item?id=51113632",
-      "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "metric": {
-        "up": 104,
-        "comments": 123
+        "likes": 2472,
+        "trend": 564
       },
       "heat": 0.166,
-      "publishedAt": "2026-12-30T02:47:06.000Z"
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
@@ -653,11 +636,28 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 632,
-        "trend": 555
+        "likes": 641,
+        "trend": 563
       },
-      "heat": 0.163,
+      "heat": 0.166,
       "publishedAt": "2026-12-28T07:14:29.000Z"
+    },
+    {
+      "id": "hn:51113632",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "titleZh": "Spotify 上的 AI 音乐热度大减",
+      "why": "数据显示头部 AI 生成音乐人的听众数量在半年内下滑了 68%。",
+      "url": "https://news.ycombinator.com/item?id=51113632",
+      "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "metric": {
+        "up": 105,
+        "comments": 123
+      },
+      "heat": 0.161,
+      "publishedAt": "2026-12-30T02:47:06.000Z"
     },
     {
       "id": "v2ex:1268643",
@@ -676,20 +676,21 @@
       "publishedAt": "2026-12-30T01:01:40.000Z"
     },
     {
-      "id": "v2ex:1268590",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "claude 被封后，我怎么应对戒断反应的",
-      "titleZh": "Claude 账号被封后的替代工具使用心得",
-      "why": "分享了 Claude 账号受限后尝试 ChatGPT、MiniMax 等模型的对比体验。",
-      "url": "https://www.v2ex.com/t/1268590",
+      "id": "github:coreyhaines31/marketingskills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "coreyhaines31/marketingskills：Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "titleZh": "Marketing Skills：Claude Code 的市场营销技能库",
+      "why": "为 AI Agent 提供 SEO 和文案等专业技能，旨在增强 Claude Code 的实战表现。",
+      "url": "https://github.com/coreyhaines31/marketingskills",
       "link": "",
       "metric": {
-        "comments": 14
+        "stars": 409,
+        "total": 69775
       },
-      "heat": 0.149,
-      "publishedAt": "2026-12-29T12:41:02.000Z"
+      "heat": 0.155,
+      "publishedAt": "2026-12-30T17:47:44.169Z"
     }
   ],
   "homeCount": 5
