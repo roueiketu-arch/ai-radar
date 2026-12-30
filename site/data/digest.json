@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-29T17:47:51.004Z",
-  "rangeStart": "2026-12-22T17:47:44.569Z",
-  "rangeEnd": "2026-12-29T17:47:44.569Z",
-  "total": 10,
-  "intro": "本周AI领域变动频繁：OpenAI发布强悍的GPT-6.3 Astra及Voyager系列，Google遭遇Gemini源代码泄露，厂商在隐私安全与合规性方面的动作也显著增加。",
+  "generatedAt": "2026-12-30T06:17:59.177Z",
+  "rangeStart": "2026-12-23T06:17:54.608Z",
+  "rangeEnd": "2026-12-30T06:17:54.608Z",
+  "total": 8,
+  "intro": "本周 AI 领域变动频繁：Google 发布全新 Gemini 系列模型，但同时面临代码泄露危机；Anthropic 响应隐私关切优化功能，Meta 持续加码开源音乐模型。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
-      "id": "openai-news:aeb6ccc70b9b",
-      "title": "OpenAI推出GPT-6.3 Astra及金融服务版ChatGPT更新",
-      "summary": "OpenAI发布了GPT-6.3 Astra模型，在金融推理、判断力及搜索能力上显著提升。该模型在内部投行任务评估中表现优于Claude Fable 5.2且成本更低。同时更新了金融服务版ChatGPT，新增了公司筛选工具，并整合了LSEG共识估算与Grata Intelligence私有公司数据，旨在帮助金融专业人士更高效地进行深度分析。",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "vendor": "OpenAI",
+      "id": "google-ai-blog:8f5e311dbe36",
+      "title": "Google 发布 Gemini Helium 与 Titanium 模型",
+      "summary": "Google 推出 Gemini Helium 和 Gemini Titanium。Helium 主打高性能与低成本，在保持顶尖智能水平的同时减少了 40% 的输出 Token；Titanium 则是专注于网络安全领域的模型，能发现更多漏洞。Helium 已在 API、AI Studio 及各 Gemini 产品中上线，Titanium 则面向获批合作伙伴开放。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "vendor": "Google",
       "category": "model",
       "importance": 5,
-      "publishedAt": "2026-12-22T19:00:00.000Z",
-      "why": "GPT-6.3 Astra在金融推理能力上更进一步，对垂直领域专业任务具有参考价值。"
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "why": "Helium 模型兼顾高性能与低成本，显著降低了开发者的 API 使用成本。"
     },
     {
       "id": "hn:51104011",
@@ -26,18 +26,7 @@
       "category": "statement",
       "importance": 4,
       "publishedAt": "2026-12-29T14:16:35.000Z",
-      "why": "Gemini核心代码遭窃，提醒开发者关注大模型研发环境的安全风险与合规边界。"
-    },
-    {
-      "id": "openai-news:47c8b3394061",
-      "title": "OpenAI推出Voyager系列模型及GPT-Ada",
-      "summary": "OpenAI发布了Voyager模型系列，旨在辅助艺术家创建可编辑的动画内容。首批模型之一GPT-Ada能够编写代码并调用3D专业工具，实现对场景光照、角色动作及摄像机轨迹的精确控制。该模型目前已向部分企业和研究机构开放早期访问。",
-      "url": "https://openai.com/index/animating-worlds",
-      "vendor": "OpenAI",
-      "category": "model",
-      "importance": 4,
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "why": "Voyager系列开启了AI控制3D专业软件的新范式，有望改变动画与开发的工作流。"
+      "why": "Gemini 4 源代码遭窃，反映了顶级模型研发环节的潜在安全风险与行业挑战。"
     },
     {
       "id": "hn:51101985",
@@ -48,7 +37,18 @@
       "category": "feature",
       "importance": 3,
       "publishedAt": "2026-12-29T11:12:53.000Z",
-      "why": "Anthropic因隐私争议移除后台扫描功能，反映出行业对模型端侧行为监控的收紧。"
+      "why": "Anthropic 移除设备扫描功能，表明 AI 服务对用户隐私保护机制的重视。"
+    },
+    {
+      "id": "hn:51094636",
+      "title": "Meta 发布全新音乐音源分离模型 Stem Fission",
+      "summary": "Meta 开源了名为 Stem Fission 的音乐音源分离模型，该模型可将歌曲拆分为人声、鼓、贝斯及其他乐器轨道。研究表明其在 MUSDB18-HQ 基准测试中达到了行业领先水平，且在盲听测试中表现与原始母带音轨相当。目前模型权重及推理代码已在 MIT 协议下开源，开发者可直接使用。",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "vendor": "Meta",
+      "category": "model",
+      "importance": 3,
+      "publishedAt": "2026-12-28T21:28:47.000Z",
+      "why": "Meta 开源 Stem Fission 模型，为音乐处理与音频工程开发者提供了顶尖工具。"
     },
     {
       "id": "openrouter:moonshotai/kimi-k3.2-flash",
@@ -59,7 +59,7 @@
       "category": "model",
       "importance": 3,
       "publishedAt": "2026-12-25T13:57:46.000Z",
-      "why": "Kimi K3.2 Flash以百万级上下文和极具竞争力的价格，为长文本处理提供高性价比方案。"
+      "why": "Kimi K3.2 Flash 提供百万级上下文与高性价比，是处理长文档任务的有力选择。"
     }
   ]
 }

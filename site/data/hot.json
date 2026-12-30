@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T05:47:45.371Z",
+  "updatedAt": "2026-12-30T06:17:54.608Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 25
+      "count": 24
     },
     "v2ex": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=51104148",
       "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "metric": {
-        "up": 928,
+        "up": 929,
         "comments": 413
       },
       "heat": 1,
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2508,
-        "total": 30782
+        "total": 30817
       },
       "heat": 1,
-      "publishedAt": "2026-12-30T05:47:45.371Z"
+      "publishedAt": "2026-12-30T06:17:54.608Z"
     },
     {
       "id": "hf:paper:2612.44721",
@@ -80,7 +80,7 @@
       "url": "https://huggingface.co/papers/2612.44721",
       "link": "",
       "metric": {
-        "up": 69,
+        "up": 71,
         "comments": 1
       },
       "heat": 1,
@@ -131,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 2086,
-        "total": 13565
+        "total": 13624
       },
       "heat": 0.832,
-      "publishedAt": "2026-12-30T05:47:45.371Z"
+      "publishedAt": "2026-12-30T06:17:54.608Z"
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -148,10 +148,27 @@
       "link": "",
       "metric": {
         "stars": 1877,
-        "total": 5406
+        "total": 5437
       },
       "heat": 0.748,
-      "publishedAt": "2026-12-30T05:47:45.371Z"
+      "publishedAt": "2026-12-30T06:17:54.608Z"
+    },
+    {
+      "id": "hf:paper:2612.45408",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "titleZh": "GWM-Elysium-v1：面向实时全能交互的智能体世界模型",
+      "why": "该模型通过融合智能体规划与连续内容生成，旨在解决交互式场景中实时推理与视听连贯性的挑战。",
+      "url": "https://huggingface.co/papers/2612.45408",
+      "link": "",
+      "metric": {
+        "up": 53,
+        "comments": 1
+      },
+      "heat": 0.746,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "github:panniantong/agent-reach",
@@ -165,27 +182,10 @@
       "link": "",
       "metric": {
         "stars": 1676,
-        "total": 130614
+        "total": 130652
       },
       "heat": 0.668,
-      "publishedAt": "2026-12-30T05:47:45.371Z"
-    },
-    {
-      "id": "hf:paper:2612.45408",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-      "titleZh": "GWM-Elysium-v1：面向实时全能交互的智能体世界模型",
-      "why": "该模型通过融合智能体规划与连续内容生成，旨在解决交互式场景中实时推理与视听连贯性的挑战。",
-      "url": "https://huggingface.co/papers/2612.45408",
-      "link": "",
-      "metric": {
-        "up": 46,
-        "comments": 1
-      },
-      "heat": 0.667,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
+      "publishedAt": "2026-12-30T06:17:54.608Z"
     },
     {
       "id": "hn:51101985",
@@ -201,7 +201,7 @@
         "up": 642,
         "comments": 254
       },
-      "heat": 0.656,
+      "heat": 0.655,
       "publishedAt": "2026-12-29T11:12:53.000Z"
     },
     {
@@ -215,11 +215,28 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 2135,
-        "trend": 1738
+        "likes": 2161,
+        "trend": 1763
       },
-      "heat": 0.63,
+      "heat": 0.621,
       "publishedAt": "2026-12-17T03:48:21.000Z"
+    },
+    {
+      "id": "hf:paper:2612.44245",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "When Agents Can Rewrite Model Weights",
+      "titleZh": "研究发现：AI Agent可以直接修改模型权重",
+      "why": "研究探讨了智能体通过直接编辑模型权重来优化性能的可能性与局限性。",
+      "url": "https://huggingface.co/papers/2612.44245",
+      "link": "",
+      "metric": {
+        "up": 43,
+        "comments": 1
+      },
+      "heat": 0.606,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.45409",
@@ -232,11 +249,28 @@
       "url": "https://huggingface.co/papers/2612.45409",
       "link": "",
       "metric": {
-        "up": 36,
+        "up": 40,
         "comments": 1
       },
-      "heat": 0.522,
+      "heat": 0.563,
       "publishedAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "id": "github:thysrael/horizon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "Thysrael/Horizon：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "titleZh": "开源项目 Horizon：打造你的 AI 新闻雷达",
+      "why": "该工具能自动汇总资讯并生成中英文日报，因其实用性受到开发者关注。",
+      "url": "https://github.com/Thysrael/Horizon",
+      "link": "",
+      "metric": {
+        "stars": 1197,
+        "total": 24083
+      },
+      "heat": 0.477,
+      "publishedAt": "2026-12-30T06:17:54.608Z"
     },
     {
       "id": "hf:paper:2612.45387",
@@ -252,41 +286,7 @@
         "up": 33,
         "comments": 2
       },
-      "heat": 0.478,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "github:thysrael/horizon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "Thysrael/Horizon：📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "titleZh": "开源项目 Horizon：打造你的 AI 新闻雷达",
-      "why": "该工具能自动汇总资讯并生成中英文日报，因其实用性受到开发者关注。",
-      "url": "https://github.com/Thysrael/Horizon",
-      "link": "",
-      "metric": {
-        "stars": 1197,
-        "total": 24057
-      },
-      "heat": 0.477,
-      "publishedAt": "2026-12-30T05:47:45.371Z"
-    },
-    {
-      "id": "hf:paper:2612.44245",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "When Agents Can Rewrite Model Weights",
-      "titleZh": "研究发现：AI Agent可以直接修改模型权重",
-      "why": "研究探讨了智能体通过直接编辑模型权重来优化性能的可能性与局限性。",
-      "url": "https://huggingface.co/papers/2612.44245",
-      "link": "",
-      "metric": {
-        "up": 32,
-        "comments": 1
-      },
-      "heat": 0.464,
+      "heat": 0.465,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -301,10 +301,10 @@
       "link": "",
       "metric": {
         "stars": 1134,
-        "total": 361208
+        "total": 361239
       },
       "heat": 0.452,
-      "publishedAt": "2026-12-30T05:47:45.371Z"
+      "publishedAt": "2026-12-30T06:17:54.608Z"
     },
     {
       "id": "hn:51105330",
@@ -317,28 +317,11 @@
       "url": "https://news.ycombinator.com/item?id=51105330",
       "link": "https://github.com/simeronAI/marlin",
       "metric": {
-        "up": 490,
-        "comments": 123
+        "up": 495,
+        "comments": 124
       },
-      "heat": 0.42,
+      "heat": 0.423,
       "publishedAt": "2026-12-29T15:45:09.000Z"
-    },
-    {
-      "id": "hf:model:zai-org/GLM-5.4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "zai-org/GLM-5.4（text-generation）",
-      "titleZh": "Hugging Face 热门模型：GLM-5.4",
-      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "link": "",
-      "metric": {
-        "likes": 1353,
-        "trend": 1026
-      },
-      "heat": 0.372,
-      "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
       "id": "hf:paper:2612.45443",
@@ -351,11 +334,28 @@
       "url": "https://huggingface.co/papers/2612.45443",
       "link": "",
       "metric": {
-        "up": 24,
+        "up": 28,
         "comments": 2
       },
-      "heat": 0.348,
+      "heat": 0.394,
       "publishedAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:zai-org/GLM-5.4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "zai-org/GLM-5.4（text-generation）",
+      "titleZh": "Hugging Face 热门模型：GLM-5.4",
+      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "link": "",
+      "metric": {
+        "likes": 1355,
+        "trend": 1028
+      },
+      "heat": 0.362,
+      "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
       "id": "hn:51112813",
@@ -368,10 +368,10 @@
       "url": "https://news.ycombinator.com/item?id=51112813",
       "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
       "metric": {
-        "up": 153,
-        "comments": 168
+        "up": 158,
+        "comments": 175
       },
-      "heat": 0.279,
+      "heat": 0.289,
       "publishedAt": "2026-12-30T01:09:28.000Z"
     },
     {
@@ -401,28 +401,28 @@
       "url": "https://huggingface.co/papers/2612.45136",
       "link": "",
       "metric": {
-        "up": 18,
+        "up": 19,
         "comments": 1
       },
-      "heat": 0.261,
+      "heat": 0.268,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
-      "id": "hf:model:FermionResearch/Neutrino-2",
+      "id": "hf:paper:2612.45348",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "model",
-      "title": "FermionResearch/Neutrino-2（text-generation）",
-      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
-      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "kind": "paper",
+      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+      "titleZh": "CodeWorld-Bench：代码生成视频效果评测基准",
+      "why": "该基准测试全面评估从场景构建到视频合成的代码生成模型能力。",
+      "url": "https://huggingface.co/papers/2612.45348",
       "link": "",
       "metric": {
-        "likes": 1033,
-        "trend": 657
+        "up": 17,
+        "comments": 1
       },
-      "heat": 0.238,
-      "publishedAt": "2026-12-23T13:48:21.000Z"
+      "heat": 0.239,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "v2ex:1268502",
@@ -441,6 +441,23 @@
       "publishedAt": "2026-12-29T07:03:41.000Z"
     },
     {
+      "id": "hf:model:FermionResearch/Neutrino-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "FermionResearch/Neutrino-2（text-generation）",
+      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
+      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "link": "",
+      "metric": {
+        "likes": 1037,
+        "trend": 661
+      },
+      "heat": 0.233,
+      "publishedAt": "2026-12-23T13:48:21.000Z"
+    },
+    {
       "id": "github:pbakaus/impeccable",
       "src": "github",
       "source": "GitHub 趋势",
@@ -452,10 +469,27 @@
       "link": "",
       "metric": {
         "stars": 561,
-        "total": 133227
+        "total": 133259
       },
       "heat": 0.224,
-      "publishedAt": "2026-12-30T05:47:45.371Z"
+      "publishedAt": "2026-12-30T06:17:54.608Z"
+    },
+    {
+      "id": "hn:51104266",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "titleZh": "Kanti TTS：仅254KB的开源超轻量级语音合成模型",
+      "why": "因其极小的体积和仅依赖CPU运行的特性，在低功耗设备上表现出色。",
+      "url": "https://news.ycombinator.com/item?id=51104266",
+      "link": "https://kantiai.com/",
+      "metric": {
+        "up": 217,
+        "comments": 79
+      },
+      "heat": 0.214,
+      "publishedAt": "2026-12-29T14:34:56.000Z"
     },
     {
       "id": "hf:paper:2612.44332",
@@ -471,25 +505,8 @@
         "up": 15,
         "comments": 3
       },
-      "heat": 0.217,
+      "heat": 0.211,
       "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51104266",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "titleZh": "Kanti TTS：仅254KB的开源超轻量级语音合成模型",
-      "why": "因其极小的体积和仅依赖CPU运行的特性，在低功耗设备上表现出色。",
-      "url": "https://news.ycombinator.com/item?id=51104266",
-      "link": "https://kantiai.com/",
-      "metric": {
-        "up": 216,
-        "comments": 79
-      },
-      "heat": 0.213,
-      "publishedAt": "2026-12-29T14:34:56.000Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -502,62 +519,11 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2428,
-        "trend": 589
+        "likes": 2431,
+        "trend": 588
       },
-      "heat": 0.213,
+      "heat": 0.207,
       "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "阿里发布Qwen4-35B-A3B模型",
-      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 12339,
-        "trend": 564
-      },
-      "heat": 0.204,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hf:paper:2612.45348",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
-      "titleZh": "CodeWorld-Bench：代码生成视频效果评测基准",
-      "why": "该基准测试全面评估从场景构建到视频合成的代码生成模型能力。",
-      "url": "https://huggingface.co/papers/2612.45348",
-      "link": "",
-      "metric": {
-        "up": 14,
-        "comments": 1
-      },
-      "heat": 0.203,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.44391",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
-      "titleZh": "Codar-DNA-Bench：评估DNA大模型对基因组的处理能力",
-      "why": "研究者发布了专门评估DNA语言模型在复杂基因组区域识别和区分能力的基准测试。",
-      "url": "https://huggingface.co/papers/2612.44391",
-      "link": "",
-      "metric": {
-        "up": 14,
-        "comments": 2
-      },
-      "heat": 0.203,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "hn:51108165",
@@ -577,21 +543,38 @@
       "publishedAt": "2026-12-29T18:59:30.000Z"
     },
     {
-      "id": "hn:51099528",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI is making everything sound the same",
-      "titleZh": "AI 正在让所有内容变得同质化",
-      "why": "网友讨论生成式 AI 泛滥导致内容风格趋同的现象与困境。",
-      "url": "https://news.ycombinator.com/item?id=51099528",
-      "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "阿里发布Qwen4-35B-A3B模型",
+      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
       "metric": {
-        "up": 155,
-        "comments": 81
+        "likes": 12343,
+        "trend": 565
       },
-      "heat": 0.181,
-      "publishedAt": "2026-12-29T05:47:47.000Z"
+      "heat": 0.199,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hf:paper:2612.44391",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+      "titleZh": "Codar-DNA-Bench：评估DNA大模型对基因组的处理能力",
+      "why": "研究者发布了专门评估DNA语言模型在复杂基因组区域识别和区分能力的基准测试。",
+      "url": "https://huggingface.co/papers/2612.44391",
+      "link": "",
+      "metric": {
+        "up": 14,
+        "comments": 2
+      },
+      "heat": 0.197,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "hn:51106023",
@@ -604,10 +587,10 @@
       "url": "https://news.ycombinator.com/item?id=51106023",
       "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
       "metric": {
-        "up": 252,
-        "comments": 31
+        "up": 255,
+        "comments": 32
       },
-      "heat": 0.179,
+      "heat": 0.182,
       "publishedAt": "2026-12-29T16:30:26.000Z"
     },
     {
@@ -626,6 +609,22 @@
       },
       "heat": 0.175,
       "publishedAt": "2026-12-29T10:41:16.000Z"
+    },
+    {
+      "id": "v2ex:1268643",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Google Gemimi 代码被盗",
+      "titleZh": "Google Gemini 代码被泄露讨论",
+      "why": "针对近期Gemini部分代码遭泄露及安全性引发网友质疑。",
+      "url": "https://www.v2ex.com/t/1268643",
+      "link": "",
+      "metric": {
+        "comments": 15
+      },
+      "heat": 0.174,
+      "publishedAt": "2026-12-30T01:01:40.000Z"
     },
     {
       "id": "v2ex:1268680",
@@ -655,10 +654,10 @@
       "link": "",
       "metric": {
         "stars": 390,
-        "total": 277673
+        "total": 277694
       },
       "heat": 0.156,
-      "publishedAt": "2026-12-30T05:47:45.371Z"
+      "publishedAt": "2026-12-30T06:17:54.608Z"
     },
     {
       "id": "v2ex:1268653",
