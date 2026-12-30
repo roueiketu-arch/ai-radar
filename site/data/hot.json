@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T18:17:41.983Z",
+  "updatedAt": "2026-12-30T18:47:42.591Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 20
+      "count": 19
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51114459",
       "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "metric": {
-        "up": 1206,
-        "comments": 519
+        "up": 1230,
+        "comments": 526
       },
       "heat": 1,
       "publishedAt": "2026-12-30T04:39:27.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1268544",
       "link": "",
       "metric": {
-        "comments": 94
+        "comments": 95
       },
       "heat": 1,
       "publishedAt": "2026-12-29T09:09:25.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2631,
-        "total": 32332
+        "total": 32351
       },
       "heat": 1,
-      "publishedAt": "2026-12-30T18:17:41.983Z"
+      "publishedAt": "2026-12-30T18:47:42.591Z"
     },
     {
       "id": "hf:paper:2612.45409",
@@ -97,10 +97,10 @@
       "url": "https://huggingface.co/papers/2612.45408",
       "link": "",
       "metric": {
-        "up": 84,
+        "up": 86,
         "comments": 1
       },
-      "heat": 0.977,
+      "heat": 1,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -121,6 +121,23 @@
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
+      "id": "github:0x0funky/agent-sprite-forge",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "0x0funky/agent-sprite-forge：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "titleZh": "Agent-Sprite-Forge：利用AI Agent一键生成2D游戏素材",
+      "why": "开发者利用AI Agent能力，让用户通过简单的指令就能生成游戏角色、动作及地图。",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "link": "",
+      "metric": {
+        "stars": 2252,
+        "total": 14604
+      },
+      "heat": 0.856,
+      "publishedAt": "2026-12-30T18:47:42.591Z"
+    },
+    {
       "id": "v2ex:1268337",
       "src": "v2ex",
       "source": "V2EX",
@@ -133,25 +150,8 @@
       "metric": {
         "comments": 81
       },
-      "heat": 0.862,
+      "heat": 0.853,
       "publishedAt": "2026-12-28T22:49:55.000Z"
-    },
-    {
-      "id": "github:0x0funky/agent-sprite-forge",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "0x0funky/agent-sprite-forge：Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "titleZh": "Agent-Sprite-Forge：利用AI Agent一键生成2D游戏素材",
-      "why": "开发者利用AI Agent能力，让用户通过简单的指令就能生成游戏角色、动作及地图。",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "link": "",
-      "metric": {
-        "stars": 2252,
-        "total": 14587
-      },
-      "heat": 0.856,
-      "publishedAt": "2026-12-30T18:17:41.983Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -165,10 +165,10 @@
       "link": "",
       "metric": {
         "stars": 2028,
-        "total": 31739
+        "total": 31768
       },
       "heat": 0.771,
-      "publishedAt": "2026-12-30T18:17:41.983Z"
+      "publishedAt": "2026-12-30T18:47:42.591Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -181,10 +181,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 2819,
-        "trend": 2325
+        "likes": 2847,
+        "trend": 2350
       },
-      "heat": 0.676,
+      "heat": 0.683,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -199,10 +199,10 @@
       "link": "",
       "metric": {
         "stars": 1703,
-        "total": 362114
+        "total": 362138
       },
       "heat": 0.647,
-      "publishedAt": "2026-12-30T18:17:41.983Z"
+      "publishedAt": "2026-12-30T18:47:42.591Z"
     },
     {
       "id": "github:pbakaus/impeccable",
@@ -216,10 +216,10 @@
       "link": "",
       "metric": {
         "stars": 1077,
-        "total": 133795
+        "total": 133808
       },
       "heat": 0.409,
-      "publishedAt": "2026-12-30T18:17:41.983Z"
+      "publishedAt": "2026-12-30T18:47:42.591Z"
     },
     {
       "id": "v2ex:1268809",
@@ -234,7 +234,7 @@
       "metric": {
         "comments": 38
       },
-      "heat": 0.404,
+      "heat": 0.4,
       "publishedAt": "2026-12-30T07:46:38.000Z"
     },
     {
@@ -269,7 +269,7 @@
         "total": 5762
       },
       "heat": 0.372,
-      "publishedAt": "2026-12-30T18:17:41.983Z"
+      "publishedAt": "2026-12-30T18:47:42.591Z"
     },
     {
       "id": "hf:paper:2612.43893",
@@ -299,10 +299,10 @@
       "url": "https://news.ycombinator.com/item?id=51112813",
       "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
       "metric": {
-        "up": 247,
+        "up": 248,
         "comments": 282
       },
-      "heat": 0.361,
+      "heat": 0.356,
       "publishedAt": "2026-12-30T01:09:28.000Z"
     },
     {
@@ -317,10 +317,10 @@
       "link": "",
       "metric": {
         "stars": 779,
-        "total": 278052
+        "total": 278066
       },
       "heat": 0.296,
-      "publishedAt": "2026-12-30T18:17:41.983Z"
+      "publishedAt": "2026-12-30T18:47:42.591Z"
     },
     {
       "id": "hf:paper:2612.45348",
@@ -352,7 +352,7 @@
       "metric": {
         "comments": 23
       },
-      "heat": 0.245,
+      "heat": 0.242,
       "publishedAt": "2026-12-30T06:18:37.000Z"
     },
     {
@@ -367,26 +367,10 @@
       "link": "",
       "metric": {
         "stars": 626,
-        "total": 97118
+        "total": 97127
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-30T18:17:41.983Z"
-    },
-    {
-      "id": "v2ex:1268680",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 客户端有 Umber Finch 监测模块，居然在这里没有帖子？",
-      "titleZh": "Claude客户端被曝存在Umber Finch监测模块",
-      "why": "官方确认客户端曾存在监测模块并承诺移除，引发用户隐私担忧。",
-      "url": "https://www.v2ex.com/t/1268680",
-      "link": "",
-      "metric": {
-        "comments": 22
-      },
-      "heat": 0.234,
-      "publishedAt": "2026-12-30T02:12:57.000Z"
+      "publishedAt": "2026-12-30T18:47:42.591Z"
     },
     {
       "id": "hf:paper:2612.45136",
@@ -406,6 +390,22 @@
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
+      "id": "v2ex:1268680",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude 客户端有 Umber Finch 监测模块，居然在这里没有帖子？",
+      "titleZh": "Claude客户端被曝存在Umber Finch监测模块",
+      "why": "官方确认客户端曾存在监测模块并承诺移除，引发用户隐私担忧。",
+      "url": "https://www.v2ex.com/t/1268680",
+      "link": "",
+      "metric": {
+        "comments": 22
+      },
+      "heat": 0.232,
+      "publishedAt": "2026-12-30T02:12:57.000Z"
+    },
+    {
       "id": "github:yushui2022/moltskin-browser",
       "src": "github",
       "source": "GitHub 趋势",
@@ -417,10 +417,10 @@
       "link": "",
       "metric": {
         "stars": 600,
-        "total": 2696
+        "total": 2705
       },
       "heat": 0.228,
-      "publishedAt": "2026-12-30T18:17:41.983Z"
+      "publishedAt": "2026-12-30T18:47:42.591Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -434,10 +434,10 @@
       "link": "",
       "metric": {
         "stars": 584,
-        "total": 345988
+        "total": 346001
       },
       "heat": 0.222,
-      "publishedAt": "2026-12-30T18:17:41.983Z"
+      "publishedAt": "2026-12-30T18:47:42.591Z"
     },
     {
       "id": "hf:paper:2612.47147",
@@ -467,10 +467,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1104,
-        "trend": 706
+        "likes": 1107,
+        "trend": 702
       },
-      "heat": 0.205,
+      "heat": 0.204,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -485,9 +485,9 @@
       "link": "",
       "metric": {
         "likes": 1391,
-        "trend": 704
+        "trend": 678
       },
-      "heat": 0.205,
+      "heat": 0.197,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -501,10 +501,10 @@
       "url": "https://news.ycombinator.com/item?id=51115249",
       "link": "https://trinkle23897.github.io/beating-neural-nets/",
       "metric": {
-        "up": 262,
-        "comments": 85
+        "up": 269,
+        "comments": 89
       },
-      "heat": 0.193,
+      "heat": 0.196,
       "publishedAt": "2026-12-30T06:35:19.000Z"
     },
     {
@@ -519,10 +519,10 @@
       "link": "",
       "metric": {
         "stars": 504,
-        "total": 226139
+        "total": 226162
       },
       "heat": 0.192,
-      "publishedAt": "2026-12-30T18:17:41.983Z"
+      "publishedAt": "2026-12-30T18:47:42.591Z"
     },
     {
       "id": "github:opendatalab/mineru",
@@ -536,10 +536,10 @@
       "link": "",
       "metric": {
         "stars": 487,
-        "total": 89519
+        "total": 89530
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-30T18:17:41.983Z"
+      "publishedAt": "2026-12-30T18:47:42.591Z"
     },
     {
       "id": "v2ex:1268653",
@@ -554,7 +554,7 @@
       "metric": {
         "comments": 17
       },
-      "heat": 0.181,
+      "heat": 0.179,
       "publishedAt": "2026-12-30T01:33:49.000Z"
     },
     {
@@ -569,9 +569,9 @@
       "link": "",
       "metric": {
         "up": 66,
-        "comments": 166
+        "comments": 167
       },
-      "heat": 0.177,
+      "heat": 0.175,
       "publishedAt": "2026-12-29T18:59:30.000Z"
     },
     {
@@ -602,10 +602,10 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 652,
-        "trend": 572
+        "likes": 658,
+        "trend": 578
       },
-      "heat": 0.166,
+      "heat": 0.168,
       "publishedAt": "2026-12-28T07:14:29.000Z"
     },
     {
@@ -619,10 +619,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12436,
-        "trend": 569
+        "likes": 12442,
+        "trend": 570
       },
-      "heat": 0.165,
+      "heat": 0.166,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -636,8 +636,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2478,
-        "trend": 563
+        "likes": 2481,
+        "trend": 564
       },
       "heat": 0.164,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -655,7 +655,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.16,
+      "heat": 0.158,
       "publishedAt": "2026-12-30T01:01:40.000Z"
     },
     {
@@ -670,9 +670,9 @@
       "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
       "metric": {
         "up": 105,
-        "comments": 123
+        "comments": 124
       },
-      "heat": 0.156,
+      "heat": 0.155,
       "publishedAt": "2026-12-30T02:47:06.000Z"
     },
     {
@@ -687,10 +687,10 @@
       "link": "",
       "metric": {
         "stars": 409,
-        "total": 69785
+        "total": 69796
       },
       "heat": 0.155,
-      "publishedAt": "2026-12-30T18:17:41.983Z"
+      "publishedAt": "2026-12-30T18:47:42.591Z"
     }
   ],
   "homeCount": 5
