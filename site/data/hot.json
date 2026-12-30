@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T16:17:59.904Z",
+  "updatedAt": "2026-12-30T16:47:43.646Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 16
+      "count": 15
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51114459",
       "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "metric": {
-        "up": 1021,
-        "comments": 450
+        "up": 1076,
+        "comments": 475
       },
       "heat": 1,
       "publishedAt": "2026-12-30T04:39:27.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1268544",
       "link": "",
       "metric": {
-        "comments": 93
+        "comments": 94
       },
       "heat": 1,
       "publishedAt": "2026-12-29T09:09:25.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2631,
-        "total": 32138
+        "total": 32205
       },
       "heat": 1,
-      "publishedAt": "2026-12-30T16:17:59.904Z"
+      "publishedAt": "2026-12-30T16:47:43.646Z"
     },
     {
       "id": "hf:paper:2612.45409",
@@ -80,27 +80,10 @@
       "url": "https://huggingface.co/papers/2612.45409",
       "link": "",
       "metric": {
-        "up": 81,
+        "up": 84,
         "comments": 1
       },
       "heat": 1,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.45408",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-      "titleZh": "GWM-Elysium-v1：面向实时全能交互的智能体世界模型",
-      "why": "该模型通过融合智能体规划与连续内容生成，旨在解决交互式场景中实时推理与视听连贯性的挑战。",
-      "url": "https://huggingface.co/papers/2612.45408",
-      "link": "",
-      "metric": {
-        "up": 79,
-        "comments": 1
-      },
-      "heat": 0.975,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -114,10 +97,27 @@
       "url": "https://huggingface.co/papers/2612.44245",
       "link": "",
       "metric": {
-        "up": 78,
+        "up": 82,
         "comments": 2
       },
-      "heat": 0.963,
+      "heat": 0.976,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.45408",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "titleZh": "GWM-Elysium-v1：面向实时全能交互的智能体世界模型",
+      "why": "该模型通过融合智能体规划与连续内容生成，旨在解决交互式场景中实时推理与视听连贯性的挑战。",
+      "url": "https://huggingface.co/papers/2612.45408",
+      "link": "",
+      "metric": {
+        "up": 80,
+        "comments": 1
+      },
+      "heat": 0.952,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -133,7 +133,7 @@
       "metric": {
         "comments": 81
       },
-      "heat": 0.871,
+      "heat": 0.862,
       "publishedAt": "2026-12-28T22:49:55.000Z"
     },
     {
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 2252,
-        "total": 14506
+        "total": 14527
       },
       "heat": 0.856,
-      "publishedAt": "2026-12-30T16:17:59.904Z"
+      "publishedAt": "2026-12-30T16:47:43.646Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -165,10 +165,10 @@
       "link": "",
       "metric": {
         "stars": 2028,
-        "total": 31590
+        "total": 31636
       },
       "heat": 0.771,
-      "publishedAt": "2026-12-30T16:17:59.904Z"
+      "publishedAt": "2026-12-30T16:47:43.646Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -181,10 +181,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 2699,
-        "trend": 2228
+        "likes": 2726,
+        "trend": 2249
       },
-      "heat": 0.688,
+      "heat": 0.669,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -199,27 +199,27 @@
       "link": "",
       "metric": {
         "stars": 1703,
-        "total": 362002
+        "total": 362032
       },
       "heat": 0.647,
-      "publishedAt": "2026-12-30T16:17:59.904Z"
+      "publishedAt": "2026-12-30T16:47:43.646Z"
     },
     {
-      "id": "hn:51112813",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "ChatGPT is not your friend",
-      "titleZh": "深度反思：为什么说 ChatGPT 并非你的朋友",
-      "why": "文章探讨了 AI 作为商业产品对用户隐私与决策的影响，引发社区关于 AI 依赖的深入讨论。",
-      "url": "https://news.ycombinator.com/item?id=51112813",
-      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "id": "github:pbakaus/impeccable",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "pbakaus/impeccable：The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "titleZh": "Impeccable：AI 代码审查与润色框架",
+      "why": "为 AI 编码代理提供设计词汇表，帮助开发者优化 AI 生成的代码质量并减少冗余。",
+      "url": "https://github.com/pbakaus/impeccable",
+      "link": "",
       "metric": {
-        "up": 243,
-        "comments": 272
+        "stars": 1077,
+        "total": 133745
       },
-      "heat": 0.41,
-      "publishedAt": "2026-12-30T01:09:28.000Z"
+      "heat": 0.409,
+      "publishedAt": "2026-12-30T16:47:43.646Z"
     },
     {
       "id": "v2ex:1268809",
@@ -234,25 +234,42 @@
       "metric": {
         "comments": 38
       },
-      "heat": 0.409,
+      "heat": 0.404,
       "publishedAt": "2026-12-30T07:46:38.000Z"
     },
     {
-      "id": "github:pbakaus/impeccable",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "pbakaus/impeccable：The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "titleZh": "Impeccable：AI 代码审查与润色框架",
-      "why": "为 AI 编码代理提供设计词汇表，帮助开发者优化 AI 生成的代码质量并减少冗余。",
-      "url": "https://github.com/pbakaus/impeccable",
+      "id": "hn:51112813",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "ChatGPT is not your friend",
+      "titleZh": "深度反思：为什么说 ChatGPT 并非你的朋友",
+      "why": "文章探讨了 AI 作为商业产品对用户隐私与决策的影响，引发社区关于 AI 依赖的深入讨论。",
+      "url": "https://news.ycombinator.com/item?id=51112813",
+      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "metric": {
+        "up": 245,
+        "comments": 275
+      },
+      "heat": 0.392,
+      "publishedAt": "2026-12-30T01:09:28.000Z"
+    },
+    {
+      "id": "hf:paper:2612.43893",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "titleZh": "HyperCLOVA X OMNI：多模态代理模型赋能现实服务",
+      "why": "这是一款能处理多种媒体并执行工具调用的智能体模型，在真实网页任务中表现出色。",
+      "url": "https://huggingface.co/papers/2612.43893",
       "link": "",
       "metric": {
-        "stars": 1077,
-        "total": 133722
+        "up": 32,
+        "comments": 1
       },
-      "heat": 0.409,
-      "publishedAt": "2026-12-30T16:17:59.904Z"
+      "heat": 0.381,
+      "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.45443",
@@ -268,7 +285,7 @@
         "up": 32,
         "comments": 2
       },
-      "heat": 0.395,
+      "heat": 0.381,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -283,27 +300,10 @@
       "link": "",
       "metric": {
         "stars": 978,
-        "total": 5749
+        "total": 5754
       },
       "heat": 0.372,
-      "publishedAt": "2026-12-30T16:17:59.904Z"
-    },
-    {
-      "id": "hf:paper:2612.43893",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
-      "titleZh": "HyperCLOVA X OMNI：多模态代理模型赋能现实服务",
-      "why": "这是一款能处理多种媒体并执行工具调用的智能体模型，在真实网页任务中表现出色。",
-      "url": "https://huggingface.co/papers/2612.43893",
-      "link": "",
-      "metric": {
-        "up": 30,
-        "comments": 1
-      },
-      "heat": 0.37,
-      "publishedAt": "2026-12-28T19:00:00.000Z"
+      "publishedAt": "2026-12-30T16:47:43.646Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -317,10 +317,10 @@
       "link": "",
       "metric": {
         "stars": 779,
-        "total": 277999
+        "total": 278016
       },
       "heat": 0.296,
-      "publishedAt": "2026-12-30T16:17:59.904Z"
+      "publishedAt": "2026-12-30T16:47:43.646Z"
     },
     {
       "id": "hf:paper:2612.45348",
@@ -336,25 +336,8 @@
         "up": 22,
         "comments": 1
       },
-      "heat": 0.272,
+      "heat": 0.262,
       "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:zai-org/GLM-5.4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "zai-org/GLM-5.4（text-generation）",
-      "titleZh": "Hugging Face 热门模型：GLM-5.4",
-      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "link": "",
-      "metric": {
-        "likes": 1387,
-        "trend": 805
-      },
-      "heat": 0.248,
-      "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
       "id": "v2ex:1268767",
@@ -369,8 +352,25 @@
       "metric": {
         "comments": 23
       },
-      "heat": 0.247,
+      "heat": 0.245,
       "publishedAt": "2026-12-30T06:18:37.000Z"
+    },
+    {
+      "id": "github:infiniflow/ragflow",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "infiniflow/ragflow：RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "titleZh": "RAGFlow：基于代理原生架构的 RAG 引擎",
+      "why": "作为深度的 RAG 基础设施，能够有效提升 AI 代理的上下文检索能力和生成质量。",
+      "url": "https://github.com/infiniflow/ragflow",
+      "link": "",
+      "metric": {
+        "stars": 626,
+        "total": 97088
+      },
+      "heat": 0.238,
+      "publishedAt": "2026-12-30T16:47:43.646Z"
     },
     {
       "id": "hf:paper:2612.45136",
@@ -386,25 +386,8 @@
         "up": 20,
         "comments": 1
       },
-      "heat": 0.247,
-      "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "github:infiniflow/ragflow",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "infiniflow/ragflow：RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "titleZh": "RAGFlow：基于代理原生架构的 RAG 引擎",
-      "why": "作为深度的 RAG 基础设施，能够有效提升 AI 代理的上下文检索能力和生成质量。",
-      "url": "https://github.com/infiniflow/ragflow",
-      "link": "",
-      "metric": {
-        "stars": 626,
-        "total": 97077
-      },
       "heat": 0.238,
-      "publishedAt": "2026-12-30T16:17:59.904Z"
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "v2ex:1268680",
@@ -419,8 +402,42 @@
       "metric": {
         "comments": 22
       },
-      "heat": 0.237,
+      "heat": 0.234,
       "publishedAt": "2026-12-30T02:12:57.000Z"
+    },
+    {
+      "id": "hf:model:zai-org/GLM-5.4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "zai-org/GLM-5.4（text-generation）",
+      "titleZh": "Hugging Face 热门模型：GLM-5.4",
+      "why": "该模型在 Hugging Face 社区获得高度关注，下载与点赞数持续增长。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "link": "",
+      "metric": {
+        "likes": 1389,
+        "trend": 771
+      },
+      "heat": 0.229,
+      "publishedAt": "2026-12-01T12:44:53.000Z"
+    },
+    {
+      "id": "github:yushui2022/moltskin-browser",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "yushui2022/Moltskin-Browser：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "titleZh": "Moltskin-Browser：面向 AI 智能体的开源指纹浏览器",
+      "why": "基于 Chromium 开发，为 Claude 和 GPT 等智能体提供隔离环境和代理支持。",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "link": "",
+      "metric": {
+        "stars": 600,
+        "total": 2660
+      },
+      "heat": 0.228,
+      "publishedAt": "2026-12-30T16:47:43.646Z"
     },
     {
       "id": "hf:paper:2612.47147",
@@ -436,25 +453,8 @@
         "up": 19,
         "comments": 1
       },
-      "heat": 0.235,
+      "heat": 0.226,
       "publishedAt": "2026-12-28T19:00:00.000Z"
-    },
-    {
-      "id": "github:yushui2022/moltskin-browser",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "yushui2022/Moltskin-Browser：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "titleZh": "Moltskin-Browser：面向 AI 智能体的开源指纹浏览器",
-      "why": "基于 Chromium 开发，为 Claude 和 GPT 等智能体提供隔离环境和代理支持。",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "link": "",
-      "metric": {
-        "stars": 600,
-        "total": 2649
-      },
-      "heat": 0.228,
-      "publishedAt": "2026-12-30T16:17:59.904Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -468,10 +468,10 @@
       "link": "",
       "metric": {
         "stars": 584,
-        "total": 345935
+        "total": 345950
       },
       "heat": 0.222,
-      "publishedAt": "2026-12-30T16:17:59.904Z"
+      "publishedAt": "2026-12-30T16:47:43.646Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -484,11 +484,28 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1088,
-        "trend": 703
+        "likes": 1090,
+        "trend": 704
       },
-      "heat": 0.217,
+      "heat": 0.21,
       "publishedAt": "2026-12-23T13:48:21.000Z"
+    },
+    {
+      "id": "hn:51115249",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Beating Neural Nets with Code",
+      "titleZh": "用代码打败神经网络：算法效率探讨",
+      "why": "网友探讨在特定任务中，传统代码逻辑是否比深度学习模型更高效。",
+      "url": "https://news.ycombinator.com/item?id=51115249",
+      "link": "https://trinkle23897.github.io/beating-neural-nets/",
+      "metric": {
+        "up": 237,
+        "comments": 84
+      },
+      "heat": 0.2,
+      "publishedAt": "2026-12-30T06:35:19.000Z"
     },
     {
       "id": "hn:51108165",
@@ -504,42 +521,8 @@
         "up": 65,
         "comments": 164
       },
-      "heat": 0.205,
-      "publishedAt": "2026-12-29T18:59:30.000Z"
-    },
-    {
-      "id": "hn:51115249",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Beating Neural Nets with Code",
-      "titleZh": "用代码打败神经网络：算法效率探讨",
-      "why": "网友探讨在特定任务中，传统代码逻辑是否比深度学习模型更高效。",
-      "url": "https://news.ycombinator.com/item?id=51115249",
-      "link": "https://trinkle23897.github.io/beating-neural-nets/",
-      "metric": {
-        "up": 224,
-        "comments": 82
-      },
-      "heat": 0.202,
-      "publishedAt": "2026-12-30T06:35:19.000Z"
-    },
-    {
-      "id": "hn:51106023",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "titleZh": "零基础构建语言模型：深度学习视频教程",
-      "why": "这是一份硬核的技术教学视频，详细展示了从零开始训练大模型的全过程，受到开发者关注。",
-      "url": "https://news.ycombinator.com/item?id=51106023",
-      "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "metric": {
-        "up": 289,
-        "comments": 42
-      },
       "heat": 0.194,
-      "publishedAt": "2026-12-29T16:30:26.000Z"
+      "publishedAt": "2026-12-29T18:59:30.000Z"
     },
     {
       "id": "github:firecrawl/firecrawl",
@@ -553,10 +536,10 @@
       "link": "",
       "metric": {
         "stars": 504,
-        "total": 226038
+        "total": 226071
       },
       "heat": 0.192,
-      "publishedAt": "2026-12-30T16:17:59.904Z"
+      "publishedAt": "2026-12-30T16:47:43.646Z"
     },
     {
       "id": "github:opendatalab/mineru",
@@ -570,10 +553,26 @@
       "link": "",
       "metric": {
         "stars": 487,
-        "total": 89439
+        "total": 89460
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-30T16:17:59.904Z"
+      "publishedAt": "2026-12-30T16:47:43.646Z"
+    },
+    {
+      "id": "v2ex:1268653",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude Max 存活了 10 天😭，准备换其他订阅了",
+      "titleZh": "Claude账户被封禁引发用户讨论",
+      "why": "网友反馈Claude订阅账号存活周期短，面临封号问题。",
+      "url": "https://www.v2ex.com/t/1268653",
+      "link": "",
+      "metric": {
+        "comments": 17
+      },
+      "heat": 0.181,
+      "publishedAt": "2026-12-30T01:33:49.000Z"
     },
     {
       "id": "hf:paper:2612.46746",
@@ -589,24 +588,8 @@
         "up": 15,
         "comments": 1
       },
-      "heat": 0.185,
+      "heat": 0.179,
       "publishedAt": "2026-12-28T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1268653",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude Max 存活了 10 天😭，准备换其他订阅了",
-      "titleZh": "Claude账户被封禁引发用户讨论",
-      "why": "网友反馈Claude订阅账号存活周期短，面临封号问题。",
-      "url": "https://www.v2ex.com/t/1268653",
-      "link": "",
-      "metric": {
-        "comments": 17
-      },
-      "heat": 0.183,
-      "publishedAt": "2026-12-30T01:33:49.000Z"
     },
     {
       "id": "hn:51113632",
@@ -620,9 +603,9 @@
       "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
       "metric": {
         "up": 104,
-        "comments": 120
+        "comments": 121
       },
-      "heat": 0.179,
+      "heat": 0.171,
       "publishedAt": "2026-12-30T02:47:06.000Z"
     },
     {
@@ -636,10 +619,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12420,
-        "trend": 569
+        "likes": 12424,
+        "trend": 571
       },
-      "heat": 0.176,
+      "heat": 0.17,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -654,9 +637,9 @@
       "link": "",
       "metric": {
         "likes": 2470,
-        "trend": 568
+        "trend": 567
       },
-      "heat": 0.175,
+      "heat": 0.169,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -670,10 +653,10 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 621,
-        "trend": 544
+        "likes": 622,
+        "trend": 545
       },
-      "heat": 0.168,
+      "heat": 0.162,
       "publishedAt": "2026-12-28T07:14:29.000Z"
     },
     {
@@ -689,8 +672,24 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.161,
+      "heat": 0.16,
       "publishedAt": "2026-12-30T01:01:40.000Z"
+    },
+    {
+      "id": "v2ex:1268590",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "claude 被封后，我怎么应对戒断反应的",
+      "titleZh": "Claude 账号被封后的替代工具使用心得",
+      "why": "分享了 Claude 账号受限后尝试 ChatGPT、MiniMax 等模型的对比体验。",
+      "url": "https://www.v2ex.com/t/1268590",
+      "link": "",
+      "metric": {
+        "comments": 14
+      },
+      "heat": 0.149,
+      "publishedAt": "2026-12-29T12:41:02.000Z"
     }
   ],
   "homeCount": 5
