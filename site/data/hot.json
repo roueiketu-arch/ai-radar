@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-30T02:47:54.088Z",
+  "updatedAt": "2026-12-30T03:17:44.542Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 24
+      "count": 25
     },
     "v2ex": {
       "ok": true,
-      "count": 27
+      "count": 26
     },
     "github": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 47
+      "count": 49
     }
   },
   "items": [
@@ -30,11 +30,27 @@
       "url": "https://news.ycombinator.com/item?id=51104148",
       "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
       "metric": {
-        "up": 910,
+        "up": 913,
         "comments": 408
       },
       "heat": 1,
       "publishedAt": "2026-12-29T14:26:54.000Z"
+    },
+    {
+      "id": "v2ex:1268544",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "虽然我也痛恨 anthropic，但悲观的觉得，A/的地位可能会越来越稳",
+      "titleZh": "为什么Anthropic在负面舆论下地位反而更稳？",
+      "why": "社区探讨Anthropic面临的隐私争议，认为强大的技术实力可能使其在舆论风波中反而占据更有利地位。",
+      "url": "https://www.v2ex.com/t/1268544",
+      "link": "",
+      "metric": {
+        "comments": 65
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-29T09:09:25.000Z"
     },
     {
       "id": "v2ex:1268337",
@@ -64,10 +80,10 @@
       "link": "",
       "metric": {
         "stars": 2508,
-        "total": 30552
+        "total": 30597
       },
       "heat": 1,
-      "publishedAt": "2026-12-30T02:47:54.088Z"
+      "publishedAt": "2026-12-30T03:17:44.542Z"
     },
     {
       "id": "hf:paper:2612.44721",
@@ -80,27 +96,11 @@
       "url": "https://huggingface.co/papers/2612.44721",
       "link": "",
       "metric": {
-        "up": 65,
+        "up": 66,
         "comments": 1
       },
       "heat": 1,
       "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1268544",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "虽然我也痛恨 anthropic，但悲观的觉得，A/的地位可能会越来越稳",
-      "titleZh": "为什么Anthropic在负面舆论下地位反而更稳？",
-      "why": "社区探讨Anthropic面临的隐私争议，认为强大的技术实力可能使其在舆论风波中反而占据更有利地位。",
-      "url": "https://www.v2ex.com/t/1268544",
-      "link": "",
-      "metric": {
-        "comments": 63
-      },
-      "heat": 0.975,
-      "publishedAt": "2026-12-29T09:09:25.000Z"
     },
     {
       "id": "hn:51102198",
@@ -114,9 +114,9 @@
       "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "metric": {
         "up": 698,
-        "comments": 395
+        "comments": 397
       },
-      "heat": 0.862,
+      "heat": 0.863,
       "publishedAt": "2026-12-29T11:37:46.000Z"
     },
     {
@@ -131,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 2086,
-        "total": 13278
+        "total": 13330
       },
       "heat": 0.832,
-      "publishedAt": "2026-12-30T02:47:54.088Z"
+      "publishedAt": "2026-12-30T03:17:44.542Z"
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 1877,
-        "total": 5247
+        "total": 5288
       },
       "heat": 0.748,
-      "publishedAt": "2026-12-30T02:47:54.088Z"
+      "publishedAt": "2026-12-30T03:17:44.542Z"
     },
     {
       "id": "github:panniantong/agent-reach",
@@ -165,10 +165,10 @@
       "link": "",
       "metric": {
         "stars": 1676,
-        "total": 130412
+        "total": 130455
       },
       "heat": 0.668,
-      "publishedAt": "2026-12-30T02:47:54.088Z"
+      "publishedAt": "2026-12-30T03:17:44.542Z"
     },
     {
       "id": "hn:51101985",
@@ -184,7 +184,7 @@
         "up": 629,
         "comments": 254
       },
-      "heat": 0.659,
+      "heat": 0.658,
       "publishedAt": "2026-12-29T11:12:53.000Z"
     },
     {
@@ -198,10 +198,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 2021,
-        "trend": 1633
+        "likes": 2041,
+        "trend": 1652
       },
-      "heat": 0.628,
+      "heat": 0.626,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -218,7 +218,7 @@
         "up": 462,
         "comments": 234
       },
-      "heat": 0.539,
+      "heat": 0.538,
       "publishedAt": "2026-12-29T04:13:21.000Z"
     },
     {
@@ -235,7 +235,7 @@
         "up": 33,
         "comments": 2
       },
-      "heat": 0.508,
+      "heat": 0.5,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -250,10 +250,10 @@
       "link": "",
       "metric": {
         "stars": 1197,
-        "total": 23905
+        "total": 23940
       },
       "heat": 0.477,
-      "publishedAt": "2026-12-30T02:47:54.088Z"
+      "publishedAt": "2026-12-30T03:17:44.542Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -267,10 +267,10 @@
       "link": "",
       "metric": {
         "stars": 1134,
-        "total": 360964
+        "total": 361021
       },
       "heat": 0.452,
-      "publishedAt": "2026-12-30T02:47:54.088Z"
+      "publishedAt": "2026-12-30T03:17:44.542Z"
     },
     {
       "id": "hn:51105330",
@@ -283,10 +283,10 @@
       "url": "https://news.ycombinator.com/item?id=51105330",
       "link": "https://github.com/simeronAI/marlin",
       "metric": {
-        "up": 460,
-        "comments": 117
+        "up": 463,
+        "comments": 118
       },
-      "heat": 0.402,
+      "heat": 0.404,
       "publishedAt": "2026-12-29T15:45:09.000Z"
     },
     {
@@ -300,10 +300,10 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1346,
-        "trend": 1020
+        "likes": 1347,
+        "trend": 1021
       },
-      "heat": 0.392,
+      "heat": 0.387,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -336,8 +336,41 @@
         "up": 18,
         "comments": 1
       },
-      "heat": 0.277,
+      "heat": 0.273,
       "publishedAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.45409",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "titleZh": "YiMu：支持实时控制的交互式视频生成模型",
+      "why": "该模型通过多模态控制信号实现实时视频生成，可用于数字人交互与影视制作。",
+      "url": "https://huggingface.co/papers/2612.45409",
+      "link": "",
+      "metric": {
+        "up": 17,
+        "comments": 1
+      },
+      "heat": 0.258,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1268502",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "快 2027 年了，大家现在都是怎么写代码的？",
+      "titleZh": "开发者探讨：全面使用 AI Agent 的辅助编程工作流",
+      "why": "用户分享了使用 ChatGPT、Claude 等工具构建的全流程 AI 自动化开发体验。",
+      "url": "https://www.v2ex.com/t/1268502",
+      "link": "",
+      "metric": {
+        "comments": 20
+      },
+      "heat": 0.25,
+      "publishedAt": "2026-12-29T07:03:41.000Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -350,10 +383,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1023,
+        "likes": 1024,
         "trend": 651
       },
-      "heat": 0.25,
+      "heat": 0.247,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -370,7 +403,7 @@
         "up": 15,
         "comments": 3
       },
-      "heat": 0.231,
+      "heat": 0.227,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -384,27 +417,11 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2418,
-        "trend": 594
-      },
-      "heat": 0.228,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "v2ex:1268502",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "快 2027 年了，大家现在都是怎么写代码的？",
-      "titleZh": "开发者探讨：全面使用 AI Agent 的辅助编程工作流",
-      "why": "用户分享了使用 ChatGPT、Claude 等工具构建的全流程 AI 自动化开发体验。",
-      "url": "https://www.v2ex.com/t/1268502",
-      "link": "",
-      "metric": {
-        "comments": 18
+        "likes": 2420,
+        "trend": 593
       },
       "heat": 0.225,
-      "publishedAt": "2026-12-29T07:03:41.000Z"
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "github:pbakaus/impeccable",
@@ -418,10 +435,27 @@
       "link": "",
       "metric": {
         "stars": 561,
-        "total": 133110
+        "total": 133146
       },
       "heat": 0.224,
-      "publishedAt": "2026-12-30T02:47:54.088Z"
+      "publishedAt": "2026-12-30T03:17:44.542Z"
+    },
+    {
+      "id": "hn:51104266",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "titleZh": "Kanti TTS：仅254KB的开源超轻量级语音合成模型",
+      "why": "因其极小的体积和仅依赖CPU运行的特性，在低功耗设备上表现出色。",
+      "url": "https://news.ycombinator.com/item?id=51104266",
+      "link": "https://kantiai.com/",
+      "metric": {
+        "up": 215,
+        "comments": 77
+      },
+      "heat": 0.213,
+      "publishedAt": "2026-12-29T14:34:56.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -434,10 +468,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12320,
-        "trend": 563
+        "likes": 12323,
+        "trend": 560
       },
-      "heat": 0.217,
+      "heat": 0.212,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -454,25 +488,8 @@
         "up": 14,
         "comments": 2
       },
-      "heat": 0.215,
+      "heat": 0.212,
       "publishedAt": "2026-12-27T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51104266",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "titleZh": "Kanti TTS：仅254KB的开源超轻量级语音合成模型",
-      "why": "因其极小的体积和仅依赖CPU运行的特性，在低功耗设备上表现出色。",
-      "url": "https://news.ycombinator.com/item?id=51104266",
-      "link": "https://kantiai.com/",
-      "metric": {
-        "up": 215,
-        "comments": 77
-      },
-      "heat": 0.214,
-      "publishedAt": "2026-12-29T14:34:56.000Z"
     },
     {
       "id": "hf:paper:2612.44940",
@@ -488,7 +505,7 @@
         "up": 13,
         "comments": 1
       },
-      "heat": 0.2,
+      "heat": 0.197,
       "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
@@ -503,9 +520,9 @@
       "link": "",
       "metric": {
         "likes": 3182,
-        "trend": 507
+        "trend": 506
       },
-      "heat": 0.195,
+      "heat": 0.192,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -520,7 +537,7 @@
       "link": "",
       "metric": {
         "up": 59,
-        "comments": 135
+        "comments": 136
       },
       "heat": 0.191,
       "publishedAt": "2026-12-29T18:59:30.000Z"
@@ -554,9 +571,9 @@
       "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
       "metric": {
         "up": 73,
-        "comments": 114
+        "comments": 116
       },
-      "heat": 0.174,
+      "heat": 0.176,
       "publishedAt": "2026-12-29T10:41:16.000Z"
     },
     {
@@ -587,45 +604,45 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 786,
-        "trend": 444
+        "likes": 791,
+        "trend": 448
       },
-      "heat": 0.171,
+      "heat": 0.17,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
-      "id": "hf:model:tencent/Hy4.1-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "tencent/Hy4.1-flash（image-text-to-text）",
-      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
-      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
-      "url": "https://huggingface.co/tencent/Hy4.1-flash",
-      "link": "",
+      "id": "hn:51112813",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "ChatGPT is not your friend",
+      "titleZh": "深度反思：为什么说 ChatGPT 并非你的朋友",
+      "why": "文章探讨了 AI 作为商业产品对用户隐私与决策的影响，引发社区关于 AI 依赖的深入讨论。",
+      "url": "https://news.ycombinator.com/item?id=51112813",
+      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
       "metric": {
-        "likes": 689,
-        "trend": 428
+        "up": 97,
+        "comments": 97
       },
-      "heat": 0.165,
-      "publishedAt": "2026-12-22T12:27:47.000Z"
+      "heat": 0.168,
+      "publishedAt": "2026-12-30T01:09:28.000Z"
     },
     {
-      "id": "hf:model:sand-ai/MAGI-2",
+      "id": "hf:paper:2612.44265",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "model",
-      "title": "sand-ai/MAGI-2（text-to-video）",
-      "titleZh": "AI 视频生成模型 MAGI-2 在 Hugging Face 走红",
-      "why": "作为近期热门的文本生成视频模型，吸引了大量用户关注与点赞。",
-      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "kind": "paper",
+      "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+      "titleZh": "Gamma-Zero：人形机器人全身动作控制模型",
+      "why": "提出一种粗到细的世界行动模型，旨在解决人形机器人在复杂环境下的运动与操作协作难题。",
+      "url": "https://huggingface.co/papers/2612.44265",
       "link": "",
       "metric": {
-        "likes": 524,
-        "trend": 427
+        "up": 11,
+        "comments": 2
       },
-      "heat": 0.164,
-      "publishedAt": "2026-12-20T10:55:29.000Z"
+      "heat": 0.167,
+      "publishedAt": "2026-12-27T19:00:00.000Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -639,10 +656,10 @@
       "link": "",
       "metric": {
         "stars": 390,
-        "total": 277575
+        "total": 277594
       },
       "heat": 0.156,
-      "publishedAt": "2026-12-30T02:47:54.088Z"
+      "publishedAt": "2026-12-30T03:17:44.542Z"
     },
     {
       "id": "v2ex:1268590",
@@ -671,28 +688,11 @@
       "url": "https://news.ycombinator.com/item?id=51104907",
       "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
       "metric": {
-        "up": 189,
+        "up": 190,
         "comments": 27
       },
       "heat": 0.141,
       "publishedAt": "2026-12-29T15:18:47.000Z"
-    },
-    {
-      "id": "hn:51112813",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "ChatGPT is not your friend",
-      "titleZh": "深度反思：为什么说 ChatGPT 并非你的朋友",
-      "why": "文章探讨了 AI 作为商业产品对用户隐私与决策的影响，引发社区关于 AI 依赖的深入讨论。",
-      "url": "https://news.ycombinator.com/item?id=51112813",
-      "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-      "metric": {
-        "up": 79,
-        "comments": 72
-      },
-      "heat": 0.129,
-      "publishedAt": "2026-12-30T01:09:28.000Z"
     }
   ],
   "homeCount": 5
