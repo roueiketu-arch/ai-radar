@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T20:47:43.305Z",
+  "updatedAt": "2026-12-30T21:17:42.514Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 17
+      "count": 18
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51114459",
       "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "metric": {
-        "up": 1323,
-        "comments": 552
+        "up": 1328,
+        "comments": 554
       },
       "heat": 1,
       "publishedAt": "2026-12-30T04:39:27.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2631,
-        "total": 32461
+        "total": 32483
       },
       "heat": 1,
-      "publishedAt": "2026-12-30T20:47:43.305Z"
+      "publishedAt": "2026-12-30T21:17:42.514Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 2935,
-        "trend": 2414
+        "likes": 2951,
+        "trend": 2422
       },
       "heat": 1,
       "publishedAt": "2026-12-17T03:48:21.000Z"
@@ -98,10 +98,10 @@
       "link": "",
       "metric": {
         "stars": 2252,
-        "total": 14661
+        "total": 14676
       },
       "heat": 0.856,
-      "publishedAt": "2026-12-30T20:47:43.305Z"
+      "publishedAt": "2026-12-30T21:17:42.514Z"
     },
     {
       "id": "v2ex:1268337",
@@ -131,10 +131,10 @@
       "link": "",
       "metric": {
         "stars": 2028,
-        "total": 31892
+        "total": 31915
       },
       "heat": 0.771,
-      "publishedAt": "2026-12-30T20:47:43.305Z"
+      "publishedAt": "2026-12-30T21:17:42.514Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -148,10 +148,10 @@
       "link": "",
       "metric": {
         "stars": 1703,
-        "total": 362227
+        "total": 362243
       },
       "heat": 0.647,
-      "publishedAt": "2026-12-30T20:47:43.305Z"
+      "publishedAt": "2026-12-30T21:17:42.514Z"
     },
     {
       "id": "hf:paper:2612.43893",
@@ -167,7 +167,7 @@
         "up": 32,
         "comments": 1
       },
-      "heat": 0.53,
+      "heat": 0.528,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -182,10 +182,10 @@
       "link": "",
       "metric": {
         "stars": 1077,
-        "total": 133878
+        "total": 133893
       },
       "heat": 0.409,
-      "publishedAt": "2026-12-30T20:47:43.305Z"
+      "publishedAt": "2026-12-30T21:17:42.514Z"
     },
     {
       "id": "v2ex:1268809",
@@ -215,10 +215,10 @@
       "link": "",
       "metric": {
         "stars": 978,
-        "total": 5764
+        "total": 5766
       },
       "heat": 0.372,
-      "publishedAt": "2026-12-30T20:47:43.305Z"
+      "publishedAt": "2026-12-30T21:17:42.514Z"
     },
     {
       "id": "hn:51112813",
@@ -232,7 +232,7 @@
       "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
       "metric": {
         "up": 252,
-        "comments": 288
+        "comments": 289
       },
       "heat": 0.341,
       "publishedAt": "2026-12-30T01:09:28.000Z"
@@ -251,7 +251,7 @@
         "up": 20,
         "comments": 1
       },
-      "heat": 0.331,
+      "heat": 0.33,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -266,10 +266,27 @@
       "link": "",
       "metric": {
         "stars": 779,
-        "total": 278123
+        "total": 278137
       },
       "heat": 0.296,
-      "publishedAt": "2026-12-30T20:47:43.305Z"
+      "publishedAt": "2026-12-30T21:17:42.514Z"
+    },
+    {
+      "id": "hn:51121955",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "SpaceX covertly used Anthropic AI to train Grok",
+      "titleZh": "传闻：SpaceX 被曝使用 Anthropic 模型训练 Grok",
+      "why": "关于 SpaceX 利用 Anthropic 技术辅助 Grok 训练的报道引发社区热议，关注大模型合规与数据来源。",
+      "url": "https://news.ycombinator.com/item?id=51121955",
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "metric": {
+        "up": 312,
+        "comments": 203
+      },
+      "heat": 0.295,
+      "publishedAt": "2026-12-30T18:09:34.000Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -282,11 +299,28 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1127,
-        "trend": 690
+        "likes": 1135,
+        "trend": 693
       },
       "heat": 0.286,
       "publishedAt": "2026-12-23T13:48:21.000Z"
+    },
+    {
+      "id": "hn:51120884",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "titleZh": "大模型运作原理解析：直观且可视化的指南",
+      "why": "这篇指南通过直观的可视化方式解释LLM工作原理，适合初学者理解底层逻辑。",
+      "url": "https://news.ycombinator.com/item?id=51120884",
+      "link": "https://www.jonathanlhuang.com/llms/",
+      "metric": {
+        "up": 464,
+        "comments": 92
+      },
+      "heat": 0.266,
+      "publishedAt": "2026-12-30T16:38:29.000Z"
     },
     {
       "id": "hf:paper:2612.46746",
@@ -302,7 +336,7 @@
         "up": 16,
         "comments": 1
       },
-      "heat": 0.265,
+      "heat": 0.264,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -316,28 +350,11 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1399,
-        "trend": 630
+        "likes": 1402,
+        "trend": 620
       },
-      "heat": 0.261,
+      "heat": 0.256,
       "publishedAt": "2026-12-01T12:44:53.000Z"
-    },
-    {
-      "id": "hn:51121955",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "SpaceX covertly used Anthropic AI to train Grok",
-      "titleZh": "传闻：SpaceX 被曝使用 Anthropic 模型训练 Grok",
-      "why": "关于 SpaceX 利用 Anthropic 技术辅助 Grok 训练的报道引发社区热议，关注大模型合规与数据来源。",
-      "url": "https://news.ycombinator.com/item?id=51121955",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "metric": {
-        "up": 267,
-        "comments": 173
-      },
-      "heat": 0.253,
-      "publishedAt": "2026-12-30T18:09:34.000Z"
     },
     {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
@@ -350,28 +367,11 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 684,
-        "trend": 592
+        "likes": 687,
+        "trend": 593
       },
       "heat": 0.245,
       "publishedAt": "2026-12-28T07:14:29.000Z"
-    },
-    {
-      "id": "hn:51120884",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "titleZh": "大模型运作原理解析：直观且可视化的指南",
-      "why": "这篇指南通过直观的可视化方式解释LLM工作原理，适合初学者理解底层逻辑。",
-      "url": "https://news.ycombinator.com/item?id=51120884",
-      "link": "https://www.jonathanlhuang.com/llms/",
-      "metric": {
-        "up": 427,
-        "comments": 81
-      },
-      "heat": 0.243,
-      "publishedAt": "2026-12-30T16:38:29.000Z"
     },
     {
       "id": "v2ex:1268767",
@@ -401,10 +401,10 @@
       "link": "",
       "metric": {
         "stars": 626,
-        "total": 97151
+        "total": 97156
       },
       "heat": 0.238,
-      "publishedAt": "2026-12-30T20:47:43.305Z"
+      "publishedAt": "2026-12-30T21:17:42.514Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -417,10 +417,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12461,
-        "trend": 571
+        "likes": 12465,
+        "trend": 570
       },
-      "heat": 0.237,
+      "heat": 0.235,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -450,10 +450,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2495,
-        "trend": 559
+        "likes": 2499,
+        "trend": 556
       },
-      "heat": 0.232,
+      "heat": 0.23,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -468,10 +468,10 @@
       "link": "",
       "metric": {
         "stars": 600,
-        "total": 2746
+        "total": 2754
       },
       "heat": 0.228,
-      "publishedAt": "2026-12-30T20:47:43.305Z"
+      "publishedAt": "2026-12-30T21:17:42.514Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -485,10 +485,10 @@
       "link": "",
       "metric": {
         "stars": 584,
-        "total": 346038
+        "total": 346048
       },
       "heat": 0.222,
-      "publishedAt": "2026-12-30T20:47:43.305Z"
+      "publishedAt": "2026-12-30T21:17:42.514Z"
     },
     {
       "id": "hf:paper:2612.45943",
@@ -518,8 +518,8 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 601,
-        "trend": 487
+        "likes": 604,
+        "trend": 489
       },
       "heat": 0.202,
       "publishedAt": "2026-12-20T10:55:29.000Z"
@@ -538,25 +538,8 @@
         "up": 12,
         "comments": 1
       },
-      "heat": 0.199,
+      "heat": 0.198,
       "publishedAt": "2026-12-28T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:neuphonic/neutts-mini-1",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "neuphonic/neutts-mini-1（text-to-speech）",
-      "titleZh": "语音合成模型 neutts-mini-1",
-      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
-      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-      "link": "",
-      "metric": {
-        "likes": 893,
-        "trend": 475
-      },
-      "heat": 0.197,
-      "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
       "id": "hn:51115249",
@@ -569,11 +552,28 @@
       "url": "https://news.ycombinator.com/item?id=51115249",
       "link": "https://trinkle23897.github.io/beating-neural-nets/",
       "metric": {
-        "up": 289,
-        "comments": 91
+        "up": 295,
+        "comments": 93
       },
-      "heat": 0.194,
+      "heat": 0.197,
       "publishedAt": "2026-12-30T06:35:19.000Z"
+    },
+    {
+      "id": "hf:model:neuphonic/neutts-mini-1",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "neuphonic/neutts-mini-1（text-to-speech）",
+      "titleZh": "语音合成模型 neutts-mini-1",
+      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "link": "",
+      "metric": {
+        "likes": 896,
+        "trend": 473
+      },
+      "heat": 0.195,
+      "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
       "id": "github:firecrawl/firecrawl",
@@ -587,10 +587,10 @@
       "link": "",
       "metric": {
         "stars": 504,
-        "total": 226239
+        "total": 226257
       },
       "heat": 0.192,
-      "publishedAt": "2026-12-30T20:47:43.305Z"
+      "publishedAt": "2026-12-30T21:17:42.514Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -603,28 +603,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 3237,
-        "trend": 453
+        "likes": 3240,
+        "trend": 454
       },
-      "heat": 0.188,
+      "heat": 0.187,
       "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hf:model:tencent/Hy4.1-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "tencent/Hy4.1-flash（image-text-to-text）",
-      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
-      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
-      "url": "https://huggingface.co/tencent/Hy4.1-flash",
-      "link": "",
-      "metric": {
-        "likes": 716,
-        "trend": 448
-      },
-      "heat": 0.186,
-      "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
       "id": "github:opendatalab/mineru",
@@ -638,10 +621,27 @@
       "link": "",
       "metric": {
         "stars": 487,
-        "total": 89590
+        "total": 89603
       },
       "heat": 0.185,
-      "publishedAt": "2026-12-30T20:47:43.305Z"
+      "publishedAt": "2026-12-30T21:17:42.514Z"
+    },
+    {
+      "id": "hf:model:tencent/Hy4.1-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "tencent/Hy4.1-flash（image-text-to-text）",
+      "titleZh": "腾讯推出多模态模型 Hy4.1-flash",
+      "why": "该模型支持图文输入，凭借高效的多模态处理能力在社区热度攀升。",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "link": "",
+      "metric": {
+        "likes": 721,
+        "trend": 449
+      },
+      "heat": 0.185,
+      "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
       "id": "v2ex:1268653",
@@ -687,10 +687,10 @@
       "link": "",
       "metric": {
         "stars": 409,
-        "total": 69838
+        "total": 69852
       },
       "heat": 0.155,
-      "publishedAt": "2026-12-30T20:47:43.305Z"
+      "publishedAt": "2026-12-30T21:17:42.514Z"
     }
   ],
   "homeCount": 5
