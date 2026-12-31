@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T23:47:39.653Z",
+  "updatedAt": "2026-12-31T00:17:44.996Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 18
+      "count": 19
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51114459",
       "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "metric": {
-        "up": 1352,
-        "comments": 575
+        "up": 1357,
+        "comments": 576
       },
       "heat": 1,
       "publishedAt": "2026-12-30T04:39:27.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1268544",
       "link": "",
       "metric": {
-        "comments": 96
+        "comments": 97
       },
       "heat": 1,
       "publishedAt": "2026-12-29T09:09:25.000Z"
@@ -63,11 +63,11 @@
       "url": "https://github.com/cursor/plugins",
       "link": "",
       "metric": {
-        "stars": 2631,
-        "total": 32594
+        "stars": 2574,
+        "total": 32635
       },
       "heat": 1,
-      "publishedAt": "2026-12-30T23:47:39.653Z"
+      "publishedAt": "2026-12-31T00:17:44.996Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 3048,
-        "trend": 2484
+        "likes": 3066,
+        "trend": 2498
       },
       "heat": 1,
       "publishedAt": "2026-12-17T03:48:21.000Z"
@@ -97,11 +97,11 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "link": "",
       "metric": {
-        "stars": 2252,
-        "total": 14731
+        "stars": 2326,
+        "total": 14752
       },
-      "heat": 0.856,
-      "publishedAt": "2026-12-30T23:47:39.653Z"
+      "heat": 0.904,
+      "publishedAt": "2026-12-31T00:17:44.996Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -114,11 +114,11 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "link": "",
       "metric": {
-        "stars": 2028,
-        "total": 32033
+        "stars": 2052,
+        "total": 32075
       },
-      "heat": 0.771,
-      "publishedAt": "2026-12-30T23:47:39.653Z"
+      "heat": 0.797,
+      "publishedAt": "2026-12-31T00:17:44.996Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -131,11 +131,11 @@
       "url": "https://github.com/mattpocock/skills",
       "link": "",
       "metric": {
-        "stars": 1703,
-        "total": 362346
+        "stars": 1689,
+        "total": 362365
       },
-      "heat": 0.647,
-      "publishedAt": "2026-12-30T23:47:39.653Z"
+      "heat": 0.656,
+      "publishedAt": "2026-12-31T00:17:44.996Z"
     },
     {
       "id": "hf:paper:2612.43893",
@@ -151,7 +151,7 @@
         "up": 32,
         "comments": 1
       },
-      "heat": 0.515,
+      "heat": 0.512,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -165,10 +165,10 @@
       "url": "https://news.ycombinator.com/item?id=51121955",
       "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "metric": {
-        "up": 411,
-        "comments": 353
+        "up": 424,
+        "comments": 360
       },
-      "heat": 0.446,
+      "heat": 0.456,
       "publishedAt": "2026-12-30T18:09:34.000Z"
     },
     {
@@ -182,11 +182,28 @@
       "url": "https://github.com/pbakaus/impeccable",
       "link": "",
       "metric": {
-        "stars": 1077,
-        "total": 133968
+        "stars": 1065,
+        "total": 133990
       },
-      "heat": 0.409,
-      "publishedAt": "2026-12-30T23:47:39.653Z"
+      "heat": 0.414,
+      "publishedAt": "2026-12-31T00:17:44.996Z"
+    },
+    {
+      "id": "github:thisnick/agent-wechat",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "thisnick/agent-wechat：Paused. Updates: thisnick.me/updates",
+      "titleZh": "Agent-WeChat：集成AI智能体能力的开源微信客户端",
+      "why": "该项目旨在提供支持AI智能体调用的微信桌面替代方案。",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "link": "",
+      "metric": {
+        "stars": 1024,
+        "total": 5775
+      },
+      "heat": 0.398,
+      "publishedAt": "2026-12-31T00:17:44.996Z"
     },
     {
       "id": "v2ex:1268809",
@@ -201,25 +218,8 @@
       "metric": {
         "comments": 38
       },
-      "heat": 0.396,
+      "heat": 0.392,
       "publishedAt": "2026-12-30T07:46:38.000Z"
-    },
-    {
-      "id": "github:thisnick/agent-wechat",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "thisnick/agent-wechat：Paused. Updates: thisnick.me/updates",
-      "titleZh": "Agent-WeChat：集成AI智能体能力的开源微信客户端",
-      "why": "该项目旨在提供支持AI智能体调用的微信桌面替代方案。",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "link": "",
-      "metric": {
-        "stars": 978,
-        "total": 5774
-      },
-      "heat": 0.372,
-      "publishedAt": "2026-12-30T23:47:39.653Z"
     },
     {
       "id": "hn:51120884",
@@ -232,10 +232,10 @@
       "url": "https://news.ycombinator.com/item?id=51120884",
       "link": "https://www.jonathanlhuang.com/llms/",
       "metric": {
-        "up": 643,
-        "comments": 134
+        "up": 666,
+        "comments": 140
       },
-      "heat": 0.364,
+      "heat": 0.377,
       "publishedAt": "2026-12-30T16:38:29.000Z"
     },
     {
@@ -249,7 +249,7 @@
       "url": "https://news.ycombinator.com/item?id=51112813",
       "link": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
       "metric": {
-        "up": 255,
+        "up": 256,
         "comments": 298
       },
       "heat": 0.34,
@@ -269,7 +269,7 @@
         "up": 20,
         "comments": 3
       },
-      "heat": 0.322,
+      "heat": 0.32,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -283,11 +283,11 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "link": "",
       "metric": {
-        "stars": 779,
-        "total": 278195
+        "stars": 776,
+        "total": 278211
       },
-      "heat": 0.296,
-      "publishedAt": "2026-12-30T23:47:39.653Z"
+      "heat": 0.301,
+      "publishedAt": "2026-12-31T00:17:44.996Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -300,8 +300,8 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1160,
-        "trend": 694
+        "likes": 1165,
+        "trend": 696
       },
       "heat": 0.279,
       "publishedAt": "2026-12-23T13:48:21.000Z"
@@ -320,8 +320,25 @@
         "up": 16,
         "comments": 1
       },
-      "heat": 0.258,
+      "heat": 0.256,
       "publishedAt": "2026-12-28T19:00:00.000Z"
+    },
+    {
+      "id": "github:infiniflow/ragflow",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "infiniflow/ragflow：RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "titleZh": "RAGFlow：基于代理原生架构的 RAG 引擎",
+      "why": "作为深度的 RAG 基础设施，能够有效提升 AI 代理的上下文检索能力和生成质量。",
+      "url": "https://github.com/infiniflow/ragflow",
+      "link": "",
+      "metric": {
+        "stars": 635,
+        "total": 97201
+      },
+      "heat": 0.247,
+      "publishedAt": "2026-12-31T00:17:44.996Z"
     },
     {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
@@ -334,8 +351,8 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 718,
-        "trend": 611
+        "likes": 724,
+        "trend": 614
       },
       "heat": 0.246,
       "publishedAt": "2026-12-28T07:14:29.000Z"
@@ -353,25 +370,8 @@
       "metric": {
         "comments": 23
       },
-      "heat": 0.24,
+      "heat": 0.237,
       "publishedAt": "2026-12-30T06:18:37.000Z"
-    },
-    {
-      "id": "github:infiniflow/ragflow",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "infiniflow/ragflow：RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "titleZh": "RAGFlow：基于代理原生架构的 RAG 引擎",
-      "why": "作为深度的 RAG 基础设施，能够有效提升 AI 代理的上下文检索能力和生成质量。",
-      "url": "https://github.com/infiniflow/ragflow",
-      "link": "",
-      "metric": {
-        "stars": 626,
-        "total": 97193
-      },
-      "heat": 0.238,
-      "publishedAt": "2026-12-30T23:47:39.653Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -384,10 +384,10 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1419,
-        "trend": 583
+        "likes": 1423,
+        "trend": 575
       },
-      "heat": 0.235,
+      "heat": 0.23,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -403,25 +403,8 @@
       "metric": {
         "comments": 22
       },
-      "heat": 0.229,
+      "heat": 0.227,
       "publishedAt": "2026-12-30T02:12:57.000Z"
-    },
-    {
-      "id": "github:yushui2022/moltskin-browser",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "yushui2022/Moltskin-Browser：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "titleZh": "Moltskin-Browser：面向 AI 智能体的开源指纹浏览器",
-      "why": "基于 Chromium 开发，为 Claude 和 GPT 等智能体提供隔离环境和代理支持。",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "link": "",
-      "metric": {
-        "stars": 600,
-        "total": 2797
-      },
-      "heat": 0.228,
-      "publishedAt": "2026-12-30T23:47:39.653Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -434,8 +417,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12483,
-        "trend": 565
+        "likes": 12487,
+        "trend": 566
       },
       "heat": 0.227,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -454,7 +437,7 @@
         "up": 14,
         "comments": 1
       },
-      "heat": 0.225,
+      "heat": 0.224,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -468,10 +451,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2526,
+        "likes": 2531,
         "trend": 555
       },
-      "heat": 0.223,
+      "heat": 0.222,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -485,11 +468,11 @@
       "url": "https://github.com/obra/superpowers",
       "link": "",
       "metric": {
-        "stars": 580,
-        "total": 346098
+        "stars": 541,
+        "total": 346114
       },
-      "heat": 0.22,
-      "publishedAt": "2026-12-30T23:47:39.653Z"
+      "heat": 0.21,
+      "publishedAt": "2026-12-31T00:17:44.996Z"
     },
     {
       "id": "hn:51115249",
@@ -502,11 +485,45 @@
       "url": "https://news.ycombinator.com/item?id=51115249",
       "link": "https://trinkle23897.github.io/beating-neural-nets/",
       "metric": {
-        "up": 313,
+        "up": 314,
         "comments": 97
       },
-      "heat": 0.203,
+      "heat": 0.202,
       "publishedAt": "2026-12-30T06:35:19.000Z"
+    },
+    {
+      "id": "github:yushui2022/moltskin-browser",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "yushui2022/Moltskin-Browser：Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "titleZh": "Moltskin-Browser：面向 AI 智能体的开源指纹浏览器",
+      "why": "基于 Chromium 开发，为 Claude 和 GPT 等智能体提供隔离环境和代理支持。",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "link": "",
+      "metric": {
+        "stars": 520,
+        "total": 2802
+      },
+      "heat": 0.202,
+      "publishedAt": "2026-12-31T00:17:44.996Z"
+    },
+    {
+      "id": "github:firecrawl/firecrawl",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "firecrawl/firecrawl：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "titleZh": "Firecrawl：为 AI Agent 提供网络数据基础设施",
+      "why": "该工具能将网页内容转化为大模型友好的格式，大幅提升 Agent 的联网处理能力。",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "link": "",
+      "metric": {
+        "stars": 515,
+        "total": 226376
+      },
+      "heat": 0.2,
+      "publishedAt": "2026-12-31T00:17:44.996Z"
     },
     {
       "id": "hf:model:sand-ai/MAGI-2",
@@ -519,11 +536,28 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 618,
+        "likes": 622,
         "trend": 490
       },
-      "heat": 0.197,
+      "heat": 0.196,
       "publishedAt": "2026-12-20T10:55:29.000Z"
+    },
+    {
+      "id": "hn:51123733",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Nobody asked for this AI future",
+      "titleZh": "为什么大众对当前的AI发展方向感到不满？",
+      "why": "网友深度探讨AI产品与用户真实需求错位，引发对未来发展方向的质疑。",
+      "url": "https://news.ycombinator.com/item?id=51123733",
+      "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "metric": {
+        "up": 170,
+        "comments": 158
+      },
+      "heat": 0.194,
+      "publishedAt": "2026-12-30T20:14:05.000Z"
     },
     {
       "id": "hf:paper:2612.32781",
@@ -539,25 +573,8 @@
         "up": 12,
         "comments": 1
       },
-      "heat": 0.193,
-      "publishedAt": "2026-12-28T19:00:00.000Z"
-    },
-    {
-      "id": "github:firecrawl/firecrawl",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "firecrawl/firecrawl：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "titleZh": "Firecrawl：为 AI Agent 提供网络数据基础设施",
-      "why": "该工具能将网页内容转化为大模型友好的格式，大幅提升 Agent 的联网处理能力。",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "link": "",
-      "metric": {
-        "stars": 504,
-        "total": 226359
-      },
       "heat": 0.192,
-      "publishedAt": "2026-12-30T23:47:39.653Z"
+      "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -570,45 +587,11 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 909,
-        "trend": 472
+        "likes": 914,
+        "trend": 473
       },
-      "heat": 0.19,
+      "heat": 0.189,
       "publishedAt": "2026-12-15T14:57:55.000Z"
-    },
-    {
-      "id": "github:opendatalab/mineru",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "opendatalab/MinerU：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "titleZh": "MinerU：将 PDF 等复杂文档转换为大模型可用的数据格式",
-      "why": "高效处理复杂文档，将内容转换为 Markdown 或 JSON 以适配智能体开发工作流。",
-      "url": "https://github.com/opendatalab/MinerU",
-      "link": "",
-      "metric": {
-        "stars": 487,
-        "total": 89684
-      },
-      "heat": 0.185,
-      "publishedAt": "2026-12-30T23:47:39.653Z"
-    },
-    {
-      "id": "hn:51123733",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Nobody asked for this AI future",
-      "titleZh": "为什么大众对当前的AI发展方向感到不满？",
-      "why": "网友深度探讨AI产品与用户真实需求错位，引发对未来发展方向的质疑。",
-      "url": "https://news.ycombinator.com/item?id=51123733",
-      "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-      "metric": {
-        "up": 164,
-        "comments": 147
-      },
-      "heat": 0.183,
-      "publishedAt": "2026-12-30T20:14:05.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -621,10 +604,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 3253,
+        "likes": 3255,
         "trend": 452
       },
-      "heat": 0.182,
+      "heat": 0.181,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -638,10 +621,10 @@
       "url": "https://huggingface.co/tencent/Hy4.1-flash",
       "link": "",
       "metric": {
-        "likes": 733,
+        "likes": 735,
         "trend": 451
       },
-      "heat": 0.182,
+      "heat": 0.181,
       "publishedAt": "2026-12-22T12:27:47.000Z"
     },
     {
@@ -657,8 +640,25 @@
       "metric": {
         "comments": 17
       },
-      "heat": 0.177,
+      "heat": 0.175,
       "publishedAt": "2026-12-30T01:33:49.000Z"
+    },
+    {
+      "id": "github:opendatalab/mineru",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "opendatalab/MinerU：Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "titleZh": "MinerU：将 PDF 等复杂文档转换为大模型可用的数据格式",
+      "why": "高效处理复杂文档，将内容转换为 Markdown 或 JSON 以适配智能体开发工作流。",
+      "url": "https://github.com/opendatalab/MinerU",
+      "link": "",
+      "metric": {
+        "stars": 403,
+        "total": 89700
+      },
+      "heat": 0.157,
+      "publishedAt": "2026-12-31T00:17:44.996Z"
     },
     {
       "id": "v2ex:1268643",
@@ -673,25 +673,24 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.156,
+      "heat": 0.155,
       "publishedAt": "2026-12-30T01:01:40.000Z"
     },
     {
-      "id": "github:coreyhaines31/marketingskills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "coreyhaines31/marketingskills：Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "titleZh": "Marketing Skills：Claude Code 的市场营销技能库",
-      "why": "为 AI Agent 提供 SEO 和文案等专业技能，旨在增强 Claude Code 的实战表现。",
-      "url": "https://github.com/coreyhaines31/marketingskills",
+      "id": "v2ex:1268590",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "claude 被封后，我怎么应对戒断反应的",
+      "titleZh": "Claude 账号被封后的替代工具使用心得",
+      "why": "分享了 Claude 账号受限后尝试 ChatGPT、MiniMax 等模型的对比体验。",
+      "url": "https://www.v2ex.com/t/1268590",
       "link": "",
       "metric": {
-        "stars": 409,
-        "total": 69903
+        "comments": 14
       },
-      "heat": 0.155,
-      "publishedAt": "2026-12-30T23:47:39.653Z"
+      "heat": 0.144,
+      "publishedAt": "2026-12-29T12:41:02.000Z"
     }
   ],
   "homeCount": 5
