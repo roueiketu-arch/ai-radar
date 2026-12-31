@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31T05:17:42.614Z",
+  "updatedAt": "2026-12-31T05:47:43.601Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 20
+      "count": 19
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 49
+      "count": 54
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51121955",
       "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "metric": {
-        "up": 492,
-        "comments": 405
+        "up": 497,
+        "comments": 407
       },
       "heat": 1,
       "publishedAt": "2026-12-30T18:09:34.000Z"
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1268544",
       "link": "",
       "metric": {
-        "comments": 104
+        "comments": 106
       },
       "heat": 1,
       "publishedAt": "2026-12-29T09:09:25.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2574,
-        "total": 33104
+        "total": 33146
       },
       "heat": 1,
-      "publishedAt": "2026-12-31T05:17:42.614Z"
+      "publishedAt": "2026-12-31T05:47:43.601Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -80,8 +80,8 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 3226,
-        "trend": 2624
+        "likes": 3244,
+        "trend": 2637
       },
       "heat": 1,
       "publishedAt": "2026-12-17T03:48:21.000Z"
@@ -97,10 +97,10 @@
       "url": "https://news.ycombinator.com/item?id=51120884",
       "link": "https://www.jonathanlhuang.com/llms/",
       "metric": {
-        "up": 879,
-        "comments": 189
+        "up": 893,
+        "comments": 191
       },
-      "heat": 0.965,
+      "heat": 0.973,
       "publishedAt": "2026-12-30T16:38:29.000Z"
     },
     {
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 2326,
-        "total": 15050
+        "total": 15072
       },
       "heat": 0.904,
-      "publishedAt": "2026-12-31T05:17:42.614Z"
+      "publishedAt": "2026-12-31T05:47:43.601Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -132,10 +132,10 @@
       "link": "",
       "metric": {
         "stars": 2052,
-        "total": 32370
+        "total": 32397
       },
       "heat": 0.797,
-      "publishedAt": "2026-12-31T05:17:42.614Z"
+      "publishedAt": "2026-12-31T05:47:43.601Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -149,10 +149,10 @@
       "link": "",
       "metric": {
         "stars": 1689,
-        "total": 362665
+        "total": 362692
       },
       "heat": 0.656,
-      "publishedAt": "2026-12-31T05:17:42.614Z"
+      "publishedAt": "2026-12-31T05:47:43.601Z"
     },
     {
       "id": "hf:paper:2612.43893",
@@ -168,7 +168,7 @@
         "up": 37,
         "comments": 2
       },
-      "heat": 0.564,
+      "heat": 0.561,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -185,8 +185,25 @@
         "up": 185,
         "comments": 201
       },
-      "heat": 0.451,
+      "heat": 0.448,
       "publishedAt": "2026-12-30T20:14:05.000Z"
+    },
+    {
+      "id": "hf:paper:2612.47191",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "titleZh": "PreciseGen：提升多模态模型图像生成与编辑精度",
+      "why": "论文提出新方法，解决了多模态模型在复杂物体构图和空间控制上的生成难题。",
+      "url": "https://huggingface.co/papers/2612.47191",
+      "link": "",
+      "metric": {
+        "up": 28,
+        "comments": 2
+      },
+      "heat": 0.425,
+      "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
       "id": "github:pbakaus/impeccable",
@@ -200,27 +217,10 @@
       "link": "",
       "metric": {
         "stars": 1065,
-        "total": 134199
+        "total": 134217
       },
       "heat": 0.414,
-      "publishedAt": "2026-12-31T05:17:42.614Z"
-    },
-    {
-      "id": "hf:paper:2612.47191",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
-      "titleZh": "PreciseGen：提升多模态模型图像生成与编辑精度",
-      "why": "论文提出新方法，解决了多模态模型在复杂物体构图和空间控制上的生成难题。",
-      "url": "https://huggingface.co/papers/2612.47191",
-      "link": "",
-      "metric": {
-        "up": 27,
-        "comments": 2
-      },
-      "heat": 0.412,
-      "publishedAt": "2026-12-28T19:00:00.000Z"
+      "publishedAt": "2026-12-31T05:47:43.601Z"
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -234,10 +234,10 @@
       "link": "",
       "metric": {
         "stars": 1024,
-        "total": 5797
+        "total": 5805
       },
       "heat": 0.398,
-      "publishedAt": "2026-12-31T05:17:42.614Z"
+      "publishedAt": "2026-12-31T05:47:43.601Z"
     },
     {
       "id": "hn:51115249",
@@ -253,7 +253,7 @@
         "up": 318,
         "comments": 97
       },
-      "heat": 0.393,
+      "heat": 0.391,
       "publishedAt": "2026-12-30T06:35:19.000Z"
     },
     {
@@ -269,7 +269,7 @@
       "metric": {
         "comments": 40
       },
-      "heat": 0.385,
+      "heat": 0.377,
       "publishedAt": "2026-12-30T07:46:38.000Z"
     },
     {
@@ -286,7 +286,7 @@
         "up": 22,
         "comments": 4
       },
-      "heat": 0.335,
+      "heat": 0.334,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -301,10 +301,10 @@
       "link": "",
       "metric": {
         "stars": 776,
-        "total": 278353
+        "total": 278358
       },
       "heat": 0.301,
-      "publishedAt": "2026-12-31T05:17:42.614Z"
+      "publishedAt": "2026-12-31T05:47:43.601Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -320,8 +320,25 @@
         "likes": 1188,
         "trend": 698
       },
-      "heat": 0.266,
+      "heat": 0.265,
       "publishedAt": "2026-12-23T13:48:21.000Z"
+    },
+    {
+      "id": "hf:paper:2612.46430",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+      "titleZh": "VisualFD-27k：构建 2.7 万小时视听全双工对话数据集",
+      "why": "提出一种新框架，通过视频合成大规模数据集，助力多模态模型实现更自然的实时交互。",
+      "url": "https://huggingface.co/papers/2612.46430",
+      "link": "",
+      "metric": {
+        "up": 17,
+        "comments": 1
+      },
+      "heat": 0.258,
+      "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
@@ -334,10 +351,10 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 781,
-        "trend": 662
+        "likes": 786,
+        "trend": 666
       },
-      "heat": 0.252,
+      "heat": 0.253,
       "publishedAt": "2026-12-28T07:14:29.000Z"
     },
     {
@@ -352,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 635,
-        "total": 97317
+        "total": 97326
       },
       "heat": 0.247,
-      "publishedAt": "2026-12-31T05:17:42.614Z"
+      "publishedAt": "2026-12-31T05:47:43.601Z"
     },
     {
       "id": "hf:paper:2612.46746",
@@ -371,7 +388,7 @@
         "up": 16,
         "comments": 1
       },
-      "heat": 0.244,
+      "heat": 0.243,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -387,7 +404,7 @@
       "metric": {
         "comments": 25
       },
-      "heat": 0.24,
+      "heat": 0.236,
       "publishedAt": "2026-12-30T06:18:37.000Z"
     },
     {
@@ -404,7 +421,7 @@
         "up": 15,
         "comments": 2
       },
-      "heat": 0.229,
+      "heat": 0.228,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -418,10 +435,10 @@
       "url": "https://news.ycombinator.com/item?id=51122825",
       "link": "https://imgur.com/a/3YQon9a",
       "metric": {
-        "up": 116,
+        "up": 117,
         "comments": 87
       },
-      "heat": 0.223,
+      "heat": 0.222,
       "publishedAt": "2026-12-30T19:13:52.000Z"
     },
     {
@@ -435,11 +452,45 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12536,
-        "trend": 576
+        "likes": 12540,
+        "trend": 575
       },
-      "heat": 0.22,
+      "heat": 0.218,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "github:obra/superpowers",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "obra/superpowers：An agentic skills framework & software development methodology that works.",
+      "titleZh": "Superpowers：AI Agent 技能框架与开发方法论",
+      "why": "一套专注于 AI Agent 技能构建与软件工程实践的框架，引发开发者关注。",
+      "url": "https://github.com/obra/superpowers",
+      "link": "",
+      "metric": {
+        "stars": 541,
+        "total": 346264
+      },
+      "heat": 0.21,
+      "publishedAt": "2026-12-31T05:47:43.601Z"
+    },
+    {
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "多模态模型 Muse-Glimmer-1.5-30B 走红 Hugging Fa…",
+      "why": "该模型在Hugging Face上热度极高，凭借强大的图文理解能力获得大量关注。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "",
+      "metric": {
+        "likes": 2560,
+        "trend": 551
+      },
+      "heat": 0.209,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "v2ex:1268680",
@@ -454,42 +505,8 @@
       "metric": {
         "comments": 22
       },
-      "heat": 0.212,
+      "heat": 0.208,
       "publishedAt": "2026-12-30T02:12:57.000Z"
-    },
-    {
-      "id": "github:obra/superpowers",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "obra/superpowers：An agentic skills framework & software development methodology that works.",
-      "titleZh": "Superpowers：AI Agent 技能框架与开发方法论",
-      "why": "一套专注于 AI Agent 技能构建与软件工程实践的框架，引发开发者关注。",
-      "url": "https://github.com/obra/superpowers",
-      "link": "",
-      "metric": {
-        "stars": 541,
-        "total": 346250
-      },
-      "heat": 0.21,
-      "publishedAt": "2026-12-31T05:17:42.614Z"
-    },
-    {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "多模态模型 Muse-Glimmer-1.5-30B 走红 Hugging Fa…",
-      "why": "该模型在Hugging Face上热度极高，凭借强大的图文理解能力获得大量关注。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 2557,
-        "trend": 549
-      },
-      "heat": 0.209,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "github:yushui2022/moltskin-browser",
@@ -503,10 +520,10 @@
       "link": "",
       "metric": {
         "stars": 520,
-        "total": 2915
+        "total": 2924
       },
       "heat": 0.202,
-      "publishedAt": "2026-12-31T05:17:42.614Z"
+      "publishedAt": "2026-12-31T05:47:43.601Z"
     },
     {
       "id": "github:firecrawl/firecrawl",
@@ -520,26 +537,43 @@
       "link": "",
       "metric": {
         "stars": 515,
-        "total": 226599
+        "total": 226623
       },
       "heat": 0.2,
-      "publishedAt": "2026-12-31T05:17:42.614Z"
+      "publishedAt": "2026-12-31T05:47:43.601Z"
+    },
+    {
+      "id": "hf:model:sand-ai/MAGI-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "sand-ai/MAGI-2（text-to-video）",
+      "titleZh": "AI 视频生成模型 MAGI-2 在 Hugging Face 走红",
+      "why": "作为近期热门的文本生成视频模型，吸引了大量用户关注与点赞。",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "link": "",
+      "metric": {
+        "likes": 642,
+        "trend": 502
+      },
+      "heat": 0.19,
+      "publishedAt": "2026-12-20T10:55:29.000Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "zai-org/GLM-5.4（text-generation）",
+      "title": "zai-org/GLM-5.4（image-text-to-text）",
       "titleZh": "Hugging Face 热门模型 GLM-5.4",
       "why": "作为 Hugging Face 热门模型，因其在生成任务中的表现受到社区关注。",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1435,
-        "trend": 506
+        "likes": 1436,
+        "trend": 501
       },
-      "heat": 0.193,
+      "heat": 0.19,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -555,25 +589,8 @@
       "metric": {
         "comments": 20
       },
-      "heat": 0.192,
+      "heat": 0.189,
       "publishedAt": "2026-12-30T01:33:49.000Z"
-    },
-    {
-      "id": "hf:model:sand-ai/MAGI-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "sand-ai/MAGI-2（text-to-video）",
-      "titleZh": "AI 视频生成模型 MAGI-2 在 Hugging Face 走红",
-      "why": "作为近期热门的文本生成视频模型，吸引了大量用户关注与点赞。",
-      "url": "https://huggingface.co/sand-ai/MAGI-2",
-      "link": "",
-      "metric": {
-        "likes": 641,
-        "trend": 502
-      },
-      "heat": 0.191,
-      "publishedAt": "2026-12-20T10:55:29.000Z"
     },
     {
       "id": "hf:paper:2612.32781",
@@ -589,42 +606,8 @@
         "up": 12,
         "comments": 2
       },
-      "heat": 0.183,
-      "publishedAt": "2026-12-28T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:neuphonic/neutts-mini-1",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "neuphonic/neutts-mini-1（text-to-speech）",
-      "titleZh": "语音合成模型 neutts-mini-1",
-      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
-      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-      "link": "",
-      "metric": {
-        "likes": 939,
-        "trend": 478
-      },
       "heat": 0.182,
-      "publishedAt": "2026-12-15T14:57:55.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral AI 发布 NemoChonk-Nano-95B-A7B 模型预…",
-      "why": "该模型在 Hugging Face 受到高度关注，以其特殊的架构设计成为当前热门的图文处理模型。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 3267,
-        "trend": 446
-      },
-      "heat": 0.17,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
+      "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
       "id": "github:opendatalab/mineru",
@@ -638,10 +621,10 @@
       "link": "",
       "metric": {
         "stars": 403,
-        "total": 89956
+        "total": 89969
       },
       "heat": 0.157,
-      "publishedAt": "2026-12-31T05:17:42.614Z"
+      "publishedAt": "2026-12-31T05:47:43.601Z"
     },
     {
       "id": "v2ex:1268590",
@@ -656,7 +639,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.154,
+      "heat": 0.151,
       "publishedAt": "2026-12-29T12:41:02.000Z"
     },
     {
@@ -670,11 +653,28 @@
       "url": "https://news.ycombinator.com/item?id=51125566",
       "link": "https://arxiv.org/abs/2612.40127",
       "metric": {
-        "up": 115,
+        "up": 116,
         "comments": 40
       },
       "heat": 0.15,
       "publishedAt": "2026-12-30T22:34:47.000Z"
+    },
+    {
+      "id": "hn:51126021",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Most Important Question of the Post-AI Era",
+      "titleZh": "AI 时代最值得思考的问题是什么？",
+      "why": "探讨在 AI 普及的未来，人类社会面临的核心挑战与深远影响。",
+      "url": "https://news.ycombinator.com/item?id=51126021",
+      "link": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+      "metric": {
+        "up": 58,
+        "comments": 65
+      },
+      "heat": 0.143,
+      "publishedAt": "2026-12-30T23:16:43.000Z"
     },
     {
       "id": "v2ex:1268643",
@@ -689,7 +689,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.144,
+      "heat": 0.142,
       "publishedAt": "2026-12-30T01:01:40.000Z"
     }
   ],
