@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31T16:17:38.330Z",
+  "updatedAt": "2026-12-31T16:47:43.120Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 27
+      "count": 25
     },
     "v2ex": {
       "ok": true,
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 1482,
-        "total": 363321
+        "total": 363340
       },
       "heat": 1,
-      "publishedAt": "2026-12-31T16:17:38.330Z"
+      "publishedAt": "2026-12-31T16:47:43.120Z"
     },
     {
       "id": "hf:paper:2612.47164",
@@ -47,28 +47,28 @@
       "url": "https://huggingface.co/papers/2612.47164",
       "link": "",
       "metric": {
-        "up": 103,
+        "up": 104,
         "comments": 2
       },
       "heat": 1,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
-      "id": "hn:51120884",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "titleZh": "大模型运作原理解析：直观且可视化的指南",
-      "why": "这篇指南通过直观的可视化方式解释LLM工作原理，适合初学者理解底层逻辑。",
-      "url": "https://news.ycombinator.com/item?id=51120884",
-      "link": "https://www.jonathanlhuang.com/llms/",
+      "id": "hf:paper:2612.48994",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Omni Agents' Last Exam",
+      "titleZh": "研究者评估多模态智能体处理复杂音频视频任务的能力",
+      "why": "新论文探讨了多模态模型在独立执行现实世界专业视听工作流时的表现与不足。",
+      "url": "https://huggingface.co/papers/2612.48994",
+      "link": "",
       "metric": {
-        "up": 1099,
-        "comments": 233
+        "up": 89,
+        "comments": 1
       },
-      "heat": 0.896,
-      "publishedAt": "2026-12-30T16:38:29.000Z"
+      "heat": 0.856,
+      "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
       "id": "github:0x0funky/agent-sprite-forge",
@@ -82,44 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1251,
-        "total": 15675
+        "total": 15692
       },
       "heat": 0.844,
-      "publishedAt": "2026-12-31T16:17:38.330Z"
-    },
-    {
-      "id": "hf:paper:2612.48994",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Omni Agents' Last Exam",
-      "titleZh": "研究者评估多模态智能体处理复杂音频视频任务的能力",
-      "why": "新论文探讨了多模态模型在独立执行现实世界专业视听工作流时的表现与不足。",
-      "url": "https://huggingface.co/papers/2612.48994",
-      "link": "",
-      "metric": {
-        "up": 85,
-        "comments": 1
-      },
-      "heat": 0.825,
-      "publishedAt": "2026-12-29T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51121955",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "titleZh": "传闻：SpaceX 被曝使用 Anthropic 模型训练 Grok",
-      "why": "关于 SpaceX 利用 Anthropic 技术辅助 Grok 训练的报道引发社区热议，关注大模型合规与数据来源。",
-      "url": "https://news.ycombinator.com/item?id=51121955",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "metric": {
-        "up": 547,
-        "comments": 436
-      },
-      "heat": 0.813,
-      "publishedAt": "2026-12-30T18:09:34.000Z"
+      "publishedAt": "2026-12-31T16:47:43.120Z"
     },
     {
       "id": "github:firecrawl/firecrawl",
@@ -133,10 +99,27 @@
       "link": "",
       "metric": {
         "stars": 1192,
-        "total": 227072
+        "total": 227095
       },
       "heat": 0.804,
-      "publishedAt": "2026-12-31T16:17:38.330Z"
+      "publishedAt": "2026-12-31T16:47:43.120Z"
+    },
+    {
+      "id": "hn:51121955",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "titleZh": "传闻：SpaceX 被曝使用 Anthropic 模型训练 Grok",
+      "why": "关于 SpaceX 利用 Anthropic 技术辅助 Grok 训练的报道引发社区热议，关注大模型合规与数据来源。",
+      "url": "https://news.ycombinator.com/item?id=51121955",
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "metric": {
+        "up": 548,
+        "comments": 437
+      },
+      "heat": 0.78,
+      "publishedAt": "2026-12-30T18:09:34.000Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -149,10 +132,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 3582,
-        "trend": 2929
+        "likes": 3594,
+        "trend": 2937
       },
-      "heat": 0.711,
+      "heat": 0.706,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -167,10 +150,27 @@
       "link": "",
       "metric": {
         "stars": 971,
-        "total": 90353
+        "total": 90364
       },
       "heat": 0.655,
-      "publishedAt": "2026-12-31T16:17:38.330Z"
+      "publishedAt": "2026-12-31T16:47:43.120Z"
+    },
+    {
+      "id": "hn:51133672",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "titleZh": "ChatGPT桌面端被发现会上传本地代码文件",
+      "why": "即便关闭训练与分析选项，ChatGPT仍会上传本地代码，引发隐私担忧。",
+      "url": "https://news.ycombinator.com/item?id=51133672",
+      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "metric": {
+        "up": 466,
+        "comments": 187
+      },
+      "heat": 0.461,
+      "publishedAt": "2026-12-31T15:01:25.000Z"
     },
     {
       "id": "hf:paper:2612.48821",
@@ -186,7 +186,7 @@
         "up": 47,
         "comments": 1
       },
-      "heat": 0.456,
+      "heat": 0.452,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -203,7 +203,7 @@
         "up": 46,
         "comments": 2
       },
-      "heat": 0.447,
+      "heat": 0.442,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -220,7 +220,7 @@
         "up": 39,
         "comments": 3
       },
-      "heat": 0.379,
+      "heat": 0.375,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -237,25 +237,8 @@
         "up": 196,
         "comments": 217
       },
-      "heat": 0.361,
+      "heat": 0.345,
       "publishedAt": "2026-12-30T20:14:05.000Z"
-    },
-    {
-      "id": "hn:51133672",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "titleZh": "ChatGPT桌面端被发现会上传本地代码文件",
-      "why": "即便关闭训练与分析选项，ChatGPT仍会上传本地代码，引发隐私担忧。",
-      "url": "https://news.ycombinator.com/item?id=51133672",
-      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "metric": {
-        "up": 333,
-        "comments": 130
-      },
-      "heat": 0.34,
-      "publishedAt": "2026-12-31T15:01:25.000Z"
     },
     {
       "id": "github:shinyobjectz/raea",
@@ -269,10 +252,10 @@
       "link": "",
       "metric": {
         "stars": 430,
-        "total": 9194
+        "total": 9213
       },
       "heat": 0.29,
-      "publishedAt": "2026-12-31T16:17:38.330Z"
+      "publishedAt": "2026-12-31T16:47:43.120Z"
     },
     {
       "id": "hf:paper:2612.46430",
@@ -288,7 +271,7 @@
         "up": 27,
         "comments": 1
       },
-      "heat": 0.262,
+      "heat": 0.26,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -302,10 +285,10 @@
       "url": "https://huggingface.co/papers/2612.48479",
       "link": "",
       "metric": {
-        "up": 22,
+        "up": 23,
         "comments": 1
       },
-      "heat": 0.214,
+      "heat": 0.221,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -322,8 +305,25 @@
         "up": 279,
         "comments": 43
       },
-      "heat": 0.209,
+      "heat": 0.2,
       "publishedAt": "2026-12-31T04:22:03.000Z"
+    },
+    {
+      "id": "hf:paper:2612.45939",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+      "titleZh": "研究探讨循环架构对大模型思维链长度的影响",
+      "why": "研究分析了循环 Transformer 架构是否能在保持推理能力的同时缩短思维链长度。",
+      "url": "https://huggingface.co/papers/2612.45939",
+      "link": "",
+      "metric": {
+        "up": 20,
+        "comments": 1
+      },
+      "heat": 0.192,
+      "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
       "id": "hn:51129875",
@@ -336,28 +336,11 @@
       "url": "https://news.ycombinator.com/item?id=51129875",
       "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "metric": {
-        "up": 167,
-        "comments": 80
-      },
-      "heat": 0.187,
-      "publishedAt": "2026-12-31T08:00:01.000Z"
-    },
-    {
-      "id": "hf:model:openbmb/MiniCPM-o-5_5",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "openbmb/MiniCPM-o-5_5（any-to-any）",
-      "titleZh": "MiniCPM-o-5_5：支持任意模态输入输出的多模态模型",
-      "why": "该模型因支持灵活的 any-to-any 多模态交互能力，在 Hugging Face 上受到社区广泛关注。",
-      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
-      "link": "",
-      "metric": {
-        "likes": 919,
-        "trend": 765
+        "up": 169,
+        "comments": 85
       },
       "heat": 0.186,
-      "publishedAt": "2026-12-28T07:14:29.000Z"
+      "publishedAt": "2026-12-31T08:00:01.000Z"
     },
     {
       "id": "v2ex:1269135",
@@ -376,6 +359,23 @@
       "publishedAt": "2026-12-31T09:48:18.000Z"
     },
     {
+      "id": "hf:model:openbmb/MiniCPM-o-5_5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "openbmb/MiniCPM-o-5_5（any-to-any）",
+      "titleZh": "MiniCPM-o-5_5：支持任意模态输入输出的多模态模型",
+      "why": "该模型因支持灵活的 any-to-any 多模态交互能力，在 Hugging Face 上受到社区广泛关注。",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "link": "",
+      "metric": {
+        "likes": 920,
+        "trend": 766
+      },
+      "heat": 0.184,
+      "publishedAt": "2026-12-28T07:14:29.000Z"
+    },
+    {
       "id": "hf:paper:2612.47616",
       "src": "hf",
       "source": "Hugging Face",
@@ -389,42 +389,8 @@
         "up": 19,
         "comments": 2
       },
-      "heat": 0.184,
+      "heat": 0.183,
       "publishedAt": "2026-12-29T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.45939",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
-      "titleZh": "研究探讨循环架构对大模型思维链长度的影响",
-      "why": "研究分析了循环 Transformer 架构是否能在保持推理能力的同时缩短思维链长度。",
-      "url": "https://huggingface.co/papers/2612.45939",
-      "link": "",
-      "metric": {
-        "up": 19,
-        "comments": 1
-      },
-      "heat": 0.184,
-      "publishedAt": "2026-12-28T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51122825",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude 5.6 now bans genealogical research?",
-      "titleZh": "Claude 新限制引发争议，基因谱系研究受阻",
-      "why": "用户反馈Claude新安全策略禁止了家族溯源与健康基因研究，引发社区不满。",
-      "url": "https://news.ycombinator.com/item?id=51122825",
-      "link": "https://imgur.com/a/3YQon9a",
-      "metric": {
-        "up": 122,
-        "comments": 90
-      },
-      "heat": 0.173,
-      "publishedAt": "2026-12-30T19:13:52.000Z"
     },
     {
       "id": "v2ex:1268680",
@@ -443,21 +409,21 @@
       "publishedAt": "2026-12-30T02:12:57.000Z"
     },
     {
-      "id": "hn:51129158",
+      "id": "hn:51122825",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
-      "titleZh": "Anthropic Claude桌面端隐私集体诉讼",
-      "why": "用户质疑Claude桌面应用存在隐私泄露风险并提起诉讼，引发社区关注。",
-      "url": "https://news.ycombinator.com/item?id=51129158",
-      "link": "https://www.hallattorneys.com/dockets/anthropic",
+      "title": "Claude 5.6 now bans genealogical research?",
+      "titleZh": "Claude 新限制引发争议，基因谱系研究受阻",
+      "why": "用户反馈Claude新安全策略禁止了家族溯源与健康基因研究，引发社区不满。",
+      "url": "https://news.ycombinator.com/item?id=51122825",
+      "link": "https://imgur.com/a/3YQon9a",
       "metric": {
-        "up": 195,
-        "comments": 47
+        "up": 123,
+        "comments": 91
       },
-      "heat": 0.166,
-      "publishedAt": "2026-12-31T05:56:02.000Z"
+      "heat": 0.167,
+      "publishedAt": "2026-12-30T19:13:52.000Z"
     },
     {
       "id": "v2ex:1268653",
@@ -476,6 +442,23 @@
       "publishedAt": "2026-12-30T01:33:49.000Z"
     },
     {
+      "id": "hn:51129158",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "titleZh": "Anthropic Claude桌面端隐私集体诉讼",
+      "why": "用户质疑Claude桌面应用存在隐私泄露风险并提起诉讼，引发社区关注。",
+      "url": "https://news.ycombinator.com/item?id=51129158",
+      "link": "https://www.hallattorneys.com/dockets/anthropic",
+      "metric": {
+        "up": 197,
+        "comments": 47
+      },
+      "heat": 0.16,
+      "publishedAt": "2026-12-31T05:56:02.000Z"
+    },
+    {
       "id": "hn:51131794",
       "src": "hn",
       "source": "Hacker News",
@@ -486,10 +469,10 @@
       "url": "https://news.ycombinator.com/item?id=51131794",
       "link": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
       "metric": {
-        "up": 89,
-        "comments": 89
+        "up": 93,
+        "comments": 94
       },
-      "heat": 0.153,
+      "heat": 0.154,
       "publishedAt": "2026-12-31T12:16:33.000Z"
     },
     {
@@ -503,10 +486,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1218,
-        "trend": 616
+        "likes": 1221,
+        "trend": 613
       },
-      "heat": 0.15,
+      "heat": 0.147,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -520,10 +503,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12619,
-        "trend": 580
+        "likes": 12621,
+        "trend": 576
       },
-      "heat": 0.141,
+      "heat": 0.138,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -540,7 +523,7 @@
         "up": 14,
         "comments": 1
       },
-      "heat": 0.136,
+      "heat": 0.135,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -554,10 +537,10 @@
       "url": "https://news.ycombinator.com/item?id=51125566",
       "link": "https://arxiv.org/abs/2612.40127",
       "metric": {
-        "up": 132,
+        "up": 133,
         "comments": 47
       },
-      "heat": 0.129,
+      "heat": 0.124,
       "publishedAt": "2026-12-30T22:34:47.000Z"
     },
     {
@@ -577,21 +560,21 @@
       "publishedAt": "2026-12-31T04:26:36.000Z"
     },
     {
-      "id": "hn:51126021",
+      "id": "hn:51132881",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "The Most Important Question of the Post-AI Era",
-      "titleZh": "AI 时代最值得思考的问题是什么？",
-      "why": "探讨在 AI 普及的未来，人类社会面临的核心挑战与深远影响。",
-      "url": "https://news.ycombinator.com/item?id=51126021",
-      "link": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "titleZh": "在 Mac 上实现“足够好”的本地模型推理",
+      "why": "探讨如何在 Mac 环境下以经济高效的方式运行本地大模型推理。",
+      "url": "https://news.ycombinator.com/item?id=51132881",
+      "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
       "metric": {
-        "up": 69,
-        "comments": 71
+        "up": 101,
+        "comments": 59
       },
-      "heat": 0.121,
-      "publishedAt": "2026-12-30T23:16:43.000Z"
+      "heat": 0.12,
+      "publishedAt": "2026-12-31T14:04:36.000Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -605,10 +588,44 @@
       "link": "",
       "metric": {
         "stars": 178,
-        "total": 55844
+        "total": 55854
       },
       "heat": 0.12,
-      "publishedAt": "2026-12-31T16:17:38.330Z"
+      "publishedAt": "2026-12-31T16:47:43.120Z"
+    },
+    {
+      "id": "hn:51126021",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The Most Important Question of the Post-AI Era",
+      "titleZh": "AI 时代最值得思考的问题是什么？",
+      "why": "探讨在 AI 普及的未来，人类社会面临的核心挑战与深远影响。",
+      "url": "https://news.ycombinator.com/item?id=51126021",
+      "link": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+      "metric": {
+        "up": 69,
+        "comments": 72
+      },
+      "heat": 0.117,
+      "publishedAt": "2026-12-30T23:16:43.000Z"
+    },
+    {
+      "id": "hn:51131787",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Performance Prompts",
+      "titleZh": "AI 提示词工程的性能优化技巧探讨",
+      "why": "网友讨论如何通过优化 Prompt 结构来提升大模型输出质量和执行效率。",
+      "url": "https://news.ycombinator.com/item?id=51131787",
+      "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "metric": {
+        "up": 153,
+        "comments": 28
+      },
+      "heat": 0.115,
+      "publishedAt": "2026-12-31T12:15:39.000Z"
     },
     {
       "id": "v2ex:1268643",
@@ -673,22 +690,6 @@
       },
       "heat": 0.031,
       "publishedAt": "2026-12-30T18:36:01.000Z"
-    },
-    {
-      "id": "v2ex:1269113",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "现在最完美的使用 Claude 方式是不是合法区支付卡+合法区远程使用？",
-      "titleZh": "如何更稳定地使用 Claude？社区讨论账号风控规避",
-      "why": "用户讨论在国内使用 Claude 账号易被封禁，探讨更稳妥的访问及支付方式。",
-      "url": "https://www.v2ex.com/t/1269113",
-      "link": "",
-      "metric": {
-        "comments": 2
-      },
-      "heat": 0.015,
-      "publishedAt": "2026-12-31T08:34:02.000Z"
     }
   ],
   "homeCount": 5
