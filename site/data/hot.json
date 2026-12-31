@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31T11:47:54.242Z",
+  "updatedAt": "2026-12-31T12:17:48.223Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 23
+      "count": 22
     },
     "v2ex": {
       "ok": true,
-      "count": 22
+      "count": 21
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51120884",
       "link": "https://www.jonathanlhuang.com/llms/",
       "metric": {
-        "up": 1048,
-        "comments": 225
+        "up": 1056,
+        "comments": 227
       },
       "heat": 1,
       "publishedAt": "2026-12-30T16:38:29.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1489,
-        "total": 8959
+        "total": 8989
       },
       "heat": 1,
-      "publishedAt": "2026-12-31T11:47:54.242Z"
+      "publishedAt": "2026-12-31T12:17:48.223Z"
     },
     {
       "id": "hf:paper:2612.47164",
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1482,
-        "total": 363065
+        "total": 363091
       },
       "heat": 0.995,
-      "publishedAt": "2026-12-31T11:47:54.242Z"
+      "publishedAt": "2026-12-31T12:17:48.223Z"
     },
     {
       "id": "hn:51121955",
@@ -98,10 +98,10 @@
       "url": "https://news.ycombinator.com/item?id=51121955",
       "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "metric": {
-        "up": 530,
+        "up": 534,
         "comments": 427
       },
-      "heat": 0.924,
+      "heat": 0.919,
       "publishedAt": "2026-12-30T18:09:34.000Z"
     },
     {
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 1251,
-        "total": 15476
+        "total": 15499
       },
       "heat": 0.84,
-      "publishedAt": "2026-12-31T11:47:54.242Z"
+      "publishedAt": "2026-12-31T12:17:48.223Z"
     },
     {
       "id": "github:firecrawl/firecrawl",
@@ -133,27 +133,10 @@
       "link": "",
       "metric": {
         "stars": 1192,
-        "total": 226900
+        "total": 226916
       },
       "heat": 0.801,
-      "publishedAt": "2026-12-31T11:47:54.242Z"
-    },
-    {
-      "id": "hf:model:TelegramMessenger/TinyASR",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "TelegramMessenger/TinyASR（automatic-speech-recognition）",
-      "titleZh": "Telegram开源轻量级语音识别模型TinyASR",
-      "why": "Telegram发布的轻量化自动语音识别模型，在Hugging Face上获得社区关注。",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-      "link": "",
-      "metric": {
-        "likes": 3452,
-        "trend": 2823
-      },
-      "heat": 0.728,
-      "publishedAt": "2026-12-17T03:48:21.000Z"
+      "publishedAt": "2026-12-31T12:17:48.223Z"
     },
     {
       "id": "hf:paper:2612.48994",
@@ -166,11 +149,28 @@
       "url": "https://huggingface.co/papers/2612.48994",
       "link": "",
       "metric": {
-        "up": 70,
+        "up": 75,
         "comments": 1
       },
-      "heat": 0.722,
+      "heat": 0.773,
       "publishedAt": "2026-12-29T19:00:00.000Z"
+    },
+    {
+      "id": "hf:model:TelegramMessenger/TinyASR",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "TelegramMessenger/TinyASR（automatic-speech-recognition）",
+      "titleZh": "Telegram开源轻量级语音识别模型TinyASR",
+      "why": "Telegram发布的轻量化自动语音识别模型，在Hugging Face上获得社区关注。",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "link": "",
+      "metric": {
+        "likes": 3471,
+        "trend": 2841
+      },
+      "heat": 0.732,
+      "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
       "id": "github:opendatalab/mineru",
@@ -184,10 +184,10 @@
       "link": "",
       "metric": {
         "stars": 971,
-        "total": 90212
+        "total": 90227
       },
       "heat": 0.652,
-      "publishedAt": "2026-12-31T11:47:54.242Z"
+      "publishedAt": "2026-12-31T12:17:48.223Z"
     },
     {
       "id": "hf:paper:2612.47191",
@@ -217,10 +217,10 @@
       "url": "https://huggingface.co/papers/2612.48821",
       "link": "",
       "metric": {
-        "up": 44,
+        "up": 45,
         "comments": 1
       },
-      "heat": 0.454,
+      "heat": 0.464,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -235,9 +235,9 @@
       "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
       "metric": {
         "up": 192,
-        "comments": 210
+        "comments": 214
       },
-      "heat": 0.409,
+      "heat": 0.411,
       "publishedAt": "2026-12-30T20:14:05.000Z"
     },
     {
@@ -251,10 +251,10 @@
       "url": "https://huggingface.co/papers/2612.48633",
       "link": "",
       "metric": {
-        "up": 34,
+        "up": 35,
         "comments": 3
       },
-      "heat": 0.351,
+      "heat": 0.361,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -268,10 +268,10 @@
       "url": "https://huggingface.co/papers/2612.46430",
       "link": "",
       "metric": {
-        "up": 26,
+        "up": 27,
         "comments": 1
       },
-      "heat": 0.268,
+      "heat": 0.278,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -288,7 +288,7 @@
         "up": 270,
         "comments": 38
       },
-      "heat": 0.231,
+      "heat": 0.229,
       "publishedAt": "2026-12-31T04:22:03.000Z"
     },
     {
@@ -304,24 +304,8 @@
       "metric": {
         "comments": 22
       },
-      "heat": 0.212,
+      "heat": 0.204,
       "publishedAt": "2026-12-30T02:12:57.000Z"
-    },
-    {
-      "id": "v2ex:1268653",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude Max 存活了 10 天😭，准备换其他订阅了",
-      "titleZh": "Claude账户被封禁引发用户讨论",
-      "why": "网友反馈Claude订阅账号存活周期短，面临封号问题。",
-      "url": "https://www.v2ex.com/t/1268653",
-      "link": "",
-      "metric": {
-        "comments": 21
-      },
-      "heat": 0.202,
-      "publishedAt": "2026-12-30T01:33:49.000Z"
     },
     {
       "id": "hn:51122825",
@@ -337,25 +321,8 @@
         "up": 122,
         "comments": 88
       },
-      "heat": 0.199,
+      "heat": 0.197,
       "publishedAt": "2026-12-30T19:13:52.000Z"
-    },
-    {
-      "id": "hf:model:openbmb/MiniCPM-o-5_5",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "openbmb/MiniCPM-o-5_5（any-to-any）",
-      "titleZh": "MiniCPM-o-5_5：支持任意模态输入输出的多模态模型",
-      "why": "该模型因支持灵活的 any-to-any 多模态交互能力，在 Hugging Face 上受到社区广泛关注。",
-      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
-      "link": "",
-      "metric": {
-        "likes": 879,
-        "trend": 726
-      },
-      "heat": 0.187,
-      "publishedAt": "2026-12-28T07:14:29.000Z"
     },
     {
       "id": "hf:paper:2612.48479",
@@ -368,10 +335,10 @@
       "url": "https://huggingface.co/papers/2612.48479",
       "link": "",
       "metric": {
-        "up": 18,
+        "up": 19,
         "comments": 1
       },
-      "heat": 0.186,
+      "heat": 0.196,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -385,11 +352,44 @@
       "url": "https://huggingface.co/papers/2612.47616",
       "link": "",
       "metric": {
-        "up": 18,
+        "up": 19,
         "comments": 2
       },
-      "heat": 0.186,
+      "heat": 0.196,
       "publishedAt": "2026-12-29T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1268653",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude Max 存活了 10 天😭，准备换其他订阅了",
+      "titleZh": "Claude账户被封禁引发用户讨论",
+      "why": "网友反馈Claude订阅账号存活周期短，面临封号问题。",
+      "url": "https://www.v2ex.com/t/1268653",
+      "link": "",
+      "metric": {
+        "comments": 21
+      },
+      "heat": 0.194,
+      "publishedAt": "2026-12-30T01:33:49.000Z"
+    },
+    {
+      "id": "hf:model:openbmb/MiniCPM-o-5_5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "openbmb/MiniCPM-o-5_5（any-to-any）",
+      "titleZh": "MiniCPM-o-5_5：支持任意模态输入输出的多模态模型",
+      "why": "该模型因支持灵活的 any-to-any 多模态交互能力，在 Hugging Face 上受到社区广泛关注。",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "link": "",
+      "metric": {
+        "likes": 886,
+        "trend": 733
+      },
+      "heat": 0.189,
+      "publishedAt": "2026-12-28T07:14:29.000Z"
     },
     {
       "id": "hn:51129158",
@@ -405,7 +405,7 @@
         "up": 189,
         "comments": 44
       },
-      "heat": 0.185,
+      "heat": 0.183,
       "publishedAt": "2026-12-31T05:56:02.000Z"
     },
     {
@@ -436,10 +436,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1209,
-        "trend": 658
+        "likes": 1210,
+        "trend": 656
       },
-      "heat": 0.17,
+      "heat": 0.169,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -455,7 +455,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.154,
+      "heat": 0.148,
       "publishedAt": "2026-12-31T04:26:36.000Z"
     },
     {
@@ -471,7 +471,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.154,
+      "heat": 0.148,
       "publishedAt": "2026-12-29T12:41:02.000Z"
     },
     {
@@ -485,10 +485,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12585,
-        "trend": 573
+        "likes": 12588,
+        "trend": 572
       },
-      "heat": 0.148,
+      "heat": 0.147,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -505,8 +505,24 @@
         "up": 129,
         "comments": 43
       },
-      "heat": 0.144,
+      "heat": 0.142,
       "publishedAt": "2026-12-30T22:34:47.000Z"
+    },
+    {
+      "id": "v2ex:1269135",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有必要 claude 吗？",
+      "titleZh": "有了公司提供的AI工具，还有必要自费订阅Claude吗？",
+      "why": "开发者探讨在已有企业级AI工具的前提下，Claude在编码效率和质量上的差异与必要性。",
+      "url": "https://www.v2ex.com/t/1269135",
+      "link": "",
+      "metric": {
+        "comments": 15
+      },
+      "heat": 0.139,
+      "publishedAt": "2026-12-31T09:48:18.000Z"
     },
     {
       "id": "v2ex:1268643",
@@ -521,7 +537,7 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.144,
+      "heat": 0.139,
       "publishedAt": "2026-12-30T01:01:40.000Z"
     },
     {
@@ -535,10 +551,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2584,
-        "trend": 535
+        "likes": 2585,
+        "trend": 533
       },
-      "heat": 0.138,
+      "heat": 0.137,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -555,24 +571,25 @@
         "up": 66,
         "comments": 68
       },
-      "heat": 0.135,
+      "heat": 0.134,
       "publishedAt": "2026-12-30T23:16:43.000Z"
     },
     {
-      "id": "v2ex:1269135",
-      "src": "v2ex",
-      "source": "V2EX",
+      "id": "hn:51129875",
+      "src": "hn",
+      "source": "Hacker News",
       "kind": "discussion",
-      "title": "有必要 claude 吗？",
-      "titleZh": "有了公司提供的AI工具，还有必要自费订阅Claude吗？",
-      "why": "开发者探讨在已有企业级AI工具的前提下，Claude在编码效率和质量上的差异与必要性。",
-      "url": "https://www.v2ex.com/t/1269135",
-      "link": "",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "titleZh": "加州立法要求AI生成图片必须加水印",
+      "why": "加州新法规定未提供水印功能的AI工具属于违法，引发网友对AI治理的讨论。",
+      "url": "https://news.ycombinator.com/item?id=51129875",
+      "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "metric": {
-        "comments": 13
+        "up": 117,
+        "comments": 36
       },
       "heat": 0.125,
-      "publishedAt": "2026-12-31T09:48:18.000Z"
+      "publishedAt": "2026-12-31T08:00:01.000Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -586,27 +603,10 @@
       "link": "",
       "metric": {
         "stars": 178,
-        "total": 55758
+        "total": 55765
       },
       "heat": 0.12,
-      "publishedAt": "2026-12-31T11:47:54.242Z"
-    },
-    {
-      "id": "hn:51129875",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "titleZh": "加州立法要求AI生成图片必须加水印",
-      "why": "加州新法规定未提供水印功能的AI工具属于违法，引发网友对AI治理的讨论。",
-      "url": "https://news.ycombinator.com/item?id=51129875",
-      "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "metric": {
-        "up": 112,
-        "comments": 33
-      },
-      "heat": 0.119,
-      "publishedAt": "2026-12-31T08:00:01.000Z"
+      "publishedAt": "2026-12-31T12:17:48.223Z"
     },
     {
       "id": "v2ex:1268893",
@@ -621,25 +621,8 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.115,
+      "heat": 0.111,
       "publishedAt": "2026-12-30T15:37:38.000Z"
-    },
-    {
-      "id": "hn:51117896",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude is refusing to do a ton of math now",
-      "titleZh": "Claude 模型近期拒绝执行大量数学运算任务",
-      "why": "用户反馈Claude在进行数学计算时表现异常，频繁拒绝执行相关任务。",
-      "url": "https://news.ycombinator.com/item?id=51117896",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "metric": {
-        "up": 93,
-        "comments": 35
-      },
-      "heat": 0.109,
-      "publishedAt": "2026-12-30T12:10:02.000Z"
     },
     {
       "id": "v2ex:1269036",
@@ -654,7 +637,7 @@
       "metric": {
         "comments": 10
       },
-      "heat": 0.096,
+      "heat": 0.093,
       "publishedAt": "2026-12-31T04:50:27.000Z"
     },
     {
@@ -671,7 +654,7 @@
         "up": 65,
         "comments": 32
       },
-      "heat": 0.086,
+      "heat": 0.085,
       "publishedAt": "2026-12-30T15:42:51.000Z"
     },
     {
@@ -687,8 +670,24 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.048,
+      "heat": 0.046,
       "publishedAt": "2026-12-31T02:38:05.000Z"
+    },
+    {
+      "id": "v2ex:1268903",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "检查 OPENAI 降智的方法，问 gpt：“不联网，你能知道的最新新闻是什么？”",
+      "titleZh": "实测：如何判断你的 OpenAI 账号是否被“降智”",
+      "why": "网友分享通过询问最新新闻验证模型智力水平的方法，讨论 OpenAI 不同账号档位的模型表现差异。",
+      "url": "https://www.v2ex.com/t/1268903",
+      "link": "",
+      "metric": {
+        "comments": 4
+      },
+      "heat": 0.037,
+      "publishedAt": "2026-12-30T18:36:01.000Z"
     }
   ],
   "homeCount": 5
