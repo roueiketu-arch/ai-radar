@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-30T18:47:48.816Z",
-  "rangeStart": "2026-12-23T18:47:42.591Z",
-  "rangeEnd": "2026-12-30T18:47:42.591Z",
-  "total": 8,
-  "intro": "本周 AI 领域动荡与创新并存。Google 发布全新优化模型并遭遇代码泄露，Meta 开源高性能音乐分离模型，Anthropic 在隐私压力下下架争议功能，整体关注重点转向模型安全与性能权衡。",
+  "generatedAt": "2026-12-31T07:18:05.587Z",
+  "rangeStart": "2026-12-24T07:18:00.202Z",
+  "rangeEnd": "2026-12-31T07:18:00.202Z",
+  "total": 7,
+  "intro": "本周AI行业动态密集，Google不仅发布了主打高性能与成本优化的Gemini Helium，更陷入了Gemini 4源代码泄露的安全风波，反映出模型研发与安全性平衡的紧迫性。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,7 +15,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-29T15:00:00.000Z",
-      "why": "Gemini Helium 实现性能与成本平衡，显著减少输出 Token 消耗，适合高频调用场景。"
+      "why": "新模型Helium在维持高性能的同时显著降低成本，开发者可通过API直接获得更具性价比的推理选择。"
     },
     {
       "id": "hn:51104011",
@@ -26,7 +26,7 @@
       "category": "statement",
       "importance": 4,
       "publishedAt": "2026-12-29T14:16:35.000Z",
-      "why": "Google 确认部分未发布模型源码被窃，可能引发行业对 AI 模型研发环境安全性的深度审视。"
+      "why": "Google Gemini 4核心代码遭窃，暴露了顶尖大模型研发环境的安全隐患，引发业界对技术保护的深度关注。"
     },
     {
       "id": "hn:51094636",
@@ -37,18 +37,7 @@
       "category": "model",
       "importance": 3,
       "publishedAt": "2026-12-28T21:28:47.000Z",
-      "why": "Meta 开源音乐音源分离模型 Stem Fission，为音频处理与创作开发者提供了新的行业标杆。"
-    },
-    {
-      "id": "hn:51101985",
-      "title": "Anthropic下架Claude的设备扫描功能",
-      "summary": "Anthropic移除了Claude的一项名为Umber Finch的模块，该功能此前会静默扫描用户设备。此举是在引起隐私担忧后做出的调整，旨在取消这一后台扫描机制，以增强产品的安全性与用户隐私保护。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "vendor": "Anthropic",
-      "category": "feature",
-      "importance": 3,
-      "publishedAt": "2026-12-29T11:12:53.000Z",
-      "why": "Anthropic 移除设备扫描功能，体现了 AI 产品在隐私合规与工具安全性上的重大调整。"
+      "why": "Meta开源的Stem Fission音源分离模型性能卓越，为音频处理与音乐创作开发者提供了强大的开源工具。"
     },
     {
       "id": "openrouter:moonshotai/kimi-k3.2-flash",
@@ -59,7 +48,18 @@
       "category": "model",
       "importance": 3,
       "publishedAt": "2026-12-25T13:57:46.000Z",
-      "why": "Kimi K3.2 Flash 支持超长上下文，为需要高吞吐量与低延迟的应用提供了高性价比方案。"
+      "why": "Kimi K3.2 Flash支持超长上下文窗口且定价极具竞争力，是高吞吐量多模态任务的优质选择。"
+    },
+    {
+      "id": "hn:51101985",
+      "title": "Anthropic下架Claude的设备扫描功能",
+      "summary": "Anthropic移除了Claude的一项名为Umber Finch的模块，该功能此前会静默扫描用户设备。此举是在引起隐私担忧后做出的调整，旨在取消这一后台扫描机制，以增强产品的安全性与用户隐私保护。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "importance": 3,
+      "publishedAt": "2026-12-29T11:12:53.000Z",
+      "why": "Anthropic下架设备扫描功能，体现了厂商在用户隐私担忧压力下对产品合规与透明度的快速响应。"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:47:44.334Z",
+  "updatedAt": "2026-12-31T07:18:00.202Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 23
+      "count": 24
     },
     "github": {
       "ok": true,
@@ -15,26 +15,26 @@
     },
     "hf": {
       "ok": true,
-      "count": 57
+      "count": 59
     }
   },
   "items": [
     {
-      "id": "hn:51121955",
+      "id": "hn:51120884",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "titleZh": "传闻：SpaceX 被曝使用 Anthropic 模型训练 Grok",
-      "why": "关于 SpaceX 利用 Anthropic 技术辅助 Grok 训练的报道引发社区热议，关注大模型合规与数据来源。",
-      "url": "https://news.ycombinator.com/item?id=51121955",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "titleZh": "大模型运作原理解析：直观且可视化的指南",
+      "why": "这篇指南通过直观的可视化方式解释LLM工作原理，适合初学者理解底层逻辑。",
+      "url": "https://news.ycombinator.com/item?id=51120884",
+      "link": "https://www.jonathanlhuang.com/llms/",
       "metric": {
-        "up": 501,
-        "comments": 408
+        "up": 930,
+        "comments": 195
       },
       "heat": 1,
-      "publishedAt": "2026-12-30T18:09:34.000Z"
+      "publishedAt": "2026-12-30T16:38:29.000Z"
     },
     {
       "id": "v2ex:1268544",
@@ -47,7 +47,7 @@
       "url": "https://www.v2ex.com/t/1268544",
       "link": "",
       "metric": {
-        "comments": 111
+        "comments": 114
       },
       "heat": 1,
       "publishedAt": "2026-12-29T09:09:25.000Z"
@@ -64,10 +64,10 @@
       "link": "",
       "metric": {
         "stars": 2574,
-        "total": 33250
+        "total": 33291
       },
       "heat": 1,
-      "publishedAt": "2026-12-31T06:47:44.334Z"
+      "publishedAt": "2026-12-31T07:18:00.202Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -80,28 +80,28 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 3276,
-        "trend": 2668
+        "likes": 3302,
+        "trend": 2689
       },
       "heat": 1,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
-      "id": "hn:51120884",
+      "id": "hn:51121955",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "titleZh": "大模型运作原理解析：直观且可视化的指南",
-      "why": "这篇指南通过直观的可视化方式解释LLM工作原理，适合初学者理解底层逻辑。",
-      "url": "https://news.ycombinator.com/item?id=51120884",
-      "link": "https://www.jonathanlhuang.com/llms/",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "titleZh": "传闻：SpaceX 被曝使用 Anthropic 模型训练 Grok",
+      "why": "关于 SpaceX 利用 Anthropic 技术辅助 Grok 训练的报道引发社区热议，关注大模型合规与数据来源。",
+      "url": "https://news.ycombinator.com/item?id=51121955",
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "metric": {
-        "up": 915,
-        "comments": 194
+        "up": 503,
+        "comments": 408
       },
-      "heat": 0.989,
-      "publishedAt": "2026-12-30T16:38:29.000Z"
+      "heat": 0.999,
+      "publishedAt": "2026-12-30T18:09:34.000Z"
     },
     {
       "id": "github:0x0funky/agent-sprite-forge",
@@ -115,10 +115,10 @@
       "link": "",
       "metric": {
         "stars": 2326,
-        "total": 15139
+        "total": 15170
       },
       "heat": 0.904,
-      "publishedAt": "2026-12-31T06:47:44.334Z"
+      "publishedAt": "2026-12-31T07:18:00.202Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -132,10 +132,27 @@
       "link": "",
       "metric": {
         "stars": 2052,
-        "total": 32453
+        "total": 32475
       },
       "heat": 0.797,
-      "publishedAt": "2026-12-31T06:47:44.334Z"
+      "publishedAt": "2026-12-31T07:18:00.202Z"
+    },
+    {
+      "id": "hf:paper:2612.47164",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "titleZh": "WoRV-0：具备记忆与推理能力的轻量化机器人控制模型",
+      "why": "研究推出了一个9B参数的VLM，旨在填补现有开源模型在机器人复杂控制任务上的表现差距。",
+      "url": "https://huggingface.co/papers/2612.47164",
+      "link": "",
+      "metric": {
+        "up": 52,
+        "comments": 1
+      },
+      "heat": 0.774,
+      "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -149,10 +166,27 @@
       "link": "",
       "metric": {
         "stars": 1689,
-        "total": 362762
+        "total": 362784
       },
       "heat": 0.656,
-      "publishedAt": "2026-12-31T06:47:44.334Z"
+      "publishedAt": "2026-12-31T07:18:00.202Z"
+    },
+    {
+      "id": "hf:paper:2612.48994",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Omni Agents' Last Exam",
+      "titleZh": "研究者评估多模态智能体处理复杂音频视频任务的能力",
+      "why": "新论文探讨了多模态模型在独立执行现实世界专业视听工作流时的表现与不足。",
+      "url": "https://huggingface.co/papers/2612.48994",
+      "link": "",
+      "metric": {
+        "up": 38,
+        "comments": 1
+      },
+      "heat": 0.565,
+      "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.43893",
@@ -165,10 +199,27 @@
       "url": "https://huggingface.co/papers/2612.43893",
       "link": "",
       "metric": {
-        "up": 37,
+        "up": 38,
         "comments": 2
       },
-      "heat": 0.555,
+      "heat": 0.565,
+      "publishedAt": "2026-12-28T19:00:00.000Z"
+    },
+    {
+      "id": "hf:paper:2612.47191",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "titleZh": "PreciseGen：提升多模态模型图像生成与编辑精度",
+      "why": "论文提出新方法，解决了多模态模型在复杂物体构图和空间控制上的生成难题。",
+      "url": "https://huggingface.co/papers/2612.47191",
+      "link": "",
+      "metric": {
+        "up": 31,
+        "comments": 2
+      },
+      "heat": 0.461,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -185,42 +236,8 @@
         "up": 186,
         "comments": 203
       },
-      "heat": 0.45,
+      "heat": 0.448,
       "publishedAt": "2026-12-30T20:14:05.000Z"
-    },
-    {
-      "id": "hf:paper:2612.47191",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
-      "titleZh": "PreciseGen：提升多模态模型图像生成与编辑精度",
-      "why": "论文提出新方法，解决了多模态模型在复杂物体构图和空间控制上的生成难题。",
-      "url": "https://huggingface.co/papers/2612.47191",
-      "link": "",
-      "metric": {
-        "up": 30,
-        "comments": 2
-      },
-      "heat": 0.45,
-      "publishedAt": "2026-12-28T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.48994",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Omni Agents' Last Exam",
-      "titleZh": "研究者评估多模态智能体处理复杂音频视频任务的能力",
-      "why": "新论文探讨了多模态模型在独立执行现实世界专业视听工作流时的表现与不足。",
-      "url": "https://huggingface.co/papers/2612.48994",
-      "link": "",
-      "metric": {
-        "up": 29,
-        "comments": 1
-      },
-      "heat": 0.435,
-      "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
       "id": "github:pbakaus/impeccable",
@@ -234,10 +251,10 @@
       "link": "",
       "metric": {
         "stars": 1065,
-        "total": 134263
+        "total": 134281
       },
       "heat": 0.414,
-      "publishedAt": "2026-12-31T06:47:44.334Z"
+      "publishedAt": "2026-12-31T07:18:00.202Z"
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -251,10 +268,10 @@
       "link": "",
       "metric": {
         "stars": 1024,
-        "total": 5814
+        "total": 5816
       },
       "heat": 0.398,
-      "publishedAt": "2026-12-31T06:47:44.334Z"
+      "publishedAt": "2026-12-31T07:18:00.202Z"
     },
     {
       "id": "v2ex:1268809",
@@ -269,8 +286,25 @@
       "metric": {
         "comments": 41
       },
-      "heat": 0.369,
+      "heat": 0.36,
       "publishedAt": "2026-12-30T07:46:38.000Z"
+    },
+    {
+      "id": "hf:paper:2612.46430",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+      "titleZh": "VisualFD-27k：构建 2.7 万小时视听全双工对话数据集",
+      "why": "提出一种新框架，通过视频合成大规模数据集，助力多模态模型实现更自然的实时交互。",
+      "url": "https://huggingface.co/papers/2612.46430",
+      "link": "",
+      "metric": {
+        "up": 22,
+        "comments": 1
+      },
+      "heat": 0.327,
+      "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.47147",
@@ -286,24 +320,7 @@
         "up": 22,
         "comments": 4
       },
-      "heat": 0.33,
-      "publishedAt": "2026-12-28T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.46430",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
-      "titleZh": "VisualFD-27k：构建 2.7 万小时视听全双工对话数据集",
-      "why": "提出一种新框架，通过视频合成大规模数据集，助力多模态模型实现更自然的实时交互。",
-      "url": "https://huggingface.co/papers/2612.46430",
-      "link": "",
-      "metric": {
-        "up": 21,
-        "comments": 1
-      },
-      "heat": 0.315,
+      "heat": 0.327,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
@@ -318,10 +335,10 @@
       "link": "",
       "metric": {
         "stars": 776,
-        "total": 278383
+        "total": 278394
       },
       "heat": 0.301,
-      "publishedAt": "2026-12-31T06:47:44.334Z"
+      "publishedAt": "2026-12-31T07:18:00.202Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -334,10 +351,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1193,
-        "trend": 699
+        "likes": 1196,
+        "trend": 697
       },
-      "heat": 0.262,
+      "heat": 0.259,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -351,28 +368,11 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 800,
-        "trend": 680
+        "likes": 808,
+        "trend": 687
       },
       "heat": 0.255,
       "publishedAt": "2026-12-28T07:14:29.000Z"
-    },
-    {
-      "id": "hf:paper:2612.47164",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-      "titleZh": "WoRV-0：具备记忆与推理能力的轻量化机器人控制模型",
-      "why": "研究推出了一个9B参数的VLM，旨在填补现有开源模型在机器人复杂控制任务上的表现差距。",
-      "url": "https://huggingface.co/papers/2612.47164",
-      "link": "",
-      "metric": {
-        "up": 17,
-        "comments": 1
-      },
-      "heat": 0.255,
-      "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
       "id": "github:infiniflow/ragflow",
@@ -386,26 +386,44 @@
       "link": "",
       "metric": {
         "stars": 635,
-        "total": 97357
+        "total": 97365
       },
       "heat": 0.247,
-      "publishedAt": "2026-12-31T06:47:44.334Z"
+      "publishedAt": "2026-12-31T07:18:00.202Z"
     },
     {
-      "id": "v2ex:1268767",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "关于不同机器 不同 agent 有什么好的协作方案么？",
-      "titleZh": "如何实现多设备 AI 编程助手上下文同步？",
-      "why": "开发者讨论如何在不同电脑间迁移 AI 编程任务并保持上下文连续性。",
-      "url": "https://www.v2ex.com/t/1268767",
+      "id": "hf:paper:2612.47616",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+      "titleZh": "SketchInbetween：自动生成动画线稿补帧模型",
+      "why": "该模型解决了手绘动画关键帧之间的自动补帧问题，有效降低了动画制作的工作量。",
+      "url": "https://huggingface.co/papers/2612.47616",
       "link": "",
       "metric": {
-        "comments": 25
+        "up": 16,
+        "comments": 2
+      },
+      "heat": 0.238,
+      "publishedAt": "2026-12-29T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51122825",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude 5.6 now bans genealogical research?",
+      "titleZh": "Claude 新限制引发争议，基因谱系研究受阻",
+      "why": "用户反馈Claude新安全策略禁止了家族溯源与健康基因研究，引发社区不满。",
+      "url": "https://news.ycombinator.com/item?id=51122825",
+      "link": "https://imgur.com/a/3YQon9a",
+      "metric": {
+        "up": 119,
+        "comments": 89
       },
       "heat": 0.225,
-      "publishedAt": "2026-12-30T06:18:37.000Z"
+      "publishedAt": "2026-12-30T19:13:52.000Z"
     },
     {
       "id": "hf:paper:2612.45943",
@@ -421,25 +439,41 @@
         "up": 15,
         "comments": 2
       },
-      "heat": 0.225,
+      "heat": 0.223,
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
-      "id": "hn:51122825",
+      "id": "v2ex:1268767",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "关于不同机器 不同 agent 有什么好的协作方案么？",
+      "titleZh": "如何实现多设备 AI 编程助手上下文同步？",
+      "why": "开发者讨论如何在不同电脑间迁移 AI 编程任务并保持上下文连续性。",
+      "url": "https://www.v2ex.com/t/1268767",
+      "link": "",
+      "metric": {
+        "comments": 25
+      },
+      "heat": 0.219,
+      "publishedAt": "2026-12-30T06:18:37.000Z"
+    },
+    {
+      "id": "hn:51128612",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Claude 5.6 now bans genealogical research?",
-      "titleZh": "Claude 新限制引发争议，基因谱系研究受阻",
-      "why": "用户反馈Claude新安全策略禁止了家族溯源与健康基因研究，引发社区不满。",
-      "url": "https://news.ycombinator.com/item?id=51122825",
-      "link": "https://imgur.com/a/3YQon9a",
+      "title": "Request Your Claude Data",
+      "titleZh": "如何查看并导出你的 Claude 数据",
+      "why": "网友讨论如何通过官方渠道获取个人在 Claude 平台的使用数据和历史记录。",
+      "url": "https://news.ycombinator.com/item?id=51128612",
+      "link": "https://declauding.org/",
       "metric": {
-        "up": 119,
-        "comments": 88
+        "up": 228,
+        "comments": 30
       },
-      "heat": 0.224,
-      "publishedAt": "2026-12-30T19:13:52.000Z"
+      "heat": 0.218,
+      "publishedAt": "2026-12-31T04:22:03.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -452,10 +486,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12550,
-        "trend": 578
+        "likes": 12552,
+        "trend": 576
       },
-      "heat": 0.217,
+      "heat": 0.214,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -470,10 +504,10 @@
       "link": "",
       "metric": {
         "stars": 541,
-        "total": 346291
+        "total": 346301
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-31T06:47:44.334Z"
+      "publishedAt": "2026-12-31T07:18:00.202Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -486,28 +520,11 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2562,
+        "likes": 2565,
         "trend": 547
       },
-      "heat": 0.205,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hn:51128612",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Request Your Claude Data",
-      "titleZh": "如何查看并导出你的 Claude 数据",
-      "why": "网友讨论如何通过官方渠道获取个人在 Claude 平台的使用数据和历史记录。",
-      "url": "https://news.ycombinator.com/item?id=51128612",
-      "link": "https://declauding.org/",
-      "metric": {
-        "up": 216,
-        "comments": 26
-      },
       "heat": 0.203,
-      "publishedAt": "2026-12-31T04:22:03.000Z"
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "github:yushui2022/moltskin-browser",
@@ -521,10 +538,10 @@
       "link": "",
       "metric": {
         "stars": 520,
-        "total": 2952
+        "total": 2967
       },
       "heat": 0.202,
-      "publishedAt": "2026-12-31T06:47:44.334Z"
+      "publishedAt": "2026-12-31T07:18:00.202Z"
     },
     {
       "id": "github:firecrawl/firecrawl",
@@ -538,10 +555,10 @@
       "link": "",
       "metric": {
         "stars": 515,
-        "total": 226667
+        "total": 226692
       },
       "heat": 0.2,
-      "publishedAt": "2026-12-31T06:47:44.334Z"
+      "publishedAt": "2026-12-31T07:18:00.202Z"
     },
     {
       "id": "v2ex:1268680",
@@ -556,42 +573,42 @@
       "metric": {
         "comments": 22
       },
-      "heat": 0.198,
+      "heat": 0.193,
       "publishedAt": "2026-12-30T02:12:57.000Z"
     },
     {
-      "id": "hf:model:sand-ai/MAGI-2",
+      "id": "hf:paper:2612.45939",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "model",
-      "title": "sand-ai/MAGI-2（text-to-video）",
-      "titleZh": "AI 视频生成模型 MAGI-2 在 Hugging Face 走红",
-      "why": "作为近期热门的文本生成视频模型，吸引了大量用户关注与点赞。",
-      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "kind": "paper",
+      "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+      "titleZh": "研究探讨循环架构对大模型思维链长度的影响",
+      "why": "研究分析了循环 Transformer 架构是否能在保持推理能力的同时缩短思维链长度。",
+      "url": "https://huggingface.co/papers/2612.45939",
       "link": "",
       "metric": {
-        "likes": 648,
-        "trend": 508
+        "up": 13,
+        "comments": 1
       },
-      "heat": 0.19,
-      "publishedAt": "2026-12-20T10:55:29.000Z"
+      "heat": 0.193,
+      "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
-      "id": "hf:model:zai-org/GLM-5.4",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "zai-org/GLM-5.4（image-text-to-text）",
-      "titleZh": "Hugging Face 热门模型 GLM-5.4",
-      "why": "作为 Hugging Face 热门模型，因其在生成任务中的表现受到社区关注。",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
-      "link": "",
+      "id": "hn:51129158",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "titleZh": "Anthropic Claude桌面端隐私集体诉讼",
+      "why": "用户质疑Claude桌面应用存在隐私泄露风险并提起诉讼，引发社区关注。",
+      "url": "https://news.ycombinator.com/item?id=51129158",
+      "link": "https://www.hallattorneys.com/dockets/anthropic",
       "metric": {
-        "likes": 1438,
-        "trend": 494
+        "up": 163,
+        "comments": 41
       },
-      "heat": 0.185,
-      "publishedAt": "2026-12-01T12:44:53.000Z"
+      "heat": 0.186,
+      "publishedAt": "2026-12-31T05:56:02.000Z"
     },
     {
       "id": "v2ex:1268653",
@@ -606,25 +623,8 @@
       "metric": {
         "comments": 20
       },
-      "heat": 0.18,
+      "heat": 0.175,
       "publishedAt": "2026-12-30T01:33:49.000Z"
-    },
-    {
-      "id": "hn:51129158",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
-      "titleZh": "Anthropic Claude桌面端隐私集体诉讼",
-      "why": "用户质疑Claude桌面应用存在隐私泄露风险并提起诉讼，引发社区关注。",
-      "url": "https://news.ycombinator.com/item?id=51129158",
-      "link": "https://www.hallattorneys.com/dockets/anthropic",
-      "metric": {
-        "up": 153,
-        "comments": 30
-      },
-      "heat": 0.162,
-      "publishedAt": "2026-12-31T05:56:02.000Z"
     },
     {
       "id": "github:opendatalab/mineru",
@@ -638,10 +638,10 @@
       "link": "",
       "metric": {
         "stars": 403,
-        "total": 90005
+        "total": 90032
       },
       "heat": 0.157,
-      "publishedAt": "2026-12-31T06:47:44.334Z"
+      "publishedAt": "2026-12-31T07:18:00.202Z"
     },
     {
       "id": "hn:51125566",
@@ -654,10 +654,10 @@
       "url": "https://news.ycombinator.com/item?id=51125566",
       "link": "https://arxiv.org/abs/2612.40127",
       "metric": {
-        "up": 118,
+        "up": 122,
         "comments": 40
       },
-      "heat": 0.15,
+      "heat": 0.153,
       "publishedAt": "2026-12-30T22:34:47.000Z"
     },
     {
@@ -690,7 +690,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.144,
+      "heat": 0.14,
       "publishedAt": "2026-12-29T12:41:02.000Z"
     }
   ],
