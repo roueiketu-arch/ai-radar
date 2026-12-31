@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31T14:47:47.529Z",
+  "updatedAt": "2026-12-31T15:17:56.668Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 26
+      "count": 27
     },
     "v2ex": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=51120884",
       "link": "https://www.jonathanlhuang.com/llms/",
       "metric": {
-        "up": 1094,
+        "up": 1096,
         "comments": 233
       },
       "heat": 1,
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1482,
-        "total": 363233
+        "total": 363258
       },
       "heat": 1,
-      "publishedAt": "2026-12-31T14:47:47.529Z"
+      "publishedAt": "2026-12-31T15:17:56.668Z"
     },
     {
       "id": "hf:paper:2612.47164",
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=51121955",
       "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "metric": {
-        "up": 543,
-        "comments": 434
+        "up": 545,
+        "comments": 435
       },
-      "heat": 0.904,
+      "heat": 0.906,
       "publishedAt": "2026-12-30T18:09:34.000Z"
     },
     {
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 1251,
-        "total": 15599
+        "total": 15629
       },
       "heat": 0.844,
-      "publishedAt": "2026-12-31T14:47:47.529Z"
+      "publishedAt": "2026-12-31T15:17:56.668Z"
     },
     {
       "id": "hf:paper:2612.48994",
@@ -115,10 +115,10 @@
       "url": "https://huggingface.co/papers/2612.48994",
       "link": "",
       "metric": {
-        "up": 84,
+        "up": 85,
         "comments": 1
       },
-      "heat": 0.816,
+      "heat": 0.825,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 1192,
-        "total": 227013
+        "total": 227036
       },
       "heat": 0.804,
-      "publishedAt": "2026-12-31T14:47:47.529Z"
+      "publishedAt": "2026-12-31T15:17:56.668Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -149,10 +149,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 3545,
-        "trend": 2900
+        "likes": 3554,
+        "trend": 2907
       },
-      "heat": 0.704,
+      "heat": 0.706,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -167,10 +167,10 @@
       "link": "",
       "metric": {
         "stars": 971,
-        "total": 90305
+        "total": 90325
       },
       "heat": 0.655,
-      "publishedAt": "2026-12-31T14:47:47.529Z"
+      "publishedAt": "2026-12-31T15:17:56.668Z"
     },
     {
       "id": "hf:paper:2612.48821",
@@ -217,7 +217,7 @@
       "url": "https://news.ycombinator.com/item?id=51123733",
       "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
       "metric": {
-        "up": 195,
+        "up": 196,
         "comments": 216
       },
       "heat": 0.402,
@@ -252,10 +252,10 @@
       "link": "",
       "metric": {
         "stars": 430,
-        "total": 9113
+        "total": 9145
       },
       "heat": 0.29,
-      "publishedAt": "2026-12-31T14:47:47.529Z"
+      "publishedAt": "2026-12-31T15:17:56.668Z"
     },
     {
       "id": "hf:paper:2612.46430",
@@ -309,6 +309,23 @@
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
+      "id": "hn:51129875",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "titleZh": "加州立法要求AI生成图片必须加水印",
+      "why": "加州新法规定未提供水印功能的AI工具属于违法，引发网友对AI治理的讨论。",
+      "url": "https://news.ycombinator.com/item?id=51129875",
+      "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "metric": {
+        "up": 162,
+        "comments": 73
+      },
+      "heat": 0.197,
+      "publishedAt": "2026-12-31T08:00:01.000Z"
+    },
+    {
       "id": "hn:51122825",
       "src": "hn",
       "source": "Hacker News",
@@ -322,7 +339,7 @@
         "up": 122,
         "comments": 90
       },
-      "heat": 0.194,
+      "heat": 0.193,
       "publishedAt": "2026-12-30T19:13:52.000Z"
     },
     {
@@ -343,6 +360,23 @@
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
+      "id": "hf:model:openbmb/MiniCPM-o-5_5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "openbmb/MiniCPM-o-5_5（any-to-any）",
+      "titleZh": "MiniCPM-o-5_5：支持任意模态输入输出的多模态模型",
+      "why": "该模型因支持灵活的 any-to-any 多模态交互能力，在 Hugging Face 上受到社区广泛关注。",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "link": "",
+      "metric": {
+        "likes": 907,
+        "trend": 753
+      },
+      "heat": 0.183,
+      "publishedAt": "2026-12-28T07:14:29.000Z"
+    },
+    {
       "id": "hn:51129158",
       "src": "hn",
       "source": "Hacker News",
@@ -356,74 +390,8 @@
         "up": 193,
         "comments": 46
       },
-      "heat": 0.183,
-      "publishedAt": "2026-12-31T05:56:02.000Z"
-    },
-    {
-      "id": "hn:51129875",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "titleZh": "加州立法要求AI生成图片必须加水印",
-      "why": "加州新法规定未提供水印功能的AI工具属于违法，引发网友对AI治理的讨论。",
-      "url": "https://news.ycombinator.com/item?id=51129875",
-      "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "metric": {
-        "up": 159,
-        "comments": 63
-      },
-      "heat": 0.183,
-      "publishedAt": "2026-12-31T08:00:01.000Z"
-    },
-    {
-      "id": "hf:model:openbmb/MiniCPM-o-5_5",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "openbmb/MiniCPM-o-5_5（any-to-any）",
-      "titleZh": "MiniCPM-o-5_5：支持任意模态输入输出的多模态模型",
-      "why": "该模型因支持灵活的 any-to-any 多模态交互能力，在 Hugging Face 上受到社区广泛关注。",
-      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
-      "link": "",
-      "metric": {
-        "likes": 905,
-        "trend": 751
-      },
       "heat": 0.182,
-      "publishedAt": "2026-12-28T07:14:29.000Z"
-    },
-    {
-      "id": "v2ex:1269135",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有必要 claude 吗？",
-      "titleZh": "有了公司提供的AI工具，还有必要自费订阅Claude吗？",
-      "why": "开发者探讨在已有企业级AI工具的前提下，Claude在编码效率和质量上的差异与必要性。",
-      "url": "https://www.v2ex.com/t/1269135",
-      "link": "",
-      "metric": {
-        "comments": 22
-      },
-      "heat": 0.179,
-      "publishedAt": "2026-12-31T09:48:18.000Z"
-    },
-    {
-      "id": "v2ex:1268680",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 客户端有 Umber Finch 监测模块，居然在这里没有帖子？",
-      "titleZh": "Claude客户端被曝存在Umber Finch监测模块",
-      "why": "官方确认客户端曾存在监测模块并承诺移除，引发用户隐私担忧。",
-      "url": "https://www.v2ex.com/t/1268680",
-      "link": "",
-      "metric": {
-        "comments": 22
-      },
-      "heat": 0.179,
-      "publishedAt": "2026-12-30T02:12:57.000Z"
+      "publishedAt": "2026-12-31T05:56:02.000Z"
     },
     {
       "id": "hf:paper:2612.45939",
@@ -443,6 +411,38 @@
       "publishedAt": "2026-12-28T19:00:00.000Z"
     },
     {
+      "id": "v2ex:1269135",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有必要 claude 吗？",
+      "titleZh": "有了公司提供的AI工具，还有必要自费订阅Claude吗？",
+      "why": "开发者探讨在已有企业级AI工具的前提下，Claude在编码效率和质量上的差异与必要性。",
+      "url": "https://www.v2ex.com/t/1269135",
+      "link": "",
+      "metric": {
+        "comments": 22
+      },
+      "heat": 0.173,
+      "publishedAt": "2026-12-31T09:48:18.000Z"
+    },
+    {
+      "id": "v2ex:1268680",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude 客户端有 Umber Finch 监测模块，居然在这里没有帖子？",
+      "titleZh": "Claude客户端被曝存在Umber Finch监测模块",
+      "why": "官方确认客户端曾存在监测模块并承诺移除，引发用户隐私担忧。",
+      "url": "https://www.v2ex.com/t/1268680",
+      "link": "",
+      "metric": {
+        "comments": 22
+      },
+      "heat": 0.173,
+      "publishedAt": "2026-12-30T02:12:57.000Z"
+    },
+    {
       "id": "v2ex:1268653",
       "src": "v2ex",
       "source": "V2EX",
@@ -455,7 +455,7 @@
       "metric": {
         "comments": 21
       },
-      "heat": 0.171,
+      "heat": 0.165,
       "publishedAt": "2026-12-30T01:33:49.000Z"
     },
     {
@@ -469,11 +469,28 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1215,
-        "trend": 631
+        "likes": 1218,
+        "trend": 628
       },
-      "heat": 0.153,
+      "heat": 0.152,
       "publishedAt": "2026-12-23T13:48:21.000Z"
+    },
+    {
+      "id": "hn:51131794",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+      "titleZh": "GNU社区警告：不要在GNU软件包中植入LLM生成的代码",
+      "why": "社区讨论LLM生成的代码可能存在安全风险与版权合规争议，引发开发者关注。",
+      "url": "https://news.ycombinator.com/item?id=51131794",
+      "link": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "metric": {
+        "up": 85,
+        "comments": 73
+      },
+      "heat": 0.148,
+      "publishedAt": "2026-12-31T12:16:33.000Z"
     },
     {
       "id": "hn:51125566",
@@ -486,10 +503,10 @@
       "url": "https://news.ycombinator.com/item?id=51125566",
       "link": "https://arxiv.org/abs/2612.40127",
       "metric": {
-        "up": 131,
-        "comments": 46
+        "up": 132,
+        "comments": 47
       },
-      "heat": 0.143,
+      "heat": 0.145,
       "publishedAt": "2026-12-30T22:34:47.000Z"
     },
     {
@@ -503,8 +520,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12611,
-        "trend": 584
+        "likes": 12615,
+        "trend": 583
       },
       "heat": 0.142,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -538,9 +555,9 @@
       "link": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
       "metric": {
         "up": 67,
-        "comments": 69
+        "comments": 70
       },
-      "heat": 0.131,
+      "heat": 0.133,
       "publishedAt": "2026-12-30T23:16:43.000Z"
     },
     {
@@ -556,8 +573,25 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.13,
+      "heat": 0.126,
       "publishedAt": "2026-12-31T04:26:36.000Z"
+    },
+    {
+      "id": "github:keygraphhq/shannon",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "titleZh": "开源AI渗透测试工具Shannon",
+      "why": "该工具能自动分析源码并执行漏洞利用，引发网络安全领域关注。",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "link": "",
+      "metric": {
+        "stars": 178,
+        "total": 55823
+      },
+      "heat": 0.12,
+      "publishedAt": "2026-12-31T15:17:56.668Z"
     },
     {
       "id": "v2ex:1268643",
@@ -572,42 +606,8 @@
       "metric": {
         "comments": 15
       },
-      "heat": 0.122,
+      "heat": 0.118,
       "publishedAt": "2026-12-30T01:01:40.000Z"
-    },
-    {
-      "id": "github:keygraphhq/shannon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "titleZh": "开源AI渗透测试工具Shannon",
-      "why": "该工具能自动分析源码并执行漏洞利用，引发网络安全领域关注。",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "link": "",
-      "metric": {
-        "stars": 178,
-        "total": 55809
-      },
-      "heat": 0.12,
-      "publishedAt": "2026-12-31T14:47:47.529Z"
-    },
-    {
-      "id": "hn:51131794",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-      "titleZh": "GNU社区警告：不要在GNU软件包中植入LLM生成的代码",
-      "why": "社区讨论LLM生成的代码可能存在安全风险与版权合规争议，引发开发者关注。",
-      "url": "https://news.ycombinator.com/item?id=51131794",
-      "link": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-      "metric": {
-        "up": 70,
-        "comments": 51
-      },
-      "heat": 0.11,
-      "publishedAt": "2026-12-31T12:16:33.000Z"
     },
     {
       "id": "v2ex:1268893",
@@ -622,8 +622,25 @@
       "metric": {
         "comments": 12
       },
-      "heat": 0.098,
+      "heat": 0.094,
       "publishedAt": "2026-12-30T15:37:38.000Z"
+    },
+    {
+      "id": "hn:51131787",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Performance Prompts",
+      "titleZh": "AI 提示词工程的性能优化技巧探讨",
+      "why": "网友讨论如何通过优化 Prompt 结构来提升大模型输出质量和执行效率。",
+      "url": "https://news.ycombinator.com/item?id=51131787",
+      "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "metric": {
+        "up": 104,
+        "comments": 19
+      },
+      "heat": 0.091,
+      "publishedAt": "2026-12-31T12:15:39.000Z"
     },
     {
       "id": "v2ex:1269036",
@@ -638,25 +655,8 @@
       "metric": {
         "comments": 11
       },
-      "heat": 0.089,
+      "heat": 0.087,
       "publishedAt": "2026-12-31T04:50:27.000Z"
-    },
-    {
-      "id": "hn:51120164",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-      "titleZh": "西班牙警方逮捕一名涉嫌利用AI发动网络攻击的男子",
-      "why": "AI被用于网络攻击引发了公众对AI安全性和法律监管的广泛关注。",
-      "url": "https://news.ycombinator.com/item?id=51120164",
-      "link": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
-      "metric": {
-        "up": 65,
-        "comments": 32
-      },
-      "heat": 0.083,
-      "publishedAt": "2026-12-30T15:42:51.000Z"
     },
     {
       "id": "v2ex:1268975",
@@ -671,7 +671,7 @@
       "metric": {
         "comments": 5
       },
-      "heat": 0.041,
+      "heat": 0.039,
       "publishedAt": "2026-12-31T02:38:05.000Z"
     },
     {
@@ -687,7 +687,7 @@
       "metric": {
         "comments": 4
       },
-      "heat": 0.033,
+      "heat": 0.031,
       "publishedAt": "2026-12-30T18:36:01.000Z"
     }
   ],
