@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31T09:18:01.517Z",
+  "updatedAt": "2026-12-31T09:47:59.486Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 20
+      "count": 21
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51120884",
       "link": "https://www.jonathanlhuang.com/llms/",
       "metric": {
-        "up": 1011,
-        "comments": 214
+        "up": 1019,
+        "comments": 220
       },
       "heat": 1,
       "publishedAt": "2026-12-30T16:38:29.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 2574,
-        "total": 33498
+        "total": 33541
       },
       "heat": 1,
-      "publishedAt": "2026-12-31T09:18:01.517Z"
+      "publishedAt": "2026-12-31T09:47:59.486Z"
     },
     {
       "id": "hf:paper:2612.47164",
@@ -64,7 +64,7 @@
       "url": "https://huggingface.co/papers/2612.47164",
       "link": "",
       "metric": {
-        "up": 92,
+        "up": 91,
         "comments": 2
       },
       "heat": 1,
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=51121955",
       "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
       "metric": {
-        "up": 515,
-        "comments": 418
+        "up": 518,
+        "comments": 419
       },
-      "heat": 0.939,
+      "heat": 0.929,
       "publishedAt": "2026-12-30T18:09:34.000Z"
     },
     {
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 2326,
-        "total": 15334
+        "total": 15373
       },
       "heat": 0.904,
-      "publishedAt": "2026-12-31T09:18:01.517Z"
+      "publishedAt": "2026-12-31T09:47:59.486Z"
     },
     {
       "id": "github:bittersecurity/decepticon",
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 2052,
-        "total": 32597
+        "total": 32637
       },
       "heat": 0.797,
-      "publishedAt": "2026-12-31T09:18:01.517Z"
+      "publishedAt": "2026-12-31T09:47:59.486Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -132,28 +132,11 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 3371,
-        "trend": 2753
+        "likes": 3385,
+        "trend": 2767
       },
-      "heat": 0.748,
+      "heat": 0.76,
       "publishedAt": "2026-12-17T03:48:21.000Z"
-    },
-    {
-      "id": "github:mattpocock/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
-      "titleZh": "mattpocock/skills：AI 工程师的实用工具库",
-      "why": "提供了一系列经过实战验证的 AI 代理技能，帮助开发者更好地构建自动化工作流。",
-      "url": "https://github.com/mattpocock/skills",
-      "link": "",
-      "metric": {
-        "stars": 1689,
-        "total": 362923
-      },
-      "heat": 0.656,
-      "publishedAt": "2026-12-31T09:18:01.517Z"
     },
     {
       "id": "hf:paper:2612.48994",
@@ -169,24 +152,25 @@
         "up": 60,
         "comments": 1
       },
-      "heat": 0.652,
+      "heat": 0.659,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
-      "id": "v2ex:1268809",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "GPT 额度大幅下降",
-      "titleZh": "ChatGPT Plus 用户反馈 API 或插件额度大幅缩减",
-      "why": "网友反映GPT的额度大幅下降，完成简单任务消耗迅速，引发对使用成本的讨论。",
-      "url": "https://www.v2ex.com/t/1268809",
+      "id": "github:mattpocock/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
+      "titleZh": "mattpocock/skills：AI 工程师的实用工具库",
+      "why": "提供了一系列经过实战验证的 AI 代理技能，帮助开发者更好地构建自动化工作流。",
+      "url": "https://github.com/mattpocock/skills",
       "link": "",
       "metric": {
-        "comments": 41
+        "stars": 1689,
+        "total": 362955
       },
-      "heat": 0.494,
-      "publishedAt": "2026-12-30T07:46:38.000Z"
+      "heat": 0.656,
+      "publishedAt": "2026-12-31T09:47:59.486Z"
     },
     {
       "id": "hf:paper:2612.47191",
@@ -202,8 +186,24 @@
         "up": 44,
         "comments": 2
       },
-      "heat": 0.478,
+      "heat": 0.484,
       "publishedAt": "2026-12-28T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1268809",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "GPT 额度大幅下降",
+      "titleZh": "ChatGPT Plus 用户反馈 API 或插件额度大幅缩减",
+      "why": "网友反映GPT的额度大幅下降，完成简单任务消耗迅速，引发对使用成本的讨论。",
+      "url": "https://www.v2ex.com/t/1268809",
+      "link": "",
+      "metric": {
+        "comments": 41
+      },
+      "heat": 0.441,
+      "publishedAt": "2026-12-30T07:46:38.000Z"
     },
     {
       "id": "hn:51123733",
@@ -216,10 +216,10 @@
       "url": "https://news.ycombinator.com/item?id=51123733",
       "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
       "metric": {
-        "up": 190,
-        "comments": 207
+        "up": 191,
+        "comments": 208
       },
-      "heat": 0.42,
+      "heat": 0.416,
       "publishedAt": "2026-12-30T20:14:05.000Z"
     },
     {
@@ -234,27 +234,10 @@
       "link": "",
       "metric": {
         "stars": 1065,
-        "total": 134377
+        "total": 134395
       },
       "heat": 0.414,
-      "publishedAt": "2026-12-31T09:18:01.517Z"
-    },
-    {
-      "id": "hf:paper:2612.43893",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
-      "titleZh": "HyperCLOVA X OMNI：多模态代理模型赋能现实服务",
-      "why": "这是一款能处理多种媒体并执行工具调用的智能体模型，在真实网页任务中表现出色。",
-      "url": "https://huggingface.co/papers/2612.43893",
-      "link": "",
-      "metric": {
-        "up": 38,
-        "comments": 2
-      },
-      "heat": 0.413,
-      "publishedAt": "2026-12-28T19:00:00.000Z"
+      "publishedAt": "2026-12-31T09:47:59.486Z"
     },
     {
       "id": "github:thisnick/agent-wechat",
@@ -268,10 +251,10 @@
       "link": "",
       "metric": {
         "stars": 1024,
-        "total": 5824
+        "total": 5833
       },
       "heat": 0.398,
-      "publishedAt": "2026-12-31T09:18:01.517Z"
+      "publishedAt": "2026-12-31T09:47:59.486Z"
     },
     {
       "id": "github:nousresearch/hermes-agent",
@@ -285,10 +268,27 @@
       "link": "",
       "metric": {
         "stars": 776,
-        "total": 278435
+        "total": 278444
       },
       "heat": 0.301,
-      "publishedAt": "2026-12-31T09:18:01.517Z"
+      "publishedAt": "2026-12-31T09:47:59.486Z"
+    },
+    {
+      "id": "hf:paper:2612.48633",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "titleZh": "Youtu-VL-GUI：轻量级桌面自动化智能体",
+      "why": "通过截图与鼠标键盘操作实现多系统自动化，探索高效计算机使用方式。",
+      "url": "https://huggingface.co/papers/2612.48633",
+      "link": "",
+      "metric": {
+        "up": 27,
+        "comments": 3
+      },
+      "heat": 0.297,
+      "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.46430",
@@ -304,57 +304,8 @@
         "up": 26,
         "comments": 1
       },
-      "heat": 0.283,
+      "heat": 0.286,
       "publishedAt": "2026-12-28T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1268680",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude 客户端有 Umber Finch 监测模块，居然在这里没有帖子？",
-      "titleZh": "Claude客户端被曝存在Umber Finch监测模块",
-      "why": "官方确认客户端曾存在监测模块并承诺移除，引发用户隐私担忧。",
-      "url": "https://www.v2ex.com/t/1268680",
-      "link": "",
-      "metric": {
-        "comments": 22
-      },
-      "heat": 0.265,
-      "publishedAt": "2026-12-30T02:12:57.000Z"
-    },
-    {
-      "id": "v2ex:1268653",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Claude Max 存活了 10 天😭，准备换其他订阅了",
-      "titleZh": "Claude账户被封禁引发用户讨论",
-      "why": "网友反馈Claude订阅账号存活周期短，面临封号问题。",
-      "url": "https://www.v2ex.com/t/1268653",
-      "link": "",
-      "metric": {
-        "comments": 21
-      },
-      "heat": 0.253,
-      "publishedAt": "2026-12-30T01:33:49.000Z"
-    },
-    {
-      "id": "hf:paper:2612.48633",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
-      "titleZh": "Youtu-VL-GUI：轻量级桌面自动化智能体",
-      "why": "通过截图与鼠标键盘操作实现多系统自动化，探索高效计算机使用方式。",
-      "url": "https://huggingface.co/papers/2612.48633",
-      "link": "",
-      "metric": {
-        "up": 23,
-        "comments": 2
-      },
-      "heat": 0.25,
-      "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.48821",
@@ -370,7 +321,7 @@
         "up": 23,
         "comments": 1
       },
-      "heat": 0.25,
+      "heat": 0.253,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -385,10 +336,26 @@
       "link": "",
       "metric": {
         "stars": 635,
-        "total": 97402
+        "total": 97414
       },
       "heat": 0.247,
-      "publishedAt": "2026-12-31T09:18:01.517Z"
+      "publishedAt": "2026-12-31T09:47:59.486Z"
+    },
+    {
+      "id": "v2ex:1268680",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude 客户端有 Umber Finch 监测模块，居然在这里没有帖子？",
+      "titleZh": "Claude客户端被曝存在Umber Finch监测模块",
+      "why": "官方确认客户端曾存在监测模块并承诺移除，引发用户隐私担忧。",
+      "url": "https://www.v2ex.com/t/1268680",
+      "link": "",
+      "metric": {
+        "comments": 22
+      },
+      "heat": 0.237,
+      "publishedAt": "2026-12-30T02:12:57.000Z"
     },
     {
       "id": "hn:51128612",
@@ -401,11 +368,27 @@
       "url": "https://news.ycombinator.com/item?id=51128612",
       "link": "https://declauding.org/",
       "metric": {
-        "up": 258,
+        "up": 260,
         "comments": 36
       },
-      "heat": 0.229,
+      "heat": 0.228,
       "publishedAt": "2026-12-31T04:22:03.000Z"
+    },
+    {
+      "id": "v2ex:1268653",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Claude Max 存活了 10 天😭，准备换其他订阅了",
+      "titleZh": "Claude账户被封禁引发用户讨论",
+      "why": "网友反馈Claude订阅账号存活周期短，面临封号问题。",
+      "url": "https://www.v2ex.com/t/1268653",
+      "link": "",
+      "metric": {
+        "comments": 21
+      },
+      "heat": 0.226,
+      "publishedAt": "2026-12-30T01:33:49.000Z"
     },
     {
       "id": "github:obra/superpowers",
@@ -419,10 +402,10 @@
       "link": "",
       "metric": {
         "stars": 541,
-        "total": 346363
+        "total": 346378
       },
       "heat": 0.21,
-      "publishedAt": "2026-12-31T09:18:01.517Z"
+      "publishedAt": "2026-12-31T09:47:59.486Z"
     },
     {
       "id": "hn:51122825",
@@ -438,7 +421,7 @@
         "up": 122,
         "comments": 88
       },
-      "heat": 0.207,
+      "heat": 0.204,
       "publishedAt": "2026-12-30T19:13:52.000Z"
     },
     {
@@ -453,10 +436,10 @@
       "link": "",
       "metric": {
         "stars": 520,
-        "total": 3031
+        "total": 3047
       },
       "heat": 0.202,
-      "publishedAt": "2026-12-31T09:18:01.517Z"
+      "publishedAt": "2026-12-31T09:47:59.486Z"
     },
     {
       "id": "github:firecrawl/firecrawl",
@@ -470,42 +453,10 @@
       "link": "",
       "metric": {
         "stars": 515,
-        "total": 226786
+        "total": 226808
       },
       "heat": 0.2,
-      "publishedAt": "2026-12-31T09:18:01.517Z"
-    },
-    {
-      "id": "v2ex:1269032",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "Tibo 宣布要再来一次重置",
-      "titleZh": "Tibo 宣布由于 12 月新功能较多，将再次重置用户额度",
-      "why": "开发者回应额度缩减质疑，决定针对用户使用情况再次重置额度。",
-      "url": "https://www.v2ex.com/t/1269032",
-      "link": "",
-      "metric": {
-        "comments": 16
-      },
-      "heat": 0.193,
-      "publishedAt": "2026-12-31T04:26:36.000Z"
-    },
-    {
-      "id": "v2ex:1268590",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "claude 被封后，我怎么应对戒断反应的",
-      "titleZh": "Claude 账号被封后的替代工具使用心得",
-      "why": "分享了 Claude 账号受限后尝试 ChatGPT、MiniMax 等模型的对比体验。",
-      "url": "https://www.v2ex.com/t/1268590",
-      "link": "",
-      "metric": {
-        "comments": 16
-      },
-      "heat": 0.193,
-      "publishedAt": "2026-12-29T12:41:02.000Z"
+      "publishedAt": "2026-12-31T09:47:59.486Z"
     },
     {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
@@ -518,28 +469,28 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 855,
-        "trend": 706
+        "likes": 864,
+        "trend": 711
       },
-      "heat": 0.192,
+      "heat": 0.195,
       "publishedAt": "2026-12-28T07:14:29.000Z"
     },
     {
-      "id": "hn:51129158",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
-      "titleZh": "Anthropic Claude桌面端隐私集体诉讼",
-      "why": "用户质疑Claude桌面应用存在隐私泄露风险并提起诉讼，引发社区关注。",
-      "url": "https://news.ycombinator.com/item?id=51129158",
-      "link": "https://www.hallattorneys.com/dockets/anthropic",
+      "id": "hf:paper:2612.47616",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+      "titleZh": "SketchInbetween：自动生成动画线稿补帧模型",
+      "why": "该模型解决了手绘动画关键帧之间的自动补帧问题，有效降低了动画制作的工作量。",
+      "url": "https://huggingface.co/papers/2612.47616",
+      "link": "",
       "metric": {
-        "up": 180,
-        "comments": 43
+        "up": 17,
+        "comments": 2
       },
-      "heat": 0.185,
-      "publishedAt": "2026-12-31T05:56:02.000Z"
+      "heat": 0.187,
+      "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.45939",
@@ -555,8 +506,25 @@
         "up": 17,
         "comments": 1
       },
-      "heat": 0.185,
+      "heat": 0.187,
       "publishedAt": "2026-12-28T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51129158",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "titleZh": "Anthropic Claude桌面端隐私集体诉讼",
+      "why": "用户质疑Claude桌面应用存在隐私泄露风险并提起诉讼，引发社区关注。",
+      "url": "https://news.ycombinator.com/item?id=51129158",
+      "link": "https://www.hallattorneys.com/dockets/anthropic",
+      "metric": {
+        "up": 182,
+        "comments": 43
+      },
+      "heat": 0.184,
+      "publishedAt": "2026-12-31T05:56:02.000Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -569,44 +537,43 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1204,
-        "trend": 677
+        "likes": 1206,
+        "trend": 669
       },
       "heat": 0.184,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
-      "id": "v2ex:1268643",
+      "id": "v2ex:1269032",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "Google Gemimi 代码被盗",
-      "titleZh": "Google Gemini 代码被泄露讨论",
-      "why": "针对近期Gemini部分代码遭泄露及安全性引发网友质疑。",
-      "url": "https://www.v2ex.com/t/1268643",
+      "title": "Tibo 宣布要再来一次重置",
+      "titleZh": "Tibo 宣布由于 12 月新功能较多，将再次重置用户额度",
+      "why": "开发者回应额度缩减质疑，决定针对用户使用情况再次重置额度。",
+      "url": "https://www.v2ex.com/t/1269032",
       "link": "",
       "metric": {
-        "comments": 15
+        "comments": 16
       },
-      "heat": 0.181,
-      "publishedAt": "2026-12-30T01:01:40.000Z"
+      "heat": 0.172,
+      "publishedAt": "2026-12-31T04:26:36.000Z"
     },
     {
-      "id": "hf:paper:2612.47616",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
-      "titleZh": "SketchInbetween：自动生成动画线稿补帧模型",
-      "why": "该模型解决了手绘动画关键帧之间的自动补帧问题，有效降低了动画制作的工作量。",
-      "url": "https://huggingface.co/papers/2612.47616",
+      "id": "v2ex:1268590",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "claude 被封后，我怎么应对戒断反应的",
+      "titleZh": "Claude 账号被封后的替代工具使用心得",
+      "why": "分享了 Claude 账号受限后尝试 ChatGPT、MiniMax 等模型的对比体验。",
+      "url": "https://www.v2ex.com/t/1268590",
       "link": "",
       "metric": {
-        "up": 16,
-        "comments": 2
+        "comments": 16
       },
-      "heat": 0.174,
-      "publishedAt": "2026-12-29T19:00:00.000Z"
+      "heat": 0.172,
+      "publishedAt": "2026-12-29T12:41:02.000Z"
     },
     {
       "id": "hf:paper:2612.48479",
@@ -622,8 +589,41 @@
         "up": 15,
         "comments": 1
       },
-      "heat": 0.163,
+      "heat": 0.165,
       "publishedAt": "2026-12-29T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1268643",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "Google Gemimi 代码被盗",
+      "titleZh": "Google Gemini 代码被泄露讨论",
+      "why": "针对近期Gemini部分代码遭泄露及安全性引发网友质疑。",
+      "url": "https://www.v2ex.com/t/1268643",
+      "link": "",
+      "metric": {
+        "comments": 15
+      },
+      "heat": 0.161,
+      "publishedAt": "2026-12-30T01:01:40.000Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "阿里发布Qwen4-35B-A3B模型",
+      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 12567,
+        "trend": 575
+      },
+      "heat": 0.158,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "github:opendatalab/mineru",
@@ -637,27 +637,27 @@
       "link": "",
       "metric": {
         "stars": 403,
-        "total": 90115
+        "total": 90132
       },
       "heat": 0.157,
-      "publishedAt": "2026-12-31T09:18:01.517Z"
+      "publishedAt": "2026-12-31T09:47:59.486Z"
     },
     {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "阿里发布Qwen4-35B-A3B模型",
-      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "多模态模型 Muse-Glimmer-1.5-30B 走红 Hugging Fa…",
+      "why": "该模型在Hugging Face上热度极高，凭借强大的图文理解能力获得大量关注。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 12564,
-        "trend": 576
+        "likes": 2576,
+        "trend": 539
       },
-      "heat": 0.157,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
+      "heat": 0.148,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "hn:51125566",
@@ -670,10 +670,10 @@
       "url": "https://news.ycombinator.com/item?id=51125566",
       "link": "https://arxiv.org/abs/2612.40127",
       "metric": {
-        "up": 126,
+        "up": 127,
         "comments": 41
       },
-      "heat": 0.145,
+      "heat": 0.143,
       "publishedAt": "2026-12-30T22:34:47.000Z"
     },
     {
@@ -687,10 +687,10 @@
       "url": "https://news.ycombinator.com/item?id=51126021",
       "link": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
       "metric": {
-        "up": 62,
+        "up": 64,
         "comments": 66
       },
-      "heat": 0.135,
+      "heat": 0.134,
       "publishedAt": "2026-12-30T23:16:43.000Z"
     }
   ],
