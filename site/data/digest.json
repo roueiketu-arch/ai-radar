@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T07:18:05.587Z",
-  "rangeStart": "2026-12-24T07:18:00.202Z",
-  "rangeEnd": "2026-12-31T07:18:00.202Z",
+  "generatedAt": "2026-12-31T19:47:49.025Z",
+  "rangeStart": "2026-12-24T19:47:43.402Z",
+  "rangeEnd": "2026-12-31T19:47:43.402Z",
   "total": 7,
-  "intro": "本周AI行业动态密集，Google不仅发布了主打高性能与成本优化的Gemini Helium，更陷入了Gemini 4源代码泄露的安全风波，反映出模型研发与安全性平衡的紧迫性。",
+  "intro": "本周AI动态频发：Google发布新款Gemini模型并遭受代码泄露，Anthropic强化隐私保护，Meta开源音乐处理模型，Kimi Flash版上线OpenRouter，生态建设与安全性博弈成为焦点。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,7 +15,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-29T15:00:00.000Z",
-      "why": "新模型Helium在维持高性能的同时显著降低成本，开发者可通过API直接获得更具性价比的推理选择。"
+      "why": "新模型Helium在保持高性能同时大幅降低Token成本，直接优化开发与部署性价比。"
     },
     {
       "id": "hn:51104011",
@@ -26,29 +26,7 @@
       "category": "statement",
       "importance": 4,
       "publishedAt": "2026-12-29T14:16:35.000Z",
-      "why": "Google Gemini 4核心代码遭窃，暴露了顶尖大模型研发环境的安全隐患，引发业界对技术保护的深度关注。"
-    },
-    {
-      "id": "hn:51094636",
-      "title": "Meta 发布全新音乐音源分离模型 Stem Fission",
-      "summary": "Meta 开源了名为 Stem Fission 的音乐音源分离模型，该模型可将歌曲拆分为人声、鼓、贝斯及其他乐器轨道。研究表明其在 MUSDB18-HQ 基准测试中达到了行业领先水平，且在盲听测试中表现与原始母带音轨相当。目前模型权重及推理代码已在 MIT 协议下开源，开发者可直接使用。",
-      "url": "https://github.com/facebookresearch/stem-fission",
-      "vendor": "Meta",
-      "category": "model",
-      "importance": 3,
-      "publishedAt": "2026-12-28T21:28:47.000Z",
-      "why": "Meta开源的Stem Fission音源分离模型性能卓越，为音频处理与音乐创作开发者提供了强大的开源工具。"
-    },
-    {
-      "id": "openrouter:moonshotai/kimi-k3.2-flash",
-      "title": "Moonshot AI: Kimi K3.2 Flash 上架 OpenRouter",
-      "summary": "Kimi K3.2 Flash 作为 Moonshot AI 推出的首个 Flash 系列多模态推理模型现已上线 OpenRouter。该模型支持 104 万 tokens 上下文窗口，在处理高吞吐量与低延迟任务时具有成本效益。定价方面，输入价格为每百万 tokens 0.30 美元，输出价格为每百万 tokens 1.20 美元。",
-      "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
-      "vendor": "Moonshot",
-      "category": "model",
-      "importance": 3,
-      "publishedAt": "2026-12-25T13:57:46.000Z",
-      "why": "Kimi K3.2 Flash支持超长上下文窗口且定价极具竞争力，是高吞吐量多模态任务的优质选择。"
+      "why": "Gemini 4源代码遭窃引发行业对大型模型研发安全及供应链风险的深度警示。"
     },
     {
       "id": "hn:51101985",
@@ -59,7 +37,29 @@
       "category": "feature",
       "importance": 3,
       "publishedAt": "2026-12-29T11:12:53.000Z",
-      "why": "Anthropic下架设备扫描功能，体现了厂商在用户隐私担忧压力下对产品合规与透明度的快速响应。"
+      "why": "Anthropic下架设备扫描功能，表明隐私合规已成为各AI厂商竞逐的重要考量。"
+    },
+    {
+      "id": "hn:51094636",
+      "title": "Meta 发布全新音乐音源分离模型 Stem Fission",
+      "summary": "Meta 开源了名为 Stem Fission 的音乐音源分离模型，该模型可将歌曲拆分为人声、鼓、贝斯及其他乐器轨道。研究表明其在 MUSDB18-HQ 基准测试中达到了行业领先水平，且在盲听测试中表现与原始母带音轨相当。目前模型权重及推理代码已在 MIT 协议下开源，开发者可直接使用。",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "vendor": "Meta",
+      "category": "model",
+      "importance": 3,
+      "publishedAt": "2026-12-28T21:28:47.000Z",
+      "why": "Meta开源高性能音乐音源分离模型，为音频处理与多媒体开发提供强大开源工具。"
+    },
+    {
+      "id": "openrouter:moonshotai/kimi-k3.2-flash",
+      "title": "Moonshot AI: Kimi K3.2 Flash 上架 OpenRouter",
+      "summary": "Kimi K3.2 Flash 作为 Moonshot AI 推出的首个 Flash 系列多模态推理模型现已上线 OpenRouter。该模型支持 104 万 tokens 上下文窗口，在处理高吞吐量与低延迟任务时具有成本效益。定价方面，输入价格为每百万 tokens 0.30 美元，输出价格为每百万 tokens 1.20 美元。",
+      "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+      "vendor": "Moonshot",
+      "category": "model",
+      "importance": 3,
+      "publishedAt": "2026-12-25T13:57:46.000Z",
+      "why": "Kimi K3.2 Flash支持百万级上下文，为开发者提供高性价比的长文本处理新选择。"
     }
   ]
 }
