@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-31T19:47:43.402Z",
+  "updatedAt": "2026-12-31T20:17:40.404Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 26
+      "count": 25
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51133672",
       "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "metric": {
-        "up": 1039,
-        "comments": 375
+        "up": 1084,
+        "comments": 388
       },
       "heat": 1,
       "publishedAt": "2026-12-31T15:01:25.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1482,
-        "total": 363465
+        "total": 363479
       },
       "heat": 1,
-      "publishedAt": "2026-12-31T19:47:43.402Z"
+      "publishedAt": "2026-12-31T20:17:40.404Z"
     },
     {
       "id": "hf:paper:2612.48994",
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1251,
-        "total": 15822
+        "total": 15838
       },
       "heat": 0.844,
-      "publishedAt": "2026-12-31T19:47:43.402Z"
+      "publishedAt": "2026-12-31T20:17:40.404Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -98,10 +98,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 3664,
-        "trend": 2997
+        "likes": 3680,
+        "trend": 3010
       },
-      "heat": 0.814,
+      "heat": 0.818,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -116,10 +116,27 @@
       "link": "",
       "metric": {
         "stars": 1192,
-        "total": 227220
+        "total": 227239
       },
       "heat": 0.804,
-      "publishedAt": "2026-12-31T19:47:43.402Z"
+      "publishedAt": "2026-12-31T20:17:40.404Z"
+    },
+    {
+      "id": "hn:51134890",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude Sift Beacon Evidence",
+      "titleZh": "Claude Desktop 被指通过隐藏子域名泄露用户聊天标题",
+      "why": "用户发现 Claude 客户端会将聊天标题发送至第三方追踪器 Sift，引发隐私担忧。",
+      "url": "https://news.ycombinator.com/item?id=51134890",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "metric": {
+        "up": 300,
+        "comments": 477
+      },
+      "heat": 0.674,
+      "publishedAt": "2026-12-31T16:22:24.000Z"
     },
     {
       "id": "github:opendatalab/mineru",
@@ -133,27 +150,10 @@
       "link": "",
       "metric": {
         "stars": 971,
-        "total": 90443
+        "total": 90457
       },
       "heat": 0.655,
-      "publishedAt": "2026-12-31T19:47:43.402Z"
-    },
-    {
-      "id": "hn:51134890",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude Sift Beacon Evidence",
-      "titleZh": "Claude Desktop 被指通过隐藏子域名泄露用户聊天标题",
-      "why": "用户发现 Claude 客户端会将聊天标题发送至第三方追踪器 Sift，引发隐私担忧。",
-      "url": "https://news.ycombinator.com/item?id=51134890",
-      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "metric": {
-        "up": 204,
-        "comments": 455
-      },
-      "heat": 0.623,
-      "publishedAt": "2026-12-31T16:22:24.000Z"
+      "publishedAt": "2026-12-31T20:17:40.404Z"
     },
     {
       "id": "hf:paper:2612.48821",
@@ -190,23 +190,6 @@
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
-      "id": "hn:51123733",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Nobody asked for this AI future",
-      "titleZh": "为什么大众对当前的AI发展方向感到不满？",
-      "why": "网友深度探讨AI产品与用户真实需求错位，引发对未来发展方向的质疑。",
-      "url": "https://news.ycombinator.com/item?id=51123733",
-      "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-      "metric": {
-        "up": 199,
-        "comments": 223
-      },
-      "heat": 0.361,
-      "publishedAt": "2026-12-30T20:14:05.000Z"
-    },
-    {
       "id": "hn:51133791",
       "src": "hn",
       "source": "Hacker News",
@@ -217,10 +200,10 @@
       "url": "https://news.ycombinator.com/item?id=51133791",
       "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
       "metric": {
-        "up": 206,
-        "comments": 202
+        "up": 221,
+        "comments": 221
       },
-      "heat": 0.341,
+      "heat": 0.356,
       "publishedAt": "2026-12-31T15:09:24.000Z"
     },
     {
@@ -235,10 +218,10 @@
       "link": "",
       "metric": {
         "stars": 430,
-        "total": 9355
+        "total": 9385
       },
       "heat": 0.29,
-      "publishedAt": "2026-12-31T19:47:43.402Z"
+      "publishedAt": "2026-12-31T20:17:40.404Z"
     },
     {
       "id": "hf:paper:2612.48479",
@@ -268,10 +251,10 @@
       "url": "https://news.ycombinator.com/item?id=51132881",
       "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
       "metric": {
-        "up": 187,
-        "comments": 110
+        "up": 199,
+        "comments": 116
       },
-      "heat": 0.228,
+      "heat": 0.232,
       "publishedAt": "2026-12-31T14:04:36.000Z"
     },
     {
@@ -285,28 +268,11 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 934,
-        "trend": 779
+        "likes": 936,
+        "trend": 781
       },
       "heat": 0.212,
       "publishedAt": "2026-12-28T07:14:29.000Z"
-    },
-    {
-      "id": "hn:51129875",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "titleZh": "加州立法要求AI生成图片必须加水印",
-      "why": "加州新法规定未提供水印功能的AI工具属于违法，引发网友对AI治理的讨论。",
-      "url": "https://news.ycombinator.com/item?id=51129875",
-      "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "metric": {
-        "up": 180,
-        "comments": 96
-      },
-      "heat": 0.208,
-      "publishedAt": "2026-12-31T08:00:01.000Z"
     },
     {
       "id": "hf:paper:2612.47616",
@@ -326,6 +292,23 @@
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
+      "id": "hn:51129875",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "titleZh": "加州立法要求AI生成图片必须加水印",
+      "why": "加州新法规定未提供水印功能的AI工具属于违法，引发网友对AI治理的讨论。",
+      "url": "https://news.ycombinator.com/item?id=51129875",
+      "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "metric": {
+        "up": 181,
+        "comments": 96
+      },
+      "heat": 0.201,
+      "publishedAt": "2026-12-31T08:00:01.000Z"
+    },
+    {
       "id": "hn:51128612",
       "src": "hn",
       "source": "Hacker News",
@@ -339,7 +322,7 @@
         "up": 280,
         "comments": 44
       },
-      "heat": 0.206,
+      "heat": 0.198,
       "publishedAt": "2026-12-31T04:22:03.000Z"
     },
     {
@@ -369,62 +352,11 @@
       "url": "https://news.ycombinator.com/item?id=51131787",
       "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
       "metric": {
-        "up": 228,
-        "comments": 36
+        "up": 241,
+        "comments": 37
       },
-      "heat": 0.168,
+      "heat": 0.169,
       "publishedAt": "2026-12-31T12:15:39.000Z"
-    },
-    {
-      "id": "hn:51131794",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-      "titleZh": "GNU社区警告：不要在GNU软件包中植入LLM生成的代码",
-      "why": "社区讨论LLM生成的代码可能存在安全风险与版权合规争议，引发开发者关注。",
-      "url": "https://news.ycombinator.com/item?id=51131794",
-      "link": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-      "metric": {
-        "up": 97,
-        "comments": 100
-      },
-      "heat": 0.166,
-      "publishedAt": "2026-12-31T12:16:33.000Z"
-    },
-    {
-      "id": "hn:51129158",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
-      "titleZh": "Anthropic Claude桌面端隐私集体诉讼",
-      "why": "用户质疑Claude桌面应用存在隐私泄露风险并提起诉讼，引发社区关注。",
-      "url": "https://news.ycombinator.com/item?id=51129158",
-      "link": "https://www.hallattorneys.com/dockets/anthropic",
-      "metric": {
-        "up": 201,
-        "comments": 47
-      },
-      "heat": 0.165,
-      "publishedAt": "2026-12-31T05:56:02.000Z"
-    },
-    {
-      "id": "hf:model:FermionResearch/Neutrino-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "FermionResearch/Neutrino-2（text-generation）",
-      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
-      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "link": "",
-      "metric": {
-        "likes": 1231,
-        "trend": 602
-      },
-      "heat": 0.164,
-      "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
       "id": "v2ex:1268680",
@@ -443,6 +375,57 @@
       "publishedAt": "2026-12-30T02:12:57.000Z"
     },
     {
+      "id": "hf:model:FermionResearch/Neutrino-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "FermionResearch/Neutrino-2（text-generation）",
+      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
+      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "link": "",
+      "metric": {
+        "likes": 1231,
+        "trend": 598
+      },
+      "heat": 0.163,
+      "publishedAt": "2026-12-23T13:48:21.000Z"
+    },
+    {
+      "id": "hn:51131794",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+      "titleZh": "GNU社区警告：不要在GNU软件包中植入LLM生成的代码",
+      "why": "社区讨论LLM生成的代码可能存在安全风险与版权合规争议，引发开发者关注。",
+      "url": "https://news.ycombinator.com/item?id=51131794",
+      "link": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "metric": {
+        "up": 98,
+        "comments": 100
+      },
+      "heat": 0.16,
+      "publishedAt": "2026-12-31T12:16:33.000Z"
+    },
+    {
+      "id": "hn:51129158",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "titleZh": "Anthropic Claude桌面端隐私集体诉讼",
+      "why": "用户质疑Claude桌面应用存在隐私泄露风险并提起诉讼，引发社区关注。",
+      "url": "https://news.ycombinator.com/item?id=51129158",
+      "link": "https://www.hallattorneys.com/dockets/anthropic",
+      "metric": {
+        "up": 201,
+        "comments": 47
+      },
+      "heat": 0.159,
+      "publishedAt": "2026-12-31T05:56:02.000Z"
+    },
+    {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
       "src": "hf",
       "source": "Hugging Face",
@@ -453,10 +436,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12647,
-        "trend": 583
+        "likes": 12649,
+        "trend": 584
       },
-      "heat": 0.158,
+      "heat": 0.159,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -521,27 +504,10 @@
       "link": "",
       "metric": {
         "likes": 2600,
-        "trend": 510
+        "trend": 508
       },
-      "heat": 0.139,
+      "heat": 0.138,
       "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hn:51132311",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Kimi 3.2 Flash (332B)",
-      "titleZh": "Kimi 3.2 Flash (332B) 模型发布",
-      "why": "社区关注该新模型发布后的性能表现与技术架构。",
-      "url": "https://news.ycombinator.com/item?id=51132311",
-      "link": "https://twitter.com/casper_hansen_/status/2138353458055131327",
-      "metric": {
-        "up": 125,
-        "comments": 59
-      },
-      "heat": 0.136,
-      "publishedAt": "2026-12-31T13:13:51.000Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -554,11 +520,45 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 1000,
-        "trend": 492
+        "likes": 1002,
+        "trend": 490
       },
-      "heat": 0.134,
+      "heat": 0.133,
       "publishedAt": "2026-12-15T14:57:55.000Z"
+    },
+    {
+      "id": "hn:51132311",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Kimi 3.2 Flash (332B)",
+      "titleZh": "Kimi 3.2 Flash (332B) 模型发布",
+      "why": "社区关注该新模型发布后的性能表现与技术架构。",
+      "url": "https://news.ycombinator.com/item?id=51132311",
+      "link": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+      "metric": {
+        "up": 127,
+        "comments": 59
+      },
+      "heat": 0.132,
+      "publishedAt": "2026-12-31T13:13:51.000Z"
+    },
+    {
+      "id": "hn:51125566",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+      "titleZh": "SlopBench研究：AI评分模型对比人类评估存在巨大偏差",
+      "why": "研究发现AI模型在评估写作时更偏好AI修改版本，而人类评估者却鲜有共鸣，引发对AI评估可靠性的热议。",
+      "url": "https://news.ycombinator.com/item?id=51125566",
+      "link": "https://arxiv.org/abs/2612.40127",
+      "metric": {
+        "up": 134,
+        "comments": 48
+      },
+      "heat": 0.124,
+      "publishedAt": "2026-12-30T22:34:47.000Z"
     },
     {
       "id": "hf:model:inclusionAI/Ling-3.3-flash",
@@ -589,10 +589,10 @@
       "link": "",
       "metric": {
         "stars": 178,
-        "total": 55917
+        "total": 55926
       },
       "heat": 0.12,
-      "publishedAt": "2026-12-31T19:47:43.402Z"
+      "publishedAt": "2026-12-31T20:17:40.404Z"
     },
     {
       "id": "v2ex:1269032",
