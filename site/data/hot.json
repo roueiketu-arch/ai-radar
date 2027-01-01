@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:56:36.339Z",
+  "updatedAt": "2027-01-01T19:17:37.446Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 53
+      "count": 30
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51138528",
       "link": "https://spacexsi.com/news/grok-5",
       "metric": {
-        "up": 1180,
-        "comments": 826
+        "up": 1182,
+        "comments": 828
       },
       "heat": 1,
       "publishedAt": "2026-12-31T20:43:39.000Z"
@@ -48,27 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1052,
-        "total": 364495
+        "total": 364511
       },
       "heat": 1,
-      "publishedAt": "2027-01-01T18:56:36.339Z"
-    },
-    {
-      "id": "hf:paper:2612.48994",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Omni Agents' Last Exam",
-      "titleZh": "研究者评估多模态智能体处理复杂音频视频任务的能力",
-      "why": "新论文探讨了多模态模型在独立执行现实世界专业视听工作流时的表现与不足。",
-      "url": "https://huggingface.co/papers/2612.48994",
-      "link": "",
-      "metric": {
-        "up": 96,
-        "comments": 2
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-29T19:00:00.000Z"
+      "publishedAt": "2027-01-01T19:17:37.446Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -81,10 +64,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 4095,
-        "trend": 3350
+        "likes": 4102,
+        "trend": 3354
       },
-      "heat": 0.872,
+      "heat": 1,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -99,44 +82,10 @@
       "link": "",
       "metric": {
         "stars": 912,
-        "total": 228118
+        "total": 228132
       },
       "heat": 0.867,
-      "publishedAt": "2027-01-01T18:56:36.339Z"
-    },
-    {
-      "id": "hf:paper:2612.48821",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-      "titleZh": "SkyCUA：实现实时电脑操作的 AI Agent 框架",
-      "why": "该框架通过双速机制，在保持推理能力的同时直接预测点击动作，显著提升了计算机操作任务的执行速度。",
-      "url": "https://huggingface.co/papers/2612.48821",
-      "link": "",
-      "metric": {
-        "up": 61,
-        "comments": 2
-      },
-      "heat": 0.635,
-      "publishedAt": "2026-12-29T19:00:00.000Z"
-    },
-    {
-      "id": "hf:paper:2612.48633",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
-      "titleZh": "Youtu-VL-GUI：轻量级桌面自动化智能体",
-      "why": "通过截图与鼠标键盘操作实现多系统自动化，探索高效计算机使用方式。",
-      "url": "https://huggingface.co/papers/2612.48633",
-      "link": "",
-      "metric": {
-        "up": 46,
-        "comments": 4
-      },
-      "heat": 0.479,
-      "publishedAt": "2026-12-29T19:00:00.000Z"
+      "publishedAt": "2027-01-01T19:17:37.446Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -150,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 450,
-        "total": 56327
+        "total": 56335
       },
       "heat": 0.428,
-      "publishedAt": "2027-01-01T18:56:36.339Z"
+      "publishedAt": "2027-01-01T19:17:37.446Z"
     },
     {
       "id": "hn:51139409",
@@ -166,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=51139409",
       "link": "",
       "metric": {
-        "up": 518,
-        "comments": 329
+        "up": 520,
+        "comments": 334
       },
-      "heat": 0.415,
+      "heat": 0.419,
       "publishedAt": "2026-12-31T22:05:00.000Z"
     },
     {
@@ -184,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 374,
-        "total": 56453
+        "total": 56463
       },
       "heat": 0.356,
-      "publishedAt": "2027-01-01T18:56:36.339Z"
+      "publishedAt": "2027-01-01T19:17:37.446Z"
     },
     {
       "id": "hn:51143884",
@@ -203,7 +152,7 @@
         "up": 959,
         "comments": 2
       },
-      "heat": 0.34,
+      "heat": 0.339,
       "publishedAt": "2027-01-01T07:21:10.000Z"
     },
     {
@@ -217,10 +166,10 @@
       "url": "https://news.ycombinator.com/item?id=51147543",
       "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "metric": {
-        "up": 336,
-        "comments": 265
+        "up": 350,
+        "comments": 287
       },
-      "heat": 0.306,
+      "heat": 0.326,
       "publishedAt": "2027-01-01T15:04:49.000Z"
     },
     {
@@ -234,45 +183,11 @@
       "url": "https://news.ycombinator.com/item?id=51145835",
       "link": "",
       "metric": {
-        "up": 381,
-        "comments": 241
+        "up": 385,
+        "comments": 248
       },
-      "heat": 0.305,
+      "heat": 0.31,
       "publishedAt": "2027-01-01T12:02:37.000Z"
-    },
-    {
-      "id": "github:hatchet-dev/hatchet",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "hatchet-dev/hatchet：🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-      "titleZh": "AI代理与工作流编排引擎Hatchet",
-      "why": "提供后台任务和AI代理的任务调度能力，因其高效率的编排逻辑走红。",
-      "url": "https://github.com/hatchet-dev/hatchet",
-      "link": "",
-      "metric": {
-        "stars": 313,
-        "total": 9048
-      },
-      "heat": 0.298,
-      "publishedAt": "2027-01-01T18:56:36.339Z"
-    },
-    {
-      "id": "hf:paper:2612.48479",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "R-DiT: Recursive Diffusion Transformers",
-      "titleZh": "R-DiT：全新的递归扩散 Transformer 模型",
-      "why": "通过引入递归机制解决扩散模型在采样深度与参数规模间的权衡难题。",
-      "url": "https://huggingface.co/papers/2612.48479",
-      "link": "",
-      "metric": {
-        "up": 27,
-        "comments": 2
-      },
-      "heat": 0.281,
-      "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
       "id": "hf:paper:2612.51192",
@@ -288,58 +203,25 @@
         "up": 26,
         "comments": 2
       },
-      "heat": 0.271,
+      "heat": 0.31,
       "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
-      "id": "hn:51138850",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "titleZh": "Claude 3 Opus 5.6 拒绝调侃 Anthropic 或其创始人",
-      "why": "网友发现该模型对特定公司话题设置了回避机制，引发关于 AI 审查与性格设定的讨论。",
-      "url": "https://news.ycombinator.com/item?id=51138850",
-      "link": "https://twitter.com/thdxr/status/2138493207973376212",
-      "metric": {
-        "up": 405,
-        "comments": 162
-      },
-      "heat": 0.257,
-      "publishedAt": "2026-12-31T21:12:35.000Z"
-    },
-    {
-      "id": "github:unslothai/unsloth",
+      "id": "github:hatchet-dev/hatchet",
       "src": "github",
       "source": "GitHub 趋势",
       "kind": "repo",
-      "title": "unslothai/unsloth：Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "titleZh": "Unsloth：本地高效微调与运行大模型的利器",
-      "why": "支持本地训练多种热门大模型，因其极高的微调效率在开源社区备受关注。",
-      "url": "https://github.com/unslothai/unsloth",
+      "title": "hatchet-dev/hatchet：🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "titleZh": "AI代理与工作流编排引擎Hatchet",
+      "why": "提供后台任务和AI代理的任务调度能力，因其高效率的编排逻辑走红。",
+      "url": "https://github.com/hatchet-dev/hatchet",
       "link": "",
       "metric": {
-        "stars": 244,
-        "total": 86494
+        "stars": 313,
+        "total": 9052
       },
-      "heat": 0.232,
-      "publishedAt": "2027-01-01T18:56:36.339Z"
-    },
-    {
-      "id": "v2ex:1269135",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有必要 claude 吗？",
-      "titleZh": "有了公司提供的AI工具，还有必要自费订阅Claude吗？",
-      "why": "开发者探讨在已有企业级AI工具的前提下，Claude在编码效率和质量上的差异与必要性。",
-      "url": "https://www.v2ex.com/t/1269135",
-      "link": "",
-      "metric": {
-        "comments": 34
-      },
-      "heat": 0.228,
-      "publishedAt": "2026-12-31T09:48:18.000Z"
+      "heat": 0.298,
+      "publishedAt": "2027-01-01T19:17:37.446Z"
     },
     {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
@@ -355,25 +237,25 @@
         "likes": 1037,
         "trend": 875
       },
-      "heat": 0.228,
+      "heat": 0.261,
       "publishedAt": "2026-12-28T07:14:29.000Z"
     },
     {
-      "id": "github:huggingface/speech-to-speech",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "huggingface/speech-to-speech：Build voice agents with open-source models",
-      "titleZh": "Speech-to-speech：基于开源模型的语音智能体构建框架",
-      "why": "Hugging Face 开源的语音交互开发框架，方便开发者快速构建语音助手。",
-      "url": "https://github.com/huggingface/speech-to-speech",
-      "link": "",
+      "id": "hn:51138850",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "titleZh": "Claude 3 Opus 5.6 拒绝调侃 Anthropic 或其创始人",
+      "why": "网友发现该模型对特定公司话题设置了回避机制，引发关于 AI 审查与性格设定的讨论。",
+      "url": "https://news.ycombinator.com/item?id=51138850",
+      "link": "https://twitter.com/thdxr/status/2138493207973376212",
       "metric": {
-        "stars": 225,
-        "total": 14627
+        "up": 406,
+        "comments": 163
       },
-      "heat": 0.214,
-      "publishedAt": "2027-01-01T18:56:36.339Z"
+      "heat": 0.258,
+      "publishedAt": "2026-12-31T21:12:35.000Z"
     },
     {
       "id": "hf:paper:2612.51119",
@@ -389,25 +271,58 @@
         "up": 20,
         "comments": 2
       },
-      "heat": 0.208,
+      "heat": 0.239,
       "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
-      "id": "hf:paper:2612.47616",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
-      "titleZh": "SketchInbetween：自动生成动画线稿补帧模型",
-      "why": "该模型解决了手绘动画关键帧之间的自动补帧问题，有效降低了动画制作的工作量。",
-      "url": "https://huggingface.co/papers/2612.47616",
+      "id": "github:unslothai/unsloth",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "unslothai/unsloth：Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "titleZh": "Unsloth：本地高效微调与运行大模型的利器",
+      "why": "支持本地训练多种热门大模型，因其极高的微调效率在开源社区备受关注。",
+      "url": "https://github.com/unslothai/unsloth",
       "link": "",
       "metric": {
-        "up": 19,
-        "comments": 3
+        "stars": 244,
+        "total": 86502
       },
-      "heat": 0.198,
-      "publishedAt": "2026-12-29T19:00:00.000Z"
+      "heat": 0.232,
+      "publishedAt": "2027-01-01T19:17:37.446Z"
+    },
+    {
+      "id": "v2ex:1269135",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有必要 claude 吗？",
+      "titleZh": "有了公司提供的AI工具，还有必要自费订阅Claude吗？",
+      "why": "开发者探讨在已有企业级AI工具的前提下，Claude在编码效率和质量上的差异与必要性。",
+      "url": "https://www.v2ex.com/t/1269135",
+      "link": "",
+      "metric": {
+        "comments": 34
+      },
+      "heat": 0.225,
+      "publishedAt": "2026-12-31T09:48:18.000Z"
+    },
+    {
+      "id": "github:huggingface/speech-to-speech",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "huggingface/speech-to-speech：Build voice agents with open-source models",
+      "titleZh": "Speech-to-speech：基于开源模型的语音智能体构建框架",
+      "why": "Hugging Face 开源的语音交互开发框架，方便开发者快速构建语音助手。",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "link": "",
+      "metric": {
+        "stars": 225,
+        "total": 14635
+      },
+      "heat": 0.214,
+      "publishedAt": "2027-01-01T19:17:37.446Z"
     },
     {
       "id": "hn:51139415",
@@ -421,7 +336,7 @@
       "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "metric": {
         "up": 208,
-        "comments": 169
+        "comments": 170
       },
       "heat": 0.193,
       "publishedAt": "2026-12-31T22:05:10.000Z"
@@ -437,11 +352,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12787,
-        "trend": 608
+        "likes": 12791,
+        "trend": 609
       },
-      "heat": 0.158,
+      "heat": 0.182,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hf:model:sand-ai/MAGI-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "sand-ai/MAGI-2（text-to-video）",
+      "titleZh": "AI 视频生成模型 MAGI-2 在 Hugging Face 走红",
+      "why": "作为近期热门的文本生成视频模型，吸引了大量用户关注与点赞。",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "link": "",
+      "metric": {
+        "likes": 720,
+        "trend": 573
+      },
+      "heat": 0.171,
+      "publishedAt": "2026-12-20T10:55:29.000Z"
     },
     {
       "id": "github:t8y2/motty",
@@ -455,10 +387,10 @@
       "link": "",
       "metric": {
         "stars": 160,
-        "total": 6809
+        "total": 6814
       },
       "heat": 0.152,
-      "publishedAt": "2027-01-01T18:56:36.339Z"
+      "publishedAt": "2027-01-01T19:17:37.446Z"
     },
     {
       "id": "hn:51140488",
@@ -478,74 +410,6 @@
       "publishedAt": "2026-12-31T23:58:38.000Z"
     },
     {
-      "id": "hf:model:sand-ai/MAGI-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "sand-ai/MAGI-2（text-to-video）",
-      "titleZh": "AI 视频生成模型 MAGI-2 在 Hugging Face 走红",
-      "why": "作为近期热门的文本生成视频模型，吸引了大量用户关注与点赞。",
-      "url": "https://huggingface.co/sand-ai/MAGI-2",
-      "link": "",
-      "metric": {
-        "likes": 720,
-        "trend": 573
-      },
-      "heat": 0.149,
-      "publishedAt": "2026-12-20T10:55:29.000Z"
-    },
-    {
-      "id": "hf:paper:2612.48731",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
-      "titleZh": "VisionCoder：通过将物理世界重建为可执行代码来增强理解",
-      "why": "研究者提出一种新方法，通过将物理互动转化为代码逻辑，提升多模态大模型的物理理解能力。",
-      "url": "https://huggingface.co/papers/2612.48731",
-      "link": "",
-      "metric": {
-        "up": 14,
-        "comments": 2
-      },
-      "heat": 0.146,
-      "publishedAt": "2026-12-29T19:00:00.000Z"
-    },
-    {
-      "id": "github:nvidia/skillevaluator",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NVIDIA/SkillEvaluator：Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-      "titleZh": "NVIDIA SkillEvaluator：AI Agent 技能评估框架",
-      "why": "英伟达推出的一套多层评估框架，用于检测 AI 智能体技能的安全性与质量。",
-      "url": "https://github.com/NVIDIA/SkillEvaluator",
-      "link": "",
-      "metric": {
-        "stars": 153,
-        "total": 5669
-      },
-      "heat": 0.145,
-      "publishedAt": "2027-01-01T18:56:36.339Z"
-    },
-    {
-      "id": "hn:51147905",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The frustrations of Show HN in the AI age",
-      "titleZh": "AI时代下Show HN社区的困境",
-      "why": "讨论AI驱动的内容泛滥导致社区分享和反馈机制面临的挑战。",
-      "url": "https://news.ycombinator.com/item?id=51147905",
-      "link": "https://timjansen.id/p/feed/post/21",
-      "metric": {
-        "up": 167,
-        "comments": 117
-      },
-      "heat": 0.142,
-      "publishedAt": "2027-01-01T15:42:20.000Z"
-    },
-    {
       "id": "hf:model:neuphonic/neutts-mini-1",
       "src": "hf",
       "source": "Hugging Face",
@@ -559,8 +423,42 @@
         "likes": 1055,
         "trend": 496
       },
-      "heat": 0.129,
+      "heat": 0.148,
       "publishedAt": "2026-12-15T14:57:55.000Z"
+    },
+    {
+      "id": "github:nvidia/skillevaluator",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NVIDIA/SkillEvaluator：Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "titleZh": "NVIDIA SkillEvaluator：AI Agent 技能评估框架",
+      "why": "英伟达推出的一套多层评估框架，用于检测 AI 智能体技能的安全性与质量。",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "link": "",
+      "metric": {
+        "stars": 153,
+        "total": 5676
+      },
+      "heat": 0.145,
+      "publishedAt": "2027-01-01T19:17:37.446Z"
+    },
+    {
+      "id": "hn:51147905",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The frustrations of Show HN in the AI age",
+      "titleZh": "AI时代下Show HN社区的困境",
+      "why": "讨论AI驱动的内容泛滥导致社区分享和反馈机制面临的挑战。",
+      "url": "https://news.ycombinator.com/item?id=51147905",
+      "link": "https://timjansen.id/p/feed/post/21",
+      "metric": {
+        "up": 173,
+        "comments": 118
+      },
+      "heat": 0.144,
+      "publishedAt": "2027-01-01T15:42:20.000Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -574,27 +472,95 @@
       "link": "",
       "metric": {
         "likes": 1265,
-        "trend": 485
+        "trend": 482
       },
-      "heat": 0.126,
+      "heat": 0.144,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
-      "id": "hf:paper:2612.47935",
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
       "src": "hf",
       "source": "Hugging Face",
-      "kind": "paper",
-      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
-      "titleZh": "Reflex-RUA：低成本高效的机器人控制智能体方案",
-      "why": "通过引入轻量化策略混合机制，解决大模型直接控制机器人效率低、成本高的问题。",
-      "url": "https://huggingface.co/papers/2612.47935",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "多模态模型 Muse-Glimmer-1.5-30B 走红 Hugging Fa…",
+      "why": "该模型在Hugging Face上热度极高，凭借强大的图文理解能力获得大量关注。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "up": 12,
-        "comments": 1
+        "likes": 2635,
+        "trend": 448
       },
-      "heat": 0.125,
-      "publishedAt": "2026-12-29T19:00:00.000Z"
+      "heat": 0.134,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
+      "id": "hf:model:Lightricks/LTX-2.5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Lightricks/LTX-2.5（image-to-video）",
+      "titleZh": "视频生成模型LTX-2.5火爆上线",
+      "why": "LTX-2.5作为高性能图像转视频模型，在社区中下载量与讨论度极高。",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "link": "",
+      "metric": {
+        "likes": 18400,
+        "trend": 387
+      },
+      "heat": 0.115,
+      "publishedAt": "2026-07-23T07:55:24.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral 发布 NemoChonk-Nano-95B-A7B 预览版模型",
+      "why": "该模型在 Hugging Face 榜单热度极高，近期获得大量用户关注与下载。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 3340,
+        "trend": 372
+      },
+      "heat": 0.111,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hf:model:zai-org/GLM-5.4",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "zai-org/GLM-5.4（image-text-to-text）",
+      "titleZh": "Hugging Face 热门模型 GLM-5.4",
+      "why": "作为 Hugging Face 热门模型，因其在生成任务中的表现受到社区关注。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "link": "",
+      "metric": {
+        "likes": 1471,
+        "trend": 368
+      },
+      "heat": 0.11,
+      "publishedAt": "2026-12-01T12:44:53.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "DeepSeek-V4.1-Flash-1214模型发布",
+      "why": "DeepSeek推出的多模态大模型，因其极高的人气和下载量在Hugging Face引发关注",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 5781,
+        "trend": 360
+      },
+      "heat": 0.107,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "v2ex:1269230",
@@ -609,8 +575,42 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.107,
+      "heat": 0.106,
       "publishedAt": "2027-01-01T04:31:24.000Z"
+    },
+    {
+      "id": "hf:model:riverai-org/River-1-Base",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "riverai-org/River-1-Base（text-generation）",
+      "titleZh": "River-1-Base 模型上线 Hugging Face",
+      "why": "新上线的文本生成模型，正获得社区初步关注。",
+      "url": "https://huggingface.co/riverai-org/River-1-Base",
+      "link": "",
+      "metric": {
+        "likes": 359,
+        "trend": 341
+      },
+      "heat": 0.102,
+      "publishedAt": "2026-12-31T02:52:44.000Z"
+    },
+    {
+      "id": "hf:model:inclusionAI/Ling-3.3-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
+      "titleZh": "轻量化图文模型 Ling-3.3-flash",
+      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "link": "",
+      "metric": {
+        "likes": 677,
+        "trend": 335
+      },
+      "heat": 0.1,
+      "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
       "id": "hn:51141318",
@@ -626,7 +626,7 @@
         "up": 187,
         "comments": 46
       },
-      "heat": 0.099,
+      "heat": 0.098,
       "publishedAt": "2027-01-01T01:20:18.000Z"
     },
     {
@@ -642,7 +642,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.087,
+      "heat": 0.086,
       "publishedAt": "2026-12-31T04:50:27.000Z"
     },
     {
@@ -663,6 +663,23 @@
       "publishedAt": "2026-12-31T23:40:31.000Z"
     },
     {
+      "id": "hn:51148557",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "titleZh": "Claude 新版本疑似更倾向于植入用户追踪代码",
+      "why": "社区讨论 Claude 在代码编写任务中更主动地引入追踪机制，引发隐私担忧。",
+      "url": "https://news.ycombinator.com/item?id=51148557",
+      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "metric": {
+        "up": 117,
+        "comments": 31
+      },
+      "heat": 0.063,
+      "publishedAt": "2027-01-01T16:38:30.000Z"
+    },
+    {
       "id": "hn:51137617",
       "src": "hn",
       "source": "Hacker News",
@@ -678,22 +695,6 @@
       },
       "heat": 0.061,
       "publishedAt": "2026-12-31T19:27:22.000Z"
-    },
-    {
-      "id": "v2ex:1269183",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
-      "titleZh": "ChatGPT与Claude被曝存在非预期的数据收集行为",
-      "why": "开发者发现编程助手在关闭分析选项后，仍会上传本地代码，引发社区对隐私安全的担忧。",
-      "url": "https://www.v2ex.com/t/1269183",
-      "link": "",
-      "metric": {
-        "comments": 6
-      },
-      "heat": 0.04,
-      "publishedAt": "2026-12-31T16:11:39.000Z"
     }
   ],
   "homeCount": 5
