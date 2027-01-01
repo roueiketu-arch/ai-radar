@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-01T23:17:37.810Z",
+  "updatedAt": "2027-01-01T23:47:38.209Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 20
+      "count": 19
     },
     "v2ex": {
       "ok": true,
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 1052,
-        "total": 364753
+        "total": 364776
       },
       "heat": 1,
-      "publishedAt": "2027-01-01T23:17:37.810Z"
+      "publishedAt": "2027-01-01T23:47:38.209Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -47,8 +47,8 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 4187,
-        "trend": 3416
+        "likes": 4192,
+        "trend": 3419
       },
       "heat": 1,
       "publishedAt": "2026-12-17T03:48:21.000Z"
@@ -65,10 +65,10 @@
       "link": "",
       "metric": {
         "stars": 912,
-        "total": 228297
+        "total": 228311
       },
       "heat": 0.867,
-      "publishedAt": "2027-01-01T23:17:37.810Z"
+      "publishedAt": "2027-01-01T23:47:38.209Z"
     },
     {
       "id": "hn:51147543",
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=51147543",
       "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "metric": {
-        "up": 423,
-        "comments": 372
+        "up": 426,
+        "comments": 376
       },
-      "heat": 0.621,
+      "heat": 0.61,
       "publishedAt": "2027-01-01T15:04:49.000Z"
     },
     {
@@ -101,7 +101,7 @@
         "up": 969,
         "comments": 2
       },
-      "heat": 0.518,
+      "heat": 0.504,
       "publishedAt": "2027-01-01T07:21:10.000Z"
     },
     {
@@ -115,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=51145835",
       "link": "",
       "metric": {
-        "up": 408,
+        "up": 411,
         "comments": 267
       },
-      "heat": 0.502,
+      "heat": 0.489,
       "publishedAt": "2027-01-01T12:02:37.000Z"
     },
     {
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 450,
-        "total": 56431
+        "total": 56443
       },
       "heat": 0.428,
-      "publishedAt": "2027-01-01T23:17:37.810Z"
+      "publishedAt": "2027-01-01T23:47:38.209Z"
     },
     {
       "id": "hf:paper:2612.51192",
@@ -167,10 +167,10 @@
       "link": "",
       "metric": {
         "stars": 374,
-        "total": 56644
+        "total": 56662
       },
       "heat": 0.356,
-      "publishedAt": "2027-01-01T23:17:37.810Z"
+      "publishedAt": "2027-01-01T23:47:38.209Z"
     },
     {
       "id": "hn:51147905",
@@ -183,8 +183,8 @@
       "url": "https://news.ycombinator.com/item?id=51147905",
       "link": "https://timjansen.id/p/feed/post/21",
       "metric": {
-        "up": 250,
-        "comments": 164
+        "up": 262,
+        "comments": 166
       },
       "heat": 0.308,
       "publishedAt": "2027-01-01T15:42:20.000Z"
@@ -201,10 +201,10 @@
       "link": "",
       "metric": {
         "stars": 313,
-        "total": 9118
+        "total": 9123
       },
       "heat": 0.298,
-      "publishedAt": "2027-01-01T23:17:37.810Z"
+      "publishedAt": "2027-01-01T23:47:38.209Z"
     },
     {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
@@ -217,28 +217,11 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 1070,
-        "trend": 888
+        "likes": 1077,
+        "trend": 894
       },
-      "heat": 0.26,
+      "heat": 0.261,
       "publishedAt": "2026-12-28T07:14:29.000Z"
-    },
-    {
-      "id": "hn:51140488",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-      "titleZh": "Anthropic近期决策引争议，引发用户对公司走向的讨论",
-      "why": "用户对Anthropic员工争议言论及公司近期一系列决策表示担忧和不满。",
-      "url": "https://news.ycombinator.com/item?id=51140488",
-      "link": "",
-      "metric": {
-        "up": 155,
-        "comments": 143
-      },
-      "heat": 0.235,
-      "publishedAt": "2026-12-31T23:58:38.000Z"
     },
     {
       "id": "hf:paper:2612.51119",
@@ -269,10 +252,27 @@
       "link": "",
       "metric": {
         "stars": 244,
-        "total": 86577
+        "total": 86583
       },
       "heat": 0.232,
-      "publishedAt": "2027-01-01T23:17:37.810Z"
+      "publishedAt": "2027-01-01T23:47:38.209Z"
+    },
+    {
+      "id": "hn:51140488",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "titleZh": "Anthropic近期决策引争议，引发用户对公司走向的讨论",
+      "why": "用户对Anthropic员工争议言论及公司近期一系列决策表示担忧和不满。",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "link": "",
+      "metric": {
+        "up": 155,
+        "comments": 144
+      },
+      "heat": 0.229,
+      "publishedAt": "2026-12-31T23:58:38.000Z"
     },
     {
       "id": "v2ex:1269135",
@@ -287,7 +287,7 @@
       "metric": {
         "comments": 34
       },
-      "heat": 0.221,
+      "heat": 0.217,
       "publishedAt": "2026-12-31T09:48:18.000Z"
     },
     {
@@ -302,10 +302,10 @@
       "link": "",
       "metric": {
         "stars": 225,
-        "total": 14733
+        "total": 14741
       },
       "heat": 0.214,
-      "publishedAt": "2027-01-01T23:17:37.810Z"
+      "publishedAt": "2027-01-01T23:47:38.209Z"
     },
     {
       "id": "hn:51148557",
@@ -318,8 +318,8 @@
       "url": "https://news.ycombinator.com/item?id=51148557",
       "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "metric": {
-        "up": 231,
-        "comments": 80
+        "up": 237,
+        "comments": 82
       },
       "heat": 0.208,
       "publishedAt": "2027-01-01T16:38:30.000Z"
@@ -335,11 +335,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12833,
-        "trend": 621
+        "likes": 12842,
+        "trend": 625
       },
-      "heat": 0.182,
+      "heat": 0.183,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:51147014",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "titleZh": "如何避免被单一AI厂商深度绑定？",
+      "why": "开发者讨论如何通过多元化工具栈降低对特定AI厂商的依赖风险。",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "link": "",
+      "metric": {
+        "up": 94,
+        "comments": 123
+      },
+      "heat": 0.176,
+      "publishedAt": "2027-01-01T14:12:19.000Z"
     },
     {
       "id": "hf:model:sand-ai/MAGI-2",
@@ -352,11 +369,28 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 741,
-        "trend": 578
+        "likes": 744,
+        "trend": 579
       },
       "heat": 0.169,
       "publishedAt": "2026-12-20T10:55:29.000Z"
+    },
+    {
+      "id": "github:t8y2/motty",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "t8y2/motty：SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "titleZh": "Motty：集成 AI 助手与 MCP 的全能原生桌面工具",
+      "why": "集成了 SSH、AI 助手及 MCP 协议，无需 Webview 即可通过原生应用高效操作。",
+      "url": "https://github.com/t8y2/motty",
+      "link": "",
+      "metric": {
+        "stars": 160,
+        "total": 6888
+      },
+      "heat": 0.152,
+      "publishedAt": "2027-01-01T23:47:38.209Z"
     },
     {
       "id": "hn:51141318",
@@ -372,25 +406,8 @@
         "up": 191,
         "comments": 49
       },
-      "heat": 0.154,
+      "heat": 0.15,
       "publishedAt": "2027-01-01T01:20:18.000Z"
-    },
-    {
-      "id": "github:t8y2/motty",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "t8y2/motty：SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-      "titleZh": "Motty：集成 AI 助手与 MCP 的全能原生桌面工具",
-      "why": "集成了 SSH、AI 助手及 MCP 协议，无需 Webview 即可通过原生应用高效操作。",
-      "url": "https://github.com/t8y2/motty",
-      "link": "",
-      "metric": {
-        "stars": 160,
-        "total": 6882
-      },
-      "heat": 0.152,
-      "publishedAt": "2027-01-01T23:17:37.810Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -403,10 +420,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 1082,
-        "trend": 500
+        "likes": 1090,
+        "trend": 501
       },
-      "heat": 0.146,
+      "heat": 0.147,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -421,10 +438,10 @@
       "link": "",
       "metric": {
         "stars": 153,
-        "total": 5826
+        "total": 5842
       },
       "heat": 0.145,
-      "publishedAt": "2027-01-01T23:17:37.810Z"
+      "publishedAt": "2027-01-01T23:47:38.209Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -437,10 +454,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1290,
-        "trend": 473
+        "likes": 1294,
+        "trend": 470
       },
-      "heat": 0.138,
+      "heat": 0.137,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -454,28 +471,11 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2670,
+        "likes": 2673,
         "trend": 439
       },
-      "heat": 0.129,
+      "heat": 0.128,
       "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hn:51147014",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "titleZh": "如何避免被单一AI厂商深度绑定？",
-      "why": "开发者讨论如何通过多元化工具栈降低对特定AI厂商的依赖风险。",
-      "url": "https://news.ycombinator.com/item?id=51147014",
-      "link": "",
-      "metric": {
-        "up": 60,
-        "comments": 80
-      },
-      "heat": 0.117,
-      "publishedAt": "2027-01-01T14:12:19.000Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -488,28 +488,11 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 18442,
-        "trend": 394
+        "likes": 18445,
+        "trend": 392
       },
       "heat": 0.115,
       "publishedAt": "2026-07-23T07:55:24.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral 发布 NemoChonk-Nano-95B-A7B 预览版模型",
-      "why": "该模型在 Hugging Face 榜单热度极高，近期获得大量用户关注与下载。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 3362,
-        "trend": 366
-      },
-      "heat": 0.107,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -522,11 +505,28 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5802,
-        "trend": 364
+        "likes": 5803,
+        "trend": 365
       },
       "heat": 0.107,
       "publishedAt": "2026-12-12T15:40:56.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral 发布 NemoChonk-Nano-95B-A7B 预览版模型",
+      "why": "该模型在 Hugging Face 榜单热度极高，近期获得大量用户关注与下载。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 3367,
+        "trend": 365
+      },
+      "heat": 0.107,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hf:model:riverai-org/River-1-Base",
@@ -539,7 +539,7 @@
       "url": "https://huggingface.co/riverai-org/River-1-Base",
       "link": "",
       "metric": {
-        "likes": 397,
+        "likes": 400,
         "trend": 361
       },
       "heat": 0.106,
@@ -556,10 +556,10 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1488,
-        "trend": 358
+        "likes": 1493,
+        "trend": 356
       },
-      "heat": 0.105,
+      "heat": 0.104,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -575,25 +575,8 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.104,
-      "publishedAt": "2027-01-01T04:31:24.000Z"
-    },
-    {
-      "id": "hn:51140320",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Grok 5 and River-1-Base",
-      "titleZh": "xAI 发布 Grok 5 与 River-1-Base 模型",
-      "why": "马斯克旗下 xAI 发布新一代大模型，引发技术圈对模型架构与性能的讨论。",
-      "url": "https://news.ycombinator.com/item?id=51140320",
-      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "metric": {
-        "up": 119,
-        "comments": 36
-      },
       "heat": 0.102,
-      "publishedAt": "2026-12-31T23:40:31.000Z"
+      "publishedAt": "2027-01-01T04:31:24.000Z"
     },
     {
       "id": "hn:51141341",
@@ -606,10 +589,10 @@
       "url": "https://news.ycombinator.com/item?id=51141341",
       "link": "https://opengamemaster.com/",
       "metric": {
-        "up": 63,
-        "comments": 54
+        "up": 66,
+        "comments": 58
       },
-      "heat": 0.091,
+      "heat": 0.094,
       "publishedAt": "2027-01-01T01:22:38.000Z"
     },
     {
@@ -625,7 +608,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.084,
+      "heat": 0.083,
       "publishedAt": "2026-12-31T04:50:27.000Z"
     },
     {
@@ -639,10 +622,10 @@
       "url": "https://news.ycombinator.com/item?id=51152038",
       "link": "https://arxiv.org/abs/2612.49265",
       "metric": {
-        "up": 76,
-        "comments": 18
+        "up": 93,
+        "comments": 23
       },
-      "heat": 0.06,
+      "heat": 0.072,
       "publishedAt": "2027-01-01T20:54:03.000Z"
     },
     {
@@ -656,11 +639,28 @@
       "url": "https://news.ycombinator.com/item?id=51147777",
       "link": "https://github.com/dimentary/dino-mp4",
       "metric": {
-        "up": 78,
+        "up": 80,
         "comments": 6
       },
       "heat": 0.048,
       "publishedAt": "2027-01-01T15:29:57.000Z"
+    },
+    {
+      "id": "hn:51141956",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "titleZh": "三款低成本模型在编程任务中超越 Claude 3.5 Opus",
+      "why": "多款高性价比模型在编程基准测试中展现出媲美顶级大模型的实力。",
+      "url": "https://news.ycombinator.com/item?id=51141956",
+      "link": "https://pathguided.com/reports/workhorses",
+      "metric": {
+        "up": 66,
+        "comments": 10
+      },
+      "heat": 0.045,
+      "publishedAt": "2027-01-01T02:27:19.000Z"
     },
     {
       "id": "v2ex:1269183",
@@ -675,7 +675,7 @@
       "metric": {
         "comments": 6
       },
-      "heat": 0.039,
+      "heat": 0.038,
       "publishedAt": "2026-12-31T16:11:39.000Z"
     },
     {
@@ -691,7 +691,7 @@
       "metric": {
         "comments": 6
       },
-      "heat": 0.039,
+      "heat": 0.038,
       "publishedAt": "2027-01-01T09:58:36.000Z"
     }
   ],
