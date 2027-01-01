@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-01T04:47:38.250Z",
+  "updatedAt": "2027-01-01T05:18:03.349Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 27
+      "count": 28
     },
     "v2ex": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=51133672",
       "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "metric": {
-        "up": 1356,
+        "up": 1364,
         "comments": 478
       },
       "heat": 1,
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1489,
-        "total": 363741
+        "total": 363757
       },
       "heat": 1,
-      "publishedAt": "2027-01-01T04:47:38.250Z"
+      "publishedAt": "2027-01-01T05:18:03.349Z"
     },
     {
       "id": "hf:paper:2612.48994",
@@ -81,11 +81,28 @@
       "url": "https://news.ycombinator.com/item?id=51138528",
       "link": "https://spacexsi.com/news/grok-5",
       "metric": {
-        "up": 814,
-        "comments": 589
+        "up": 833,
+        "comments": 602
       },
-      "heat": 0.862,
+      "heat": 0.878,
       "publishedAt": "2026-12-31T20:43:39.000Z"
+    },
+    {
+      "id": "hn:51134890",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude Sift Beacon Evidence",
+      "titleZh": "Claude Desktop 被指通过隐藏子域名泄露用户聊天标题",
+      "why": "用户发现 Claude 客户端会将聊天标题发送至第三方追踪器 Sift，引发隐私担忧。",
+      "url": "https://news.ycombinator.com/item?id=51134890",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "metric": {
+        "up": 771,
+        "comments": 596
+      },
+      "heat": 0.846,
+      "publishedAt": "2026-12-31T16:22:24.000Z"
     },
     {
       "id": "github:0x0funky/agent-sprite-forge",
@@ -99,27 +116,10 @@
       "link": "",
       "metric": {
         "stars": 1260,
-        "total": 16090
+        "total": 16116
       },
       "heat": 0.846,
-      "publishedAt": "2027-01-01T04:47:38.250Z"
-    },
-    {
-      "id": "hn:51134890",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude Sift Beacon Evidence",
-      "titleZh": "Claude Desktop 被指通过隐藏子域名泄露用户聊天标题",
-      "why": "用户发现 Claude 客户端会将聊天标题发送至第三方追踪器 Sift，引发隐私担忧。",
-      "url": "https://news.ycombinator.com/item?id=51134890",
-      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "metric": {
-        "up": 757,
-        "comments": 590
-      },
-      "heat": 0.838,
-      "publishedAt": "2026-12-31T16:22:24.000Z"
+      "publishedAt": "2027-01-01T05:18:03.349Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -132,10 +132,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 3781,
-        "trend": 3101
+        "likes": 3788,
+        "trend": 3107
       },
-      "heat": 0.825,
+      "heat": 0.826,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -150,10 +150,10 @@
       "link": "",
       "metric": {
         "stars": 1189,
-        "total": 227492
+        "total": 227519
       },
       "heat": 0.799,
-      "publishedAt": "2027-01-01T04:47:38.250Z"
+      "publishedAt": "2027-01-01T05:18:03.349Z"
     },
     {
       "id": "github:opendatalab/mineru",
@@ -167,10 +167,10 @@
       "link": "",
       "metric": {
         "stars": 968,
-        "total": 90700
+        "total": 90714
       },
       "heat": 0.65,
-      "publishedAt": "2027-01-01T04:47:38.250Z"
+      "publishedAt": "2027-01-01T05:18:03.349Z"
     },
     {
       "id": "v2ex:1269061",
@@ -233,10 +233,10 @@
       "url": "https://news.ycombinator.com/item?id=51136885",
       "link": "https://river.ai/river-1-base",
       "metric": {
-        "up": 694,
-        "comments": 174
+        "up": 706,
+        "comments": 176
       },
-      "heat": 0.451,
+      "heat": 0.456,
       "publishedAt": "2026-12-31T18:35:42.000Z"
     },
     {
@@ -250,9 +250,9 @@
       "url": "https://www.v2ex.com/t/1269135",
       "link": "",
       "metric": {
-        "comments": 27
+        "comments": 28
       },
-      "heat": 0.347,
+      "heat": 0.355,
       "publishedAt": "2026-12-31T09:48:18.000Z"
     },
     {
@@ -269,7 +269,7 @@
         "up": 256,
         "comments": 264
       },
-      "heat": 0.339,
+      "heat": 0.338,
       "publishedAt": "2026-12-31T15:09:24.000Z"
     },
     {
@@ -283,7 +283,7 @@
       "url": "https://news.ycombinator.com/item?id=51138850",
       "link": "https://twitter.com/thdxr/status/2138493207973376212",
       "metric": {
-        "up": 372,
+        "up": 375,
         "comments": 150
       },
       "heat": 0.291,
@@ -317,7 +317,7 @@
       "url": "https://news.ycombinator.com/item?id=51132881",
       "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
       "metric": {
-        "up": 256,
+        "up": 258,
         "comments": 152
       },
       "heat": 0.242,
@@ -334,10 +334,10 @@
       "url": "https://news.ycombinator.com/item?id=51139409",
       "link": "",
       "metric": {
-        "up": 218,
-        "comments": 145
+        "up": 234,
+        "comments": 148
       },
-      "heat": 0.22,
+      "heat": 0.228,
       "publishedAt": "2026-12-31T22:05:00.000Z"
     },
     {
@@ -351,8 +351,8 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 969,
-        "trend": 812
+        "likes": 972,
+        "trend": 814
       },
       "heat": 0.216,
       "publishedAt": "2026-12-28T07:14:29.000Z"
@@ -369,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 318,
-        "total": 9738
+        "total": 9763
       },
       "heat": 0.214,
-      "publishedAt": "2027-01-01T04:47:38.250Z"
+      "publishedAt": "2027-01-01T05:18:03.349Z"
     },
     {
       "id": "hf:paper:2612.47616",
@@ -402,11 +402,28 @@
       "url": "https://news.ycombinator.com/item?id=51131787",
       "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
       "metric": {
-        "up": 330,
-        "comments": 57
+        "up": 331,
+        "comments": 58
       },
-      "heat": 0.192,
+      "heat": 0.193,
       "publishedAt": "2026-12-31T12:15:39.000Z"
+    },
+    {
+      "id": "hn:51139415",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "titleZh": "AI 辅助审核科研论文引发争议：是诚实错误还是学术造假？",
+      "why": "AI 工具被用于审查论文，关于其能否准确识别学术造假引发了社区热烈讨论。",
+      "url": "https://news.ycombinator.com/item?id=51139415",
+      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "metric": {
+        "up": 157,
+        "comments": 117
+      },
+      "heat": 0.169,
+      "publishedAt": "2026-12-31T22:05:10.000Z"
     },
     {
       "id": "hn:51129875",
@@ -422,25 +439,8 @@
         "up": 190,
         "comments": 99
       },
-      "heat": 0.168,
-      "publishedAt": "2026-12-31T08:00:01.000Z"
-    },
-    {
-      "id": "hn:51139415",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "titleZh": "AI 辅助审核科研论文引发争议：是诚实错误还是学术造假？",
-      "why": "AI 工具被用于审查论文，关于其能否准确识别学术造假引发了社区热烈讨论。",
-      "url": "https://news.ycombinator.com/item?id=51139415",
-      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "metric": {
-        "up": 154,
-        "comments": 116
-      },
       "heat": 0.167,
-      "publishedAt": "2026-12-31T22:05:10.000Z"
+      "publishedAt": "2026-12-31T08:00:01.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -453,8 +453,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12693,
-        "trend": 595
+        "likes": 12695,
+        "trend": 593
       },
       "heat": 0.158,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -470,10 +470,10 @@
       "url": "https://news.ycombinator.com/item?id=51140488",
       "link": "",
       "metric": {
-        "up": 109,
-        "comments": 122
+        "up": 112,
+        "comments": 124
       },
-      "heat": 0.153,
+      "heat": 0.155,
       "publishedAt": "2026-12-31T23:58:38.000Z"
     },
     {
@@ -504,7 +504,7 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1246,
+        "likes": 1249,
         "trend": 550
       },
       "heat": 0.146,
@@ -521,10 +521,10 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 691,
-        "trend": 547
+        "likes": 693,
+        "trend": 548
       },
-      "heat": 0.145,
+      "heat": 0.146,
       "publishedAt": "2026-12-20T10:55:29.000Z"
     },
     {
@@ -539,10 +539,10 @@
       "link": "",
       "metric": {
         "stars": 207,
-        "total": 56071
+        "total": 56080
       },
       "heat": 0.139,
-      "publishedAt": "2027-01-01T04:47:38.250Z"
+      "publishedAt": "2027-01-01T05:18:03.349Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -555,8 +555,8 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 1019,
-        "trend": 500
+        "likes": 1021,
+        "trend": 501
       },
       "heat": 0.133,
       "publishedAt": "2026-12-15T14:57:55.000Z"
@@ -589,7 +589,7 @@
       "link": "",
       "metric": {
         "likes": 2611,
-        "trend": 494
+        "trend": 492
       },
       "heat": 0.131,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -628,6 +628,22 @@
       "publishedAt": "2026-12-31T04:50:27.000Z"
     },
     {
+      "id": "v2ex:1269230",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "这次重置后额度拉了，掉的飞快",
+      "titleZh": "用户反馈Claude额度重置后消耗过快",
+      "why": "网友吐槽模型额度缩水严重，高频对话下消耗速度超出预期。",
+      "url": "https://www.v2ex.com/t/1269230",
+      "link": "",
+      "metric": {
+        "comments": 4
+      },
+      "heat": 0.033,
+      "publishedAt": "2027-01-01T04:31:24.000Z"
+    },
+    {
       "id": "v2ex:1269183",
       "src": "v2ex",
       "source": "V2EX",
@@ -655,10 +671,10 @@
       "link": "",
       "metric": {
         "stars": 35,
-        "total": 8815
+        "total": 8821
       },
       "heat": 0.024,
-      "publishedAt": "2027-01-01T04:47:38.250Z"
+      "publishedAt": "2027-01-01T05:18:03.349Z"
     },
     {
       "id": "v2ex:1269113",
@@ -675,22 +691,6 @@
       },
       "heat": 0.017,
       "publishedAt": "2026-12-31T08:34:02.000Z"
-    },
-    {
-      "id": "v2ex:1269230",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "这次重置后额度拉了，掉的飞快",
-      "titleZh": "用户反馈Claude额度重置后消耗过快",
-      "why": "网友吐槽模型额度缩水严重，高频对话下消耗速度超出预期。",
-      "url": "https://www.v2ex.com/t/1269230",
-      "link": "",
-      "metric": {
-        "comments": 0
-      },
-      "heat": 0,
-      "publishedAt": "2027-01-01T04:31:24.000Z"
     }
   ],
   "homeCount": 5
