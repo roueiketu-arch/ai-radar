@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:17:37.446Z",
+  "updatedAt": "2027-01-01T19:47:37.928Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51138528",
       "link": "https://spacexsi.com/news/grok-5",
       "metric": {
-        "up": 1182,
-        "comments": 828
+        "up": 1186,
+        "comments": 831
       },
       "heat": 1,
       "publishedAt": "2026-12-31T20:43:39.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1052,
-        "total": 364511
+        "total": 364535
       },
       "heat": 1,
-      "publishedAt": "2027-01-01T19:17:37.446Z"
+      "publishedAt": "2027-01-01T19:47:37.928Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -64,8 +64,8 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 4102,
-        "trend": 3354
+        "likes": 4113,
+        "trend": 3362
       },
       "heat": 1,
       "publishedAt": "2026-12-17T03:48:21.000Z"
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 912,
-        "total": 228132
+        "total": 228154
       },
       "heat": 0.867,
-      "publishedAt": "2027-01-01T19:17:37.446Z"
+      "publishedAt": "2027-01-01T19:47:37.928Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -99,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 450,
-        "total": 56335
+        "total": 56356
       },
       "heat": 0.428,
-      "publishedAt": "2027-01-01T19:17:37.446Z"
+      "publishedAt": "2027-01-01T19:47:37.928Z"
     },
     {
       "id": "hn:51139409",
@@ -115,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=51139409",
       "link": "",
       "metric": {
-        "up": 520,
-        "comments": 334
+        "up": 524,
+        "comments": 339
       },
-      "heat": 0.419,
+      "heat": 0.422,
       "publishedAt": "2026-12-31T22:05:00.000Z"
     },
     {
@@ -133,27 +133,10 @@
       "link": "",
       "metric": {
         "stars": 374,
-        "total": 56463
+        "total": 56489
       },
       "heat": 0.356,
-      "publishedAt": "2027-01-01T19:17:37.446Z"
-    },
-    {
-      "id": "hn:51143884",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "titleZh": "Codex Desktop 被指在用户禁用分析后仍发送 Git Diff 数据",
-      "why": "用户发现即使关闭分析选项，该工具仍会向后台上传代码变更数据，引发隐私质疑。",
-      "url": "https://news.ycombinator.com/item?id=51143884",
-      "link": "https://github.com/openai/codex/issues/71902",
-      "metric": {
-        "up": 959,
-        "comments": 2
-      },
-      "heat": 0.339,
-      "publishedAt": "2027-01-01T07:21:10.000Z"
+      "publishedAt": "2027-01-01T19:47:37.928Z"
     },
     {
       "id": "hn:51147543",
@@ -166,11 +149,28 @@
       "url": "https://news.ycombinator.com/item?id=51147543",
       "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "metric": {
-        "up": 350,
-        "comments": 287
+        "up": 362,
+        "comments": 303
       },
-      "heat": 0.326,
+      "heat": 0.34,
       "publishedAt": "2027-01-01T15:04:49.000Z"
+    },
+    {
+      "id": "hn:51143884",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "titleZh": "Codex Desktop 被指在用户禁用分析后仍发送 Git Diff 数据",
+      "why": "用户发现即使关闭分析选项，该工具仍会向后台上传代码变更数据，引发隐私质疑。",
+      "url": "https://news.ycombinator.com/item?id=51143884",
+      "link": "https://github.com/openai/codex/issues/71902",
+      "metric": {
+        "up": 963,
+        "comments": 2
+      },
+      "heat": 0.34,
+      "publishedAt": "2027-01-01T07:21:10.000Z"
     },
     {
       "id": "hn:51145835",
@@ -183,10 +183,10 @@
       "url": "https://news.ycombinator.com/item?id=51145835",
       "link": "",
       "metric": {
-        "up": 385,
-        "comments": 248
+        "up": 389,
+        "comments": 254
       },
-      "heat": 0.31,
+      "heat": 0.315,
       "publishedAt": "2027-01-01T12:02:37.000Z"
     },
     {
@@ -203,7 +203,7 @@
         "up": 26,
         "comments": 2
       },
-      "heat": 0.31,
+      "heat": 0.309,
       "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
@@ -218,10 +218,10 @@
       "link": "",
       "metric": {
         "stars": 313,
-        "total": 9052
+        "total": 9063
       },
       "heat": 0.298,
-      "publishedAt": "2027-01-01T19:17:37.446Z"
+      "publishedAt": "2027-01-01T19:47:37.928Z"
     },
     {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
@@ -234,8 +234,8 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 1037,
-        "trend": 875
+        "likes": 1040,
+        "trend": 877
       },
       "heat": 0.261,
       "publishedAt": "2026-12-28T07:14:29.000Z"
@@ -251,10 +251,10 @@
       "url": "https://news.ycombinator.com/item?id=51138850",
       "link": "https://twitter.com/thdxr/status/2138493207973376212",
       "metric": {
-        "up": 406,
+        "up": 407,
         "comments": 163
       },
-      "heat": 0.258,
+      "heat": 0.257,
       "publishedAt": "2026-12-31T21:12:35.000Z"
     },
     {
@@ -271,7 +271,7 @@
         "up": 20,
         "comments": 2
       },
-      "heat": 0.239,
+      "heat": 0.238,
       "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
@@ -286,10 +286,10 @@
       "link": "",
       "metric": {
         "stars": 244,
-        "total": 86502
+        "total": 86510
       },
       "heat": 0.232,
-      "publishedAt": "2027-01-01T19:17:37.446Z"
+      "publishedAt": "2027-01-01T19:47:37.928Z"
     },
     {
       "id": "v2ex:1269135",
@@ -319,10 +319,10 @@
       "link": "",
       "metric": {
         "stars": 225,
-        "total": 14635
+        "total": 14649
       },
       "heat": 0.214,
-      "publishedAt": "2027-01-01T19:17:37.446Z"
+      "publishedAt": "2027-01-01T19:47:37.928Z"
     },
     {
       "id": "hn:51139415",
@@ -338,7 +338,7 @@
         "up": 208,
         "comments": 170
       },
-      "heat": 0.193,
+      "heat": 0.192,
       "publishedAt": "2026-12-31T22:05:10.000Z"
     },
     {
@@ -352,8 +352,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12791,
-        "trend": 609
+        "likes": 12794,
+        "trend": 611
       },
       "heat": 0.182,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -369,11 +369,28 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 720,
-        "trend": 573
+        "likes": 723,
+        "trend": 574
       },
       "heat": 0.171,
       "publishedAt": "2026-12-20T10:55:29.000Z"
+    },
+    {
+      "id": "hn:51147905",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The frustrations of Show HN in the AI age",
+      "titleZh": "AI时代下Show HN社区的困境",
+      "why": "讨论AI驱动的内容泛滥导致社区分享和反馈机制面临的挑战。",
+      "url": "https://news.ycombinator.com/item?id=51147905",
+      "link": "https://timjansen.id/p/feed/post/21",
+      "metric": {
+        "up": 183,
+        "comments": 126
+      },
+      "heat": 0.153,
+      "publishedAt": "2027-01-01T15:42:20.000Z"
     },
     {
       "id": "github:t8y2/motty",
@@ -387,10 +404,10 @@
       "link": "",
       "metric": {
         "stars": 160,
-        "total": 6814
+        "total": 6829
       },
       "heat": 0.152,
-      "publishedAt": "2027-01-01T19:17:37.446Z"
+      "publishedAt": "2027-01-01T19:47:37.928Z"
     },
     {
       "id": "hn:51140488",
@@ -403,7 +420,7 @@
       "url": "https://news.ycombinator.com/item?id=51140488",
       "link": "",
       "metric": {
-        "up": 149,
+        "up": 150,
         "comments": 140
       },
       "heat": 0.151,
@@ -420,7 +437,7 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 1055,
+        "likes": 1057,
         "trend": 496
       },
       "heat": 0.148,
@@ -438,27 +455,10 @@
       "link": "",
       "metric": {
         "stars": 153,
-        "total": 5676
+        "total": 5700
       },
       "heat": 0.145,
-      "publishedAt": "2027-01-01T19:17:37.446Z"
-    },
-    {
-      "id": "hn:51147905",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The frustrations of Show HN in the AI age",
-      "titleZh": "AI时代下Show HN社区的困境",
-      "why": "讨论AI驱动的内容泛滥导致社区分享和反馈机制面临的挑战。",
-      "url": "https://news.ycombinator.com/item?id=51147905",
-      "link": "https://timjansen.id/p/feed/post/21",
-      "metric": {
-        "up": 173,
-        "comments": 118
-      },
-      "heat": 0.144,
-      "publishedAt": "2027-01-01T15:42:20.000Z"
+      "publishedAt": "2027-01-01T19:47:37.928Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -471,10 +471,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1265,
-        "trend": 482
+        "likes": 1266,
+        "trend": 480
       },
-      "heat": 0.144,
+      "heat": 0.143,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -488,10 +488,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2635,
-        "trend": 448
+        "likes": 2636,
+        "trend": 446
       },
-      "heat": 0.134,
+      "heat": 0.133,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -505,8 +505,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 18400,
-        "trend": 387
+        "likes": 18406,
+        "trend": 388
       },
       "heat": 0.115,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -522,7 +522,7 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 3340,
+        "likes": 3342,
         "trend": 372
       },
       "heat": 0.111,
@@ -542,7 +542,7 @@
         "likes": 1471,
         "trend": 368
       },
-      "heat": 0.11,
+      "heat": 0.109,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -556,7 +556,7 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5781,
+        "likes": 5783,
         "trend": 360
       },
       "heat": 0.107,
@@ -589,28 +589,11 @@
       "url": "https://huggingface.co/riverai-org/River-1-Base",
       "link": "",
       "metric": {
-        "likes": 359,
-        "trend": 341
+        "likes": 362,
+        "trend": 344
       },
       "heat": 0.102,
       "publishedAt": "2026-12-31T02:52:44.000Z"
-    },
-    {
-      "id": "hf:model:inclusionAI/Ling-3.3-flash",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
-      "titleZh": "轻量化图文模型 Ling-3.3-flash",
-      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "link": "",
-      "metric": {
-        "likes": 677,
-        "trend": 335
-      },
-      "heat": 0.1,
-      "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
       "id": "hn:51141318",
@@ -623,11 +606,28 @@
       "url": "https://news.ycombinator.com/item?id=51141318",
       "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
       "metric": {
-        "up": 187,
-        "comments": 46
+        "up": 188,
+        "comments": 49
       },
-      "heat": 0.098,
+      "heat": 0.1,
       "publishedAt": "2027-01-01T01:20:18.000Z"
+    },
+    {
+      "id": "hf:model:inclusionAI/Ling-3.3-flash",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "inclusionAI/Ling-3.3-flash（image-text-to-text）",
+      "titleZh": "轻量化图文模型 Ling-3.3-flash",
+      "why": "凭借较强的多模态交互能力，成为近期 Hugging Face 上的热门研究模型。",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "link": "",
+      "metric": {
+        "likes": 680,
+        "trend": 333
+      },
+      "heat": 0.099,
+      "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
       "id": "v2ex:1269036",
@@ -644,6 +644,23 @@
       },
       "heat": 0.086,
       "publishedAt": "2026-12-31T04:50:27.000Z"
+    },
+    {
+      "id": "hn:51148557",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "titleZh": "Claude 新版本疑似更倾向于植入用户追踪代码",
+      "why": "社区讨论 Claude 在代码编写任务中更主动地引入追踪机制，引发隐私担忧。",
+      "url": "https://news.ycombinator.com/item?id=51148557",
+      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "metric": {
+        "up": 133,
+        "comments": 38
+      },
+      "heat": 0.073,
+      "publishedAt": "2027-01-01T16:38:30.000Z"
     },
     {
       "id": "hn:51140320",
@@ -663,38 +680,20 @@
       "publishedAt": "2026-12-31T23:40:31.000Z"
     },
     {
-      "id": "hn:51148557",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1269183",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "titleZh": "Claude 新版本疑似更倾向于植入用户追踪代码",
-      "why": "社区讨论 Claude 在代码编写任务中更主动地引入追踪机制，引发隐私担忧。",
-      "url": "https://news.ycombinator.com/item?id=51148557",
-      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "title": "关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
+      "titleZh": "ChatGPT与Claude被曝存在非预期的数据收集行为",
+      "why": "开发者发现编程助手在关闭分析选项后，仍会上传本地代码，引发社区对隐私安全的担忧。",
+      "url": "https://www.v2ex.com/t/1269183",
+      "link": "",
       "metric": {
-        "up": 117,
-        "comments": 31
+        "comments": 6
       },
-      "heat": 0.063,
-      "publishedAt": "2027-01-01T16:38:30.000Z"
-    },
-    {
-      "id": "hn:51137617",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
-      "titleZh": "谷歌因绕过 AI 训练数据授权面临 10 亿美元索赔",
-      "why": "讨论谷歌在 AI 竞赛中忽略数据版权授权，导致面临巨额法律风险。",
-      "url": "https://news.ycombinator.com/item?id=51137617",
-      "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-      "metric": {
-        "up": 102,
-        "comments": 36
-      },
-      "heat": 0.061,
-      "publishedAt": "2026-12-31T19:27:22.000Z"
+      "heat": 0.04,
+      "publishedAt": "2026-12-31T16:11:39.000Z"
     }
   ],
   "homeCount": 5
