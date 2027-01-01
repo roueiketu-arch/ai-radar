@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-01T09:48:01.969Z",
+  "updatedAt": "2027-01-01T10:17:39.445Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 25
+      "count": 24
     },
     "v2ex": {
       "ok": true,
-      "count": 17
+      "count": 19
     },
     "github": {
       "ok": true,
@@ -30,11 +30,28 @@
       "url": "https://news.ycombinator.com/item?id=51133672",
       "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "metric": {
-        "up": 1403,
-        "comments": 484
+        "up": 1405,
+        "comments": 486
       },
       "heat": 1,
       "publishedAt": "2026-12-31T15:01:25.000Z"
+    },
+    {
+      "id": "hn:51138528",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Grok 5",
+      "titleZh": "xAI 推出最新大模型 Grok 5",
+      "why": "社区关注 xAI 最新一代模型性能表现及其实际应用能力。",
+      "url": "https://news.ycombinator.com/item?id=51138528",
+      "link": "https://spacexsi.com/news/grok-5",
+      "metric": {
+        "up": 992,
+        "comments": 692
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-31T20:43:39.000Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -48,10 +65,10 @@
       "link": "",
       "metric": {
         "stars": 1489,
-        "total": 363955
+        "total": 363984
       },
       "heat": 1,
-      "publishedAt": "2027-01-01T09:48:01.969Z"
+      "publishedAt": "2027-01-01T10:17:39.445Z"
     },
     {
       "id": "hf:paper:2612.48994",
@@ -71,23 +88,6 @@
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
-      "id": "hn:51138528",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Grok 5",
-      "titleZh": "xAI 推出最新大模型 Grok 5",
-      "why": "社区关注 xAI 最新一代模型性能表现及其实际应用能力。",
-      "url": "https://news.ycombinator.com/item?id=51138528",
-      "link": "https://spacexsi.com/news/grok-5",
-      "metric": {
-        "up": 977,
-        "comments": 677
-      },
-      "heat": 0.983,
-      "publishedAt": "2026-12-31T20:43:39.000Z"
-    },
-    {
       "id": "hn:51134890",
       "src": "hn",
       "source": "Hacker News",
@@ -98,7 +98,7 @@
       "url": "https://news.ycombinator.com/item?id=51134890",
       "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "metric": {
-        "up": 895,
+        "up": 899,
         "comments": 608
       },
       "heat": 0.89,
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 1260,
-        "total": 16299
+        "total": 16325
       },
       "heat": 0.846,
-      "publishedAt": "2027-01-01T09:48:01.969Z"
+      "publishedAt": "2027-01-01T10:17:39.445Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -132,10 +132,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 3869,
-        "trend": 3168
+        "likes": 3877,
+        "trend": 3174
       },
-      "heat": 0.843,
+      "heat": 0.844,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -150,10 +150,10 @@
       "link": "",
       "metric": {
         "stars": 1189,
-        "total": 227672
+        "total": 227693
       },
       "heat": 0.799,
-      "publishedAt": "2027-01-01T09:48:01.969Z"
+      "publishedAt": "2027-01-01T10:17:39.445Z"
     },
     {
       "id": "github:opendatalab/mineru",
@@ -167,10 +167,10 @@
       "link": "",
       "metric": {
         "stars": 968,
-        "total": 90830
+        "total": 90841
       },
       "heat": 0.65,
-      "publishedAt": "2027-01-01T09:48:01.969Z"
+      "publishedAt": "2027-01-01T10:17:39.445Z"
     },
     {
       "id": "hf:paper:2612.48821",
@@ -200,10 +200,10 @@
       "url": "https://news.ycombinator.com/item?id=51136885",
       "link": "https://river.ai/river-1-base",
       "metric": {
-        "up": 849,
-        "comments": 211
+        "up": 865,
+        "comments": 217
       },
-      "heat": 0.536,
+      "heat": 0.546,
       "publishedAt": "2026-12-31T18:35:42.000Z"
     },
     {
@@ -224,22 +224,6 @@
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
-      "id": "v2ex:1269135",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有必要 claude 吗？",
-      "titleZh": "有了公司提供的AI工具，还有必要自费订阅Claude吗？",
-      "why": "开发者探讨在已有企业级AI工具的前提下，Claude在编码效率和质量上的差异与必要性。",
-      "url": "https://www.v2ex.com/t/1269135",
-      "link": "",
-      "metric": {
-        "comments": 31
-      },
-      "heat": 0.38,
-      "publishedAt": "2026-12-31T09:48:18.000Z"
-    },
-    {
       "id": "hn:51133791",
       "src": "hn",
       "source": "Hacker News",
@@ -250,7 +234,7 @@
       "url": "https://news.ycombinator.com/item?id=51133791",
       "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
       "metric": {
-        "up": 260,
+        "up": 261,
         "comments": 265
       },
       "heat": 0.333,
@@ -267,10 +251,10 @@
       "url": "https://news.ycombinator.com/item?id=51139409",
       "link": "",
       "metric": {
-        "up": 349,
-        "comments": 197
+        "up": 357,
+        "comments": 207
       },
-      "heat": 0.313,
+      "heat": 0.324,
       "publishedAt": "2026-12-31T22:05:00.000Z"
     },
     {
@@ -284,7 +268,7 @@
       "url": "https://news.ycombinator.com/item?id=51138850",
       "link": "https://twitter.com/thdxr/status/2138493207973376212",
       "metric": {
-        "up": 390,
+        "up": 392,
         "comments": 154
       },
       "heat": 0.294,
@@ -306,6 +290,22 @@
       },
       "heat": 0.277,
       "publishedAt": "2026-12-29T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1269135",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有必要 claude 吗？",
+      "titleZh": "有了公司提供的AI工具，还有必要自费订阅Claude吗？",
+      "why": "开发者探讨在已有企业级AI工具的前提下，Claude在编码效率和质量上的差异与必要性。",
+      "url": "https://www.v2ex.com/t/1269135",
+      "link": "",
+      "metric": {
+        "comments": 31
+      },
+      "heat": 0.256,
+      "publishedAt": "2026-12-31T09:48:18.000Z"
     },
     {
       "id": "hf:paper:2612.51192",
@@ -335,7 +335,7 @@
       "url": "https://news.ycombinator.com/item?id=51132881",
       "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
       "metric": {
-        "up": 268,
+        "up": 270,
         "comments": 155
       },
       "heat": 0.244,
@@ -352,11 +352,27 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 990,
-        "trend": 831
+        "likes": 992,
+        "trend": 833
       },
-      "heat": 0.221,
+      "heat": 0.222,
       "publishedAt": "2026-12-28T07:14:29.000Z"
+    },
+    {
+      "id": "v2ex:1269207",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有没有觉得各个大厂的 personal agent 有点像在蒸馏",
+      "titleZh": "大厂的 Personal Agent 是在“蒸馏”用户吗？",
+      "why": "讨论 AI 代理通过收集用户习惯数据，从而将用户行为模型化的问题。",
+      "url": "https://www.v2ex.com/t/1269207",
+      "link": "",
+      "metric": {
+        "comments": 11
+      },
+      "heat": 0.215,
+      "publishedAt": "2027-01-01T01:59:22.000Z"
     },
     {
       "id": "github:shinyobjectz/raea",
@@ -370,10 +386,10 @@
       "link": "",
       "metric": {
         "stars": 318,
-        "total": 9975
+        "total": 10001
       },
       "heat": 0.214,
-      "publishedAt": "2027-01-01T09:48:01.969Z"
+      "publishedAt": "2027-01-01T10:17:39.445Z"
     },
     {
       "id": "hf:paper:2612.47616",
@@ -403,7 +419,7 @@
       "url": "https://news.ycombinator.com/item?id=51139415",
       "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "metric": {
-        "up": 195,
+        "up": 196,
         "comments": 137
       },
       "heat": 0.198,
@@ -420,11 +436,28 @@
       "url": "https://news.ycombinator.com/item?id=51131787",
       "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
       "metric": {
-        "up": 343,
+        "up": 344,
         "comments": 60
       },
       "heat": 0.195,
       "publishedAt": "2026-12-31T12:15:39.000Z"
+    },
+    {
+      "id": "hn:51143884",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "titleZh": "Codex Desktop 被指在用户禁用分析后仍发送 Git Diff 数据",
+      "why": "用户发现即使关闭分析选项，该工具仍会向后台上传代码变更数据，引发隐私质疑。",
+      "url": "https://news.ycombinator.com/item?id=51143884",
+      "link": "https://github.com/openai/codex/issues/71902",
+      "metric": {
+        "up": 277,
+        "comments": 67
+      },
+      "heat": 0.173,
+      "publishedAt": "2027-01-01T07:21:10.000Z"
     },
     {
       "id": "hn:51140488",
@@ -437,7 +470,7 @@
       "url": "https://news.ycombinator.com/item?id=51140488",
       "link": "",
       "metric": {
-        "up": 131,
+        "up": 132,
         "comments": 128
       },
       "heat": 0.163,
@@ -454,7 +487,7 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12724,
+        "likes": 12727,
         "trend": 604
       },
       "heat": 0.161,
@@ -495,23 +528,6 @@
       "publishedAt": "2026-12-20T10:55:29.000Z"
     },
     {
-      "id": "hn:51143884",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "titleZh": "Codex Desktop 被指在用户禁用分析后仍发送 Git Diff 数据",
-      "why": "用户发现即使关闭分析选项，该工具仍会向后台上传代码变更数据，引发隐私质疑。",
-      "url": "https://news.ycombinator.com/item?id=51143884",
-      "link": "https://github.com/openai/codex/issues/71902",
-      "metric": {
-        "up": 223,
-        "comments": 61
-      },
-      "heat": 0.146,
-      "publishedAt": "2027-01-01T07:21:10.000Z"
-    },
-    {
       "id": "hf:model:FermionResearch/Neutrino-2",
       "src": "hf",
       "source": "Hugging Face",
@@ -523,9 +539,9 @@
       "link": "",
       "metric": {
         "likes": 1256,
-        "trend": 529
+        "trend": 526
       },
-      "heat": 0.141,
+      "heat": 0.14,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -557,10 +573,10 @@
       "link": "",
       "metric": {
         "stars": 207,
-        "total": 56159
+        "total": 56170
       },
       "heat": 0.139,
-      "publishedAt": "2027-01-01T09:48:01.969Z"
+      "publishedAt": "2027-01-01T10:17:39.445Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -574,9 +590,9 @@
       "link": "",
       "metric": {
         "likes": 1028,
-        "trend": 497
+        "trend": 493
       },
-      "heat": 0.132,
+      "heat": 0.131,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -607,10 +623,10 @@
       "url": "https://news.ycombinator.com/item?id=51132311",
       "link": "https://twitter.com/casper_hansen_/status/2138353458055131327",
       "metric": {
-        "up": 143,
+        "up": 144,
         "comments": 63
       },
-      "heat": 0.113,
+      "heat": 0.114,
       "publishedAt": "2026-12-31T13:13:51.000Z"
     },
     {
@@ -676,23 +692,6 @@
       },
       "heat": 0.025,
       "publishedAt": "2026-12-31T08:34:02.000Z"
-    },
-    {
-      "id": "github:hatchet-dev/hatchet",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "hatchet-dev/hatchet：🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-      "titleZh": "AI代理与工作流编排引擎Hatchet",
-      "why": "提供后台任务和AI代理的任务调度能力，因其高效率的编排逻辑走红。",
-      "url": "https://github.com/hatchet-dev/hatchet",
-      "link": "",
-      "metric": {
-        "stars": 35,
-        "total": 8872
-      },
-      "heat": 0.024,
-      "publishedAt": "2027-01-01T09:48:01.969Z"
     }
   ],
   "homeCount": 5
