@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T19:47:49.025Z",
-  "rangeStart": "2026-12-24T19:47:43.402Z",
-  "rangeEnd": "2026-12-31T19:47:43.402Z",
+  "generatedAt": "2027-01-01T08:18:08.457Z",
+  "rangeStart": "2026-12-25T08:18:03.049Z",
+  "rangeEnd": "2027-01-01T08:18:03.049Z",
   "total": 7,
-  "intro": "本周AI动态频发：Google发布新款Gemini模型并遭受代码泄露，Anthropic强化隐私保护，Meta开源音乐处理模型，Kimi Flash版上线OpenRouter，生态建设与安全性博弈成为焦点。",
+  "intro": "本周 AI 领域动作频频，Google 发布了主打高效能的 Gemini 模型系列，Meta 开源了强力的音乐音源分离模型，同时安全性与隐私保护成为各方关注的焦点。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,7 +15,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-29T15:00:00.000Z",
-      "why": "新模型Helium在保持高性能同时大幅降低Token成本，直接优化开发与部署性价比。"
+      "why": "Google 发布的新模型大幅降低了输出成本，对高频调用开发者极具吸引力。"
     },
     {
       "id": "hn:51104011",
@@ -26,18 +26,7 @@
       "category": "statement",
       "importance": 4,
       "publishedAt": "2026-12-29T14:16:35.000Z",
-      "why": "Gemini 4源代码遭窃引发行业对大型模型研发安全及供应链风险的深度警示。"
-    },
-    {
-      "id": "hn:51101985",
-      "title": "Anthropic下架Claude的设备扫描功能",
-      "summary": "Anthropic移除了Claude的一项名为Umber Finch的模块，该功能此前会静默扫描用户设备。此举是在引起隐私担忧后做出的调整，旨在取消这一后台扫描机制，以增强产品的安全性与用户隐私保护。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "vendor": "Anthropic",
-      "category": "feature",
-      "importance": 3,
-      "publishedAt": "2026-12-29T11:12:53.000Z",
-      "why": "Anthropic下架设备扫描功能，表明隐私合规已成为各AI厂商竞逐的重要考量。"
+      "why": "下一代 Gemini 核心代码遭窃，或将影响未来模型的功能规划与安全性。"
     },
     {
       "id": "hn:51094636",
@@ -48,7 +37,18 @@
       "category": "model",
       "importance": 3,
       "publishedAt": "2026-12-28T21:28:47.000Z",
-      "why": "Meta开源高性能音乐音源分离模型，为音频处理与多媒体开发提供强大开源工具。"
+      "why": "Meta 开源高质量音频模型，为多媒体创作与音乐分析提供了强大工具。"
+    },
+    {
+      "id": "hn:51101985",
+      "title": "Anthropic下架Claude的设备扫描功能",
+      "summary": "Anthropic移除了Claude的一项名为Umber Finch的模块，该功能此前会静默扫描用户设备。此举是在引起隐私担忧后做出的调整，旨在取消这一后台扫描机制，以增强产品的安全性与用户隐私保护。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "vendor": "Anthropic",
+      "category": "feature",
+      "importance": 3,
+      "publishedAt": "2026-12-29T11:12:53.000Z",
+      "why": "Anthropic 响应隐私诉求移除后台扫描功能，提升了产品的合规性与口碑。"
     },
     {
       "id": "openrouter:moonshotai/kimi-k3.2-flash",
@@ -59,7 +59,7 @@
       "category": "model",
       "importance": 3,
       "publishedAt": "2026-12-25T13:57:46.000Z",
-      "why": "Kimi K3.2 Flash支持百万级上下文，为开发者提供高性价比的长文本处理新选择。"
+      "why": "Kimi 新模型上架 OpenRouter，凭借超长上下文和高性价比服务扩展了选择。"
     }
   ]
 }
