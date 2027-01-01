@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:18:00.353Z",
+  "updatedAt": "2027-01-01T03:47:38.954Z",
   "vendors": {
     "Anthropic": {
       "name": "Claude 状态页",
@@ -8,8 +8,8 @@
         {
           "title": "Some purchases in the Claude iOS app failed or were delayed",
           "url": "https://status.claude.com/incidents/69zc2j27fhhf",
-          "publishedAt": "2026-12-31T19:32:16.000Z",
-          "resolved": false
+          "publishedAt": "2027-01-01T03:19:08.000Z",
+          "resolved": true
         },
         {
           "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
@@ -55,14 +55,14 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2027-01-01T03:18:00.353Z"
+      "fetchedAt": "2027-01-01T03:47:38.954Z"
     },
     "Google": {
       "name": "Google（Gemini）",
       "page": "https://aistudio.google.com/status",
       "items": [],
       "filtered": true,
-      "fetchedAt": "2027-01-01T03:18:00.353Z"
+      "fetchedAt": "2027-01-01T03:47:38.954Z"
     },
     "OpenAI": {
       "name": "OpenAI 状态页",
@@ -190,7 +190,7 @@
         }
       ],
       "filtered": false,
-      "fetchedAt": "2027-01-01T03:18:00.353Z"
+      "fetchedAt": "2027-01-01T03:47:38.954Z"
     }
   }
 }
