@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-01T22:17:39.263Z",
+  "updatedAt": "2027-01-01T22:47:40.368Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 19
+      "count": 20
     },
     "v2ex": {
       "ok": true,
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 1052,
-        "total": 364699
+        "total": 364728
       },
       "heat": 1,
-      "publishedAt": "2027-01-01T22:17:39.263Z"
+      "publishedAt": "2027-01-01T22:47:40.368Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -47,8 +47,8 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 4170,
-        "trend": 3406
+        "likes": 4177,
+        "trend": 3412
       },
       "heat": 1,
       "publishedAt": "2026-12-17T03:48:21.000Z"
@@ -65,10 +65,10 @@
       "link": "",
       "metric": {
         "stars": 912,
-        "total": 228254
+        "total": 228273
       },
       "heat": 0.867,
-      "publishedAt": "2027-01-01T22:17:39.263Z"
+      "publishedAt": "2027-01-01T22:47:40.368Z"
     },
     {
       "id": "hn:51147543",
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=51147543",
       "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "metric": {
-        "up": 419,
-        "comments": 359
+        "up": 422,
+        "comments": 368
       },
-      "heat": 0.678,
+      "heat": 0.642,
       "publishedAt": "2027-01-01T15:04:49.000Z"
     },
     {
@@ -98,10 +98,10 @@
       "url": "https://news.ycombinator.com/item?id=51143884",
       "link": "https://github.com/openai/codex/issues/71902",
       "metric": {
-        "up": 968,
+        "up": 969,
         "comments": 2
       },
-      "heat": 0.58,
+      "heat": 0.54,
       "publishedAt": "2027-01-01T07:21:10.000Z"
     },
     {
@@ -116,9 +116,9 @@
       "link": "",
       "metric": {
         "up": 407,
-        "comments": 265
+        "comments": 267
       },
-      "heat": 0.559,
+      "heat": 0.522,
       "publishedAt": "2027-01-01T12:02:37.000Z"
     },
     {
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 450,
-        "total": 56415
+        "total": 56420
       },
       "heat": 0.428,
-      "publishedAt": "2027-01-01T22:17:39.263Z"
+      "publishedAt": "2027-01-01T22:47:40.368Z"
     },
     {
       "id": "hf:paper:2612.51192",
@@ -152,7 +152,7 @@
         "up": 33,
         "comments": 2
       },
-      "heat": 0.388,
+      "heat": 0.387,
       "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
@@ -167,10 +167,10 @@
       "link": "",
       "metric": {
         "stars": 374,
-        "total": 56611
+        "total": 56625
       },
       "heat": 0.356,
-      "publishedAt": "2027-01-01T22:17:39.263Z"
+      "publishedAt": "2027-01-01T22:47:40.368Z"
     },
     {
       "id": "hn:51147905",
@@ -183,10 +183,10 @@
       "url": "https://news.ycombinator.com/item?id=51147905",
       "link": "https://timjansen.id/p/feed/post/21",
       "metric": {
-        "up": 231,
-        "comments": 155
+        "up": 235,
+        "comments": 157
       },
-      "heat": 0.323,
+      "heat": 0.304,
       "publishedAt": "2027-01-01T15:42:20.000Z"
     },
     {
@@ -201,10 +201,27 @@
       "link": "",
       "metric": {
         "stars": 313,
-        "total": 9104
+        "total": 9113
       },
       "heat": 0.298,
-      "publishedAt": "2027-01-01T22:17:39.263Z"
+      "publishedAt": "2027-01-01T22:47:40.368Z"
+    },
+    {
+      "id": "hf:model:openbmb/MiniCPM-o-5_5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "openbmb/MiniCPM-o-5_5（any-to-any）",
+      "titleZh": "MiniCPM-o-5_5：支持任意模态输入输出的多模态模型",
+      "why": "该模型因支持灵活的 any-to-any 多模态交互能力，在 Hugging Face 上受到社区广泛关注。",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "link": "",
+      "metric": {
+        "likes": 1067,
+        "trend": 888
+      },
+      "heat": 0.26,
+      "publishedAt": "2026-12-28T07:14:29.000Z"
     },
     {
       "id": "hn:51140488",
@@ -220,25 +237,8 @@
         "up": 155,
         "comments": 143
       },
-      "heat": 0.263,
+      "heat": 0.245,
       "publishedAt": "2026-12-31T23:58:38.000Z"
-    },
-    {
-      "id": "hf:model:openbmb/MiniCPM-o-5_5",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "openbmb/MiniCPM-o-5_5（any-to-any）",
-      "titleZh": "MiniCPM-o-5_5：支持任意模态输入输出的多模态模型",
-      "why": "该模型因支持灵活的 any-to-any 多模态交互能力，在 Hugging Face 上受到社区广泛关注。",
-      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
-      "link": "",
-      "metric": {
-        "likes": 1064,
-        "trend": 887
-      },
-      "heat": 0.26,
-      "publishedAt": "2026-12-28T07:14:29.000Z"
     },
     {
       "id": "hf:paper:2612.51119",
@@ -254,7 +254,7 @@
         "up": 20,
         "comments": 2
       },
-      "heat": 0.235,
+      "heat": 0.234,
       "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
@@ -269,10 +269,10 @@
       "link": "",
       "metric": {
         "stars": 244,
-        "total": 86559
+        "total": 86570
       },
       "heat": 0.232,
-      "publishedAt": "2027-01-01T22:17:39.263Z"
+      "publishedAt": "2027-01-01T22:47:40.368Z"
     },
     {
       "id": "v2ex:1269135",
@@ -287,7 +287,7 @@
       "metric": {
         "comments": 34
       },
-      "heat": 0.224,
+      "heat": 0.222,
       "publishedAt": "2026-12-31T09:48:18.000Z"
     },
     {
@@ -302,10 +302,10 @@
       "link": "",
       "metric": {
         "stars": 225,
-        "total": 14705
+        "total": 14720
       },
       "heat": 0.214,
-      "publishedAt": "2027-01-01T22:17:39.263Z"
+      "publishedAt": "2027-01-01T22:47:40.368Z"
     },
     {
       "id": "hn:51148557",
@@ -318,10 +318,10 @@
       "url": "https://news.ycombinator.com/item?id=51148557",
       "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "metric": {
-        "up": 213,
-        "comments": 69
+        "up": 217,
+        "comments": 74
       },
-      "heat": 0.209,
+      "heat": 0.202,
       "publishedAt": "2027-01-01T16:38:30.000Z"
     },
     {
@@ -335,11 +335,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12826,
-        "trend": 618
+        "likes": 12830,
+        "trend": 620
       },
-      "heat": 0.181,
+      "heat": 0.182,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hf:model:sand-ai/MAGI-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "sand-ai/MAGI-2（text-to-video）",
+      "titleZh": "AI 视频生成模型 MAGI-2 在 Hugging Face 走红",
+      "why": "作为近期热门的文本生成视频模型，吸引了大量用户关注与点赞。",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "link": "",
+      "metric": {
+        "likes": 739,
+        "trend": 578
+      },
+      "heat": 0.169,
+      "publishedAt": "2026-12-20T10:55:29.000Z"
     },
     {
       "id": "hn:51141318",
@@ -355,25 +372,8 @@
         "up": 191,
         "comments": 49
       },
-      "heat": 0.172,
+      "heat": 0.16,
       "publishedAt": "2027-01-01T01:20:18.000Z"
-    },
-    {
-      "id": "hf:model:sand-ai/MAGI-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "sand-ai/MAGI-2（text-to-video）",
-      "titleZh": "AI 视频生成模型 MAGI-2 在 Hugging Face 走红",
-      "why": "作为近期热门的文本生成视频模型，吸引了大量用户关注与点赞。",
-      "url": "https://huggingface.co/sand-ai/MAGI-2",
-      "link": "",
-      "metric": {
-        "likes": 737,
-        "trend": 577
-      },
-      "heat": 0.169,
-      "publishedAt": "2026-12-20T10:55:29.000Z"
     },
     {
       "id": "github:t8y2/motty",
@@ -387,10 +387,10 @@
       "link": "",
       "metric": {
         "stars": 160,
-        "total": 6863
+        "total": 6870
       },
       "heat": 0.152,
-      "publishedAt": "2027-01-01T22:17:39.263Z"
+      "publishedAt": "2027-01-01T22:47:40.368Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -403,10 +403,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 1079,
-        "trend": 502
+        "likes": 1081,
+        "trend": 499
       },
-      "heat": 0.147,
+      "heat": 0.146,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -421,10 +421,10 @@
       "link": "",
       "metric": {
         "stars": 153,
-        "total": 5799
+        "total": 5813
       },
       "heat": 0.145,
-      "publishedAt": "2027-01-01T22:17:39.263Z"
+      "publishedAt": "2027-01-01T22:47:40.368Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -437,7 +437,7 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1283,
+        "likes": 1287,
         "trend": 474
       },
       "heat": 0.139,
@@ -454,10 +454,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2663,
-        "trend": 444
+        "likes": 2667,
+        "trend": 441
       },
-      "heat": 0.13,
+      "heat": 0.129,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -471,11 +471,28 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 18431,
-        "trend": 392
+        "likes": 18438,
+        "trend": 394
       },
       "heat": 0.115,
       "publishedAt": "2026-07-23T07:55:24.000Z"
+    },
+    {
+      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
+      "titleZh": "Mistral 发布 NemoChonk-Nano-95B-A7B 预览版模型",
+      "why": "该模型在 Hugging Face 榜单热度极高，近期获得大量用户关注与下载。",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "link": "",
+      "metric": {
+        "likes": 3359,
+        "trend": 368
+      },
+      "heat": 0.108,
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hn:51140320",
@@ -491,25 +508,8 @@
         "up": 119,
         "comments": 36
       },
-      "heat": 0.114,
+      "heat": 0.106,
       "publishedAt": "2026-12-31T23:40:31.000Z"
-    },
-    {
-      "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview（image-text-to-text）",
-      "titleZh": "Mistral 发布 NemoChonk-Nano-95B-A7B 预览版模型",
-      "why": "该模型在 Hugging Face 榜单热度极高，近期获得大量用户关注与下载。",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "link": "",
-      "metric": {
-        "likes": 3355,
-        "trend": 368
-      },
-      "heat": 0.108,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -522,7 +522,7 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5796,
+        "likes": 5797,
         "trend": 362
       },
       "heat": 0.106,
@@ -555,8 +555,8 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1483,
-        "trend": 358
+        "likes": 1486,
+        "trend": 359
       },
       "heat": 0.105,
       "publishedAt": "2026-12-01T12:44:53.000Z"
@@ -572,8 +572,8 @@
       "url": "https://huggingface.co/riverai-org/River-1-Base",
       "link": "",
       "metric": {
-        "likes": 389,
-        "trend": 357
+        "likes": 392,
+        "trend": 359
       },
       "heat": 0.105,
       "publishedAt": "2026-12-31T02:52:44.000Z"
@@ -589,28 +589,11 @@
       "url": "https://news.ycombinator.com/item?id=51141341",
       "link": "https://opengamemaster.com/",
       "metric": {
-        "up": 62,
-        "comments": 52
+        "up": 63,
+        "comments": 53
       },
-      "heat": 0.099,
+      "heat": 0.094,
       "publishedAt": "2027-01-01T01:22:38.000Z"
-    },
-    {
-      "id": "hf:model:facebook/stem-fission",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "facebook/stem-fission（audio-to-audio）",
-      "titleZh": "Meta 开源音频分离模型 stem-fission",
-      "why": "Meta 在 Hugging Face 上发布的高热度音频处理模型，可进行精准的音频分离。",
-      "url": "https://huggingface.co/facebook/stem-fission",
-      "link": "",
-      "metric": {
-        "likes": 438,
-        "trend": 323
-      },
-      "heat": 0.095,
-      "publishedAt": "2026-12-24T07:45:33.000Z"
     },
     {
       "id": "v2ex:1269036",
@@ -625,8 +608,25 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.086,
+      "heat": 0.085,
       "publishedAt": "2026-12-31T04:50:27.000Z"
+    },
+    {
+      "id": "hn:51147014",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "titleZh": "如何避免被单一AI厂商深度绑定？",
+      "why": "开发者讨论如何通过多元化工具栈降低对特定AI厂商的依赖风险。",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "link": "",
+      "metric": {
+        "up": 32,
+        "comments": 43
+      },
+      "heat": 0.065,
+      "publishedAt": "2027-01-01T14:12:19.000Z"
     },
     {
       "id": "hn:51147777",
@@ -639,10 +639,10 @@
       "url": "https://news.ycombinator.com/item?id=51147777",
       "link": "https://github.com/dimentary/dino-mp4",
       "metric": {
-        "up": 77,
+        "up": 78,
         "comments": 6
       },
-      "heat": 0.053,
+      "heat": 0.05,
       "publishedAt": "2027-01-01T15:29:57.000Z"
     },
     {
@@ -659,25 +659,8 @@
         "up": 66,
         "comments": 10
       },
-      "heat": 0.051,
+      "heat": 0.048,
       "publishedAt": "2027-01-01T02:27:19.000Z"
-    },
-    {
-      "id": "hn:51149095",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
-      "titleZh": "Anthropic 承认意外向第三方泄露用户聊天与位置数据",
-      "why": "用户对大模型厂商的数据隐私处理安全问题表示高度关注。",
-      "url": "https://news.ycombinator.com/item?id=51149095",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-      "metric": {
-        "up": 50,
-        "comments": 10
-      },
-      "heat": 0.042,
-      "publishedAt": "2027-01-01T17:20:37.000Z"
     },
     {
       "id": "v2ex:1269183",
@@ -694,6 +677,22 @@
       },
       "heat": 0.039,
       "publishedAt": "2026-12-31T16:11:39.000Z"
+    },
+    {
+      "id": "v2ex:1269286",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "用国模的小伙伴，有没有感觉 kimi3.2flash 比 DeepSeek4.1 1214 好用",
+      "titleZh": "Kimi 3.2 Flash 和 DeepSeek 对比使用体验",
+      "why": "网友讨论两款国产模型在思考深度与 Token 消耗效率上的差异。",
+      "url": "https://www.v2ex.com/t/1269286",
+      "link": "",
+      "metric": {
+        "comments": 6
+      },
+      "heat": 0.039,
+      "publishedAt": "2027-01-01T09:58:36.000Z"
     }
   ],
   "homeCount": 5
