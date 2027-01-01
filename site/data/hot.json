@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T02:47:59.972Z",
+  "updatedAt": "2027-01-01T03:18:00.353Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=51133672",
       "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "metric": {
-        "up": 1326,
+        "up": 1338,
         "comments": 473
       },
       "heat": 1,
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1489,
-        "total": 363661
+        "total": 363678
       },
       "heat": 1,
-      "publishedAt": "2027-01-01T02:47:59.972Z"
+      "publishedAt": "2027-01-01T03:18:00.353Z"
     },
     {
       "id": "hf:paper:2612.48994",
@@ -64,7 +64,7 @@
       "url": "https://huggingface.co/papers/2612.48994",
       "link": "",
       "metric": {
-        "up": 93,
+        "up": 94,
         "comments": 2
       },
       "heat": 1,
@@ -82,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 1260,
-        "total": 16010
+        "total": 16032
       },
       "heat": 0.846,
-      "publishedAt": "2027-01-01T02:47:59.972Z"
+      "publishedAt": "2027-01-01T03:18:00.353Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -98,11 +98,28 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 3755,
-        "trend": 3077
+        "likes": 3761,
+        "trend": 3081
       },
-      "heat": 0.827,
+      "heat": 0.819,
       "publishedAt": "2026-12-17T03:48:21.000Z"
+    },
+    {
+      "id": "hn:51138528",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Grok 5",
+      "titleZh": "xAI 推出最新大模型 Grok 5",
+      "why": "社区关注 xAI 最新一代模型性能表现及其实际应用能力。",
+      "url": "https://news.ycombinator.com/item?id=51138528",
+      "link": "https://spacexsi.com/news/grok-5",
+      "metric": {
+        "up": 757,
+        "comments": 548
+      },
+      "heat": 0.811,
+      "publishedAt": "2026-12-31T20:43:39.000Z"
     },
     {
       "id": "github:firecrawl/firecrawl",
@@ -116,27 +133,10 @@
       "link": "",
       "metric": {
         "stars": 1189,
-        "total": 227432
+        "total": 227447
       },
       "heat": 0.799,
-      "publishedAt": "2027-01-01T02:47:59.972Z"
-    },
-    {
-      "id": "hn:51138528",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Grok 5",
-      "titleZh": "xAI 推出最新大模型 Grok 5",
-      "why": "社区关注 xAI 最新一代模型性能表现及其实际应用能力。",
-      "url": "https://news.ycombinator.com/item?id=51138528",
-      "link": "https://spacexsi.com/news/grok-5",
-      "metric": {
-        "up": 732,
-        "comments": 526
-      },
-      "heat": 0.785,
-      "publishedAt": "2026-12-31T20:43:39.000Z"
+      "publishedAt": "2027-01-01T03:18:00.353Z"
     },
     {
       "id": "hn:51134890",
@@ -149,10 +149,10 @@
       "url": "https://news.ycombinator.com/item?id=51134890",
       "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "metric": {
-        "up": 691,
-        "comments": 541
+        "up": 709,
+        "comments": 542
       },
-      "heat": 0.78,
+      "heat": 0.785,
       "publishedAt": "2026-12-31T16:22:24.000Z"
     },
     {
@@ -167,10 +167,26 @@
       "link": "",
       "metric": {
         "stars": 968,
-        "total": 90635
+        "total": 90652
       },
       "heat": 0.65,
-      "publishedAt": "2027-01-01T02:47:59.972Z"
+      "publishedAt": "2027-01-01T03:18:00.353Z"
+    },
+    {
+      "id": "v2ex:1269061",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "2027 年大家都准备订阅哪个 AI 套餐？先说我自己，比较穷，只能在 20 美元的档位里选。目前用 ChatGPT Plus，2027 年准备换成 Google AI Pro。",
+      "titleZh": "2027年AI套餐如何选？用户讨论主流订阅服务的性价比",
+      "why": "网友探讨未来AI付费订阅趋势，对比ChatGPT Plus与Google AI等主流产品的选择。",
+      "url": "https://www.v2ex.com/t/1269061",
+      "link": "",
+      "metric": {
+        "comments": 51
+      },
+      "heat": 0.545,
+      "publishedAt": "2026-12-31T06:22:34.000Z"
     },
     {
       "id": "hf:paper:2612.48821",
@@ -186,24 +202,8 @@
         "up": 50,
         "comments": 2
       },
-      "heat": 0.538,
+      "heat": 0.532,
       "publishedAt": "2026-12-29T19:00:00.000Z"
-    },
-    {
-      "id": "v2ex:1269061",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "2027 年大家都准备订阅哪个 AI 套餐？先说我自己，比较穷，只能在 20 美元的档位里选。目前用 ChatGPT Plus，2027 年准备换成 Google AI Pro。",
-      "titleZh": "2027年AI套餐如何选？用户讨论主流订阅服务的性价比",
-      "why": "网友探讨未来AI付费订阅趋势，对比ChatGPT Plus与Google AI等主流产品的选择。",
-      "url": "https://www.v2ex.com/t/1269061",
-      "link": "",
-      "metric": {
-        "comments": 50
-      },
-      "heat": 0.537,
-      "publishedAt": "2026-12-31T06:22:34.000Z"
     },
     {
       "id": "hf:paper:2612.48633",
@@ -219,7 +219,7 @@
         "up": 43,
         "comments": 4
       },
-      "heat": 0.462,
+      "heat": 0.457,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -233,10 +233,10 @@
       "url": "https://news.ycombinator.com/item?id=51136885",
       "link": "https://river.ai/river-1-base",
       "metric": {
-        "up": 617,
-        "comments": 153
+        "up": 641,
+        "comments": 157
       },
-      "heat": 0.406,
+      "heat": 0.418,
       "publishedAt": "2026-12-31T18:35:42.000Z"
     },
     {
@@ -250,8 +250,8 @@
       "url": "https://news.ycombinator.com/item?id=51133791",
       "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
       "metric": {
-        "up": 254,
-        "comments": 262
+        "up": 255,
+        "comments": 263
       },
       "heat": 0.342,
       "publishedAt": "2026-12-31T15:09:24.000Z"
@@ -283,10 +283,10 @@
       "url": "https://news.ycombinator.com/item?id=51138850",
       "link": "https://twitter.com/thdxr/status/2138493207973376212",
       "metric": {
-        "up": 351,
-        "comments": 137
+        "up": 358,
+        "comments": 141
       },
-      "heat": 0.275,
+      "heat": 0.28,
       "publishedAt": "2026-12-31T21:12:35.000Z"
     },
     {
@@ -303,7 +303,7 @@
         "up": 23,
         "comments": 2
       },
-      "heat": 0.247,
+      "heat": 0.245,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -320,7 +320,7 @@
         "up": 253,
         "comments": 148
       },
-      "heat": 0.242,
+      "heat": 0.24,
       "publishedAt": "2026-12-31T14:04:36.000Z"
     },
     {
@@ -334,10 +334,10 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 959,
-        "trend": 804
+        "likes": 963,
+        "trend": 807
       },
-      "heat": 0.216,
+      "heat": 0.215,
       "publishedAt": "2026-12-28T07:14:29.000Z"
     },
     {
@@ -352,10 +352,10 @@
       "link": "",
       "metric": {
         "stars": 318,
-        "total": 9650
+        "total": 9668
       },
       "heat": 0.214,
-      "publishedAt": "2027-01-01T02:47:59.972Z"
+      "publishedAt": "2027-01-01T03:18:00.353Z"
     },
     {
       "id": "hf:paper:2612.47616",
@@ -371,7 +371,7 @@
         "up": 19,
         "comments": 3
       },
-      "heat": 0.204,
+      "heat": 0.202,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -385,7 +385,7 @@
       "url": "https://news.ycombinator.com/item?id=51131787",
       "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
       "metric": {
-        "up": 321,
+        "up": 324,
         "comments": 56
       },
       "heat": 0.191,
@@ -402,10 +402,10 @@
       "url": "https://news.ycombinator.com/item?id=51139409",
       "link": "",
       "metric": {
-        "up": 160,
-        "comments": 116
+        "up": 174,
+        "comments": 123
       },
-      "heat": 0.173,
+      "heat": 0.184,
       "publishedAt": "2026-12-31T22:05:00.000Z"
     },
     {
@@ -419,7 +419,7 @@
       "url": "https://news.ycombinator.com/item?id=51129875",
       "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "metric": {
-        "up": 188,
+        "up": 190,
         "comments": 99
       },
       "heat": 0.17,
@@ -437,7 +437,7 @@
       "link": "https://declauding.org/",
       "metric": {
         "up": 284,
-        "comments": 44
+        "comments": 45
       },
       "heat": 0.164,
       "publishedAt": "2026-12-31T04:22:03.000Z"
@@ -454,27 +454,27 @@
       "link": "",
       "metric": {
         "likes": 12688,
-        "trend": 593
+        "trend": 592
       },
-      "heat": 0.159,
+      "heat": 0.157,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
-      "id": "hf:model:FermionResearch/Neutrino-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "FermionResearch/Neutrino-2（text-generation）",
-      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
-      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "link": "",
+      "id": "hn:51139415",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "titleZh": "AI 辅助审核科研论文引发争议：是诚实错误还是学术造假？",
+      "why": "AI 工具被用于审查论文，关于其能否准确识别学术造假引发了社区热烈讨论。",
+      "url": "https://news.ycombinator.com/item?id=51139415",
+      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "metric": {
-        "likes": 1243,
-        "trend": 560
+        "up": 142,
+        "comments": 103
       },
-      "heat": 0.151,
-      "publishedAt": "2026-12-23T13:48:21.000Z"
+      "heat": 0.152,
+      "publishedAt": "2026-12-31T22:05:10.000Z"
     },
     {
       "id": "hf:paper:2612.48731",
@@ -490,25 +490,25 @@
         "up": 14,
         "comments": 2
       },
-      "heat": 0.151,
+      "heat": 0.149,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
-      "id": "hn:51139415",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "titleZh": "AI 辅助审核科研论文引发争议：是诚实错误还是学术造假？",
-      "why": "AI 工具被用于审查论文，关于其能否准确识别学术造假引发了社区热烈讨论。",
-      "url": "https://news.ycombinator.com/item?id=51139415",
-      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "id": "hf:model:FermionResearch/Neutrino-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "FermionResearch/Neutrino-2（text-generation）",
+      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
+      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "link": "",
       "metric": {
-        "up": 139,
-        "comments": 100
+        "likes": 1244,
+        "trend": 557
       },
-      "heat": 0.149,
-      "publishedAt": "2026-12-31T22:05:10.000Z"
+      "heat": 0.148,
+      "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
       "id": "hf:model:sand-ai/MAGI-2",
@@ -521,10 +521,10 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 688,
-        "trend": 545
+        "likes": 689,
+        "trend": 546
       },
-      "heat": 0.147,
+      "heat": 0.145,
       "publishedAt": "2026-12-20T10:55:29.000Z"
     },
     {
@@ -539,10 +539,10 @@
       "link": "",
       "metric": {
         "stars": 207,
-        "total": 56031
+        "total": 56040
       },
       "heat": 0.139,
-      "publishedAt": "2027-01-01T02:47:59.972Z"
+      "publishedAt": "2027-01-01T03:18:00.353Z"
     },
     {
       "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
@@ -555,10 +555,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2610,
-        "trend": 500
+        "likes": 2611,
+        "trend": 499
       },
-      "heat": 0.134,
+      "heat": 0.133,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -572,10 +572,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 1017,
-        "trend": 500
+        "likes": 1018,
+        "trend": 499
       },
-      "heat": 0.134,
+      "heat": 0.133,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -608,7 +608,7 @@
         "likes": 669,
         "trend": 454
       },
-      "heat": 0.122,
+      "heat": 0.121,
       "publishedAt": "2026-12-24T06:30:25.000Z"
     },
     {
@@ -654,9 +654,9 @@
       "url": "https://www.v2ex.com/t/1269183",
       "link": "",
       "metric": {
-        "comments": 3
+        "comments": 4
       },
-      "heat": 0.025,
+      "heat": 0.033,
       "publishedAt": "2026-12-31T16:11:39.000Z"
     },
     {
@@ -671,10 +671,10 @@
       "link": "",
       "metric": {
         "stars": 35,
-        "total": 8794
+        "total": 8800
       },
       "heat": 0.024,
-      "publishedAt": "2027-01-01T02:47:59.972Z"
+      "publishedAt": "2027-01-01T03:18:00.353Z"
     },
     {
       "id": "v2ex:1269113",
