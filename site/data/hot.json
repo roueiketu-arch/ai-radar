@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-01T15:47:39.979Z",
+  "updatedAt": "2027-01-01T16:17:38.881Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 20
+      "count": 22
     },
     "v2ex": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "hf": {
       "ok": true,
-      "count": 54
+      "count": 53
     }
   },
   "items": [
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51138528",
       "link": "https://spacexsi.com/news/grok-5",
       "metric": {
-        "up": 1130,
-        "comments": 782
+        "up": 1144,
+        "comments": 793
       },
       "heat": 1,
       "publishedAt": "2026-12-31T20:43:39.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1052,
-        "total": 364307
+        "total": 364344
       },
       "heat": 1,
-      "publishedAt": "2027-01-01T15:47:39.979Z"
+      "publishedAt": "2027-01-01T16:17:38.881Z"
     },
     {
       "id": "hf:paper:2612.48994",
@@ -71,6 +71,23 @@
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
+      "id": "hf:model:TelegramMessenger/TinyASR",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "TelegramMessenger/TinyASR（automatic-speech-recognition）",
+      "titleZh": "Telegram开源轻量级语音识别模型TinyASR",
+      "why": "Telegram发布的轻量化自动语音识别模型，在Hugging Face上获得社区关注。",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "link": "",
+      "metric": {
+        "likes": 4029,
+        "trend": 3302
+      },
+      "heat": 0.869,
+      "publishedAt": "2026-12-17T03:48:21.000Z"
+    },
+    {
       "id": "github:firecrawl/firecrawl",
       "src": "github",
       "source": "GitHub 趋势",
@@ -82,27 +99,10 @@
       "link": "",
       "metric": {
         "stars": 912,
-        "total": 227948
+        "total": 227977
       },
       "heat": 0.867,
-      "publishedAt": "2027-01-01T15:47:39.979Z"
-    },
-    {
-      "id": "hf:model:TelegramMessenger/TinyASR",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "TelegramMessenger/TinyASR（automatic-speech-recognition）",
-      "titleZh": "Telegram开源轻量级语音识别模型TinyASR",
-      "why": "Telegram发布的轻量化自动语音识别模型，在Hugging Face上获得社区关注。",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-      "link": "",
-      "metric": {
-        "likes": 4017,
-        "trend": 3291
-      },
-      "heat": 0.866,
-      "publishedAt": "2026-12-17T03:48:21.000Z"
+      "publishedAt": "2027-01-01T16:17:38.881Z"
     },
     {
       "id": "hn:51134890",
@@ -115,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=51134890",
       "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "metric": {
-        "up": 933,
+        "up": 934,
         "comments": 614
       },
-      "heat": 0.802,
+      "heat": 0.792,
       "publishedAt": "2026-12-31T16:22:24.000Z"
     },
     {
@@ -132,10 +132,10 @@
       "url": "https://huggingface.co/papers/2612.48821",
       "link": "",
       "metric": {
-        "up": 59,
+        "up": 60,
         "comments": 2
       },
-      "heat": 0.621,
+      "heat": 0.632,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -149,10 +149,10 @@
       "url": "https://news.ycombinator.com/item?id=51136885",
       "link": "https://river.ai/river-1-base",
       "metric": {
-        "up": 969,
-        "comments": 247
+        "up": 981,
+        "comments": 249
       },
-      "heat": 0.543,
+      "heat": 0.542,
       "publishedAt": "2026-12-31T18:35:42.000Z"
     },
     {
@@ -183,10 +183,10 @@
       "url": "https://news.ycombinator.com/item?id=51143884",
       "link": "https://github.com/openai/codex/issues/71902",
       "metric": {
-        "up": 825,
-        "comments": 203
+        "up": 864,
+        "comments": 214
       },
-      "heat": 0.457,
+      "heat": 0.473,
       "publishedAt": "2027-01-01T07:21:10.000Z"
     },
     {
@@ -201,10 +201,10 @@
       "link": "",
       "metric": {
         "stars": 450,
-        "total": 56265
+        "total": 56273
       },
       "heat": 0.428,
-      "publishedAt": "2027-01-01T15:47:39.979Z"
+      "publishedAt": "2027-01-01T16:17:38.881Z"
     },
     {
       "id": "hn:51139409",
@@ -217,10 +217,10 @@
       "url": "https://news.ycombinator.com/item?id=51139409",
       "link": "",
       "metric": {
-        "up": 486,
-        "comments": 294
+        "up": 491,
+        "comments": 301
       },
-      "heat": 0.399,
+      "heat": 0.4,
       "publishedAt": "2026-12-31T22:05:00.000Z"
     },
     {
@@ -235,10 +235,10 @@
       "link": "",
       "metric": {
         "stars": 374,
-        "total": 56302
+        "total": 56320
       },
       "heat": 0.356,
-      "publishedAt": "2027-01-01T15:47:39.979Z"
+      "publishedAt": "2027-01-01T16:17:38.881Z"
     },
     {
       "id": "github:hatchet-dev/hatchet",
@@ -252,10 +252,10 @@
       "link": "",
       "metric": {
         "stars": 313,
-        "total": 8981
+        "total": 8998
       },
       "heat": 0.298,
-      "publishedAt": "2027-01-01T15:47:39.979Z"
+      "publishedAt": "2027-01-01T16:17:38.881Z"
     },
     {
       "id": "hf:paper:2612.48479",
@@ -268,10 +268,10 @@
       "url": "https://huggingface.co/papers/2612.48479",
       "link": "",
       "metric": {
-        "up": 26,
+        "up": 27,
         "comments": 2
       },
-      "heat": 0.274,
+      "heat": 0.284,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -285,10 +285,10 @@
       "url": "https://news.ycombinator.com/item?id=51138850",
       "link": "https://twitter.com/thdxr/status/2138493207973376212",
       "metric": {
-        "up": 402,
-        "comments": 158
+        "up": 403,
+        "comments": 161
       },
-      "heat": 0.267,
+      "heat": 0.266,
       "publishedAt": "2026-12-31T21:12:35.000Z"
     },
     {
@@ -302,11 +302,27 @@
       "url": "https://huggingface.co/papers/2612.51192",
       "link": "",
       "metric": {
-        "up": 24,
+        "up": 25,
         "comments": 1
       },
-      "heat": 0.253,
+      "heat": 0.263,
       "publishedAt": "2026-12-30T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1269135",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有必要 claude 吗？",
+      "titleZh": "有了公司提供的AI工具，还有必要自费订阅Claude吗？",
+      "why": "开发者探讨在已有企业级AI工具的前提下，Claude在编码效率和质量上的差异与必要性。",
+      "url": "https://www.v2ex.com/t/1269135",
+      "link": "",
+      "metric": {
+        "comments": 34
+      },
+      "heat": 0.238,
+      "publishedAt": "2026-12-31T09:48:18.000Z"
     },
     {
       "id": "github:unslothai/unsloth",
@@ -320,26 +336,10 @@
       "link": "",
       "metric": {
         "stars": 244,
-        "total": 86429
+        "total": 86434
       },
       "heat": 0.232,
-      "publishedAt": "2027-01-01T15:47:39.979Z"
-    },
-    {
-      "id": "v2ex:1269135",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有必要 claude 吗？",
-      "titleZh": "有了公司提供的AI工具，还有必要自费订阅Claude吗？",
-      "why": "开发者探讨在已有企业级AI工具的前提下，Claude在编码效率和质量上的差异与必要性。",
-      "url": "https://www.v2ex.com/t/1269135",
-      "link": "",
-      "metric": {
-        "comments": 32
-      },
-      "heat": 0.229,
-      "publishedAt": "2026-12-31T09:48:18.000Z"
+      "publishedAt": "2027-01-01T16:17:38.881Z"
     },
     {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
@@ -352,11 +352,28 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 1018,
-        "trend": 858
+        "likes": 1021,
+        "trend": 861
       },
-      "heat": 0.226,
+      "heat": 0.227,
       "publishedAt": "2026-12-28T07:14:29.000Z"
+    },
+    {
+      "id": "hn:51145835",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "titleZh": "Anthropic账号邮箱目前无法更改",
+      "why": "网友反映Claude账号绑定的邮箱无法修改，导致账号锁定后难以导出数据。",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "link": "",
+      "metric": {
+        "up": 261,
+        "comments": 170
+      },
+      "heat": 0.22,
+      "publishedAt": "2027-01-01T12:02:37.000Z"
     },
     {
       "id": "github:huggingface/speech-to-speech",
@@ -370,27 +387,10 @@
       "link": "",
       "metric": {
         "stars": 225,
-        "total": 14536
+        "total": 14551
       },
       "heat": 0.214,
-      "publishedAt": "2027-01-01T15:47:39.979Z"
-    },
-    {
-      "id": "hn:51145835",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "titleZh": "Anthropic账号邮箱目前无法更改",
-      "why": "网友反映Claude账号绑定的邮箱无法修改，导致账号锁定后难以导出数据。",
-      "url": "https://news.ycombinator.com/item?id=51145835",
-      "link": "",
-      "metric": {
-        "up": 232,
-        "comments": 153
-      },
-      "heat": 0.2,
-      "publishedAt": "2027-01-01T12:02:37.000Z"
+      "publishedAt": "2027-01-01T16:17:38.881Z"
     },
     {
       "id": "hf:paper:2612.51119",
@@ -438,9 +438,9 @@
       "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "metric": {
         "up": 204,
-        "comments": 159
+        "comments": 160
       },
-      "heat": 0.194,
+      "heat": 0.192,
       "publishedAt": "2026-12-31T22:05:10.000Z"
     },
     {
@@ -454,11 +454,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12767,
-        "trend": 610
+        "likes": 12768,
+        "trend": 609
       },
-      "heat": 0.161,
+      "heat": 0.16,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "github:t8y2/motty",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "t8y2/motty：SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "titleZh": "Motty：集成 AI 助手与 MCP 的全能原生桌面工具",
+      "why": "集成了 SSH、AI 助手及 MCP 协议，无需 Webview 即可通过原生应用高效操作。",
+      "url": "https://github.com/t8y2/motty",
+      "link": "",
+      "metric": {
+        "stars": 160,
+        "total": 6733
+      },
+      "heat": 0.152,
+      "publishedAt": "2027-01-01T16:17:38.881Z"
     },
     {
       "id": "hn:51140488",
@@ -474,25 +491,8 @@
         "up": 146,
         "comments": 133
       },
-      "heat": 0.153,
+      "heat": 0.151,
       "publishedAt": "2026-12-31T23:58:38.000Z"
-    },
-    {
-      "id": "github:t8y2/motty",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "t8y2/motty：SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-      "titleZh": "Motty：集成 AI 助手与 MCP 的全能原生桌面工具",
-      "why": "集成了 SSH、AI 助手及 MCP 协议，无需 Webview 即可通过原生应用高效操作。",
-      "url": "https://github.com/t8y2/motty",
-      "link": "",
-      "metric": {
-        "stars": 160,
-        "total": 6711
-      },
-      "heat": 0.152,
-      "publishedAt": "2027-01-01T15:47:39.979Z"
     },
     {
       "id": "hf:model:sand-ai/MAGI-2",
@@ -505,8 +505,8 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 712,
-        "trend": 565
+        "likes": 713,
+        "trend": 566
       },
       "heat": 0.149,
       "publishedAt": "2026-12-20T10:55:29.000Z"
@@ -540,10 +540,10 @@
       "link": "",
       "metric": {
         "stars": 153,
-        "total": 5544
+        "total": 5565
       },
       "heat": 0.145,
-      "publishedAt": "2027-01-01T15:47:39.979Z"
+      "publishedAt": "2027-01-01T16:17:38.881Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -557,9 +557,9 @@
       "link": "",
       "metric": {
         "likes": 1263,
-        "trend": 502
+        "trend": 498
       },
-      "heat": 0.132,
+      "heat": 0.131,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -573,25 +573,25 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 1047,
+        "likes": 1049,
         "trend": 497
       },
       "heat": 0.131,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
-      "id": "hf:paper:2612.48085",
+      "id": "hf:paper:2612.47935",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "paper",
-      "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
-      "titleZh": "WeaveWAM：融合人类与机器人数据构建通用世界动作模型",
-      "why": "该模型通过整合海量人类与机器人视频，提升了机器人对物理世界的理解与动作规划能力。",
-      "url": "https://huggingface.co/papers/2612.48085",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "titleZh": "Reflex-RUA：低成本高效的机器人控制智能体方案",
+      "why": "通过引入轻量化策略混合机制，解决大模型直接控制机器人效率低、成本高的问题。",
+      "url": "https://huggingface.co/papers/2612.47935",
       "link": "",
       "metric": {
         "up": 12,
-        "comments": 2
+        "comments": 1
       },
       "heat": 0.126,
       "publishedAt": "2026-12-29T19:00:00.000Z"
@@ -607,11 +607,28 @@
       "url": "https://news.ycombinator.com/item?id=51141318",
       "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
       "metric": {
-        "up": 182,
+        "up": 183,
         "comments": 45
       },
-      "heat": 0.101,
+      "heat": 0.1,
       "publishedAt": "2027-01-01T01:20:18.000Z"
+    },
+    {
+      "id": "hn:51135083",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "titleZh": "微软AI负责人：2027年AI智能将超越人类",
+      "why": "微软AI负责人对未来AI发展做出预测，认为其将成为超越人类的超智能。",
+      "url": "https://news.ycombinator.com/item?id=51135083",
+      "link": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+      "metric": {
+        "up": 76,
+        "comments": 86
+      },
+      "heat": 0.091,
+      "publishedAt": "2026-12-31T16:34:00.000Z"
     },
     {
       "id": "v2ex:1269036",
@@ -626,25 +643,8 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.093,
-      "publishedAt": "2026-12-31T04:50:27.000Z"
-    },
-    {
-      "id": "hn:51135083",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Microsoft's AI Chief: 15 predictions for 2027",
-      "titleZh": "微软AI负责人：2027年AI智能将超越人类",
-      "why": "微软AI负责人对未来AI发展做出预测，认为其将成为超越人类的超智能。",
-      "url": "https://news.ycombinator.com/item?id=51135083",
-      "link": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
-      "metric": {
-        "up": 76,
-        "comments": 85
-      },
       "heat": 0.091,
-      "publishedAt": "2026-12-31T16:34:00.000Z"
+      "publishedAt": "2026-12-31T04:50:27.000Z"
     },
     {
       "id": "hn:51140320",
@@ -660,7 +660,7 @@
         "up": 118,
         "comments": 36
       },
-      "heat": 0.071,
+      "heat": 0.07,
       "publishedAt": "2026-12-31T23:40:31.000Z"
     },
     {
@@ -677,7 +677,7 @@
         "up": 102,
         "comments": 36
       },
-      "heat": 0.065,
+      "heat": 0.064,
       "publishedAt": "2026-12-31T19:27:22.000Z"
     },
     {
@@ -693,7 +693,7 @@
       "metric": {
         "comments": 6
       },
-      "heat": 0.043,
+      "heat": 0.042,
       "publishedAt": "2026-12-31T16:11:39.000Z"
     }
   ],
