@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-01T05:18:03.349Z",
+  "updatedAt": "2027-01-01T05:47:44.106Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 28
+      "count": 29
     },
     "v2ex": {
       "ok": true,
@@ -30,7 +30,7 @@
       "url": "https://news.ycombinator.com/item?id=51133672",
       "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "metric": {
-        "up": 1364,
+        "up": 1367,
         "comments": 478
       },
       "heat": 1,
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1489,
-        "total": 363757
+        "total": 363778
       },
       "heat": 1,
-      "publishedAt": "2027-01-01T05:18:03.349Z"
+      "publishedAt": "2027-01-01T05:47:44.106Z"
     },
     {
       "id": "hf:paper:2612.48994",
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=51138528",
       "link": "https://spacexsi.com/news/grok-5",
       "metric": {
-        "up": 833,
-        "comments": 602
+        "up": 856,
+        "comments": 611
       },
-      "heat": 0.878,
+      "heat": 0.895,
       "publishedAt": "2026-12-31T20:43:39.000Z"
     },
     {
@@ -98,10 +98,10 @@
       "url": "https://news.ycombinator.com/item?id=51134890",
       "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "metric": {
-        "up": 771,
-        "comments": 596
+        "up": 789,
+        "comments": 598
       },
-      "heat": 0.846,
+      "heat": 0.854,
       "publishedAt": "2026-12-31T16:22:24.000Z"
     },
     {
@@ -116,10 +116,10 @@
       "link": "",
       "metric": {
         "stars": 1260,
-        "total": 16116
+        "total": 16134
       },
       "heat": 0.846,
-      "publishedAt": "2027-01-01T05:18:03.349Z"
+      "publishedAt": "2027-01-01T05:47:44.106Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -132,10 +132,10 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 3788,
-        "trend": 3107
+        "likes": 3796,
+        "trend": 3113
       },
-      "heat": 0.826,
+      "heat": 0.828,
       "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
@@ -150,10 +150,10 @@
       "link": "",
       "metric": {
         "stars": 1189,
-        "total": 227519
+        "total": 227538
       },
       "heat": 0.799,
-      "publishedAt": "2027-01-01T05:18:03.349Z"
+      "publishedAt": "2027-01-01T05:47:44.106Z"
     },
     {
       "id": "github:opendatalab/mineru",
@@ -167,10 +167,10 @@
       "link": "",
       "metric": {
         "stars": 968,
-        "total": 90714
+        "total": 90724
       },
       "heat": 0.65,
-      "publishedAt": "2027-01-01T05:18:03.349Z"
+      "publishedAt": "2027-01-01T05:47:44.106Z"
     },
     {
       "id": "v2ex:1269061",
@@ -183,9 +183,9 @@
       "url": "https://www.v2ex.com/t/1269061",
       "link": "",
       "metric": {
-        "comments": 54
+        "comments": 56
       },
-      "heat": 0.57,
+      "heat": 0.587,
       "publishedAt": "2026-12-31T06:22:34.000Z"
     },
     {
@@ -206,6 +206,23 @@
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
+      "id": "hn:51136885",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "titleZh": "River-1-Base：参数量达 2.66 万亿的开源权重模型",
+      "why": "River-1-Base 以超大规模参数量引发关注，成为社区讨论的热门开源模型。",
+      "url": "https://news.ycombinator.com/item?id=51136885",
+      "link": "https://river.ai/river-1-base",
+      "metric": {
+        "up": 735,
+        "comments": 178
+      },
+      "heat": 0.47,
+      "publishedAt": "2026-12-31T18:35:42.000Z"
+    },
+    {
       "id": "hf:paper:2612.48633",
       "src": "hf",
       "source": "Hugging Face",
@@ -223,23 +240,6 @@
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
-      "id": "hn:51136885",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "titleZh": "River-1-Base：参数量达 2.66 万亿的开源权重模型",
-      "why": "River-1-Base 以超大规模参数量引发关注，成为社区讨论的热门开源模型。",
-      "url": "https://news.ycombinator.com/item?id=51136885",
-      "link": "https://river.ai/river-1-base",
-      "metric": {
-        "up": 706,
-        "comments": 176
-      },
-      "heat": 0.456,
-      "publishedAt": "2026-12-31T18:35:42.000Z"
-    },
-    {
       "id": "v2ex:1269135",
       "src": "v2ex",
       "source": "V2EX",
@@ -250,9 +250,9 @@
       "url": "https://www.v2ex.com/t/1269135",
       "link": "",
       "metric": {
-        "comments": 28
+        "comments": 29
       },
-      "heat": 0.355,
+      "heat": 0.364,
       "publishedAt": "2026-12-31T09:48:18.000Z"
     },
     {
@@ -266,7 +266,7 @@
       "url": "https://news.ycombinator.com/item?id=51133791",
       "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
       "metric": {
-        "up": 256,
+        "up": 257,
         "comments": 264
       },
       "heat": 0.338,
@@ -283,10 +283,10 @@
       "url": "https://news.ycombinator.com/item?id=51138850",
       "link": "https://twitter.com/thdxr/status/2138493207973376212",
       "metric": {
-        "up": 375,
+        "up": 380,
         "comments": 150
       },
-      "heat": 0.291,
+      "heat": 0.293,
       "publishedAt": "2026-12-31T21:12:35.000Z"
     },
     {
@@ -317,10 +317,10 @@
       "url": "https://news.ycombinator.com/item?id=51132881",
       "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
       "metric": {
-        "up": 258,
+        "up": 260,
         "comments": 152
       },
-      "heat": 0.242,
+      "heat": 0.243,
       "publishedAt": "2026-12-31T14:04:36.000Z"
     },
     {
@@ -334,10 +334,10 @@
       "url": "https://news.ycombinator.com/item?id=51139409",
       "link": "",
       "metric": {
-        "up": 234,
-        "comments": 148
+        "up": 246,
+        "comments": 156
       },
-      "heat": 0.228,
+      "heat": 0.24,
       "publishedAt": "2026-12-31T22:05:00.000Z"
     },
     {
@@ -351,10 +351,10 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 972,
-        "trend": 814
+        "likes": 973,
+        "trend": 815
       },
-      "heat": 0.216,
+      "heat": 0.217,
       "publishedAt": "2026-12-28T07:14:29.000Z"
     },
     {
@@ -369,10 +369,10 @@
       "link": "",
       "metric": {
         "stars": 318,
-        "total": 9763
+        "total": 9784
       },
       "heat": 0.214,
-      "publishedAt": "2027-01-01T05:18:03.349Z"
+      "publishedAt": "2027-01-01T05:47:44.106Z"
     },
     {
       "id": "hf:paper:2612.47616",
@@ -402,10 +402,10 @@
       "url": "https://news.ycombinator.com/item?id=51131787",
       "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
       "metric": {
-        "up": 331,
-        "comments": 58
+        "up": 333,
+        "comments": 60
       },
-      "heat": 0.193,
+      "heat": 0.195,
       "publishedAt": "2026-12-31T12:15:39.000Z"
     },
     {
@@ -419,10 +419,10 @@
       "url": "https://news.ycombinator.com/item?id=51139415",
       "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "metric": {
-        "up": 157,
+        "up": 166,
         "comments": 117
       },
-      "heat": 0.169,
+      "heat": 0.172,
       "publishedAt": "2026-12-31T22:05:10.000Z"
     },
     {
@@ -453,8 +453,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12695,
-        "trend": 593
+        "likes": 12698,
+        "trend": 595
       },
       "heat": 0.158,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -494,23 +494,6 @@
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
-      "id": "hf:model:FermionResearch/Neutrino-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "FermionResearch/Neutrino-2（text-generation）",
-      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
-      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
-      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
-      "link": "",
-      "metric": {
-        "likes": 1249,
-        "trend": 550
-      },
-      "heat": 0.146,
-      "publishedAt": "2026-12-23T13:48:21.000Z"
-    },
-    {
       "id": "hf:model:sand-ai/MAGI-2",
       "src": "hf",
       "source": "Hugging Face",
@@ -528,6 +511,23 @@
       "publishedAt": "2026-12-20T10:55:29.000Z"
     },
     {
+      "id": "hf:model:FermionResearch/Neutrino-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "FermionResearch/Neutrino-2（text-generation）",
+      "titleZh": "文本生成模型 Neutrino-2 在 HF 走红",
+      "why": "作为 Hugging Face 热门生成式模型，因其性能表现获得大量社区关注与下载。",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "link": "",
+      "metric": {
+        "likes": 1249,
+        "trend": 545
+      },
+      "heat": 0.145,
+      "publishedAt": "2026-12-23T13:48:21.000Z"
+    },
+    {
       "id": "github:keygraphhq/shannon",
       "src": "github",
       "source": "GitHub 趋势",
@@ -539,10 +539,10 @@
       "link": "",
       "metric": {
         "stars": 207,
-        "total": 56080
+        "total": 56083
       },
       "heat": 0.139,
-      "publishedAt": "2027-01-01T05:18:03.349Z"
+      "publishedAt": "2027-01-01T05:47:44.106Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -555,10 +555,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 1021,
-        "trend": 501
+        "likes": 1022,
+        "trend": 502
       },
-      "heat": 0.133,
+      "heat": 0.134,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -588,10 +588,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2611,
-        "trend": 492
+        "likes": 2612,
+        "trend": 489
       },
-      "heat": 0.131,
+      "heat": 0.13,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -628,6 +628,22 @@
       "publishedAt": "2026-12-31T04:50:27.000Z"
     },
     {
+      "id": "v2ex:1269183",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
+      "titleZh": "ChatGPT与Claude被曝存在非预期的数据收集行为",
+      "why": "开发者发现编程助手在关闭分析选项后，仍会上传本地代码，引发社区对隐私安全的担忧。",
+      "url": "https://www.v2ex.com/t/1269183",
+      "link": "",
+      "metric": {
+        "comments": 5
+      },
+      "heat": 0.041,
+      "publishedAt": "2026-12-31T16:11:39.000Z"
+    },
+    {
       "id": "v2ex:1269230",
       "src": "v2ex",
       "source": "V2EX",
@@ -644,22 +660,6 @@
       "publishedAt": "2027-01-01T04:31:24.000Z"
     },
     {
-      "id": "v2ex:1269183",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
-      "titleZh": "ChatGPT与Claude被曝存在非预期的数据收集行为",
-      "why": "开发者发现编程助手在关闭分析选项后，仍会上传本地代码，引发社区对隐私安全的担忧。",
-      "url": "https://www.v2ex.com/t/1269183",
-      "link": "",
-      "metric": {
-        "comments": 4
-      },
-      "heat": 0.033,
-      "publishedAt": "2026-12-31T16:11:39.000Z"
-    },
-    {
       "id": "github:hatchet-dev/hatchet",
       "src": "github",
       "source": "GitHub 趋势",
@@ -671,10 +671,10 @@
       "link": "",
       "metric": {
         "stars": 35,
-        "total": 8821
+        "total": 8831
       },
       "heat": 0.024,
-      "publishedAt": "2027-01-01T05:18:03.349Z"
+      "publishedAt": "2027-01-01T05:47:44.106Z"
     },
     {
       "id": "v2ex:1269113",
