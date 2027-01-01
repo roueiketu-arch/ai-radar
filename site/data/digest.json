@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T08:18:08.457Z",
-  "rangeStart": "2026-12-25T08:18:03.049Z",
-  "rangeEnd": "2027-01-01T08:18:03.049Z",
-  "total": 7,
-  "intro": "本周 AI 领域动作频频，Google 发布了主打高效能的 Gemini 模型系列，Meta 开源了强力的音乐音源分离模型，同时安全性与隐私保护成为各方关注的焦点。",
+  "generatedAt": "2027-01-01T20:47:45.765Z",
+  "rangeStart": "2026-12-25T20:47:41.454Z",
+  "rangeEnd": "2027-01-01T20:47:41.454Z",
+  "total": 6,
+  "intro": "本期 AI 动态以模型发布与安全性管控为主，Google 发布两款新模型并加强安全防御，Meta 则开源了高性能音频分离模型，Anthropic 响应隐私关切优化产品功能。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,7 +15,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-29T15:00:00.000Z",
-      "why": "Google 发布的新模型大幅降低了输出成本，对高频调用开发者极具吸引力。"
+      "why": "Helium 模型大幅降低了 API 输出成本，是开发者构建高性能应用的新选择。"
     },
     {
       "id": "hn:51104011",
@@ -26,7 +26,7 @@
       "category": "statement",
       "importance": 4,
       "publishedAt": "2026-12-29T14:16:35.000Z",
-      "why": "下一代 Gemini 核心代码遭窃，或将影响未来模型的功能规划与安全性。"
+      "why": "Gemini 4 核心源代码外泄，警示大模型开发环境的供应链安全风险。"
     },
     {
       "id": "hn:51094636",
@@ -37,7 +37,7 @@
       "category": "model",
       "importance": 3,
       "publishedAt": "2026-12-28T21:28:47.000Z",
-      "why": "Meta 开源高质量音频模型，为多媒体创作与音乐分析提供了强大工具。"
+      "why": "Meta 开源领先的音乐音源分离模型，为音频处理与创作提供强大工具。"
     },
     {
       "id": "hn:51101985",
@@ -48,18 +48,18 @@
       "category": "feature",
       "importance": 3,
       "publishedAt": "2026-12-29T11:12:53.000Z",
-      "why": "Anthropic 响应隐私诉求移除后台扫描功能，提升了产品的合规性与口碑。"
+      "why": "Anthropic 移除设备扫描功能，表明 AI 服务对用户隐私保护的合规压力增加。"
     },
     {
-      "id": "openrouter:moonshotai/kimi-k3.2-flash",
-      "title": "Moonshot AI: Kimi K3.2 Flash 上架 OpenRouter",
-      "summary": "Kimi K3.2 Flash 作为 Moonshot AI 推出的首个 Flash 系列多模态推理模型现已上线 OpenRouter。该模型支持 104 万 tokens 上下文窗口，在处理高吞吐量与低延迟任务时具有成本效益。定价方面，输入价格为每百万 tokens 0.30 美元，输出价格为每百万 tokens 1.20 美元。",
-      "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
-      "vendor": "Moonshot",
-      "category": "model",
+      "id": "deepmind-blog:7ae5d5093d75",
+      "title": "Google 更新 Gemini 安全策略，禁止用于密码分析",
+      "summary": "Google 宣布更新其生成式 AI 禁止使用政策，明确禁止利用 Gemini 模型破坏广泛使用的密码体制。该措施针对最新的 Gemini Carbon 和 Neon 模型，旨在防止 AI 辅助密码破解带来的网络安全风险。官方表示已采取措施确保该防御机制不影响正常的网络防御、学术教育及科学研究需求，并将持续优化以减少误判。",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "vendor": "Google",
+      "category": "statement",
       "importance": 3,
-      "publishedAt": "2026-12-25T13:57:46.000Z",
-      "why": "Kimi 新模型上架 OpenRouter，凭借超长上下文和高性价比服务扩展了选择。"
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "why": "Google 对模型进行防破解合规升级，界定了 AI 安全边界及防御性应用规范。"
     }
   ]
 }
