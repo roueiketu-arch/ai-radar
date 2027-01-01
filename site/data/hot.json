@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-01T12:47:38.388Z",
+  "updatedAt": "2027-01-01T13:17:40.803Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 22
+      "count": 23
     },
     "v2ex": {
       "ok": true,
-      "count": 18
+      "count": 21
     },
     "github": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51138528",
       "link": "https://spacexsi.com/news/grok-5",
       "metric": {
-        "up": 1055,
-        "comments": 732
+        "up": 1069,
+        "comments": 743
       },
       "heat": 1,
       "publishedAt": "2026-12-31T20:43:39.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1052,
-        "total": 364133
+        "total": 364161
       },
       "heat": 1,
-      "publishedAt": "2027-01-01T12:47:38.388Z"
+      "publishedAt": "2027-01-01T13:17:40.803Z"
     },
     {
       "id": "hf:paper:2612.48994",
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=51133672",
       "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
       "metric": {
-        "up": 1422,
+        "up": 1423,
         "comments": 490
       },
-      "heat": 0.954,
+      "heat": 0.941,
       "publishedAt": "2026-12-31T15:01:25.000Z"
     },
     {
@@ -99,27 +99,10 @@
       "link": "",
       "metric": {
         "stars": 912,
-        "total": 227818
+        "total": 227840
       },
       "heat": 0.867,
-      "publishedAt": "2027-01-01T12:47:38.388Z"
-    },
-    {
-      "id": "hn:51134890",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Claude Sift Beacon Evidence",
-      "titleZh": "Claude Desktop 被指通过隐藏子域名泄露用户聊天标题",
-      "why": "用户发现 Claude 客户端会将聊天标题发送至第三方追踪器 Sift，引发隐私担忧。",
-      "url": "https://news.ycombinator.com/item?id=51134890",
-      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "metric": {
-        "up": 917,
-        "comments": 613
-      },
-      "heat": 0.851,
-      "publishedAt": "2026-12-31T16:22:24.000Z"
+      "publishedAt": "2027-01-01T13:17:40.803Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -132,11 +115,28 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 3936,
-        "trend": 3222
+        "likes": 3948,
+        "trend": 3232
       },
-      "heat": 0.848,
+      "heat": 0.851,
       "publishedAt": "2026-12-17T03:48:21.000Z"
+    },
+    {
+      "id": "hn:51134890",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Claude Sift Beacon Evidence",
+      "titleZh": "Claude Desktop 被指通过隐藏子域名泄露用户聊天标题",
+      "why": "用户发现 Claude 客户端会将聊天标题发送至第三方追踪器 Sift，引发隐私担忧。",
+      "url": "https://news.ycombinator.com/item?id=51134890",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "metric": {
+        "up": 920,
+        "comments": 613
+      },
+      "heat": 0.84,
+      "publishedAt": "2026-12-31T16:22:24.000Z"
     },
     {
       "id": "hf:paper:2612.48821",
@@ -149,10 +149,10 @@
       "url": "https://huggingface.co/papers/2612.48821",
       "link": "",
       "metric": {
-        "up": 56,
+        "up": 57,
         "comments": 2
       },
-      "heat": 0.589,
+      "heat": 0.6,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -166,8 +166,8 @@
       "url": "https://news.ycombinator.com/item?id=51136885",
       "link": "https://river.ai/river-1-base",
       "metric": {
-        "up": 908,
-        "comments": 227
+        "up": 919,
+        "comments": 232
       },
       "heat": 0.541,
       "publishedAt": "2026-12-31T18:35:42.000Z"
@@ -201,10 +201,10 @@
       "link": "",
       "metric": {
         "stars": 450,
-        "total": 56208
+        "total": 56216
       },
       "heat": 0.428,
-      "publishedAt": "2027-01-01T12:47:38.388Z"
+      "publishedAt": "2027-01-01T13:17:40.803Z"
     },
     {
       "id": "hn:51139409",
@@ -217,10 +217,10 @@
       "url": "https://news.ycombinator.com/item?id=51139409",
       "link": "",
       "metric": {
-        "up": 410,
-        "comments": 257
+        "up": 415,
+        "comments": 258
       },
-      "heat": 0.367,
+      "heat": 0.364,
       "publishedAt": "2026-12-31T22:05:00.000Z"
     },
     {
@@ -235,10 +235,27 @@
       "link": "",
       "metric": {
         "stars": 374,
-        "total": 56158
+        "total": 56191
       },
       "heat": 0.356,
-      "publishedAt": "2027-01-01T12:47:38.388Z"
+      "publishedAt": "2027-01-01T13:17:40.803Z"
+    },
+    {
+      "id": "hn:51143884",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "titleZh": "Codex Desktop 被指在用户禁用分析后仍发送 Git Diff 数据",
+      "why": "用户发现即使关闭分析选项，该工具仍会向后台上传代码变更数据，引发隐私质疑。",
+      "url": "https://news.ycombinator.com/item?id=51143884",
+      "link": "https://github.com/openai/codex/issues/71902",
+      "metric": {
+        "up": 590,
+        "comments": 136
+      },
+      "heat": 0.337,
+      "publishedAt": "2027-01-01T07:21:10.000Z"
     },
     {
       "id": "github:unslothai/unsloth",
@@ -252,27 +269,10 @@
       "link": "",
       "metric": {
         "stars": 336,
-        "total": 86362
+        "total": 86370
       },
       "heat": 0.319,
-      "publishedAt": "2027-01-01T12:47:38.388Z"
-    },
-    {
-      "id": "hn:51143884",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "titleZh": "Codex Desktop 被指在用户禁用分析后仍发送 Git Diff 数据",
-      "why": "用户发现即使关闭分析选项，该工具仍会向后台上传代码变更数据，引发隐私质疑。",
-      "url": "https://news.ycombinator.com/item?id=51143884",
-      "link": "https://github.com/openai/codex/issues/71902",
-      "metric": {
-        "up": 532,
-        "comments": 131
-      },
-      "heat": 0.315,
-      "publishedAt": "2027-01-01T07:21:10.000Z"
+      "publishedAt": "2027-01-01T13:17:40.803Z"
     },
     {
       "id": "hn:51133791",
@@ -288,7 +288,7 @@
         "up": 262,
         "comments": 266
       },
-      "heat": 0.315,
+      "heat": 0.311,
       "publishedAt": "2026-12-31T15:09:24.000Z"
     },
     {
@@ -303,10 +303,10 @@
       "link": "",
       "metric": {
         "stars": 313,
-        "total": 8916
+        "total": 8929
       },
       "heat": 0.298,
-      "publishedAt": "2027-01-01T12:47:38.388Z"
+      "publishedAt": "2027-01-01T13:17:40.803Z"
     },
     {
       "id": "hn:51138850",
@@ -319,10 +319,10 @@
       "url": "https://news.ycombinator.com/item?id=51138850",
       "link": "https://twitter.com/thdxr/status/2138493207973376212",
       "metric": {
-        "up": 397,
+        "up": 398,
         "comments": 158
       },
-      "heat": 0.283,
+      "heat": 0.279,
       "publishedAt": "2026-12-31T21:12:35.000Z"
     },
     {
@@ -370,10 +370,10 @@
       "link": "",
       "metric": {
         "stars": 271,
-        "total": 6599
+        "total": 6610
       },
       "heat": 0.258,
-      "publishedAt": "2027-01-01T12:47:38.388Z"
+      "publishedAt": "2027-01-01T13:17:40.803Z"
     },
     {
       "id": "hf:paper:2612.51192",
@@ -404,10 +404,10 @@
       "link": "",
       "metric": {
         "stars": 258,
-        "total": 14463
+        "total": 14473
       },
       "heat": 0.245,
-      "publishedAt": "2027-01-01T12:47:38.388Z"
+      "publishedAt": "2027-01-01T13:17:40.803Z"
     },
     {
       "id": "hn:51132881",
@@ -420,11 +420,27 @@
       "url": "https://news.ycombinator.com/item?id=51132881",
       "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
       "metric": {
-        "up": 271,
+        "up": 272,
         "comments": 155
       },
-      "heat": 0.231,
+      "heat": 0.228,
       "publishedAt": "2026-12-31T14:04:36.000Z"
+    },
+    {
+      "id": "v2ex:1269207",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "有没有觉得各个大厂的 personal agent 有点像在蒸馏",
+      "titleZh": "大厂的 Personal Agent 是在“蒸馏”用户吗？",
+      "why": "讨论 AI 代理通过收集用户习惯数据，从而将用户行为模型化的问题。",
+      "url": "https://www.v2ex.com/t/1269207",
+      "link": "",
+      "metric": {
+        "comments": 12
+      },
+      "heat": 0.221,
+      "publishedAt": "2027-01-01T01:59:22.000Z"
     },
     {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
@@ -437,10 +453,10 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 997,
-        "trend": 837
+        "likes": 998,
+        "trend": 838
       },
-      "heat": 0.22,
+      "heat": 0.221,
       "publishedAt": "2026-12-28T07:14:29.000Z"
     },
     {
@@ -472,7 +488,7 @@
       "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "metric": {
         "up": 204,
-        "comments": 145
+        "comments": 149
       },
       "heat": 0.196,
       "publishedAt": "2026-12-31T22:05:10.000Z"
@@ -505,7 +521,7 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12747,
+        "likes": 12749,
         "trend": 607
       },
       "heat": 0.16,
@@ -522,10 +538,10 @@
       "url": "https://news.ycombinator.com/item?id=51140488",
       "link": "",
       "metric": {
-        "up": 139,
+        "up": 142,
         "comments": 129
       },
-      "heat": 0.158,
+      "heat": 0.157,
       "publishedAt": "2026-12-31T23:58:38.000Z"
     },
     {
@@ -574,10 +590,10 @@
       "link": "",
       "metric": {
         "stars": 153,
-        "total": 5435
+        "total": 5466
       },
       "heat": 0.145,
-      "publishedAt": "2027-01-01T12:47:38.388Z"
+      "publishedAt": "2027-01-01T13:17:40.803Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -591,9 +607,9 @@
       "link": "",
       "metric": {
         "likes": 1261,
-        "trend": 520
+        "trend": 516
       },
-      "heat": 0.137,
+      "heat": 0.136,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -607,7 +623,7 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 1035,
+        "likes": 1037,
         "trend": 496
       },
       "heat": 0.131,
@@ -625,27 +641,10 @@
       "link": "",
       "metric": {
         "likes": 2622,
-        "trend": 468
+        "trend": 467
       },
       "heat": 0.123,
       "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
-      "id": "hn:51132311",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Kimi 3.2 Flash (332B)",
-      "titleZh": "Kimi 3.2 Flash (332B) 模型发布",
-      "why": "社区关注该新模型发布后的性能表现与技术架构。",
-      "url": "https://news.ycombinator.com/item?id=51132311",
-      "link": "https://twitter.com/casper_hansen_/status/2138353458055131327",
-      "metric": {
-        "up": 144,
-        "comments": 63
-      },
-      "heat": 0.107,
-      "publishedAt": "2026-12-31T13:13:51.000Z"
     },
     {
       "id": "v2ex:1269036",
@@ -674,28 +673,27 @@
       "url": "https://news.ycombinator.com/item?id=51141318",
       "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
       "metric": {
-        "up": 178,
-        "comments": 43
+        "up": 179,
+        "comments": 44
       },
       "heat": 0.105,
       "publishedAt": "2027-01-01T01:20:18.000Z"
     },
     {
-      "id": "hn:51135083",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1269230",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Microsoft's AI Chief: 15 predictions for 2027",
-      "titleZh": "微软AI负责人：2027年AI智能将超越人类",
-      "why": "微软AI负责人对未来AI发展做出预测，认为其将成为超越人类的超智能。",
-      "url": "https://news.ycombinator.com/item?id=51135083",
-      "link": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+      "title": "这次重置后额度拉了，掉的飞快",
+      "titleZh": "用户反馈Claude额度重置后消耗过快",
+      "why": "网友吐槽模型额度缩水严重，高频对话下消耗速度超出预期。",
+      "url": "https://www.v2ex.com/t/1269230",
+      "link": "",
       "metric": {
-        "up": 75,
-        "comments": 83
+        "comments": 12
       },
-      "heat": 0.096,
-      "publishedAt": "2026-12-31T16:34:00.000Z"
+      "heat": 0.098,
+      "publishedAt": "2027-01-01T04:31:24.000Z"
     }
   ],
   "homeCount": 5
