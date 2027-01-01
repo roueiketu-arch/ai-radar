@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-01T17:17:58.054Z",
+  "updatedAt": "2027-01-01T17:47:39.781Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 20
+      "count": 21
     },
     "v2ex": {
       "ok": true,
@@ -30,8 +30,8 @@
       "url": "https://news.ycombinator.com/item?id=51138528",
       "link": "https://spacexsi.com/news/grok-5",
       "metric": {
-        "up": 1170,
-        "comments": 814
+        "up": 1174,
+        "comments": 821
       },
       "heat": 1,
       "publishedAt": "2026-12-31T20:43:39.000Z"
@@ -48,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1052,
-        "total": 364409
+        "total": 364437
       },
       "heat": 1,
-      "publishedAt": "2027-01-01T17:17:58.054Z"
+      "publishedAt": "2027-01-01T17:47:39.781Z"
     },
     {
       "id": "hf:paper:2612.48994",
@@ -64,28 +64,11 @@
       "url": "https://huggingface.co/papers/2612.48994",
       "link": "",
       "metric": {
-        "up": 95,
+        "up": 96,
         "comments": 2
       },
       "heat": 1,
       "publishedAt": "2026-12-29T19:00:00.000Z"
-    },
-    {
-      "id": "hf:model:TelegramMessenger/TinyASR",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "TelegramMessenger/TinyASR（automatic-speech-recognition）",
-      "titleZh": "Telegram开源轻量级语音识别模型TinyASR",
-      "why": "Telegram发布的轻量化自动语音识别模型，在Hugging Face上获得社区关注。",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-      "link": "",
-      "metric": {
-        "likes": 4049,
-        "trend": 3316
-      },
-      "heat": 0.873,
-      "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
       "id": "github:firecrawl/firecrawl",
@@ -99,10 +82,27 @@
       "link": "",
       "metric": {
         "stars": 912,
-        "total": 228046
+        "total": 228073
       },
       "heat": 0.867,
-      "publishedAt": "2027-01-01T17:17:58.054Z"
+      "publishedAt": "2027-01-01T17:47:39.781Z"
+    },
+    {
+      "id": "hf:model:TelegramMessenger/TinyASR",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "TelegramMessenger/TinyASR（automatic-speech-recognition）",
+      "titleZh": "Telegram开源轻量级语音识别模型TinyASR",
+      "why": "Telegram发布的轻量化自动语音识别模型，在Hugging Face上获得社区关注。",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "link": "",
+      "metric": {
+        "likes": 4064,
+        "trend": 3325
+      },
+      "heat": 0.866,
+      "publishedAt": "2026-12-17T03:48:21.000Z"
     },
     {
       "id": "hf:paper:2612.48821",
@@ -118,7 +118,7 @@
         "up": 60,
         "comments": 2
       },
-      "heat": 0.632,
+      "heat": 0.625,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -132,28 +132,11 @@
       "url": "https://news.ycombinator.com/item?id=51136885",
       "link": "https://river.ai/river-1-base",
       "metric": {
-        "up": 999,
-        "comments": 252
+        "up": 1011,
+        "comments": 255
       },
-      "heat": 0.537,
+      "heat": 0.54,
       "publishedAt": "2026-12-31T18:35:42.000Z"
-    },
-    {
-      "id": "hn:51143884",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "titleZh": "Codex Desktop 被指在用户禁用分析后仍发送 Git Diff 数据",
-      "why": "用户发现即使关闭分析选项，该工具仍会向后台上传代码变更数据，引发隐私质疑。",
-      "url": "https://news.ycombinator.com/item?id=51143884",
-      "link": "https://github.com/openai/codex/issues/71902",
-      "metric": {
-        "up": 934,
-        "comments": 236
-      },
-      "heat": 0.503,
-      "publishedAt": "2027-01-01T07:21:10.000Z"
     },
     {
       "id": "hf:paper:2612.48633",
@@ -169,7 +152,7 @@
         "up": 46,
         "comments": 4
       },
-      "heat": 0.484,
+      "heat": 0.479,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -184,10 +167,10 @@
       "link": "",
       "metric": {
         "stars": 450,
-        "total": 56290
+        "total": 56304
       },
       "heat": 0.428,
-      "publishedAt": "2027-01-01T17:17:58.054Z"
+      "publishedAt": "2027-01-01T17:47:39.781Z"
     },
     {
       "id": "hn:51139409",
@@ -200,10 +183,10 @@
       "url": "https://news.ycombinator.com/item?id=51139409",
       "link": "",
       "metric": {
-        "up": 504,
-        "comments": 313
+        "up": 507,
+        "comments": 318
       },
-      "heat": 0.404,
+      "heat": 0.406,
       "publishedAt": "2026-12-31T22:05:00.000Z"
     },
     {
@@ -218,10 +201,27 @@
       "link": "",
       "metric": {
         "stars": 374,
-        "total": 56374
+        "total": 56397
       },
       "heat": 0.356,
-      "publishedAt": "2027-01-01T17:17:58.054Z"
+      "publishedAt": "2027-01-01T17:47:39.781Z"
+    },
+    {
+      "id": "hn:51143884",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "titleZh": "Codex Desktop 被指在用户禁用分析后仍发送 Git Diff 数据",
+      "why": "用户发现即使关闭分析选项，该工具仍会向后台上传代码变更数据，引发隐私质疑。",
+      "url": "https://news.ycombinator.com/item?id=51143884",
+      "link": "https://github.com/openai/codex/issues/71902",
+      "metric": {
+        "up": 955,
+        "comments": 2
+      },
+      "heat": 0.341,
+      "publishedAt": "2027-01-01T07:21:10.000Z"
     },
     {
       "id": "github:hatchet-dev/hatchet",
@@ -235,10 +235,10 @@
       "link": "",
       "metric": {
         "stars": 313,
-        "total": 9017
+        "total": 9024
       },
       "heat": 0.298,
-      "publishedAt": "2027-01-01T17:17:58.054Z"
+      "publishedAt": "2027-01-01T17:47:39.781Z"
     },
     {
       "id": "hf:paper:2612.48479",
@@ -254,8 +254,25 @@
         "up": 27,
         "comments": 2
       },
-      "heat": 0.284,
+      "heat": 0.281,
       "publishedAt": "2026-12-29T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51145835",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "titleZh": "Anthropic账号邮箱目前无法更改",
+      "why": "网友反映Claude账号绑定的邮箱无法修改，导致账号锁定后难以导出数据。",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "link": "",
+      "metric": {
+        "up": 345,
+        "comments": 220
+      },
+      "heat": 0.279,
+      "publishedAt": "2027-01-01T12:02:37.000Z"
     },
     {
       "id": "hf:paper:2612.51192",
@@ -271,7 +288,7 @@
         "up": 25,
         "comments": 1
       },
-      "heat": 0.263,
+      "heat": 0.26,
       "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
@@ -288,25 +305,42 @@
         "up": 404,
         "comments": 161
       },
-      "heat": 0.259,
+      "heat": 0.258,
       "publishedAt": "2026-12-31T21:12:35.000Z"
     },
     {
-      "id": "hn:51145835",
+      "id": "hn:51147543",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "titleZh": "Anthropic账号邮箱目前无法更改",
-      "why": "网友反映Claude账号绑定的邮箱无法修改，导致账号锁定后难以导出数据。",
-      "url": "https://news.ycombinator.com/item?id=51145835",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "titleZh": "硅谷对AI的狂热被指像宗教信仰",
+      "why": "网友探讨硅谷科技圈对AI技术产生的过度崇拜与非理性预期。",
+      "url": "https://news.ycombinator.com/item?id=51147543",
+      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "metric": {
+        "up": 274,
+        "comments": 189
+      },
+      "heat": 0.232,
+      "publishedAt": "2027-01-01T15:04:49.000Z"
+    },
+    {
+      "id": "github:unslothai/unsloth",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "unslothai/unsloth：Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "titleZh": "Unsloth：本地高效微调与运行大模型的利器",
+      "why": "支持本地训练多种热门大模型，因其极高的微调效率在开源社区备受关注。",
+      "url": "https://github.com/unslothai/unsloth",
       "link": "",
       "metric": {
-        "up": 312,
-        "comments": 203
+        "stars": 244,
+        "total": 86467
       },
-      "heat": 0.257,
-      "publishedAt": "2027-01-01T12:02:37.000Z"
+      "heat": 0.232,
+      "publishedAt": "2027-01-01T17:47:39.781Z"
     },
     {
       "id": "v2ex:1269135",
@@ -321,25 +355,8 @@
       "metric": {
         "comments": 34
       },
-      "heat": 0.234,
+      "heat": 0.23,
       "publishedAt": "2026-12-31T09:48:18.000Z"
-    },
-    {
-      "id": "github:unslothai/unsloth",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "unslothai/unsloth：Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "titleZh": "Unsloth：本地高效微调与运行大模型的利器",
-      "why": "支持本地训练多种热门大模型，因其极高的微调效率在开源社区备受关注。",
-      "url": "https://github.com/unslothai/unsloth",
-      "link": "",
-      "metric": {
-        "stars": 244,
-        "total": 86456
-      },
-      "heat": 0.232,
-      "publishedAt": "2027-01-01T17:17:58.054Z"
     },
     {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
@@ -352,10 +369,10 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 1027,
-        "trend": 867
+        "likes": 1032,
+        "trend": 871
       },
-      "heat": 0.228,
+      "heat": 0.227,
       "publishedAt": "2026-12-28T07:14:29.000Z"
     },
     {
@@ -370,10 +387,10 @@
       "link": "",
       "metric": {
         "stars": 225,
-        "total": 14584
+        "total": 14599
       },
       "heat": 0.214,
-      "publishedAt": "2027-01-01T17:17:58.054Z"
+      "publishedAt": "2027-01-01T17:47:39.781Z"
     },
     {
       "id": "hf:paper:2612.51119",
@@ -389,7 +406,7 @@
         "up": 19,
         "comments": 2
       },
-      "heat": 0.2,
+      "heat": 0.198,
       "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
@@ -406,7 +423,7 @@
         "up": 19,
         "comments": 3
       },
-      "heat": 0.2,
+      "heat": 0.198,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -421,27 +438,10 @@
       "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "metric": {
         "up": 206,
-        "comments": 167
+        "comments": 168
       },
-      "heat": 0.193,
+      "heat": 0.192,
       "publishedAt": "2026-12-31T22:05:10.000Z"
-    },
-    {
-      "id": "hn:51147543",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
-      "titleZh": "硅谷对AI的狂热被指像宗教信仰",
-      "why": "网友探讨硅谷科技圈对AI技术产生的过度崇拜与非理性预期。",
-      "url": "https://news.ycombinator.com/item?id=51147543",
-      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-      "metric": {
-        "up": 229,
-        "comments": 137
-      },
-      "heat": 0.18,
-      "publishedAt": "2027-01-01T15:04:49.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -454,11 +454,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12777,
+        "likes": 12779,
         "trend": 609
       },
-      "heat": 0.16,
+      "heat": 0.159,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hn:51140488",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "titleZh": "Anthropic近期决策引争议，引发用户对公司走向的讨论",
+      "why": "用户对Anthropic员工争议言论及公司近期一系列决策表示担忧和不满。",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "link": "",
+      "metric": {
+        "up": 149,
+        "comments": 139
+      },
+      "heat": 0.152,
+      "publishedAt": "2026-12-31T23:58:38.000Z"
     },
     {
       "id": "github:t8y2/motty",
@@ -472,27 +489,10 @@
       "link": "",
       "metric": {
         "stars": 160,
-        "total": 6769
+        "total": 6786
       },
       "heat": 0.152,
-      "publishedAt": "2027-01-01T17:17:58.054Z"
-    },
-    {
-      "id": "hn:51140488",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-      "titleZh": "Anthropic近期决策引争议，引发用户对公司走向的讨论",
-      "why": "用户对Anthropic员工争议言论及公司近期一系列决策表示担忧和不满。",
-      "url": "https://news.ycombinator.com/item?id=51140488",
-      "link": "",
-      "metric": {
-        "up": 147,
-        "comments": 137
-      },
-      "heat": 0.15,
-      "publishedAt": "2026-12-31T23:58:38.000Z"
+      "publishedAt": "2027-01-01T17:47:39.781Z"
     },
     {
       "id": "hf:model:sand-ai/MAGI-2",
@@ -505,10 +505,10 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 713,
-        "trend": 566
+        "likes": 716,
+        "trend": 569
       },
-      "heat": 0.149,
+      "heat": 0.148,
       "publishedAt": "2026-12-20T10:55:29.000Z"
     },
     {
@@ -525,7 +525,7 @@
         "up": 14,
         "comments": 2
       },
-      "heat": 0.147,
+      "heat": 0.146,
       "publishedAt": "2026-12-29T19:00:00.000Z"
     },
     {
@@ -540,10 +540,10 @@
       "link": "",
       "metric": {
         "stars": 153,
-        "total": 5600
+        "total": 5621
       },
       "heat": 0.145,
-      "publishedAt": "2027-01-01T17:17:58.054Z"
+      "publishedAt": "2027-01-01T17:47:39.781Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -556,10 +556,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 1051,
+        "likes": 1052,
         "trend": 496
       },
-      "heat": 0.131,
+      "heat": 0.129,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -574,9 +574,9 @@
       "link": "",
       "metric": {
         "likes": 1265,
-        "trend": 489
+        "trend": 488
       },
-      "heat": 0.129,
+      "heat": 0.127,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -593,8 +593,25 @@
         "up": 12,
         "comments": 1
       },
-      "heat": 0.126,
+      "heat": 0.125,
       "publishedAt": "2026-12-29T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51147905",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The frustrations of Show HN in the AI age",
+      "titleZh": "AI时代下Show HN社区的困境",
+      "why": "讨论AI驱动的内容泛滥导致社区分享和反馈机制面临的挑战。",
+      "url": "https://news.ycombinator.com/item?id=51147905",
+      "link": "https://timjansen.id/p/feed/post/21",
+      "metric": {
+        "up": 142,
+        "comments": 96
+      },
+      "heat": 0.119,
+      "publishedAt": "2027-01-01T15:42:20.000Z"
     },
     {
       "id": "hn:51141318",
@@ -607,10 +624,10 @@
       "url": "https://news.ycombinator.com/item?id=51141318",
       "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
       "metric": {
-        "up": 185,
-        "comments": 45
+        "up": 186,
+        "comments": 46
       },
-      "heat": 0.098,
+      "heat": 0.099,
       "publishedAt": "2027-01-01T01:20:18.000Z"
     },
     {
@@ -626,25 +643,8 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.09,
-      "publishedAt": "2026-12-31T04:50:27.000Z"
-    },
-    {
-      "id": "hn:51147905",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "The frustrations of Show HN in the AI age",
-      "titleZh": "AI时代下Show HN社区的困境",
-      "why": "讨论AI驱动的内容泛滥导致社区分享和反馈机制面临的挑战。",
-      "url": "https://news.ycombinator.com/item?id=51147905",
-      "link": "https://timjansen.id/p/feed/post/21",
-      "metric": {
-        "up": 117,
-        "comments": 65
-      },
       "heat": 0.088,
-      "publishedAt": "2027-01-01T15:42:20.000Z"
+      "publishedAt": "2026-12-31T04:50:27.000Z"
     },
     {
       "id": "hn:51140320",
