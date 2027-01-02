@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-02T02:18:00.457Z",
+  "updatedAt": "2027-01-02T02:47:49.257Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 16
+      "count": 15
     },
     "v2ex": {
       "ok": true,
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 1051,
-        "total": 364917
+        "total": 364948
       },
       "heat": 1,
-      "publishedAt": "2027-01-02T02:18:00.457Z"
+      "publishedAt": "2027-01-02T02:47:49.257Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -47,8 +47,8 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 4246,
-        "trend": 3454
+        "likes": 4255,
+        "trend": 3462
       },
       "heat": 1,
       "publishedAt": "2026-12-17T03:48:21.000Z"
@@ -65,10 +65,10 @@
       "link": "",
       "metric": {
         "stars": 909,
-        "total": 228405
+        "total": 228423
       },
       "heat": 0.865,
-      "publishedAt": "2027-01-02T02:18:00.457Z"
+      "publishedAt": "2027-01-02T02:47:49.257Z"
     },
     {
       "id": "hn:51147543",
@@ -81,11 +81,28 @@
       "url": "https://news.ycombinator.com/item?id=51147543",
       "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "metric": {
-        "up": 434,
+        "up": 436,
         "comments": 387
       },
-      "heat": 0.548,
+      "heat": 0.54,
       "publishedAt": "2027-01-01T15:04:49.000Z"
+    },
+    {
+      "id": "hn:51145835",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "titleZh": "Anthropic账号邮箱目前无法更改",
+      "why": "网友反映Claude账号绑定的邮箱无法修改，导致账号锁定后难以导出数据。",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "link": "",
+      "metric": {
+        "up": 419,
+        "comments": 279
+      },
+      "heat": 0.436,
+      "publishedAt": "2027-01-01T12:02:37.000Z"
     },
     {
       "id": "hn:51143884",
@@ -101,25 +118,8 @@
         "up": 972,
         "comments": 2
       },
-      "heat": 0.443,
+      "heat": 0.436,
       "publishedAt": "2027-01-01T07:21:10.000Z"
-    },
-    {
-      "id": "hn:51145835",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "titleZh": "Anthropic账号邮箱目前无法更改",
-      "why": "网友反映Claude账号绑定的邮箱无法修改，导致账号锁定后难以导出数据。",
-      "url": "https://news.ycombinator.com/item?id=51145835",
-      "link": "",
-      "metric": {
-        "up": 418,
-        "comments": 277
-      },
-      "heat": 0.441,
-      "publishedAt": "2027-01-01T12:02:37.000Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 444,
-        "total": 56501
+        "total": 56507
       },
       "heat": 0.422,
-      "publishedAt": "2027-01-02T02:18:00.457Z"
+      "publishedAt": "2027-01-02T02:47:49.257Z"
     },
     {
       "id": "hf:paper:2612.51192",
@@ -152,8 +152,25 @@
         "up": 36,
         "comments": 3
       },
-      "heat": 0.417,
+      "heat": 0.416,
       "publishedAt": "2026-12-30T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51147014",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "titleZh": "如何避免被单一AI厂商深度绑定？",
+      "why": "开发者讨论如何通过多元化工具栈降低对特定AI厂商的依赖风险。",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "link": "",
+      "metric": {
+        "up": 305,
+        "comments": 277
+      },
+      "heat": 0.383,
+      "publishedAt": "2027-01-01T14:12:19.000Z"
     },
     {
       "id": "github:davidhdev/react-bits",
@@ -167,27 +184,10 @@
       "link": "",
       "metric": {
         "stars": 397,
-        "total": 56759
+        "total": 56774
       },
       "heat": 0.378,
-      "publishedAt": "2027-01-02T02:18:00.457Z"
-    },
-    {
-      "id": "hn:51147014",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "titleZh": "如何避免被单一AI厂商深度绑定？",
-      "why": "开发者讨论如何通过多元化工具栈降低对特定AI厂商的依赖风险。",
-      "url": "https://news.ycombinator.com/item?id=51147014",
-      "link": "",
-      "metric": {
-        "up": 285,
-        "comments": 259
-      },
-      "heat": 0.365,
-      "publishedAt": "2027-01-01T14:12:19.000Z"
+      "publishedAt": "2027-01-02T02:47:49.257Z"
     },
     {
       "id": "hn:51147905",
@@ -200,10 +200,10 @@
       "url": "https://news.ycombinator.com/item?id=51147905",
       "link": "https://timjansen.id/p/feed/post/21",
       "metric": {
-        "up": 298,
-        "comments": 189
+        "up": 304,
+        "comments": 191
       },
-      "heat": 0.307,
+      "heat": 0.306,
       "publishedAt": "2027-01-01T15:42:20.000Z"
     },
     {
@@ -218,10 +218,10 @@
       "link": "",
       "metric": {
         "stars": 309,
-        "total": 9162
+        "total": 9167
       },
       "heat": 0.294,
-      "publishedAt": "2027-01-02T02:18:00.457Z"
+      "publishedAt": "2027-01-02T02:47:49.257Z"
     },
     {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
@@ -234,8 +234,8 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 1096,
-        "trend": 903
+        "likes": 1099,
+        "trend": 905
       },
       "heat": 0.261,
       "publishedAt": "2026-12-28T07:14:29.000Z"
@@ -254,7 +254,7 @@
         "up": 20,
         "comments": 2
       },
-      "heat": 0.232,
+      "heat": 0.231,
       "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
@@ -268,10 +268,10 @@
       "url": "https://news.ycombinator.com/item?id=51148557",
       "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "metric": {
-        "up": 263,
+        "up": 266,
         "comments": 95
       },
-      "heat": 0.206,
+      "heat": 0.203,
       "publishedAt": "2027-01-01T16:38:30.000Z"
     },
     {
@@ -287,7 +287,7 @@
       "metric": {
         "comments": 34
       },
-      "heat": 0.2,
+      "heat": 0.198,
       "publishedAt": "2026-12-31T09:48:18.000Z"
     },
     {
@@ -302,10 +302,10 @@
       "link": "",
       "metric": {
         "stars": 200,
-        "total": 86627
+        "total": 86631
       },
       "heat": 0.19,
-      "publishedAt": "2027-01-02T02:18:00.457Z"
+      "publishedAt": "2027-01-02T02:47:49.257Z"
     },
     {
       "id": "github:huggingface/speech-to-speech",
@@ -319,10 +319,27 @@
       "link": "",
       "metric": {
         "stars": 195,
-        "total": 14783
+        "total": 14789
       },
       "heat": 0.186,
-      "publishedAt": "2027-01-02T02:18:00.457Z"
+      "publishedAt": "2027-01-02T02:47:49.257Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "阿里发布Qwen4-35B-A3B模型",
+      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 12867,
+        "trend": 625
+      },
+      "heat": 0.181,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "v2ex:1269258",
@@ -337,25 +354,8 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.182,
-      "publishedAt": "2027-01-01T07:07:46.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "阿里发布Qwen4-35B-A3B模型",
-      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 12861,
-        "trend": 623
-      },
       "heat": 0.18,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
+      "publishedAt": "2027-01-01T07:07:46.000Z"
     },
     {
       "id": "hf:model:sand-ai/MAGI-2",
@@ -368,8 +368,8 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 760,
-        "trend": 585
+        "likes": 762,
+        "trend": 586
       },
       "heat": 0.169,
       "publishedAt": "2026-12-20T10:55:29.000Z"
@@ -386,10 +386,10 @@
       "link": "",
       "metric": {
         "stars": 177,
-        "total": 5935
+        "total": 5938
       },
       "heat": 0.168,
-      "publishedAt": "2027-01-02T02:18:00.457Z"
+      "publishedAt": "2027-01-02T02:47:49.257Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -402,10 +402,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 1106,
-        "trend": 499
+        "likes": 1108,
+        "trend": 501
       },
-      "heat": 0.144,
+      "heat": 0.145,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -454,10 +454,10 @@
       "link": "",
       "metric": {
         "stars": 124,
-        "total": 6955
+        "total": 6971
       },
       "heat": 0.118,
-      "publishedAt": "2027-01-02T02:18:00.457Z"
+      "publishedAt": "2027-01-02T02:47:49.257Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -470,8 +470,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 18476,
-        "trend": 404
+        "likes": 18477,
+        "trend": 405
       },
       "heat": 0.117,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -539,9 +539,9 @@
       "link": "",
       "metric": {
         "likes": 1501,
-        "trend": 355
+        "trend": 353
       },
-      "heat": 0.103,
+      "heat": 0.102,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -555,10 +555,10 @@
       "url": "https://news.ycombinator.com/item?id=51152038",
       "link": "https://arxiv.org/abs/2612.49265",
       "metric": {
-        "up": 151,
-        "comments": 29
+        "up": 155,
+        "comments": 30
       },
-      "heat": 0.095,
+      "heat": 0.096,
       "publishedAt": "2027-01-01T20:54:03.000Z"
     },
     {
@@ -572,9 +572,9 @@
       "url": "https://www.v2ex.com/t/1269036",
       "link": "",
       "metric": {
-        "comments": 13
+        "comments": 14
       },
-      "heat": 0.076,
+      "heat": 0.081,
       "publishedAt": "2026-12-31T04:50:27.000Z"
     },
     {
@@ -588,7 +588,7 @@
       "url": "https://news.ycombinator.com/item?id=51147777",
       "link": "https://github.com/dimentary/dino-mp4",
       "metric": {
-        "up": 83,
+        "up": 84,
         "comments": 6
       },
       "heat": 0.043,
@@ -606,10 +606,10 @@
       "link": "",
       "metric": {
         "stars": 45,
-        "total": 42502
+        "total": 42507
       },
       "heat": 0.043,
-      "publishedAt": "2027-01-02T02:18:00.457Z"
+      "publishedAt": "2027-01-02T02:47:49.257Z"
     },
     {
       "id": "hn:51149095",
@@ -627,23 +627,6 @@
       },
       "heat": 0.04,
       "publishedAt": "2027-01-01T17:20:37.000Z"
-    },
-    {
-      "id": "hn:51141956",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-      "titleZh": "三款低成本模型在编程任务中超越 Claude 3.5 Opus",
-      "why": "多款高性价比模型在编程基准测试中展现出媲美顶级大模型的实力。",
-      "url": "https://news.ycombinator.com/item?id=51141956",
-      "link": "https://pathguided.com/reports/workhorses",
-      "metric": {
-        "up": 66,
-        "comments": 10
-      },
-      "heat": 0.039,
-      "publishedAt": "2027-01-01T02:27:19.000Z"
     },
     {
       "id": "v2ex:1269183",
@@ -691,8 +674,25 @@
         "up": 61,
         "comments": 2
       },
-      "heat": 0.03,
+      "heat": 0.029,
       "publishedAt": "2027-01-01T20:03:12.000Z"
+    },
+    {
+      "id": "hn:51143717",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+      "titleZh": "Anthropic 承认误将两年用户数据发送至外部机构",
+      "why": "AI 大厂曝出严重数据隐私泄露事件，引发对 AI 服务安全性与合规性的担忧。",
+      "url": "https://news.ycombinator.com/item?id=51143717",
+      "link": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+      "metric": {
+        "up": 43,
+        "comments": 7
+      },
+      "heat": 0.025,
+      "publishedAt": "2027-01-01T06:52:09.000Z"
     }
   ],
   "homeCount": 5
