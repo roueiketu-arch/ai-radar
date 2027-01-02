@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-02T12:47:54.361Z",
+  "updatedAt": "2027-01-02T13:17:37.743Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 18
+      "count": 17
     },
     "v2ex": {
       "ok": true,
-      "count": 14
+      "count": 13
     },
     "github": {
       "ok": true,
@@ -20,74 +20,6 @@
   },
   "items": [
     {
-      "id": "github:mattpocock/skills",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
-      "titleZh": "mattpocock/skills：AI 工程师的实用工具库",
-      "why": "提供了一系列经过实战验证的 AI 代理技能，帮助开发者更好地构建自动化工作流。",
-      "url": "https://github.com/mattpocock/skills",
-      "link": "",
-      "metric": {
-        "stars": 1518,
-        "total": 365591
-      },
-      "heat": 1,
-      "publishedAt": "2027-01-02T12:47:54.361Z"
-    },
-    {
-      "id": "hf:model:TelegramMessenger/TinyASR",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "TelegramMessenger/TinyASR（automatic-speech-recognition）",
-      "titleZh": "Telegram开源轻量级语音识别模型TinyASR",
-      "why": "Telegram发布的轻量化自动语音识别模型，在Hugging Face上获得社区关注。",
-      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
-      "link": "",
-      "metric": {
-        "likes": 4415,
-        "trend": 3586
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-17T03:48:21.000Z"
-    },
-    {
-      "id": "github:firecrawl/firecrawl",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "firecrawl/firecrawl：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "titleZh": "Firecrawl：为 AI Agent 提供网络数据基础设施",
-      "why": "该工具能将网页内容转化为大模型友好的格式，大幅提升 Agent 的联网处理能力。",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "link": "",
-      "metric": {
-        "stars": 1120,
-        "total": 228891
-      },
-      "heat": 0.738,
-      "publishedAt": "2027-01-02T12:47:54.361Z"
-    },
-    {
-      "id": "github:shinyobjectz/raea",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "shinyobjectz/raea：Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "titleZh": "RAEA：支持生成视频与游戏的 AI 渲染引擎",
-      "why": "通过 React 和 TypeScript 指令即可调用 GPU 渲染 3D、视频及游戏内容，极大简化创作流程。",
-      "url": "https://github.com/shinyobjectz/raea",
-      "link": "",
-      "metric": {
-        "stars": 1014,
-        "total": 10576
-      },
-      "heat": 0.668,
-      "publishedAt": "2027-01-02T12:47:54.361Z"
-    },
-    {
       "id": "hn:51147014",
       "src": "hn",
       "source": "Hacker News",
@@ -98,28 +30,11 @@
       "url": "https://news.ycombinator.com/item?id=51147014",
       "link": "",
       "metric": {
-        "up": 609,
-        "comments": 532
+        "up": 615,
+        "comments": 541
       },
-      "heat": 0.595,
+      "heat": 1,
       "publishedAt": "2027-01-01T14:12:19.000Z"
-    },
-    {
-      "id": "github:nvidia/skillevaluator",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "NVIDIA/SkillEvaluator：Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-      "titleZh": "NVIDIA SkillEvaluator：AI Agent 技能评估框架",
-      "why": "英伟达推出的一套多层评估框架，用于检测 AI 智能体技能的安全性与质量。",
-      "url": "https://github.com/NVIDIA/SkillEvaluator",
-      "link": "",
-      "metric": {
-        "stars": 783,
-        "total": 6215
-      },
-      "heat": 0.516,
-      "publishedAt": "2027-01-02T12:47:54.361Z"
     },
     {
       "id": "v2ex:1269230",
@@ -134,8 +49,159 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.485,
+      "heat": 1,
       "publishedAt": "2027-01-01T04:31:24.000Z"
+    },
+    {
+      "id": "github:mattpocock/skills",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "mattpocock/skills：Skills for Real Engineers. Straight from my .agents directory.",
+      "titleZh": "mattpocock/skills：AI 工程师的实用工具库",
+      "why": "提供了一系列经过实战验证的 AI 代理技能，帮助开发者更好地构建自动化工作流。",
+      "url": "https://github.com/mattpocock/skills",
+      "link": "",
+      "metric": {
+        "stars": 1518,
+        "total": 365627
+      },
+      "heat": 1,
+      "publishedAt": "2027-01-02T13:17:37.743Z"
+    },
+    {
+      "id": "hf:model:TelegramMessenger/TinyASR",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "TelegramMessenger/TinyASR（automatic-speech-recognition）",
+      "titleZh": "Telegram开源轻量级语音识别模型TinyASR",
+      "why": "Telegram发布的轻量化自动语音识别模型，在Hugging Face上获得社区关注。",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "link": "",
+      "metric": {
+        "likes": 4428,
+        "trend": 3598
+      },
+      "heat": 1,
+      "publishedAt": "2026-12-17T03:48:21.000Z"
+    },
+    {
+      "id": "hn:51147543",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "titleZh": "硅谷对AI的狂热被指像宗教信仰",
+      "why": "网友探讨硅谷科技圈对AI技术产生的过度崇拜与非理性预期。",
+      "url": "https://news.ycombinator.com/item?id=51147543",
+      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "metric": {
+        "up": 462,
+        "comments": 410
+      },
+      "heat": 0.755,
+      "publishedAt": "2027-01-01T15:04:49.000Z"
+    },
+    {
+      "id": "github:firecrawl/firecrawl",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "firecrawl/firecrawl：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "titleZh": "Firecrawl：为 AI Agent 提供网络数据基础设施",
+      "why": "该工具能将网页内容转化为大模型友好的格式，大幅提升 Agent 的联网处理能力。",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "link": "",
+      "metric": {
+        "stars": 1120,
+        "total": 228918
+      },
+      "heat": 0.738,
+      "publishedAt": "2027-01-02T13:17:37.743Z"
+    },
+    {
+      "id": "github:shinyobjectz/raea",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "shinyobjectz/raea：Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "titleZh": "RAEA：支持生成视频与游戏的 AI 渲染引擎",
+      "why": "通过 React 和 TypeScript 指令即可调用 GPU 渲染 3D、视频及游戏内容，极大简化创作流程。",
+      "url": "https://github.com/shinyobjectz/raea",
+      "link": "",
+      "metric": {
+        "stars": 1014,
+        "total": 10604
+      },
+      "heat": 0.668,
+      "publishedAt": "2027-01-02T13:17:37.743Z"
+    },
+    {
+      "id": "v2ex:1269379",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "ChatGPT 退订且过期 2 天了，但还能用 Astra。难道是过期时额度没用完？",
+      "titleZh": "ChatGPT 会员过期后仍可使用 Astra 功能",
+      "why": "网友讨论 ChatGPT 会员过期后仍能使用高级语音模式，推测可能与未用完的额度有关。",
+      "url": "https://www.v2ex.com/t/1269379",
+      "link": "",
+      "metric": {
+        "comments": 10
+      },
+      "heat": 0.625,
+      "publishedAt": "2027-01-02T03:34:39.000Z"
+    },
+    {
+      "id": "v2ex:1269286",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "用国模的小伙伴，有没有感觉 kimi3.2flash 比 DeepSeek4.1 1214 好用",
+      "titleZh": "Kimi 3.2 Flash 和 DeepSeek 对比使用体验",
+      "why": "网友讨论两款国产模型在思考深度与 Token 消耗效率上的差异。",
+      "url": "https://www.v2ex.com/t/1269286",
+      "link": "",
+      "metric": {
+        "comments": 9
+      },
+      "heat": 0.563,
+      "publishedAt": "2027-01-01T09:58:36.000Z"
+    },
+    {
+      "id": "hn:51147905",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "The frustrations of Show HN in the AI age",
+      "titleZh": "AI时代下Show HN社区的困境",
+      "why": "讨论AI驱动的内容泛滥导致社区分享和反馈机制面临的挑战。",
+      "url": "https://news.ycombinator.com/item?id=51147905",
+      "link": "https://timjansen.id/p/feed/post/21",
+      "metric": {
+        "up": 413,
+        "comments": 245
+      },
+      "heat": 0.532,
+      "publishedAt": "2027-01-01T15:42:20.000Z"
+    },
+    {
+      "id": "github:nvidia/skillevaluator",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "NVIDIA/SkillEvaluator：Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "titleZh": "NVIDIA SkillEvaluator：AI Agent 技能评估框架",
+      "why": "英伟达推出的一套多层评估框架，用于检测 AI 智能体技能的安全性与质量。",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "link": "",
+      "metric": {
+        "stars": 783,
+        "total": 6226
+      },
+      "heat": 0.516,
+      "publishedAt": "2027-01-02T13:17:37.743Z"
     },
     {
       "id": "hf:paper:2612.51192",
@@ -151,25 +217,8 @@
         "up": 41,
         "comments": 4
       },
-      "heat": 0.457,
+      "heat": 0.456,
       "publishedAt": "2026-12-30T19:00:00.000Z"
-    },
-    {
-      "id": "hn:51147543",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-      "titleZh": "硅谷对AI的狂热被指像宗教信仰",
-      "why": "网友探讨硅谷科技圈对AI技术产生的过度崇拜与非理性预期。",
-      "url": "https://news.ycombinator.com/item?id=51147543",
-      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-      "metric": {
-        "up": 462,
-        "comments": 408
-      },
-      "heat": 0.454,
-      "publishedAt": "2027-01-01T15:04:49.000Z"
     },
     {
       "id": "github:t8y2/motty",
@@ -183,43 +232,60 @@
       "link": "",
       "metric": {
         "stars": 644,
-        "total": 7246
+        "total": 7262
       },
       "heat": 0.424,
-      "publishedAt": "2027-01-02T12:47:54.361Z"
+      "publishedAt": "2027-01-02T13:17:37.743Z"
     },
     {
-      "id": "hn:51147905",
+      "id": "hn:51154827",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "The frustrations of Show HN in the AI age",
-      "titleZh": "AI时代下Show HN社区的困境",
-      "why": "讨论AI驱动的内容泛滥导致社区分享和反馈机制面临的挑战。",
-      "url": "https://news.ycombinator.com/item?id=51147905",
-      "link": "https://timjansen.id/p/feed/post/21",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "titleZh": "2026年LLM预测：模型代理工具链的循环进化",
+      "why": "讨论AI模型未来将通过工具链循环调用实现自主任务闭环。",
+      "url": "https://news.ycombinator.com/item?id=51154827",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
       "metric": {
-        "up": 411,
-        "comments": 244
+        "up": 320,
+        "comments": 161
       },
-      "heat": 0.319,
-      "publishedAt": "2027-01-01T15:42:20.000Z"
+      "heat": 0.378,
+      "publishedAt": "2027-01-02T01:14:47.000Z"
     },
     {
-      "id": "v2ex:1269379",
+      "id": "v2ex:1269183",
       "src": "v2ex",
       "source": "V2EX",
       "kind": "discussion",
-      "title": "ChatGPT 退订且过期 2 天了，但还能用 Astra。难道是过期时额度没用完？",
-      "titleZh": "ChatGPT 会员过期后仍可使用 Astra 功能",
-      "why": "网友讨论 ChatGPT 会员过期后仍能使用高级语音模式，推测可能与未用完的额度有关。",
-      "url": "https://www.v2ex.com/t/1269379",
+      "title": "关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
+      "titleZh": "ChatGPT与Claude被曝存在非预期的数据收集行为",
+      "why": "开发者发现编程助手在关闭分析选项后，仍会上传本地代码，引发社区对隐私安全的担忧。",
+      "url": "https://www.v2ex.com/t/1269183",
       "link": "",
       "metric": {
-        "comments": 10
+        "comments": 6
       },
-      "heat": 0.303,
-      "publishedAt": "2027-01-02T03:34:39.000Z"
+      "heat": 0.375,
+      "publishedAt": "2026-12-31T16:11:39.000Z"
+    },
+    {
+      "id": "hn:51148557",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "titleZh": "Claude 新版本疑似更倾向于植入用户追踪代码",
+      "why": "社区讨论 Claude 在代码编写任务中更主动地引入追踪机制，引发隐私担忧。",
+      "url": "https://news.ycombinator.com/item?id=51148557",
+      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "metric": {
+        "up": 326,
+        "comments": 114
+      },
+      "heat": 0.326,
+      "publishedAt": "2027-01-01T16:38:30.000Z"
     },
     {
       "id": "github:unslothai/unsloth",
@@ -233,26 +299,10 @@
       "link": "",
       "metric": {
         "stars": 454,
-        "total": 86800
+        "total": 86812
       },
       "heat": 0.299,
-      "publishedAt": "2027-01-02T12:47:54.361Z"
-    },
-    {
-      "id": "v2ex:1269286",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "用国模的小伙伴，有没有感觉 kimi3.2flash 比 DeepSeek4.1 1214 好用",
-      "titleZh": "Kimi 3.2 Flash 和 DeepSeek 对比使用体验",
-      "why": "网友讨论两款国产模型在思考深度与 Token 消耗效率上的差异。",
-      "url": "https://www.v2ex.com/t/1269286",
-      "link": "",
-      "metric": {
-        "comments": 9
-      },
-      "heat": 0.273,
-      "publishedAt": "2027-01-01T09:58:36.000Z"
+      "publishedAt": "2027-01-02T13:17:37.743Z"
     },
     {
       "id": "github:hatchet-dev/hatchet",
@@ -266,10 +316,10 @@
       "link": "",
       "metric": {
         "stars": 403,
-        "total": 9308
+        "total": 9314
       },
       "heat": 0.265,
-      "publishedAt": "2027-01-02T12:47:54.361Z"
+      "publishedAt": "2027-01-02T13:17:37.743Z"
     },
     {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
@@ -282,8 +332,8 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 1138,
-        "trend": 938
+        "likes": 1142,
+        "trend": 942
       },
       "heat": 0.262,
       "publishedAt": "2026-12-28T07:14:29.000Z"
@@ -300,10 +350,10 @@
       "link": "",
       "metric": {
         "stars": 385,
-        "total": 42658
+        "total": 42666
       },
       "heat": 0.254,
-      "publishedAt": "2027-01-02T12:47:54.361Z"
+      "publishedAt": "2027-01-02T13:17:37.743Z"
     },
     {
       "id": "hf:paper:2612.51119",
@@ -323,54 +373,38 @@
       "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
-      "id": "hn:51154827",
+      "id": "hn:51152038",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "2026 in LLMs: The year of tools in a loop",
-      "titleZh": "2026年LLM预测：模型代理工具链的循环进化",
-      "why": "讨论AI模型未来将通过工具链循环调用实现自主任务闭环。",
-      "url": "https://news.ycombinator.com/item?id=51154827",
-      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "titleZh": "仅需 18KB C语言代码即可实现非 AI 语音检测",
+      "why": "开发者分享了一种轻量级语音检测方案，展示了非 AI 方法在特定场景下的高效率。",
+      "url": "https://news.ycombinator.com/item?id=51152038",
+      "link": "https://arxiv.org/abs/2612.49265",
       "metric": {
-        "up": 312,
-        "comments": 156
+        "up": 262,
+        "comments": 48
       },
-      "heat": 0.222,
-      "publishedAt": "2027-01-02T01:14:47.000Z"
+      "heat": 0.211,
+      "publishedAt": "2027-01-01T20:54:03.000Z"
     },
     {
-      "id": "hn:51148557",
+      "id": "hn:51152617",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "titleZh": "Claude 新版本疑似更倾向于植入用户追踪代码",
-      "why": "社区讨论 Claude 在代码编写任务中更主动地引入追踪机制，引发隐私担忧。",
-      "url": "https://news.ycombinator.com/item?id=51148557",
-      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "titleZh": "Grok 服务条款争议：平台宣称拥有用户内容的使用权",
+      "why": "网友热议 Grok 使用条款中关于平台可随意使用和传播用户作品的权利，引发隐私与版权担忧。",
+      "url": "https://news.ycombinator.com/item?id=51152617",
+      "link": "https://spacexsi.com/legal/terms-of-service",
       "metric": {
-        "up": 324,
-        "comments": 113
+        "up": 245,
+        "comments": 46
       },
-      "heat": 0.195,
-      "publishedAt": "2027-01-01T16:38:30.000Z"
-    },
-    {
-      "id": "v2ex:1269183",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
-      "titleZh": "ChatGPT与Claude被曝存在非预期的数据收集行为",
-      "why": "开发者发现编程助手在关闭分析选项后，仍会上传本地代码，引发社区对隐私安全的担忧。",
-      "url": "https://www.v2ex.com/t/1269183",
-      "link": "",
-      "metric": {
-        "comments": 6
-      },
-      "heat": 0.182,
-      "publishedAt": "2026-12-31T16:11:39.000Z"
+      "heat": 0.199,
+      "publishedAt": "2027-01-01T21:44:14.000Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -383,10 +417,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12937,
-        "trend": 648
+        "likes": 12944,
+        "trend": 649
       },
-      "heat": 0.181,
+      "heat": 0.18,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -417,28 +451,44 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 1129,
-        "trend": 491
+        "likes": 1132,
+        "trend": 492
       },
       "heat": 0.137,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
-      "id": "hn:51152038",
+      "id": "v2ex:1269421",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "如果我严格按照额度用，其实重置相当于没卵用",
+      "titleZh": "关于AI产品额度重置机制的探讨",
+      "why": "网友分析称目前的额度重置机制会导致周期延后，实际使用效率并不高。",
+      "url": "https://www.v2ex.com/t/1269421",
+      "link": "",
+      "metric": {
+        "comments": 2
+      },
+      "heat": 0.125,
+      "publishedAt": "2027-01-02T07:41:58.000Z"
+    },
+    {
+      "id": "hn:51159124",
       "src": "hn",
       "source": "Hacker News",
       "kind": "discussion",
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "titleZh": "仅需 18KB C语言代码即可实现非 AI 语音检测",
-      "why": "开发者分享了一种轻量级语音检测方案，展示了非 AI 方法在特定场景下的高效率。",
-      "url": "https://news.ycombinator.com/item?id=51152038",
-      "link": "https://arxiv.org/abs/2612.49265",
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "titleZh": "Ajax：基于 Qwen 3.5 9B 微调的模型",
+      "why": "网友热议这款由个人开发者微调的 Qwen 3.5 模型在特定任务上的表现。",
+      "url": "https://news.ycombinator.com/item?id=51159124",
+      "link": "https://data.pewdiepie.com/",
       "metric": {
-        "up": 256,
-        "comments": 47
+        "up": 86,
+        "comments": 62
       },
       "heat": 0.124,
-      "publishedAt": "2027-01-01T20:54:03.000Z"
+      "publishedAt": "2027-01-02T11:58:16.000Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -451,10 +501,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1350,
-        "trend": 436
+        "likes": 1352,
+        "trend": 435
       },
-      "heat": 0.122,
+      "heat": 0.121,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -469,9 +519,9 @@
       "link": "",
       "metric": {
         "likes": 2712,
-        "trend": 421
+        "trend": 419
       },
-      "heat": 0.117,
+      "heat": 0.116,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -488,7 +538,7 @@
         "likes": 466,
         "trend": 411
       },
-      "heat": 0.115,
+      "heat": 0.114,
       "publishedAt": "2026-12-31T02:52:44.000Z"
     },
     {
@@ -502,28 +552,11 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 18541,
+        "likes": 18544,
         "trend": 408
       },
-      "heat": 0.114,
+      "heat": 0.113,
       "publishedAt": "2026-07-23T07:55:24.000Z"
-    },
-    {
-      "id": "hn:51152617",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
-      "titleZh": "Grok 服务条款争议：平台宣称拥有用户内容的使用权",
-      "why": "网友热议 Grok 使用条款中关于平台可随意使用和传播用户作品的权利，引发隐私与版权担忧。",
-      "url": "https://news.ycombinator.com/item?id=51152617",
-      "link": "https://spacexsi.com/legal/terms-of-service",
-      "metric": {
-        "up": 227,
-        "comments": 41
-      },
-      "heat": 0.11,
-      "publishedAt": "2027-01-01T21:44:14.000Z"
     },
     {
       "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -536,10 +569,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5842,
-        "trend": 361
+        "likes": 5844,
+        "trend": 360
       },
-      "heat": 0.101,
+      "heat": 0.1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -553,10 +586,10 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 3387,
-        "trend": 354
+        "likes": 3388,
+        "trend": 353
       },
-      "heat": 0.099,
+      "heat": 0.098,
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
@@ -570,27 +603,11 @@
       "url": "https://huggingface.co/facebook/stem-fission",
       "link": "",
       "metric": {
-        "likes": 473,
-        "trend": 345
+        "likes": 474,
+        "trend": 346
       },
       "heat": 0.096,
       "publishedAt": "2026-12-24T07:45:33.000Z"
-    },
-    {
-      "id": "v2ex:1269421",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "如果我严格按照额度用，其实重置相当于没卵用",
-      "titleZh": "关于AI产品额度重置机制的探讨",
-      "why": "网友分析称目前的额度重置机制会导致周期延后，实际使用效率并不高。",
-      "url": "https://www.v2ex.com/t/1269421",
-      "link": "",
-      "metric": {
-        "comments": 2
-      },
-      "heat": 0.061,
-      "publishedAt": "2027-01-02T07:41:58.000Z"
     },
     {
       "id": "hn:51154938",
@@ -606,25 +623,40 @@
         "up": 36,
         "comments": 40
       },
-      "heat": 0.041,
+      "heat": 0.068,
       "publishedAt": "2027-01-02T01:28:29.000Z"
     },
     {
-      "id": "hn:51159124",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1269434",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
-      "titleZh": "Ajax：基于 Qwen 3.5 9B 微调的模型",
-      "why": "网友热议这款由个人开发者微调的 Qwen 3.5 模型在特定任务上的表现。",
-      "url": "https://news.ycombinator.com/item?id=51159124",
-      "link": "https://data.pewdiepie.com/",
+      "title": "使用 CPA 反代 claude 大家有没有发觉额度用的太快了，额度变少了",
+      "titleZh": "使用反代工具后 Claude 使用额度消耗变快",
+      "why": "网友反映通过反代工具使用 Claude 时，额度消耗速度远超直接使用，质疑是否存在官方限制。",
+      "url": "https://www.v2ex.com/t/1269434",
+      "link": "",
       "metric": {
-        "up": 55,
-        "comments": 30
+        "comments": 1
       },
-      "heat": 0.041,
-      "publishedAt": "2027-01-02T11:58:16.000Z"
+      "heat": 0.063,
+      "publishedAt": "2027-01-02T09:52:31.000Z"
+    },
+    {
+      "id": "v2ex:1269319",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "claude windows 桌面版怎么用鼠标来最小化/最大化/还原呢？ 想把窗口缩小到桌面的一半。",
+      "titleZh": "Claude Windows 桌面版窗口控制小技巧",
+      "why": "用户讨论如何在使用 Claude 桌面端时精准调整窗口大小以提升操作效率。",
+      "url": "https://www.v2ex.com/t/1269319",
+      "link": "",
+      "metric": {
+        "comments": 1
+      },
+      "heat": 0.063,
+      "publishedAt": "2027-01-01T13:12:56.000Z"
     },
     {
       "id": "hn:51147777",
@@ -640,7 +672,7 @@
         "up": 90,
         "comments": 6
       },
-      "heat": 0.036,
+      "heat": 0.06,
       "publishedAt": "2027-01-01T15:29:57.000Z"
     },
     {
@@ -657,42 +689,8 @@
         "up": 69,
         "comments": 13
       },
-      "heat": 0.034,
+      "heat": 0.056,
       "publishedAt": "2027-01-01T17:20:37.000Z"
-    },
-    {
-      "id": "github:stanfordnlp/dspy",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "stanfordnlp/dspy：DSPy: The framework for programming—not prompting—language models",
-      "titleZh": "DSPy：让大模型开发从提示词转向编程",
-      "why": "斯坦福大学推出的开源框架，旨在通过编程逻辑替代手动编写提示词，极大提升开发效率。",
-      "url": "https://github.com/stanfordnlp/dspy",
-      "link": "",
-      "metric": {
-        "stars": 50,
-        "total": 40236
-      },
-      "heat": 0.033,
-      "publishedAt": "2027-01-02T12:47:54.361Z"
-    },
-    {
-      "id": "hn:51155017",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Gemini 4 Neon is in a sustained nerf",
-      "titleZh": "Gemini 4 Neon 模型近期性能疑似下降",
-      "why": "用户讨论该模型在近期使用中似乎遭遇了性能削弱。",
-      "url": "https://news.ycombinator.com/item?id=51155017",
-      "link": "https://www.nerfcheck.com",
-      "metric": {
-        "up": 51,
-        "comments": 19
-      },
-      "heat": 0.032,
-      "publishedAt": "2027-01-02T01:39:18.000Z"
     }
   ],
   "homeCount": 5
