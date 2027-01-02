@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-02T13:17:37.743Z",
+  "updatedAt": "2027-01-02T13:47:38.904Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 17
+      "count": 18
     },
     "v2ex": {
       "ok": true,
-      "count": 13
+      "count": 14
     },
     "github": {
       "ok": true,
@@ -30,27 +30,11 @@
       "url": "https://news.ycombinator.com/item?id=51147014",
       "link": "",
       "metric": {
-        "up": 615,
-        "comments": 541
+        "up": 628,
+        "comments": 546
       },
       "heat": 1,
       "publishedAt": "2027-01-01T14:12:19.000Z"
-    },
-    {
-      "id": "v2ex:1269230",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "这次重置后额度拉了，掉的飞快",
-      "titleZh": "用户反馈Claude额度重置后消耗过快",
-      "why": "网友吐槽模型额度缩水严重，高频对话下消耗速度超出预期。",
-      "url": "https://www.v2ex.com/t/1269230",
-      "link": "",
-      "metric": {
-        "comments": 16
-      },
-      "heat": 1,
-      "publishedAt": "2027-01-01T04:31:24.000Z"
     },
     {
       "id": "github:mattpocock/skills",
@@ -64,10 +48,10 @@
       "link": "",
       "metric": {
         "stars": 1518,
-        "total": 365627
+        "total": 365660
       },
       "heat": 1,
-      "publishedAt": "2027-01-02T13:17:37.743Z"
+      "publishedAt": "2027-01-02T13:47:38.904Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -80,8 +64,8 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 4428,
-        "trend": 3598
+        "likes": 4446,
+        "trend": 3614
       },
       "heat": 1,
       "publishedAt": "2026-12-17T03:48:21.000Z"
@@ -97,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=51147543",
       "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "metric": {
-        "up": 462,
-        "comments": 410
+        "up": 464,
+        "comments": 416
       },
-      "heat": 0.755,
+      "heat": 0.753,
       "publishedAt": "2027-01-01T15:04:49.000Z"
     },
     {
@@ -115,10 +99,10 @@
       "link": "",
       "metric": {
         "stars": 1120,
-        "total": 228918
+        "total": 228938
       },
       "heat": 0.738,
-      "publishedAt": "2027-01-02T13:17:37.743Z"
+      "publishedAt": "2027-01-02T13:47:38.904Z"
     },
     {
       "id": "github:shinyobjectz/raea",
@@ -132,42 +116,10 @@
       "link": "",
       "metric": {
         "stars": 1014,
-        "total": 10604
+        "total": 10645
       },
       "heat": 0.668,
-      "publishedAt": "2027-01-02T13:17:37.743Z"
-    },
-    {
-      "id": "v2ex:1269379",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "ChatGPT 退订且过期 2 天了，但还能用 Astra。难道是过期时额度没用完？",
-      "titleZh": "ChatGPT 会员过期后仍可使用 Astra 功能",
-      "why": "网友讨论 ChatGPT 会员过期后仍能使用高级语音模式，推测可能与未用完的额度有关。",
-      "url": "https://www.v2ex.com/t/1269379",
-      "link": "",
-      "metric": {
-        "comments": 10
-      },
-      "heat": 0.625,
-      "publishedAt": "2027-01-02T03:34:39.000Z"
-    },
-    {
-      "id": "v2ex:1269286",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "用国模的小伙伴，有没有感觉 kimi3.2flash 比 DeepSeek4.1 1214 好用",
-      "titleZh": "Kimi 3.2 Flash 和 DeepSeek 对比使用体验",
-      "why": "网友讨论两款国产模型在思考深度与 Token 消耗效率上的差异。",
-      "url": "https://www.v2ex.com/t/1269286",
-      "link": "",
-      "metric": {
-        "comments": 9
-      },
-      "heat": 0.563,
-      "publishedAt": "2027-01-01T09:58:36.000Z"
+      "publishedAt": "2027-01-02T13:47:38.904Z"
     },
     {
       "id": "hn:51147905",
@@ -180,8 +132,8 @@
       "url": "https://news.ycombinator.com/item?id=51147905",
       "link": "https://timjansen.id/p/feed/post/21",
       "metric": {
-        "up": 413,
-        "comments": 245
+        "up": 421,
+        "comments": 247
       },
       "heat": 0.532,
       "publishedAt": "2027-01-01T15:42:20.000Z"
@@ -198,10 +150,10 @@
       "link": "",
       "metric": {
         "stars": 783,
-        "total": 6226
+        "total": 6245
       },
       "heat": 0.516,
-      "publishedAt": "2027-01-02T13:17:37.743Z"
+      "publishedAt": "2027-01-02T13:47:38.904Z"
     },
     {
       "id": "hf:paper:2612.51192",
@@ -217,7 +169,7 @@
         "up": 41,
         "comments": 4
       },
-      "heat": 0.456,
+      "heat": 0.454,
       "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
@@ -232,10 +184,26 @@
       "link": "",
       "metric": {
         "stars": 644,
-        "total": 7262
+        "total": 7277
       },
       "heat": 0.424,
-      "publishedAt": "2027-01-02T13:17:37.743Z"
+      "publishedAt": "2027-01-02T13:47:38.904Z"
+    },
+    {
+      "id": "v2ex:1269230",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "这次重置后额度拉了，掉的飞快",
+      "titleZh": "用户反馈Claude额度重置后消耗过快",
+      "why": "网友吐槽模型额度缩水严重，高频对话下消耗速度超出预期。",
+      "url": "https://www.v2ex.com/t/1269230",
+      "link": "",
+      "metric": {
+        "comments": 16
+      },
+      "heat": 0.4,
+      "publishedAt": "2027-01-01T04:31:24.000Z"
     },
     {
       "id": "hn:51154827",
@@ -248,27 +216,11 @@
       "url": "https://news.ycombinator.com/item?id=51154827",
       "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
       "metric": {
-        "up": 320,
-        "comments": 161
+        "up": 332,
+        "comments": 165
       },
-      "heat": 0.378,
+      "heat": 0.385,
       "publishedAt": "2027-01-02T01:14:47.000Z"
-    },
-    {
-      "id": "v2ex:1269183",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
-      "titleZh": "ChatGPT与Claude被曝存在非预期的数据收集行为",
-      "why": "开发者发现编程助手在关闭分析选项后，仍会上传本地代码，引发社区对隐私安全的担忧。",
-      "url": "https://www.v2ex.com/t/1269183",
-      "link": "",
-      "metric": {
-        "comments": 6
-      },
-      "heat": 0.375,
-      "publishedAt": "2026-12-31T16:11:39.000Z"
     },
     {
       "id": "hn:51148557",
@@ -281,8 +233,8 @@
       "url": "https://news.ycombinator.com/item?id=51148557",
       "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "metric": {
-        "up": 326,
-        "comments": 114
+        "up": 327,
+        "comments": 117
       },
       "heat": 0.326,
       "publishedAt": "2027-01-01T16:38:30.000Z"
@@ -299,10 +251,10 @@
       "link": "",
       "metric": {
         "stars": 454,
-        "total": 86812
+        "total": 86820
       },
       "heat": 0.299,
-      "publishedAt": "2027-01-02T13:17:37.743Z"
+      "publishedAt": "2027-01-02T13:47:38.904Z"
     },
     {
       "id": "github:hatchet-dev/hatchet",
@@ -316,10 +268,10 @@
       "link": "",
       "metric": {
         "stars": 403,
-        "total": 9314
+        "total": 9325
       },
       "heat": 0.265,
-      "publishedAt": "2027-01-02T13:17:37.743Z"
+      "publishedAt": "2027-01-02T13:47:38.904Z"
     },
     {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
@@ -332,10 +284,10 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 1142,
-        "trend": 942
+        "likes": 1144,
+        "trend": 944
       },
-      "heat": 0.262,
+      "heat": 0.261,
       "publishedAt": "2026-12-28T07:14:29.000Z"
     },
     {
@@ -350,10 +302,26 @@
       "link": "",
       "metric": {
         "stars": 385,
-        "total": 42666
+        "total": 42676
       },
       "heat": 0.254,
-      "publishedAt": "2027-01-02T13:17:37.743Z"
+      "publishedAt": "2027-01-02T13:47:38.904Z"
+    },
+    {
+      "id": "v2ex:1269379",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "ChatGPT 退订且过期 2 天了，但还能用 Astra。难道是过期时额度没用完？",
+      "titleZh": "ChatGPT 会员过期后仍可使用 Astra 功能",
+      "why": "网友讨论 ChatGPT 会员过期后仍能使用高级语音模式，推测可能与未用完的额度有关。",
+      "url": "https://www.v2ex.com/t/1269379",
+      "link": "",
+      "metric": {
+        "comments": 10
+      },
+      "heat": 0.25,
+      "publishedAt": "2027-01-02T03:34:39.000Z"
     },
     {
       "id": "hf:paper:2612.51119",
@@ -369,8 +337,24 @@
         "up": 22,
         "comments": 2
       },
-      "heat": 0.245,
+      "heat": 0.243,
       "publishedAt": "2026-12-30T19:00:00.000Z"
+    },
+    {
+      "id": "v2ex:1269286",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "用国模的小伙伴，有没有感觉 kimi3.2flash 比 DeepSeek4.1 1214 好用",
+      "titleZh": "Kimi 3.2 Flash 和 DeepSeek 对比使用体验",
+      "why": "网友讨论两款国产模型在思考深度与 Token 消耗效率上的差异。",
+      "url": "https://www.v2ex.com/t/1269286",
+      "link": "",
+      "metric": {
+        "comments": 9
+      },
+      "heat": 0.225,
+      "publishedAt": "2027-01-01T09:58:36.000Z"
     },
     {
       "id": "hn:51152038",
@@ -383,10 +367,10 @@
       "url": "https://news.ycombinator.com/item?id=51152038",
       "link": "https://arxiv.org/abs/2612.49265",
       "metric": {
-        "up": 262,
-        "comments": 48
+        "up": 266,
+        "comments": 49
       },
-      "heat": 0.211,
+      "heat": 0.212,
       "publishedAt": "2027-01-01T20:54:03.000Z"
     },
     {
@@ -400,10 +384,10 @@
       "url": "https://news.ycombinator.com/item?id=51152617",
       "link": "https://spacexsi.com/legal/terms-of-service",
       "metric": {
-        "up": 245,
-        "comments": 46
+        "up": 261,
+        "comments": 50
       },
-      "heat": 0.199,
+      "heat": 0.21,
       "publishedAt": "2027-01-01T21:44:14.000Z"
     },
     {
@@ -417,8 +401,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12944,
-        "trend": 649
+        "likes": 12949,
+        "trend": 652
       },
       "heat": 0.18,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -437,41 +421,8 @@
         "likes": 781,
         "trend": 603
       },
-      "heat": 0.168,
+      "heat": 0.167,
       "publishedAt": "2026-12-20T10:55:29.000Z"
-    },
-    {
-      "id": "hf:model:neuphonic/neutts-mini-1",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "neuphonic/neutts-mini-1（text-to-speech）",
-      "titleZh": "语音合成模型 neutts-mini-1",
-      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
-      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-      "link": "",
-      "metric": {
-        "likes": 1132,
-        "trend": 492
-      },
-      "heat": 0.137,
-      "publishedAt": "2026-12-15T14:57:55.000Z"
-    },
-    {
-      "id": "v2ex:1269421",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "如果我严格按照额度用，其实重置相当于没卵用",
-      "titleZh": "关于AI产品额度重置机制的探讨",
-      "why": "网友分析称目前的额度重置机制会导致周期延后，实际使用效率并不高。",
-      "url": "https://www.v2ex.com/t/1269421",
-      "link": "",
-      "metric": {
-        "comments": 2
-      },
-      "heat": 0.125,
-      "publishedAt": "2027-01-02T07:41:58.000Z"
     },
     {
       "id": "hn:51159124",
@@ -484,11 +435,44 @@
       "url": "https://news.ycombinator.com/item?id=51159124",
       "link": "https://data.pewdiepie.com/",
       "metric": {
-        "up": 86,
-        "comments": 62
+        "up": 111,
+        "comments": 84
       },
-      "heat": 0.124,
+      "heat": 0.162,
       "publishedAt": "2027-01-02T11:58:16.000Z"
+    },
+    {
+      "id": "v2ex:1269183",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
+      "titleZh": "ChatGPT与Claude被曝存在非预期的数据收集行为",
+      "why": "开发者发现编程助手在关闭分析选项后，仍会上传本地代码，引发社区对隐私安全的担忧。",
+      "url": "https://www.v2ex.com/t/1269183",
+      "link": "",
+      "metric": {
+        "comments": 6
+      },
+      "heat": 0.15,
+      "publishedAt": "2026-12-31T16:11:39.000Z"
+    },
+    {
+      "id": "hf:model:neuphonic/neutts-mini-1",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "neuphonic/neutts-mini-1（text-to-speech）",
+      "titleZh": "语音合成模型 neutts-mini-1",
+      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "link": "",
+      "metric": {
+        "likes": 1135,
+        "trend": 494
+      },
+      "heat": 0.137,
+      "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -501,10 +485,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1352,
-        "trend": 435
+        "likes": 1353,
+        "trend": 434
       },
-      "heat": 0.121,
+      "heat": 0.12,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -519,9 +503,9 @@
       "link": "",
       "metric": {
         "likes": 2712,
-        "trend": 419
+        "trend": 415
       },
-      "heat": 0.116,
+      "heat": 0.115,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -535,10 +519,10 @@
       "url": "https://huggingface.co/riverai-org/River-1-Base",
       "link": "",
       "metric": {
-        "likes": 466,
-        "trend": 411
+        "likes": 469,
+        "trend": 414
       },
-      "heat": 0.114,
+      "heat": 0.115,
       "publishedAt": "2026-12-31T02:52:44.000Z"
     },
     {
@@ -552,7 +536,7 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 18544,
+        "likes": 18548,
         "trend": 408
       },
       "heat": 0.113,
@@ -569,8 +553,8 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5844,
-        "trend": 360
+        "likes": 5848,
+        "trend": 362
       },
       "heat": 0.1,
       "publishedAt": "2026-12-12T15:40:56.000Z"
@@ -586,8 +570,8 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 3388,
-        "trend": 353
+        "likes": 3389,
+        "trend": 354
       },
       "heat": 0.098,
       "publishedAt": "2026-12-16T13:29:19.000Z"
@@ -603,11 +587,27 @@
       "url": "https://huggingface.co/facebook/stem-fission",
       "link": "",
       "metric": {
-        "likes": 474,
+        "likes": 475,
         "trend": 346
       },
       "heat": 0.096,
       "publishedAt": "2026-12-24T07:45:33.000Z"
+    },
+    {
+      "id": "v2ex:1269421",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "如果我严格按照额度用，其实重置相当于没卵用",
+      "titleZh": "关于AI产品额度重置机制的探讨",
+      "why": "网友分析称目前的额度重置机制会导致周期延后，实际使用效率并不高。",
+      "url": "https://www.v2ex.com/t/1269421",
+      "link": "",
+      "metric": {
+        "comments": 3
+      },
+      "heat": 0.075,
+      "publishedAt": "2027-01-02T07:41:58.000Z"
     },
     {
       "id": "hn:51154938",
@@ -623,40 +623,8 @@
         "up": 36,
         "comments": 40
       },
-      "heat": 0.068,
+      "heat": 0.067,
       "publishedAt": "2027-01-02T01:28:29.000Z"
-    },
-    {
-      "id": "v2ex:1269434",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "使用 CPA 反代 claude 大家有没有发觉额度用的太快了，额度变少了",
-      "titleZh": "使用反代工具后 Claude 使用额度消耗变快",
-      "why": "网友反映通过反代工具使用 Claude 时，额度消耗速度远超直接使用，质疑是否存在官方限制。",
-      "url": "https://www.v2ex.com/t/1269434",
-      "link": "",
-      "metric": {
-        "comments": 1
-      },
-      "heat": 0.063,
-      "publishedAt": "2027-01-02T09:52:31.000Z"
-    },
-    {
-      "id": "v2ex:1269319",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "claude windows 桌面版怎么用鼠标来最小化/最大化/还原呢？ 想把窗口缩小到桌面的一半。",
-      "titleZh": "Claude Windows 桌面版窗口控制小技巧",
-      "why": "用户讨论如何在使用 Claude 桌面端时精准调整窗口大小以提升操作效率。",
-      "url": "https://www.v2ex.com/t/1269319",
-      "link": "",
-      "metric": {
-        "comments": 1
-      },
-      "heat": 0.063,
-      "publishedAt": "2027-01-01T13:12:56.000Z"
     },
     {
       "id": "hn:51147777",
@@ -672,7 +640,7 @@
         "up": 90,
         "comments": 6
       },
-      "heat": 0.06,
+      "heat": 0.059,
       "publishedAt": "2027-01-01T15:29:57.000Z"
     },
     {
@@ -689,8 +657,42 @@
         "up": 69,
         "comments": 13
       },
-      "heat": 0.056,
+      "heat": 0.055,
       "publishedAt": "2027-01-01T17:20:37.000Z"
+    },
+    {
+      "id": "hn:51155017",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini 4 Neon is in a sustained nerf",
+      "titleZh": "Gemini 4 Neon 模型近期性能疑似下降",
+      "why": "用户讨论该模型在近期使用中似乎遭遇了性能削弱。",
+      "url": "https://news.ycombinator.com/item?id=51155017",
+      "link": "https://www.nerfcheck.com",
+      "metric": {
+        "up": 52,
+        "comments": 20
+      },
+      "heat": 0.053,
+      "publishedAt": "2027-01-02T01:39:18.000Z"
+    },
+    {
+      "id": "hn:51159069",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "titleZh": "AI 时代下应如何进行计算机与编程入门教育",
+      "why": "AI 代理时代的到来引发了对计算机编程基础教育变革的深度讨论。",
+      "url": "https://news.ycombinator.com/item?id=51159069",
+      "link": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "metric": {
+        "up": 33,
+        "comments": 25
+      },
+      "heat": 0.048,
+      "publishedAt": "2027-01-02T11:48:35.000Z"
     }
   ],
   "homeCount": 5
