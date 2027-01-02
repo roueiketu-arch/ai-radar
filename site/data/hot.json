@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-01T23:47:38.209Z",
+  "updatedAt": "2027-01-02T00:17:52.154Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 19
+      "count": 18
     },
     "v2ex": {
       "ok": true,
@@ -30,11 +30,11 @@
       "url": "https://github.com/mattpocock/skills",
       "link": "",
       "metric": {
-        "stars": 1052,
-        "total": 364776
+        "stars": 1051,
+        "total": 364804
       },
       "heat": 1,
-      "publishedAt": "2027-01-01T23:47:38.209Z"
+      "publishedAt": "2027-01-02T00:17:52.154Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -47,8 +47,8 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 4192,
-        "trend": 3419
+        "likes": 4202,
+        "trend": 3426
       },
       "heat": 1,
       "publishedAt": "2026-12-17T03:48:21.000Z"
@@ -64,11 +64,11 @@
       "url": "https://github.com/firecrawl/firecrawl",
       "link": "",
       "metric": {
-        "stars": 912,
-        "total": 228311
+        "stars": 909,
+        "total": 228325
       },
-      "heat": 0.867,
-      "publishedAt": "2027-01-01T23:47:38.209Z"
+      "heat": 0.865,
+      "publishedAt": "2027-01-02T00:17:52.154Z"
     },
     {
       "id": "hn:51147543",
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=51147543",
       "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "metric": {
-        "up": 426,
+        "up": 427,
         "comments": 376
       },
-      "heat": 0.61,
+      "heat": 0.593,
       "publishedAt": "2027-01-01T15:04:49.000Z"
     },
     {
@@ -101,7 +101,7 @@
         "up": 969,
         "comments": 2
       },
-      "heat": 0.504,
+      "heat": 0.489,
       "publishedAt": "2027-01-01T07:21:10.000Z"
     },
     {
@@ -115,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=51145835",
       "link": "",
       "metric": {
-        "up": 411,
+        "up": 414,
         "comments": 267
       },
-      "heat": 0.489,
+      "heat": 0.477,
       "publishedAt": "2027-01-01T12:02:37.000Z"
     },
     {
@@ -132,11 +132,11 @@
       "url": "https://github.com/KeygraphHQ/shannon",
       "link": "",
       "metric": {
-        "stars": 450,
-        "total": 56443
+        "stars": 444,
+        "total": 56459
       },
-      "heat": 0.428,
-      "publishedAt": "2027-01-01T23:47:38.209Z"
+      "heat": 0.422,
+      "publishedAt": "2027-01-02T00:17:52.154Z"
     },
     {
       "id": "hf:paper:2612.51192",
@@ -152,7 +152,7 @@
         "up": 33,
         "comments": 2
       },
-      "heat": 0.386,
+      "heat": 0.385,
       "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
@@ -166,11 +166,11 @@
       "url": "https://github.com/DavidHDev/react-bits",
       "link": "",
       "metric": {
-        "stars": 374,
-        "total": 56662
+        "stars": 397,
+        "total": 56678
       },
-      "heat": 0.356,
-      "publishedAt": "2027-01-01T23:47:38.209Z"
+      "heat": 0.378,
+      "publishedAt": "2027-01-02T00:17:52.154Z"
     },
     {
       "id": "hn:51147905",
@@ -183,10 +183,10 @@
       "url": "https://news.ycombinator.com/item?id=51147905",
       "link": "https://timjansen.id/p/feed/post/21",
       "metric": {
-        "up": 262,
-        "comments": 166
+        "up": 271,
+        "comments": 168
       },
-      "heat": 0.308,
+      "heat": 0.305,
       "publishedAt": "2027-01-01T15:42:20.000Z"
     },
     {
@@ -200,11 +200,11 @@
       "url": "https://github.com/hatchet-dev/hatchet",
       "link": "",
       "metric": {
-        "stars": 313,
-        "total": 9123
+        "stars": 309,
+        "total": 9130
       },
-      "heat": 0.298,
-      "publishedAt": "2027-01-01T23:47:38.209Z"
+      "heat": 0.294,
+      "publishedAt": "2027-01-02T00:17:52.154Z"
     },
     {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
@@ -217,11 +217,28 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 1077,
-        "trend": 894
+        "likes": 1083,
+        "trend": 896
       },
-      "heat": 0.261,
+      "heat": 0.262,
       "publishedAt": "2026-12-28T07:14:29.000Z"
+    },
+    {
+      "id": "hn:51147014",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "titleZh": "如何避免被单一AI厂商深度绑定？",
+      "why": "开发者讨论如何通过多元化工具栈降低对特定AI厂商的依赖风险。",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "link": "",
+      "metric": {
+        "up": 154,
+        "comments": 166
+      },
+      "heat": 0.244,
+      "publishedAt": "2027-01-01T14:12:19.000Z"
     },
     {
       "id": "hf:paper:2612.51119",
@@ -241,40 +258,6 @@
       "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
-      "id": "github:unslothai/unsloth",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "unslothai/unsloth：Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "titleZh": "Unsloth：本地高效微调与运行大模型的利器",
-      "why": "支持本地训练多种热门大模型，因其极高的微调效率在开源社区备受关注。",
-      "url": "https://github.com/unslothai/unsloth",
-      "link": "",
-      "metric": {
-        "stars": 244,
-        "total": 86583
-      },
-      "heat": 0.232,
-      "publishedAt": "2027-01-01T23:47:38.209Z"
-    },
-    {
-      "id": "hn:51140488",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-      "titleZh": "Anthropic近期决策引争议，引发用户对公司走向的讨论",
-      "why": "用户对Anthropic员工争议言论及公司近期一系列决策表示担忧和不满。",
-      "url": "https://news.ycombinator.com/item?id=51140488",
-      "link": "",
-      "metric": {
-        "up": 155,
-        "comments": 144
-      },
-      "heat": 0.229,
-      "publishedAt": "2026-12-31T23:58:38.000Z"
-    },
-    {
       "id": "v2ex:1269135",
       "src": "v2ex",
       "source": "V2EX",
@@ -287,25 +270,8 @@
       "metric": {
         "comments": 34
       },
-      "heat": 0.217,
-      "publishedAt": "2026-12-31T09:48:18.000Z"
-    },
-    {
-      "id": "github:huggingface/speech-to-speech",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "huggingface/speech-to-speech：Build voice agents with open-source models",
-      "titleZh": "Speech-to-speech：基于开源模型的语音智能体构建框架",
-      "why": "Hugging Face 开源的语音交互开发框架，方便开发者快速构建语音助手。",
-      "url": "https://github.com/huggingface/speech-to-speech",
-      "link": "",
-      "metric": {
-        "stars": 225,
-        "total": 14741
-      },
       "heat": 0.214,
-      "publishedAt": "2027-01-01T23:47:38.209Z"
+      "publishedAt": "2026-12-31T09:48:18.000Z"
     },
     {
       "id": "hn:51148557",
@@ -318,11 +284,45 @@
       "url": "https://news.ycombinator.com/item?id=51148557",
       "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "metric": {
-        "up": 237,
-        "comments": 82
+        "up": 246,
+        "comments": 86
       },
-      "heat": 0.208,
+      "heat": 0.21,
       "publishedAt": "2027-01-01T16:38:30.000Z"
+    },
+    {
+      "id": "github:unslothai/unsloth",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "unslothai/unsloth：Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "titleZh": "Unsloth：本地高效微调与运行大模型的利器",
+      "why": "支持本地训练多种热门大模型，因其极高的微调效率在开源社区备受关注。",
+      "url": "https://github.com/unslothai/unsloth",
+      "link": "",
+      "metric": {
+        "stars": 200,
+        "total": 86591
+      },
+      "heat": 0.19,
+      "publishedAt": "2027-01-02T00:17:52.154Z"
+    },
+    {
+      "id": "github:huggingface/speech-to-speech",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "huggingface/speech-to-speech：Build voice agents with open-source models",
+      "titleZh": "Speech-to-speech：基于开源模型的语音智能体构建框架",
+      "why": "Hugging Face 开源的语音交互开发框架，方便开发者快速构建语音助手。",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "link": "",
+      "metric": {
+        "stars": 195,
+        "total": 14749
+      },
+      "heat": 0.186,
+      "publishedAt": "2027-01-02T00:17:52.154Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -335,28 +335,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12842,
-        "trend": 625
+        "likes": 12848,
+        "trend": 622
       },
-      "heat": 0.183,
+      "heat": 0.182,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "hn:51147014",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "titleZh": "如何避免被单一AI厂商深度绑定？",
-      "why": "开发者讨论如何通过多元化工具栈降低对特定AI厂商的依赖风险。",
-      "url": "https://news.ycombinator.com/item?id=51147014",
-      "link": "",
-      "metric": {
-        "up": 94,
-        "comments": 123
-      },
-      "heat": 0.176,
-      "publishedAt": "2027-01-01T14:12:19.000Z"
     },
     {
       "id": "hf:model:sand-ai/MAGI-2",
@@ -369,62 +352,11 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 744,
-        "trend": 579
+        "likes": 748,
+        "trend": 581
       },
-      "heat": 0.169,
+      "heat": 0.17,
       "publishedAt": "2026-12-20T10:55:29.000Z"
-    },
-    {
-      "id": "github:t8y2/motty",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "t8y2/motty：SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-      "titleZh": "Motty：集成 AI 助手与 MCP 的全能原生桌面工具",
-      "why": "集成了 SSH、AI 助手及 MCP 协议，无需 Webview 即可通过原生应用高效操作。",
-      "url": "https://github.com/t8y2/motty",
-      "link": "",
-      "metric": {
-        "stars": 160,
-        "total": 6888
-      },
-      "heat": 0.152,
-      "publishedAt": "2027-01-01T23:47:38.209Z"
-    },
-    {
-      "id": "hn:51141318",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "AI isn't out of control. Its CEOs are",
-      "titleZh": "AI 并不失控，失控的是这些 AI 公司 CEO",
-      "why": "科技界激烈辩论 AI 发展的核心控制权问题，引发关于企业责任与治理的广泛关注。",
-      "url": "https://news.ycombinator.com/item?id=51141318",
-      "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "metric": {
-        "up": 191,
-        "comments": 49
-      },
-      "heat": 0.15,
-      "publishedAt": "2027-01-01T01:20:18.000Z"
-    },
-    {
-      "id": "hf:model:neuphonic/neutts-mini-1",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "neuphonic/neutts-mini-1（text-to-speech）",
-      "titleZh": "语音合成模型 neutts-mini-1",
-      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
-      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-      "link": "",
-      "metric": {
-        "likes": 1090,
-        "trend": 501
-      },
-      "heat": 0.147,
-      "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
       "id": "github:nvidia/skillevaluator",
@@ -437,11 +369,45 @@
       "url": "https://github.com/NVIDIA/SkillEvaluator",
       "link": "",
       "metric": {
-        "stars": 153,
-        "total": 5842
+        "stars": 177,
+        "total": 5859
       },
-      "heat": 0.145,
-      "publishedAt": "2027-01-01T23:47:38.209Z"
+      "heat": 0.168,
+      "publishedAt": "2027-01-02T00:17:52.154Z"
+    },
+    {
+      "id": "hf:model:neuphonic/neutts-mini-1",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "neuphonic/neutts-mini-1（text-to-speech）",
+      "titleZh": "语音合成模型 neutts-mini-1",
+      "why": "一款轻量高效的文本转语音模型，因其易用性受到开发者的广泛好评。",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "link": "",
+      "metric": {
+        "likes": 1095,
+        "trend": 502
+      },
+      "heat": 0.147,
+      "publishedAt": "2026-12-15T14:57:55.000Z"
+    },
+    {
+      "id": "hn:51141318",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "AI isn't out of control. Its CEOs are",
+      "titleZh": "AI 并不失控，失控的是这些 AI 公司 CEO",
+      "why": "科技界激烈辩论 AI 发展的核心控制权问题，引发关于企业责任与治理的广泛关注。",
+      "url": "https://news.ycombinator.com/item?id=51141318",
+      "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "metric": {
+        "up": 192,
+        "comments": 49
+      },
+      "heat": 0.146,
+      "publishedAt": "2027-01-01T01:20:18.000Z"
     },
     {
       "id": "hf:model:FermionResearch/Neutrino-2",
@@ -454,10 +420,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1294,
-        "trend": 470
+        "likes": 1296,
+        "trend": 467
       },
-      "heat": 0.137,
+      "heat": 0.136,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -471,11 +437,28 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2673,
-        "trend": 439
+        "likes": 2677,
+        "trend": 438
       },
       "heat": 0.128,
       "publishedAt": "2026-12-10T21:32:05.000Z"
+    },
+    {
+      "id": "github:t8y2/motty",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "t8y2/motty：SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "titleZh": "Motty：集成 AI 助手与 MCP 的全能原生桌面工具",
+      "why": "集成了 SSH、AI 助手及 MCP 协议，无需 Webview 即可通过原生应用高效操作。",
+      "url": "https://github.com/t8y2/motty",
+      "link": "",
+      "metric": {
+        "stars": 124,
+        "total": 6900
+      },
+      "heat": 0.118,
+      "publishedAt": "2027-01-02T00:17:52.154Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -488,8 +471,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 18445,
-        "trend": 392
+        "likes": 18452,
+        "trend": 395
       },
       "heat": 0.115,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -505,7 +488,7 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5803,
+        "likes": 5806,
         "trend": 365
       },
       "heat": 0.107,
@@ -522,7 +505,7 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 3367,
+        "likes": 3370,
         "trend": 365
       },
       "heat": 0.107,
@@ -539,8 +522,8 @@
       "url": "https://huggingface.co/riverai-org/River-1-Base",
       "link": "",
       "metric": {
-        "likes": 400,
-        "trend": 361
+        "likes": 404,
+        "trend": 362
       },
       "heat": 0.106,
       "publishedAt": "2026-12-31T02:52:44.000Z"
@@ -556,8 +539,8 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1493,
-        "trend": 356
+        "likes": 1496,
+        "trend": 357
       },
       "heat": 0.104,
       "publishedAt": "2026-12-01T12:44:53.000Z"
@@ -575,7 +558,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.102,
+      "heat": 0.101,
       "publishedAt": "2027-01-01T04:31:24.000Z"
     },
     {
@@ -589,10 +572,10 @@
       "url": "https://news.ycombinator.com/item?id=51141341",
       "link": "https://opengamemaster.com/",
       "metric": {
-        "up": 66,
+        "up": 68,
         "comments": 58
       },
-      "heat": 0.094,
+      "heat": 0.093,
       "publishedAt": "2027-01-01T01:22:38.000Z"
     },
     {
@@ -608,7 +591,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.083,
+      "heat": 0.082,
       "publishedAt": "2026-12-31T04:50:27.000Z"
     },
     {
@@ -622,10 +605,10 @@
       "url": "https://news.ycombinator.com/item?id=51152038",
       "link": "https://arxiv.org/abs/2612.49265",
       "metric": {
-        "up": 93,
-        "comments": 23
+        "up": 108,
+        "comments": 25
       },
-      "heat": 0.072,
+      "heat": 0.079,
       "publishedAt": "2027-01-01T20:54:03.000Z"
     },
     {
@@ -642,7 +625,7 @@
         "up": 80,
         "comments": 6
       },
-      "heat": 0.048,
+      "heat": 0.046,
       "publishedAt": "2027-01-01T15:29:57.000Z"
     },
     {
@@ -659,8 +642,42 @@
         "up": 66,
         "comments": 10
       },
-      "heat": 0.045,
+      "heat": 0.043,
       "publishedAt": "2027-01-01T02:27:19.000Z"
+    },
+    {
+      "id": "github:alexsjones/llmfit",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
+      "titleZh": "LLMfit：一行命令检测硬件适配的模型工具",
+      "why": "通过简单的命令即可快速匹配适合当前硬件运行的大模型，简化模型测试流程。",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "link": "",
+      "metric": {
+        "stars": 45,
+        "total": 42467
+      },
+      "heat": 0.043,
+      "publishedAt": "2027-01-02T00:17:52.154Z"
+    },
+    {
+      "id": "hn:51149095",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+      "titleZh": "Anthropic 承认意外向第三方泄露用户聊天与位置数据",
+      "why": "用户对大模型厂商的数据隐私处理安全问题表示高度关注。",
+      "url": "https://news.ycombinator.com/item?id=51149095",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "metric": {
+        "up": 57,
+        "comments": 12
+      },
+      "heat": 0.041,
+      "publishedAt": "2027-01-01T17:20:37.000Z"
     },
     {
       "id": "v2ex:1269183",
@@ -677,22 +694,6 @@
       },
       "heat": 0.038,
       "publishedAt": "2026-12-31T16:11:39.000Z"
-    },
-    {
-      "id": "v2ex:1269286",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "用国模的小伙伴，有没有感觉 kimi3.2flash 比 DeepSeek4.1 1214 好用",
-      "titleZh": "Kimi 3.2 Flash 和 DeepSeek 对比使用体验",
-      "why": "网友讨论两款国产模型在思考深度与 Token 消耗效率上的差异。",
-      "url": "https://www.v2ex.com/t/1269286",
-      "link": "",
-      "metric": {
-        "comments": 6
-      },
-      "heat": 0.038,
-      "publishedAt": "2027-01-01T09:58:36.000Z"
     }
   ],
   "homeCount": 5
