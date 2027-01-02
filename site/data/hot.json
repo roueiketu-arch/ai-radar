@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:47:41.687Z",
+  "updatedAt": "2027-01-02T10:17:38.724Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 16
+      "count": 14
     },
     "github": {
       "ok": true,
@@ -20,22 +20,6 @@
   },
   "items": [
     {
-      "id": "v2ex:1269135",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "有必要 claude 吗？",
-      "titleZh": "有了公司提供的AI工具，还有必要自费订阅Claude吗？",
-      "why": "开发者探讨在已有企业级AI工具的前提下，Claude在编码效率和质量上的差异与必要性。",
-      "url": "https://www.v2ex.com/t/1269135",
-      "link": "",
-      "metric": {
-        "comments": 35
-      },
-      "heat": 1,
-      "publishedAt": "2026-12-31T09:48:18.000Z"
-    },
-    {
       "id": "github:mattpocock/skills",
       "src": "github",
       "source": "GitHub 趋势",
@@ -47,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 1051,
-        "total": 365404
+        "total": 365441
       },
       "heat": 1,
-      "publishedAt": "2027-01-02T09:47:41.687Z"
+      "publishedAt": "2027-01-02T10:17:38.724Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -63,8 +47,8 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 4351,
-        "trend": 3540
+        "likes": 4361,
+        "trend": 3549
       },
       "heat": 1,
       "publishedAt": "2026-12-17T03:48:21.000Z"
@@ -81,10 +65,10 @@
       "link": "",
       "metric": {
         "stars": 909,
-        "total": 228738
+        "total": 228765
       },
       "heat": 0.865,
-      "publishedAt": "2027-01-02T09:47:41.687Z"
+      "publishedAt": "2027-01-02T10:17:38.724Z"
     },
     {
       "id": "hn:51147014",
@@ -97,28 +81,11 @@
       "url": "https://news.ycombinator.com/item?id=51147014",
       "link": "",
       "metric": {
-        "up": 538,
-        "comments": 477
+        "up": 554,
+        "comments": 488
       },
-      "heat": 0.546,
+      "heat": 0.558,
       "publishedAt": "2027-01-01T14:12:19.000Z"
-    },
-    {
-      "id": "hn:51147543",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-      "titleZh": "硅谷对AI的狂热被指像宗教信仰",
-      "why": "网友探讨硅谷科技圈对AI技术产生的过度崇拜与非理性预期。",
-      "url": "https://news.ycombinator.com/item?id=51147543",
-      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-      "metric": {
-        "up": 453,
-        "comments": 399
-      },
-      "heat": 0.458,
-      "publishedAt": "2027-01-01T15:04:49.000Z"
     },
     {
       "id": "v2ex:1269230",
@@ -133,8 +100,25 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.457,
+      "heat": 0.5,
       "publishedAt": "2027-01-01T04:31:24.000Z"
+    },
+    {
+      "id": "hn:51147543",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "titleZh": "硅谷对AI的狂热被指像宗教信仰",
+      "why": "网友探讨硅谷科技圈对AI技术产生的过度崇拜与非理性预期。",
+      "url": "https://news.ycombinator.com/item?id=51147543",
+      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "metric": {
+        "up": 455,
+        "comments": 401
+      },
+      "heat": 0.458,
+      "publishedAt": "2027-01-01T15:04:49.000Z"
     },
     {
       "id": "hf:paper:2612.51192",
@@ -150,7 +134,7 @@
         "up": 40,
         "comments": 4
       },
-      "heat": 0.452,
+      "heat": 0.451,
       "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
@@ -165,10 +149,10 @@
       "link": "",
       "metric": {
         "stars": 444,
-        "total": 56611
+        "total": 56614
       },
       "heat": 0.422,
-      "publishedAt": "2027-01-02T09:47:41.687Z"
+      "publishedAt": "2027-01-02T10:17:38.724Z"
     },
     {
       "id": "github:davidhdev/react-bits",
@@ -182,10 +166,10 @@
       "link": "",
       "metric": {
         "stars": 397,
-        "total": 57027
+        "total": 57052
       },
       "heat": 0.378,
-      "publishedAt": "2027-01-02T09:47:41.687Z"
+      "publishedAt": "2027-01-02T10:17:38.724Z"
     },
     {
       "id": "hn:51145835",
@@ -198,10 +182,10 @@
       "url": "https://news.ycombinator.com/item?id=51145835",
       "link": "",
       "metric": {
-        "up": 425,
+        "up": 426,
         "comments": 289
       },
-      "heat": 0.367,
+      "heat": 0.366,
       "publishedAt": "2027-01-01T12:02:37.000Z"
     },
     {
@@ -215,8 +199,8 @@
       "url": "https://news.ycombinator.com/item?id=51147905",
       "link": "https://timjansen.id/p/feed/post/21",
       "metric": {
-        "up": 387,
-        "comments": 228
+        "up": 390,
+        "comments": 229
       },
       "heat": 0.309,
       "publishedAt": "2027-01-01T15:42:20.000Z"
@@ -233,27 +217,10 @@
       "link": "",
       "metric": {
         "stars": 309,
-        "total": 9254
+        "total": 9265
       },
       "heat": 0.294,
-      "publishedAt": "2027-01-02T09:47:41.687Z"
-    },
-    {
-      "id": "hf:model:openbmb/MiniCPM-o-5_5",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "openbmb/MiniCPM-o-5_5（any-to-any）",
-      "titleZh": "MiniCPM-o-5_5：支持任意模态输入输出的多模态模型",
-      "why": "该模型因支持灵活的 any-to-any 多模态交互能力，在 Hugging Face 上受到社区广泛关注。",
-      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
-      "link": "",
-      "metric": {
-        "likes": 1125,
-        "trend": 927
-      },
-      "heat": 0.262,
-      "publishedAt": "2026-12-28T07:14:29.000Z"
+      "publishedAt": "2027-01-02T10:17:38.724Z"
     },
     {
       "id": "v2ex:1269379",
@@ -268,7 +235,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.257,
+      "heat": 0.281,
       "publishedAt": "2027-01-02T03:34:39.000Z"
     },
     {
@@ -284,8 +251,25 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.257,
+      "heat": 0.281,
       "publishedAt": "2027-01-01T09:58:36.000Z"
+    },
+    {
+      "id": "hf:model:openbmb/MiniCPM-o-5_5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "openbmb/MiniCPM-o-5_5（any-to-any）",
+      "titleZh": "MiniCPM-o-5_5：支持任意模态输入输出的多模态模型",
+      "why": "该模型因支持灵活的 any-to-any 多模态交互能力，在 Hugging Face 上受到社区广泛关注。",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "link": "",
+      "metric": {
+        "likes": 1125,
+        "trend": 927
+      },
+      "heat": 0.261,
+      "publishedAt": "2026-12-28T07:14:29.000Z"
     },
     {
       "id": "hf:paper:2612.51119",
@@ -301,7 +285,7 @@
         "up": 22,
         "comments": 2
       },
-      "heat": 0.249,
+      "heat": 0.248,
       "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
@@ -315,10 +299,10 @@
       "url": "https://news.ycombinator.com/item?id=51148557",
       "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "metric": {
-        "up": 305,
+        "up": 310,
         "comments": 111
       },
-      "heat": 0.193,
+      "heat": 0.194,
       "publishedAt": "2027-01-01T16:38:30.000Z"
     },
     {
@@ -333,27 +317,10 @@
       "link": "",
       "metric": {
         "stars": 200,
-        "total": 86743
+        "total": 86753
       },
       "heat": 0.19,
-      "publishedAt": "2027-01-02T09:47:41.687Z"
-    },
-    {
-      "id": "github:huggingface/speech-to-speech",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "huggingface/speech-to-speech：Build voice agents with open-source models",
-      "titleZh": "Speech-to-speech：基于开源模型的语音智能体构建框架",
-      "why": "Hugging Face 开源的语音交互开发框架，方便开发者快速构建语音助手。",
-      "url": "https://github.com/huggingface/speech-to-speech",
-      "link": "",
-      "metric": {
-        "stars": 195,
-        "total": 14937
-      },
-      "heat": 0.186,
-      "publishedAt": "2027-01-02T09:47:41.687Z"
+      "publishedAt": "2027-01-02T10:17:38.724Z"
     },
     {
       "id": "hn:51154827",
@@ -366,28 +333,11 @@
       "url": "https://news.ycombinator.com/item?id=51154827",
       "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
       "metric": {
-        "up": 255,
-        "comments": 121
+        "up": 267,
+        "comments": 125
       },
-      "heat": 0.182,
+      "heat": 0.188,
       "publishedAt": "2027-01-02T01:14:47.000Z"
-    },
-    {
-      "id": "hf:model:Qwen/Qwen4-35B-A3B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
-      "titleZh": "阿里发布Qwen4-35B-A3B模型",
-      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "link": "",
-      "metric": {
-        "likes": 12915,
-        "trend": 640
-      },
-      "heat": 0.181,
-      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "v2ex:1269183",
@@ -402,8 +352,42 @@
       "metric": {
         "comments": 6
       },
-      "heat": 0.171,
+      "heat": 0.188,
       "publishedAt": "2026-12-31T16:11:39.000Z"
+    },
+    {
+      "id": "github:huggingface/speech-to-speech",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "huggingface/speech-to-speech：Build voice agents with open-source models",
+      "titleZh": "Speech-to-speech：基于开源模型的语音智能体构建框架",
+      "why": "Hugging Face 开源的语音交互开发框架，方便开发者快速构建语音助手。",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "link": "",
+      "metric": {
+        "stars": 195,
+        "total": 14948
+      },
+      "heat": 0.186,
+      "publishedAt": "2027-01-02T10:17:38.724Z"
+    },
+    {
+      "id": "hf:model:Qwen/Qwen4-35B-A3B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Qwen/Qwen4-35B-A3B（image-text-to-text）",
+      "titleZh": "阿里发布Qwen4-35B-A3B模型",
+      "why": "该模型凭借高效的架构在Hugging Face热门榜单获得极高关注。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "link": "",
+      "metric": {
+        "likes": 12920,
+        "trend": 643
+      },
+      "heat": 0.181,
+      "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
       "id": "hf:model:sand-ai/MAGI-2",
@@ -416,8 +400,8 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 776,
-        "trend": 598
+        "likes": 777,
+        "trend": 599
       },
       "heat": 0.169,
       "publishedAt": "2026-12-20T10:55:29.000Z"
@@ -434,10 +418,10 @@
       "link": "",
       "metric": {
         "stars": 177,
-        "total": 6122
+        "total": 6138
       },
       "heat": 0.168,
-      "publishedAt": "2027-01-02T09:47:41.687Z"
+      "publishedAt": "2027-01-02T10:17:38.724Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -451,9 +435,9 @@
       "link": "",
       "metric": {
         "likes": 1125,
-        "trend": 497
+        "trend": 494
       },
-      "heat": 0.14,
+      "heat": 0.139,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -468,9 +452,9 @@
       "link": "",
       "metric": {
         "likes": 1349,
-        "trend": 445
+        "trend": 444
       },
-      "heat": 0.126,
+      "heat": 0.125,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -485,7 +469,7 @@
       "link": "",
       "metric": {
         "likes": 2705,
-        "trend": 430
+        "trend": 429
       },
       "heat": 0.121,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -502,27 +486,10 @@
       "link": "",
       "metric": {
         "stars": 124,
-        "total": 7168
+        "total": 7174
       },
       "heat": 0.118,
-      "publishedAt": "2027-01-02T09:47:41.687Z"
-    },
-    {
-      "id": "hf:model:Lightricks/LTX-2.5",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "Lightricks/LTX-2.5（image-to-video）",
-      "titleZh": "视频生成模型LTX-2.5火爆上线",
-      "why": "LTX-2.5作为高性能图像转视频模型，在社区中下载量与讨论度极高。",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "link": "",
-      "metric": {
-        "likes": 18515,
-        "trend": 406
-      },
-      "heat": 0.115,
-      "publishedAt": "2026-07-23T07:55:24.000Z"
+      "publishedAt": "2027-01-02T10:17:38.724Z"
     },
     {
       "id": "hn:51152038",
@@ -535,11 +502,28 @@
       "url": "https://news.ycombinator.com/item?id=51152038",
       "link": "https://arxiv.org/abs/2612.49265",
       "metric": {
-        "up": 235,
-        "comments": 34
+        "up": 237,
+        "comments": 39
       },
-      "heat": 0.111,
+      "heat": 0.115,
       "publishedAt": "2027-01-01T20:54:03.000Z"
+    },
+    {
+      "id": "hf:model:Lightricks/LTX-2.5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "Lightricks/LTX-2.5（image-to-video）",
+      "titleZh": "视频生成模型LTX-2.5火爆上线",
+      "why": "LTX-2.5作为高性能图像转视频模型，在社区中下载量与讨论度极高。",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "link": "",
+      "metric": {
+        "likes": 18521,
+        "trend": 407
+      },
+      "heat": 0.115,
+      "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
       "id": "hf:model:riverai-org/River-1-Base",
@@ -552,8 +536,8 @@
       "url": "https://huggingface.co/riverai-org/River-1-Base",
       "link": "",
       "metric": {
-        "likes": 447,
-        "trend": 392
+        "likes": 449,
+        "trend": 394
       },
       "heat": 0.111,
       "publishedAt": "2026-12-31T02:52:44.000Z"
@@ -569,7 +553,7 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5834,
+        "likes": 5835,
         "trend": 364
       },
       "heat": 0.103,
@@ -593,21 +577,38 @@
       "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
-      "id": "hf:model:facebook/stem-fission",
+      "id": "hf:model:zai-org/GLM-5.4",
       "src": "hf",
       "source": "Hugging Face",
       "kind": "model",
-      "title": "facebook/stem-fission（audio-to-audio）",
-      "titleZh": "Meta 开源音频分离模型 stem-fission",
-      "why": "Meta 在 Hugging Face 上发布的高热度音频处理模型，可进行精准的音频分离。",
-      "url": "https://huggingface.co/facebook/stem-fission",
+      "title": "zai-org/GLM-5.4（image-text-to-text）",
+      "titleZh": "Hugging Face 热门模型 GLM-5.4",
+      "why": "作为 Hugging Face 热门模型，因其在生成任务中的表现受到社区关注。",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 466,
+        "likes": 1506,
         "trend": 338
       },
       "heat": 0.095,
-      "publishedAt": "2026-12-24T07:45:33.000Z"
+      "publishedAt": "2026-12-01T12:44:53.000Z"
+    },
+    {
+      "id": "hn:51152617",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "titleZh": "Grok 服务条款争议：平台宣称拥有用户内容的使用权",
+      "why": "网友热议 Grok 使用条款中关于平台可随意使用和传播用户作品的权利，引发隐私与版权担忧。",
+      "url": "https://news.ycombinator.com/item?id=51152617",
+      "link": "https://spacexsi.com/legal/terms-of-service",
+      "metric": {
+        "up": 138,
+        "comments": 21
+      },
+      "heat": 0.066,
+      "publishedAt": "2027-01-01T21:44:14.000Z"
     },
     {
       "id": "v2ex:1269421",
@@ -622,25 +623,8 @@
       "metric": {
         "comments": 2
       },
-      "heat": 0.057,
+      "heat": 0.063,
       "publishedAt": "2027-01-02T07:41:58.000Z"
-    },
-    {
-      "id": "hn:51152617",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
-      "titleZh": "Grok 服务条款争议：平台宣称拥有用户内容的使用权",
-      "why": "网友热议 Grok 使用条款中关于平台可随意使用和传播用户作品的权利，引发隐私与版权担忧。",
-      "url": "https://news.ycombinator.com/item?id=51152617",
-      "link": "https://spacexsi.com/legal/terms-of-service",
-      "metric": {
-        "up": 115,
-        "comments": 15
-      },
-      "heat": 0.053,
-      "publishedAt": "2027-01-01T21:44:14.000Z"
     },
     {
       "id": "github:alexsjones/llmfit",
@@ -654,10 +638,10 @@
       "link": "",
       "metric": {
         "stars": 45,
-        "total": 42614
+        "total": 42619
       },
       "heat": 0.043,
-      "publishedAt": "2027-01-02T09:47:41.687Z"
+      "publishedAt": "2027-01-02T10:17:38.724Z"
     },
     {
       "id": "hn:51154938",
@@ -692,6 +676,23 @@
       },
       "heat": 0.037,
       "publishedAt": "2027-01-01T15:29:57.000Z"
+    },
+    {
+      "id": "hn:51149095",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+      "titleZh": "Anthropic 承认意外向第三方泄露用户聊天与位置数据",
+      "why": "用户对大模型厂商的数据隐私处理安全问题表示高度关注。",
+      "url": "https://news.ycombinator.com/item?id=51149095",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "metric": {
+        "up": 68,
+        "comments": 13
+      },
+      "heat": 0.034,
+      "publishedAt": "2027-01-01T17:20:37.000Z"
     }
   ],
   "homeCount": 5
