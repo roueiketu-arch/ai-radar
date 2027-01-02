@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:47:38.879Z",
+  "updatedAt": "2027-01-02T01:17:39.080Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 22
+      "count": 23
     },
     "github": {
       "ok": true,
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 1051,
-        "total": 364826
+        "total": 364858
       },
       "heat": 1,
-      "publishedAt": "2027-01-02T00:47:38.879Z"
+      "publishedAt": "2027-01-02T01:17:39.080Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -47,8 +47,8 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 4212,
-        "trend": 3432
+        "likes": 4226,
+        "trend": 3441
       },
       "heat": 1,
       "publishedAt": "2026-12-17T03:48:21.000Z"
@@ -65,10 +65,10 @@
       "link": "",
       "metric": {
         "stars": 909,
-        "total": 228342
+        "total": 228369
       },
       "heat": 0.865,
-      "publishedAt": "2027-01-02T00:47:38.879Z"
+      "publishedAt": "2027-01-02T01:17:39.080Z"
     },
     {
       "id": "hn:51147543",
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=51147543",
       "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "metric": {
-        "up": 429,
-        "comments": 381
+        "up": 431,
+        "comments": 385
       },
-      "heat": 0.583,
+      "heat": 0.579,
       "publishedAt": "2027-01-01T15:04:49.000Z"
     },
     {
@@ -98,10 +98,10 @@
       "url": "https://news.ycombinator.com/item?id=51143884",
       "link": "https://github.com/openai/codex/issues/71902",
       "metric": {
-        "up": 969,
+        "up": 972,
         "comments": 2
       },
-      "heat": 0.476,
+      "heat": 0.471,
       "publishedAt": "2027-01-01T07:21:10.000Z"
     },
     {
@@ -115,10 +115,10 @@
       "url": "https://news.ycombinator.com/item?id=51145835",
       "link": "",
       "metric": {
-        "up": 414,
-        "comments": 271
+        "up": 416,
+        "comments": 274
       },
-      "heat": 0.468,
+      "heat": 0.465,
       "publishedAt": "2027-01-01T12:02:37.000Z"
     },
     {
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 444,
-        "total": 56464
+        "total": 56477
       },
       "heat": 0.422,
-      "publishedAt": "2027-01-02T00:47:38.879Z"
+      "publishedAt": "2027-01-02T01:17:39.080Z"
     },
     {
       "id": "hf:paper:2612.51192",
@@ -150,9 +150,9 @@
       "link": "",
       "metric": {
         "up": 33,
-        "comments": 2
+        "comments": 3
       },
-      "heat": 0.385,
+      "heat": 0.384,
       "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
@@ -167,10 +167,27 @@
       "link": "",
       "metric": {
         "stars": 397,
-        "total": 56693
+        "total": 56722
       },
       "heat": 0.378,
-      "publishedAt": "2027-01-02T00:47:38.879Z"
+      "publishedAt": "2027-01-02T01:17:39.080Z"
+    },
+    {
+      "id": "hn:51147014",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "titleZh": "如何避免被单一AI厂商深度绑定？",
+      "why": "开发者讨论如何通过多元化工具栈降低对特定AI厂商的依赖风险。",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "link": "",
+      "metric": {
+        "up": 224,
+        "comments": 230
+      },
+      "heat": 0.33,
+      "publishedAt": "2027-01-01T14:12:19.000Z"
     },
     {
       "id": "hn:51147905",
@@ -183,10 +200,10 @@
       "url": "https://news.ycombinator.com/item?id=51147905",
       "link": "https://timjansen.id/p/feed/post/21",
       "metric": {
-        "up": 279,
-        "comments": 173
+        "up": 283,
+        "comments": 177
       },
-      "heat": 0.306,
+      "heat": 0.307,
       "publishedAt": "2027-01-01T15:42:20.000Z"
     },
     {
@@ -201,27 +218,10 @@
       "link": "",
       "metric": {
         "stars": 309,
-        "total": 9135
+        "total": 9143
       },
       "heat": 0.294,
-      "publishedAt": "2027-01-02T00:47:38.879Z"
-    },
-    {
-      "id": "hn:51147014",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "titleZh": "如何避免被单一AI厂商深度绑定？",
-      "why": "开发者讨论如何通过多元化工具栈降低对特定AI厂商的依赖风险。",
-      "url": "https://news.ycombinator.com/item?id=51147014",
-      "link": "",
-      "metric": {
-        "up": 191,
-        "comments": 201
-      },
-      "heat": 0.29,
-      "publishedAt": "2027-01-01T14:12:19.000Z"
+      "publishedAt": "2027-01-02T01:17:39.080Z"
     },
     {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
@@ -234,7 +234,7 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 1086,
+        "likes": 1087,
         "trend": 897
       },
       "heat": 0.261,
@@ -254,8 +254,25 @@
         "up": 20,
         "comments": 2
       },
-      "heat": 0.233,
+      "heat": 0.232,
       "publishedAt": "2026-12-30T19:00:00.000Z"
+    },
+    {
+      "id": "hn:51148557",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "titleZh": "Claude 新版本疑似更倾向于植入用户追踪代码",
+      "why": "社区讨论 Claude 在代码编写任务中更主动地引入追踪机制，引发隐私担忧。",
+      "url": "https://news.ycombinator.com/item?id=51148557",
+      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "metric": {
+        "up": 254,
+        "comments": 93
+      },
+      "heat": 0.212,
+      "publishedAt": "2027-01-01T16:38:30.000Z"
     },
     {
       "id": "v2ex:1269135",
@@ -270,25 +287,24 @@
       "metric": {
         "comments": 34
       },
-      "heat": 0.213,
+      "heat": 0.209,
       "publishedAt": "2026-12-31T09:48:18.000Z"
     },
     {
-      "id": "hn:51148557",
-      "src": "hn",
-      "source": "Hacker News",
+      "id": "v2ex:1269258",
+      "src": "v2ex",
+      "source": "V2EX",
       "kind": "discussion",
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "titleZh": "Claude 新版本疑似更倾向于植入用户追踪代码",
-      "why": "社区讨论 Claude 在代码编写任务中更主动地引入追踪机制，引发隐私担忧。",
-      "url": "https://news.ycombinator.com/item?id=51148557",
-      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "title": "你还在将“规划”+“执行”+“审查”分派给不同模型嘛？",
+      "titleZh": "AI Agent开发：强模型“一条龙”模式优于混合模型",
+      "why": "开发者讨论认为混合模型架构效率低且成本高，强模型处理全流程效果更好。",
+      "url": "https://www.v2ex.com/t/1269258",
+      "link": "",
       "metric": {
-        "up": 251,
-        "comments": 88
+        "comments": 16
       },
-      "heat": 0.209,
-      "publishedAt": "2027-01-01T16:38:30.000Z"
+      "heat": 0.19,
+      "publishedAt": "2027-01-01T07:07:46.000Z"
     },
     {
       "id": "github:unslothai/unsloth",
@@ -302,10 +318,10 @@
       "link": "",
       "metric": {
         "stars": 200,
-        "total": 86601
+        "total": 86613
       },
       "heat": 0.19,
-      "publishedAt": "2027-01-02T00:47:38.879Z"
+      "publishedAt": "2027-01-02T01:17:39.080Z"
     },
     {
       "id": "github:huggingface/speech-to-speech",
@@ -319,10 +335,10 @@
       "link": "",
       "metric": {
         "stars": 195,
-        "total": 14753
+        "total": 14765
       },
       "heat": 0.186,
-      "publishedAt": "2027-01-02T00:47:38.879Z"
+      "publishedAt": "2027-01-02T01:17:39.080Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -335,10 +351,10 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12853,
+        "likes": 12858,
         "trend": 623
       },
-      "heat": 0.182,
+      "heat": 0.181,
       "publishedAt": "2026-12-03T02:45:46.000Z"
     },
     {
@@ -352,8 +368,8 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 751,
-        "trend": 582
+        "likes": 756,
+        "trend": 584
       },
       "heat": 0.17,
       "publishedAt": "2026-12-20T10:55:29.000Z"
@@ -370,10 +386,10 @@
       "link": "",
       "metric": {
         "stars": 177,
-        "total": 5873
+        "total": 5890
       },
       "heat": 0.168,
-      "publishedAt": "2027-01-02T00:47:38.879Z"
+      "publishedAt": "2027-01-02T01:17:39.080Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -386,8 +402,8 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 1098,
-        "trend": 502
+        "likes": 1102,
+        "trend": 503
       },
       "heat": 0.146,
       "publishedAt": "2026-12-15T14:57:55.000Z"
@@ -403,10 +419,10 @@
       "url": "https://news.ycombinator.com/item?id=51141318",
       "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
       "metric": {
-        "up": 193,
+        "up": 194,
         "comments": 49
       },
-      "heat": 0.142,
+      "heat": 0.141,
       "publishedAt": "2027-01-01T01:20:18.000Z"
     },
     {
@@ -421,7 +437,7 @@
       "link": "",
       "metric": {
         "likes": 1299,
-        "trend": 464
+        "trend": 463
       },
       "heat": 0.135,
       "publishedAt": "2026-12-23T13:48:21.000Z"
@@ -437,8 +453,8 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2681,
-        "trend": 437
+        "likes": 2684,
+        "trend": 436
       },
       "heat": 0.127,
       "publishedAt": "2026-12-10T21:32:05.000Z"
@@ -455,10 +471,10 @@
       "link": "",
       "metric": {
         "stars": 124,
-        "total": 6906
+        "total": 6920
       },
       "heat": 0.118,
-      "publishedAt": "2027-01-02T00:47:38.879Z"
+      "publishedAt": "2027-01-02T01:17:39.080Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -471,8 +487,8 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 18458,
-        "trend": 397
+        "likes": 18462,
+        "trend": 400
       },
       "heat": 0.116,
       "publishedAt": "2026-07-23T07:55:24.000Z"
@@ -488,28 +504,11 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 3371,
+        "likes": 3374,
         "trend": 366
       },
-      "heat": 0.107,
-      "publishedAt": "2026-12-16T13:29:19.000Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "DeepSeek-V4.1-Flash-1214模型发布",
-      "why": "DeepSeek推出的多模态大模型，因其极高的人气和下载量在Hugging Face引发关注",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 5807,
-        "trend": 363
-      },
       "heat": 0.106,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
+      "publishedAt": "2026-12-16T13:29:19.000Z"
     },
     {
       "id": "hf:model:riverai-org/River-1-Base",
@@ -522,11 +521,28 @@
       "url": "https://huggingface.co/riverai-org/River-1-Base",
       "link": "",
       "metric": {
-        "likes": 407,
-        "trend": 363
+        "likes": 412,
+        "trend": 364
       },
       "heat": 0.106,
       "publishedAt": "2026-12-31T02:52:44.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "DeepSeek-V4.1-Flash-1214模型发布",
+      "why": "DeepSeek推出的多模态大模型，因其极高的人气和下载量在Hugging Face引发关注",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 5808,
+        "trend": 360
+      },
+      "heat": 0.105,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hf:model:zai-org/GLM-5.4",
@@ -539,7 +555,7 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "link": "",
       "metric": {
-        "likes": 1496,
+        "likes": 1497,
         "trend": 357
       },
       "heat": 0.104,
@@ -558,7 +574,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.1,
+      "heat": 0.098,
       "publishedAt": "2027-01-01T04:31:24.000Z"
     },
     {
@@ -572,10 +588,10 @@
       "url": "https://news.ycombinator.com/item?id=51141341",
       "link": "https://opengamemaster.com/",
       "metric": {
-        "up": 68,
+        "up": 69,
         "comments": 58
       },
-      "heat": 0.09,
+      "heat": 0.089,
       "publishedAt": "2027-01-01T01:22:38.000Z"
     },
     {
@@ -589,10 +605,10 @@
       "url": "https://news.ycombinator.com/item?id=51152038",
       "link": "https://arxiv.org/abs/2612.49265",
       "metric": {
-        "up": 119,
+        "up": 128,
         "comments": 25
       },
-      "heat": 0.083,
+      "heat": 0.086,
       "publishedAt": "2027-01-01T20:54:03.000Z"
     },
     {
@@ -608,7 +624,7 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.081,
+      "heat": 0.08,
       "publishedAt": "2026-12-31T04:50:27.000Z"
     },
     {
@@ -625,7 +641,7 @@
         "up": 81,
         "comments": 6
       },
-      "heat": 0.046,
+      "heat": 0.045,
       "publishedAt": "2027-01-01T15:29:57.000Z"
     },
     {
@@ -640,10 +656,10 @@
       "link": "",
       "metric": {
         "stars": 45,
-        "total": 42475
+        "total": 42481
       },
       "heat": 0.043,
-      "publishedAt": "2027-01-02T00:47:38.879Z"
+      "publishedAt": "2027-01-02T01:17:39.080Z"
     },
     {
       "id": "hn:51141956",
@@ -659,7 +675,7 @@
         "up": 66,
         "comments": 10
       },
-      "heat": 0.042,
+      "heat": 0.041,
       "publishedAt": "2027-01-01T02:27:19.000Z"
     },
     {
@@ -673,27 +689,11 @@
       "url": "https://news.ycombinator.com/item?id=51149095",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
       "metric": {
-        "up": 59,
+        "up": 60,
         "comments": 12
       },
       "heat": 0.041,
       "publishedAt": "2027-01-01T17:20:37.000Z"
-    },
-    {
-      "id": "v2ex:1269183",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
-      "titleZh": "ChatGPT与Claude被曝存在非预期的数据收集行为",
-      "why": "开发者发现编程助手在关闭分析选项后，仍会上传本地代码，引发社区对隐私安全的担忧。",
-      "url": "https://www.v2ex.com/t/1269183",
-      "link": "",
-      "metric": {
-        "comments": 6
-      },
-      "heat": 0.038,
-      "publishedAt": "2026-12-31T16:11:39.000Z"
     }
   ],
   "homeCount": 5
