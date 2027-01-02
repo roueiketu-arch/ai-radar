@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-02T06:47:40.212Z",
+  "updatedAt": "2027-01-02T07:16:13.152Z",
   "sources": {
     "hn": {
       "ok": true,
-      "count": 20
+      "count": 19
     },
     "v2ex": {
       "ok": true,
-      "count": 20
+      "count": 17
     },
     "github": {
       "ok": true,
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 1051,
-        "total": 365197
+        "total": 365233
       },
       "heat": 1,
-      "publishedAt": "2027-01-02T06:47:40.212Z"
+      "publishedAt": "2027-01-02T07:16:13.152Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -47,8 +47,8 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 4308,
-        "trend": 3508
+        "likes": 4316,
+        "trend": 3512
       },
       "heat": 1,
       "publishedAt": "2026-12-17T03:48:21.000Z"
@@ -65,10 +65,10 @@
       "link": "",
       "metric": {
         "stars": 909,
-        "total": 228611
+        "total": 228628
       },
       "heat": 0.865,
-      "publishedAt": "2027-01-02T06:47:40.212Z"
+      "publishedAt": "2027-01-02T07:16:13.152Z"
     },
     {
       "id": "hn:51147014",
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=51147014",
       "link": "",
       "metric": {
-        "up": 456,
-        "comments": 414
+        "up": 472,
+        "comments": 425
       },
-      "heat": 0.515,
+      "heat": 0.523,
       "publishedAt": "2027-01-01T14:12:19.000Z"
     },
     {
@@ -98,11 +98,28 @@
       "url": "https://news.ycombinator.com/item?id=51147543",
       "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "metric": {
-        "up": 447,
-        "comments": 393
+        "up": 449,
+        "comments": 396
       },
-      "heat": 0.495,
+      "heat": 0.491,
       "publishedAt": "2027-01-01T15:04:49.000Z"
+    },
+    {
+      "id": "hf:paper:2612.51192",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "paper",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "titleZh": "DreamOne：通过视频预测实现具身智能的自我进化",
+      "why": "研究者通过让世界模型进行视频想象，提升了机器人在未见任务中的动作预测与泛化能力。",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "link": "",
+      "metric": {
+        "up": 38,
+        "comments": 4
+      },
+      "heat": 0.433,
+      "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
       "id": "github:keygraphhq/shannon",
@@ -116,27 +133,10 @@
       "link": "",
       "metric": {
         "stars": 444,
-        "total": 56568
+        "total": 56576
       },
       "heat": 0.422,
-      "publishedAt": "2027-01-02T06:47:40.212Z"
-    },
-    {
-      "id": "hf:paper:2612.51192",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "paper",
-      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
-      "titleZh": "DreamOne：通过视频预测实现具身智能的自我进化",
-      "why": "研究者通过让世界模型进行视频想象，提升了机器人在未见任务中的动作预测与泛化能力。",
-      "url": "https://huggingface.co/papers/2612.51192",
-      "link": "",
-      "metric": {
-        "up": 37,
-        "comments": 4
-      },
-      "heat": 0.422,
-      "publishedAt": "2026-12-30T19:00:00.000Z"
+      "publishedAt": "2027-01-02T07:16:13.152Z"
     },
     {
       "id": "hn:51145835",
@@ -149,10 +149,10 @@
       "url": "https://news.ycombinator.com/item?id=51145835",
       "link": "",
       "metric": {
-        "up": 423,
-        "comments": 286
+        "up": 424,
+        "comments": 287
       },
-      "heat": 0.399,
+      "heat": 0.394,
       "publishedAt": "2027-01-01T12:02:37.000Z"
     },
     {
@@ -169,7 +169,7 @@
         "up": 972,
         "comments": 2
       },
-      "heat": 0.392,
+      "heat": 0.386,
       "publishedAt": "2027-01-01T07:21:10.000Z"
     },
     {
@@ -184,10 +184,10 @@
       "link": "",
       "metric": {
         "stars": 397,
-        "total": 56931
+        "total": 56951
       },
       "heat": 0.378,
-      "publishedAt": "2027-01-02T06:47:40.212Z"
+      "publishedAt": "2027-01-02T07:16:13.152Z"
     },
     {
       "id": "hn:51147905",
@@ -200,10 +200,10 @@
       "url": "https://news.ycombinator.com/item?id=51147905",
       "link": "https://timjansen.id/p/feed/post/21",
       "metric": {
-        "up": 352,
-        "comments": 218
+        "up": 356,
+        "comments": 220
       },
-      "heat": 0.316,
+      "heat": 0.315,
       "publishedAt": "2027-01-01T15:42:20.000Z"
     },
     {
@@ -218,10 +218,10 @@
       "link": "",
       "metric": {
         "stars": 309,
-        "total": 9224
+        "total": 9230
       },
       "heat": 0.294,
-      "publishedAt": "2027-01-02T06:47:40.212Z"
+      "publishedAt": "2027-01-02T07:16:13.152Z"
     },
     {
       "id": "hf:model:openbmb/MiniCPM-o-5_5",
@@ -234,8 +234,8 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 1113,
-        "trend": 915
+        "likes": 1115,
+        "trend": 917
       },
       "heat": 0.261,
       "publishedAt": "2026-12-28T07:14:29.000Z"
@@ -268,10 +268,10 @@
       "url": "https://news.ycombinator.com/item?id=51148557",
       "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "metric": {
-        "up": 290,
+        "up": 291,
         "comments": 106
       },
-      "heat": 0.201,
+      "heat": 0.199,
       "publishedAt": "2027-01-01T16:38:30.000Z"
     },
     {
@@ -286,10 +286,27 @@
       "link": "",
       "metric": {
         "stars": 200,
-        "total": 86694
+        "total": 86707
       },
       "heat": 0.19,
-      "publishedAt": "2027-01-02T06:47:40.212Z"
+      "publishedAt": "2027-01-02T07:16:13.152Z"
+    },
+    {
+      "id": "github:huggingface/speech-to-speech",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "huggingface/speech-to-speech：Build voice agents with open-source models",
+      "titleZh": "Speech-to-speech：基于开源模型的语音智能体构建框架",
+      "why": "Hugging Face 开源的语音交互开发框架，方便开发者快速构建语音助手。",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "link": "",
+      "metric": {
+        "stars": 195,
+        "total": 14894
+      },
+      "heat": 0.186,
+      "publishedAt": "2027-01-02T07:16:13.152Z"
     },
     {
       "id": "v2ex:1269135",
@@ -304,25 +321,8 @@
       "metric": {
         "comments": 35
       },
-      "heat": 0.186,
+      "heat": 0.183,
       "publishedAt": "2026-12-31T09:48:18.000Z"
-    },
-    {
-      "id": "github:huggingface/speech-to-speech",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "huggingface/speech-to-speech：Build voice agents with open-source models",
-      "titleZh": "Speech-to-speech：基于开源模型的语音智能体构建框架",
-      "why": "Hugging Face 开源的语音交互开发框架，方便开发者快速构建语音助手。",
-      "url": "https://github.com/huggingface/speech-to-speech",
-      "link": "",
-      "metric": {
-        "stars": 195,
-        "total": 14886
-      },
-      "heat": 0.186,
-      "publishedAt": "2027-01-02T06:47:40.212Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -335,27 +335,11 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12888,
-        "trend": 628
+        "likes": 12893,
+        "trend": 631
       },
-      "heat": 0.179,
+      "heat": 0.18,
       "publishedAt": "2026-12-03T02:45:46.000Z"
-    },
-    {
-      "id": "v2ex:1269258",
-      "src": "v2ex",
-      "source": "V2EX",
-      "kind": "discussion",
-      "title": "你还在将“规划”+“执行”+“审查”分派给不同模型嘛？",
-      "titleZh": "AI Agent开发：强模型“一条龙”模式优于混合模型",
-      "why": "开发者讨论认为混合模型架构效率低且成本高，强模型处理全流程效果更好。",
-      "url": "https://www.v2ex.com/t/1269258",
-      "link": "",
-      "metric": {
-        "comments": 18
-      },
-      "heat": 0.176,
-      "publishedAt": "2027-01-01T07:07:46.000Z"
     },
     {
       "id": "hf:model:sand-ai/MAGI-2",
@@ -386,10 +370,10 @@
       "link": "",
       "metric": {
         "stars": 177,
-        "total": 6050
+        "total": 6060
       },
       "heat": 0.168,
-      "publishedAt": "2027-01-02T06:47:40.212Z"
+      "publishedAt": "2027-01-02T07:16:13.152Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -403,9 +387,9 @@
       "link": "",
       "metric": {
         "likes": 1119,
-        "trend": 501
+        "trend": 500
       },
-      "heat": 0.143,
+      "heat": 0.142,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -419,10 +403,10 @@
       "url": "https://news.ycombinator.com/item?id=51154827",
       "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
       "metric": {
-        "up": 170,
-        "comments": 78
+        "up": 183,
+        "comments": 84
       },
-      "heat": 0.131,
+      "heat": 0.139,
       "publishedAt": "2027-01-02T01:14:47.000Z"
     },
     {
@@ -436,7 +420,7 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1342,
+        "likes": 1343,
         "trend": 450
       },
       "heat": 0.128,
@@ -453,10 +437,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2698,
-        "trend": 431
+        "likes": 2699,
+        "trend": 430
       },
-      "heat": 0.123,
+      "heat": 0.122,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -471,10 +455,10 @@
       "link": "",
       "metric": {
         "stars": 124,
-        "total": 7087
+        "total": 7098
       },
       "heat": 0.118,
-      "publishedAt": "2027-01-02T06:47:40.212Z"
+      "publishedAt": "2027-01-02T07:16:13.152Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -487,10 +471,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 18496,
-        "trend": 404
+        "likes": 18499,
+        "trend": 402
       },
-      "heat": 0.115,
+      "heat": 0.114,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -504,10 +488,10 @@
       "url": "https://huggingface.co/riverai-org/River-1-Base",
       "link": "",
       "metric": {
-        "likes": 438,
-        "trend": 384
+        "likes": 439,
+        "trend": 385
       },
-      "heat": 0.109,
+      "heat": 0.11,
       "publishedAt": "2026-12-31T02:52:44.000Z"
     },
     {
@@ -521,7 +505,7 @@
       "url": "https://news.ycombinator.com/item?id=51152038",
       "link": "https://arxiv.org/abs/2612.49265",
       "metric": {
-        "up": 199,
+        "up": 205,
         "comments": 32
       },
       "heat": 0.106,
@@ -555,10 +539,10 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "link": "",
       "metric": {
-        "likes": 5824,
-        "trend": 359
+        "likes": 5825,
+        "trend": 360
       },
-      "heat": 0.102,
+      "heat": 0.103,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -573,9 +557,9 @@
       "link": "",
       "metric": {
         "likes": 1505,
-        "trend": 346
+        "trend": 343
       },
-      "heat": 0.099,
+      "heat": 0.098,
       "publishedAt": "2026-12-01T12:44:53.000Z"
     },
     {
@@ -591,7 +575,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.085,
+      "heat": 0.084,
       "publishedAt": "2027-01-01T04:31:24.000Z"
     },
     {
@@ -607,7 +591,7 @@
       "metric": {
         "comments": 9
       },
-      "heat": 0.048,
+      "heat": 0.047,
       "publishedAt": "2027-01-02T03:34:39.000Z"
     },
     {
@@ -621,11 +605,28 @@
       "url": "https://news.ycombinator.com/item?id=51154938",
       "link": "",
       "metric": {
-        "up": 33,
+        "up": 35,
         "comments": 40
       },
       "heat": 0.045,
       "publishedAt": "2027-01-02T01:28:29.000Z"
+    },
+    {
+      "id": "github:alexsjones/llmfit",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
+      "titleZh": "LLMfit：一行命令检测硬件适配的模型工具",
+      "why": "通过简单的命令即可快速匹配适合当前硬件运行的大模型，简化模型测试流程。",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "link": "",
+      "metric": {
+        "stars": 45,
+        "total": 42583
+      },
+      "heat": 0.043,
+      "publishedAt": "2027-01-02T07:16:13.152Z"
     },
     {
       "id": "v2ex:1269286",
@@ -640,25 +641,8 @@
       "metric": {
         "comments": 8
       },
-      "heat": 0.043,
+      "heat": 0.042,
       "publishedAt": "2027-01-01T09:58:36.000Z"
-    },
-    {
-      "id": "github:alexsjones/llmfit",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
-      "titleZh": "LLMfit：一行命令检测硬件适配的模型工具",
-      "why": "通过简单的命令即可快速匹配适合当前硬件运行的大模型，简化模型测试流程。",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "link": "",
-      "metric": {
-        "stars": 45,
-        "total": 42578
-      },
-      "heat": 0.043,
-      "publishedAt": "2027-01-02T06:47:40.212Z"
     },
     {
       "id": "hn:51147777",
@@ -693,6 +677,22 @@
       },
       "heat": 0.037,
       "publishedAt": "2027-01-01T17:20:37.000Z"
+    },
+    {
+      "id": "v2ex:1269183",
+      "src": "v2ex",
+      "source": "V2EX",
+      "kind": "discussion",
+      "title": "关于 ChatGPT 和 Claude 的非预期数据收集问题，在 Hacker News 引起了很多讨论",
+      "titleZh": "ChatGPT与Claude被曝存在非预期的数据收集行为",
+      "why": "开发者发现编程助手在关闭分析选项后，仍会上传本地代码，引发社区对隐私安全的担忧。",
+      "url": "https://www.v2ex.com/t/1269183",
+      "link": "",
+      "metric": {
+        "comments": 6
+      },
+      "heat": 0.031,
+      "publishedAt": "2026-12-31T16:11:39.000Z"
     }
   ],
   "homeCount": 5
