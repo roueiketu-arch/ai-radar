@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T20:47:45.765Z",
-  "rangeStart": "2026-12-25T20:47:41.454Z",
-  "rangeEnd": "2027-01-01T20:47:41.454Z",
+  "generatedAt": "2027-01-02T09:17:44.083Z",
+  "rangeStart": "2026-12-26T09:17:39.112Z",
+  "rangeEnd": "2027-01-02T09:17:39.112Z",
   "total": 6,
-  "intro": "本期 AI 动态以模型发布与安全性管控为主，Google 发布两款新模型并加强安全防御，Meta 则开源了高性能音频分离模型，Anthropic 响应隐私关切优化产品功能。",
+  "intro": "本周AI行业动态频繁，Google发布高性能Helium模型并强化安全策略，但也遭遇了代码泄露事件；Anthropic则针对隐私反馈调整了功能，Meta开源了音频处理模型。",
   "model": "gemini-3.1-flash-lite",
   "items": [
     {
@@ -15,7 +15,7 @@
       "category": "model",
       "importance": 5,
       "publishedAt": "2026-12-29T15:00:00.000Z",
-      "why": "Helium 模型大幅降低了 API 输出成本，是开发者构建高性能应用的新选择。"
+      "why": "Helium模型大幅降低Token消耗且保持高性能，对开发者降低API调用成本有直接帮助。"
     },
     {
       "id": "hn:51104011",
@@ -26,18 +26,7 @@
       "category": "statement",
       "importance": 4,
       "publishedAt": "2026-12-29T14:16:35.000Z",
-      "why": "Gemini 4 核心源代码外泄，警示大模型开发环境的供应链安全风险。"
-    },
-    {
-      "id": "hn:51094636",
-      "title": "Meta 发布全新音乐音源分离模型 Stem Fission",
-      "summary": "Meta 开源了名为 Stem Fission 的音乐音源分离模型，该模型可将歌曲拆分为人声、鼓、贝斯及其他乐器轨道。研究表明其在 MUSDB18-HQ 基准测试中达到了行业领先水平，且在盲听测试中表现与原始母带音轨相当。目前模型权重及推理代码已在 MIT 协议下开源，开发者可直接使用。",
-      "url": "https://github.com/facebookresearch/stem-fission",
-      "vendor": "Meta",
-      "category": "model",
-      "importance": 3,
-      "publishedAt": "2026-12-28T21:28:47.000Z",
-      "why": "Meta 开源领先的音乐音源分离模型，为音频处理与创作提供强大工具。"
+      "why": "Gemini 4源代码泄露引发对模型研发安全与未来产品技术路线的关注，提醒开发者注意数据安全。"
     },
     {
       "id": "hn:51101985",
@@ -48,7 +37,18 @@
       "category": "feature",
       "importance": 3,
       "publishedAt": "2026-12-29T11:12:53.000Z",
-      "why": "Anthropic 移除设备扫描功能，表明 AI 服务对用户隐私保护的合规压力增加。"
+      "why": "Anthropic下架设备扫描功能，响应了用户对隐私保护的诉求，反映了行业对合规与信任的重视。"
+    },
+    {
+      "id": "hn:51094636",
+      "title": "Meta 发布全新音乐音源分离模型 Stem Fission",
+      "summary": "Meta 开源了名为 Stem Fission 的音乐音源分离模型，该模型可将歌曲拆分为人声、鼓、贝斯及其他乐器轨道。研究表明其在 MUSDB18-HQ 基准测试中达到了行业领先水平，且在盲听测试中表现与原始母带音轨相当。目前模型权重及推理代码已在 MIT 协议下开源，开发者可直接使用。",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "vendor": "Meta",
+      "category": "model",
+      "importance": 3,
+      "publishedAt": "2026-12-28T21:28:47.000Z",
+      "why": "Meta开源高性能音乐分离模型Stem Fission，为音频处理与创作领域的开发者提供了新的工业级工具。"
     },
     {
       "id": "deepmind-blog:7ae5d5093d75",
@@ -59,7 +59,7 @@
       "category": "statement",
       "importance": 3,
       "publishedAt": "2026-12-27T14:50:31.000Z",
-      "why": "Google 对模型进行防破解合规升级，界定了 AI 安全边界及防御性应用规范。"
+      "why": "Google明确禁止利用AI进行密码破解，划定了模型应用的安全底线，对AI道德准则有重要参考意义。"
     }
   ]
 }
