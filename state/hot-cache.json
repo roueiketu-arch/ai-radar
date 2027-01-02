@@ -1,40 +1,4 @@
 {
-  "github:future-agi/future-agi": {
-    "keep": true,
-    "titleZh": "开源平台 future-agi：一站式管理大模型应用评估与监测",
-    "why": "提供追踪、评估、模拟及护栏功能，旨在提升大模型与AI智能体应用的质量。",
-    "t": 1798282060660
-  },
-  "github:meta/astryx": {
-    "keep": true,
-    "titleZh": "Meta 开源设计系统 astryx：为 AI 智能体开发做好准备",
-    "why": "Meta推出的可高度定制化设计系统，特别强调了对智能体交互的兼容性。",
-    "t": 1798282060660
-  },
-  "github:agegr/pi-web": {
-    "keep": true,
-    "titleZh": "pi-web：为 pi 编程智能体提供的 Web 操作界面",
-    "why": "通过可视化网页界面，更方便地与 pi 编程智能体进行交互。",
-    "t": 1798282060660
-  },
-  "github:anthropics/claude-code-action": {
-    "keep": true,
-    "titleZh": "Claude Code Action：通过 GitHub Action 集成 C…",
-    "why": "方便开发者在 CI/CD 流中直接利用 Claude 的代码生成与辅助能力。",
-    "t": 1798282060660
-  },
-  "github:opendatalab/mineru": {
-    "keep": true,
-    "titleZh": "MinerU：将 PDF 等复杂文档转换为大模型可用的数据格式",
-    "why": "高效处理复杂文档，将内容转换为 Markdown 或 JSON 以适配智能体开发工作流。",
-    "t": 1798282060660
-  },
-  "github:sergebulaev/linkedin-skills": {
-    "keep": true,
-    "titleZh": "LinkedIn 自动化工具集：通过 Claude 终端实现高效职场社交",
-    "why": "基于 Claude Code 提供的脚本，能在终端完成 LinkedIn 动态发布和评论互动。",
-    "t": 1798282060660
-  },
   "v2ex:1267815": {
     "keep": true,
     "titleZh": "利用 Astra 将长辈两小时方言采访精简至五分钟",
@@ -2026,5 +1990,17 @@
     "titleZh": "使用反代工具后 Claude 使用额度消耗变快",
     "why": "网友反映通过反代工具使用 Claude 时，额度消耗速度远超直接使用，质疑是否存在官方限制。",
     "t": 1798885058724
+  },
+  "github:monicahq/monica": {
+    "keep": false,
+    "titleZh": "Monica CRM",
+    "why": "这是一个个人关系管理工具，虽然提到作为AI代理的后端，但核心功能偏向CRM。",
+    "t": 1798888660864
+  },
+  "github:stanfordnlp/dspy": {
+    "keep": true,
+    "titleZh": "DSPy：让大模型开发从提示词转向编程",
+    "why": "斯坦福大学推出的开源框架，旨在通过编程逻辑替代手动编写提示词，极大提升开发效率。",
+    "t": 1798888660864
   }
 }

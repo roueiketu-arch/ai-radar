@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T10:47:38.245Z",
+  "updatedAt": "2027-01-02T11:17:40.864Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 1051,
-        "total": 365466
+        "total": 365499
       },
       "heat": 1,
-      "publishedAt": "2027-01-02T10:47:38.245Z"
+      "publishedAt": "2027-01-02T11:17:40.864Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -47,11 +47,28 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 4375,
-        "trend": 3557
+        "likes": 4383,
+        "trend": 3562
       },
       "heat": 1,
       "publishedAt": "2026-12-17T03:48:21.000Z"
+    },
+    {
+      "id": "github:shinyobjectz/raea",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "shinyobjectz/raea：Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "titleZh": "RAEA：支持生成视频与游戏的 AI 渲染引擎",
+      "why": "通过 React 和 TypeScript 指令即可调用 GPU 渲染 3D、视频及游戏内容，极大简化创作流程。",
+      "url": "https://github.com/shinyobjectz/raea",
+      "link": "",
+      "metric": {
+        "stars": 1014,
+        "total": 10489
+      },
+      "heat": 0.965,
+      "publishedAt": "2027-01-02T11:17:40.864Z"
     },
     {
       "id": "github:firecrawl/firecrawl",
@@ -65,10 +82,10 @@
       "link": "",
       "metric": {
         "stars": 909,
-        "total": 228790
+        "total": 228815
       },
       "heat": 0.865,
-      "publishedAt": "2027-01-02T10:47:38.245Z"
+      "publishedAt": "2027-01-02T11:17:40.864Z"
     },
     {
       "id": "hn:51147014",
@@ -81,10 +98,10 @@
       "url": "https://news.ycombinator.com/item?id=51147014",
       "link": "",
       "metric": {
-        "up": 565,
-        "comments": 497
+        "up": 576,
+        "comments": 505
       },
-      "heat": 0.565,
+      "heat": 0.572,
       "publishedAt": "2027-01-01T14:12:19.000Z"
     },
     {
@@ -104,23 +121,6 @@
       "publishedAt": "2027-01-01T04:31:24.000Z"
     },
     {
-      "id": "hn:51147543",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-      "titleZh": "硅谷对AI的狂热被指像宗教信仰",
-      "why": "网友探讨硅谷科技圈对AI技术产生的过度崇拜与非理性预期。",
-      "url": "https://news.ycombinator.com/item?id=51147543",
-      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-      "metric": {
-        "up": 456,
-        "comments": 401
-      },
-      "heat": 0.456,
-      "publishedAt": "2027-01-01T15:04:49.000Z"
-    },
-    {
       "id": "hf:paper:2612.51192",
       "src": "hf",
       "source": "Hugging Face",
@@ -131,45 +131,28 @@
       "url": "https://huggingface.co/papers/2612.51192",
       "link": "",
       "metric": {
-        "up": 40,
+        "up": 41,
         "comments": 4
       },
-      "heat": 0.45,
+      "heat": 0.46,
       "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
-      "id": "github:keygraphhq/shannon",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "KeygraphHQ/shannon：Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "titleZh": "开源AI渗透测试工具Shannon",
-      "why": "该工具能自动分析源码并执行漏洞利用，引发网络安全领域关注。",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "link": "",
+      "id": "hn:51147543",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "titleZh": "硅谷对AI的狂热被指像宗教信仰",
+      "why": "网友探讨硅谷科技圈对AI技术产生的过度崇拜与非理性预期。",
+      "url": "https://news.ycombinator.com/item?id=51147543",
+      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "metric": {
-        "stars": 444,
-        "total": 56626
+        "up": 458,
+        "comments": 402
       },
-      "heat": 0.422,
-      "publishedAt": "2027-01-02T10:47:38.245Z"
-    },
-    {
-      "id": "github:davidhdev/react-bits",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "DavidHDev/react-bits：The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
-      "titleZh": "React-bits：适配 AI Agent 的开源交互组件库",
-      "why": "这是一套专为人类与 AI 智能体构建的 React 动画交互组件库。",
-      "url": "https://github.com/DavidHDev/react-bits",
-      "link": "",
-      "metric": {
-        "stars": 397,
-        "total": 57073
-      },
-      "heat": 0.378,
-      "publishedAt": "2027-01-02T10:47:38.245Z"
+      "heat": 0.455,
+      "publishedAt": "2027-01-01T15:04:49.000Z"
     },
     {
       "id": "hn:51145835",
@@ -185,7 +168,7 @@
         "up": 426,
         "comments": 290
       },
-      "heat": 0.365,
+      "heat": 0.363,
       "publishedAt": "2027-01-01T12:02:37.000Z"
     },
     {
@@ -199,10 +182,10 @@
       "url": "https://news.ycombinator.com/item?id=51147905",
       "link": "https://timjansen.id/p/feed/post/21",
       "metric": {
-        "up": 396,
-        "comments": 232
+        "up": 400,
+        "comments": 239
       },
-      "heat": 0.312,
+      "heat": 0.317,
       "publishedAt": "2027-01-01T15:42:20.000Z"
     },
     {
@@ -217,10 +200,10 @@
       "link": "",
       "metric": {
         "stars": 309,
-        "total": 9273
+        "total": 9285
       },
       "heat": 0.294,
-      "publishedAt": "2027-01-02T10:47:38.245Z"
+      "publishedAt": "2027-01-02T11:17:40.864Z"
     },
     {
       "id": "v2ex:1269379",
@@ -265,10 +248,10 @@
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
       "link": "",
       "metric": {
-        "likes": 1127,
-        "trend": 929
+        "likes": 1133,
+        "trend": 934
       },
-      "heat": 0.261,
+      "heat": 0.262,
       "publishedAt": "2026-12-28T07:14:29.000Z"
     },
     {
@@ -299,10 +282,10 @@
       "url": "https://news.ycombinator.com/item?id=51154827",
       "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
       "metric": {
-        "up": 275,
-        "comments": 133
+        "up": 283,
+        "comments": 139
       },
-      "heat": 0.196,
+      "heat": 0.202,
       "publishedAt": "2027-01-02T01:14:47.000Z"
     },
     {
@@ -316,8 +299,8 @@
       "url": "https://news.ycombinator.com/item?id=51148557",
       "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "metric": {
-        "up": 310,
-        "comments": 111
+        "up": 312,
+        "comments": 112
       },
       "heat": 0.193,
       "publishedAt": "2027-01-01T16:38:30.000Z"
@@ -334,10 +317,10 @@
       "link": "",
       "metric": {
         "stars": 200,
-        "total": 86756
+        "total": 86765
       },
       "heat": 0.19,
-      "publishedAt": "2027-01-02T10:47:38.245Z"
+      "publishedAt": "2027-01-02T11:17:40.864Z"
     },
     {
       "id": "v2ex:1269183",
@@ -356,23 +339,6 @@
       "publishedAt": "2026-12-31T16:11:39.000Z"
     },
     {
-      "id": "github:huggingface/speech-to-speech",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "huggingface/speech-to-speech：Build voice agents with open-source models",
-      "titleZh": "Speech-to-speech：基于开源模型的语音智能体构建框架",
-      "why": "Hugging Face 开源的语音交互开发框架，方便开发者快速构建语音助手。",
-      "url": "https://github.com/huggingface/speech-to-speech",
-      "link": "",
-      "metric": {
-        "stars": 195,
-        "total": 14961
-      },
-      "heat": 0.186,
-      "publishedAt": "2027-01-02T10:47:38.245Z"
-    },
-    {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
       "src": "hf",
       "source": "Hugging Face",
@@ -383,11 +349,28 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12924,
-        "trend": 645
+        "likes": 12928,
+        "trend": 647
       },
-      "heat": 0.181,
+      "heat": 0.182,
       "publishedAt": "2026-12-03T02:45:46.000Z"
+    },
+    {
+      "id": "hf:model:sand-ai/MAGI-2",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "sand-ai/MAGI-2（text-to-video）",
+      "titleZh": "AI 视频生成模型 MAGI-2 在 Hugging Face 走红",
+      "why": "作为近期热门的文本生成视频模型，吸引了大量用户关注与点赞。",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "link": "",
+      "metric": {
+        "likes": 779,
+        "trend": 601
+      },
+      "heat": 0.169,
+      "publishedAt": "2026-12-20T10:55:29.000Z"
     },
     {
       "id": "github:nvidia/skillevaluator",
@@ -401,27 +384,10 @@
       "link": "",
       "metric": {
         "stars": 177,
-        "total": 6156
+        "total": 6171
       },
       "heat": 0.168,
-      "publishedAt": "2027-01-02T10:47:38.245Z"
-    },
-    {
-      "id": "hf:model:sand-ai/MAGI-2",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "sand-ai/MAGI-2（text-to-video）",
-      "titleZh": "AI 视频生成模型 MAGI-2 在 Hugging Face 走红",
-      "why": "作为近期热门的文本生成视频模型，吸引了大量用户关注与点赞。",
-      "url": "https://huggingface.co/sand-ai/MAGI-2",
-      "link": "",
-      "metric": {
-        "likes": 777,
-        "trend": 599
-      },
-      "heat": 0.168,
-      "publishedAt": "2026-12-20T10:55:29.000Z"
+      "publishedAt": "2027-01-02T11:17:40.864Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -435,9 +401,9 @@
       "link": "",
       "metric": {
         "likes": 1125,
-        "trend": 493
+        "trend": 492
       },
-      "heat": 0.139,
+      "heat": 0.138,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -458,23 +424,6 @@
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
-      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
-      "titleZh": "多模态模型 Muse-Glimmer-1.5-30B 走红 Hugging Fa…",
-      "why": "该模型在Hugging Face上热度极高，凭借强大的图文理解能力获得大量关注。",
-      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "link": "",
-      "metric": {
-        "likes": 2707,
-        "trend": 429
-      },
-      "heat": 0.121,
-      "publishedAt": "2026-12-10T21:32:05.000Z"
-    },
-    {
       "id": "hn:51152038",
       "src": "hn",
       "source": "Hacker News",
@@ -486,10 +435,27 @@
       "link": "https://arxiv.org/abs/2612.49265",
       "metric": {
         "up": 240,
-        "comments": 43
+        "comments": 46
       },
-      "heat": 0.118,
+      "heat": 0.12,
       "publishedAt": "2027-01-01T20:54:03.000Z"
+    },
+    {
+      "id": "hf:model:meta-models/Muse-Glimmer-1.5-30B",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "meta-models/Muse-Glimmer-1.5-30B（image-text-to-text）",
+      "titleZh": "多模态模型 Muse-Glimmer-1.5-30B 走红 Hugging Fa…",
+      "why": "该模型在Hugging Face上热度极高，凭借强大的图文理解能力获得大量关注。",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "link": "",
+      "metric": {
+        "likes": 2708,
+        "trend": 428
+      },
+      "heat": 0.12,
+      "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
       "id": "github:t8y2/motty",
@@ -503,10 +469,10 @@
       "link": "",
       "metric": {
         "stars": 124,
-        "total": 7189
+        "total": 7201
       },
       "heat": 0.118,
-      "publishedAt": "2027-01-02T10:47:38.245Z"
+      "publishedAt": "2027-01-02T11:17:40.864Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -519,10 +485,10 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 18524,
-        "trend": 407
+        "likes": 18528,
+        "trend": 408
       },
-      "heat": 0.114,
+      "heat": 0.115,
       "publishedAt": "2026-07-23T07:55:24.000Z"
     },
     {
@@ -536,10 +502,10 @@
       "url": "https://huggingface.co/riverai-org/River-1-Base",
       "link": "",
       "metric": {
-        "likes": 454,
-        "trend": 399
+        "likes": 459,
+        "trend": 404
       },
-      "heat": 0.112,
+      "heat": 0.113,
       "publishedAt": "2026-12-31T02:52:44.000Z"
     },
     {
@@ -554,9 +520,9 @@
       "link": "",
       "metric": {
         "likes": 5837,
-        "trend": 363
+        "trend": 360
       },
-      "heat": 0.102,
+      "heat": 0.101,
       "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
@@ -570,7 +536,7 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 3384,
+        "likes": 3386,
         "trend": 356
       },
       "heat": 0.1,
@@ -587,10 +553,10 @@
       "url": "https://huggingface.co/facebook/stem-fission",
       "link": "",
       "metric": {
-        "likes": 467,
-        "trend": 339
+        "likes": 469,
+        "trend": 341
       },
-      "heat": 0.095,
+      "heat": 0.096,
       "publishedAt": "2026-12-24T07:45:33.000Z"
     },
     {
@@ -604,10 +570,10 @@
       "url": "https://news.ycombinator.com/item?id=51152617",
       "link": "https://spacexsi.com/legal/terms-of-service",
       "metric": {
-        "up": 151,
-        "comments": 25
+        "up": 168,
+        "comments": 31
       },
-      "heat": 0.073,
+      "heat": 0.083,
       "publishedAt": "2027-01-01T21:44:14.000Z"
     },
     {
@@ -627,6 +593,23 @@
       "publishedAt": "2027-01-02T07:41:58.000Z"
     },
     {
+      "id": "github:stanfordnlp/dspy",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "stanfordnlp/dspy：DSPy: The framework for programming—not prompting—language models",
+      "titleZh": "DSPy：让大模型开发从提示词转向编程",
+      "why": "斯坦福大学推出的开源框架，旨在通过编程逻辑替代手动编写提示词，极大提升开发效率。",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "link": "",
+      "metric": {
+        "stars": 50,
+        "total": 40209
+      },
+      "heat": 0.048,
+      "publishedAt": "2027-01-02T11:17:40.864Z"
+    },
+    {
       "id": "github:alexsjones/llmfit",
       "src": "github",
       "source": "GitHub 趋势",
@@ -638,10 +621,10 @@
       "link": "",
       "metric": {
         "stars": 45,
-        "total": 42626
+        "total": 42637
       },
       "heat": 0.043,
-      "publishedAt": "2027-01-02T10:47:38.245Z"
+      "publishedAt": "2027-01-02T11:17:40.864Z"
     },
     {
       "id": "hn:51154938",
@@ -693,6 +676,23 @@
       },
       "heat": 0.034,
       "publishedAt": "2027-01-01T17:20:37.000Z"
+    },
+    {
+      "id": "hn:51155017",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Gemini 4 Neon is in a sustained nerf",
+      "titleZh": "Gemini 4 Neon 模型近期性能疑似下降",
+      "why": "用户讨论该模型在近期使用中似乎遭遇了性能削弱。",
+      "url": "https://news.ycombinator.com/item?id=51155017",
+      "link": "https://www.nerfcheck.com",
+      "metric": {
+        "up": 50,
+        "comments": 18
+      },
+      "heat": 0.031,
+      "publishedAt": "2027-01-02T01:39:18.000Z"
     }
   ],
   "homeCount": 5
