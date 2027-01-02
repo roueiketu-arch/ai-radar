@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:17:52.154Z",
+  "updatedAt": "2027-01-02T00:46:50.106Z",
   "sources": {
     "hn": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "v2ex": {
       "ok": true,
-      "count": 21
+      "count": 22
     },
     "github": {
       "ok": true,
@@ -31,10 +31,10 @@
       "link": "",
       "metric": {
         "stars": 1051,
-        "total": 364804
+        "total": 364826
       },
       "heat": 1,
-      "publishedAt": "2027-01-02T00:17:52.154Z"
+      "publishedAt": "2027-01-02T00:46:50.106Z"
     },
     {
       "id": "hf:model:TelegramMessenger/TinyASR",
@@ -47,8 +47,8 @@
       "url": "https://huggingface.co/TelegramMessenger/TinyASR",
       "link": "",
       "metric": {
-        "likes": 4202,
-        "trend": 3426
+        "likes": 4212,
+        "trend": 3432
       },
       "heat": 1,
       "publishedAt": "2026-12-17T03:48:21.000Z"
@@ -65,10 +65,10 @@
       "link": "",
       "metric": {
         "stars": 909,
-        "total": 228325
+        "total": 228341
       },
       "heat": 0.865,
-      "publishedAt": "2027-01-02T00:17:52.154Z"
+      "publishedAt": "2027-01-02T00:46:50.106Z"
     },
     {
       "id": "hn:51147543",
@@ -81,10 +81,10 @@
       "url": "https://news.ycombinator.com/item?id=51147543",
       "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
       "metric": {
-        "up": 427,
-        "comments": 376
+        "up": 429,
+        "comments": 381
       },
-      "heat": 0.593,
+      "heat": 0.583,
       "publishedAt": "2027-01-01T15:04:49.000Z"
     },
     {
@@ -101,7 +101,7 @@
         "up": 969,
         "comments": 2
       },
-      "heat": 0.489,
+      "heat": 0.476,
       "publishedAt": "2027-01-01T07:21:10.000Z"
     },
     {
@@ -116,9 +116,9 @@
       "link": "",
       "metric": {
         "up": 414,
-        "comments": 267
+        "comments": 271
       },
-      "heat": 0.477,
+      "heat": 0.468,
       "publishedAt": "2027-01-01T12:02:37.000Z"
     },
     {
@@ -133,10 +133,10 @@
       "link": "",
       "metric": {
         "stars": 444,
-        "total": 56459
+        "total": 56464
       },
       "heat": 0.422,
-      "publishedAt": "2027-01-02T00:17:52.154Z"
+      "publishedAt": "2027-01-02T00:46:50.106Z"
     },
     {
       "id": "hf:paper:2612.51192",
@@ -167,10 +167,10 @@
       "link": "",
       "metric": {
         "stars": 397,
-        "total": 56678
+        "total": 56692
       },
       "heat": 0.378,
-      "publishedAt": "2027-01-02T00:17:52.154Z"
+      "publishedAt": "2027-01-02T00:46:50.106Z"
     },
     {
       "id": "hn:51147905",
@@ -183,8 +183,8 @@
       "url": "https://news.ycombinator.com/item?id=51147905",
       "link": "https://timjansen.id/p/feed/post/21",
       "metric": {
-        "up": 271,
-        "comments": 168
+        "up": 278,
+        "comments": 173
       },
       "heat": 0.305,
       "publishedAt": "2027-01-01T15:42:20.000Z"
@@ -201,27 +201,10 @@
       "link": "",
       "metric": {
         "stars": 309,
-        "total": 9130
+        "total": 9134
       },
       "heat": 0.294,
-      "publishedAt": "2027-01-02T00:17:52.154Z"
-    },
-    {
-      "id": "hf:model:openbmb/MiniCPM-o-5_5",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "openbmb/MiniCPM-o-5_5（any-to-any）",
-      "titleZh": "MiniCPM-o-5_5：支持任意模态输入输出的多模态模型",
-      "why": "该模型因支持灵活的 any-to-any 多模态交互能力，在 Hugging Face 上受到社区广泛关注。",
-      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
-      "link": "",
-      "metric": {
-        "likes": 1083,
-        "trend": 896
-      },
-      "heat": 0.262,
-      "publishedAt": "2026-12-28T07:14:29.000Z"
+      "publishedAt": "2027-01-02T00:46:50.106Z"
     },
     {
       "id": "hn:51147014",
@@ -234,11 +217,28 @@
       "url": "https://news.ycombinator.com/item?id=51147014",
       "link": "",
       "metric": {
-        "up": 154,
-        "comments": 166
+        "up": 191,
+        "comments": 201
       },
-      "heat": 0.244,
+      "heat": 0.29,
       "publishedAt": "2027-01-01T14:12:19.000Z"
+    },
+    {
+      "id": "hf:model:openbmb/MiniCPM-o-5_5",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "openbmb/MiniCPM-o-5_5（any-to-any）",
+      "titleZh": "MiniCPM-o-5_5：支持任意模态输入输出的多模态模型",
+      "why": "该模型因支持灵活的 any-to-any 多模态交互能力，在 Hugging Face 上受到社区广泛关注。",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "link": "",
+      "metric": {
+        "likes": 1086,
+        "trend": 897
+      },
+      "heat": 0.261,
+      "publishedAt": "2026-12-28T07:14:29.000Z"
     },
     {
       "id": "hf:paper:2612.51119",
@@ -254,7 +254,7 @@
         "up": 20,
         "comments": 2
       },
-      "heat": 0.234,
+      "heat": 0.233,
       "publishedAt": "2026-12-30T19:00:00.000Z"
     },
     {
@@ -270,7 +270,7 @@
       "metric": {
         "comments": 34
       },
-      "heat": 0.214,
+      "heat": 0.213,
       "publishedAt": "2026-12-31T09:48:18.000Z"
     },
     {
@@ -284,10 +284,10 @@
       "url": "https://news.ycombinator.com/item?id=51148557",
       "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "metric": {
-        "up": 246,
-        "comments": 86
+        "up": 251,
+        "comments": 88
       },
-      "heat": 0.21,
+      "heat": 0.209,
       "publishedAt": "2027-01-01T16:38:30.000Z"
     },
     {
@@ -302,10 +302,10 @@
       "link": "",
       "metric": {
         "stars": 200,
-        "total": 86591
+        "total": 86600
       },
       "heat": 0.19,
-      "publishedAt": "2027-01-02T00:17:52.154Z"
+      "publishedAt": "2027-01-02T00:46:50.106Z"
     },
     {
       "id": "github:huggingface/speech-to-speech",
@@ -319,10 +319,10 @@
       "link": "",
       "metric": {
         "stars": 195,
-        "total": 14749
+        "total": 14753
       },
       "heat": 0.186,
-      "publishedAt": "2027-01-02T00:17:52.154Z"
+      "publishedAt": "2027-01-02T00:46:50.106Z"
     },
     {
       "id": "hf:model:Qwen/Qwen4-35B-A3B",
@@ -335,8 +335,8 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "link": "",
       "metric": {
-        "likes": 12848,
-        "trend": 622
+        "likes": 12853,
+        "trend": 623
       },
       "heat": 0.182,
       "publishedAt": "2026-12-03T02:45:46.000Z"
@@ -352,8 +352,8 @@
       "url": "https://huggingface.co/sand-ai/MAGI-2",
       "link": "",
       "metric": {
-        "likes": 748,
-        "trend": 581
+        "likes": 751,
+        "trend": 582
       },
       "heat": 0.17,
       "publishedAt": "2026-12-20T10:55:29.000Z"
@@ -370,10 +370,10 @@
       "link": "",
       "metric": {
         "stars": 177,
-        "total": 5859
+        "total": 5872
       },
       "heat": 0.168,
-      "publishedAt": "2027-01-02T00:17:52.154Z"
+      "publishedAt": "2027-01-02T00:46:50.106Z"
     },
     {
       "id": "hf:model:neuphonic/neutts-mini-1",
@@ -386,10 +386,10 @@
       "url": "https://huggingface.co/neuphonic/neutts-mini-1",
       "link": "",
       "metric": {
-        "likes": 1095,
+        "likes": 1098,
         "trend": 502
       },
-      "heat": 0.147,
+      "heat": 0.146,
       "publishedAt": "2026-12-15T14:57:55.000Z"
     },
     {
@@ -403,10 +403,10 @@
       "url": "https://news.ycombinator.com/item?id=51141318",
       "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
       "metric": {
-        "up": 192,
+        "up": 193,
         "comments": 49
       },
-      "heat": 0.146,
+      "heat": 0.142,
       "publishedAt": "2027-01-01T01:20:18.000Z"
     },
     {
@@ -420,10 +420,10 @@
       "url": "https://huggingface.co/FermionResearch/Neutrino-2",
       "link": "",
       "metric": {
-        "likes": 1296,
-        "trend": 467
+        "likes": 1299,
+        "trend": 464
       },
-      "heat": 0.136,
+      "heat": 0.135,
       "publishedAt": "2026-12-23T13:48:21.000Z"
     },
     {
@@ -437,10 +437,10 @@
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "link": "",
       "metric": {
-        "likes": 2677,
-        "trend": 438
+        "likes": 2681,
+        "trend": 437
       },
-      "heat": 0.128,
+      "heat": 0.127,
       "publishedAt": "2026-12-10T21:32:05.000Z"
     },
     {
@@ -455,10 +455,10 @@
       "link": "",
       "metric": {
         "stars": 124,
-        "total": 6900
+        "total": 6906
       },
       "heat": 0.118,
-      "publishedAt": "2027-01-02T00:17:52.154Z"
+      "publishedAt": "2027-01-02T00:46:50.106Z"
     },
     {
       "id": "hf:model:Lightricks/LTX-2.5",
@@ -471,28 +471,11 @@
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "link": "",
       "metric": {
-        "likes": 18452,
-        "trend": 395
+        "likes": 18458,
+        "trend": 397
       },
-      "heat": 0.115,
+      "heat": 0.116,
       "publishedAt": "2026-07-23T07:55:24.000Z"
-    },
-    {
-      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "src": "hf",
-      "source": "Hugging Face",
-      "kind": "model",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
-      "titleZh": "DeepSeek-V4.1-Flash-1214模型发布",
-      "why": "DeepSeek推出的多模态大模型，因其极高的人气和下载量在Hugging Face引发关注",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "link": "",
-      "metric": {
-        "likes": 5806,
-        "trend": 365
-      },
-      "heat": 0.107,
-      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hf:model:mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -505,11 +488,28 @@
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "link": "",
       "metric": {
-        "likes": 3370,
-        "trend": 365
+        "likes": 3371,
+        "trend": 366
       },
       "heat": 0.107,
       "publishedAt": "2026-12-16T13:29:19.000Z"
+    },
+    {
+      "id": "hf:model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "src": "hf",
+      "source": "Hugging Face",
+      "kind": "model",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214（image-text-to-text）",
+      "titleZh": "DeepSeek-V4.1-Flash-1214模型发布",
+      "why": "DeepSeek推出的多模态大模型，因其极高的人气和下载量在Hugging Face引发关注",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "link": "",
+      "metric": {
+        "likes": 5807,
+        "trend": 363
+      },
+      "heat": 0.106,
+      "publishedAt": "2026-12-12T15:40:56.000Z"
     },
     {
       "id": "hf:model:riverai-org/River-1-Base",
@@ -522,8 +522,8 @@
       "url": "https://huggingface.co/riverai-org/River-1-Base",
       "link": "",
       "metric": {
-        "likes": 404,
-        "trend": 362
+        "likes": 407,
+        "trend": 363
       },
       "heat": 0.106,
       "publishedAt": "2026-12-31T02:52:44.000Z"
@@ -558,7 +558,7 @@
       "metric": {
         "comments": 16
       },
-      "heat": 0.101,
+      "heat": 0.1,
       "publishedAt": "2027-01-01T04:31:24.000Z"
     },
     {
@@ -575,8 +575,25 @@
         "up": 68,
         "comments": 58
       },
-      "heat": 0.093,
+      "heat": 0.09,
       "publishedAt": "2027-01-01T01:22:38.000Z"
+    },
+    {
+      "id": "hn:51152038",
+      "src": "hn",
+      "source": "Hacker News",
+      "kind": "discussion",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "titleZh": "仅需 18KB C语言代码即可实现非 AI 语音检测",
+      "why": "开发者分享了一种轻量级语音检测方案，展示了非 AI 方法在特定场景下的高效率。",
+      "url": "https://news.ycombinator.com/item?id=51152038",
+      "link": "https://arxiv.org/abs/2612.49265",
+      "metric": {
+        "up": 119,
+        "comments": 25
+      },
+      "heat": 0.083,
+      "publishedAt": "2027-01-01T20:54:03.000Z"
     },
     {
       "id": "v2ex:1269036",
@@ -591,25 +608,8 @@
       "metric": {
         "comments": 13
       },
-      "heat": 0.082,
+      "heat": 0.081,
       "publishedAt": "2026-12-31T04:50:27.000Z"
-    },
-    {
-      "id": "hn:51152038",
-      "src": "hn",
-      "source": "Hacker News",
-      "kind": "discussion",
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "titleZh": "仅需 18KB C语言代码即可实现非 AI 语音检测",
-      "why": "开发者分享了一种轻量级语音检测方案，展示了非 AI 方法在特定场景下的高效率。",
-      "url": "https://news.ycombinator.com/item?id=51152038",
-      "link": "https://arxiv.org/abs/2612.49265",
-      "metric": {
-        "up": 108,
-        "comments": 25
-      },
-      "heat": 0.079,
-      "publishedAt": "2027-01-01T20:54:03.000Z"
     },
     {
       "id": "hn:51147777",
@@ -622,11 +622,28 @@
       "url": "https://news.ycombinator.com/item?id=51147777",
       "link": "https://github.com/dimentary/dino-mp4",
       "metric": {
-        "up": 80,
+        "up": 81,
         "comments": 6
       },
       "heat": 0.046,
       "publishedAt": "2027-01-01T15:29:57.000Z"
+    },
+    {
+      "id": "github:alexsjones/llmfit",
+      "src": "github",
+      "source": "GitHub 趋势",
+      "kind": "repo",
+      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
+      "titleZh": "LLMfit：一行命令检测硬件适配的模型工具",
+      "why": "通过简单的命令即可快速匹配适合当前硬件运行的大模型，简化模型测试流程。",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "link": "",
+      "metric": {
+        "stars": 45,
+        "total": 42475
+      },
+      "heat": 0.043,
+      "publishedAt": "2027-01-02T00:46:50.106Z"
     },
     {
       "id": "hn:51141956",
@@ -642,25 +659,8 @@
         "up": 66,
         "comments": 10
       },
-      "heat": 0.043,
+      "heat": 0.042,
       "publishedAt": "2027-01-01T02:27:19.000Z"
-    },
-    {
-      "id": "github:alexsjones/llmfit",
-      "src": "github",
-      "source": "GitHub 趋势",
-      "kind": "repo",
-      "title": "AlexsJones/llmfit：Hundreds of models & providers. One command to find what runs on your hardware.",
-      "titleZh": "LLMfit：一行命令检测硬件适配的模型工具",
-      "why": "通过简单的命令即可快速匹配适合当前硬件运行的大模型，简化模型测试流程。",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "link": "",
-      "metric": {
-        "stars": 45,
-        "total": 42467
-      },
-      "heat": 0.043,
-      "publishedAt": "2027-01-02T00:17:52.154Z"
     },
     {
       "id": "hn:51149095",
@@ -673,7 +673,7 @@
       "url": "https://news.ycombinator.com/item?id=51149095",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
       "metric": {
-        "up": 57,
+        "up": 59,
         "comments": 12
       },
       "heat": 0.041,
